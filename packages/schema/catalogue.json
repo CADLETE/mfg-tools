@@ -1,0 +1,2553 @@
+{
+  "version": 3,
+  "source": "Options are linked (xl) to docs/CADLETE_PCB_Supplier_Capability_Form.xlsx via supplier-form.json. Layout from Elecbits XOR, PCBWay and JLCPCB. German text is AI-drafted and needs native review. provisionalOptions lists reuse a general form answer and need supplier confirmation per material.",
+  "groups": [
+    {
+      "id": "board",
+      "label": {
+        "en": "Your board",
+        "de": "Ihre Platine"
+      }
+    },
+    {
+      "id": "material",
+      "label": {
+        "en": "Material and thickness",
+        "de": "Material und Dicke"
+      }
+    },
+    {
+      "id": "surface",
+      "label": {
+        "en": "Surface and colour",
+        "de": "Oberfläche und Farbe"
+      }
+    },
+    {
+      "id": "copper",
+      "label": {
+        "en": "Copper and stack-up",
+        "de": "Kupfer und Lagenaufbau"
+      }
+    },
+    {
+      "id": "vias",
+      "label": {
+        "en": "Vias and drilling",
+        "de": "Vias und Bohrungen"
+      }
+    },
+    {
+      "id": "edge",
+      "label": {
+        "en": "Edges and special processes",
+        "de": "Kanten und Spezialprozesse"
+      }
+    },
+    {
+      "id": "quality",
+      "label": {
+        "en": "Quality and delivery",
+        "de": "Qualität und Lieferung"
+      }
+    }
+  ],
+  "fields": [
+    {
+      "id": "boardType",
+      "group": "board",
+      "kind": "select",
+      "label": {
+        "en": "Board type",
+        "de": "Leiterplattentyp"
+      },
+      "help": {
+        "en": "Single boards ship one by one. A panel holds several boards on one frame for machine assembly.",
+        "de": "Einzelplatinen werden einzeln geliefert. Ein Nutzen hält mehrere Platinen für die Maschinenbestückung."
+      },
+      "supplierIds": [
+        "FAB-082",
+        "FAB-085",
+        "FAB-097"
+      ],
+      "suggested": "single",
+      "options": [
+        {
+          "value": "single",
+          "label": {
+            "en": "Single pieces",
+            "de": "Einzelplatinen"
+          },
+          "xl": "FAB-085: Single pieces",
+          "short": {
+            "en": "Single",
+            "de": "Einzeln"
+          }
+        },
+        {
+          "value": "panel_customer",
+          "label": {
+            "en": "Panel by customer",
+            "de": "Nutzen vom Kunden"
+          },
+          "xl": "FAB-085: Panel by customer",
+          "short": {
+            "en": "Own panel",
+            "de": "Eigener Nutzen"
+          }
+        },
+        {
+          "value": "panel_supplier",
+          "label": {
+            "en": "Panel by supplier",
+            "de": "Nutzen vom Hersteller"
+          },
+          "xl": "FAB-085: Panel by supplier",
+          "short": {
+            "en": "Supplier panel",
+            "de": "Hersteller-Nutzen"
+          }
+        }
+      ],
+      "short": {
+        "en": "Type",
+        "de": "Typ"
+      },
+      "order": 0
+    },
+    {
+      "id": "panelBreakAwayRail",
+      "group": "board",
+      "kind": "select",
+      "label": {
+        "en": "Break-away rail",
+        "de": "Abbrechschiene"
+      },
+      "help": {
+        "en": "A rail around the panel for machines, snapped off after assembly.",
+        "de": "Eine Schiene um den Nutzen für Maschinen, nach der Bestückung abgebrochen."
+      },
+      "supplierIds": [
+        "FAB-082",
+        "FAB-098"
+      ],
+      "suggested": "yes",
+      "options": [
+        {
+          "value": "no",
+          "label": {
+            "en": "No",
+            "de": "Nein"
+          },
+          "logical": true
+        },
+        {
+          "value": "yes",
+          "label": {
+            "en": "Yes",
+            "de": "Ja"
+          },
+          "xl": "FAB-082: Break-away rails offered"
+        }
+      ],
+      "visibleWhen": [
+        {
+          "field": "boardType",
+          "in": [
+            "panel_customer",
+            "panel_supplier"
+          ]
+        }
+      ],
+      "order": 1
+    },
+    {
+      "id": "panelRouteProcess",
+      "group": "board",
+      "kind": "select",
+      "label": {
+        "en": "Route process",
+        "de": "Trennverfahren"
+      },
+      "help": {
+        "en": "How boards are separated: V-score cuts a groove, tab route leaves small bridges.",
+        "de": "Wie getrennt wird: Ritzen oder Fräsen mit Stegen."
+      },
+      "supplierIds": [
+        "FAB-082",
+        "FAB-086",
+        "FAB-087"
+      ],
+      "suggested": "supplier_preferred",
+      "options": [
+        {
+          "value": "supplier_preferred",
+          "label": {
+            "en": "As supplier prefers",
+            "de": "Wie Hersteller bevorzugt"
+          },
+          "logical": true
+        },
+        {
+          "value": "vscore",
+          "label": {
+            "en": "V-score",
+            "de": "V-Score"
+          },
+          "xl": "FAB-082: V-score (V-cut) offered"
+        },
+        {
+          "value": "tab_route",
+          "label": {
+            "en": "Tab route",
+            "de": "Stege fräsen"
+          },
+          "xl": "FAB-082: Tab-route with mouse bites offered"
+        },
+        {
+          "value": "both",
+          "label": {
+            "en": "V-score + route",
+            "de": "V-Score + Fräsen"
+          },
+          "xl": "FAB-082: V-score and break-route combined"
+        }
+      ],
+      "visibleWhen": [
+        {
+          "field": "boardType",
+          "in": [
+            "panel_customer",
+            "panel_supplier"
+          ]
+        }
+      ],
+      "order": 2
+    },
+    {
+      "id": "panelXOut",
+      "group": "board",
+      "kind": "select",
+      "label": {
+        "en": "X-out allowance",
+        "de": "X-Out erlaubt"
+      },
+      "help": {
+        "en": "Allow a few marked bad boards in a panel. Cheaper.",
+        "de": "Einige markierte Ausschussplatinen im Nutzen erlauben. Günstiger."
+      },
+      "supplierIds": [
+        "FAB-082"
+      ],
+      "suggested": "accept",
+      "options": [
+        {
+          "value": "accept",
+          "label": {
+            "en": "Accept",
+            "de": "Ja"
+          },
+          "xl": "FAB-082: X-out (rejected boards in a panel) accepted"
+        },
+        {
+          "value": "not_accept",
+          "label": {
+            "en": "Do not accept",
+            "de": "Nein"
+          },
+          "logical": true
+        }
+      ],
+      "visibleWhen": [
+        {
+          "field": "boardType",
+          "in": [
+            "panel_customer",
+            "panel_supplier"
+          ]
+        }
+      ],
+      "order": 3
+    },
+    {
+      "id": "panelDesigns",
+      "group": "board",
+      "kind": "select",
+      "label": {
+        "en": "Different designs in panel",
+        "de": "Verschiedene Designs im Nutzen"
+      },
+      "help": {
+        "en": "How many different board designs share one panel (max set by the supplier, FAB-097).",
+        "de": "Wie viele verschiedene Designs ein Nutzen enthält."
+      },
+      "supplierIds": [
+        "FAB-097"
+      ],
+      "suggested": 1,
+      "options": [
+        {
+          "value": 1,
+          "logical": true
+        },
+        {
+          "value": 2,
+          "logical": true
+        },
+        {
+          "value": 3,
+          "logical": true
+        },
+        {
+          "value": 4,
+          "logical": true
+        },
+        {
+          "value": 5,
+          "logical": true
+        },
+        {
+          "value": 6,
+          "logical": true
+        }
+      ],
+      "visibleWhen": [
+        {
+          "field": "boardType",
+          "in": [
+            "panel_customer",
+            "panel_supplier"
+          ]
+        }
+      ],
+      "basis": "range",
+      "order": 4
+    },
+    {
+      "id": "sizeX",
+      "group": "board",
+      "kind": "number",
+      "label": {
+        "en": "Board size X",
+        "de": "Platinengröße X"
+      },
+      "help": {
+        "en": "Width in millimetres, measured on the outline.",
+        "de": "Breite in Millimetern, an der Umrisslinie gemessen."
+      },
+      "supplierIds": [
+        "FAB-008",
+        "FAB-009",
+        "FAB-011"
+      ],
+      "suggested": null,
+      "unit": "mm",
+      "min": 3,
+      "max": 1000,
+      "step": 0.01,
+      "basis": "range",
+      "short": {
+        "en": "Size, mm",
+        "de": "Größe, mm"
+      },
+      "order": 5
+    },
+    {
+      "id": "sizeY",
+      "group": "board",
+      "kind": "number",
+      "label": {
+        "en": "Board size Y",
+        "de": "Platinengröße Y"
+      },
+      "help": {
+        "en": "Length in millimetres, measured on the outline.",
+        "de": "Länge in Millimetern, an der Umrisslinie gemessen."
+      },
+      "supplierIds": [
+        "FAB-008",
+        "FAB-010",
+        "FAB-012"
+      ],
+      "suggested": null,
+      "unit": "mm",
+      "min": 3,
+      "max": 1000,
+      "step": 0.01,
+      "basis": "range",
+      "order": 6
+    },
+    {
+      "id": "quantity",
+      "group": "board",
+      "kind": "number",
+      "label": {
+        "en": "Quantity",
+        "de": "Menge"
+      },
+      "help": {
+        "en": "How many boards (or panels) you want.",
+        "de": "Wie viele Platinen (oder Nutzen) Sie möchten."
+      },
+      "supplierIds": [
+        "FAB-091",
+        "FAB-092",
+        "FAB-094"
+      ],
+      "suggested": 5,
+      "min": 1,
+      "max": 10000,
+      "step": 1,
+      "presets": [
+        5,
+        10,
+        25,
+        100
+      ],
+      "basis": "range",
+      "order": 7
+    },
+    {
+      "id": "layers",
+      "group": "board",
+      "kind": "select",
+      "label": {
+        "en": "Layers",
+        "de": "Lagen"
+      },
+      "help": {
+        "en": "Number of copper layers. 2 is typical; more layers allow denser routing and cost more.",
+        "de": "Anzahl der Kupferlagen. 2 ist üblich; mehr Lagen erlauben dichteres Routing und kosten mehr."
+      },
+      "supplierIds": [
+        "FAB-001",
+        "FAB-002",
+        "FAB-003"
+      ],
+      "suggested": null,
+      "options": [
+        {
+          "value": 1,
+          "xl": "FAB-003: 1"
+        },
+        {
+          "value": 2,
+          "xl": "FAB-003: 2"
+        },
+        {
+          "value": 4,
+          "xl": "FAB-003: 4"
+        },
+        {
+          "value": 6,
+          "xl": "FAB-003: 6"
+        },
+        {
+          "value": 8,
+          "xl": "FAB-003: 8",
+          "more": true
+        },
+        {
+          "value": 10,
+          "xl": "FAB-003: 10",
+          "more": true
+        },
+        {
+          "value": 12,
+          "xl": "FAB-003: 12",
+          "more": true
+        },
+        {
+          "value": 14,
+          "xl": "FAB-003: 14",
+          "more": true
+        },
+        {
+          "value": 16,
+          "xl": "FAB-003: 16",
+          "more": true
+        },
+        {
+          "value": 18,
+          "xl": "FAB-003: 18",
+          "more": true
+        },
+        {
+          "value": 20,
+          "xl": "FAB-003: 20",
+          "more": true
+        },
+        {
+          "value": 22,
+          "xl": "FAB-003: 22",
+          "more": true
+        },
+        {
+          "value": 24,
+          "xl": "FAB-003: 24",
+          "more": true
+        }
+      ],
+      "order": 8
+    },
+    {
+      "id": "material",
+      "group": "material",
+      "kind": "select",
+      "label": {
+        "en": "Base material",
+        "de": "Basismaterial"
+      },
+      "help": {
+        "en": "FR-4 is the standard. Aluminium and copper core carry heat away. Rogers / PTFE is for high frequency.",
+        "de": "FR-4 ist Standard. Aluminium und Kupferkern leiten Wärme ab. Rogers / PTFE ist für Hochfrequenz."
+      },
+      "supplierIds": [
+        "FAB-004",
+        "FAB-005"
+      ],
+      "suggested": "fr4",
+      "options": [
+        {
+          "value": "fr4",
+          "label": {
+            "en": "FR-4",
+            "de": "FR-4"
+          },
+          "xl": "FAB-004: FR4 standard Tg (130 to 140 C)",
+          "note": {
+            "en": "Most common",
+            "de": "Am häufigsten"
+          }
+        },
+        {
+          "value": "aluminium",
+          "label": {
+            "en": "Aluminum",
+            "de": "Aluminium"
+          },
+          "xl": "FAB-005: Aluminium metal core PCB (MCPCB)",
+          "note": {
+            "en": "Metal core (MCPCB)",
+            "de": "Metallkern (MCPCB)"
+          }
+        },
+        {
+          "value": "copper_base",
+          "label": {
+            "en": "Copper core",
+            "de": "Kupferkern"
+          },
+          "xl": "FAB-005: Copper core PCB",
+          "note": {
+            "en": "High thermal copper base",
+            "de": "Hohe Wärmeleitung"
+          }
+        },
+        {
+          "value": "rogers",
+          "label": {
+            "en": "Rogers / PTFE",
+            "de": "Rogers / PTFE"
+          },
+          "xl": "FAB-005: Rogers / PTFE high-frequency laminates",
+          "note": {
+            "en": "High-frequency laminate",
+            "de": "Hochfrequenz-Laminat"
+          }
+        },
+        {
+          "value": "flex",
+          "label": {
+            "en": "Flex / rigid-flex",
+            "de": "Flex / Starrflex"
+          },
+          "xl": "FAB-005: Polyimide flex PCB",
+          "note": {
+            "en": "Polyimide flexible PCB",
+            "de": "Flexible Polyimid-Leiterplatte"
+          },
+          "askUs": true
+        }
+      ],
+      "order": 9
+    },
+    {
+      "id": "materialType",
+      "group": "material",
+      "kind": "select",
+      "label": {
+        "en": "FR-4 grade",
+        "de": "FR-4-Sorte"
+      },
+      "help": {
+        "en": "Tg is the temperature where the laminate softens: higher is better for lead-free assembly and heat. Standard Tg suits most boards.",
+        "de": "Tg ist die Erweichungstemperatur des Laminats: höher ist besser für bleifreie Bestückung und Hitze. Standard-Tg passt für die meisten Platinen."
+      },
+      "supplierIds": [
+        "FAB-004"
+      ],
+      "suggested": "fr4_std_tg",
+      "options": [
+        {
+          "value": "fr4_std_tg",
+          "label": {
+            "en": "Standard Tg (130–140 °C)",
+            "de": "Standard-Tg (130–140 °C)"
+          },
+          "xl": "FAB-004: FR4 standard Tg (130 to 140 C)"
+        },
+        {
+          "value": "fr4_mid_tg",
+          "label": {
+            "en": "Mid Tg (150–170 °C)",
+            "de": "Mittleres Tg (150–170 °C)"
+          },
+          "xl": "FAB-004: FR4 mid Tg (150 to 170 C)"
+        },
+        {
+          "value": "fr4_high_tg",
+          "label": {
+            "en": "High Tg (170 °C+)",
+            "de": "Hohes Tg (170 °C+)"
+          },
+          "xl": "FAB-004: FR4 high Tg (170 C or above)"
+        },
+        {
+          "value": "high_speed",
+          "label": {
+            "en": "High-speed low-loss",
+            "de": "High-Speed, verlustarm"
+          },
+          "xl": "FAB-004: High-speed low-loss laminates (e.g. S1000-2M / Megtron)",
+          "more": true
+        },
+        {
+          "value": "high_cti",
+          "label": {
+            "en": "High CTI (600 V+)",
+            "de": "Hohe CTI (600 V+)"
+          },
+          "xl": "FAB-004: High-CTI FR4 (600 V and above)",
+          "more": true
+        }
+      ],
+      "visibleWhen": [
+        {
+          "field": "material",
+          "in": [
+            "fr4"
+          ]
+        }
+      ],
+      "order": 10
+    },
+    {
+      "id": "rogersModel",
+      "group": "material",
+      "kind": "select",
+      "label": {
+        "en": "RF laminate",
+        "de": "HF-Laminat"
+      },
+      "help": {
+        "en": "The high-frequency laminate your design is specified for.",
+        "de": "Das Hochfrequenz-Laminat, für das Ihr Design spezifiziert ist."
+      },
+      "supplierIds": [
+        "FAB-118",
+        "FAB-119"
+      ],
+      "suggested": "ro4350b",
+      "options": [
+        {
+          "value": "ro4350b",
+          "label": {
+            "en": "Rogers RO4350B",
+            "de": "Rogers RO4350B"
+          },
+          "xl": "FAB-118: Rogers RO4350B"
+        },
+        {
+          "value": "ro4003c",
+          "label": {
+            "en": "Rogers RO4003C",
+            "de": "Rogers RO4003C"
+          },
+          "xl": "FAB-118: Rogers RO4003C"
+        },
+        {
+          "value": "rt5880",
+          "label": {
+            "en": "Rogers RT5880",
+            "de": "Rogers RT5880"
+          },
+          "xl": "FAB-118: Rogers RT5880"
+        },
+        {
+          "value": "rt5870",
+          "label": {
+            "en": "Rogers RT5870",
+            "de": "Rogers RT5870"
+          },
+          "xl": "FAB-118: Rogers RT5870",
+          "more": true
+        },
+        {
+          "value": "rt3003",
+          "label": {
+            "en": "Rogers RT3003",
+            "de": "Rogers RT3003"
+          },
+          "xl": "FAB-118: Rogers RT3003",
+          "more": true
+        },
+        {
+          "value": "ro4534",
+          "label": {
+            "en": "Rogers RO4534",
+            "de": "Rogers RO4534"
+          },
+          "xl": "FAB-118: Rogers RO4534",
+          "more": true
+        },
+        {
+          "value": "ro6002",
+          "label": {
+            "en": "Rogers RO6002",
+            "de": "Rogers RO6002"
+          },
+          "xl": "FAB-118: Rogers RO6002",
+          "more": true
+        },
+        {
+          "value": "taconic",
+          "label": {
+            "en": "Taconic",
+            "de": "Taconic"
+          },
+          "xl": "FAB-118: Taconic",
+          "more": true
+        },
+        {
+          "value": "arlon",
+          "label": {
+            "en": "Arlon",
+            "de": "Arlon"
+          },
+          "xl": "FAB-118: Arlon",
+          "more": true
+        },
+        {
+          "value": "zyf300ca_p",
+          "label": {
+            "en": "PTFE ZYF300CA-P",
+            "de": "PTFE ZYF300CA-P"
+          },
+          "xl": "FAB-118: PTFE ZYF300CA-P",
+          "more": true
+        },
+        {
+          "value": "zyf300ca_c",
+          "label": {
+            "en": "PTFE ZYF300CA-C",
+            "de": "PTFE ZYF300CA-C"
+          },
+          "xl": "FAB-118: PTFE ZYF300CA-C",
+          "more": true
+        },
+        {
+          "value": "zyf265d",
+          "label": {
+            "en": "PTFE ZYF265D",
+            "de": "PTFE ZYF265D"
+          },
+          "xl": "FAB-118: PTFE ZYF265D",
+          "more": true
+        },
+        {
+          "value": "zyf255da",
+          "label": {
+            "en": "PTFE ZYF255DA",
+            "de": "PTFE ZYF255DA"
+          },
+          "xl": "FAB-118: PTFE ZYF255DA",
+          "more": true
+        }
+      ],
+      "visibleWhen": [
+        {
+          "field": "material",
+          "in": [
+            "rogers"
+          ]
+        }
+      ],
+      "order": 11
+    },
+    {
+      "id": "thermalConductivity",
+      "group": "material",
+      "kind": "select",
+      "label": {
+        "en": "Thermal conductivity",
+        "de": "Wärmeleitfähigkeit"
+      },
+      "help": {
+        "en": "How well the metal-core dielectric conducts heat, in W/(m·K).",
+        "de": "Wie gut das Dielektrikum Wärme leitet, in W/(m·K)."
+      },
+      "supplierIds": [
+        "FAB-007",
+        "FAB-120"
+      ],
+      "suggested": 1.0,
+      "options": [
+        {
+          "value": 1.0,
+          "xl": "FAB-007: 1.0"
+        },
+        {
+          "value": 1.5,
+          "xl": "FAB-007: 1.5"
+        },
+        {
+          "value": 2.0,
+          "xl": "FAB-007: 2.0"
+        },
+        {
+          "value": 3.0,
+          "xl": "FAB-007: 3.0"
+        },
+        {
+          "value": 5.0,
+          "xl": "FAB-007: 5.0 or higher"
+        }
+      ],
+      "unit": "W/(m·K)",
+      "visibleWhen": [
+        {
+          "field": "material",
+          "in": [
+            "aluminium",
+            "copper_base"
+          ]
+        }
+      ],
+      "order": 12
+    },
+    {
+      "id": "thickness",
+      "group": "material",
+      "kind": "select",
+      "label": {
+        "en": "Board thickness",
+        "de": "Platinendicke"
+      },
+      "help": {
+        "en": "Finished thickness in millimetres. 1.6 mm is the common standard and is not in the Gerber files.",
+        "de": "Fertige Dicke in Millimetern. 1,6 mm ist üblich und steht nicht in den Gerber-Dateien."
+      },
+      "supplierIds": [
+        "FAB-015",
+        "FAB-016",
+        "FAB-017",
+        "FAB-119"
+      ],
+      "suggested": 1.6,
+      "options": [
+        {
+          "value": 0.4,
+          "xl": "FAB-017: 0.4 mm"
+        },
+        {
+          "value": 0.6,
+          "xl": "FAB-017: 0.6 mm"
+        },
+        {
+          "value": 0.8,
+          "xl": "FAB-017: 0.8 mm"
+        },
+        {
+          "value": 1.0,
+          "xl": "FAB-017: 1.0 mm"
+        },
+        {
+          "value": 1.2,
+          "xl": "FAB-017: 1.2 mm"
+        },
+        {
+          "value": 1.6,
+          "xl": "FAB-017: 1.6 mm"
+        },
+        {
+          "value": 2.0,
+          "xl": "FAB-017: 2.0 mm"
+        },
+        {
+          "value": 2.4,
+          "xl": "FAB-017: 2.4 mm"
+        },
+        {
+          "value": 3.2,
+          "xl": "FAB-017: 3.2 mm"
+        }
+      ],
+      "unit": "mm",
+      "optionsBy": {
+        "field": "material",
+        "map": {
+          "fr4": [
+            0.4,
+            0.6,
+            0.8,
+            1.0,
+            1.2,
+            1.6,
+            2.0,
+            2.4,
+            3.2
+          ],
+          "aluminium": [
+            0.4,
+            0.6,
+            0.8,
+            1.0,
+            1.2,
+            1.6,
+            2.0,
+            2.4,
+            3.2
+          ],
+          "copper_base": [
+            0.4,
+            0.6,
+            0.8,
+            1.0,
+            1.2,
+            1.6,
+            2.0,
+            2.4,
+            3.2
+          ],
+          "rogers": [
+            0.25,
+            0.51,
+            0.76,
+            1.52
+          ]
+        }
+      },
+      "provisionalOptions": true,
+      "order": 13
+    },
+    {
+      "id": "finish",
+      "group": "surface",
+      "kind": "select",
+      "label": {
+        "en": "Surface finish",
+        "de": "Oberflächenfinish"
+      },
+      "help": {
+        "en": "Coating on exposed copper pads. HASL is the cheap standard. ENIG (gold) is flat and best for fine-pitch parts and BGAs.",
+        "de": "Beschichtung der offenen Kupferpads. HASL ist der günstige Standard. ENIG (Gold) ist plan und ideal für Fine-Pitch und BGAs."
+      },
+      "supplierIds": [
+        "FAB-055",
+        "FAB-056",
+        "FAB-057"
+      ],
+      "suggested": "hasl_leadfree",
+      "options": [
+        {
+          "value": "hasl_leaded",
+          "label": {
+            "en": "HASL (with lead)",
+            "de": "HASL (mit Blei)"
+          },
+          "xl": "FAB-055: HASL / leaded"
+        },
+        {
+          "value": "hasl_leadfree",
+          "label": {
+            "en": "Lead-free HASL",
+            "de": "Bleifreies HASL"
+          },
+          "xl": "FAB-055: HASL / lead-free"
+        },
+        {
+          "value": "enig",
+          "label": {
+            "en": "ENIG",
+            "de": "ENIG"
+          },
+          "xl": "FAB-055: ENIG (immersion gold)"
+        },
+        {
+          "value": "osp",
+          "label": {
+            "en": "OSP",
+            "de": "OSP"
+          },
+          "xl": "FAB-055: OSP",
+          "more": true
+        },
+        {
+          "value": "hard_gold",
+          "label": {
+            "en": "Hard gold",
+            "de": "Hartgold"
+          },
+          "xl": "FAB-055: Hard gold (edge connectors)",
+          "more": true
+        },
+        {
+          "value": "imm_silver",
+          "label": {
+            "en": "Immersion silver",
+            "de": "Chemisch Silber"
+          },
+          "xl": "FAB-055: Immersion silver",
+          "more": true
+        },
+        {
+          "value": "imm_tin",
+          "label": {
+            "en": "Immersion tin",
+            "de": "Chemisch Zinn"
+          },
+          "xl": "FAB-055: Immersion tin",
+          "more": true
+        },
+        {
+          "value": "enepig",
+          "label": {
+            "en": "ENEPIG",
+            "de": "ENEPIG"
+          },
+          "xl": "FAB-055: ENEPIG",
+          "more": true
+        },
+        {
+          "value": "none",
+          "label": {
+            "en": "None / plain copper",
+            "de": "Keine / blankes Kupfer"
+          },
+          "xl": "FAB-055: No surface finish (bare copper)",
+          "more": true
+        }
+      ],
+      "order": 14
+    },
+    {
+      "id": "maskColor",
+      "group": "surface",
+      "kind": "select",
+      "label": {
+        "en": "Solder mask colour",
+        "de": "Lötstopplack-Farbe"
+      },
+      "help": {
+        "en": "Colour of the solder mask. Not stored in Gerber files, so please choose. Green is standard and fastest.",
+        "de": "Farbe des Lötstopplacks. Steht nicht in Gerber-Dateien, bitte wählen. Grün ist Standard und am schnellsten."
+      },
+      "supplierIds": [
+        "FAB-058",
+        "FAB-127"
+      ],
+      "suggested": "green",
+      "options": [
+        {
+          "value": "green",
+          "label": {
+            "en": "Green",
+            "de": "Grün"
+          },
+          "xl": "FAB-058: green",
+          "swatch": "#1f7a3a"
+        },
+        {
+          "value": "red",
+          "label": {
+            "en": "Red",
+            "de": "Rot"
+          },
+          "xl": "FAB-058: red",
+          "swatch": "#d3281f"
+        },
+        {
+          "value": "yellow",
+          "label": {
+            "en": "Yellow",
+            "de": "Gelb"
+          },
+          "xl": "FAB-058: yellow",
+          "swatch": "#f2c400"
+        },
+        {
+          "value": "blue",
+          "label": {
+            "en": "Blue",
+            "de": "Blau"
+          },
+          "xl": "FAB-058: blue",
+          "swatch": "#1b4fa8"
+        },
+        {
+          "value": "white",
+          "label": {
+            "en": "White",
+            "de": "Weiß"
+          },
+          "xl": "FAB-058: white",
+          "swatch": "#f4f4f2"
+        },
+        {
+          "value": "black",
+          "label": {
+            "en": "Black",
+            "de": "Schwarz"
+          },
+          "xl": "FAB-058: black",
+          "swatch": "#151515"
+        },
+        {
+          "value": "purple",
+          "label": {
+            "en": "Purple",
+            "de": "Violett"
+          },
+          "xl": "FAB-058: purple",
+          "swatch": "#6c3a9e"
+        },
+        {
+          "value": "matte_black",
+          "label": {
+            "en": "Matte black",
+            "de": "Schwarz matt"
+          },
+          "xl": "FAB-058: matte black",
+          "swatch": "#262626"
+        },
+        {
+          "value": "matte_green",
+          "label": {
+            "en": "Matte green",
+            "de": "Grün matt"
+          },
+          "xl": "FAB-058: matte green",
+          "swatch": "#2f6b3f"
+        },
+        {
+          "value": "none",
+          "label": {
+            "en": "None",
+            "de": "Keine"
+          },
+          "xl": "FAB-058: Boards without solder mask",
+          "swatch": "none"
+        }
+      ],
+      "order": 15
+    },
+    {
+      "id": "silkColor",
+      "group": "surface",
+      "kind": "select",
+      "label": {
+        "en": "Silkscreen colour",
+        "de": "Bestückungsdruck-Farbe"
+      },
+      "help": {
+        "en": "Colour of the printed text and symbols. White is standard (black on light masks).",
+        "de": "Farbe von Text und Symbolen. Weiß ist Standard (schwarz auf heller Maske)."
+      },
+      "supplierIds": [
+        "FAB-063",
+        "FAB-064"
+      ],
+      "suggested": "white",
+      "options": [
+        {
+          "value": "white",
+          "label": {
+            "en": "White",
+            "de": "Weiß"
+          },
+          "xl": "FAB-064: White",
+          "swatch": "#f4f4f2"
+        },
+        {
+          "value": "black",
+          "label": {
+            "en": "Black",
+            "de": "Schwarz"
+          },
+          "xl": "FAB-064: Black",
+          "swatch": "#151515"
+        },
+        {
+          "value": "yellow",
+          "label": {
+            "en": "Yellow",
+            "de": "Gelb"
+          },
+          "xl": "FAB-064: Yellow",
+          "swatch": "#f2c400"
+        },
+        {
+          "value": "blue",
+          "label": {
+            "en": "Blue",
+            "de": "Blau"
+          },
+          "xl": "FAB-064: Blue",
+          "swatch": "#1b4fa8",
+          "more": true
+        },
+        {
+          "value": "grey",
+          "label": {
+            "en": "Grey",
+            "de": "Grau"
+          },
+          "xl": "FAB-064: Grey",
+          "swatch": "#8b8f94",
+          "more": true
+        },
+        {
+          "value": "none",
+          "label": {
+            "en": "None",
+            "de": "Keine"
+          },
+          "logical": true,
+          "swatch": "none"
+        }
+      ],
+      "order": 16
+    },
+    {
+      "id": "outerCopper",
+      "group": "copper",
+      "kind": "select",
+      "label": {
+        "en": "Outer copper weight",
+        "de": "Kupfer außen"
+      },
+      "help": {
+        "en": "Copper thickness on the outer layers in ounces per square foot. 1 oz (35 µm) is standard.",
+        "de": "Kupferdicke außen in Unzen pro Quadratfuß. 1 oz (35 µm) ist Standard."
+      },
+      "supplierIds": [
+        "FAB-020",
+        "FAB-022"
+      ],
+      "suggested": 1,
+      "options": [
+        {
+          "value": 0.5,
+          "xl": "FAB-020: 0.5 oz"
+        },
+        {
+          "value": 1,
+          "xl": "FAB-020: 1 oz"
+        },
+        {
+          "value": 2,
+          "xl": "FAB-020: 2 oz"
+        },
+        {
+          "value": 2.5,
+          "xl": "FAB-020: 2.5 oz",
+          "more": true
+        },
+        {
+          "value": 3,
+          "xl": "FAB-020: 3 oz",
+          "more": true
+        },
+        {
+          "value": 3.5,
+          "xl": "FAB-020: 3.5 oz",
+          "more": true
+        },
+        {
+          "value": 4,
+          "xl": "FAB-020: 4 oz",
+          "more": true
+        },
+        {
+          "value": 4.5,
+          "xl": "FAB-020: 4.5 oz",
+          "more": true
+        },
+        {
+          "value": 6,
+          "xl": "FAB-020: 6 oz or heavier",
+          "more": true
+        },
+        {
+          "value": 8,
+          "xl": "FAB-020: 8 oz",
+          "more": true
+        },
+        {
+          "value": 10,
+          "xl": "FAB-020: 10 oz or heavier",
+          "more": true
+        }
+      ],
+      "unit": "oz",
+      "order": 17
+    },
+    {
+      "id": "innerCopper",
+      "group": "copper",
+      "kind": "select",
+      "label": {
+        "en": "Inner copper weight",
+        "de": "Kupfer innen"
+      },
+      "help": {
+        "en": "Copper thickness on inner layers, in ounces. Only for 4 layers or more.",
+        "de": "Kupferdicke der Innenlagen in Unzen. Nur ab 4 Lagen."
+      },
+      "supplierIds": [
+        "FAB-021",
+        "FAB-023"
+      ],
+      "suggested": 1,
+      "options": [
+        {
+          "value": 0.5,
+          "xl": "FAB-021: 0.5 oz"
+        },
+        {
+          "value": 1,
+          "xl": "FAB-021: 1 oz"
+        },
+        {
+          "value": 2,
+          "xl": "FAB-021: 2 oz"
+        },
+        {
+          "value": 3,
+          "xl": "FAB-021: 3 oz or heavier"
+        }
+      ],
+      "unit": "oz",
+      "visibleWhen": [
+        {
+          "field": "layers",
+          "gte": 4
+        }
+      ],
+      "showDisabled": true,
+      "order": 18
+    },
+    {
+      "id": "minTrackSpace",
+      "group": "copper",
+      "kind": "select",
+      "label": {
+        "en": "Min track / spacing",
+        "de": "Min. Leiterbahn / Abstand"
+      },
+      "help": {
+        "en": "Narrowest copper line and smallest gap in your design, in mil. Smaller costs more.",
+        "de": "Schmalste Leiterbahn und kleinster Abstand im Design, in mil. Kleiner kostet mehr."
+      },
+      "supplierIds": [
+        "FAB-026",
+        "FAB-027",
+        "FAB-028",
+        "FAB-029",
+        "FAB-033"
+      ],
+      "suggested": "6/6",
+      "options": [
+        {
+          "value": "3/3",
+          "label": {
+            "en": "3/3 mil",
+            "de": "3/3 mil"
+          },
+          "xl": "FAB-033: 3 / 3"
+        },
+        {
+          "value": "3.5/3.5",
+          "label": {
+            "en": "3.5/3.5 mil",
+            "de": "3.5/3.5 mil"
+          },
+          "xl": "FAB-033: 3.5 / 3.5"
+        },
+        {
+          "value": "4/4",
+          "label": {
+            "en": "4/4 mil",
+            "de": "4/4 mil"
+          },
+          "xl": "FAB-033: 4 / 4"
+        },
+        {
+          "value": "5/5",
+          "label": {
+            "en": "5/5 mil",
+            "de": "5/5 mil"
+          },
+          "xl": "FAB-033: 5 / 5"
+        },
+        {
+          "value": "6/6",
+          "label": {
+            "en": "6/6 mil",
+            "de": "6/6 mil"
+          },
+          "xl": "FAB-033: 6 / 6"
+        },
+        {
+          "value": "8/8",
+          "label": {
+            "en": "8/8 mil or wider",
+            "de": "8/8 mil oder größer"
+          },
+          "xl": "FAB-033: 8 / 8"
+        }
+      ],
+      "order": 19
+    },
+    {
+      "id": "customStackup",
+      "group": "copper",
+      "kind": "select",
+      "label": {
+        "en": "Custom stack-up",
+        "de": "Eigener Lagenaufbau"
+      },
+      "help": {
+        "en": "Choose Yes only if you need a specific layer order or dielectric build.",
+        "de": "Nur mit Ja wählen, wenn eine bestimmte Lagenreihenfolge oder ein bestimmter Aufbau nötig ist."
+      },
+      "supplierIds": [
+        "FAB-024"
+      ],
+      "suggested": "no",
+      "options": [
+        {
+          "value": "no",
+          "label": {
+            "en": "No",
+            "de": "Nein"
+          },
+          "logical": true
+        },
+        {
+          "value": "yes",
+          "label": {
+            "en": "Yes",
+            "de": "Ja"
+          },
+          "xl": "FAB-024: Customer-defined custom stack-up accepted"
+        }
+      ],
+      "visibleWhen": [
+        {
+          "field": "layers",
+          "gte": 4
+        }
+      ],
+      "order": 20
+    },
+    {
+      "id": "layerOrder",
+      "group": "copper",
+      "kind": "text",
+      "label": {
+        "en": "Layer order",
+        "de": "Lagenreihenfolge"
+      },
+      "help": {
+        "en": "For example: L1 signal, L2 ground, L3 power, L4 signal.",
+        "de": "Zum Beispiel: L1 Signal, L2 Masse, L3 Versorgung, L4 Signal."
+      },
+      "supplierIds": [
+        "FAB-024"
+      ],
+      "suggested": "",
+      "maxLength": 200,
+      "allowEmpty": true,
+      "visibleWhen": [
+        {
+          "field": "customStackup",
+          "in": [
+            "yes"
+          ]
+        }
+      ],
+      "order": 21
+    },
+    {
+      "id": "impedanceControl",
+      "group": "copper",
+      "kind": "select",
+      "label": {
+        "en": "Impedance control",
+        "de": "Impedanzkontrolle"
+      },
+      "help": {
+        "en": "Needed for high-speed or RF signals. We tune the stack-up to hit your target.",
+        "de": "Nötig für High-Speed- oder HF-Signale. Wir stimmen den Aufbau auf Ihren Zielwert ab."
+      },
+      "supplierIds": [
+        "FAB-024",
+        "FAB-067",
+        "FAB-068"
+      ],
+      "suggested": "no",
+      "options": [
+        {
+          "value": "no",
+          "label": {
+            "en": "No",
+            "de": "Nein"
+          },
+          "logical": true
+        },
+        {
+          "value": "yes",
+          "label": {
+            "en": "Yes",
+            "de": "Ja"
+          },
+          "xl": "FAB-024: Controlled impedance"
+        }
+      ],
+      "order": 22
+    },
+    {
+      "id": "impedanceValue",
+      "group": "copper",
+      "kind": "number",
+      "label": {
+        "en": "Target impedance",
+        "de": "Ziel-Impedanz"
+      },
+      "help": {
+        "en": "The impedance you need, in ohms (for example 50).",
+        "de": "Die benötigte Impedanz in Ohm (zum Beispiel 50)."
+      },
+      "supplierIds": [
+        "FAB-111"
+      ],
+      "suggested": 50,
+      "unit": "Ω",
+      "min": 20,
+      "max": 200,
+      "step": 1,
+      "visibleWhen": [
+        {
+          "field": "impedanceControl",
+          "in": [
+            "yes"
+          ]
+        }
+      ],
+      "basis": "range",
+      "order": 23
+    },
+    {
+      "id": "viaProcess",
+      "group": "vias",
+      "kind": "select",
+      "label": {
+        "en": "Via covering",
+        "de": "Via-Abdeckung"
+      },
+      "help": {
+        "en": "How the solder mask treats vias (small plated holes): tented covers them, plugged fills them, untented leaves them open.",
+        "de": "Wie der Lötstopplack Vias behandelt: Tenting deckt ab, Plugged füllt, Untented lässt offen."
+      },
+      "supplierIds": [
+        "FAB-049",
+        "FAB-103"
+      ],
+      "suggested": "tenting",
+      "options": [
+        {
+          "value": "tenting",
+          "label": {
+            "en": "Tented",
+            "de": "Abgedeckt"
+          },
+          "xl": "FAB-049: Tented vias (covered by solder mask)"
+        },
+        {
+          "value": "open",
+          "label": {
+            "en": "Untented",
+            "de": "Offen"
+          },
+          "xl": "FAB-049: Untented vias (not covered)"
+        },
+        {
+          "value": "plugged",
+          "label": {
+            "en": "Plugged",
+            "de": "Verfüllt"
+          },
+          "xl": "FAB-049: Plugged vias (mask or epoxy plug)"
+        },
+        {
+          "value": "epoxy_filled",
+          "label": {
+            "en": "Resin filled & capped",
+            "de": "Harz gefüllt & überkappt"
+          },
+          "xl": "FAB-049: Resin-filled and capped vias (VIPPO)"
+        },
+        {
+          "value": "copper_filled",
+          "label": {
+            "en": "Copper paste filled & capped",
+            "de": "Kupferpaste gefüllt & überkappt"
+          },
+          "xl": "FAB-049: Copper paste filled and capped vias"
+        }
+      ],
+      "order": 24
+    },
+    {
+      "id": "viaPlating",
+      "group": "vias",
+      "kind": "select",
+      "label": {
+        "en": "Via plating method",
+        "de": "Via-Beschichtung"
+      },
+      "help": {
+        "en": "How filled vias are plated. Filled vias normally use horizontal electroless copper.",
+        "de": "Wie gefüllte Vias beschichtet werden. Gefüllte Vias nutzen normalerweise horizontale stromlose Verkupferung."
+      },
+      "supplierIds": [
+        "FAB-117"
+      ],
+      "suggested": "horizontal_electroless",
+      "options": [
+        {
+          "value": "horizontal_electroless",
+          "label": {
+            "en": "Horizontal electroless copper",
+            "de": "Horizontale stromlose Verkupferung"
+          },
+          "xl": "FAB-117: Via plating method: horizontal electroless copper"
+        },
+        {
+          "value": "conductive_adhesive",
+          "label": {
+            "en": "Conductive adhesive",
+            "de": "Leitkleber"
+          },
+          "xl": "FAB-117: Via plating method: conductive adhesive"
+        }
+      ],
+      "visibleWhen": [
+        {
+          "field": "viaProcess",
+          "in": [
+            "epoxy_filled",
+            "copper_filled"
+          ]
+        }
+      ],
+      "order": 25
+    },
+    {
+      "id": "minHole",
+      "group": "vias",
+      "kind": "select",
+      "label": {
+        "en": "Min drill size",
+        "de": "Min. Bohrdurchmesser"
+      },
+      "help": {
+        "en": "Smallest finished hole in your design, in millimetres. Smaller drills cost more.",
+        "de": "Kleinste fertige Bohrung im Design in Millimetern. Kleinere Bohrer kosten mehr."
+      },
+      "supplierIds": [
+        "FAB-034",
+        "FAB-047",
+        "FAB-048"
+      ],
+      "suggested": 0.3,
+      "options": [
+        {
+          "value": 0.1,
+          "label": {
+            "en": "0.10 mm",
+            "de": "0.10 mm"
+          },
+          "xl": "FAB-048: 0.10 mm"
+        },
+        {
+          "value": 0.15,
+          "label": {
+            "en": "0.15 mm",
+            "de": "0.15 mm"
+          },
+          "xl": "FAB-048: 0.15 mm"
+        },
+        {
+          "value": 0.2,
+          "label": {
+            "en": "0.20 mm",
+            "de": "0.20 mm"
+          },
+          "xl": "FAB-048: 0.20 mm"
+        },
+        {
+          "value": 0.25,
+          "label": {
+            "en": "0.25 mm",
+            "de": "0.25 mm"
+          },
+          "xl": "FAB-048: 0.25 mm"
+        },
+        {
+          "value": 0.3,
+          "label": {
+            "en": "0.30 mm",
+            "de": "0.30 mm"
+          },
+          "xl": "FAB-048: 0.30 mm"
+        },
+        {
+          "value": 0.31,
+          "label": {
+            "en": "Above 0.30 mm",
+            "de": "Über 0,30 mm"
+          },
+          "xl": "FAB-048: Above 0.30 mm"
+        },
+        {
+          "value": "none",
+          "label": {
+            "en": "No drill",
+            "de": "Keine Bohrung"
+          },
+          "logical": true,
+          "more": true
+        }
+      ],
+      "unit": "mm",
+      "order": 26
+    },
+    {
+      "id": "hdiVias",
+      "group": "vias",
+      "kind": "select",
+      "label": {
+        "en": "Blind / buried / micro vias",
+        "de": "Blind-, Buried- und Mikrovias"
+      },
+      "help": {
+        "en": "Only for dense HDI boards (4 layers or more). Most boards use plain through-hole vias: choose No.",
+        "de": "Nur für dichte HDI-Platinen (ab 4 Lagen). Die meisten Platinen nutzen normale Durchkontaktierungen: Nein wählen."
+      },
+      "supplierIds": [
+        "FAB-050",
+        "FAB-051",
+        "FAB-052",
+        "FAB-053"
+      ],
+      "suggested": "no",
+      "options": [
+        {
+          "value": "no",
+          "label": {
+            "en": "No",
+            "de": "Nein"
+          },
+          "logical": true
+        },
+        {
+          "value": "blind_buried",
+          "label": {
+            "en": "Blind / buried",
+            "de": "Blind / Buried"
+          },
+          "xl": "FAB-050: Blind vias"
+        },
+        {
+          "value": "microvia",
+          "label": {
+            "en": "Laser micro-vias",
+            "de": "Laser-Mikrovias"
+          },
+          "xl": "FAB-050: Laser microvias"
+        }
+      ],
+      "visibleWhen": [
+        {
+          "field": "layers",
+          "gte": 4
+        }
+      ],
+      "showDisabled": true,
+      "order": 27
+    },
+    {
+      "id": "outlineTolerance",
+      "group": "edge",
+      "kind": "select",
+      "label": {
+        "en": "Outline tolerance",
+        "de": "Umrisstoleranz"
+      },
+      "help": {
+        "en": "How precisely the board edge is routed. Standard is fine for most boards.",
+        "de": "Wie genau der Rand gefräst wird. Standard genügt für die meisten Platinen."
+      },
+      "supplierIds": [
+        "FAB-013",
+        "FAB-125"
+      ],
+      "suggested": "regular",
+      "options": [
+        {
+          "value": "regular",
+          "label": {
+            "en": "Standard",
+            "de": "Standard"
+          },
+          "xl": "FAB-013: Board dimension tolerance, CNC routed"
+        },
+        {
+          "value": "precision",
+          "label": {
+            "en": "Precision",
+            "de": "Präzision"
+          },
+          "xl": "FAB-125: Precision outline tolerance"
+        }
+      ],
+      "order": 28
+    },
+    {
+      "id": "edgeConnector",
+      "group": "edge",
+      "kind": "select",
+      "label": {
+        "en": "Gold fingers",
+        "de": "Goldfinger"
+      },
+      "help": {
+        "en": "Gold-plated contact fingers along a board edge for card-edge connectors.",
+        "de": "Vergoldete Kontaktfinger am Rand für Kartenrandstecker."
+      },
+      "supplierIds": [
+        "FAB-024",
+        "FAB-112"
+      ],
+      "suggested": "no",
+      "options": [
+        {
+          "value": "no",
+          "label": {
+            "en": "No",
+            "de": "Nein"
+          },
+          "logical": true
+        },
+        {
+          "value": "yes",
+          "label": {
+            "en": "Yes",
+            "de": "Ja"
+          },
+          "xl": "FAB-024: Gold fingers"
+        }
+      ],
+      "order": 29
+    },
+    {
+      "id": "edgeBevel",
+      "group": "edge",
+      "kind": "select",
+      "label": {
+        "en": "Beveling",
+        "de": "Fasen"
+      },
+      "help": {
+        "en": "Angle of the chamfer on the gold-finger edge.",
+        "de": "Winkel der Fase an der Goldfinger-Kante."
+      },
+      "supplierIds": [
+        "FAB-025"
+      ],
+      "suggested": "none",
+      "options": [
+        {
+          "value": "none",
+          "label": {
+            "en": "No",
+            "de": "Nein"
+          },
+          "logical": true
+        },
+        {
+          "value": "20",
+          "label": {
+            "en": "20°",
+            "de": "20°"
+          },
+          "xl": "FAB-025: 20 degrees"
+        },
+        {
+          "value": "30",
+          "label": {
+            "en": "30°",
+            "de": "30°"
+          },
+          "xl": "FAB-025: 30 degrees"
+        },
+        {
+          "value": "45",
+          "label": {
+            "en": "45°",
+            "de": "45°"
+          },
+          "xl": "FAB-025: 45 degrees"
+        },
+        {
+          "value": "60",
+          "label": {
+            "en": "60°",
+            "de": "60°"
+          },
+          "xl": "FAB-025: 60 degrees"
+        }
+      ],
+      "visibleWhen": [
+        {
+          "field": "edgeConnector",
+          "in": [
+            "yes"
+          ]
+        }
+      ],
+      "showDisabled": true,
+      "order": 30
+    },
+    {
+      "id": "castellated",
+      "group": "edge",
+      "kind": "select",
+      "label": {
+        "en": "Castellated holes",
+        "de": "Halblöcher (Castellated)"
+      },
+      "help": {
+        "en": "Half-cut plated holes on the board edge, for soldering one board onto another.",
+        "de": "Halbierte Bohrungen am Rand, um eine Platine auf eine andere zu löten."
+      },
+      "supplierIds": [
+        "FAB-024",
+        "FAB-069"
+      ],
+      "suggested": "no",
+      "options": [
+        {
+          "value": "no",
+          "label": {
+            "en": "No",
+            "de": "Nein"
+          },
+          "logical": true
+        },
+        {
+          "value": "yes",
+          "label": {
+            "en": "Yes",
+            "de": "Ja"
+          },
+          "xl": "FAB-024: Castellated holes (plated half-holes)"
+        }
+      ],
+      "order": 31
+    },
+    {
+      "id": "advancedOptions",
+      "group": "edge",
+      "kind": "multiselect",
+      "label": {
+        "en": "Other special processes",
+        "de": "Weitere Spezialprozesse"
+      },
+      "help": {
+        "en": "Rare processes. Leave all unticked for a standard board. Each one can change price and lead time.",
+        "de": "Seltene Prozesse. Für eine Standardplatine nichts ankreuzen. Jede Option kann Preis und Lieferzeit ändern."
+      },
+      "supplierIds": [
+        "FAB-004",
+        "FAB-005",
+        "FAB-024",
+        "FAB-049",
+        "FAB-050",
+        "FAB-061"
+      ],
+      "suggested": [],
+      "options": [
+        {
+          "value": "edge_plating",
+          "label": {
+            "en": "Plated edges",
+            "de": "Kantenmetallisierung"
+          },
+          "xl": "FAB-024: Plated edges"
+        },
+        {
+          "value": "blind_slots",
+          "label": {
+            "en": "Blind slots / controlled-depth routing",
+            "de": "Blind-Schlitze / Tiefenfräsen"
+          },
+          "xl": "FAB-024: Blind slots / controlled-depth routing"
+        },
+        {
+          "value": "press_fit",
+          "label": {
+            "en": "Press-fit holes",
+            "de": "Einpresslöcher"
+          },
+          "xl": "FAB-024: Press-fit holes"
+        },
+        {
+          "value": "back_drill",
+          "label": {
+            "en": "Back-drilling",
+            "de": "Rückbohren"
+          },
+          "xl": "FAB-050: Back-drilling"
+        },
+        {
+          "value": "via_in_pad",
+          "label": {
+            "en": "Via in pad",
+            "de": "Via im Pad"
+          },
+          "xl": "FAB-049: Via-in-pad"
+        },
+        {
+          "value": "countersink",
+          "label": {
+            "en": "Countersink / counterbore",
+            "de": "Senkung / Planfräsung"
+          },
+          "xl": "FAB-024: Countersink / counterbore"
+        },
+        {
+          "value": "z_axis_milling",
+          "label": {
+            "en": "Depth routing",
+            "de": "Tiefenfräsung"
+          },
+          "xl": "FAB-024: Depth routing (non-plated)"
+        },
+        {
+          "value": "carbon_ink",
+          "label": {
+            "en": "Carbon ink",
+            "de": "Carbonlack"
+          },
+          "xl": "FAB-024: Carbon ink / carbon contacts"
+        },
+        {
+          "value": "embedded_copper",
+          "label": {
+            "en": "Embedded copper coin",
+            "de": "Eingebettete Kupfermünze"
+          },
+          "xl": "FAB-024: Embedded copper coin / heat slug"
+        },
+        {
+          "value": "peelable_mask",
+          "label": {
+            "en": "Peelable solder mask",
+            "de": "Abziehbarer Lötstopplack"
+          },
+          "xl": "FAB-061: Peelable solder mask"
+        },
+        {
+          "value": "halogen_free",
+          "label": {
+            "en": "Halogen-free FR-4",
+            "de": "Halogenfreies FR-4"
+          },
+          "xl": "FAB-004: Halogen-free FR4"
+        },
+        {
+          "value": "black_fr4",
+          "label": {
+            "en": "Black FR-4",
+            "de": "Schwarzes FR-4"
+          },
+          "xl": "FAB-004: Black FR4 core"
+        },
+        {
+          "value": "cavity",
+          "label": {
+            "en": "Cavity PCB",
+            "de": "Kavitäten-Leiterplatte"
+          },
+          "xl": "FAB-005: Cavity PCB"
+        },
+        {
+          "value": "semi_flex",
+          "label": {
+            "en": "Semi-flex",
+            "de": "Semiflex"
+          },
+          "xl": "FAB-005: Semi-flex PCB"
+        },
+        {
+          "value": "hybrid",
+          "label": {
+            "en": "Hybrid stack-up",
+            "de": "Hybrid-Aufbau"
+          },
+          "xl": "FAB-005: Hybrid PCB (mixed materials in one stack-up)"
+        }
+      ],
+      "allowEmpty": true,
+      "order": 32
+    },
+    {
+      "id": "ipcClass",
+      "group": "quality",
+      "kind": "select",
+      "label": {
+        "en": "IPC class",
+        "de": "IPC-Klasse"
+      },
+      "help": {
+        "en": "IPC Class 2 is the standard for industrial and consumer boards. Class 3 is stricter, for high-reliability products.",
+        "de": "IPC-Klasse 2 ist der Standard für Industrie und Konsum. Klasse 3 ist strenger, für Produkte mit hoher Zuverlässigkeit."
+      },
+      "supplierIds": [
+        "FAB-096"
+      ],
+      "suggested": "ipc2",
+      "options": [
+        {
+          "value": "ipc2",
+          "label": {
+            "en": "Class 2",
+            "de": "Klasse 2"
+          },
+          "xl": "FAB-096: IPC-6012 Class 2",
+          "note": {
+            "en": "Standard",
+            "de": "Standard"
+          }
+        },
+        {
+          "value": "ipc3",
+          "label": {
+            "en": "Class 3",
+            "de": "Klasse 3"
+          },
+          "xl": "FAB-096: IPC-6012 Class 3",
+          "note": {
+            "en": "High reliability",
+            "de": "Hohe Zuverlässigkeit"
+          }
+        }
+      ],
+      "order": 33
+    },
+    {
+      "id": "electricalTest",
+      "group": "quality",
+      "kind": "select",
+      "label": {
+        "en": "Electrical test",
+        "de": "Elektrischer Test"
+      },
+      "help": {
+        "en": "Boards are checked for opens and shorts. Testing every board is the safe choice; a sample is cheaper.",
+        "de": "Platinen werden auf Unterbrechungen und Kurzschlüsse geprüft. Jede Platine zu testen ist sicher; eine Stichprobe ist günstiger."
+      },
+      "supplierIds": [
+        "FAB-090"
+      ],
+      "suggested": "full",
+      "options": [
+        {
+          "value": "full",
+          "label": {
+            "en": "100% of boards",
+            "de": "100 % der Platinen"
+          },
+          "xl": "FAB-090: 100% electrical test (flying probe or fixture)"
+        },
+        {
+          "value": "sample",
+          "label": {
+            "en": "Random sample",
+            "de": "Stichprobe"
+          },
+          "xl": "FAB-090: Electrical test: random sample option (instead of 100%)"
+        }
+      ],
+      "order": 34
+    },
+    {
+      "id": "qualityReports",
+      "group": "quality",
+      "kind": "multiselect",
+      "label": {
+        "en": "Test reports",
+        "de": "Prüfberichte"
+      },
+      "help": {
+        "en": "Optional reports sent with your boards. Leave all unticked if you do not need any.",
+        "de": "Optionale Berichte, die mit Ihren Platinen mitgeschickt werden. Nichts ankreuzen, wenn nicht nötig."
+      },
+      "supplierIds": [
+        "FAB-090"
+      ],
+      "suggested": [],
+      "options": [
+        {
+          "value": "microsection",
+          "label": {
+            "en": "Microsection report",
+            "de": "Schliffbild-Bericht"
+          },
+          "xl": "FAB-090: Microsection report on request"
+        },
+        {
+          "value": "ionic",
+          "label": {
+            "en": "Ionic contamination test",
+            "de": "Ionische Verunreinigung"
+          },
+          "xl": "FAB-090: Ionic contamination (cleanliness) testing"
+        },
+        {
+          "value": "solderability",
+          "label": {
+            "en": "Solderability test",
+            "de": "Lötbarkeitstest"
+          },
+          "xl": "FAB-090: Solderability testing"
+        }
+      ],
+      "allowEmpty": true,
+      "order": 35
+    },
+    {
+      "id": "ulMarking",
+      "group": "quality",
+      "kind": "select",
+      "label": {
+        "en": "UL marking",
+        "de": "UL-Kennzeichnung"
+      },
+      "help": {
+        "en": "Adds the UL safety marking to the board.",
+        "de": "Bringt die UL-Sicherheitskennzeichnung auf der Platine an."
+      },
+      "supplierIds": [
+        "FAB-062"
+      ],
+      "suggested": "no",
+      "options": [
+        {
+          "value": "no",
+          "label": {
+            "en": "No",
+            "de": "Nein"
+          },
+          "logical": true
+        },
+        {
+          "value": "yes_any",
+          "label": {
+            "en": "Yes (any position)",
+            "de": "Ja (beliebige Position)"
+          },
+          "xl": "FAB-062: UL marking (any position)"
+        },
+        {
+          "value": "yes_specified",
+          "label": {
+            "en": "Yes (specify position)",
+            "de": "Ja (Position angeben)"
+          },
+          "xl": "FAB-062: UL marking (specified position)"
+        }
+      ],
+      "order": 36
+    },
+    {
+      "id": "markOnPcb",
+      "group": "quality",
+      "kind": "select",
+      "label": {
+        "en": "Mark on PCB",
+        "de": "Markierung auf der Platine"
+      },
+      "help": {
+        "en": "Remove the factory order number, keep the date code, or add a 2D barcode or serial number.",
+        "de": "Fabrik-Auftragsnummer entfernen, Datumscode behalten oder 2D-Barcode bzw. Seriennummer ergänzen."
+      },
+      "supplierIds": [
+        "FAB-062"
+      ],
+      "suggested": "remove",
+      "options": [
+        {
+          "value": "remove",
+          "label": {
+            "en": "Remove mark",
+            "de": "Markierung entfernen"
+          },
+          "xl": "FAB-062: Remove supplier mark or order number"
+        },
+        {
+          "value": "date_code",
+          "label": {
+            "en": "Date code",
+            "de": "Datumscode"
+          },
+          "xl": "FAB-062: Date code (supplier default)"
+        },
+        {
+          "value": "barcode",
+          "label": {
+            "en": "2D barcode / serial",
+            "de": "2D-Barcode / Seriennummer"
+          },
+          "xl": "FAB-062: 2D barcode or serial number"
+        }
+      ],
+      "order": 37
+    },
+    {
+      "id": "confirmProductionFile",
+      "group": "quality",
+      "kind": "select",
+      "label": {
+        "en": "Approve production files first",
+        "de": "Produktionsdaten vorab freigeben"
+      },
+      "help": {
+        "en": "Yes: we send you the production files to approve before building. Adds about a day.",
+        "de": "Ja: Wir senden Ihnen die Produktionsdaten zur Freigabe vor der Fertigung. Dauert etwa einen Tag länger."
+      },
+      "supplierIds": [
+        "FAB-095"
+      ],
+      "suggested": "no",
+      "options": [
+        {
+          "value": "no",
+          "label": {
+            "en": "No",
+            "de": "Nein"
+          },
+          "logical": true
+        },
+        {
+          "value": "yes",
+          "label": {
+            "en": "Yes",
+            "de": "Ja"
+          },
+          "xl": "FAB-095: Customer CAM data approval before production"
+        }
+      ],
+      "order": 38
+    },
+    {
+      "id": "humidityCard",
+      "group": "quality",
+      "kind": "select",
+      "label": {
+        "en": "Humidity indicator card",
+        "de": "Feuchtigkeitsindikator"
+      },
+      "help": {
+        "en": "A humidity indicator card in the pack shows whether boards stayed dry in transit.",
+        "de": "Eine Feuchtigkeitsindikatorkarte in der Verpackung zeigt, ob die Platinen trocken blieben."
+      },
+      "supplierIds": [
+        "FAB-095"
+      ],
+      "suggested": "no",
+      "options": [
+        {
+          "value": "no",
+          "label": {
+            "en": "No",
+            "de": "Nein"
+          },
+          "logical": true
+        },
+        {
+          "value": "yes",
+          "label": {
+            "en": "Yes",
+            "de": "Ja"
+          },
+          "xl": "FAB-095: Humidity indicator card in pack"
+        }
+      ],
+      "order": 39
+    },
+    {
+      "id": "deliverySpeed",
+      "group": "quality",
+      "kind": "select",
+      "label": {
+        "en": "Delivery",
+        "de": "Lieferung"
+      },
+      "help": {
+        "en": "Standard or express production. Express costs more (supplier rate card ADD-021).",
+        "de": "Standard- oder Express-Fertigung. Express kostet mehr."
+      },
+      "supplierIds": [
+        "FAB-093",
+        "LT-001",
+        "ADD-021"
+      ],
+      "suggested": "standard",
+      "options": [
+        {
+          "value": "standard",
+          "label": {
+            "en": "Standard",
+            "de": "Standard"
+          },
+          "logical": true
+        },
+        {
+          "value": "express",
+          "label": {
+            "en": "Express",
+            "de": "Express"
+          },
+          "xl": "FAB-093: 1 to 2"
+        }
+      ],
+      "order": 40
+    },
+    {
+      "id": "specialRequest",
+      "group": "quality",
+      "kind": "text",
+      "label": {
+        "en": "Notes for the factory",
+        "de": "Hinweise für die Fertigung"
+      },
+      "help": {
+        "en": "Anything else the factory must know, up to 200 characters. Leave empty if nothing.",
+        "de": "Alles, was die Fertigung wissen muss, bis 200 Zeichen. Leer lassen, wenn nichts."
+      },
+      "supplierIds": [],
+      "suggested": "",
+      "maxLength": 200,
+      "allowEmpty": true,
+      "informational": true,
+      "order": 41
+    }
+  ],
+  "notInForm": [
+    {
+      "item": "Product type (Industrial / Aerospace / Medical)",
+      "seenOn": "Elecbits XOR",
+      "why": "No form question. IPC class (FAB-096) is the capability that matters and is shown instead."
+    },
+    {
+      "item": "Metal-core structure (core in middle / base on bottom)",
+      "seenOn": "PCBWay",
+      "why": "FAB-110 asks only the maximum board size for aluminium MCPCB."
+    },
+    {
+      "item": "Per-material thickness lists (aluminium, copper core)",
+      "seenOn": "PCBWay, JLCPCB",
+      "why": "FAB-017 is asked once for all materials. Aluminium and copper core reuse it (flagged provisional)."
+    },
+    {
+      "item": "HDI as a base material",
+      "seenOn": "PCBWay",
+      "why": "In our form HDI is a via build (FAB-050/051), so it is shown under Vias."
+    },
+    {
+      "item": "Laminate brand lists (KB6164, Nan Ya NP-140F, S1141 ...)",
+      "seenOn": "JLCPCB",
+      "why": "FAB-006 asks which brands a supplier uses, not a customer choice. Customers choose the grade (FAB-004)."
+    },
+    {
+      "item": "Rogers 4003C / 4350B only",
+      "seenOn": "PCBWay",
+      "why": "FAB-118 lists many more RF laminates; all are offered."
+    },
+    {
+      "item": "Outer copper 5, 7, 9, 11, 12, 13 oz; inner copper 1.5, 4, 5, 6 oz",
+      "seenOn": "PCBWay",
+      "why": "FAB-020 / FAB-021 list other weights."
+    },
+    {
+      "item": "Min hole 0.8 mm and 1.0 mm",
+      "seenOn": "PCBWay",
+      "why": "FAB-048 sizes are 0.10 to 0.30 mm and above."
+    },
+    {
+      "item": "Castellated holes: number of edges",
+      "seenOn": "PCBWay",
+      "why": "No form question."
+    },
+    {
+      "item": "Partial hard gold (leadless)",
+      "seenOn": "PCBWay",
+      "why": "FAB-112 asks only hard-gold tab thickness."
+    },
+    {
+      "item": "4-wire Kelvin test",
+      "seenOn": "PCBWay, JLCPCB",
+      "why": "No form question (FAB-090 lists 100% test, sample test, reports)."
+    },
+    {
+      "item": "Appearance quality 'Superb'",
+      "seenOn": "PCBWay",
+      "why": "FAB-096 lists IPC classes. Class 2 / 3 are offered instead."
+    },
+    {
+      "item": "Silkscreen technology (high-precision printing)",
+      "seenOn": "PCBWay",
+      "why": "FAB-065/066 ask only minimum line width and text height."
+    },
+    {
+      "item": "Paper between boards; box type with logo",
+      "seenOn": "PCBWay",
+      "why": "FAB-095 asks only about the humidity indicator card."
+    },
+    {
+      "item": "Inspection / RoHS report as a deliverable",
+      "seenOn": "PCBWay",
+      "why": "FAB-090 asks microsection, ionic contamination and solderability tests instead."
+    },
+    {
+      "item": "Exact lead-time days and shipping method choice",
+      "seenOn": "PCBWay, JLCPCB",
+      "why": "Sheet 9 gives standard and express days per service; shipping is handled at quote."
+    }
+  ]
+}

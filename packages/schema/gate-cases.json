@@ -1,0 +1,871 @@
+{
+ "description": "Shared confirmation-gate test vectors. Run by packages/schema (vitest) and services/analysis (pytest) against the same catalogue.json.",
+ "now": "2026-10-09T12:00:00.000Z",
+ "cases": [
+  {
+   "name": "fresh olimex-like state is fully open",
+   "proposals": {
+    "layers": {
+     "value": 2,
+     "source": "gerber_x2",
+     "evidence": "2 copper layers",
+     "status": "detected"
+    },
+    "sizeX": {
+     "value": 27.94,
+     "source": "gerber_geometry",
+     "evidence": "outline",
+     "status": "detected"
+    },
+    "sizeY": {
+     "value": 48.26,
+     "source": "gerber_geometry",
+     "evidence": "outline",
+     "status": "detected"
+    },
+    "minHole": {
+     "value": 0.3,
+     "source": "drill_file",
+     "evidence": "smallest drill 0.60 mm",
+     "status": "detected"
+    },
+    "boardType": {
+     "value": "single",
+     "source": "gerber_geometry",
+     "evidence": "one closed outline",
+     "status": "check"
+    },
+    "minTrackSpace": {
+     "value": "6/6",
+     "source": "gerber_geometry",
+     "evidence": "5 mil tracks",
+     "status": "check"
+    }
+   },
+   "steps": [],
+   "expect": {
+    "confirmed": 0,
+    "remainingIncludes": [
+     "layers",
+     "thickness",
+     "finish",
+     "quantity",
+     "material"
+    ],
+    "visibleExcludes": [
+     "panelXOut",
+     "innerCopper",
+     "rogersModel",
+     "thermalConductivity",
+     "materialType"
+    ]
+   }
+  },
+  {
+   "name": "bulk confirm only touches green fields of that group",
+   "proposals": {
+    "layers": {
+     "value": 2,
+     "source": "gerber_x2",
+     "evidence": "2 copper layers",
+     "status": "detected"
+    },
+    "sizeX": {
+     "value": 27.94,
+     "source": "gerber_geometry",
+     "evidence": "outline",
+     "status": "detected"
+    },
+    "sizeY": {
+     "value": 48.26,
+     "source": "gerber_geometry",
+     "evidence": "outline",
+     "status": "detected"
+    },
+    "minHole": {
+     "value": 0.3,
+     "source": "drill_file",
+     "evidence": "smallest drill 0.60 mm",
+     "status": "detected"
+    },
+    "boardType": {
+     "value": "single",
+     "source": "gerber_geometry",
+     "evidence": "one closed outline",
+     "status": "check"
+    },
+    "minTrackSpace": {
+     "value": "6/6",
+     "source": "gerber_geometry",
+     "evidence": "5 mil tracks",
+     "status": "check"
+    }
+   },
+   "steps": [
+    [
+     "confirmGroup",
+     "board"
+    ]
+   ],
+   "expect": {
+    "confirmedIds": [
+     "sizeX",
+     "sizeY",
+     "layers"
+    ],
+    "unconfirmedIds": [
+     "boardType",
+     "quantity",
+     "minHole"
+    ]
+   }
+  },
+  {
+   "name": "editing a green field makes the customer the source",
+   "proposals": {
+    "layers": {
+     "value": 2,
+     "source": "gerber_x2",
+     "evidence": "2 copper layers",
+     "status": "detected"
+    },
+    "sizeX": {
+     "value": 27.94,
+     "source": "gerber_geometry",
+     "evidence": "outline",
+     "status": "detected"
+    },
+    "sizeY": {
+     "value": 48.26,
+     "source": "gerber_geometry",
+     "evidence": "outline",
+     "status": "detected"
+    },
+    "minHole": {
+     "value": 0.3,
+     "source": "drill_file",
+     "evidence": "smallest drill 0.60 mm",
+     "status": "detected"
+    },
+    "boardType": {
+     "value": "single",
+     "source": "gerber_geometry",
+     "evidence": "one closed outline",
+     "status": "check"
+    },
+    "minTrackSpace": {
+     "value": "6/6",
+     "source": "gerber_geometry",
+     "evidence": "5 mil tracks",
+     "status": "check"
+    }
+   },
+   "steps": [
+    [
+     "edit",
+     "sizeX",
+     30
+    ]
+   ],
+   "expect": {
+    "values": {
+     "sizeX": 30
+    },
+    "sources": {
+     "sizeX": "customer"
+    },
+    "confirmedIds": [
+     "sizeX"
+    ]
+   }
+  },
+  {
+   "name": "invalid edits are rejected",
+   "proposals": {
+    "layers": {
+     "value": 2,
+     "source": "gerber_x2",
+     "evidence": "2 copper layers",
+     "status": "detected"
+    },
+    "sizeX": {
+     "value": 27.94,
+     "source": "gerber_geometry",
+     "evidence": "outline",
+     "status": "detected"
+    },
+    "sizeY": {
+     "value": 48.26,
+     "source": "gerber_geometry",
+     "evidence": "outline",
+     "status": "detected"
+    },
+    "minHole": {
+     "value": 0.3,
+     "source": "drill_file",
+     "evidence": "smallest drill 0.60 mm",
+     "status": "detected"
+    },
+    "boardType": {
+     "value": "single",
+     "source": "gerber_geometry",
+     "evidence": "one closed outline",
+     "status": "check"
+    },
+    "minTrackSpace": {
+     "value": "6/6",
+     "source": "gerber_geometry",
+     "evidence": "5 mil tracks",
+     "status": "check"
+    }
+   },
+   "steps": [
+    [
+     "editFails",
+     "layers",
+     3
+    ],
+    [
+     "editFails",
+     "sizeX",
+     -1
+    ],
+    [
+     "editFails",
+     "thickness",
+     99
+    ]
+   ],
+   "expect": {
+    "confirmed": 0
+   }
+  },
+  {
+   "name": "thickness needs a material first, then accepts its suggestion",
+   "proposals": {
+    "layers": {
+     "value": 2,
+     "source": "gerber_x2",
+     "evidence": "2 copper layers",
+     "status": "detected"
+    },
+    "sizeX": {
+     "value": 27.94,
+     "source": "gerber_geometry",
+     "evidence": "outline",
+     "status": "detected"
+    },
+    "sizeY": {
+     "value": 48.26,
+     "source": "gerber_geometry",
+     "evidence": "outline",
+     "status": "detected"
+    },
+    "minHole": {
+     "value": 0.3,
+     "source": "drill_file",
+     "evidence": "smallest drill 0.60 mm",
+     "status": "detected"
+    },
+    "boardType": {
+     "value": "single",
+     "source": "gerber_geometry",
+     "evidence": "one closed outline",
+     "status": "check"
+    },
+    "minTrackSpace": {
+     "value": "6/6",
+     "source": "gerber_geometry",
+     "evidence": "5 mil tracks",
+     "status": "check"
+    }
+   },
+   "steps": [
+    [
+     "edit",
+     "material",
+     "fr4"
+    ],
+    [
+     "accept",
+     "thickness"
+    ]
+   ],
+   "expect": {
+    "values": {
+     "thickness": 1.6
+    },
+    "confirmedIds": [
+     "material",
+     "thickness"
+    ]
+   }
+  },
+  {
+   "name": "aluminium shows thermal conductivity and hides Tg",
+   "proposals": {
+    "layers": {
+     "value": 2,
+     "source": "gerber_x2",
+     "evidence": "2 copper layers",
+     "status": "detected"
+    },
+    "sizeX": {
+     "value": 27.94,
+     "source": "gerber_geometry",
+     "evidence": "outline",
+     "status": "detected"
+    },
+    "sizeY": {
+     "value": 48.26,
+     "source": "gerber_geometry",
+     "evidence": "outline",
+     "status": "detected"
+    },
+    "minHole": {
+     "value": 0.3,
+     "source": "drill_file",
+     "evidence": "smallest drill 0.60 mm",
+     "status": "detected"
+    },
+    "boardType": {
+     "value": "single",
+     "source": "gerber_geometry",
+     "evidence": "one closed outline",
+     "status": "check"
+    },
+    "minTrackSpace": {
+     "value": "6/6",
+     "source": "gerber_geometry",
+     "evidence": "5 mil tracks",
+     "status": "check"
+    }
+   },
+   "steps": [
+    [
+     "edit",
+     "material",
+     "aluminium"
+    ]
+   ],
+   "expect": {
+    "visibleIncludes": [
+     "thermalConductivity"
+    ],
+    "visibleExcludes": [
+     "materialType"
+    ]
+   }
+  },
+  {
+   "name": "blind / buried vias are only asked from 4 layers, and drop back to unconfirmed",
+   "proposals": {
+    "layers": {
+     "value": 2,
+     "source": "gerber_x2",
+     "evidence": "2 copper layers",
+     "status": "detected"
+    },
+    "sizeX": {
+     "value": 27.94,
+     "source": "gerber_geometry",
+     "evidence": "outline",
+     "status": "detected"
+    },
+    "sizeY": {
+     "value": 48.26,
+     "source": "gerber_geometry",
+     "evidence": "outline",
+     "status": "detected"
+    },
+    "minHole": {
+     "value": 0.3,
+     "source": "drill_file",
+     "evidence": "smallest drill 0.60 mm",
+     "status": "detected"
+    },
+    "boardType": {
+     "value": "single",
+     "source": "gerber_geometry",
+     "evidence": "one closed outline",
+     "status": "check"
+    },
+    "minTrackSpace": {
+     "value": "6/6",
+     "source": "gerber_geometry",
+     "evidence": "5 mil tracks",
+     "status": "check"
+    }
+   },
+   "steps": [
+    [
+     "edit",
+     "layers",
+     4
+    ],
+    [
+     "edit",
+     "hdiVias",
+     "blind_buried"
+    ],
+    [
+     "edit",
+     "layers",
+     2
+    ]
+   ],
+   "expect": {
+    "unconfirmedIds": [
+     "hdiVias"
+    ]
+   }
+  },
+  {
+   "name": "changing material resets a thickness the new material does not offer, and only that field",
+   "proposals": {
+    "layers": {
+     "value": 2,
+     "source": "gerber_x2",
+     "evidence": "2 copper layers",
+     "status": "detected"
+    },
+    "sizeX": {
+     "value": 27.94,
+     "source": "gerber_geometry",
+     "evidence": "outline",
+     "status": "detected"
+    },
+    "sizeY": {
+     "value": 48.26,
+     "source": "gerber_geometry",
+     "evidence": "outline",
+     "status": "detected"
+    },
+    "minHole": {
+     "value": 0.3,
+     "source": "drill_file",
+     "evidence": "smallest drill 0.60 mm",
+     "status": "detected"
+    },
+    "boardType": {
+     "value": "single",
+     "source": "gerber_geometry",
+     "evidence": "one closed outline",
+     "status": "check"
+    },
+    "minTrackSpace": {
+     "value": "6/6",
+     "source": "gerber_geometry",
+     "evidence": "5 mil tracks",
+     "status": "check"
+    }
+   },
+   "steps": [
+    [
+     "edit",
+     "material",
+     "fr4"
+    ],
+    [
+     "edit",
+     "thickness",
+     3.2
+    ],
+    [
+     "edit",
+     "finish",
+     "enig"
+    ],
+    [
+     "edit",
+     "material",
+     "rogers"
+    ]
+   ],
+   "expect": {
+    "values": {
+     "thickness": null
+    },
+    "unconfirmedIds": [
+     "thickness"
+    ],
+    "confirmedIds": [
+     "finish"
+    ]
+   }
+  },
+  {
+   "name": "a hidden field loses its confirmation",
+   "proposals": {
+    "layers": {
+     "value": 2,
+     "source": "gerber_x2",
+     "evidence": "2 copper layers",
+     "status": "detected"
+    },
+    "sizeX": {
+     "value": 27.94,
+     "source": "gerber_geometry",
+     "evidence": "outline",
+     "status": "detected"
+    },
+    "sizeY": {
+     "value": 48.26,
+     "source": "gerber_geometry",
+     "evidence": "outline",
+     "status": "detected"
+    },
+    "minHole": {
+     "value": 0.3,
+     "source": "drill_file",
+     "evidence": "smallest drill 0.60 mm",
+     "status": "detected"
+    },
+    "boardType": {
+     "value": "single",
+     "source": "gerber_geometry",
+     "evidence": "one closed outline",
+     "status": "check"
+    },
+    "minTrackSpace": {
+     "value": "6/6",
+     "source": "gerber_geometry",
+     "evidence": "5 mil tracks",
+     "status": "check"
+    }
+   },
+   "steps": [
+    [
+     "edit",
+     "layers",
+     4
+    ],
+    [
+     "edit",
+     "innerCopper",
+     1
+    ],
+    [
+     "edit",
+     "layers",
+     2
+    ],
+    [
+     "edit",
+     "layers",
+     4
+    ]
+   ],
+   "expect": {
+    "unconfirmedIds": [
+     "innerCopper"
+    ]
+   }
+  },
+  {
+   "name": "reopen only affects that field",
+   "proposals": {
+    "layers": {
+     "value": 2,
+     "source": "gerber_x2",
+     "evidence": "2 copper layers",
+     "status": "detected"
+    },
+    "sizeX": {
+     "value": 27.94,
+     "source": "gerber_geometry",
+     "evidence": "outline",
+     "status": "detected"
+    },
+    "sizeY": {
+     "value": 48.26,
+     "source": "gerber_geometry",
+     "evidence": "outline",
+     "status": "detected"
+    },
+    "minHole": {
+     "value": 0.3,
+     "source": "drill_file",
+     "evidence": "smallest drill 0.60 mm",
+     "status": "detected"
+    },
+    "boardType": {
+     "value": "single",
+     "source": "gerber_geometry",
+     "evidence": "one closed outline",
+     "status": "check"
+    },
+    "minTrackSpace": {
+     "value": "6/6",
+     "source": "gerber_geometry",
+     "evidence": "5 mil tracks",
+     "status": "check"
+    }
+   },
+   "steps": [
+    [
+     "edit",
+     "finish",
+     "enig"
+    ],
+    [
+     "edit",
+     "maskColor",
+     "black"
+    ],
+    [
+     "reopen",
+     "finish"
+    ]
+   ],
+   "expect": {
+    "unconfirmedIds": [
+     "finish"
+    ],
+    "confirmedIds": [
+     "maskColor"
+    ]
+   }
+  },
+  {
+   "name": "gate opens only when everything is confirmed and the tick is set",
+   "proposals": {
+    "layers": {
+     "value": 2,
+     "source": "gerber_x2",
+     "evidence": "2 copper layers",
+     "status": "detected"
+    },
+    "sizeX": {
+     "value": 27.94,
+     "source": "gerber_geometry",
+     "evidence": "outline",
+     "status": "detected"
+    },
+    "sizeY": {
+     "value": 48.26,
+     "source": "gerber_geometry",
+     "evidence": "outline",
+     "status": "detected"
+    },
+    "minHole": {
+     "value": 0.3,
+     "source": "drill_file",
+     "evidence": "smallest drill 0.60 mm",
+     "status": "detected"
+    },
+    "boardType": {
+     "value": "single",
+     "source": "gerber_geometry",
+     "evidence": "one closed outline",
+     "status": "check"
+    },
+    "minTrackSpace": {
+     "value": "6/6",
+     "source": "gerber_geometry",
+     "evidence": "5 mil tracks",
+     "status": "check"
+    }
+   },
+   "steps": [
+    [
+     "confirmAll"
+    ]
+   ],
+   "expect": {
+    "remaining": [],
+    "canFinalize": {
+     "withTick": true,
+     "withoutTick": false
+    }
+   }
+  },
+  {
+   "name": "gate closes again after reopening one field",
+   "proposals": {
+    "layers": {
+     "value": 2,
+     "source": "gerber_x2",
+     "evidence": "2 copper layers",
+     "status": "detected"
+    },
+    "sizeX": {
+     "value": 27.94,
+     "source": "gerber_geometry",
+     "evidence": "outline",
+     "status": "detected"
+    },
+    "sizeY": {
+     "value": 48.26,
+     "source": "gerber_geometry",
+     "evidence": "outline",
+     "status": "detected"
+    },
+    "minHole": {
+     "value": 0.3,
+     "source": "drill_file",
+     "evidence": "smallest drill 0.60 mm",
+     "status": "detected"
+    },
+    "boardType": {
+     "value": "single",
+     "source": "gerber_geometry",
+     "evidence": "one closed outline",
+     "status": "check"
+    },
+    "minTrackSpace": {
+     "value": "6/6",
+     "source": "gerber_geometry",
+     "evidence": "5 mil tracks",
+     "status": "check"
+    }
+   },
+   "steps": [
+    [
+     "confirmAll"
+    ],
+    [
+     "reopen",
+     "quantity"
+    ]
+   ],
+   "expect": {
+    "remaining": [
+     "quantity"
+    ],
+    "canFinalize": {
+     "withTick": false,
+     "withoutTick": false
+    }
+   }
+  },
+  {
+   "name": "use standard options on a card only takes red fields",
+   "proposals": {
+    "layers": {
+     "value": 2,
+     "source": "gerber_x2",
+     "evidence": "2 copper layers",
+     "status": "detected"
+    },
+    "sizeX": {
+     "value": 27.94,
+     "source": "gerber_geometry",
+     "evidence": "outline",
+     "status": "detected"
+    },
+    "sizeY": {
+     "value": 48.26,
+     "source": "gerber_geometry",
+     "evidence": "outline",
+     "status": "detected"
+    },
+    "minHole": {
+     "value": 0.3,
+     "source": "drill_file",
+     "evidence": "smallest drill 0.60 mm",
+     "status": "detected"
+    },
+    "boardType": {
+     "value": "single",
+     "source": "gerber_geometry",
+     "evidence": "one closed outline",
+     "status": "check"
+    },
+    "minTrackSpace": {
+     "value": "6/6",
+     "source": "gerber_geometry",
+     "evidence": "5 mil tracks",
+     "status": "check"
+    }
+   },
+   "steps": [
+    [
+     "acceptStandard",
+     "copper"
+    ]
+   ],
+   "expect": {
+    "confirmedIds": [
+     "outerCopper",
+     "impedanceControl"
+    ],
+    "unconfirmedIds": [
+     "minTrackSpace",
+     "thickness",
+     "finish"
+    ],
+    "sources": {
+     "outerCopper": "default"
+    }
+   }
+  },
+  {
+   "name": "standard options go in field order and never overwrite a decision already made",
+   "proposals": {
+    "layers": {
+     "value": 2,
+     "source": "gerber_x2",
+     "evidence": "2 copper layers",
+     "status": "detected"
+    },
+    "sizeX": {
+     "value": 27.94,
+     "source": "gerber_geometry",
+     "evidence": "outline",
+     "status": "detected"
+    },
+    "sizeY": {
+     "value": 48.26,
+     "source": "gerber_geometry",
+     "evidence": "outline",
+     "status": "detected"
+    },
+    "minHole": {
+     "value": 0.3,
+     "source": "drill_file",
+     "evidence": "smallest drill 0.60 mm",
+     "status": "detected"
+    },
+    "boardType": {
+     "value": "single",
+     "source": "gerber_geometry",
+     "evidence": "one closed outline",
+     "status": "check"
+    },
+    "minTrackSpace": {
+     "value": "6/6",
+     "source": "gerber_geometry",
+     "evidence": "5 mil tracks",
+     "status": "check"
+    }
+   },
+   "steps": [
+    [
+     "edit",
+     "finish",
+     "enig"
+    ],
+    [
+     "acceptStandard",
+     "surface"
+    ]
+   ],
+   "expect": {
+    "confirmedIds": [
+     "finish",
+     "maskColor",
+     "silkColor"
+    ],
+    "values": {
+     "finish": "enig",
+     "maskColor": "green"
+    },
+    "sources": {
+     "finish": "customer",
+     "maskColor": "default"
+    }
+   }
+  }
+ ]
+}

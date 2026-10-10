@@ -1,0 +1,26 @@
+{
+  "name": "mfg-tools",
+  "private": true,
+  "version": "0.0.1",
+  "description": "Cadlete Designs manufacturing tools: PCB package upload, viewer, spec confirmation, DFM and quote",
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "test": "npm run test --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "dev": "node scripts/dev.mjs",
+    "dev:web": "npm run dev --workspace @cadlete/web",
+    "build": "npm run build --workspace @cadlete/web",
+    "test:api": "cd services/analysis && .venv/bin/python -m pytest -q",
+    "test:all": "npm run test && npm run test:api",
+    "capabilities:build": "python3 -I packages/schema/tools/make_supplier_form.py && python3 -I packages/schema/tools/make_catalogue.py",
+    "golive:check": "node packages/schema/tools/golive_check.mjs",
+    "golive:report": "node packages/schema/tools/golive_check.mjs --write"
+  }
+}

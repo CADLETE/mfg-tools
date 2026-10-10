@@ -1,0 +1,579 @@
+{
+ "boardBox": [
+  128.54,
+  -120.38,
+  158.48,
+  -70.12
+ ],
+ "conflicts": [],
+ "createdAt": "2026-01-01T00:00:00Z",
+ "facts": {
+  "boardSizeMm": {
+   "x": 27.94,
+   "y": 48.26
+  },
+  "copperLayerCount": 2,
+  "minDrillMm": 0.599
+ },
+ "finalized": false,
+ "gate": {
+  "confirmed": 0,
+  "counts": {
+   "check": 2,
+   "detected": 4,
+   "needed": 22
+  },
+  "remaining": [
+   "boardType",
+   "sizeX",
+   "sizeY",
+   "quantity",
+   "layers",
+   "material",
+   "thickness",
+   "finish",
+   "maskColor",
+   "silkColor",
+   "outerCopper",
+   "minTrackSpace",
+   "impedanceControl",
+   "viaProcess",
+   "minHole",
+   "outlineTolerance",
+   "edgeConnector",
+   "castellated",
+   "advancedOptions",
+   "ipcClass",
+   "electricalTest",
+   "qualityReports",
+   "ulMarking",
+   "markOnPcb",
+   "confirmProductionFile",
+   "humidityCard",
+   "deliverySpeed",
+   "specialRequest"
+  ],
+  "total": 28
+ },
+ "hasFiles": true,
+ "id": "GOLDEN_SESSION_ID_0000000000",
+ "layers": [
+  {
+   "color": "#5E8FD6",
+   "id": "L01",
+   "kind": "gerber",
+   "name": "ESP32-DevKit-Lipo_Rev_D-B_Cu.gbr",
+   "notes": [],
+   "original": "ESP32-DevKit-Lipo_Rev_D-B_Cu.gbr",
+   "role": "Copper bottom",
+   "side": "bottom",
+   "svgUrl": "/api/sessions/GOLDEN_SESSION_ID_0000000000/layers/L01.svg",
+   "use": "copper",
+   "via": "x2"
+  },
+  {
+   "color": "#2E9E5B",
+   "id": "L02",
+   "kind": "gerber",
+   "name": "ESP32-DevKit-Lipo_Rev_D-B_Mask.gbr",
+   "notes": [],
+   "original": "ESP32-DevKit-Lipo_Rev_D-B_Mask.gbr",
+   "role": "Solder mask bottom",
+   "side": "bottom",
+   "svgUrl": "/api/sessions/GOLDEN_SESSION_ID_0000000000/layers/L02.svg",
+   "use": "mask",
+   "via": "x2"
+  },
+  {
+   "color": "#A7ADB5",
+   "id": "L03",
+   "kind": "gerber",
+   "name": "ESP32-DevKit-Lipo_Rev_D-B_Paste.gbr",
+   "notes": [],
+   "original": "ESP32-DevKit-Lipo_Rev_D-B_Paste.gbr",
+   "role": "Paste bottom",
+   "side": "bottom",
+   "svgUrl": "/api/sessions/GOLDEN_SESSION_ID_0000000000/layers/L03.svg",
+   "use": "paste",
+   "via": "x2"
+  },
+  {
+   "color": "#E4E4E4",
+   "id": "L04",
+   "kind": "gerber",
+   "name": "ESP32-DevKit-Lipo_Rev_D-B_SilkS.gbr",
+   "notes": [],
+   "original": "ESP32-DevKit-Lipo_Rev_D-B_SilkS.gbr",
+   "role": "Silkscreen bottom",
+   "side": "bottom",
+   "svgUrl": "/api/sessions/GOLDEN_SESSION_ID_0000000000/layers/L04.svg",
+   "use": "silk",
+   "via": "x2"
+  },
+  {
+   "color": "#E8251A",
+   "id": "L05",
+   "kind": "gerber",
+   "name": "ESP32-DevKit-Lipo_Rev_D-Edge_Cuts.gbr",
+   "notes": [],
+   "original": "ESP32-DevKit-Lipo_Rev_D-Edge_Cuts.gbr",
+   "role": "Board outline",
+   "side": "none",
+   "svgUrl": "/api/sessions/GOLDEN_SESSION_ID_0000000000/layers/L05.svg",
+   "use": "outline",
+   "via": "x2"
+  },
+  {
+   "color": "#D9A441",
+   "id": "L06",
+   "kind": "gerber",
+   "name": "ESP32-DevKit-Lipo_Rev_D-F_Cu.gbr",
+   "notes": [],
+   "original": "ESP32-DevKit-Lipo_Rev_D-F_Cu.gbr",
+   "role": "Copper top",
+   "side": "top",
+   "svgUrl": "/api/sessions/GOLDEN_SESSION_ID_0000000000/layers/L06.svg",
+   "use": "copper",
+   "via": "x2"
+  },
+  {
+   "color": "#2E9E5B",
+   "id": "L07",
+   "kind": "gerber",
+   "name": "ESP32-DevKit-Lipo_Rev_D-F_Mask.gbr",
+   "notes": [],
+   "original": "ESP32-DevKit-Lipo_Rev_D-F_Mask.gbr",
+   "role": "Solder mask top",
+   "side": "top",
+   "svgUrl": "/api/sessions/GOLDEN_SESSION_ID_0000000000/layers/L07.svg",
+   "use": "mask",
+   "via": "x2"
+  },
+  {
+   "color": "#A7ADB5",
+   "id": "L08",
+   "kind": "gerber",
+   "name": "ESP32-DevKit-Lipo_Rev_D-F_Paste.gbr",
+   "notes": [],
+   "original": "ESP32-DevKit-Lipo_Rev_D-F_Paste.gbr",
+   "role": "Paste top",
+   "side": "top",
+   "svgUrl": "/api/sessions/GOLDEN_SESSION_ID_0000000000/layers/L08.svg",
+   "use": "paste",
+   "via": "x2"
+  },
+  {
+   "color": "#F4F4F4",
+   "id": "L09",
+   "kind": "gerber",
+   "name": "ESP32-DevKit-Lipo_Rev_D-F_SilkS.gbr",
+   "notes": [],
+   "original": "ESP32-DevKit-Lipo_Rev_D-F_SilkS.gbr",
+   "role": "Silkscreen top",
+   "side": "top",
+   "svgUrl": "/api/sessions/GOLDEN_SESSION_ID_0000000000/layers/L09.svg",
+   "use": "silk",
+   "via": "x2"
+  },
+  {
+   "color": "#0F1117",
+   "id": "L10",
+   "kind": "excellon",
+   "name": "ESP32-DevKit-Lipo_Rev_D-NPTH.drl",
+   "notes": [],
+   "original": "ESP32-DevKit-Lipo_Rev_D-NPTH.drl",
+   "role": "Drill (non-plated)",
+   "side": "none",
+   "svgUrl": "/api/sessions/GOLDEN_SESSION_ID_0000000000/layers/L10.svg",
+   "use": "drill_npth",
+   "via": "x2"
+  },
+  {
+   "color": "#0F1117",
+   "id": "L11",
+   "kind": "excellon",
+   "name": "ESP32-DevKit-Lipo_Rev_D-PTH.drl",
+   "notes": [],
+   "original": "ESP32-DevKit-Lipo_Rev_D-PTH.drl",
+   "role": "Drill (plated)",
+   "side": "none",
+   "svgUrl": "/api/sessions/GOLDEN_SESSION_ID_0000000000/layers/L11.svg",
+   "use": "drill_pth",
+   "via": "x2"
+  }
+ ],
+ "model3d": null,
+ "notes": [],
+ "project": {
+  "name": "",
+  "notes": ""
+ },
+ "state": {
+  "advancedOptions": {
+   "confirmed": null,
+   "evidence": null,
+   "source": "default",
+   "status": "needed",
+   "suggested": [],
+   "value": null
+  },
+  "boardType": {
+   "confirmed": null,
+   "evidence": "One closed board outline found. Please confirm these are single boards, not a panel.",
+   "source": "gerber_geometry",
+   "status": "check",
+   "suggested": "single",
+   "value": "single"
+  },
+  "castellated": {
+   "confirmed": null,
+   "evidence": null,
+   "source": "default",
+   "status": "needed",
+   "suggested": "no",
+   "value": null
+  },
+  "confirmProductionFile": {
+   "confirmed": null,
+   "evidence": null,
+   "source": "default",
+   "status": "needed",
+   "suggested": "no",
+   "value": null
+  },
+  "customStackup": {
+   "confirmed": null,
+   "evidence": null,
+   "source": "default",
+   "status": "needed",
+   "suggested": "no",
+   "value": null
+  },
+  "deliverySpeed": {
+   "confirmed": null,
+   "evidence": null,
+   "source": "default",
+   "status": "needed",
+   "suggested": "standard",
+   "value": null
+  },
+  "edgeBevel": {
+   "confirmed": null,
+   "evidence": null,
+   "source": "default",
+   "status": "needed",
+   "suggested": "none",
+   "value": null
+  },
+  "edgeConnector": {
+   "confirmed": null,
+   "evidence": null,
+   "source": "default",
+   "status": "needed",
+   "suggested": "no",
+   "value": null
+  },
+  "electricalTest": {
+   "confirmed": null,
+   "evidence": null,
+   "source": "default",
+   "status": "needed",
+   "suggested": "full",
+   "value": null
+  },
+  "finish": {
+   "confirmed": null,
+   "evidence": null,
+   "source": "default",
+   "status": "needed",
+   "suggested": "hasl_leadfree",
+   "value": null
+  },
+  "hdiVias": {
+   "confirmed": null,
+   "evidence": null,
+   "source": "default",
+   "status": "needed",
+   "suggested": "no",
+   "value": null
+  },
+  "humidityCard": {
+   "confirmed": null,
+   "evidence": null,
+   "source": "default",
+   "status": "needed",
+   "suggested": "no",
+   "value": null
+  },
+  "impedanceControl": {
+   "confirmed": null,
+   "evidence": null,
+   "source": "default",
+   "status": "needed",
+   "suggested": "no",
+   "value": null
+  },
+  "impedanceValue": {
+   "confirmed": null,
+   "evidence": null,
+   "source": "default",
+   "status": "needed",
+   "suggested": 50,
+   "value": null
+  },
+  "innerCopper": {
+   "confirmed": null,
+   "evidence": null,
+   "source": "default",
+   "status": "needed",
+   "suggested": 1,
+   "value": null
+  },
+  "ipcClass": {
+   "confirmed": null,
+   "evidence": null,
+   "source": "default",
+   "status": "needed",
+   "suggested": "ipc2",
+   "value": null
+  },
+  "layerOrder": {
+   "confirmed": null,
+   "evidence": null,
+   "source": "default",
+   "status": "needed",
+   "suggested": "",
+   "value": null
+  },
+  "layers": {
+   "confirmed": null,
+   "evidence": "2 copper layer files found: ESP32-DevKit-Lipo_Rev_D-B_Cu.gbr, ESP32-DevKit-Lipo_Rev_D-F_Cu.gbr",
+   "source": "gerber_x2",
+   "status": "detected",
+   "suggested": null,
+   "value": 2
+  },
+  "markOnPcb": {
+   "confirmed": null,
+   "evidence": null,
+   "source": "default",
+   "status": "needed",
+   "suggested": "remove",
+   "value": null
+  },
+  "maskColor": {
+   "confirmed": null,
+   "evidence": null,
+   "source": "default",
+   "status": "needed",
+   "suggested": "green",
+   "value": null
+  },
+  "material": {
+   "confirmed": null,
+   "evidence": null,
+   "source": "default",
+   "status": "needed",
+   "suggested": "fr4",
+   "value": null
+  },
+  "materialType": {
+   "confirmed": null,
+   "evidence": null,
+   "source": "default",
+   "status": "needed",
+   "suggested": "fr4_std_tg",
+   "value": null
+  },
+  "minHole": {
+   "confirmed": null,
+   "evidence": "Smallest hole in the drill files is 0.6 mm, which fits the 0.31 mm tier.",
+   "source": "drill_file",
+   "status": "detected",
+   "suggested": 0.3,
+   "value": 0.31
+  },
+  "minTrackSpace": {
+   "confirmed": null,
+   "evidence": "Narrowest track found is 5.0 mil (0.13 mm). The gap between copper was not measured, so please check it.",
+   "source": "gerber_geometry",
+   "status": "check",
+   "suggested": "6/6",
+   "value": "5/5"
+  },
+  "outerCopper": {
+   "confirmed": null,
+   "evidence": null,
+   "source": "default",
+   "status": "needed",
+   "suggested": 1,
+   "value": null
+  },
+  "outlineTolerance": {
+   "confirmed": null,
+   "evidence": null,
+   "source": "default",
+   "status": "needed",
+   "suggested": "regular",
+   "value": null
+  },
+  "panelBreakAwayRail": {
+   "confirmed": null,
+   "evidence": null,
+   "source": "default",
+   "status": "needed",
+   "suggested": "yes",
+   "value": null
+  },
+  "panelDesigns": {
+   "confirmed": null,
+   "evidence": null,
+   "source": "default",
+   "status": "needed",
+   "suggested": 1,
+   "value": null
+  },
+  "panelRouteProcess": {
+   "confirmed": null,
+   "evidence": null,
+   "source": "default",
+   "status": "needed",
+   "suggested": "supplier_preferred",
+   "value": null
+  },
+  "panelXOut": {
+   "confirmed": null,
+   "evidence": null,
+   "source": "default",
+   "status": "needed",
+   "suggested": "accept",
+   "value": null
+  },
+  "qualityReports": {
+   "confirmed": null,
+   "evidence": null,
+   "source": "default",
+   "status": "needed",
+   "suggested": [],
+   "value": null
+  },
+  "quantity": {
+   "confirmed": null,
+   "evidence": null,
+   "source": "default",
+   "status": "needed",
+   "suggested": 5,
+   "value": null
+  },
+  "rogersModel": {
+   "confirmed": null,
+   "evidence": null,
+   "source": "default",
+   "status": "needed",
+   "suggested": "ro4350b",
+   "value": null
+  },
+  "silkColor": {
+   "confirmed": null,
+   "evidence": null,
+   "source": "default",
+   "status": "needed",
+   "suggested": "white",
+   "value": null
+  },
+  "sizeX": {
+   "confirmed": null,
+   "evidence": "Board outline (ESP32-DevKit-Lipo_Rev_D-Edge_Cuts.gbr): 27.94 x 48.26 mm.",
+   "source": "gerber_geometry",
+   "status": "detected",
+   "suggested": null,
+   "value": 27.94
+  },
+  "sizeY": {
+   "confirmed": null,
+   "evidence": "Board outline (ESP32-DevKit-Lipo_Rev_D-Edge_Cuts.gbr): 27.94 x 48.26 mm.",
+   "source": "gerber_geometry",
+   "status": "detected",
+   "suggested": null,
+   "value": 48.26
+  },
+  "specialRequest": {
+   "confirmed": null,
+   "evidence": null,
+   "source": "default",
+   "status": "needed",
+   "suggested": "",
+   "value": null
+  },
+  "thermalConductivity": {
+   "confirmed": null,
+   "evidence": null,
+   "source": "default",
+   "status": "needed",
+   "suggested": 1.0,
+   "value": null
+  },
+  "thickness": {
+   "confirmed": null,
+   "evidence": null,
+   "source": "default",
+   "status": "needed",
+   "suggested": 1.6,
+   "value": null
+  },
+  "ulMarking": {
+   "confirmed": null,
+   "evidence": null,
+   "source": "default",
+   "status": "needed",
+   "suggested": "no",
+   "value": null
+  },
+  "viaPlating": {
+   "confirmed": null,
+   "evidence": null,
+   "source": "default",
+   "status": "needed",
+   "suggested": "horizontal_electroless",
+   "value": null
+  },
+  "viaProcess": {
+   "confirmed": null,
+   "evidence": null,
+   "source": "default",
+   "status": "needed",
+   "suggested": "tenting",
+   "value": null
+  }
+ },
+ "visible": [
+  "boardType",
+  "sizeX",
+  "sizeY",
+  "quantity",
+  "layers",
+  "material",
+  "thickness",
+  "finish",
+  "maskColor",
+  "silkColor",
+  "outerCopper",
+  "minTrackSpace",
+  "impedanceControl",
+  "viaProcess",
+  "minHole",
+  "outlineTolerance",
+  "edgeConnector",
+  "castellated",
+  "advancedOptions",
+  "ipcClass",
+  "electricalTest",
+  "qualityReports",
+  "ulMarking",
+  "markOnPcb",
+  "confirmProductionFile",
+  "humidityCard",
+  "deliverySpeed",
+  "specialRequest"
+ ]
+}

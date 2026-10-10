@@ -1,0 +1,39 @@
+<!doctype html>
+<!-- Throwaway host page that mimics how cadletedesigns.com would embed the tool in an iframe.
+     Serve it on another origin than the tool:  python3 -m http.server 4390 --directory apps/web/e2e
+     Start the tool with:  VITE_EMBED_PARENT_ORIGINS=http://127.0.0.1:4390 npm run dev
+     Open http://127.0.0.1:4390/embed-host.html
+     The real host page needs allow="fullscreen" on the iframe, otherwise the viewer's full-screen button falls back to filling the iframe only. -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Embed host test</title>
+    <style>
+      body { font-family: system-ui, sans-serif; margin: 16px; }
+      iframe { border: 1px solid #ccc; width: 100%; display: block; margin-top: 8px; }
+      .narrow { max-width: 420px; }
+      .wide { max-width: 900px; }
+    </style>
+  </head>
+  <body>
+    <h1>Embed host test</h1>
+    <p id="log">no message yet</p>
+    <div class="narrow"><iframe id="a" src="http://localhost:5173/?embed=1&lang=en" height="600" title="narrow" allow="fullscreen"></iframe></div>
+    <div class="wide"><iframe id="b" src="http://localhost:5173/?embed=1&lang=de" height="600" title="wide" allow="fullscreen"></iframe></div>
+    <script>
+      const TOOL = 'http://localhost:5173';
+      const seen = [];
+      window.addEventListener('message', (e) => {
+        if (e.origin !== TOOL) return; // only trust the tool's origin
+        if (!e.data || e.data.type !== 'cadlete-pcb:height' || typeof e.data.height !== 'number') return;
+        const frame = [...document.querySelectorAll('iframe')].find((f) => f.contentWindow === e.source);
+        if (!frame) return;
+        frame.style.height = Math.min(Math.max(e.data.height, 300), 5000) + 'px';
+        seen.push(frame.id + ':' + e.data.height);
+        document.getElementById('log').textContent = seen.join(' ');
+        window.__heights = seen;
+      });
+    </script>
+  </body>
+</html>

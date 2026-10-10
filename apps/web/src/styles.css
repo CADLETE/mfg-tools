@@ -1,0 +1,54 @@
+@import 'tailwindcss';
+@import '@fontsource/poppins/600.css';
+@import '@fontsource/poppins/700.css';
+@import '@fontsource/poppins/800.css';
+@import '@fontsource-variable/inter';
+
+/* Brand tokens copied from cadletedesigns.com (CLAUDE.md "Brand system"). Keep in one place so the embed matches the site. */
+@theme {
+  --color-brand-red: #e8251a;
+  --color-brand-black: #111111;
+  --color-brand-white: #ffffff;
+  --color-surface: #f5f5f5;
+  --color-surface-2: #eeeeee;
+  --color-body: #333333;
+  --color-muted: #555555;
+  --color-hint: #6b6b6b;
+  --color-line: #e8e8e8;
+  --color-red-light: #fef0ef;
+  --color-dark-bg: #0f1117;
+  --color-dark-card: #1a1d24;
+  --color-ok: #146c2e;
+  --color-ok-bg: #e6f4ea;
+  --color-warn: #7a4e00;
+  --color-warn-bg: #fff4d6;
+  --color-need: #b3261e;
+  --color-need-bg: #fdecea;
+  --font-heading: 'Poppins', ui-sans-serif, system-ui, sans-serif;
+  --font-body: 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  font-family: var(--font-body);
+  color: var(--color-body);
+  background: var(--color-brand-white);
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  margin: 0;
+  min-height: 0;
+}
+h1, h2, h3, button { font-family: var(--font-heading); }
+.label-caps {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-brand-red);
+}
+:focus-visible { outline: 2px solid var(--color-brand-red); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+
+/* numeric fields are typed, not nudged: the spinner only eats width */
+input[type='number'] { appearance: textfield; -moz-appearance: textfield; }
+input[type='number']::-webkit-inner-spin-button, input[type='number']::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
