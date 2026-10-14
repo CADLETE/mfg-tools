@@ -62,6 +62,13 @@ def test_file_function(value, role):
         ("proj.sol", Role("copper", "bottom")),
         ("proj.plc", Role("silk", "top")),
         ("proj.drd", Role("drill")),
+        ("INNER_2.G2L", Role("copper", "inner", 2)),
+        ("INNER_5.G5L", Role("copper", "inner", 5)),
+        ("proj.G5", Role("copper", "inner", 6)),
+        ("TOP.GTL", Role("copper", "top", 1)),
+        ("BOTTOM.GBL", Role("copper", "bottom")),
+        ("OrangeCrab-Drawing.gbr", Role("other")),
+        ("board-Assembly.gbr", Role("other")),
     ],
 )
 def test_filename_conventions(name, role):

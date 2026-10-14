@@ -5,6 +5,9 @@ import { Art } from '../art/Art';
 /** ?audit=1: show which supplier-form question stands behind each row and option. For Cadlete staff, never for customers. */
 export const AuditContext = createContext(false);
 
+/** Field ids that should pulse right now because they still need the customer (after "Use standard options" and similar). */
+export const FlashContext = createContext<ReadonlySet<string>>(new Set());
+
 /* ---------------- status pip ---------------- */
 
 const PIP: Record<FieldStatus, string> = { detected: 'bg-ok', check: 'bg-amber-500', needed: 'bg-need' };
@@ -140,10 +143,10 @@ export function ChipGroup({ options, value, suggested, confirmed, disabled, onPi
   ariaLabel: string;
 }) {
   const hasMore = options.some((o) => o.more);
-  const selectedIsMore = options.some((o) => o.more && o.value === value);
   const [expanded, setExpanded] = useState(false);
-  const showAll = expanded || selectedIsMore || !hasMore;
-  const list = showAll ? options : options.filter((o) => !o.more);
+  const showAll = expanded || !hasMore;
+  // A chosen option that normally sits under "More" stays visible next to the usual ones, so the row stays one line.
+  const list = showAll ? options : options.filter((o) => !o.more || o.value === value);
   return (
     <div role="radiogroup" aria-label={ariaLabel} className={`flex flex-wrap ${dense ? 'gap-1.5' : 'gap-2'}`}>
       {list.map((o) => (

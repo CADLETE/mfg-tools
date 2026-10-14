@@ -131,29 +131,3 @@ export function Art({ name, title }: { name: string; title?: string }) {
       return <Frame title={title}><rect x="8" y="12" width="48" height="24" rx="4" fill="#e6e6e6" /></Frame>;
   }
 }
-
-/** Hero illustration for the start screen: a stylised PCB drawn from scratch. */
-export function HeroBoard() {
-  return (
-    <svg viewBox="0 0 520 380" role="img" aria-label="Illustration of a printed circuit board" className="h-full w-full">
-      <defs>
-        <linearGradient id="hb-board" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#1f5f3a" /><stop offset="1" stopColor="#103f27" /></linearGradient>
-        <radialGradient id="hb-glow" cx=".5" cy=".5" r=".6"><stop offset="0" stopColor="#e8251a" stopOpacity=".35" /><stop offset="1" stopColor="#e8251a" stopOpacity="0" /></radialGradient>
-      </defs>
-      <ellipse cx="260" cy="200" rx="250" ry="170" fill="url(#hb-glow)" />
-      <g transform="translate(60 40) skewY(-6)">
-        <rect x="0" y="20" width="400" height="260" rx="18" fill="#0b2a19" />
-        <rect x="0" y="0" width="400" height="260" rx="18" fill="url(#hb-board)" stroke="#2f7d4f" strokeWidth="2" />
-        <g stroke="#e3b23c" strokeWidth="3" fill="none" strokeLinecap="round" strokeLinejoin="round" opacity=".9">
-          <path d="M30 60h90l30 30h110M30 110h60l24 24h160M30 160h140l20-20h140M30 210h200l30-30h110M120 60V30M250 90v-50M330 134V50M190 180v60" />
-        </g>
-        {[[30, 60], [30, 110], [30, 160], [30, 210], [120, 30], [250, 40], [330, 50], [190, 240], [370, 140], [370, 180], [370, 90]].map(([x, y]) => <circle key={`${x}${y}`} cx={x} cy={y} r="7" fill="#e3b23c" stroke="#0b2a19" strokeWidth="3" />)}
-        <rect x="140" y="90" width="120" height="90" rx="6" fill="#14171d" stroke="#3a3f4a" strokeWidth="2" />
-        {Array.from({ length: 8 }).map((_, i) => <g key={i}><rect x={150 + i * 14} y="80" width="6" height="10" fill="#c4cad1" /><rect x={150 + i * 14} y="180" width="6" height="10" fill="#c4cad1" /></g>)}
-        <circle cx="156" cy="106" r="4" fill="#e8251a" />
-        <text x="180" y="142" fill="#8c93a0" fontFamily="Poppins, sans-serif" fontWeight="700" fontSize="16" letterSpacing="3">CADLETE</text>
-        <g fill="#f4f4f2" fontFamily="Inter, sans-serif" fontSize="10" opacity=".8"><text x="44" y="46">VIN</text><text x="44" y="96">GND</text><text x="44" y="146">TX</text><text x="44" y="196">RX</text></g>
-      </g>
-    </svg>
-  );
-}

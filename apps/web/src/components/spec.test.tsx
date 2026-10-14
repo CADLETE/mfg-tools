@@ -6,7 +6,7 @@ import { makeT } from '../lib/i18n';
 import { Essentials } from './Essentials';
 import { SpecField } from './SpecField';
 import { SpecPage } from './SpecPage';
-import { AuditContext } from './ui/Controls';
+import { AuditContext, FlashContext } from './ui/Controls';
 
 const base: SessionView = SessionViewSchema.parse(golden);
 const t = makeT('en');
@@ -149,6 +149,23 @@ describe('material card', () => {
     expect(within(row).queryByRole('radio', { name: '3.2 mm' })).toBeNull();
     fireEvent.click(within(row).getByRole('button', { name: /More/ }));
     expect(within(row).getByRole('radio', { name: '3.2 mm' })).toBeInTheDocument();
+  });
+});
+
+describe('pending rows pulse', () => {
+  it('marks a row that is being pointed out, and not the others', () => {
+    render(<FlashContext.Provider value={new Set(['minTrackSpace'])}><SpecPage session={base} lang="en" t={t} busy={false} act={acts()} onStandard={vi.fn()} /></FlashContext.Provider>);
+    // the card holding the pointed-out row opens by itself
+    const row = document.querySelector('[data-field=minTrackSpace]') as HTMLElement;
+    expect(row).not.toBeNull();
+    expect(row).toHaveClass('flash-pending');
+    expect(row).toHaveAttribute('data-flash', 'true');
+    expect(document.querySelector('[data-field=outerCopper]')).not.toHaveClass('flash-pending');
+  });
+
+  it('does not pulse anything by default', () => {
+    render(<SpecPage session={base} lang="en" t={t} busy={false} act={acts()} onStandard={vi.fn()} />);
+    expect(document.querySelector('.flash-pending')).toBeNull();
   });
 });
 

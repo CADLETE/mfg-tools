@@ -57,7 +57,7 @@ function useTexture(canvas: HTMLCanvasElement | null) {
     if (!canvas) return null;
     const t = new THREE.CanvasTexture(canvas);
     t.colorSpace = THREE.SRGBColorSpace;
-    t.anisotropy = 8;
+    t.anisotropy = 16;
     t.needsUpdate = true;
     return t;
   }, [canvas]);
@@ -65,7 +65,7 @@ function useTexture(canvas: HTMLCanvasElement | null) {
   return tex;
 }
 
-function Board({ shape, faces, thickness }: { shape: BoardShape; faces: Faces; thickness: number }) {
+export function Board({ shape, faces, thickness }: { shape: BoardShape; faces: Faces; thickness: number }) {
   const [x0, y0, x1, y1] = shape.box as [number, number, number, number];
   const cx = (x0 + x1) / 2;
   const cy = (y0 + y1) / 2;
@@ -93,7 +93,9 @@ function Board({ shape, faces, thickness }: { shape: BoardShape; faces: Faces; t
   const topTex = useTexture(faces.top);
   const botTex = useTexture(faces.bottom);
   const diag = Math.hypot(x1 - x0, y1 - y0);
-  const lift = Math.max(0.015, diag * 0.0002);
+  // The picture sits a hair above the board. On a big board a hair is below what the depth buffer can tell apart, which flickers,
+  // so the gap grows with the board and the picture also gets a polygon offset.
+  const lift = Math.max(0.03, diag * 0.0006);
 
   return (
     <group rotation={[-Math.PI / 2, 0, 0]}>
@@ -102,12 +104,12 @@ function Board({ shape, faces, thickness }: { shape: BoardShape; faces: Faces; t
       </mesh>
       {topTex && (
         <mesh geometry={face} position={[0, 0, t / 2 + lift]}>
-          <meshPhysicalMaterial map={topTex} transparent alphaTest={0.02} roughness={0.42} clearcoat={0.35} clearcoatRoughness={0.4} side={THREE.FrontSide} />
+          <meshPhysicalMaterial map={topTex} transparent alphaTest={0.02} roughness={0.62} clearcoat={0.1} clearcoatRoughness={0.55} polygonOffset polygonOffsetFactor={-2} polygonOffsetUnits={-2} side={THREE.FrontSide} />
         </mesh>
       )}
       {botTex && (
         <mesh geometry={face} position={[0, 0, -t / 2 - lift]}>
-          <meshPhysicalMaterial map={botTex} transparent alphaTest={0.02} roughness={0.42} clearcoat={0.35} clearcoatRoughness={0.4} side={THREE.BackSide} />
+          <meshPhysicalMaterial map={botTex} transparent alphaTest={0.02} roughness={0.62} clearcoat={0.1} clearcoatRoughness={0.55} polygonOffset polygonOffsetFactor={-2} polygonOffsetUnits={-2} side={THREE.BackSide} />
         </mesh>
       )}
     </group>
@@ -189,11 +191,11 @@ export default function Board3D({ shape, faces, thickness, resetKey, step }: { s
         key={`${resetKey}-${step ? 'step' : 'fab'}`}
         dpr={[1, 2]}
         gl={{ antialias: true, alpha: true, preserveDrawingBuffer: false }}
-        camera={{ position: [0, diag * 1.35, diag * 0.9], fov: 35, near: 0.1, far: diag * 30 }}
+        camera={{ position: [0, diag * 1.35, diag * 0.9], fov: 35, near: Math.max(0.5, diag * 0.02), far: diag * 12 }}
         aria-label="3D board"
       >
-        <ambientLight intensity={step ? 1.6 : 1.1} />
-        <directionalLight position={[diag * 0.6, diag * 1.5, diag]} intensity={2.2} />
+        <ambientLight intensity={step ? 1.6 : 1.4} />
+        <directionalLight position={[diag * 0.6, diag * 1.5, diag]} intensity={step ? 2.2 : 1.7} />
         <directionalLight position={[-diag, -diag * 1.5, -diag * 0.6]} intensity={1.2} />
         {step ? (
           <>

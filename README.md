@@ -28,6 +28,7 @@ Open http://localhost:5173 and press "Use this sample", or drop your own Gerber 
 ```bash
 npm run test:all       # schema + web (vitest) and API (pytest)
 npm run test:api       # API only
+npm run samples:build    # rebuild the 10 complex sample boards from the pinned upstream commits (network)
 npm run capabilities:build   # re-read the supplier xlsx and regenerate the option catalogue
 npm run golive:check   # exits 1 until suppliers have confirmed every customer option
 npm run golive:report  # rewrites docs/CAPABILITY_CROSSCHECK.md
@@ -40,3 +41,5 @@ The tool is standalone and embed-ready: open it with `?embed=1&lang=de` to hide 
 
 ## Safety notes
 Uploaded files are untrusted: zips are extracted with path, symlink, size, count and ratio checks, and parsed in a separate process with a time limit. Sessions live in memory and on a temporary folder that is wiped on start and after 24 hours. Container sandboxing, virus scanning, accounts and a database are not part of Milestone 1.
+
+**Landing-page boards.** The rotating 3D boards on the start screen are real sample designs drawn from their own Gerbers into `apps/web/public/showcase/` (WebP textures + `manifest.json`, about 2.5 MB). To change the set, edit `SHOWCASE` in `apps/web/src/lib/showcase.ts`, run `npm run dev`, open `http://localhost:5173/?export=showcase` once, and commit the result. The exporter exists in development only.

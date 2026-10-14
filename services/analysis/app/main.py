@@ -43,6 +43,8 @@ SAMPLES = {
         "id": "olimex-esp32-devkit-lipo-rev-d",
         "name": "OLIMEX ESP32-DevKit-LiPo Rev D",
         "description": "Open-source ESP32 development board, 2 layers, designed in KiCad.",
+        "tag": "2 layers · simple",
+        "layers": 2,
         "licence": "Apache-2.0 (hardware), OLIMEX",
         "source": "https://github.com/OLIMEX/ESP32-DevKit-LiPo",
         "file": "olimex-esp32-devkit-lipo-rev-d.zip",
@@ -51,6 +53,8 @@ SAMPLES = {
         "id": "olimex-esp32-devkit-lipo-rev-d-3d",
         "name": "OLIMEX ESP32-DevKit-LiPo Rev D + 3D model",
         "description": "The same board with its STEP 3D model, to see components in the 3D view.",
+        "tag": "2 layers · STEP 3D model",
+        "layers": 2,
         "licence": "Apache-2.0 (hardware), OLIMEX",
         "source": "https://github.com/OLIMEX/ESP32-DevKit-LiPo",
         "file": "olimex-esp32-devkit-lipo-rev-d-with-3d.zip",
@@ -59,11 +63,36 @@ SAMPLES = {
         "id": "olimex-esp32-devkit-lipo-rev-c",
         "name": "OLIMEX ESP32-DevKit-LiPo Rev C",
         "description": "Earlier revision of the same board.",
+        "tag": "2 layers · simple",
+        "layers": 2,
         "licence": "Apache-2.0 (hardware), OLIMEX",
         "source": "https://github.com/OLIMEX/ESP32-DevKit-LiPo",
         "file": "olimex-esp32-devkit-lipo-rev-c.zip",
     },
 }
+
+def load_pack_samples(packs_dir: Path) -> dict[str, dict[str, Any]]:
+    """Complex real boards from fixtures/samples/manifest.json. A sample is listed only when its pack has been built."""
+    manifest = packs_dir / "manifest.json"
+    if not manifest.is_file():
+        return {}
+    out: dict[str, dict[str, Any]] = {}
+    for m in json.loads(manifest.read_text(encoding="utf-8"))["samples"]:
+        pack = packs_dir / "packs" / f"{m['id']}.zip"
+        if not pack.is_file():
+            continue
+        out[m["id"]] = {
+            "id": m["id"],
+            "name": m["name"],
+            "description": m["desc"],
+            "licence": m["licence"],
+            "source": f"https://github.com/{m['repo']}",
+            "tag": m["tag"],
+            "layers": m["layers"],
+            "path": str(pack),
+        }
+    return out
+
 
 VALID_USES = {"copper", "mask", "silk", "paste", "outline", "drill_pth", "drill_npth", "drill", "other"}
 VALID_SIDES = {"top", "bottom", "inner", "none"}
@@ -194,6 +223,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     app.state.store = store
     app.state.settings = cfg
     hits: dict[str, deque[float]] = defaultdict(deque)
+    catalogue_samples = {**SAMPLES, **load_pack_samples(cfg.packs_dir)}
 
     app.add_middleware(BodyLimitMiddleware, limit=cfg.limits.max_upload_bytes + 1024 * 1024, paths=("/api/sessions",))
     app.add_middleware(
@@ -306,8 +336,8 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         }
 
     @app.get("/api/samples")
-    def samples() -> list[dict[str, str]]:
-        return [{k: v for k, v in s.items() if k != "file"} for s in SAMPLES.values()]
+    def samples() -> list[dict[str, Any]]:
+        return [{k: v for k, v in s.items() if k not in {"file", "path"}} for s in catalogue_samples.values()]
 
     @app.post("/api/sessions", response_model=SessionView)
     async def create_session(request: Request, files: list[UploadFile] = File(...)) -> SessionView:  # noqa: B008
@@ -353,12 +383,12 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     @app.post("/api/sessions/from-sample/{sample_id}", response_model=SessionView)
     def from_sample(request: Request, sample_id: str) -> SessionView:
         rate_limit(request)
-        sample = SAMPLES.get(sample_id)
+        sample = catalogue_samples.get(sample_id)
         if not sample:
             raise HTTPException(404, detail={"error": "not_found", "message": "Unknown sample."})
         s = store.create()
         try:
-            stored = extract_zip(Path(cfg.samples_dir) / sample["file"], s.files_dir, cfg.limits)
+            stored = extract_zip(Path(sample["path"]) if "path" in sample else Path(cfg.samples_dir) / sample["file"], s.files_dir, cfg.limits)
             s.originals = {f.name: f.original for f in stored}
             analyse_session(s)
         except (UnsafeArchive, WorkerFailed):

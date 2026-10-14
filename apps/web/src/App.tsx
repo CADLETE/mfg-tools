@@ -6,14 +6,17 @@ import { Essentials } from './components/Essentials';
 import { ReviewSheet } from './components/ReviewSheet';
 import { Shell } from './components/Shell';
 import { SpecPage } from './components/SpecPage';
-import { AuditContext } from './components/ui/Controls';
+import { AuditContext, FlashContext } from './components/ui/Controls';
 import { StartScreen, type QuickStart } from './components/StartScreen';
 import { ApiError, api } from './lib/api';
 import { parseAllowedOrigins, readContext, startHeightReporter } from './lib/embed';
 
 /** Options are only final once suppliers have confirmed them (see docs/CAPABILITY_CROSSCHECK.md). Set VITE_GO_LIVE=1 at that point. */
 const PREVIEW = import.meta.env.VITE_GO_LIVE !== '1';
+const NO_FLASH: ReadonlySet<string> = new Set();
+const FLASH_MS = 5000;
 import { errorText, makeT } from './lib/i18n';
+import { ensureVisible, pendingIds } from './lib/pending';
 
 export default function App() {
   const ctx = useMemo(() => readContext(window.location.search, navigator.language), []);
@@ -29,6 +32,8 @@ export default function App() {
   const [audit, setAudit] = useState(ctx.audit);
   const [name, setName] = useState('');
   const specRef = useRef<HTMLDivElement>(null);
+  const [flash, setFlash] = useState<ReadonlySet<string>>(NO_FLASH);
+  const flashTimer = useRef<number | undefined>(undefined);
   const [specSeen, setSpecSeen] = useState(false);
 
   useEffect(() => {
@@ -108,6 +113,19 @@ export default function App() {
     }, open);
 
   /** Confirms the green (detected) rows of every card in turn. */
+  /** Makes the rows that still need the customer pulse (all of them, or one card's, or just the next one) and brings the first into view. */
+  const showPending = (v: SessionView, group?: string, firstOnly = false) => {
+    let ids = pendingIds(v, group);
+    if (firstOnly) ids = ids.slice(0, 1);
+    window.clearTimeout(flashTimer.current);
+    setFlash(ids.length ? new Set(ids) : NO_FLASH);
+    if (ids.length) {
+      window.setTimeout(() => ensureVisible(ids[0]!), 200); // after a collapsed card has opened
+      flashTimer.current = window.setTimeout(() => setFlash(NO_FLASH), FLASH_MS);
+    }
+  };
+  useEffect(() => () => window.clearTimeout(flashTimer.current), []);
+
   const confirmDetected = () =>
     run(async () => {
       let v = session!;
@@ -116,7 +134,7 @@ export default function App() {
         if (has) v = await api.confirmGroup(v.id, g.id);
       }
       return v;
-    }, apply);
+    }, (v) => { apply(v); showPending(v); });
 
   const act = {
     edit: (id: string, value: Answer) => run(() => api.edit(sid, id, value), apply),
@@ -168,14 +186,14 @@ export default function App() {
               onAssign={(n, use, side) => run(() => api.assignRole(sid, n, use, side), apply)}
             />
           </div>
-          <Essentials session={session} lang={lang} t={t} busy={busy} act={act} onStandard={(g) => run(() => api.acceptStandard(sid, g), apply)} />
+          <Essentials session={session} lang={lang} t={t} busy={busy} act={act} onStandard={(g) => run(() => api.acceptStandard(sid, g), (v) => { apply(v); showPending(v, g); })} />
         </div>
 
         <div ref={specRef} className="mt-6 scroll-mt-4">
-          <SpecPage session={session} lang={lang} t={t} busy={busy} act={act} onStandard={(g) => run(() => api.acceptStandard(sid, g), apply)} />
+          <SpecPage session={session} lang={lang} t={t} busy={busy} act={act} onStandard={(g) => run(() => api.acceptStandard(sid, g), (v) => { apply(v); showPending(v, g); })} />
         </div>
       </div>
-      <ActionBar session={session} t={t} busy={busy} onConfirmDetected={confirmDetected} onReview={() => setReview(true)} hint={!specSeen} onHint={() => specRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })} />
+      <ActionBar session={session} t={t} busy={busy} onConfirmDetected={confirmDetected} onShowLeft={() => showPending(session, undefined, true)} onReview={() => setReview(true)} hint={!specSeen} onHint={() => specRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })} />
       {review && (
         <ReviewSheet session={session} lang={lang} t={t} busy={busy} snapshot={snapshot} onClose={() => setReview(false)} onStartOver={startOver}
           onFinalize={(tick) => run(() => api.finalize(sid, tick), (snap) => { setSnapshot(snap); setSession({ ...session, finalized: true }); })} />
@@ -185,7 +203,9 @@ export default function App() {
 
   return (
     <AuditContext.Provider value={audit}>
-      <Shell lang={lang} setLang={setLang} t={t} onNew={startOver} embed={ctx.embed}>{content}</Shell>
+      <FlashContext.Provider value={flash}>
+        <Shell lang={lang} setLang={setLang} t={t} onNew={startOver} embed={ctx.embed}>{content}</Shell>
+      </FlashContext.Provider>
     </AuditContext.Provider>
   );
 }

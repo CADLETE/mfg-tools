@@ -3,7 +3,7 @@ import { ART, NESTED, PRIMARY, TILES } from '../lib/layout';
 import { optionLabel } from '../lib/format';
 import type { T } from '../lib/i18n';
 import { useContext } from 'react';
-import { AuditContext, ChipGroup, ConfirmTick, HelpTip, InfoNote, NumberBox, Row, StatusPip, TextBox, TileGroup, type ChipOption } from './ui/Controls';
+import { AuditContext, FlashContext, ChipGroup, ConfirmTick, HelpTip, InfoNote, NumberBox, Row, StatusPip, TextBox, TileGroup, type ChipOption } from './ui/Controls';
 
 export interface Acts {
   edit: (id: string, value: Answer) => void;
@@ -46,6 +46,7 @@ function withMore(field: CatalogueField, chip: ChipOption, all: ChipOption[]): C
 
 export function SpecField({ field, session, lang, t, busy, act, sizeSibling, compact }: Props) {
   const audit = useContext(AuditContext);
+  const flashing = useContext(FlashContext).has(field.id);
   const state = session.state;
   const fv = state[field.id]!;
   const visible = isVisible(field, state);
@@ -147,7 +148,7 @@ export function SpecField({ field, session, lang, t, busy, act, sizeSibling, com
     : null;
 
   return (
-    <div data-field={field.id} data-state={disabledRow ? 'disabled' : confirmed ? 'confirmed' : fv.status}>
+    <div data-field={field.id} data-state={disabledRow ? 'disabled' : confirmed ? 'confirmed' : fv.status} data-flash={flashing || undefined} className={flashing ? 'flash-pending' : undefined}>
       <Row label={label} help={help} nested={nested} disabled={disabledRow} pip={pip} compact={compact}
         audit={audit && (
           <span className="ml-2 font-mono text-[10px] font-normal text-hint">

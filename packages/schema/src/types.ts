@@ -237,6 +237,9 @@ export const SampleSchema = z.object({
   description: z.string(),
   licence: z.string(),
   source: z.string(),
+  /** One line for the picker, for example "6 layers · FPGA · 664 holes". */
+  tag: z.string().optional(),
+  layers: z.number().int().optional(),
 });
 export type Sample = z.infer<typeof SampleSchema>;
 

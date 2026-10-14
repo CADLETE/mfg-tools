@@ -162,6 +162,8 @@ _NAME_RULES: list[tuple[re.Pattern[str], Role]] = [
     (re.compile(r"toppaste"), Role("paste", "top")),
     (re.compile(r"bottompaste"), Role("paste", "bottom")),
     (re.compile(r"boardoutline"), Role("outline")),
+    # documentation layers that some tools export next to the Gerbers (OrangeCrab "Drawing", Altium/KiCad "Assembly" and "Fab")
+    (re.compile(r"[-_.](drawings?|dwgs?|assembly|fabrication|user[._]?(drawings|comments))\b"), Role("other")),
     (re.compile(r"drill_npth|npth_through"), Role("drill_npth")),
     (re.compile(r"drill_pth|pth_through"), Role("drill_pth")),
 ]
@@ -196,7 +198,15 @@ def role_from_filename(name: str) -> Role | None:
             if role.use == "copper" and role.side == "inner":
                 return Role("copper", "inner", int(m.group(1)) + 1)
             return role
-    return _EXT_RULES.get(ext)
+    if ext in _EXT_RULES:
+        return _EXT_RULES[ext]
+    # Inner layers numbered by extension: Protel ".G1"/".G5" (first inner layer is G1) and the Lion Circuits / EasyEDA style
+    # ".G2L"/".G5L" (INNER_2.G2L is copper layer 2). Only the order matters: copper layers are renumbered afterwards.
+    m = re.fullmatch(r"g(\d{1,2})(l?)", ext)
+    if m:
+        n = int(m.group(1))
+        return Role("copper", "inner", n if m.group(2) else n + 1)
+    return None
 
 
 def classify(files: list[tuple[StoredFile, bytes]], overrides: dict[str, Role] | None = None) -> list[DetectedFile]:

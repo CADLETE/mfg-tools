@@ -18,6 +18,10 @@ Why Cadlete can beat JLCPCB/PCBWay on service: ask DFM questions up front, so cu
 
 Build order of the whole product: viewer and package ingest, then analysis, then spec confirmation, then DFM questions, then quote, then supplier shortlisting, then automatic RFQs.
 
+**Beyond the quote (added October 2026):** the product is a complete manufacturing lifecycle tool, not only a viewer and quoting tool. Customers get a free account, save designs and track every order; suppliers get a portal (or one-tap email links) to acknowledge, update milestones and upload reports and photos; Cadlete admins can do everything on a supplier's behalf. Every order becomes a traceable dossier. See section 14.
+
+**Positioning (owner, October 2026).** Cadlete is not a fabrication-only shop. The promise is a board that arrives working: fabricated, assembled, firmware flashed, fully QA/QC tested and delivered DDP to the customer's door, in an enclosure or complete box build where needed, by an in-house engineering team with IP protection. Anyone can sell cheap, quick bare boards; Cadlete sells reliable, validated, working product. The tool is also positioned as an **AI-powered PCB quote and DFM tool**, not just a viewer or a fabrication order form. The landing page leads with both messages (decision D23). Note: the AI backend (quote model, DFM model, supplier-data reference set) is not built yet; until it is, the AI claim is a promise about the product direction and should be released with the preview banner.
+
 **Scope now:** electronics, PCB **fabrication** first. Assembly (BOM/pick-and-place quoting) follows once fabrication works; the viewer still ingests BOM and pick-and-place early so the package is complete. Mechanical (CNC, 3D printing, sheet metal) is a separate tool with its own checks and is deferred, since it is a huge effort.
 
 ---
@@ -43,6 +47,12 @@ Build order of the whole product: viewer and package ingest, then analysis, then
 | D15 | **The supplier capability form is the source of truth for every option a customer can pick.** Each option is linked to a question ID and tick-box in the xlsx, checked when the catalogue is generated. What PCBWay, JLCPCB and XOR show but the form does not ask is removed from the customer UI and listed under `notInForm` until the form asks it. **The tool does not go live until suppliers have confirmed coverage** (`npm run golive:check`). | Suppliers return exactly this form and the quote logic reads their answers. An option outside it cannot be matched to a supplier. |
 | D16 | **Minimal layout: big viewer, few essentials beside it, details below.** Viewer left, sized to the window on desktop so it is fully visible without scrolling (full screen with Esc to exit), essentials panel right (board type, size, quantity, layers only), six cards underneath (Material and thickness open first, then the five detail cards, collapsed, showing their current choices), and an always-visible bottom bar for progress and the review button. | Matches how JLCPCB, PCBWay and XOR users work, and removes the cramped 400 px viewer. |
 | D17 | **Show the customer's own STEP model.** If the upload contains a STEP file, the 3D view shows that model with its components (toggle back to the Gerber-built board). Read in the browser with OpenCascade (`occt-import-js`). | The STEP is the realistic design the customer made. |
+| D18 | **One order, one append-only timeline** shared by customer, supplier and Cadlete admin, each with its own view. | Single source of truth and traceability, no double entry. |
+| D19 | **Cadlete can act on behalf of a supplier** (portal, email or phone updates entered by an admin, channel recorded). | Small shops will not always log in. |
+| D20 | **Suppliers can update without a password** via signed one-tap email links scoped to one order. | Lowest possible effort for the supplier. |
+| D21 | **Release sends the same frozen, hashed package by email and in the portal**, after a recorded payment-received gate. | Both sides can prove they hold the same version. |
+| D22 | **Milestones are templates and generic**, so the mechanical tool reuses the engine. | Avoids a rewrite later. |
+| D23 | **The landing page leads with the end-to-end promise** (fabricate, assemble, flash firmware, QA/QC test, box build, deliver DDP, working) and with an AI-powered quote and DFM tool, and contrasts itself with fabrication-only shops without naming them. | This is Cadlete's difference. Price and speed alone is a race against bare-board sellers. |
 
 ---
 
@@ -61,6 +71,8 @@ Step 3  DFM questions      Yes/No checkbox + optional note per question, shown w
 Step 4  Mark final         locks a versioned spec snapshot, sends to the Cadlete review queue,
                            Cadlete shortlists suppliers internally
 ```
+
+After step 4 the order continues in the lifecycle described in section 14 (payment, release to the supplier, production tracking, delivery, dossier).
 
 Step 2 keeps the board visible next to the form. The customer can contact Cadlete at any time, but that happens outside the form; no field is ever left open inside it.
 
@@ -367,6 +379,9 @@ Staged approach.
 ### Phase 7: Full automation (later)
 Auto-send RFQs with no human step, auto-accept supplier replies above an extraction-confidence threshold, instant firm quote and order for in-distribution designs.
 
+### Phases 8 to 12: accounts, orders, supplier portal
+See section 14.14.
+
 ### Later
 Assembly quoting and stencil; flex and rigid-flex; AI reading of fab notes and stack-up with plain-language help; evidence highlighting; native ODB++, IPC-2581 and KiCad input; in-CAD quoting (Xometry offers add-ins for SolidWorks, Fusion and Onshape; a KiCad/Altium equivalent is an idea); the mechanical tool.
 
@@ -438,6 +453,25 @@ Differences from the plan above worth knowing:
 
 Tests: 58 schema, 34 web, 107 API. The browser smoke test (`apps/web/e2e/smoke.sh`) also checks full screen and Esc.
 
+## 12.3 Sample boards, competitor check and what to build next (October 2026)
+
+**Ten complex sample boards** (`fixtures/samples/`, listed on the landing page under one "Try Sample Boards" button, with the three Olimex boards): chosen from `docs/Quote_Dataset_Index.xlsx` for clear open licences and real complexity, 4 to 8 layers, up to about 3,000 holes. ULX3S (QC-15), OrangeCrab (QC-16, BGA and DDR3), LibreVNA (QC-17, RF, 2,972 holes), ButterStick (QC-18, 8 layers), LuckFox Core3506 (QC-14), i.MX6ULL (QC-21), Olimex i.MX8M Plus SOM (QC-22) and SOM-EVB (QC-20), Raspberry Pi CM5 carrier (QC-24, odd layer names), Easyduino ESP32-S3 (QC-07, with a 20 MB STEP model). `QC-nn` is the case ID in sheet 11 of the Quotetracker form, so a quote recorded for a case can be reproduced in the tool. Packs are built from pinned upstream commits by `npm run samples:build` and licences are kept next to them (GPL-3.0, MIT, Apache-2.0, CERN-OHL variants). The tests load every pack through the real pipeline and compare layers, board size and smallest drill with the dataset; they agree, except OrangeCrab's size, where the dataset reports the whole stack (50.5 x 25.2 mm) and the outline is 50.8 x 22.86 mm. Two parser gaps found by this work are fixed: documentation layers (`Drawing`, `Assembly`) and numbered inner layers by extension (`.G2L`, `.G5`). Not in the dataset: heavy copper, flex, aluminium or Rogers boards, and no BOM with MPNs for several boards.
+
+`CADLETE_PCB_Supplier_Capability_Form_Quotetracker.xlsx` (Downloads) is the same supplier form plus a quote log, a price comparison and the 24 quote cases. It is the human-side version of the Phase 5c quote ledger. Decision needed: make it the form in `docs/` when it is final.
+
+**Competitor check** (JLCPCB, PCBWay, Lion Circuits, Microplacer): see `docs/research/competitor-capability-gap-check.md`. Short version: no core option is missing; the gaps are services (price, assembly quote, DFM report, cart) and a list of limits to add to form version 2, with Lion Circuits' multiple service tiers as the new concept. Lion Circuits' filled form is expected next and should be the first one imported.
+
+**What to build next, in order**
+
+1. **Supplier data layer.** Importer from the filled form (xlsx to `SupplierCapability` JSON), the coverage report that feeds `golive:check`, service tiers per supplier, and the quote ledger seeded from the Quotetracker. Everything else leans on it: the go-live gate, shortlisting, the price. First input: Lion Circuits' form.
+2. **Indicative price and lead-time panel (Phase 5b).** Formula from the rate card and lead-time sheet, quantity breaks, currency and country selector, Standard and Express, shown beside the viewer; clearly labelled indicative; falls back to "we will quote within hours" for unusual designs. Test against the 24 quote cases. Depends on step 1 for its numbers (rate card, lead times, real quotes), but the engine and the panel can be built in parallel against placeholder data and the quotes logged in the Quotetracker; they only become trustworthy once at least one filled supplier form (Lion Circuits first) and some logged quotes are in.
+3. **DFM v1 (Phase 4).** Measured checks from the Gerbers (smallest track and space, drill aspect ratio, annular ring, copper to edge, via-in-pad candidates, impedance hints) plus the Yes/No question bank shown with the price. The 10 sample boards are the validation set.
+4. **Accounts and persistence (Phase 8).** Free login, saved designs and versions, drafts; needs the hosting, database and login decision, so decide soon even though the build can follow step 2.
+5. **Orders, release and admin console (Phase 9)**, then the **supplier portal (Phase 10)** and the customer tracker (Phase 11), as in section 14.
+6. **Assembly path.** BOM and placement-file ingest and viewer, assembly and stencil quote. All four competitors lead with it and the dataset has BOMs for every board and placement files for most. After fabrication quoting works (D11).
+7. **Viewer polish and GRX spike.** Still outstanding from Milestone 1: the GRX comparison, a measuring ruler, highlight-on-click for evidence, and real product photos.
+8. **Housekeeping.** Native German review, CI for the browser smoke test, a penetration test before any public launch.
+
 ---
 
 ## 13. Open questions (none block Phase 0 or 1)
@@ -451,6 +485,198 @@ Tests: 58 schema, 34 web, 107 API. The browser smoke test (`apps/web/e2e/smoke.s
 7. Budget ceiling for a paid analysis or pricing API, and whether sending customer designs to a third party is acceptable under Cadlete's confidentiality commitments.
 8. v1 panel options: include "single" and "panel by supplier" now and add customer panels later? (recommended)
 9. Shipping in v1: destination country only until supplier shipping data exists? (recommended)
+10. Order lifecycle and supplier portal: seven decisions were made in October 2026 (section 14.12). Still open: reminder cadence, delivery address with a blind supplier, and which suppliers are on credit terms.
+
+---
+
+## 14. Order lifecycle, customer accounts and the supplier portal
+
+Added October 2026 at the owner's request. This extends the product from "viewer and quote" to **one end-to-end manufacturing record**: a customer uploads and saves a design, we quote it, release it to a supplier, and everyone sees the same live, traceable order until the boards are delivered and the test evidence is on file. PCB first; the same engine is meant to carry mechanical parts later (so milestones are templates, not hard-coded PCB steps).
+
+### 14.1 Principles
+
+1. **One order, one timeline.** Every fact about a build (release, payment events, each production step, photo, report, approval, message) is an event on a single append-only timeline. Customer, supplier and Cadlete see different *views* of the same data; nothing is typed twice.
+2. **Simple for the person who has the least time.** A small shop must be able to answer "where is order X?" in two taps from an email, without a password. Everything beyond that is optional.
+3. **Cadlete can do everything the supplier can.** Cadlete admins can update any milestone, upload any document and approve any gate *on behalf of* a supplier (after a phone call or email). Every entry records who, through which channel (portal, email, phone, admin) and when.
+4. **Evidence beats status.** A milestone can carry a photo, a report or a note. Reports we find in competitor forums say status labels can lag reality, so key milestones can require a photo or document, and timestamps are the supplier's confirmed times.
+5. **Visibility is a flag on each item, not a separate system.** Each milestone, document and photo has a "visible to customer" flag with a sensible default per type. Cadlete flips it where needed.
+6. **Traceability is the by-product, not extra work.** The order record is the device history record: design version, spec snapshot, package hash, BOM, supplier, dates, test results, firmware, deviations.
+
+### 14.2 Three roles and what each sees
+
+| | Customer | Supplier | Cadlete admin |
+|---|---|---|---|
+| Account | Free login, free saving (email link or Google, no password needed) | Invited by Cadlete, MFA | Staff SSO |
+| Designs | Own designs, versions, specs, quotes | Only the package of orders released to them | All |
+| Orders | Own orders, milestone timeline, photos and reports marked visible | Only orders released to them: package download, spec, payment status, checklist, messages | All orders, all suppliers, all quotes, margins |
+| Can write | Approve or reject a quote, answer questions, request a change | Update milestones, upload documents and photos, add notes, request approvals, mark counts (passed X of N) | Everything, on behalf of anyone; set visibility; hold or cancel |
+| Never sees | Supplier identity, cost, margin, internal notes, other suppliers' quotes | Customer identity (never), price Cadlete charges, other suppliers | n/a |
+
+The customer sees one counterpart (Cadlete), as on Spanflug and MakerVerse. **Decided: the supplier never sees the customer's identity** (name, company, contact, address on any supplier-facing screen, email or file). Cadlete is the only counterpart. Supplier-facing documents (spec sheet, package, labels, packing list) carry the Cadlete order number and no customer details; metadata in files is stripped on release. Practical follow-up: goods ship to Cadlete (or to a consignee we name), not straight to the customer, unless a case is agreed otherwise.
+
+### 14.3 The journey: order states
+
+Coarse **order states** (shown as one progress bar to the customer):
+
+`Draft` (saved design) → `Spec confirmed` → `Quote requested` → `Quoted` → `Accepted` → `Payment received` → `Released to supplier` → `In production` → `Shipped` → `Delivered` → `Closed`.
+Side states: `On hold`, `Cancelled`, `Disputed`, `Rework`.
+
+1. **Match.** Cadlete shortlists suppliers whose capability form covers the confirmed spec (Phase 6) and sends each an **RFQ** (spec, package, quantity, lead-time and price request, reply by portal, link or email).
+2. **Quote.** Supplier replies with price, lead time and validity. Cadlete picks one, adds margin, and quotes the customer (Phase 5).
+3. **Two payment gates, both must be passed before release** (decided October 2026). Both are events on the order and the supplier sees both on the portal:
+   - *Gate 1, customer to Cadlete:* `Payment sent` (customer or admin) → `Payment received` (admin confirms).
+   - *Gate 2, Cadlete to supplier:* `Payment sent` (admin, with reference), after gate 1; the supplier can confirm `Payment received` in one tap, which is informational and does not block anything. If an order is on credit terms with a given supplier, an admin marks gate 2 `Waived per terms` with a logged reason, so no order is ever stuck.
+   Only when **both gates are passed** is the manufacturing order released and does production start. (The earlier RFQ package for quoting is separate and is not the release package.)
+   **Payments are recorded manually by a Cadlete admin at first** (status, reference, date); a payment provider comes later.
+4. **Release** (only after both gates). The day the order is released, the supplier receives the **same package twice**: a zip by email and in the portal. The package is frozen: Gerbers, drill, BOM, pick-and-place, stack-up, spec sheet PDF, DFM answers, assembly notes, plus a manifest with a SHA-256 hash of every file and of the zip. The portal and the email carry the same hash so both sides can prove they hold the same version. Release records who, when, the email message ID and the supplier's acknowledgement.
+5. **Acknowledge.** Supplier clicks "Order received" (or replies to the email; Cadlete logs it). Order becomes `In production`.
+6. **Build.** Supplier works through the milestone checklist (14.4), with approvals where needed (14.5).
+7. **Ship, deliver, close.** Tracking number and carrier on the order; customer is notified; final documents are filed; order closes into the archive.
+
+### 14.4 Production milestones (templates, not code)
+
+A milestone has: name, status (`To do`, `In progress`, `Done`, `Blocked`, `Not needed`), timestamp, actor, channel, optional note, optional attachments, optional counts, `visible to customer`. Templates are chosen when the order is created from its content (fabrication only, with assembly, turnkey) and can be edited per order. The supplier sees every step. **The customer sees only 3 to 4 basic milestones by default, whichever apply to that order** (decided October 2026): *PCB fabrication started*, *PCB assembly started*, *PCB firmware flashing / testing started*. The overall order state bar (14.3) also shows Shipped and Delivered. Cadlete can switch any other milestone, photo or document to visible per order.
+
+**Fabrication**
+- Files received and checked (CAM review done, engineering questions raised and answered)
+- Material and jobs loaded → **PCB fabrication started** (customer-visible). Detail steps (inner layers, drilling, plating, imaging and etch) are supplier-only
+- Stencil made (if ordered)
+- Solder mask, silkscreen and surface finish done
+- Routing / V-score done; electrical test done (passed X of N)
+- Final inspection done; photos uploaded (bare boards, top and bottom)
+- Packed
+
+**Components (if turnkey or kitted)**
+- BOM parts ordered; BOM parts arrived at the assembler (shortages and substitutions raised as approvals, 14.5)
+
+**Assembly (if ordered)**
+- Reels and feeders loaded
+- SMT assembly started → **PCB assembly started** (customer-visible); SMT assembly complete
+- Reflow, through-hole, rework (supplier-only detail)
+- AOI done; X-ray done (if BGA/QFN; report attached)
+- Assembly photos uploaded
+
+**Test, firmware, QA/QC**
+- **PCB firmware flashing / testing started** (customer-visible; whichever applies to the order starts first)
+- Firmware programmed on sample → *Cadlete approval gate* → firmware programmed on all (programmed X of N)
+- Functional test done (passed X of N, failed Y)
+- QA/QC passed or failed with the failure report, RCA if failed, and certificate of conformity
+
+**Shipping**
+- Shipped (carrier, tracking, ship date) → Delivered
+
+Counts (X of N passed) are a first-class field on any milestone, because "12 of 20 tested" is the most-asked question. Each milestone can carry an **expected date** set at release; the system compares it with reality to drive reminders and on-time statistics.
+
+Keep it small: a template should stay under about 15 lines for the supplier. Detail steps are optional and hidden behind "Show detail".
+
+### 14.5 Approval gates and questions
+
+- **Approval request:** a supplier sends Cadlete an item to validate before they continue (a CAM question, the first assembled board, a firmware sample, a part substitution, a deviation). It is a request with attachments; Cadlete answers `Approved`, `Rejected` or `Needs change` with a note; the answer is on the timeline. **Approvals are between supplier and Cadlete only; the customer takes no part in them** (decided October 2026) and only gets the visibility described in 14.4.
+- **Hold points:** a template can mark a milestone as "cannot start until the earlier approval is approved". Example: firmware flashing on all boards waits for the sample approval. Default is a soft warning, not a hard block, so a phone-approved case is never stuck; an admin can override and the override is logged.
+- **Questions and messages:** a message thread per order (supplier and Cadlete only; never shown to the customer). Email replies to the notification address are appended to the thread.
+
+### 14.6 Documents and photos
+
+Attached to an order or to a specific milestone; supplier, customer and admin uploads are all kept.
+
+- **Types:** test report, AOI report, X-ray report, ICT/functional test log, failure report, **RCA**, certificate of conformity, material certificate, IPC class report, microsection report, ionic contamination report, firmware image and its checksum, inspection report, packing list, other.
+- **Photos:** completed bare boards, assembled boards, labelled packaging, defects. A suggested shot list per template (for example "bare board top", "bare board bottom", "assembled top", "defect close-up").
+- **Formats:** PDF, Word, Excel, CSV, images, zip, firmware binaries; size and count limits; malware scan on every upload; originals kept, previews generated.
+- **Rules:** versioned (a re-upload keeps the old one), never deleted by a supplier (they can mark one superseded), each file has a hash, uploader, time and a visibility flag. Everything is **internal by default**; Cadlete flips the visibility flag on the photos, test summaries, certificates and reports it wants the customer to see (decided October 2026: share only what is useful, case by case).
+
+### 14.7 Traceability: the order dossier
+
+Opening an order (or a design version) shows one page with everything needed years later:
+
+- **What was built:** design name and version, the confirmed `BoardSpec` snapshot, the frozen package with hashes, BOM revision and the BOM actually used (substitutions approved), assembly drawing and notes.
+- **Who and when:** supplier, release date, milestone dates, ship and delivery dates.
+- **Evidence:** every test result, AOI/X-ray report, RCA, certificate and photo, grouped by milestone.
+- **Changes:** deviations and approvals; for a new version of the same design, a **what changed** summary (files added or changed by hash, spec fields that differ, BOM lines that differ).
+- **Search:** by customer, design, version, date, supplier, status, serial or lot, text in notes. "Show me every build of design X" and "everything we ever built with supplier Y with a failed test" are one query each.
+
+Designs are saved in the customer's account with **versions**: each upload creates a version; a version links to its spec snapshot, quotes and orders. Saving is free. A customer can reorder an earlier version in two clicks, which re-runs quote and release with the same frozen package.
+
+### 14.8 Update channels (the supplier may never log in)
+
+| Channel | How it works |
+|---|---|
+| Portal | Supplier logs in, ticks milestones, uploads files |
+| **One-tap email link** | Every reminder email has a signed, single-order link ("Mark: stencil made / in fabrication / shipped") that opens a page with big buttons and an upload box, no password. Links expire and are scoped to one order and one supplier user |
+| Reply by email | Replies and attachments to the order's address land in an **inbound queue**. AI proposes the update ("fabrication in progress, 3 of 5 boards passed test, attached report") and a Cadlete person confirms with one click. Unconfirmed mail is never applied automatically at first |
+| Phone or message | A Cadlete admin enters it on the order, channel `phone`, with a note |
+| Admin edit | Cadlete updates the order directly (`updated by Cadlete on behalf of <supplier>`) |
+
+Everything lands in the same append-only event log. The customer view and the dossier show the confirmed result, not the channel.
+
+**Reminders:** while an order is `In production`, the system sends the supplier a status request on a schedule (default every 4 days, configurable per order and supplier) and also when an expected date passes. A reminder says exactly what is open ("Stencil: due 12 Oct. Fabrication: due 15 Oct.") and links to the one-tap page. If there is no response after two reminders, it is flagged for a Cadlete admin to phone. Customers get a notification only when one of their 3 to 4 visible milestones changes, and no reminders. Cadlete admins are alerted when a supplier is silent after two reminders or an expected date has passed.
+
+### 14.9 Screens (kept to the minimum)
+
+**Supplier portal**
+1. **Orders inbox:** "Needs your action" first (new release to acknowledge, payment to confirm, approval answered, reminder due), then in progress, then done. Big status chips; works on a phone.
+2. **Order page:** top: order number, quantity, spec summary, due date, payment status (customer-paid and Cadlete-paid, with "Confirm received"). Left: package download (and "emailed on <date>"). Centre: the milestone checklist with notes, counts, photo and file buttons. Right: approval requests and the message thread.
+3. **RFQ page:** the quote request with the spec and files and a form that matches sheet 11 of the capability form (price, lead time, validity).
+4. **Profile:** capability form answers (sheet data) kept current, contacts, reminder preferences.
+
+**Customer**
+1. **My designs:** saved designs with thumbnails, versions, last quote and order status. Free to save.
+2. **Design page:** viewer, spec, versions and "what changed", quotes, orders, reorder.
+3. **Order tracker:** the order state bar (Accepted, Payment received, In production, Shipped, Delivered), the 3 to 4 visible milestones that apply, expected delivery, and any photos or reports Cadlete marked visible. Read-only: visibility only, no approvals.
+
+**Cadlete admin**
+1. **Orders board:** every order by stage, overdue and silent orders highlighted, filter by supplier, customer, date.
+2. **Order console:** edit anything, set visibility, log a phone update, answer approvals, hold, cancel.
+3. **Inbound queue:** supplier emails waiting to be turned into updates.
+4. **Supplier scorecard:** quote response time, on-time delivery, first-pass yield or reject rate, update responsiveness, price vs. quote. This feeds shortlisting (Phase 6).
+
+### 14.10 Data model (additions to section 9)
+
+`Organization` (customer or supplier) and `User` with role; `Design` and `DesignVersion` (files, package hash); `SpecSnapshot` (exists); `Rfq`, `Quote` (exist in Phase 5); `Order` (links a version, a snapshot, an accepted quote, a supplier, a state); `PaymentEvent` (leg, sent or received, amount, reference, actor); `Release` (package hash, email message ID, portal acknowledgement); `MilestoneTemplate` and `Milestone` (status, expected date, counts, visibility); `StatusEvent` (**append-only log**: actor, channel, time, before and after, note); `Document` and `Photo` (hash, type, visibility, version, milestone link); `ApprovalRequest`; `Message`; `Reminder`; `Notification`; `AuditLog`. State is derived from the event log, and the current view is a projection of it, so nothing can be silently changed. Postgres plus an object store with signed expiring links; no files in the database.
+
+### 14.11 Security and confidentiality
+
+- Strict per-order scoping: a supplier can read only orders released to them; a customer only their own; tests prove it.
+- Package and document downloads use signed, expiring links; every download is logged.
+- Supplier uploads are malware-scanned; filenames sanitised; previews generated in a sandbox (same rules as section 9).
+- MFA for suppliers and staff; magic links are single-use or short-lived and scoped to one order.
+- Customer designs stay confidential (ISO 27001 claim, NDA with suppliers). Data location and retention: GDPR for German customers, India's DPDP Act for Indian ones; keep manufacturing records for the agreed retention period and delete designs on request where allowed.
+- The audit log is append-only and exportable.
+
+### 14.12 Decisions
+
+**Decided (October 2026, owner):**
+1. The supplier never sees the customer's identity.
+2. Two payment gates must both pass before release and production start: customer payment received, then Cadlete's payment to the supplier sent (waivable per terms with a logged reason).
+3. Payments are recorded manually by a Cadlete admin at first.
+4. The customer sees 3 to 4 basic milestones, whichever apply: PCB fabrication started, PCB assembly started, PCB firmware flashing / testing started. Everything else is internal unless Cadlete flips it.
+5. The customer takes no part in approvals; they only get visibility.
+6. Hold points: soft, with a logged admin override (to be revisited).
+7. Hosting, database and login provider: decided later; design for one deployable with role-based access.
+
+**Still open:**
+- **Reminder cadence.** Proposed: the *supplier* gets a status request every 4 days while an order is in production, plus one when an expected date passes; the *Cadlete admin* is alerted after two unanswered reminders; the *customer* gets no reminders, only a notification when one of their visible milestones changes. Confirm or change the 4 days (and whether it differs per supplier or per order).
+- **Delivery address.** With the supplier blind to the customer, confirm that goods ship to Cadlete (or a named consignee) first.
+- **Credit terms.** Which suppliers, if any, are on credit terms (gate 2 waived)?
+
+### 14.13 What the references do (checked October 2026, public pages only)
+
+- **JLCPCB:** Order History with a file-review status and an order status, an order detail page with a **Production Progress** view reported to show a timestamp per production step, and a published definition of "build time" (start of physical production to finished). Shipping tracking arrives by email and in Order History. *Lesson:* time-stamped production steps are valued; forum users also report statuses that stall or lag, so we pair status with supplier-confirmed times, evidence and reminders. ([how to track](https://jlcpcb.com/help/article/How-to-Track-My-Order), [forum report](https://forum.pedalpcb.com/goto/post?id=268976))
+- **PCBWay:** reviews describe a dashboard where customers follow board and assembly progress, and sometimes receive photos or a first-panel visual check before the rest is built. Not documented on PCBWay's own pages, so treat it as anecdotal. *Lesson:* our approval gate with photos (first article, firmware sample) is the structured version of this. ([review](https://atadiat.com/en/e-guide-to-pcbways-pcba-part-2/?amp=1))
+- **Xometry:** order and per-line-item status on the buyer dashboard, updated automatically when the supplier changes the project status, with revised post-order milestones. A partner guide (unofficial copy) says suppliers update status and upload inspection reports and photos. *Lesson:* supplier status drives the customer view directly, which is our one-timeline principle. ([post-order milestones](https://www.xometry.com/resources/blog/improved-order-statuses/))
+- **Fictiv:** order tracker with inspection reports per part once QC is complete, and download of inspection data for a whole order. *Lesson:* test evidence attached to the order, per part, is a selling point. ([help](https://help.fictiv.com/en/articles/2372639-how-do-i-request-inspection-reports))
+- **Hubs / Protolabs Network:** nothing usable found in this pass; check separately.
+
+Where we go further: one dossier that spans design version, spec, quote, release hash, build steps, test evidence and approvals; supplier updates that work without logging in; Cadlete able to update on the supplier's behalf; reminders and supplier scorecards that feed shortlisting.
+
+### 14.14 Phases (after the quote phases)
+
+- **Phase 8: Accounts and storage.** Database and object store; customer login (free); saved designs with versions and the viewer attached; "my designs" page. The in-memory sessions of Milestone 1 become persistent designs. Exit: a customer can sign in, find an earlier design and reorder its spec.
+- **Phase 9: Orders, release and the admin console.** Order record and states, release package builder (zip, manifest, hashes), email and portal delivery, payment events, admin orders board and order console, milestone templates, event log. Exit: Cadlete can run an order end to end alone, on behalf of the supplier.
+- **Phase 10: Supplier portal v1.** Supplier accounts and MFA, orders inbox, order page, one-tap email links, milestone updates, documents and photos, reminders, supplier profile. Exit: a real supplier completes one real order only through the portal or email links.
+- **Phase 11: Approvals, counts, customer tracker.** Approval requests and hold points, counts, message threads, customer order tracker and notifications, visibility flags, order dossier and search.
+- **Phase 12: Assist and analytics.** Inbound email queue with AI-proposed updates, supplier scorecards feeding shortlisting, on-time and quality reports, then reuse of the engine for mechanical templates.
+
+Phases 8 and 9 can start before the quote phases finish because they only need a confirmed spec and a package. Build the milestone engine generic (templates, events, visibility) from the start so the mechanical tool reuses it without a rewrite.
 
 ---
 

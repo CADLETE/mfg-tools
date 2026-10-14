@@ -1,10 +1,10 @@
 import { catalogue, getField, isVisible, type Locale, type SessionView } from '@cadlete/schema';
-import { useState } from 'react';
+import { useContext, useEffect, useState } from 'react';
 import { displayValue } from '../lib/format';
 import type { T } from '../lib/i18n';
 import { ESSENTIALS_GROUP, OPEN_CARDS } from '../lib/layout';
 import { SpecField, type Acts } from './SpecField';
-import { SectionCard } from './ui/Controls';
+import { FlashContext, SectionCard } from './ui/Controls';
 
 interface Props {
   session: SessionView;
@@ -52,6 +52,12 @@ export function valueSummary(session: SessionView, group: string, lang: Locale, 
 
 export function SpecPage({ session, lang, t, busy, act, onStandard }: Props) {
   const [openCards, setOpenCards] = useState<Set<string>>(new Set(OPEN_CARDS));
+  // a card that holds a row that still needs the customer opens by itself when that row is pointed out
+  const flash = useContext(FlashContext);
+  useEffect(() => {
+    const groups = catalogue.fields.filter((f) => flash.has(f.id) || (f.id === 'sizeY' && flash.has('sizeX'))).map((f) => f.group);
+    if (groups.length) setOpenCards((s) => new Set([...s, ...groups]));
+  }, [flash]);
   const toggle = (id: string) => setOpenCards((s) => { const n = new Set(s); if (n.has(id)) n.delete(id); else n.add(id); return n; });
 
   return (

@@ -1,0 +1,305 @@
+{
+ "description": "Real open-source boards from docs/Quote_Dataset_Index.xlsx (quoteCase = the QC-nn row in the Quotetracker form's sheet 11). Packs are built by build_samples.py from the pinned commits; layers, size, drill and holes are the dataset's measurements, used by the tests.",
+ "samples": [
+  {
+   "id": "ulx3s",
+   "no": 15,
+   "name": "ULX3S (ECP5 FPGA)",
+   "cls": "FPGA",
+   "tag": "4 layers \u00b7 FPGA \u00b7 664 holes",
+   "layers": 4,
+   "size": [
+    94.3,
+    51.1
+   ],
+   "drill": 0.201,
+   "holes": 664,
+   "repo": "emard/ulx3s",
+   "sha": "6a92cec6b177191c5b0f80e260013a1f8ec147dd",
+   "licence": "MIT",
+   "licenceFile": "LICENSE.md",
+   "desc": "Open FPGA board: Lattice ECP5, SDRAM, ESP32. Dense 4-layer with about 660 holes and pick-and-place files.",
+   "sources": [
+    {
+     "dir": "plot/gerbers/"
+    },
+    {
+     "file": "doc/assembly/ulx3s_bom_3.0.3_top.csv"
+    },
+    {
+     "file": "doc/assembly/ulx3s_bom_3.0.3_bot.csv"
+    }
+   ],
+   "quoteCase": "QC-15"
+  },
+  {
+   "id": "orangecrab",
+   "no": 16,
+   "name": "OrangeCrab r0.2.1 (ECP5 + DDR3)",
+   "cls": "FPGA",
+   "tag": "6 layers \u00b7 BGA, DDR3 \u00b7 50 \u00d7 25 mm",
+   "layers": 6,
+   "size": [
+    50.5,
+    25.2
+   ],
+   "drill": null,
+   "holes": null,
+   "repo": "gregdavill/OrangeCrab",
+   "sha": "c511d569fe2af39467041f888bc231020f40c6ac",
+   "licence": "CERN-OHL-1.2",
+   "licenceFile": null,
+   "licenceNote": "CERN OHL v1.2 per dataset index (no licence file at the pinned path)",
+   "desc": "Feather-format FPGA board, 6 layers in 50 x 25 mm with a BGA and DDR3.",
+   "sources": [
+    {
+     "zip": "hardware/orangecrab_r0.2.1/Production/OrangeCrab_r0.2.1_gerbers_20200718_203451.zip"
+    },
+    {
+     "file": "hardware/orangecrab_r0.2.1/Production/OrangeCrab-bom.csv"
+    },
+    {
+     "file": "hardware/orangecrab_r0.2.1/Production/OrangeCrab-top.pos"
+    },
+    {
+     "file": "hardware/orangecrab_r0.2.1/Production/OrangeCrab-bottom.pos"
+    }
+   ],
+   "quoteCase": "QC-16"
+  },
+  {
+   "id": "librevna",
+   "no": 17,
+   "name": "LibreVNA (RF, 6-layer)",
+   "cls": "RF",
+   "tag": "6 layers \u00b7 RF \u00b7 2,972 holes",
+   "layers": 6,
+   "size": [
+    122.1,
+    98.1
+   ],
+   "drill": 0.25,
+   "holes": 2972,
+   "repo": "jankae/LibreVNA",
+   "sha": "c47781910221ba2b02636229920a7c8d48aeb8f8",
+   "licence": "GPL-3.0",
+   "licenceFile": "LICENSE",
+   "desc": "USB vector network analyser, 122 x 98 mm, about 3,000 holes. The heaviest drill file in the set.",
+   "sources": [
+    {
+     "dir": "Hardware/Kicad/Production/",
+     "flat": true
+    },
+    {
+     "file": "Hardware/Kicad/bom/LibreVNA Kicad PCB.csv"
+    }
+   ],
+   "quoteCase": "QC-17"
+  },
+  {
+   "id": "butterstick",
+   "no": 18,
+   "name": "ButterStick r1.0 (8-layer ECP5)",
+   "cls": "FPGA",
+   "tag": "8 layers \u00b7 ENIG, via-in-pad \u00b7 398-line BOM",
+   "layers": 8,
+   "size": null,
+   "drill": 0.2,
+   "holes": 1229,
+   "repo": "butterstick-fpga/butterstick-hardware",
+   "sha": "0694ddfa9824a07f0c6c6981186e45f80187659c",
+   "licence": "CERN-OHL-1.2",
+   "licenceFile": "LICENSE",
+   "desc": "8-layer ECP5 board with DDR3L. The repo's fab notes call for ENIG, 0.2 mm via-in-pad capped and filled, and impedance control.",
+   "sources": [
+    {
+     "zip": "hardware/ButterStick_r1.0/Production/ButterStick_gerbers_2021-01-10_22-45-55.zip"
+    },
+    {
+     "file": "hardware/ButterStick_r1.0/Production/ButterStick-r1.0a-bom.csv"
+    },
+    {
+     "file": "hardware/ButterStick_r1.0/Production/ButterStick-r1.0a-top-pos.csv"
+    },
+    {
+     "file": "hardware/ButterStick_r1.0/Production/ButterStick-r1.0a-bottom-pos.csv"
+    },
+    {
+     "file": "hardware/ButterStick_r1.0/Production/ButterStick-r1.0a-fab-notes.txt"
+    }
+   ],
+   "quoteCase": "QC-18"
+  },
+  {
+   "id": "luckfox-core3506",
+   "no": 14,
+   "name": "LuckFox Core3506 carrier",
+   "cls": "SoC carrier",
+   "tag": "4 layers \u00b7 Linux SoC carrier \u00b7 276 holes",
+   "layers": 4,
+   "size": [
+    89.7,
+    66.1
+   ],
+   "drill": 0.3,
+   "holes": 276,
+   "repo": "Rufilla/LuckFox-Core3506-Carrier",
+   "sha": "4ee8e5eeee8fb1a358938ae20f48981fb4edc498",
+   "licence": "Apache-2.0",
+   "licenceFile": "LICENSE",
+   "desc": "Carrier board for the Rockchip RK3506 Linux module.",
+   "sources": [
+    {
+     "zip": "production/luckfox_core3506_adapter.zip"
+    },
+    {
+     "file": "production/bom.csv"
+    },
+    {
+     "file": "production/positions.csv"
+    }
+   ],
+   "quoteCase": "QC-14"
+  },
+  {
+   "id": "imx6ull-demo",
+   "no": 21,
+   "name": "i.MX6ULL Demo Board",
+   "cls": "SoC",
+   "tag": "6 layers \u00b7 Linux SBC + DDR3 \u00b7 1,042 holes",
+   "layers": 6,
+   "size": [
+    80.1,
+    70.1
+   ],
+   "drill": 0.2,
+   "holes": 1042,
+   "repo": "ts-manuel/iMX6-Demo-Board",
+   "sha": "f1a40c0f5d6fa711bb6f84a7fa0da9e89bed6def",
+   "licence": "GPL-3.0",
+   "licenceFile": "LICENSE",
+   "desc": "NXP i.MX6ULL Linux board with DDR3, about 1,040 holes on 80 x 70 mm.",
+   "sources": [
+    {
+     "zip": "kicad/production/i.MX6_Demo_Board_01.zip"
+    },
+    {
+     "file": "kicad/production/bom.csv"
+    },
+    {
+     "file": "kicad/production/positions.csv"
+    }
+   ],
+   "quoteCase": "QC-21"
+  },
+  {
+   "id": "imx8mp-som",
+   "no": 22,
+   "name": "Olimex i.MX8M Plus SOM",
+   "cls": "SoC module",
+   "tag": "6 layers \u00b7 SoM \u00b7 1,009 holes in 70 \u00d7 45 mm",
+   "layers": 6,
+   "size": [
+    69.8,
+    44.5
+   ],
+   "drill": 0.201,
+   "holes": 1009,
+   "repo": "OLIMEX/iMX8MP-SOM",
+   "sha": "3cc892d6d7fd9b07d4f73590599c2081f3012c45",
+   "licence": "GPL-3.0",
+   "licenceFile": "LICENSE",
+   "desc": "Compact system-on-module: 6 layers and about 1,000 holes in 70 x 45 mm.",
+   "sources": [
+    {
+     "dir": "HARDWARE/iMX8MP-SOM-xGB-IND/Gerbers/"
+    }
+   ],
+   "quoteCase": "QC-22"
+  },
+  {
+   "id": "imx8mp-evb",
+   "no": 20,
+   "name": "Olimex i.MX8M Plus SOM-EVB",
+   "cls": "SoC carrier",
+   "tag": "4 layers \u00b7 155 \u00d7 102 mm \u00b7 1,289 holes",
+   "layers": 4,
+   "size": [
+    154.9,
+    102.1
+   ],
+   "drill": 0.399,
+   "holes": 1289,
+   "repo": "OLIMEX/iMX8MP-SOM-EVB",
+   "sha": "54724b6c9ba75aaab09046f3e3a27aca5d20024d",
+   "licence": "GPL-3.0",
+   "licenceFile": "LICENSE",
+   "desc": "Large evaluation carrier for the i.MX8M Plus module, 155 x 102 mm and about 1,290 holes.",
+   "sources": [
+    {
+     "dir": "HARDWARE/iMX8MP-SOM-EVB-rev.b/Gerber/"
+    }
+   ],
+   "quoteCase": "QC-20"
+  },
+  {
+   "id": "cm5-minima",
+   "no": 24,
+   "name": "Raspberry Pi CM5 carrier (MINIMA rev2)",
+   "cls": "SoC carrier",
+   "tag": "6 layers \u00b7 PCIe, HDMI, USB-C \u00b7 odd layer names",
+   "layers": 6,
+   "size": null,
+   "drill": null,
+   "holes": null,
+   "repo": "piecol/CM5_MINIMA_REV2",
+   "sha": "e9dbac2df2d8a7606cb91eae80b1b3b740250910",
+   "licence": "CERN-OHL-S-2.0",
+   "licenceFile": "LICENSE",
+   "desc": "Compute Module 5 carrier with PCIe/M.2, HDMI, USB-C and Ethernet. Uses non-standard layer file names (CuIn1, MaskTop).",
+   "sources": [
+    {
+     "dir": "jlcpcb/gerber/",
+     "skip": [
+      ".pdf"
+     ]
+    }
+   ],
+   "quoteCase": "QC-24"
+  },
+  {
+   "id": "easyduino-esp32s3",
+   "no": 7,
+   "name": "Easyduino ESP32-S3 (with 3D model)",
+   "cls": "MCU",
+   "tag": "4 layers \u00b7 ESP32-S3 \u00b7 STEP 3D model",
+   "layers": 4,
+   "size": [
+    26.0,
+    64.0
+   ],
+   "drill": null,
+   "holes": null,
+   "repo": "Hanqaqa/Easyduino",
+   "sha": "53b14b66d64f25c55f88971c1c1b51656126bd30",
+   "licence": "CERN-OHL-P-2.0",
+   "licenceFile": "License.txt",
+   "desc": "4-layer ESP32-S3 board with a full STEP 3D model, to see the real components in the 3D view.",
+   "sources": [
+    {
+     "zip": "ESP32S3/Outputs/Gerbers.zip"
+    },
+    {
+     "file": "ESP32S3/Outputs/BOM.csv"
+    },
+    {
+     "file": "ESP32S3/Outputs/position-top-pos.csv"
+    },
+    {
+     "file": "ESP32S3/Outputs/EasyduinoESP32S3.step"
+    }
+   ],
+   "quoteCase": "QC-07"
+  }
+ ]
+}

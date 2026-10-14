@@ -26,6 +26,10 @@ class Settings:
     samples_dir: Path = field(
         default_factory=lambda: Path(os.environ.get("MFG_SAMPLES_DIR", REPO_ROOT / "fixtures/olimex-esp32-devkit-lipo"))
     )
+    # Sample packs of complex real boards (built by fixtures/samples/build_samples.py from manifest.json).
+    packs_dir: Path = field(
+        default_factory=lambda: Path(os.environ.get("MFG_PACKS_DIR", REPO_ROOT / "fixtures/samples"))
+    )
     # Browser origins allowed to call the API (comma separated). Local dev default only.
     cors_origins: tuple[str, ...] = field(
         default_factory=lambda: tuple(

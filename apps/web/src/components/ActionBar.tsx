@@ -7,13 +7,15 @@ interface Props {
   busy: boolean;
   onConfirmDetected: () => void;
   onReview: () => void;
+  /** Point out the next row that still needs the customer. */
+  onShowLeft?: () => void;
   /** Show the "specification is below" cue. */
   hint?: boolean;
   onHint?: () => void;
 }
 
 /** Always-visible bottom bar: how far along the customer is, the one-click green confirm, and the way forward. */
-export function ActionBar({ session, t, busy, onConfirmDetected, onReview, hint, onHint }: Props) {
+export function ActionBar({ session, t, busy, onConfirmDetected, onReview, onShowLeft, hint, onHint }: Props) {
   const vis = catalogue.fields.filter((f) => session.visible.includes(f.id));
   const detectedOpen = vis.filter((f) => {
     const fv = session.state[f.id]!;
@@ -43,6 +45,11 @@ export function ActionBar({ session, t, busy, onConfirmDetected, onReview, hint,
         </div>
         <p className="hidden flex-1 text-xs text-hint lg:block">{t('priceSoon')}</p>
         <div className="ml-auto flex items-center gap-2">
+          {!ready && onShowLeft && (
+            <button type="button" onClick={onShowLeft} className="h-10 rounded-md border border-brand-red px-4 text-sm font-semibold text-brand-red hover:bg-red-light">
+              {t('showLeft', { n: gate.remaining.length })}
+            </button>
+          )}
           {detectedOpen > 0 && (
             <button type="button" disabled={busy} onClick={onConfirmDetected} className="h-10 rounded-md border border-ok px-4 text-sm font-semibold text-ok hover:bg-ok-bg disabled:opacity-60">
               {t('confirmDetected', { n: detectedOpen })}
