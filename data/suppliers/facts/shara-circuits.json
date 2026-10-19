@@ -1,0 +1,29 @@
+{
+ "rows": [
+  {
+   "label": "From schematic to assembled, tested boards",
+   "value": "Shara Circuits takes your product from idea to production under one roof. Prototypes in as fast as 24 hours.",
+   "src": "home",
+   "line": "From schematic to assembled, tested boards — Shara Circuits takes your product from idea to production under one roof. Prototypes in as fast as 24 hours."
+  }
+ ],
+ "statements": [
+  {
+   "text": "· Sourcing + Fabrication + Assembly in 10–15 days · Every board tested",
+   "src": "home"
+  },
+  {
+   "text": "Express prototypes in as fast as 24 hours — iterate quickly and hit your development deadlines.",
+   "src": "home"
+  },
+  {
+   "text": "Every board is electrically tested before dispatch. Express prototypes ship in 24–48 hours.",
+   "src": "home"
+  },
+  {
+   "text": "Express prototypes ship in 24–48 hours depending on complexity.",
+   "src": "home"
+  }
+ ],
+ "equipment": []
+}

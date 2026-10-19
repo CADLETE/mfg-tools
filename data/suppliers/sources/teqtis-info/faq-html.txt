@@ -1,0 +1,80 @@
+SOURCE: https://teqtisinfo.com/faq.html
+FETCHED: 2026-10-18
+
+Teqtis FAQ
+Frequently Asked Questions
+General FAQ
+ROW: Question | Answer
+ROW: What is Teqtis? | Teqtis is a leading professional PCB Engineering and software service provider in the PCB industry, with expertise in design, component procurement, bare board fabrication & assembly, and tailor-made express services. Comprehensive enclosures and soldering solutions are also available.
+ROW: Where is your office setup? | R&D in a state-of-the-art facility located in Chennai, Tamilnadu, India.
+ROW: Can I visit the Teqtis premises? | Yes, we welcome visitors to our Chennai premises interested in our R&D process.
+ROW: What are your business hours? | Monday to Friday, 09:30 AM to 06:30 PM.
+ROW: What services do you offer? | Hardware Design, PCB Layout, Firmware Development, PCB Fabrication, PCB Assembly, Components Sourcing, Enclosure, Software Development.
+ROW: Why should I choose Teqtis? | A comprehensive, tailored range of quality solutions from a single platform. Our experienced team helps you navigate our value chain.
+ROW: How long have you been in business? | We have been producing value for our customers worldwide for the last 5 years.
+ROW: Do you have any certifications or licenses? | ISO 9001:2015, MSME, Startup India.
+ROW: Do you have any Sales Offices outside Chennai? | Yes, we've recently opened our sales office in the USA.
+ROW: How big is your company? | We have 6 team members who have served over 150+ customers since inception.
+ROW: How can I contact Teqtis? | Call/WhatsApp: +918248708476 Email: support@teqtisinfo.com
+ROW: Does Teqtis serve outside India? | Yes, we do. Please contact us at support@teqtisinfo.com for more information.
+Design Technical FAQ
+ROW: Question | Answer
+ROW: What are the inputs required for Design & Development services? | Product key features, input/output details (voltage, current, etc.), and end application.
+ROW: What is a schematic? | A schematic is a representation of system elements using abstract, graphic symbols instead of realistic pictures.
+ROW: What is BOM (Bill of Material)? | A Bill of Materials is a list of all needed parts for manufacturing, including designator, description, part numbers, footprint, and quantities.
+ROW: How do I decide how many layers my design needs? | Single-Layer PCB: Basic circuits. Double-Layer PCB: Moderate designs. Multilayer PCB (up to 16 layers): Advanced/high-speed/compact designs. Other factors: signal integrity, space, power management, budget.
+ROW: What are the deliverables for Design and Development? | Schematic, Bill of Material, Gerber files, Assembly Instructions, Firmware, Testing Reports.
+Production & Services
+ROW: Question | Answer
+ROW: What do you mean by Layers? | PCBs have one or more layers of dielectric and conductive materials, carrying circuits for electronics.
+ROW: Do you support minor changes after production order is confirmed? | Generally, no changes after order placement. In rare cases, minor changes may be considered depending on production status. Please review your design before ordering.
+ROW: What is TG? | Temperature gradient: the rate and direction of temperature change around a location.
+ROW: What is the Dispatch Unit (PCB)? | The final manufactured PCB form: Single Board or Panel.
+ROW: What is Board Thickness? | The finished PCB board’s thickness.
+ROW: What is Start Cu Thickness? | Preset copper thickness on raw material for bare board manufacturing.
+ROW: Layer count | Maximum supported is 32 layers.
+ROW: Standard & expedited lead times? | Lead times: 3, 4, 5, 7, 10, 12, 15, 20, 25, 28 days.
+ROW: Do you offer turnkey, consigned, or kitted assembly? | Yes, we support fabrication, component procurement, and assembly.
+ROW: Can you handle HDI, rigid-flex, or aluminium-core PCBs? | Yes.
+ROW: Do you offer DFM reviews? | Yes (DFM Report).
+ROW: Minimum trace width and spacing? | Standard: 0.10 / 0.10 mm (critical: 0.05 / 0.05 mm).
+ROW: Minimum mechanical and laser drill sizes? | Standard: 0.15–0.25mm (critical: 0.1mm).
+ROW: Materials & Surface Finishes | FR4 (Std, Medium & High TG), 370HR, Iteq 180A, Rogers, etc.
+ROW: What is Surface Finish? | Coating between components and PCB to ensure solderability and protect exposed copper.
+ROW: Available surface finishes? | HAL, Leadfree HAL, ENIG, OSP.
+ROW: High-frequency or high-Tg materials? | Yes. FR4 High TG > 170°C, Rogers for RF.
+ROW: Support blind, buried, via-in-pad? | Yes, 1 + N + 1; internal layers connectivity leaving top & bottom layer.
+ROW: Max copper thickness inner/outer layers? | Max 4oz.
+ROW: Max aspect ratio for plated through holes? | Aspect ratio 12:01 (critical: 16:01).
+ROW: Controlled impedance? Tolerance? | Yes, tolerance ±10% (critical ±5%).
+ROW: What is Impedance? | Opposition a circuit presents to current when voltage is applied.
+ROW: What is Impedance Control? | Characteristic impedance of transmission line formed by PCB conductors for signal integrity.
+Assembly
+ROW: Question | Answer
+ROW: Do you provide stencil manufacturing for SMT assembly? | Yes, both plastic and stainless steel stencils.
+ROW: Where do you source components? | Industry-known suppliers like Mouser, Element-14, Digi-Key, and others.
+ROW: Are your prices cost-effective? | Yes, driven by efficient processes and scale economies.
+ROW: Can you buy from my supplier? | Yes, but we request you send the components with original packing for assembling.
+ROW: Can I order only components? | Yes, component-only orders are accepted.
+ROW: What is an SMD Component? | Surface-mount device, mounted directly onto PCB surface. Usually smaller than through-hole components.
+ROW: What is a Through Hole Component? | Mounted with leads inserted into drilled PCB holes and soldered on the opposite side.
+ROW: What is a BGA Package? | Ball-Grid Array, a surface-mount packaging system for ICs offering more interconnections.
+ROW: What is a TQFP Package? | Thin Quad Flat Package, a standardized package with various body sizes and lead counts.
+ROW: What is “Assembly Side”? | Specifies component assembly on top, bottom, or both sides of the PCB.
+ROW: What is “Stencil Side”? | Indicates which side requires a stencil for SMD components.
+ROW: What is conformal coating? | Polymeric film applied to boards for protection against humidity, heat, corrosion, and contamination.
+ROW: Why is conformal coating important? | Enhances durability, reliability, and protection against harsh conditions.
+ROW: Do you assemble partial components? | Yes, include only required components in your BOM for partial assembly orders.
+ROW: Can you convert finished through-hole design to surface mount? | Contact support@teqtisinfo.com to check feasibility.
+Quality & Certifications
+ROW: Question | Answer
+ROW: Laminate & Prepreg standards? | All as per IPC4101 & IPC-CF-150E, IPC-6012A.
+ROW: Manufacture boards to which IPC Class? | IPC Class II and Class III.
+ROW: Certifications? | ISO 9001:2015, UL, and RoHS standards.
+ROW: Testing provided? | Electrical testing, AOI, and functional testing.
+Logistics & Support
+ROW: Question | Answer
+ROW: Online quoting/order tracking? | Currently not available.
+ROW: Support for technical/order inquiries? | Dedicated support team available for assistance.
+ROW: Shipping options? | By air or ship (DHL, UPS, FedEx, etc.).
+ROW: Pre-production technical queries? | Handled via mail/phone for engineering clarifications.

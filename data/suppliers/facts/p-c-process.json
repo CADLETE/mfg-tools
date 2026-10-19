@@ -1,0 +1,654 @@
+{
+ "rows": [
+  {
+   "label": "PCB Manufacturing Capabilities",
+   "value": "Built From 2 to 24 Layers",
+   "src": "pcb-manufacturing",
+   "line": "PCB Manufacturing Capabilities: Built From 2 to 24 Layers"
+  }
+ ],
+ "statements": [
+  {
+   "text": "High-performance multi-layer PCBs up to 24 layers with impedance control and premium materials for demanding applications.",
+   "src": "about-us"
+  },
+  {
+   "text": "Our manufacturing capabilities support PCB designs ranging from 2 layers up to 24 layers, depending on project requirements.",
+   "src": "about-us"
+  },
+  {
+   "text": "Up to 24 layers for the routing density modern control panels and PLC backplanes need.",
+   "src": "automation-pcb-manufacturer"
+  },
+  {
+   "text": "Sub-25 Micron Accuracy",
+   "src": "automation-pcb-manufacturer"
+  },
+  {
+   "text": "Sub-25 micron accuracy on outer layers, no film registration error.",
+   "src": "automation-pcb-manufacturer"
+  },
+  {
+   "text": "We manufacture multilayer PCBs for industrial automation from 2 layers up to 24 layers, depending on panel density.",
+   "src": "automation-pcb-manufacturer"
+  },
+  {
+   "text": "Up to 24 layers, built for complex, High Density PCB designs.",
+   "src": "blind-and-buried-via-boards"
+  },
+  {
+   "text": "Layer-to-layer registration accuracy starts with laser direct imaging, holding sub-25 micron accuracy on outer layers so each buried layer pair aligns exactly where the design calls for it.",
+   "src": "blind-and-buried-via-boards"
+  },
+  {
+   "text": "3 / 3 mil with BGA",
+   "src": "capabilities"
+  },
+  {
+   "text": "0.2 mm to 10 mm",
+   "src": "capabilities"
+  },
+  {
+   "text": "Send us your Gerber files and get a detailed quote within 4 hours. Our engineers are available to review your design and suggest optimizations before production.",
+   "src": "capabilities"
+  },
+  {
+   "text": "0.1 mm off changes how a trace fails at speed. We measure impedance, we don’t assume it.",
+   "src": "controlled-impedance-pcb-manufacturing"
+  },
+  {
+   "text": "LDI sub-25 micron accuracy",
+   "src": "controlled-impedance-pcb-manufacturing"
+  },
+  {
+   "text": "Multilayer up to 24 layers",
+   "src": "controlled-impedance-pcb-manufacturing"
+  },
+  {
+   "text": "Consistent dielectric and copper control across multilayer controlled impedance PCB builds up to 24 layers.",
+   "src": "controlled-impedance-pcb-manufacturing"
+  },
+  {
+   "text": "Sub-25 micron outer-layer accuracy, on which the geometry-based impedance tolerance depends.",
+   "src": "controlled-impedance-pcb-manufacturing"
+  },
+  {
+   "text": "Multi-Layer PCB (up to 24 layers)",
+   "src": "defence-pcb-manufacturer"
+  },
+  {
+   "text": "Denser, more compact layouts than single or double-layer boards can support. PC Process manufactures multilayer PCBs up to 24 layers.",
+   "src": "faq"
+  },
+  {
+   "text": "Sub-25 micron accuracy on outer layers, no film registration drift.",
+   "src": "fr4-rogers-pcb"
+  },
+  {
+   "text": "Upload your Gerber files and get a free DFM review, with engineer response within 2 hours.",
+   "src": "fr4-rogers-pcb"
+  },
+  {
+   "text": "Heavy copper generally starts around 3 oz, above the 1 to 2 oz range used on standard boards, and increases from there depending on current load.",
+   "src": "heavy-copper-boards"
+  },
+  {
+   "text": "Upload Gerber files and get an engineer’s DFM review within 2 hours.",
+   "src": "heavy-copper-boards"
+  },
+  {
+   "text": "# Quick Turn Prototype PCB Manufacturing Up to 24 Layers",
+   "src": "home-elementskit-template-header"
+  },
+  {
+   "text": "Manufacturing high-performance PCBs with up to 24 layers for complex electronic applications requiring precision and reliability.",
+   "src": "home-elementskit-template-header"
+  },
+  {
+   "text": "Laser Direct Imaging eliminates film registration errors, delivering sub-25 µm accuracy on outer layers and consistent yields on tight-pitch designs.",
+   "src": "infrastructure"
+  },
+  {
+   "text": "Upload your Gerber files for a free DFM review and instant quotation. Our engineers respond within 2 hours.",
+   "src": "infrastructure"
+  },
+  {
+   "text": "Medical PCBs up to 24 layers, produced in-house and inspected unit by unit in Bangalore. Discuss your medical electronics requirements with our team.",
+   "src": "medical-pcb-manufacturing"
+  },
+  {
+   "text": "Up to 24 layers",
+   "src": "multilayer-pcb-manufacturer-in-bangalore"
+  },
+  {
+   "text": "Sub-25 micron accuracy, layer to layer.",
+   "src": "multilayer-pcb-manufacturer-in-bangalore"
+  },
+  {
+   "text": "in Bangalore up to 24 layers, with the layer-to-layer registration control that high-layer-count boards demand, and 43 years of production discipline behind it.",
+   "src": "multilayer-pcb-manufacturer-in-bangalore"
+  },
+  {
+   "text": "We build boards from 2 to 24 layers, the kind of range you’d expect from a multilayer PCB manufacturer that doesn’t turn away from the hard jobs. Quick-turn prototyping sits alongside flexible circuits, HDI boards",
+   "src": "pcb-manufacturing"
+  },
+  {
+   "text": "Multilayer PCB Manufacturing (2 to 24 layers):",
+   "src": "pcb-manufacturing"
+  },
+  {
+   "text": "Up to 24 layers. HDI, heavy copper, and impedance-controlled builds are all part of that same capability, not a separate offering.",
+   "src": "pcb-manufacturing"
+  },
+  {
+   "text": "Multilayer and HDI-adjacent builds up to 24 layers support the density requirements telecom hardware typically demands.",
+   "src": "pcb-prototype-manufacturer"
+  },
+  {
+   "text": "Sub-25 µm accuracy, no film registration delay.",
+   "src": "quick-turn-pcb-manufacturer"
+  },
+  {
+   "text": "Quick turn fabrication up to 24 layers, with the same laser-imaged accuracy and full inspection applied at any layer count.",
+   "src": "quick-turn-pcb-manufacturer"
+  },
+  {
+   "text": "The engineer reviews for DFM issues and replies within 2 hours.",
+   "src": "quick-turn-pcb-manufacturer"
+  },
+  {
+   "text": "Quick turn means expedited scheduling through an already-fast in-house process (LDI imaging, no outsourcing) for boards up to 24 layers, without reducing inspection or testing steps.",
+   "src": "quick-turn-pcb-manufacturer"
+  },
+  {
+   "text": "Yes. PC Process provides a free DFM review with engineer response within 2 hours of Gerber file upload, part of the standard quick turn process.",
+   "src": "quick-turn-pcb-manufacturer"
+  },
+  {
+   "text": "Up to 24 layers, including blind and buried via constructions, under the same expedited scheduling as simpler board designs.",
+   "src": "quick-turn-pcb-manufacturer"
+  },
+  {
+   "text": "Free DFM review. Engineer response in 2 hours. No obligation to order.",
+   "src": "quick-turn-pcb-manufacturer"
+  },
+  {
+   "text": "Up to 24 layers for interlocking logic, interface cards and signalling controllers that need dense, well-registered routing.",
+   "src": "railway-pcb-manufacturing-solutions"
+  },
+  {
+   "text": "Sub-25 micron accuracy on outer layers, with film registration error removed from the process.",
+   "src": "railway-pcb-manufacturing-solutions"
+  },
+  {
+   "text": "We manufacture from 2 up to 24 layers. Layer count follows routing density and the logic your signalling or interlocking design requires.",
+   "src": "railway-pcb-manufacturing-solutions"
+  },
+  {
+   "text": "Up to 24 layers for the routing density modern networking equipment needs.",
+   "src": "telecom-and-it-pcb-manufacturer"
+  },
+  {
+   "text": "Data center hardware needs dense multilayer PCBs that fit complex circuitry into compact space. We manufacture up to 24 layers in-house to support this routing density.",
+   "src": "telecom-and-it-pcb-manufacturer"
+  },
+  {
+   "text": "We manufacture multilayer PCBs for telecommunications from 2 layers up to 24 layers, depending on routing density.",
+   "src": "telecom-and-it-pcb-manufacturer"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "We specialize in prototype and low-volume PCB manufacturing, including multi-layer PCBs up to 24 layers, heavy copper PCBs, impedance-controlled PCBs, and Rogers material PCBs.",
+   "src": "about-us"
+  },
+  {
+   "text": "ISO 9001:2015 and LCSO JSS 52302 certified, manufacturing since 1983.",
+   "src": "automation-pcb-manufacturer"
+  },
+  {
+   "text": "ISO 9001:2015 and LCSO certified under JSS 52302, with 43+ years in PCB manufacturing and Bosch and Siemens among the clients we’ve supported.",
+   "src": "automation-pcb-manufacturer"
+  },
+  {
+   "text": "PC Process is ISO 9001:2015 certified and LCSO certified under JSS 52302, applicable to defence and industrial supply requirements.",
+   "src": "automation-pcb-manufacturer"
+  },
+  {
+   "text": "FR4 & Rogers PCB",
+   "src": "blind-and-buried-via-boards"
+  },
+  {
+   "text": "ISO 9001:2015 and LCSO Certified:",
+   "src": "blind-and-buried-via-boards"
+  },
+  {
+   "text": "FR4 and Rogers substrates are both available, selected based on the board’s signal integrity and frequency requirements.",
+   "src": "blind-and-buried-via-boards"
+  },
+  {
+   "text": "Rogers materials, controlled impedance, high-frequency designs",
+   "src": "capabilities"
+  },
+  {
+   "text": "Reach Us Directly",
+   "src": "contact-us"
+  },
+  {
+   "text": "FR4 and Rogers substrates",
+   "src": "controlled-impedance-pcb-manufacturing"
+  },
+  {
+   "text": "FR4 and Rogers Substrate Options",
+   "src": "controlled-impedance-pcb-manufacturing"
+  },
+  {
+   "text": "Standard digital builds and high frequency PCB builds on Rogers material, both fabricated in-house.",
+   "src": "controlled-impedance-pcb-manufacturing"
+  },
+  {
+   "text": "Does PC Process manufacture controlled impedance PCBs on Rogers material?",
+   "src": "controlled-impedance-pcb-manufacturing"
+  },
+  {
+   "text": "Yes. PC Process fabricates controlled impedance boards on both FR4 and Rogers substrates, with RF and microwave builds going through the same in-house DFM-to-test pipeline as standard digital boards.",
+   "src": "controlled-impedance-pcb-manufacturing"
+  },
+  {
+   "text": "LCSO and ISO 9001-certified PCB Manufacturer",
+   "src": "defence-pcb-manufacturer"
+  },
+  {
+   "text": "ISO 9001:2015",
+   "src": "defence-pcb-manufacturer"
+  },
+  {
+   "text": "Rogers-based, impedance-tuned board fabrication.",
+   "src": "defence-pcb-manufacturer"
+  },
+  {
+   "text": "RF & Rogers Material PCB",
+   "src": "defence-pcb-manufacturer"
+  },
+  {
+   "text": "Fr4-rogers-pcb",
+   "src": "defence-pcb-manufacturer"
+  },
+  {
+   "text": "Can PC Process share ISO 9001 and LCSO certification documents during RFQ?",
+   "src": "defence-pcb-manufacturer"
+  },
+  {
+   "text": "Are RF and Rogers material boards manufactured in-house?",
+   "src": "defence-pcb-manufacturer"
+  },
+  {
+   "text": "Yes. RF and Rogers material boards are fabricated entirely in-house, with no step outsourced to a third party.",
+   "src": "defence-pcb-manufacturer"
+  },
+  {
+   "text": "ISO 9001 and LCSO/JSS 52302 certified fabrication for defence and aerospace programs that cannot risk board failure.",
+   "src": "defence-pcb-manufacturer"
+  },
+  {
+   "text": "Multilayer boards with blind and buried via technology, since medical devices need compact layouts alongside high reliability. PC Process builds these to ISO 9001:2015 standards, the same certification underpinning every board across its industry base.",
+   "src": "faq"
+  },
+  {
+   "text": "Check in-house fabrication, industry-matched certifications (LCSO for defence, not just ISO 9001), and sector-specific track record, like blind/buried-via expertise for medical devices.",
+   "src": "faq"
+  },
+  {
+   "text": "ISO 9001:2015 and LCSO approval under JSS 52302, the certification required for defence-sector PCB supply in India.",
+   "src": "faq"
+  },
+  {
+   "text": "It verifies traceability and process control at a stricter level than ISO 9001 alone. Defence and aerospace programs require it specifically when qualifying a supplier, which is the certification behind PC Process’s HAL and BEL relationships.",
+   "src": "faq"
+  },
+  {
+   "text": "FR4 covers most general electronics. Rogers’ material is for RF and high-frequency applications where signal performance at speed matters more than cost, since FR4’s standard electrical characteristics fall short of RF-grade requirements at those frequencies.",
+   "src": "faq"
+  },
+  {
+   "text": "Rogers & FR4 PCB Manufacturer Bangalore | High Quality",
+   "src": "fr4-rogers-pcb"
+  },
+  {
+   "text": "FR4 & Rogers PCB Manufacturer",
+   "src": "fr4-rogers-pcb"
+  },
+  {
+   "text": "From standard FR4 to RF-grade Rogers laminates, built in-house with sub-25 micron imaging accuracy and 100% inspection.",
+   "src": "fr4-rogers-pcb"
+  },
+  {
+   "text": "Understanding FR4 and Rogers PCB Materials",
+   "src": "fr4-rogers-pcb"
+  },
+  {
+   "text": "Rogers substrate",
+   "src": "fr4-rogers-pcb"
+  },
+  {
+   "text": "FR4 vs Rogers: Which Substrate Fits Your Design",
+   "src": "fr4-rogers-pcb"
+  },
+  {
+   "text": "FR4 works well below a few gigahertz, where cost matters more than dielectric precision. Past that point, signal loss and impedance drift start working against your design, and Rogers material becomes the practical choice.",
+   "src": "fr4-rogers-pcb"
+  },
+  {
+   "text": "Not every board needs a full Rogers stack-up. A Rogers-FR4 hybrid puts RF-grade material only where the signal path demands it, holding performance where it counts without paying Rogers pricing across every layer.",
+   "src": "fr4-rogers-pcb"
+  },
+  {
+   "text": "Rogers holds signal loss lower at high frequency.",
+   "src": "fr4-rogers-pcb"
+  },
+  {
+   "text": "Rogers stays stable across temperature; FR4 varies more.",
+   "src": "fr4-rogers-pcb"
+  },
+  {
+   "text": "Rogers costs more per layer.",
+   "src": "fr4-rogers-pcb"
+  },
+  {
+   "text": "Rogers resists CTE mismatch better under RF load.",
+   "src": "fr4-rogers-pcb"
+  },
+  {
+   "text": "FR4 fits digital and power boards; Rogers fits RF paths.",
+   "src": "fr4-rogers-pcb"
+  },
+  {
+   "text": "Mixed stack-ups target Rogers only where frequency demands it.",
+   "src": "fr4-rogers-pcb"
+  },
+  {
+   "text": "How We Manufacture FR4 and Rogers PCBs",
+   "src": "fr4-rogers-pcb"
+  },
+  {
+   "text": "A registration error invisible on a standard FR4 board can shift impedance enough to fail an RF circuit. That is why inspection on mixed-dielectric and Rogers boards runs on every unit, not a sampled batch.",
+   "src": "fr4-rogers-pcb"
+  },
+  {
+   "text": "Automated optical inspection catches copper and trace defects before a board moves further down the line. Fly probe testing verifies electrical continuity without the cost of a dedicated test fixture, useful for prototype and low-volume Rogers runs.",
+   "src": "fr4-rogers-pcb"
+  },
+  {
+   "text": "PC Process holds ISO 9001:2015 certification and LCSO qualification under JSS 52302, the Indian Ministry of Defence supplier standard. For defence and aerospace procurement teams, that qualification carries weight most PCB vendors in India cannot claim.",
+   "src": "fr4-rogers-pcb"
+  },
+  {
+   "text": "Why PC Process for FR4 and Rogers PCB Manufacturing",
+   "src": "fr4-rogers-pcb"
+  },
+  {
+   "text": "43+ years of PCB manufacturing, built on process discipline rather than outsourced shortcuts. Every FR4 and Rogers board passes through the same in-house facility, from imaging to final inspection.",
+   "src": "fr4-rogers-pcb"
+  },
+  {
+   "text": "ISO 9001:2015 and LCSO/JSS 52302 back every board leaving the facility.",
+   "src": "fr4-rogers-pcb"
+  },
+  {
+   "text": "FR4 and Rogers builds often sit alongside other capability requirements on the same board. Explore the related manufacturing services we provide under one roof, from prototyping to controlled impedance.",
+   "src": "fr4-rogers-pcb"
+  },
+  {
+   "text": "FR4 and Rogers PCBs Across High-Reliability Industries",
+   "src": "fr4-rogers-pcb"
+  },
+  {
+   "text": "RF and controlled-dielectric performance matter most where signal integrity is mission-critical. These are the sectors where FR4 and Rogers substrate choice directly affects field reliability.",
+   "src": "fr4-rogers-pcb"
+  },
+  {
+   "text": "Precision boards for diagnostic and monitoring devices, built under ISO 9001:2015 controls.",
+   "src": "fr4-rogers-pcb"
+  },
+  {
+   "text": "When should I use Rogers instead of FR4?",
+   "src": "fr4-rogers-pcb"
+  },
+  {
+   "text": "Use Rogers above roughly 3 GHz, where FR4’s dielectric loss starts degrading signal integrity. Below that, FR4 remains the cost-effective choice.",
+   "src": "fr4-rogers-pcb"
+  },
+  {
+   "text": "Is Rogers material PCB suitable for RF applications?",
+   "src": "fr4-rogers-pcb"
+  },
+  {
+   "text": "Yes. Rogers laminates hold a stable dielectric constant and low loss tangent, which is exactly what RF and microwave circuits require to perform predictably.",
+   "src": "fr4-rogers-pcb"
+  },
+  {
+   "text": "What is a Rogers-FR4 hybrid PCB?",
+   "src": "fr4-rogers-pcb"
+  },
+  {
+   "text": "A hybrid stack-up uses Rogers material only on RF-critical layers and FR4 elsewhere, balancing performance against cost across the full board.",
+   "src": "fr4-rogers-pcb"
+  },
+  {
+   "text": "ISO 9001:2015 and LCSO certification under JSS 52302, the Indian Ministry of Defence supplier qualification standard.",
+   "src": "fr4-rogers-pcb"
+  },
+  {
+   "text": "Does PC Process inspect every Rogers PCB or only a sample batch?",
+   "src": "fr4-rogers-pcb"
+  },
+  {
+   "text": "What surface finishes are available for Rogers PCBs?",
+   "src": "fr4-rogers-pcb"
+  },
+  {
+   "text": "Why does lamination accuracy matter more on Rogers boards than FR4?",
+   "src": "fr4-rogers-pcb"
+  },
+  {
+   "text": "Rogers laminates are more registration-sensitive. A drift acceptable on FR4 can shift impedance enough to affect RF performance.",
+   "src": "fr4-rogers-pcb"
+  },
+  {
+   "text": "Does PC Process manufacture prototype quantities of Rogers PCBs?",
+   "src": "fr4-rogers-pcb"
+  },
+  {
+   "text": "What is the dielectric constant difference between FR4 and Rogers?",
+   "src": "fr4-rogers-pcb"
+  },
+  {
+   "text": "FR4 typically runs higher and less stable across temperature; Rogers laminates hold a lower, more consistent dielectric constant at frequency.",
+   "src": "fr4-rogers-pcb"
+  },
+  {
+   "text": "Frequently Asked Questions About FR4 and Rogers PCB",
+   "src": "fr4-rogers-pcb"
+  },
+  {
+   "text": "Ready to Manufacture Your FR4 or Rogers PCB",
+   "src": "fr4-rogers-pcb"
+  },
+  {
+   "text": "JSS 52302 and ISO 9001:2015, held since fabrication began.",
+   "src": "heavy-copper-boards"
+  },
+  {
+   "text": "A heavy copper PCB for defence applications doesn’t get a second chance if it fails under sustained current. We hold ISO 9001:2015 and LCSO certification under JSS 52302, and we’ve built heavy copper boards for ISRO, HAL, BEL, and Bosch.",
+   "src": "heavy-copper-boards"
+  },
+  {
+   "text": "- FR4 & Rogers PCB",
+   "src": "home-elementskit-template-header"
+  },
+  {
+   "text": "From 2-layer to 24-layer PCBs, we deliver fast-turn prototypes and small-volume production backed by 43+ years of manufacturing excellence, ISO 9001 certification, and complete in-house facilities.",
+   "src": "home-elementskit-template-header"
+  },
+  {
+   "text": "RF & Rogers PCB Manufacturing",
+   "src": "home-elementskit-template-header"
+  },
+  {
+   "text": "Precision PCB solutions using Rogers materials for RF, microwave, and high-frequency applications.",
+   "src": "home-elementskit-template-header"
+  },
+  {
+   "text": "Precision medical PCB manufacturer using blind and buried via technology, certified under ISO 9001:2015 for device reliability.",
+   "src": "home-elementskit-template-header"
+  },
+  {
+   "text": "PCB ManufacturingPrototype PCBQuick Turn PCBMultilayer PCBControlled Impedance PCBHeavy Copper BoardsBlind and Buried Via BoardsFR4 and Rogers PCB",
+   "src": "home-elementskit-template-header"
+  },
+  {
+   "text": "ISO 9001 Certified Medical Device PCB Manufacturer",
+   "src": "medical-pcb-manufacturing"
+  },
+  {
+   "text": "We manufacture multilayer boards up to 24 layers, controlled impedance boards, heavy copper boards, blind and buried via boards, and boards on FR4 and Rogers substrates.",
+   "src": "medical-pcb-manufacturing"
+  },
+  {
+   "text": "Does PC Process hold ISO 13485?",
+   "src": "medical-pcb-manufacturing"
+  },
+  {
+   "text": "PC Process holds ISO 9001:2015 and LCSO certification under JSS 52302. If your program requires an additional certification, contact our team to discuss your requirement.",
+   "src": "medical-pcb-manufacturing"
+  },
+  {
+   "text": "FR4 and Rogers stack-ups engineered per board.",
+   "src": "multilayer-pcb-manufacturer-in-bangalore"
+  },
+  {
+   "text": "FR4 and Rogers in one stack-up.",
+   "src": "multilayer-pcb-manufacturer-in-bangalore"
+  },
+  {
+   "text": "PC Process manufactures multilayer PCBs up to 24 layers, using FR4 and Rogers substrates matched to each board’s stack-up requirements.",
+   "src": "multilayer-pcb-manufacturer-in-bangalore"
+  },
+  {
+   "text": "Yes. PC Process is LCSO certified under JSS 52302, the Indian defence supplier standard, alongside ISO 9001:2015 certification for quality management.",
+   "src": "multilayer-pcb-manufacturer-in-bangalore"
+  },
+  {
+   "text": "We fabricate multilayer boards in FR4 for standard applications and Rogers materials for high-frequency and RF-specific multilayer requirements.",
+   "src": "multilayer-pcb-manufacturer-in-bangalore"
+  },
+  {
+   "text": "Rogers and High-Frequency Material PCBs",
+   "src": "pcb-manufacturing"
+  },
+  {
+   "text": "Blind and buried via technology, full ISO 9001:2015 certification, every single board. Reliability isn't optional when the board sits inside a diagnostic machine.",
+   "src": "pcb-manufacturing"
+  },
+  {
+   "text": "Four decades in this industry means very little without paperwork behind it. So here’s the paperwork: ISO 9001:2015 certification from TÜV NORD and LCSO certification from the Ministry of Defence under JSS 52302.",
+   "src": "pcb-manufacturing"
+  },
+  {
+   "text": "Rogers Material PCB",
+   "src": "pcb-prototype-manufacturer"
+  },
+  {
+   "text": "ISO 9001:2015 certification covers the quality management system behind every diagnostic and monitoring board fabricated.",
+   "src": "pcb-prototype-manufacturer"
+  },
+  {
+   "text": "Keeping prototype and production on one line, under one inspection standard, prevents that drift. For defence and aerospace programs, it also keeps JSS 52302 and ISO 9001 qualification records traceable to a single, unchanged process.",
+   "src": "pcb-prototype-manufacturer"
+  },
+  {
+   "text": "Does PC Process manufacture Rogers material and impedance-controlled PCB prototypes?",
+   "src": "pcb-prototype-manufacturer"
+  },
+  {
+   "text": "Yes. PC Process fabricates Rogers material and impedance-controlled PCB prototypes on the same production line used for standard FR4 manufacturing.",
+   "src": "pcb-prototype-manufacturer"
+  },
+  {
+   "text": "ISO 9001:2015:",
+   "src": "quick-turn-pcb-manufacturer"
+  },
+  {
+   "text": "Quick turn scheduling for RF and microwave builds on Rogers substrates, without shortcuts on impedance testing.",
+   "src": "quick-turn-pcb-manufacturer"
+  },
+  {
+   "text": "Substrate and finish options stay the same under quick turn scheduling: FR4 and Rogers materials, ENIG and HASL finishes, and blind and buried vias where the design calls for them.",
+   "src": "quick-turn-pcb-manufacturer"
+  },
+  {
+   "text": "FR4 and Rogers substrates are both available under quick turn scheduling, with ENIG and HASL surface finish options.",
+   "src": "quick-turn-pcb-manufacturer"
+  },
+  {
+   "text": "Yes. Production runs under an ISO 9001:2015 quality management system, applied to expedited orders the same way as standard orders.",
+   "src": "quick-turn-pcb-manufacturer"
+  },
+  {
+   "text": "RF and Rogers Material PCB:",
+   "src": "railway-pcb-manufacturing-solutions"
+  },
+  {
+   "text": "Rogers laminates for radio and antenna-side boards where FR4 loses signal performance at frequency.",
+   "src": "railway-pcb-manufacturing-solutions"
+  },
+  {
+   "text": "Rogers material boards for radio links between train and ground.",
+   "src": "railway-pcb-manufacturing-solutions"
+  },
+  {
+   "text": "Railway OEMs and system integrators source boards from specialist PCB manufacturers. PC Process manufactures multilayer, heavy copper and RF boards in Bangalore, is ISO 9001:2015 and LCSO certified, and has been in operation since 1983.",
+   "src": "railway-pcb-manufacturing-solutions"
+  },
+  {
+   "text": "Which PCB material suits railway electronics, FR4 or Rogers?",
+   "src": "railway-pcb-manufacturing-solutions"
+  },
+  {
+   "text": "FR4 serves signalling logic, control and power boards. Rogers laminates suit radio and antenna boards where signal performance at frequency matters. Operating temperature range, frequency and thermal load guide the choice, and our engineers review it at DFM.",
+   "src": "railway-pcb-manufacturing-solutions"
+  },
+  {
+   "text": "Railway electronics specifications commonly refer to EN 50155 for rolling stock equipment and to IPC classes for board workmanship. Share the specification your programme requires and our engineers review it at DFM.",
+   "src": "railway-pcb-manufacturing-solutions"
+  },
+  {
+   "text": "RF and Rogers Material PCB",
+   "src": "telecom-and-it-pcb-manufacturer"
+  },
+  {
+   "text": "Rogers substrates built for RF and microwave signal paths in telecom systems.",
+   "src": "telecom-and-it-pcb-manufacturer"
+  },
+  {
+   "text": "Base stations require RF PCBs built on Rogers and FR4 substrates for stable high-frequency transmission. We manufacture these boards to hold signal fidelity under demanding RF conditions.",
+   "src": "telecom-and-it-pcb-manufacturer"
+  },
+  {
+   "text": "Transceivers need RF and Rogers material PCBs where standard FR4 cannot hold performance at high frequencies. Our Rogers substrate capability supports consistent microwave-frequency signal transmission.",
+   "src": "telecom-and-it-pcb-manufacturer"
+  },
+  {
+   "text": "ISO 9001:2015 and LCSO certified under JSS 52302, with 43+ years in PCB manufacturing and Schneider and TCS among the clients we’ve supported.",
+   "src": "telecom-and-it-pcb-manufacturer"
+  },
+  {
+   "text": "Yes. We fabricate RF and Rogers material PCBs for microwave and high-frequency telecom signal paths, alongside standard FR4 builds.",
+   "src": "telecom-and-it-pcb-manufacturer"
+  },
+  {
+   "text": "PC Process is ISO 9001:2015 certified and LCSO certified under JSS 52302, applicable to defense and telecom supply requirements.",
+   "src": "telecom-and-it-pcb-manufacturer"
+  }
+ ]
+}

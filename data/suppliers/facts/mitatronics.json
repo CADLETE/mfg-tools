@@ -1,0 +1,63 @@
+{
+ "rows": [],
+ "statements": [
+  {
+   "text": "0201 passives 16 mil fine pitch IC’s to QFN/LGA/BGA/CSP",
+   "src": "contract-manufacturing"
+  },
+  {
+   "text": "Set up for power up and burning of multiple units for 12 to 72 hrs before ship out to customers",
+   "src": "contract-manufacturing"
+  },
+  {
+   "text": "| Frequency: 10 Hz to 55 Hz | 60068-2-6 standards.",
+   "src": "pdf-assets-vibration-test-article-pdf"
+  },
+  {
+   "text": "| Displacement: ±0.15 mm peak",
+   "src": "pdf-assets-vibration-test-article-pdf"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "We are a young, dynamic and resourceful team of engineers with focus on high levels of quality assurance, technical competence and automation.",
+   "src": "about-us"
+  },
+  {
+   "text": "Our product validations comply with the IPC guidelines and processes adhere to the ISO-9000 protocols.",
+   "src": "contract-manufacturing"
+  },
+  {
+   "text": "ROHS Compliant Electronics",
+   "src": "engineering-design-services"
+  },
+  {
+   "text": "Mycronic - MY300",
+   "src": "home"
+  },
+  {
+   "text": "Mycronic- MY12",
+   "src": "home"
+  },
+  {
+   "text": "Mycronic - MY200",
+   "src": "home"
+  },
+  {
+   "text": "| IPC guidelines for quality assessment of Electronics Hardware and ROHS Compliance",
+   "src": "pdf-assets-mitatronics-brochure-pdf"
+  },
+  {
+   "text": "| EN ISO 9001",
+   "src": "pdf-assets-mitatronics-brochure-pdf"
+  },
+  {
+   "text": "| EN ISO 14001",
+   "src": "pdf-assets-mitatronics-brochure-pdf"
+  },
+  {
+   "text": "| EN ISO 45001",
+   "src": "pdf-assets-mitatronics-brochure-pdf"
+  }
+ ]
+}

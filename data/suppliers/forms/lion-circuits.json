@@ -1,0 +1,554 @@
+{
+ "supplier": {
+  "id": "lion-circuits",
+  "name": "Lion Circuits",
+  "basis": "supplier-form",
+  "received": "2026-10-17",
+  "sourceFile": "CADLETE_PCB_Supplier_Capability_Form .xlsx",
+  "sourceSha256": "21169de729185479ffbb20bbbc6ec604da415239f140058deb18234545e07d6b",
+  "sheetsFinished": {
+   "1_Company_Profile": false,
+   "2_Quote_Process": false,
+   "3_NRE_Stencil": false,
+   "4_PCB_Fabrication": false,
+   "5_PCB_Assembly": false,
+   "6_Sourcing_BOM": false,
+   "7_Firmware_Testing": false,
+   "8_Testing_QA": false
+  },
+  "note": "Supplier-given answers. A sheet not marked Finished means unticked boxes are unanswered, not 'no'."
+ },
+ "answers": {
+  "CO-001": "Lion Circuits",
+  "CO-002": "Etapro Technologies Private Limited",
+  "CO-003": "29AAECE4585F1ZE",
+  "CO-004": 2016,
+  "CO-005": "Banglore,karantaka,India",
+  "CO-006": ": 21-D1, 11/1, 1st Main Road, NTTF Road, Opposite Prerana Motors, 2nd Phase, Peenya Industrial Area, Shivapura, Bengaluru, Karnataka 560058, India",
+  "CO-007": "WWW.LIONCIRCUITS.COM",
+  "CO-008": "Kushal Narendra",
+  "CO-009": "sales@lioncircuits.com",
+  "CO-010": "080 4711 2351",
+  "CO-011": "In-house factory",
+  "CO-012": "In-house factory",
+  "CO-013": "51 to 200",
+  "CO-014": 2000,
+  "CO-018": 10,
+  "CO-019": [
+   "India (domestic)"
+  ],
+  "CO-021": [
+   "ISO 9001",
+   "ISO 14001 (environment)"
+  ],
+  "CO-035": [
+   "100% advance"
+  ],
+  "CO-036": 5,
+  "CO-037": [
+   "Bank transfer (NEFT / RTGS)",
+   "UPI"
+  ],
+  "QP-001": [
+   "Gerber RS-274X",
+   "Pick and place (centroid) file"
+  ],
+  "QP-002": 1,
+  "QP-003": 1,
+  "QP-004": 2,
+  "QP-005": [
+   "Free DFM / DFA review before order",
+   "Instant online quote tool available"
+  ],
+  "QP-006": 2,
+  "QP-007": 2,
+  "QP-008": 6,
+  "QP-009": [
+   "Drill file (Excellon)",
+   "Test procedure"
+  ],
+  "QP-010": [
+   "Online instant quote",
+   "Email",
+   "Customer portal login",
+   "WhatsApp",
+   "Phone call"
+  ],
+  "QP-011": "40 40",
+  "QP-012": [
+   "You panelise customer boards free of charge",
+   "Customer-supplied panels accepted",
+   "Customs / export documents handled by you",
+   "Order tracking provided"
+  ],
+  "QP-013": [
+   "Custom branded packing"
+  ],
+  "QP-015": [
+   "DHL",
+   "Aramex",
+   "Blue Dart"
+  ],
+  "QP-016": [
+   "Certificate of conformance",
+   "Test report"
+  ],
+  "QP-017": [
+   "Standalone component sourcing offered (without assembly)"
+  ],
+  "QP-018": [
+   "7"
+  ],
+  "QP-019": [
+   "75 or fewer",
+   "76 to 150",
+   "151 to 250",
+   "More than 250"
+  ],
+  "NRE-001": 2200,
+  "NRE-002": 3000,
+  "NRE-009": [
+   "Flying probe test: included in price",
+   "Setup fee waived on repeat orders"
+  ],
+  "NRE-012": [
+   "Stencil supplied by you",
+   "Framed stencil",
+   "Frameless stencil"
+  ],
+  "NRE-017": 2,
+  "NRE-018": 1,
+  "NRE-019": [
+   "2"
+  ],
+  "NRE-021": 2000,
+  "NRE-027": 1000,
+  "NRE-029": [
+   "Top and bottom on one stencil",
+   "Top and bottom on separate stencils"
+  ],
+  "NRE-032": [
+   "20 x 20 inch"
+  ],
+  "FAB-001": 2,
+  "FAB-002": 32,
+  "FAB-003": [
+   "26 to 32"
+  ],
+  "FAB-004": [
+   "FR4 standard Tg (130 to 140 C)"
+  ],
+  "FAB-005": [
+   "Copper core PCB"
+  ],
+  "FAB-006": [
+   "Nan Ya NP-140F / NP-155F / NP-175F"
+  ],
+  "FAB-008": 3,
+  "FAB-012": 350,
+  "FAB-017": [
+   "0.4 mm",
+   "1.6 mm"
+  ],
+  "FAB-020": [
+   "1 oz",
+   "2 oz",
+   "3 oz"
+  ],
+  "FAB-021": [
+   "0.5 oz",
+   "1 oz",
+   "2 oz"
+  ],
+  "FAB-022": 3,
+  "FAB-023": 3,
+  "FAB-024": [
+   "Controlled impedance",
+   "Castellated holes (plated half-holes)",
+   "Plated edges",
+   "Press-fit holes",
+   "Customer-defined custom stack-up accepted",
+   "Depth routing (non-plated)",
+   "Depth routing (plated through hole)",
+   "Countersink (plated hole)",
+   "Countersink (non-plated hole)"
+  ],
+  "FAB-026": 0.1,
+  "FAB-027": 0.1,
+  "FAB-028": 0.1,
+  "FAB-029": 0.1,
+  "FAB-030": 0.25,
+  "FAB-031": 0.25,
+  "FAB-032": 0.1,
+  "FAB-033": [
+   "3 / 3"
+  ],
+  "FAB-034": 0.35,
+  "FAB-035": 0.3,
+  "FAB-045": 0.8,
+  "FAB-048": [
+   "0.10 mm"
+  ],
+  "FAB-049": [
+   "Tented vias (covered by solder mask)",
+   "Plugged vias (mask or epoxy plug)",
+   "Copper-filled vias",
+   "Via-in-pad"
+  ],
+  "FAB-055": [
+   "HASL / leaded",
+   "HASL / lead-free",
+   "ENIG (immersion gold)",
+   "Immersion tin"
+  ],
+  "FAB-056": "2oze",
+  "FAB-058": [
+   "white"
+  ],
+  "FAB-063": [
+   "Solder mask on top",
+   "Solder mask on bottom",
+   "Silkscreen on top",
+   "Silkscreen on bottom"
+  ],
+  "FAB-064": [
+   "White"
+  ],
+  "FAB-068": [
+   "Single-ended",
+   "Differential pair",
+   "Coplanar waveguide",
+   "Stack-up defined by us",
+   "Stack-up supplied by the customer"
+  ],
+  "FAB-073": [
+   "FR4",
+   "Black FR4"
+  ],
+  "FAB-082": [
+   "V-score (V-cut) offered",
+   "Tab-route with mouse bites offered",
+   "Break-away rails offered",
+   "X-out (rejected boards in a panel) accepted",
+   "Break-route (CNC routing) separation",
+   "V-score and break-route combined"
+  ],
+  "FAB-083": [
+   "5 mm"
+  ],
+  "FAB-084": [
+   "2 mm"
+  ],
+  "FAB-085": [
+   "Single pieces",
+   "Panel by customer",
+   "Panel by supplier"
+  ],
+  "FAB-088": 2.0,
+  "FAB-089": 400,
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)",
+   "Electrical test: random sample option (instead of 100%)",
+   "Ionic contamination (cleanliness) testing",
+   "Solderability testing"
+  ],
+  "FAB-091": 5,
+  "FAB-093": [
+   "4 to 5"
+  ],
+  "FAB-094": [
+   "1 to 10 (prototype)",
+   "11 to 100",
+   "101 to 1,000"
+  ],
+  "FAB-096": [
+   "IPC-A-600 Class 2"
+  ],
+  "FAB-097": 5,
+  "FAB-098": 4,
+  "ASM-002": [
+   "SMT single-sided",
+   "SMT double-sided",
+   "Through-hole (THT) assembly",
+   "Mixed SMT + THT",
+   "Hand soldering / manual wire soldering",
+   "Press-fit connector insertion",
+   "BGA assembly"
+  ],
+  "ASM-003": "Fully automatic SMT line",
+  "ASM-004": [
+   "Rectangular",
+   "Circular",
+   "Panelised boards",
+   "Single pieces"
+  ],
+  "ASM-005": [
+   "2 to 3"
+  ],
+  "ASM-006": [
+   "Prototype / quick-turn",
+   "Standard production",
+   "Volume production"
+  ],
+  "ASM-007": 3,
+  "ASM-008": 420,
+  "ASM-009": 390,
+  "SRC-001": [
+   "Turnkey (you buy all components)"
+  ],
+  "SRC-002": 3,
+  "SRC-003": [
+   "7 to 10"
+  ],
+  "SRC-004": [
+   "BOM cost shown line by line"
+  ],
+  "SRC-007": [
+   "Mouser",
+   "Arrow / Avnet",
+   "LCSC",
+   "Element14 / Farnell / RS"
+  ],
+  "SRC-014": 7.0,
+  "FW-006": [
+   "ISO 9001 (quality management)"
+  ]
+ },
+ "detail": {
+  "CO-019": {
+   "extraCharge": [],
+   "other": null
+  },
+  "CO-021": {
+   "extraCharge": [],
+   "other": null
+  },
+  "CO-035": {
+   "extraCharge": [],
+   "other": null
+  },
+  "CO-037": {
+   "extraCharge": [],
+   "other": null
+  },
+  "QP-001": {
+   "extraCharge": [],
+   "other": null
+  },
+  "QP-005": {
+   "extraCharge": [],
+   "other": null
+  },
+  "QP-009": {
+   "extraCharge": [],
+   "other": null
+  },
+  "QP-010": {
+   "extraCharge": [],
+   "other": null
+  },
+  "QP-012": {
+   "extraCharge": [],
+   "other": null
+  },
+  "QP-013": {
+   "extraCharge": [],
+   "other": null
+  },
+  "QP-015": {
+   "extraCharge": [],
+   "other": null
+  },
+  "QP-016": {
+   "extraCharge": [],
+   "other": null
+  },
+  "QP-017": {
+   "extraCharge": [],
+   "other": null
+  },
+  "QP-018": {
+   "extraCharge": [],
+   "other": null
+  },
+  "QP-019": {
+   "extraCharge": [],
+   "other": null,
+   "allOfTheAbove": true
+  },
+  "QP-020": {
+   "extraCharge": [],
+   "other": "(ticked, not described)"
+  },
+  "NRE-009": {
+   "extraCharge": [],
+   "other": null
+  },
+  "NRE-012": {
+   "extraCharge": [],
+   "other": null
+  },
+  "NRE-013": {
+   "extraCharge": [],
+   "other": "(ticked, not described)"
+  },
+  "NRE-019": {
+   "extraCharge": [],
+   "other": null
+  },
+  "NRE-020": {
+   "extraCharge": [],
+   "other": "(ticked, not described)"
+  },
+  "NRE-029": {
+   "extraCharge": [],
+   "other": null
+  },
+  "NRE-032": {
+   "extraCharge": [],
+   "other": null
+  },
+  "FAB-003": {
+   "extraCharge": [],
+   "other": null
+  },
+  "FAB-004": {
+   "extraCharge": [],
+   "other": null
+  },
+  "FAB-005": {
+   "extraCharge": [],
+   "other": null
+  },
+  "FAB-006": {
+   "extraCharge": [],
+   "other": null
+  },
+  "FAB-017": {
+   "extraCharge": [],
+   "other": null
+  },
+  "FAB-020": {
+   "extraCharge": [],
+   "other": null
+  },
+  "FAB-021": {
+   "extraCharge": [],
+   "other": null
+  },
+  "FAB-024": {
+   "extraCharge": [],
+   "other": null
+  },
+  "FAB-033": {
+   "extraCharge": [],
+   "other": null
+  },
+  "FAB-048": {
+   "extraCharge": [],
+   "other": null
+  },
+  "FAB-049": {
+   "extraCharge": [],
+   "other": null
+  },
+  "FAB-055": {
+   "extraCharge": [],
+   "other": null
+  },
+  "FAB-058": {
+   "extraCharge": [],
+   "other": null
+  },
+  "FAB-063": {
+   "extraCharge": [],
+   "other": null
+  },
+  "FAB-064": {
+   "extraCharge": [],
+   "other": null
+  },
+  "FAB-068": {
+   "extraCharge": [],
+   "other": null
+  },
+  "FAB-073": {
+   "extraCharge": [],
+   "other": null
+  },
+  "FAB-082": {
+   "extraCharge": [],
+   "other": null
+  },
+  "FAB-083": {
+   "extraCharge": [],
+   "other": null
+  },
+  "FAB-084": {
+   "extraCharge": [],
+   "other": null
+  },
+  "FAB-085": {
+   "extraCharge": [],
+   "other": null
+  },
+  "FAB-088": {
+   "note": "Cell is date-formatted in the form; read back as the number typed."
+  },
+  "FAB-090": {
+   "extraCharge": [],
+   "other": null
+  },
+  "FAB-093": {
+   "extraCharge": [],
+   "other": null
+  },
+  "FAB-094": {
+   "extraCharge": [],
+   "other": null
+  },
+  "FAB-096": {
+   "extraCharge": [],
+   "other": null
+  },
+  "ASM-002": {
+   "extraCharge": [],
+   "other": null
+  },
+  "ASM-004": {
+   "extraCharge": [],
+   "other": null
+  },
+  "ASM-005": {
+   "extraCharge": [],
+   "other": null
+  },
+  "ASM-006": {
+   "extraCharge": [],
+   "other": null
+  },
+  "SRC-001": {
+   "extraCharge": [],
+   "other": null
+  },
+  "SRC-003": {
+   "extraCharge": [],
+   "other": null
+  },
+  "SRC-004": {
+   "extraCharge": [],
+   "other": null
+  },
+  "SRC-007": {
+   "extraCharge": [],
+   "other": null
+  },
+  "SRC-014": {
+   "note": "Cell is date-formatted in the form; read back as the number typed."
+  },
+  "FW-006": {
+   "extraCharge": [],
+   "other": null
+  }
+ }
+}

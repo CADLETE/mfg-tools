@@ -1,0 +1,507 @@
+{
+ "supplier": {
+  "id": "zeal-electromech",
+  "name": "Zeal Electromech Pvt Ltd",
+  "basis": "extracted",
+  "website": "https://zealelectromech.com",
+  "comment": null,
+  "sources": {
+   "about-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "aa5a7d04ee20c269cfce1a386c93400b7316e8f04e97d566d4b765173a14c835",
+    "status": 200,
+    "textLines": 50,
+    "url": "https://zealelectromech.com/about-us/"
+   },
+   "box-build-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6469a633e1c590c1b1d5fef3211a6ea9dbf1051da31b0c23561344b9c2f30854",
+    "status": 200,
+    "textLines": 21,
+    "url": "https://zealelectromech.com/box-build-assembly/"
+   },
+   "career-main": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f669964cb9f6f373946bc52c78b1295b936e63b9f5c139671bca9b6d8b961a2a",
+    "status": 200,
+    "textLines": 32,
+    "url": "https://zealelectromech.com/career-main/"
+   },
+   "career": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "edb478f5fa6b5673233ed0b04a69d31c7e0c202c97479440348b58ef2dd40d51",
+    "status": 200,
+    "textLines": 15,
+    "url": "https://zealelectromech.com/career/"
+   },
+   "certification": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0a15bc63ae5f2d227bc21136ac42d4ed90d7694f095b6ab5698bb1e7a9336ed1",
+    "status": 200,
+    "textLines": 20,
+    "url": "https://zealelectromech.com/certification/"
+   },
+   "contact-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b07fd6319ddcae5abd26cfc8ed44b7093fe373a048dec4576b9c4b37a0208801",
+    "status": 200,
+    "textLines": 15,
+    "url": "https://zealelectromech.com/contact-us/"
+   },
+   "engineering-services": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "279410c0f0b3e18fa8da4b5df276b945fcd656addf0cd7972f8f81ff66ca4b41",
+    "status": 200,
+    "textLines": 15,
+    "url": "https://zealelectromech.com/engineering-services/"
+   },
+   "full-time": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4962e7e325da8b915f2c4145df18a9885f67dcee39998b7999c6806c806c5252",
+    "status": 200,
+    "textLines": 15,
+    "url": "https://zealelectromech.com/full-time/"
+   },
+   "get-a-quote": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3b5b9a455cdec79e55bc0e9389f19e2ce99e64720bd050495f879ca242bff067",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://zealelectromech.com/get-a-quote/"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8a7d82b9c94c941694c3545c00d16debd0e7f1b98017e4d9121241bd034a7789",
+    "status": 200,
+    "textLines": 55,
+    "url": "https://zealelectromech.com"
+   },
+   "manufacturing-capability": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7725415c777c1f3c548b74989ace4144ab7816545d96f2f16ef4323dadf54030",
+    "status": 200,
+    "textLines": 36,
+    "url": "https://zealelectromech.com/manufacturing-capability/"
+   },
+   "npi-support": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5cdbdda533a9529cfb553a11517ecc1bfdc3dfa5e056acd31de45508e945cee7",
+    "status": 200,
+    "textLines": 20,
+    "url": "https://zealelectromech.com/npi-support/"
+   },
+   "pcb-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4af002ff82d0c22117db1ecd4001a36ac9d6bd69c46851064bb8edf5320a09e1",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://zealelectromech.com/pcb-assembly/"
+   },
+   "program-managers": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "35cdd7e80d5e240579ca9c6498f3d133c55ef90a3ec9729971f7891834c11496",
+    "status": 200,
+    "textLines": 23,
+    "url": "https://zealelectromech.com/program-managers/"
+   },
+   "quality": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9e63be9b96c687f1074680101e1e8d0a294f5ba160f97a7b8d8675c1dc67c7d6",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://zealelectromech.com/quality/"
+   },
+   "sanat-project-agriculture": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "d154fffa0ecada9b622d9363295eb9ca50e346844af8c43107dd1dd12b1e7406",
+    "status": 200,
+    "textLines": 153,
+    "url": "https://zealelectromech.com/sanat_project/agriculture/"
+   },
+   "sanat-project-automobile": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "116665423b9a5c85c4bc2bafa703ee64320b7f3bc3c9a8d344cdd5db8cc15e95",
+    "status": 200,
+    "textLines": 155,
+    "url": "https://zealelectromech.com/sanat_project/automobile/"
+   },
+   "sanat-project-consumer": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "f628010947c09f493a8824b0065f5ec6b21a978fb86c263915499985573191d6",
+    "status": 200,
+    "textLines": 155,
+    "url": "https://zealelectromech.com/sanat_project/consumer/"
+   },
+   "sanat-project-defense": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "a3850f2fd67825b1070d49dc34d2a03289c05203d3a6bcc52a65f9670acd7d53",
+    "status": 200,
+    "textLines": 155,
+    "url": "https://zealelectromech.com/sanat_project/defense/"
+   },
+   "sanat-project-iot": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "8d57c40b541c69b82ff74b4181f04a77ae349c7ca7ac3c506459e7ecb93daab1",
+    "status": 200,
+    "textLines": 155,
+    "url": "https://zealelectromech.com/sanat_project/iot/"
+   },
+   "sanat-project-medical": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "a79f0978c2df043d471419f7be18bb925e11efe7086a2e7ec3e1fe1b020447de",
+    "status": 200,
+    "textLines": 155,
+    "url": "https://zealelectromech.com/sanat_project/medical/"
+   },
+   "sanat-project-power-electronics": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "ee1c3157eb8a325715e1cb831138069a44afde453e66d0de0167b7a987718f23",
+    "status": 200,
+    "textLines": 155,
+    "url": "https://zealelectromech.com/sanat_project/power-electronics/"
+   },
+   "sanat-service-box-build-assembly": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "a76caad812cd436f4400c9f0579891bef79494387bb3932dba5850c50216fc81",
+    "status": 200,
+    "textLines": 143,
+    "url": "https://zealelectromech.com/sanat_service/box-build-assembly/"
+   },
+   "sanat-service-designing": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "c2ed245413fa76dd544da8b125eab558ad9c3bb467afb19cbb0c628b63be5d59",
+    "status": 200,
+    "textLines": 143,
+    "url": "https://zealelectromech.com/sanat_service/designing/"
+   },
+   "sanat-service-engineering-services": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "f6c9084923f859c8bcf9137eef16ca1efa6f3ca1bc860d46ae898f1b66740097",
+    "status": 200,
+    "textLines": 143,
+    "url": "https://zealelectromech.com/sanat_service/engineering-services/"
+   },
+   "sanat-service-pcb-assembly": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "a84337f9be38227c58f937fc0add7d90fa015118c823044643a31d23563349df",
+    "status": 200,
+    "textLines": 143,
+    "url": "https://zealelectromech.com/sanat_service/pcb-assembly/"
+   },
+   "sub-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2c337a9d9163aeac069172bb0d80bea339d53801aace354065030f68c22469de",
+    "status": 200,
+    "textLines": 15,
+    "url": "https://zealelectromech.com/sub-assembly/"
+   },
+   "team-zeal": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1c1532ba94f383b0609fbbf07df53c20d9503ad5d60533ab85a8b00e5bfcd47d",
+    "status": 200,
+    "textLines": 14,
+    "url": "https://zealelectromech.com/team-zeal/"
+   },
+   "technical-capability": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5084eec811ea730721cf35a2d7eb297529b6bc31f6311edd6379c2eca0275ddf",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://zealelectromech.com/technical-capability/"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "Through-hole (THT) assembly",
+   "Wave soldering",
+   "Hand soldering / manual wire soldering"
+  ],
+  "ASM-015": "01005",
+  "ASM-016": [
+   "01005 package supported",
+   "0201 package supported",
+   "QFP / TQFP / LQFP"
+  ],
+  "ASM-031": [
+   "ESD-controlled production area"
+  ],
+  "ASM-032": [
+   "Conformal coating",
+   "Potting / encapsulation",
+   "MCU programming / firmware flashing",
+   "Serial number / label marking",
+   "Box build / enclosure and cable harness integration"
+  ],
+  "ASM-035": [
+   "Cable and wire harness assembly"
+  ],
+  "CO-004": 2019,
+  "CO-021": [
+   "ISO 9001",
+   "IATF 16949 (automotive)",
+   "RoHS compliant process"
+  ],
+  "FAB-001": 1,
+  "FAB-005": [
+   "Polyimide flex PCB"
+  ],
+  "FAB-015": 0.3,
+  "FAB-016": 3.0,
+  "FAB-096": [
+   "IATF 16949"
+  ],
+  "QA-002": [
+   "Solder paste inspection (SPI)",
+   "Automated optical inspection (AOI)",
+   "In-circuit test (ICT)",
+   "Functional test (FCT)",
+   "Burn-in / thermal cycling",
+   "Manual visual inspection under magnification"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "Zeal Electromech Pvt Ltd focuses on PCB Assembly & Rework for Prototypes and quick turnaround, small batch"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "Zeal Electromech Pvt Ltd incorporated and commences SMT operations."
+    },
+    {
+     "src": "pcb-assembly",
+     "quote": "Surface mount and through hole assembly options."
+    },
+    {
+     "src": "manufacturing-capability",
+     "quote": "Wave Soldering (RoHS & Non-RoHS)"
+    },
+    {
+     "src": "about-us",
+     "quote": "4 Manual Assembly Lines and 1 Box Build Line commissioned."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "technical-capability",
+     "quote": "Minimum Package Size – 0201/01005"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "technical-capability",
+     "quote": "Minimum Package Size – 0201/01005"
+    },
+    {
+     "src": "technical-capability",
+     "quote": "- Up to 15 mm Height , BGAs, µBGAs, CSPs, flip chips and fine pitch QFP devices up to 70 x 70 mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-031": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "The PCB assembly space is ESD compliant, and the SMT area is temperature and humidity controlled."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "manufacturing-capability",
+     "quote": "Conformal Coating"
+    },
+    {
+     "src": "manufacturing-capability",
+     "quote": "Potting"
+    },
+    {
+     "src": "manufacturing-capability",
+     "quote": "IC Programming"
+    },
+    {
+     "src": "box-build-assembly",
+     "quote": "Labels and packaging"
+    },
+    {
+     "src": "about-us",
+     "quote": "4 Manual Assembly Lines and 1 Box Build Line commissioned."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-035": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "npi-support",
+     "quote": "Enclosures, plastics, machining, and cable assembly"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "Founded in 2019 by technopreneures, Jayesh Katkar and Snehal Jagtap."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "We also invest in quality assurance and we have received ISO 9001:2015 and ISO 16949:2016 certificate."
+    },
+    {
+     "src": "certification",
+     "quote": "ISO 9001:2015 and IATF 16949:2016 certification by Bureau Veritas demonstrates a commitment"
+    },
+    {
+     "src": "manufacturing-capability",
+     "quote": "Wave Soldering (RoHS & Non-RoHS)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "technical-capability",
+     "quote": "Type of PCB - Single Sided, Double Sided, Multilayer PCB, Flex PCB"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "technical-capability",
+     "quote": "Type of PCB - Single Sided, Double Sided, Multilayer PCB, Flex PCB"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "technical-capability",
+     "quote": "PCB Thickness‎: ‎0.3 to 3 mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "technical-capability",
+     "quote": "PCB Thickness‎: ‎0.3 to 3 mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-096": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "certification",
+     "quote": "ISO 9001:2015 and IATF 16949:2016 certification by Bureau Veritas demonstrates a commitment"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "manufacturing-capability",
+     "quote": "Solder Paste Inspection"
+    },
+    {
+     "src": "manufacturing-capability",
+     "quote": "AOI"
+    },
+    {
+     "src": "manufacturing-capability",
+     "quote": "ICT"
+    },
+    {
+     "src": "box-build-assembly",
+     "quote": "Functional Testing"
+    },
+    {
+     "src": "manufacturing-capability",
+     "quote": "Burn In Test"
+    },
+    {
+     "src": "manufacturing-capability",
+     "quote": "Visual Inspection"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

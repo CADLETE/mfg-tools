@@ -1,0 +1,271 @@
+{
+ "supplier": {
+  "id": "caddline",
+  "name": "Caddline Systems Pvt Ltd",
+  "basis": "extracted",
+  "website": "https://caddline.in",
+  "comment": null,
+  "sources": {
+   "basic-01": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b7b6d4bd446bbd17c268e2bb60acf2f143f919e3556721f6361d0aab3fe6138e",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://www.caddline.in/basic-01"
+   },
+   "contact-us": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "ba52162e693e0d014c306eafb9369266bebf38b1e4e4de875297d0e826b1a1ca",
+    "status": 200,
+    "textLines": 70,
+    "url": "https://www.caddline.in/contact-us"
+   },
+   "general-3": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ce5ce9079d20d5632393859dbc9e42ac6204db1a2921c01b2f939a2dea564441",
+    "status": 200,
+    "textLines": 56,
+    "url": "https://www.caddline.in/general-3"
+   },
+   "general-8": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "32f8a0a43b4da07e2d8965d58503a6bb99465102e78603fab1c6054430bea43c",
+    "status": 200,
+    "textLines": 29,
+    "url": "https://www.caddline.in/general-8"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "faf70539c5a56749db510414345171c4cb6afe42875fe37fcb371a3017978317",
+    "status": 200,
+    "textLines": 45,
+    "url": "https://www.caddline.in/"
+   },
+   "solutions": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "0caa2404abb613afedb42e256e12336467135cf9d309230454f7006bb63abc6d",
+    "status": 200,
+    "textLines": 36,
+    "url": "https://www.caddline.in/solutions"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "SMT double-sided",
+   "Through-hole (THT) assembly",
+   "Mixed SMT + THT",
+   "Wave soldering",
+   "BGA assembly"
+  ],
+  "ASM-015": "0402",
+  "ASM-029": [
+   "Leaded process (Sn63/Pb37)"
+  ],
+  "ASM-031": [
+   "Board cleaning (ultrasonic / aqueous)"
+  ],
+  "ASM-032": [
+   "Potting / encapsulation"
+  ],
+  "ASM-035": [
+   "ESD packaging"
+  ],
+  "CO-021": [
+   "RoHS compliant process",
+   "REACH compliant"
+  ],
+  "FAB-001": 1,
+  "FAB-002": 12,
+  "FAB-005": [
+   "Aluminium metal core PCB (MCPCB)",
+   "Polyimide flex PCB",
+   "Rigid-flex PCB"
+  ],
+  "QA-002": [
+   "Automated optical inspection (AOI)",
+   "2D X-ray inspection",
+   "Functional test (FCT)"
+  ],
+  "SRC-001": [
+   "Turnkey (you buy all components)"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "general-3",
+     "quote": "Our PCB Assembly Capabilities"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "general-3",
+     "quote": "Surface Mount Technology (SMT) Assembly"
+    },
+    {
+     "src": "general-3",
+     "quote": "Single and double-sided SMT assembly."
+    },
+    {
+     "src": "general-3",
+     "quote": "Through-Hole (THT) Assembly"
+    },
+    {
+     "src": "general-3",
+     "quote": "Mixed Technology Assembly"
+    },
+    {
+     "src": "general-3",
+     "quote": "Manual or wave soldering options for through-hole components."
+    },
+    {
+     "src": "general-3",
+     "quote": "X-ray inspection for BGA and hidden joints."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "general-3",
+     "quote": "High-speed pick-and-place machines for SMD components (as small as 0402)."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-029": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "general-3",
+     "quote": "Separate processes for leaded or RoHS-compliant assemblies."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-031": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "general-3",
+     "quote": "Ultrasonic cleaning and anti-static packaging to ensure safe delivery."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "general-8",
+     "quote": "Photo Potting"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-035": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "general-3",
+     "quote": "Ultrasonic cleaning and anti-static packaging to ensure safe delivery."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "general-3",
+     "quote": "Separate processes for leaded or RoHS-compliant assemblies."
+    },
+    {
+     "src": "contact-us",
+     "quote": "##### Reach Us:"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Single Sided Pcb Manufacturing"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Multilayer Upto 12 Layers"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Metal Core PCBs"
+    },
+    {
+     "src": "general-3",
+     "quote": "Rigid, Flexible, and Rigid-Flex PCBs"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "general-3",
+     "quote": "AOI (Automated Optical Inspection) for every board."
+    },
+    {
+     "src": "general-3",
+     "quote": "X-ray inspection for BGA and hidden joints."
+    },
+    {
+     "src": "general-3",
+     "quote": "Functional testing as per client specifications."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "The ability to handle turn-key projects(PCBA) at any given time with professional and technical"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

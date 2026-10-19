@@ -12,11 +12,12 @@ and every option marked *provisional* must be confirmed per material. Run `npm r
 
 ## Status
 
-- Suppliers who returned the form (in `supplier-coverage.json`): **0**
+- Suppliers who returned the form (in `supplier-coverage.json`): **1** (Lion Circuits); website-only suppliers: 120
 - Selectable options linked to the form: **162**; flow-only options (No, None, Standard): 21
 - Options with no form link: **0**
-- Options covered by at least one supplier: **0**
-- Options NOT yet covered by any supplier: **161** (blocks go-live)
+- Options covered by at least one supplier: **55**
+- Options NOT yet confirmed by any supplier: **106** (blocks go-live)
+- ...of which a supplier's public website says it is offered (JLCPCB, PCBWay, Microplacer, Lion Circuits (website), AS&R Circuits India Pvt. Ltd., Megabytes Circuit Systems, Acme Circuits, PCB Power, Vinrox Technologies LLP, Aaraavi Circuit, Metro Electronics, PCB Zone, Quantum PCB Tech, Alica Technologies, Touchlink PCB Pvt. Ltd., Disha Elektronics, Elin Electronics Ltd, PG Electroplast (PG Group), RU Technologies, S G Technologies, Supreme Circuits, Aster Electronics, Eljos, Epsilon Electronics, Mefron Technologies (India) Pvt Ltd, Quantum Technologies, Vikin Electronics Pvt Ltd, Apselon Technology Pvt Ltd, Genus Electrotech Ltd, A7 Circuit, BLG Electronics Ltd, Fine Trak Systems, Jagat RF Solutions India Private Limited, Layer Tech Trader, Ocean Electro Assemble Service, PCB Globe (India) Pvt Ltd, Print Well PCB, Reeyaa Circuit And Electronics (OPC) Pvt Ltd, Ronak Circuits Private Limited, S B Electronics, Techno Advance Systems, Vishva Tech, Saica Electronics, Rapid Circuit, Unique PCB Solution, Aptel Circuit, Analog Technologies, Caelum Electronics, Fineline Circuit Company, Shah Circuit System, Sara Circuits, Circuitronix, Jumps Tronic Private Limited, PCB Scientist, Syrma SGS Technology Ltd, Capronics Pvt Ltd, Centum Electronics Ltd, Confluence Circuits Pvt Ltd, Hi-Q Electronics Pvt Ltd, Hltronics India Pvt Ltd, Incap Contract Manufacturing Services Pvt Ltd, Integrated Systems Technologies Pvt Ltd, Karni Tech Solutions Pvt Ltd, Nigama Circuits, NSM Circuits & Technologies, P C Process Pvt Ltd, R V Circuits, Shara Circuits Pvt Ltd, Thinkcircuit Technologies Pvt Ltd, CIPSA-RIC India Pvt Ltd (CIPSA-TEC), R & S Electronics, DMS Technologies Pvt Ltd, Rangsons Electronics Pvt Ltd, AT&S India Pvt Ltd, Epitome Components Ltd, Fine-Line Circuits Ltd, Nextwave Technologies, EPS PCB Technologies, Mitatronics, Jabil Circuit India Pvt Ltd, Platinum Electronics, Savvytech Electronics, Shogini Technoarts Pvt Ltd, Techno Circuit Systems, Zeal Electromech Pvt Ltd, Giga Manufacturing Pvt Ltd, Voidron Co., Tissconn Technocrafts Pvt Ltd, Auckam Technologies Pvt Ltd, Bigcat Electronics Pvt Ltd, Classic Tracks, Glonix Electronics Pvt Ltd, Sakthi Cadd, Soltronics, Tekpa Designs, Enthu Technology Solutions India Pvt Ltd, Inno Mektronic, Lumens Systems, Nano Track, Patternpcb, Universal Circuits, Pioneer Cirrcuits, Visai Technologies, Ascent Circuits Pvt Ltd, Caddline Systems Pvt Ltd, Orion Electrotek Pvt Ltd, ARK Circuitry Ventures, Teqtis Info Pvt Ltd, Anuvega Technologies Pvt Ltd, Argus Embedded Systems Pvt Ltd, S B Circuits, Sulakshana Circuits Ltd, Veratroniks, Aditya Circuit Systems, Vision Tech Design Solution, Easy EMS India, HMPCB Solutions, Laxtech Electronics India Pvt Ltd, Dixon Technologies (India) Ltd, Info Power Technologies Pvt Ltd): **80**; truly unknown: **26**
 - Options shown as "Ask us" (not orderable, no supplier yet): 1
 
 ## What other portals show that our form does not ask
@@ -50,401 +51,401 @@ These are **not offered to customers**. To bring one back: add the question to t
 
 **Board type**
 
-| Option | Supplier form | Suppliers offering it |
-|---|---|---|
-| Single pieces | FAB-085: Single pieces | **none yet** |
-| Panel by customer | FAB-085: Panel by customer | **none yet** |
-| Panel by supplier | FAB-085: Panel by supplier | **none yet** |
+| Option | Supplier form | Confirmed by | Website says (assumed) |
+|---|---|---|---|
+| Single pieces | FAB-085: Single pieces | Lion Circuits | JLCPCB, PCBWay |
+| Panel by customer | FAB-085: Panel by customer | Lion Circuits | PCBWay |
+| Panel by supplier | FAB-085: Panel by supplier | Lion Circuits | PCBWay |
 
 **Break-away rail**
 
-| Option | Supplier form | Suppliers offering it |
-|---|---|---|
-| No | flow only (not a capability) | n/a |
-| Yes | FAB-082: Break-away rails offered | **none yet** |
+| Option | Supplier form | Confirmed by | Website says (assumed) |
+|---|---|---|---|
+| No | flow only (not a capability) | n/a |  |
+| Yes | FAB-082: Break-away rails offered | Lion Circuits | JLCPCB, PCBWay, PCB Globe (India) Pvt Ltd, Rapid Circuit, NSM Circuits & Technologies, Jabil Circuit India Pvt Ltd, Giga Manufacturing Pvt Ltd |
 
 **Route process**
 
-| Option | Supplier form | Suppliers offering it |
-|---|---|---|
-| As supplier prefers | flow only (not a capability) | n/a |
-| V-score | FAB-082: V-score (V-cut) offered | **none yet** |
-| Tab route | FAB-082: Tab-route with mouse bites offered | **none yet** |
-| V-score + route | FAB-082: V-score and break-route combined | **none yet** |
+| Option | Supplier form | Confirmed by | Website says (assumed) |
+|---|---|---|---|
+| As supplier prefers | flow only (not a capability) | n/a |  |
+| V-score | FAB-082: V-score (V-cut) offered | Lion Circuits | JLCPCB, PCBWay, Microplacer, PCB Power, Aaraavi Circuit, Metro Electronics, Touchlink PCB Pvt. Ltd., Disha Elektronics, Supreme Circuits, A7 Circuit, BLG Electronics Ltd, Fine Trak Systems, PCB Globe (India) Pvt Ltd, Reeyaa Circuit And Electronics (OPC) Pvt Ltd, Ronak Circuits Private Limited, S B Electronics, Vishva Tech, Rapid Circuit, Sara Circuits, Circuitronix, NSM Circuits & Technologies, R V Circuits, Epitome Components Ltd, Jabil Circuit India Pvt Ltd, Tissconn Technocrafts Pvt Ltd, Glonix Electronics Pvt Ltd, Pioneer Cirrcuits, Teqtis Info Pvt Ltd, S B Circuits, Sulakshana Circuits Ltd, Info Power Technologies Pvt Ltd |
+| Tab route | FAB-082: Tab-route with mouse bites offered | Lion Circuits | JLCPCB, PCBWay, Microplacer, PCB Power, S B Electronics, Rapid Circuit, Circuitronix, NSM Circuits & Technologies, Teqtis Info Pvt Ltd |
+| V-score + route | FAB-082: V-score and break-route combined | Lion Circuits | JLCPCB, PCBWay |
 
 **X-out allowance**
 
-| Option | Supplier form | Suppliers offering it |
-|---|---|---|
-| Accept | FAB-082: X-out (rejected boards in a panel) accepted | **none yet** |
-| Do not accept | flow only (not a capability) | n/a |
+| Option | Supplier form | Confirmed by | Website says (assumed) |
+|---|---|---|---|
+| Accept | FAB-082: X-out (rejected boards in a panel) accepted | Lion Circuits |  |
+| Do not accept | flow only (not a capability) | n/a |  |
 
 **Different designs in panel**
 
-| Option | Supplier form | Suppliers offering it |
-|---|---|---|
-| 1 | flow only (not a capability) | n/a |
-| 2 | flow only (not a capability) | n/a |
-| 3 | flow only (not a capability) | n/a |
-| 4 | flow only (not a capability) | n/a |
-| 5 | flow only (not a capability) | n/a |
-| 6 | flow only (not a capability) | n/a |
+| Option | Supplier form | Confirmed by | Website says (assumed) |
+|---|---|---|---|
+| 1 | flow only (not a capability) | n/a |  |
+| 2 | flow only (not a capability) | n/a |  |
+| 3 | flow only (not a capability) | n/a |  |
+| 4 | flow only (not a capability) | n/a |  |
+| 5 | flow only (not a capability) | n/a |  |
+| 6 | flow only (not a capability) | n/a |  |
 
 **Board size X**
 
-| Option | Supplier form | Suppliers offering it |
-|---|---|---|
-| 3–1000 mm | FAB-008, FAB-009, FAB-011 | **none yet** |
+| Option | Supplier form | Confirmed by | Website says (assumed) |
+|---|---|---|---|
+| 3–1000 mm | FAB-008, FAB-009, FAB-011 | Lion Circuits | JLCPCB, PCBWay, Microplacer |
 
 **Board size Y**
 
-| Option | Supplier form | Suppliers offering it |
-|---|---|---|
-| 3–1000 mm | FAB-008, FAB-010, FAB-012 | **none yet** |
+| Option | Supplier form | Confirmed by | Website says (assumed) |
+|---|---|---|---|
+| 3–1000 mm | FAB-008, FAB-010, FAB-012 | Lion Circuits | JLCPCB, PCBWay, Microplacer |
 
 **Quantity**
 
-| Option | Supplier form | Suppliers offering it |
-|---|---|---|
-| 1–10000 | FAB-091, FAB-092, FAB-094 | **none yet** |
+| Option | Supplier form | Confirmed by | Website says (assumed) |
+|---|---|---|---|
+| 1–10000 | FAB-091, FAB-092, FAB-094 | Lion Circuits |  |
 
 **Layers**
 
-| Option | Supplier form | Suppliers offering it |
-|---|---|---|
-| 1 | FAB-003: 1 | **none yet** |
-| 2 | FAB-003: 2 | **none yet** |
-| 4 | FAB-003: 4 | **none yet** |
-| 6 | FAB-003: 6 | **none yet** |
-| 8 | FAB-003: 8 | **none yet** |
-| 10 | FAB-003: 10 | **none yet** |
-| 12 | FAB-003: 12 | **none yet** |
-| 14 | FAB-003: 14 | **none yet** |
-| 16 | FAB-003: 16 | **none yet** |
-| 18 | FAB-003: 18 | **none yet** |
-| 20 | FAB-003: 20 | **none yet** |
-| 22 | FAB-003: 22 | **none yet** |
-| 24 | FAB-003: 24 | **none yet** |
+| Option | Supplier form | Confirmed by | Website says (assumed) |
+|---|---|---|---|
+| 1 | FAB-003: 1 | **none yet** | JLCPCB, PCBWay, Microplacer |
+| 2 | FAB-003: 2 | Lion Circuits | JLCPCB, PCBWay, Microplacer |
+| 4 | FAB-003: 4 | Lion Circuits | JLCPCB, PCBWay, Microplacer |
+| 6 | FAB-003: 6 | Lion Circuits | JLCPCB, PCBWay, Microplacer |
+| 8 | FAB-003: 8 | Lion Circuits | JLCPCB, PCBWay, Microplacer |
+| 10 | FAB-003: 10 | Lion Circuits | JLCPCB, PCBWay, Microplacer |
+| 12 | FAB-003: 12 | Lion Circuits | JLCPCB, PCBWay, Microplacer |
+| 14 | FAB-003: 14 | Lion Circuits | JLCPCB, PCBWay, Microplacer |
+| 16 | FAB-003: 16 | Lion Circuits | JLCPCB, PCBWay, Microplacer |
+| 18 | FAB-003: 18 | Lion Circuits | JLCPCB, PCBWay, Microplacer |
+| 20 | FAB-003: 20 | Lion Circuits | JLCPCB, PCBWay, Microplacer |
+| 22 | FAB-003: 22 | Lion Circuits | JLCPCB, PCBWay, Microplacer |
+| 24 | FAB-003: 24 | Lion Circuits | JLCPCB, PCBWay, Microplacer |
 
 ### Material and thickness
 
 
 **Base material**
 
-| Option | Supplier form | Suppliers offering it |
-|---|---|---|
-| FR-4 | FAB-004: FR4 standard Tg (130 to 140 C) | **none yet** |
-| Aluminum | FAB-005: Aluminium metal core PCB (MCPCB) | **none yet** |
-| Copper core | FAB-005: Copper core PCB | **none yet** |
-| Rogers / PTFE | FAB-005: Rogers / PTFE high-frequency laminates | **none yet** |
-| Flex / rigid-flex (Ask us) | FAB-005: Polyimide flex PCB | **none yet** |
+| Option | Supplier form | Confirmed by | Website says (assumed) |
+|---|---|---|---|
+| FR-4 | FAB-004: FR4 standard Tg (130 to 140 C) | Lion Circuits | JLCPCB, PCBWay, Touchlink PCB Pvt. Ltd., Ronak Circuits Private Limited, S B Electronics, NSM Circuits & Technologies, Giga Manufacturing Pvt Ltd |
+| Aluminum | FAB-005: Aluminium metal core PCB (MCPCB) | **none yet** | JLCPCB, PCBWay, Microplacer, AS&R Circuits India Pvt. Ltd., Megabytes Circuit Systems, Acme Circuits, PCB Power, Aaraavi Circuit, Metro Electronics, PCB Zone, Alica Technologies, Touchlink PCB Pvt. Ltd., Disha Elektronics, S G Technologies, Supreme Circuits, Aster Electronics, Epsilon Electronics, Genus Electrotech Ltd, A7 Circuit, BLG Electronics Ltd, Fine Trak Systems, Layer Tech Trader, PCB Globe (India) Pvt Ltd, Reeyaa Circuit And Electronics (OPC) Pvt Ltd, Ronak Circuits Private Limited, Vishva Tech, Rapid Circuit, Aptel Circuit, Analog Technologies, Caelum Electronics, Fineline Circuit Company, Shah Circuit System, Sara Circuits, Circuitronix, PCB Scientist, Capronics Pvt Ltd, Confluence Circuits Pvt Ltd, Nigama Circuits, NSM Circuits & Technologies, R V Circuits, Shara Circuits Pvt Ltd, CIPSA-RIC India Pvt Ltd (CIPSA-TEC), AT&S India Pvt Ltd, Epitome Components Ltd, Fine-Line Circuits Ltd, EPS PCB Technologies, Jabil Circuit India Pvt Ltd, Platinum Electronics, Savvytech Electronics, Shogini Technoarts Pvt Ltd, Giga Manufacturing Pvt Ltd, Voidron Co., Tissconn Technocrafts Pvt Ltd, Classic Tracks, Glonix Electronics Pvt Ltd, Sakthi Cadd, Enthu Technology Solutions India Pvt Ltd, Nano Track, Universal Circuits, Pioneer Cirrcuits, Visai Technologies, Ascent Circuits Pvt Ltd, Caddline Systems Pvt Ltd, ARK Circuitry Ventures, Teqtis Info Pvt Ltd, Argus Embedded Systems Pvt Ltd, Aditya Circuit Systems, HMPCB Solutions, Info Power Technologies Pvt Ltd |
+| Copper core | FAB-005: Copper core PCB | Lion Circuits | JLCPCB, PCBWay, Microplacer, Acme Circuits, Epsilon Electronics, Giga Manufacturing Pvt Ltd |
+| Rogers / PTFE | FAB-005: Rogers / PTFE high-frequency laminates | **none yet** | JLCPCB, PCBWay, Microplacer, AS&R Circuits India Pvt. Ltd., Megabytes Circuit Systems, Acme Circuits, PCB Power, Metro Electronics, PCB Zone, Alica Technologies, Disha Elektronics, Aster Electronics, Eljos, Epsilon Electronics, Fine Trak Systems, Jagat RF Solutions India Private Limited, PCB Globe (India) Pvt Ltd, Print Well PCB, Ronak Circuits Private Limited, S B Electronics, Rapid Circuit, Caelum Electronics, Fineline Circuit Company, PCB Scientist, Centum Electronics Ltd, P C Process Pvt Ltd, Epitome Components Ltd, Fine-Line Circuits Ltd, Jabil Circuit India Pvt Ltd, Giga Manufacturing Pvt Ltd, Voidron Co., Tissconn Technocrafts Pvt Ltd, Glonix Electronics Pvt Ltd, ARK Circuitry Ventures, Teqtis Info Pvt Ltd, Sulakshana Circuits Ltd |
+| Flex / rigid-flex (Ask us) | FAB-005: Polyimide flex PCB | **none yet** | JLCPCB, PCBWay, Lion Circuits (website), AS&R Circuits India Pvt. Ltd., Megabytes Circuit Systems, Acme Circuits, PCB Power, Metro Electronics, Alica Technologies, Disha Elektronics, Aster Electronics, Eljos, Epsilon Electronics, Mefron Technologies (India) Pvt Ltd, A7 Circuit, Fine Trak Systems, PCB Globe (India) Pvt Ltd, Print Well PCB, Ronak Circuits Private Limited, S B Electronics, Saica Electronics, Rapid Circuit, Unique PCB Solution, Caelum Electronics, PCB Scientist, Hltronics India Pvt Ltd, NSM Circuits & Technologies, P C Process Pvt Ltd, R V Circuits, AT&S India Pvt Ltd, Epitome Components Ltd, Fine-Line Circuits Ltd, Shogini Technoarts Pvt Ltd, Zeal Electromech Pvt Ltd, Giga Manufacturing Pvt Ltd, Auckam Technologies Pvt Ltd, Glonix Electronics Pvt Ltd, Sakthi Cadd, Tekpa Designs, Nano Track, Ascent Circuits Pvt Ltd, Caddline Systems Pvt Ltd, ARK Circuitry Ventures, Teqtis Info Pvt Ltd, Anuvega Technologies Pvt Ltd, Argus Embedded Systems Pvt Ltd, S B Circuits, Sulakshana Circuits Ltd, Aditya Circuit Systems, Laxtech Electronics India Pvt Ltd |
 
 **FR-4 grade**
 
-| Option | Supplier form | Suppliers offering it |
-|---|---|---|
-| Standard Tg (130–140 °C) | FAB-004: FR4 standard Tg (130 to 140 C) | **none yet** |
-| Mid Tg (150–170 °C) | FAB-004: FR4 mid Tg (150 to 170 C) | **none yet** |
-| High Tg (170 °C+) | FAB-004: FR4 high Tg (170 C or above) | **none yet** |
-| High-speed low-loss | FAB-004: High-speed low-loss laminates (e.g. S1000-2M / Megtron) | **none yet** |
-| High CTI (600 V+) | FAB-004: High-CTI FR4 (600 V and above) | **none yet** |
+| Option | Supplier form | Confirmed by | Website says (assumed) |
+|---|---|---|---|
+| Standard Tg (130–140 °C) | FAB-004: FR4 standard Tg (130 to 140 C) | Lion Circuits | JLCPCB, PCBWay, Touchlink PCB Pvt. Ltd., Ronak Circuits Private Limited, S B Electronics, NSM Circuits & Technologies, Giga Manufacturing Pvt Ltd |
+| Mid Tg (150–170 °C) | FAB-004: FR4 mid Tg (150 to 170 C) | **none yet** | JLCPCB, PCBWay, Touchlink PCB Pvt. Ltd., Disha Elektronics, S B Electronics, NSM Circuits & Technologies, Giga Manufacturing Pvt Ltd |
+| High Tg (170 °C+) | FAB-004: FR4 high Tg (170 C or above) | **none yet** | JLCPCB, PCBWay, Lion Circuits (website), AS&R Circuits India Pvt. Ltd., Megabytes Circuit Systems, Acme Circuits, PCB Power, Metro Electronics, Touchlink PCB Pvt. Ltd., Disha Elektronics, A7 Circuit, BLG Electronics Ltd, PCB Globe (India) Pvt Ltd, Ronak Circuits Private Limited, S B Electronics, Rapid Circuit, NSM Circuits & Technologies, Epitome Components Ltd, Fine-Line Circuits Ltd, Giga Manufacturing Pvt Ltd, Tissconn Technocrafts Pvt Ltd, Teqtis Info Pvt Ltd, Sulakshana Circuits Ltd |
+| High-speed low-loss | FAB-004: High-speed low-loss laminates (e.g. S1000-2M / Megtron) | **none yet** | PCBWay |
+| High CTI (600 V+) | FAB-004: High-CTI FR4 (600 V and above) | **none yet** | PCBWay |
 
 **RF laminate**
 
-| Option | Supplier form | Suppliers offering it |
-|---|---|---|
-| Rogers RO4350B | FAB-118: Rogers RO4350B | **none yet** |
-| Rogers RO4003C | FAB-118: Rogers RO4003C | **none yet** |
-| Rogers RT5880 | FAB-118: Rogers RT5880 | **none yet** |
-| Rogers RT5870 | FAB-118: Rogers RT5870 | **none yet** |
-| Rogers RT3003 | FAB-118: Rogers RT3003 | **none yet** |
-| Rogers RO4534 | FAB-118: Rogers RO4534 | **none yet** |
-| Rogers RO6002 | FAB-118: Rogers RO6002 | **none yet** |
-| Taconic | FAB-118: Taconic | **none yet** |
-| Arlon | FAB-118: Arlon | **none yet** |
-| PTFE ZYF300CA-P | FAB-118: PTFE ZYF300CA-P | **none yet** |
-| PTFE ZYF300CA-C | FAB-118: PTFE ZYF300CA-C | **none yet** |
-| PTFE ZYF265D | FAB-118: PTFE ZYF265D | **none yet** |
-| PTFE ZYF255DA | FAB-118: PTFE ZYF255DA | **none yet** |
+| Option | Supplier form | Confirmed by | Website says (assumed) |
+|---|---|---|---|
+| Rogers RO4350B | FAB-118: Rogers RO4350B | **none yet** | PCBWay |
+| Rogers RO4003C | FAB-118: Rogers RO4003C | **none yet** | PCBWay |
+| Rogers RT5880 | FAB-118: Rogers RT5880 | **none yet** | PCBWay |
+| Rogers RT5870 | FAB-118: Rogers RT5870 | **none yet** | PCBWay |
+| Rogers RT3003 | FAB-118: Rogers RT3003 | **none yet** |  |
+| Rogers RO4534 | FAB-118: Rogers RO4534 | **none yet** |  |
+| Rogers RO6002 | FAB-118: Rogers RO6002 | **none yet** | PCBWay |
+| Taconic | FAB-118: Taconic | **none yet** | PCBWay |
+| Arlon | FAB-118: Arlon | **none yet** | PCBWay |
+| PTFE ZYF300CA-P | FAB-118: PTFE ZYF300CA-P | **none yet** |  |
+| PTFE ZYF300CA-C | FAB-118: PTFE ZYF300CA-C | **none yet** |  |
+| PTFE ZYF265D | FAB-118: PTFE ZYF265D | **none yet** |  |
+| PTFE ZYF255DA | FAB-118: PTFE ZYF255DA | **none yet** |  |
 
 **Thermal conductivity**
 
-| Option | Supplier form | Suppliers offering it |
-|---|---|---|
-| 1 | FAB-007: 1.0 | **none yet** |
-| 1.5 | FAB-007: 1.5 | **none yet** |
-| 2 | FAB-007: 2.0 | **none yet** |
-| 3 | FAB-007: 3.0 | **none yet** |
-| 5 | FAB-007: 5.0 or higher | **none yet** |
+| Option | Supplier form | Confirmed by | Website says (assumed) |
+|---|---|---|---|
+| 1 | FAB-007: 1.0 | **none yet** | JLCPCB, PCBWay |
+| 1.5 | FAB-007: 1.5 | **none yet** | PCBWay |
+| 2 | FAB-007: 2.0 | **none yet** | PCBWay |
+| 3 | FAB-007: 3.0 | **none yet** | PCBWay |
+| 5 | FAB-007: 5.0 or higher | **none yet** |  |
 
 **Board thickness**
 
-| Option | Supplier form | Suppliers offering it |
-|---|---|---|
-| 0.4 (provisional) | FAB-017: 0.4 mm | **none yet** |
-| 0.6 (provisional) | FAB-017: 0.6 mm | **none yet** |
-| 0.8 (provisional) | FAB-017: 0.8 mm | **none yet** |
-| 1 (provisional) | FAB-017: 1.0 mm | **none yet** |
-| 1.2 (provisional) | FAB-017: 1.2 mm | **none yet** |
-| 1.6 (provisional) | FAB-017: 1.6 mm | **none yet** |
-| 2 (provisional) | FAB-017: 2.0 mm | **none yet** |
-| 2.4 (provisional) | FAB-017: 2.4 mm | **none yet** |
-| 3.2 (provisional) | FAB-017: 3.2 mm | **none yet** |
+| Option | Supplier form | Confirmed by | Website says (assumed) |
+|---|---|---|---|
+| 0.4 (provisional) | FAB-017: 0.4 mm | Lion Circuits | JLCPCB, PCBWay, Microplacer, PCB Power, Metro Electronics, Disha Elektronics, Ocean Electro Assemble Service, Ronak Circuits Private Limited, S B Electronics, Rapid Circuit, Platinum Electronics, Giga Manufacturing Pvt Ltd, ARK Circuitry Ventures |
+| 0.6 (provisional) | FAB-017: 0.6 mm | **none yet** | JLCPCB, PCBWay, Microplacer, S G Technologies, S B Electronics, Vishva Tech, Platinum Electronics, Classic Tracks |
+| 0.8 (provisional) | FAB-017: 0.8 mm | **none yet** | JLCPCB, PCBWay, Microplacer, Lion Circuits (website), PCB Power, Metro Electronics, Disha Elektronics, Fine Trak Systems, Rapid Circuit, Confluence Circuits Pvt Ltd, NSM Circuits & Technologies, CIPSA-RIC India Pvt Ltd (CIPSA-TEC), Platinum Electronics, Techno Circuit Systems |
+| 1 (provisional) | FAB-017: 1.0 mm | **none yet** | JLCPCB, PCBWay, Microplacer, PCB Power, Metro Electronics, S G Technologies, Fine Trak Systems, Vishva Tech, Rapid Circuit, NSM Circuits & Technologies, Giga Manufacturing Pvt Ltd |
+| 1.2 (provisional) | FAB-017: 1.2 mm | **none yet** | JLCPCB, PCBWay, Microplacer, Lion Circuits (website), Metro Electronics, Vishva Tech, Rapid Circuit, Confluence Circuits Pvt Ltd, Platinum Electronics |
+| 1.6 (provisional) | FAB-017: 1.6 mm | Lion Circuits | JLCPCB, PCBWay, Microplacer, Megabytes Circuit Systems, Metro Electronics, Touchlink PCB Pvt. Ltd., Disha Elektronics, RU Technologies, Ronak Circuits Private Limited, S B Electronics, Vishva Tech, Rapid Circuit, Confluence Circuits Pvt Ltd, NSM Circuits & Technologies, AT&S India Pvt Ltd, Nextwave Technologies, Platinum Electronics, Techno Circuit Systems, Pioneer Cirrcuits, ARK Circuitry Ventures, Argus Embedded Systems Pvt Ltd, Laxtech Electronics India Pvt Ltd |
+| 2 (provisional) | FAB-017: 2.0 mm | **none yet** | JLCPCB, PCBWay, Microplacer, Lion Circuits (website), Metro Electronics, Rapid Circuit, Confluence Circuits Pvt Ltd, NSM Circuits & Technologies, Shogini Technoarts Pvt Ltd, Pioneer Cirrcuits |
+| 2.4 (provisional) | FAB-017: 2.4 mm | **none yet** | PCBWay, Megabytes Circuit Systems, Metro Electronics, Disha Elektronics, Vishva Tech, Rapid Circuit, NSM Circuits & Technologies, Techno Circuit Systems, Argus Embedded Systems Pvt Ltd |
+| 3.2 (provisional) | FAB-017: 3.2 mm | **none yet** | PCBWay, AS&R Circuits India Pvt. Ltd., PCB Power, Touchlink PCB Pvt. Ltd., BLG Electronics Ltd, S B Electronics, Vishva Tech, Rapid Circuit, Shah Circuit System, Circuitronix, NSM Circuits & Technologies, CIPSA-RIC India Pvt Ltd (CIPSA-TEC), EPS PCB Technologies, Shogini Technoarts Pvt Ltd, Techno Circuit Systems, Tissconn Technocrafts Pvt Ltd, Classic Tracks, Teqtis Info Pvt Ltd |
 
 ### Surface and colour
 
 
 **Surface finish**
 
-| Option | Supplier form | Suppliers offering it |
-|---|---|---|
-| HASL (with lead) | FAB-055: HASL / leaded | **none yet** |
-| Lead-free HASL | FAB-055: HASL / lead-free | **none yet** |
-| ENIG | FAB-055: ENIG (immersion gold) | **none yet** |
-| OSP | FAB-055: OSP | **none yet** |
-| Hard gold | FAB-055: Hard gold (edge connectors) | **none yet** |
-| Immersion silver | FAB-055: Immersion silver | **none yet** |
-| Immersion tin | FAB-055: Immersion tin | **none yet** |
-| ENEPIG | FAB-055: ENEPIG | **none yet** |
-| None / plain copper | FAB-055: No surface finish (bare copper) | **none yet** |
+| Option | Supplier form | Confirmed by | Website says (assumed) |
+|---|---|---|---|
+| HASL (with lead) | FAB-055: HASL / leaded | Lion Circuits | JLCPCB, PCBWay, Microplacer, Megabytes Circuit Systems, Acme Circuits, Vinrox Technologies LLP, S G Technologies, Supreme Circuits, Jagat RF Solutions India Private Limited, Ocean Electro Assemble Service, S B Electronics, Rapid Circuit, Shah Circuit System, Sara Circuits, Circuitronix, Capronics Pvt Ltd, Shara Circuits Pvt Ltd, CIPSA-RIC India Pvt Ltd (CIPSA-TEC), Fine-Line Circuits Ltd, Nextwave Technologies, EPS PCB Technologies, Techno Circuit Systems, Giga Manufacturing Pvt Ltd, Tissconn Technocrafts Pvt Ltd, Sakthi Cadd, Tekpa Designs, Pioneer Cirrcuits, Info Power Technologies Pvt Ltd |
+| Lead-free HASL | FAB-055: HASL / lead-free | Lion Circuits | JLCPCB, PCBWay, Microplacer, AS&R Circuits India Pvt. Ltd., Megabytes Circuit Systems, PCB Power, Vinrox Technologies LLP, Metro Electronics, Touchlink PCB Pvt. Ltd., Disha Elektronics, S G Technologies, Supreme Circuits, Aster Electronics, A7 Circuit, Fine Trak Systems, Jagat RF Solutions India Private Limited, Ocean Electro Assemble Service, Ronak Circuits Private Limited, S B Electronics, Vishva Tech, Rapid Circuit, Caelum Electronics, Shah Circuit System, Sara Circuits, Circuitronix, Capronics Pvt Ltd, NSM Circuits & Technologies, P C Process Pvt Ltd, R V Circuits, Shara Circuits Pvt Ltd, CIPSA-RIC India Pvt Ltd (CIPSA-TEC), Epitome Components Ltd, Fine-Line Circuits Ltd, Nextwave Technologies, EPS PCB Technologies, Jabil Circuit India Pvt Ltd, Techno Circuit Systems, Giga Manufacturing Pvt Ltd, Tissconn Technocrafts Pvt Ltd, Glonix Electronics Pvt Ltd, Sakthi Cadd, Tekpa Designs, Pioneer Cirrcuits, Sulakshana Circuits Ltd, Laxtech Electronics India Pvt Ltd, Info Power Technologies Pvt Ltd |
+| ENIG | FAB-055: ENIG (immersion gold) | Lion Circuits | JLCPCB, PCBWay, Microplacer, AS&R Circuits India Pvt. Ltd., Megabytes Circuit Systems, Acme Circuits, PCB Power, Metro Electronics, Touchlink PCB Pvt. Ltd., Disha Elektronics, Supreme Circuits, Aster Electronics, A7 Circuit, BLG Electronics Ltd, Fine Trak Systems, Jagat RF Solutions India Private Limited, Ocean Electro Assemble Service, Print Well PCB, Ronak Circuits Private Limited, S B Electronics, Rapid Circuit, Caelum Electronics, Fineline Circuit Company, Shah Circuit System, Circuitronix, Capronics Pvt Ltd, NSM Circuits & Technologies, P C Process Pvt Ltd, R V Circuits, Epitome Components Ltd, Fine-Line Circuits Ltd, EPS PCB Technologies, Jabil Circuit India Pvt Ltd, Platinum Electronics, Shogini Technoarts Pvt Ltd, Techno Circuit Systems, Giga Manufacturing Pvt Ltd, Voidron Co., Tissconn Technocrafts Pvt Ltd, Glonix Electronics Pvt Ltd, Tekpa Designs, Pioneer Cirrcuits, ARK Circuitry Ventures, Teqtis Info Pvt Ltd, Sulakshana Circuits Ltd, Laxtech Electronics India Pvt Ltd, Info Power Technologies Pvt Ltd |
+| OSP | FAB-055: OSP | **none yet** | JLCPCB, PCBWay, Microplacer, AS&R Circuits India Pvt. Ltd., Acme Circuits, PCB Power, Vinrox Technologies LLP, Metro Electronics, PCB Zone, Touchlink PCB Pvt. Ltd., Disha Elektronics, Supreme Circuits, Aster Electronics, A7 Circuit, BLG Electronics Ltd, Ocean Electro Assemble Service, Ronak Circuits Private Limited, S B Electronics, Vishva Tech, Rapid Circuit, Sara Circuits, Circuitronix, P C Process Pvt Ltd, R V Circuits, Epitome Components Ltd, Jabil Circuit India Pvt Ltd, Shogini Technoarts Pvt Ltd, Giga Manufacturing Pvt Ltd, Glonix Electronics Pvt Ltd, Tekpa Designs, Teqtis Info Pvt Ltd, Sulakshana Circuits Ltd, Laxtech Electronics India Pvt Ltd, Info Power Technologies Pvt Ltd |
+| Hard gold | FAB-055: Hard gold (edge connectors) | **none yet** | PCBWay, AS&R Circuits India Pvt. Ltd., PCB Power, Touchlink PCB Pvt. Ltd., Disha Elektronics, Supreme Circuits, BLG Electronics Ltd, Fine Trak Systems, Jagat RF Solutions India Private Limited, Ocean Electro Assemble Service, Ronak Circuits Private Limited, Rapid Circuit, Fineline Circuit Company, Circuitronix, Epitome Components Ltd, Fine-Line Circuits Ltd, Jabil Circuit India Pvt Ltd, Shogini Technoarts Pvt Ltd, Tissconn Technocrafts Pvt Ltd, Glonix Electronics Pvt Ltd, Sulakshana Circuits Ltd, Info Power Technologies Pvt Ltd |
+| Immersion silver | FAB-055: Immersion silver | **none yet** | PCBWay, AS&R Circuits India Pvt. Ltd., Megabytes Circuit Systems, Acme Circuits, Metro Electronics, Touchlink PCB Pvt. Ltd., Disha Elektronics, Jagat RF Solutions India Private Limited, Ocean Electro Assemble Service, Ronak Circuits Private Limited, Rapid Circuit, P C Process Pvt Ltd, Fine-Line Circuits Ltd, Jabil Circuit India Pvt Ltd, Glonix Electronics Pvt Ltd, Sulakshana Circuits Ltd |
+| Immersion tin | FAB-055: Immersion tin | Lion Circuits | PCBWay, AS&R Circuits India Pvt. Ltd., PCB Power, Touchlink PCB Pvt. Ltd., Disha Elektronics, S G Technologies, Fine Trak Systems, Jagat RF Solutions India Private Limited, Ocean Electro Assemble Service, Ronak Circuits Private Limited, Rapid Circuit, Caelum Electronics, Epitome Components Ltd, Fine-Line Circuits Ltd, Tekpa Designs |
+| ENEPIG | FAB-055: ENEPIG | **none yet** | PCBWay, Megabytes Circuit Systems, Touchlink PCB Pvt. Ltd., Jagat RF Solutions India Private Limited |
+| None / plain copper | FAB-055: No surface finish (bare copper) | **none yet** |  |
 
 **Solder mask colour**
 
-| Option | Supplier form | Suppliers offering it |
-|---|---|---|
-| Green | FAB-058: green | **none yet** |
-| Red | FAB-058: red | **none yet** |
-| Yellow | FAB-058: yellow | **none yet** |
-| Blue | FAB-058: blue | **none yet** |
-| White | FAB-058: white | **none yet** |
-| Black | FAB-058: black | **none yet** |
-| Purple | FAB-058: purple | **none yet** |
-| Matte black | FAB-058: matte black | **none yet** |
-| Matte green | FAB-058: matte green | **none yet** |
-| None | FAB-058: Boards without solder mask | **none yet** |
+| Option | Supplier form | Confirmed by | Website says (assumed) |
+|---|---|---|---|
+| Green | FAB-058: green | **none yet** | JLCPCB, PCBWay, Microplacer, Lion Circuits (website), Megabytes Circuit Systems, PCB Power, Aaraavi Circuit, Metro Electronics, Touchlink PCB Pvt. Ltd., Disha Elektronics, S G Technologies, Jagat RF Solutions India Private Limited, Ocean Electro Assemble Service, Print Well PCB, Ronak Circuits Private Limited, S B Electronics, Vishva Tech, Rapid Circuit, Circuitronix, Confluence Circuits Pvt Ltd, NSM Circuits & Technologies, Pioneer Cirrcuits, Teqtis Info Pvt Ltd, Argus Embedded Systems Pvt Ltd, Sulakshana Circuits Ltd, HMPCB Solutions, Laxtech Electronics India Pvt Ltd, Info Power Technologies Pvt Ltd |
+| Red | FAB-058: red | **none yet** | JLCPCB, PCBWay, Microplacer, Lion Circuits (website), PCB Power, Aaraavi Circuit, Metro Electronics, Touchlink PCB Pvt. Ltd., Disha Elektronics, BLG Electronics Ltd, Jagat RF Solutions India Private Limited, Print Well PCB, Reeyaa Circuit And Electronics (OPC) Pvt Ltd, Ronak Circuits Private Limited, S B Electronics, Rapid Circuit, Circuitronix, NSM Circuits & Technologies, Teqtis Info Pvt Ltd, Sulakshana Circuits Ltd, HMPCB Solutions, Info Power Technologies Pvt Ltd |
+| Yellow | FAB-058: yellow | **none yet** | JLCPCB, PCBWay, Microplacer, PCB Power, Disha Elektronics, BLG Electronics Ltd, S B Electronics, NSM Circuits & Technologies |
+| Blue | FAB-058: blue | **none yet** | JLCPCB, PCBWay, Microplacer, Lion Circuits (website), Megabytes Circuit Systems, PCB Power, Aaraavi Circuit, Metro Electronics, Touchlink PCB Pvt. Ltd., Disha Elektronics, BLG Electronics Ltd, Jagat RF Solutions India Private Limited, Print Well PCB, Reeyaa Circuit And Electronics (OPC) Pvt Ltd, Ronak Circuits Private Limited, S B Electronics, Rapid Circuit, Circuitronix, NSM Circuits & Technologies, Teqtis Info Pvt Ltd, Sulakshana Circuits Ltd, HMPCB Solutions, Info Power Technologies Pvt Ltd |
+| White | FAB-058: white | Lion Circuits | JLCPCB, PCBWay, Microplacer, PCB Power, Aaraavi Circuit, Metro Electronics, Touchlink PCB Pvt. Ltd., Disha Elektronics, Jagat RF Solutions India Private Limited, Print Well PCB, Reeyaa Circuit And Electronics (OPC) Pvt Ltd, Ronak Circuits Private Limited, S B Electronics, Vishva Tech, Rapid Circuit, Sara Circuits, Circuitronix, NSM Circuits & Technologies, Teqtis Info Pvt Ltd, Sulakshana Circuits Ltd, HMPCB Solutions, Info Power Technologies Pvt Ltd |
+| Black | FAB-058: black | **none yet** | JLCPCB, PCBWay, Microplacer, Lion Circuits (website), PCB Power, Aaraavi Circuit, Metro Electronics, Touchlink PCB Pvt. Ltd., Disha Elektronics, BLG Electronics Ltd, Jagat RF Solutions India Private Limited, Print Well PCB, Reeyaa Circuit And Electronics (OPC) Pvt Ltd, Ronak Circuits Private Limited, S B Electronics, Rapid Circuit, Circuitronix, NSM Circuits & Technologies, Teqtis Info Pvt Ltd, Sulakshana Circuits Ltd, HMPCB Solutions, Info Power Technologies Pvt Ltd |
+| Purple | FAB-058: purple | **none yet** | JLCPCB, PCBWay, Microplacer, PCB Power |
+| Matte black | FAB-058: matte black | **none yet** | PCBWay, Disha Elektronics |
+| Matte green | FAB-058: matte green | **none yet** | PCBWay, Disha Elektronics |
+| None | FAB-058: Boards without solder mask | **none yet** | PCBWay |
 
 **Silkscreen colour**
 
-| Option | Supplier form | Suppliers offering it |
-|---|---|---|
-| White | FAB-064: White | **none yet** |
-| Black | FAB-064: Black | **none yet** |
-| Yellow | FAB-064: Yellow | **none yet** |
-| Blue | FAB-064: Blue | **none yet** |
-| Grey | FAB-064: Grey | **none yet** |
-| None | flow only (not a capability) | n/a |
+| Option | Supplier form | Confirmed by | Website says (assumed) |
+|---|---|---|---|
+| White | FAB-064: White | Lion Circuits | PCBWay |
+| Black | FAB-064: Black | **none yet** | PCBWay |
+| Yellow | FAB-064: Yellow | **none yet** | PCBWay |
+| Blue | FAB-064: Blue | **none yet** |  |
+| Grey | FAB-064: Grey | **none yet** |  |
+| None | flow only (not a capability) | n/a |  |
 
 ### Copper and stack-up
 
 
 **Outer copper weight**
 
-| Option | Supplier form | Suppliers offering it |
-|---|---|---|
-| 0.5 | FAB-020: 0.5 oz | **none yet** |
-| 1 | FAB-020: 1 oz | **none yet** |
-| 2 | FAB-020: 2 oz | **none yet** |
-| 2.5 | FAB-020: 2.5 oz | **none yet** |
-| 3 | FAB-020: 3 oz | **none yet** |
-| 3.5 | FAB-020: 3.5 oz | **none yet** |
-| 4 | FAB-020: 4 oz | **none yet** |
-| 4.5 | FAB-020: 4.5 oz | **none yet** |
-| 6 | FAB-020: 6 oz or heavier | **none yet** |
-| 8 | FAB-020: 8 oz | **none yet** |
-| 10 | FAB-020: 10 oz or heavier | **none yet** |
+| Option | Supplier form | Confirmed by | Website says (assumed) |
+|---|---|---|---|
+| 0.5 | FAB-020: 0.5 oz | **none yet** | PCBWay, AS&R Circuits India Pvt. Ltd., PCB Power, Metro Electronics, Touchlink PCB Pvt. Ltd., Fine Trak Systems, Jagat RF Solutions India Private Limited, Ronak Circuits Private Limited, Sulakshana Circuits Ltd |
+| 1 | FAB-020: 1 oz | Lion Circuits | JLCPCB, PCBWay, Microplacer, AS&R Circuits India Pvt. Ltd., PCB Power, Aaraavi Circuit, Metro Electronics, Touchlink PCB Pvt. Ltd., Disha Elektronics, S G Technologies, A7 Circuit, Fine Trak Systems, Jagat RF Solutions India Private Limited, Ocean Electro Assemble Service, Reeyaa Circuit And Electronics (OPC) Pvt Ltd, Ronak Circuits Private Limited, S B Electronics, Vishva Tech, Rapid Circuit, Circuitronix, Confluence Circuits Pvt Ltd, NSM Circuits & Technologies, Glonix Electronics Pvt Ltd, Argus Embedded Systems Pvt Ltd, Sulakshana Circuits Ltd, Laxtech Electronics India Pvt Ltd |
+| 2 | FAB-020: 2 oz | Lion Circuits | JLCPCB, PCBWay, Microplacer, AS&R Circuits India Pvt. Ltd., PCB Power, Metro Electronics, Touchlink PCB Pvt. Ltd., Disha Elektronics, Fine Trak Systems, Reeyaa Circuit And Electronics (OPC) Pvt Ltd, Ronak Circuits Private Limited, S B Electronics, Rapid Circuit, Circuitronix, P C Process Pvt Ltd, Sulakshana Circuits Ltd, Laxtech Electronics India Pvt Ltd |
+| 2.5 | FAB-020: 2.5 oz | **none yet** | JLCPCB |
+| 3 | FAB-020: 3 oz | Lion Circuits | PCBWay, AS&R Circuits India Pvt. Ltd., Aaraavi Circuit, Metro Electronics, A7 Circuit, Ronak Circuits Private Limited, Rapid Circuit, Circuitronix, P C Process Pvt Ltd, Tissconn Technocrafts Pvt Ltd, Glonix Electronics Pvt Ltd, Sulakshana Circuits Ltd |
+| 3.5 | FAB-020: 3.5 oz | **none yet** | JLCPCB |
+| 4 | FAB-020: 4 oz | **none yet** | PCBWay, AS&R Circuits India Pvt. Ltd., Disha Elektronics, Print Well PCB, Ronak Circuits Private Limited |
+| 4.5 | FAB-020: 4.5 oz | **none yet** | JLCPCB |
+| 6 | FAB-020: 6 oz or heavier | **none yet** | PCBWay |
+| 8 | FAB-020: 8 oz | **none yet** | PCBWay, Ronak Circuits Private Limited |
+| 10 | FAB-020: 10 oz or heavier | **none yet** | PCBWay |
 
 **Inner copper weight**
 
-| Option | Supplier form | Suppliers offering it |
-|---|---|---|
-| 0.5 | FAB-021: 0.5 oz | **none yet** |
-| 1 | FAB-021: 1 oz | **none yet** |
-| 2 | FAB-021: 2 oz | **none yet** |
-| 3 | FAB-021: 3 oz or heavier | **none yet** |
+| Option | Supplier form | Confirmed by | Website says (assumed) |
+|---|---|---|---|
+| 0.5 | FAB-021: 0.5 oz | Lion Circuits | JLCPCB, PCBWay, Microplacer |
+| 1 | FAB-021: 1 oz | Lion Circuits | JLCPCB, PCBWay, Microplacer, Metro Electronics, S B Electronics |
+| 2 | FAB-021: 2 oz | Lion Circuits | JLCPCB, PCBWay, Microplacer, Print Well PCB, Ronak Circuits Private Limited, CIPSA-RIC India Pvt Ltd (CIPSA-TEC) |
+| 3 | FAB-021: 3 oz or heavier | **none yet** | PCBWay |
 
 **Min track / spacing**
 
-| Option | Supplier form | Suppliers offering it |
-|---|---|---|
-| 3/3 mil | FAB-033: 3 / 3 | **none yet** |
-| 3.5/3.5 mil | FAB-033: 3.5 / 3.5 | **none yet** |
-| 4/4 mil | FAB-033: 4 / 4 | **none yet** |
-| 5/5 mil | FAB-033: 5 / 5 | **none yet** |
-| 6/6 mil | FAB-033: 6 / 6 | **none yet** |
-| 8/8 mil or wider | FAB-033: 8 / 8 | **none yet** |
+| Option | Supplier form | Confirmed by | Website says (assumed) |
+|---|---|---|---|
+| 3/3 mil | FAB-033: 3 / 3 | Lion Circuits | JLCPCB |
+| 3.5/3.5 mil | FAB-033: 3.5 / 3.5 | **none yet** | JLCPCB, PCBWay, Microplacer |
+| 4/4 mil | FAB-033: 4 / 4 | **none yet** | JLCPCB, PCBWay, Microplacer |
+| 5/5 mil | FAB-033: 5 / 5 | **none yet** | JLCPCB, PCBWay, Microplacer |
+| 6/6 mil | FAB-033: 6 / 6 | **none yet** | JLCPCB, PCBWay, Microplacer, Lion Circuits (website) |
+| 8/8 mil or wider | FAB-033: 8 / 8 | **none yet** | JLCPCB, PCBWay, Microplacer, Lion Circuits (website) |
 
 **Custom stack-up**
 
-| Option | Supplier form | Suppliers offering it |
-|---|---|---|
-| No | flow only (not a capability) | n/a |
-| Yes | FAB-024: Customer-defined custom stack-up accepted | **none yet** |
+| Option | Supplier form | Confirmed by | Website says (assumed) |
+|---|---|---|---|
+| No | flow only (not a capability) | n/a |  |
+| Yes | FAB-024: Customer-defined custom stack-up accepted | Lion Circuits | PCBWay |
 
 **Impedance control**
 
-| Option | Supplier form | Suppliers offering it |
-|---|---|---|
-| No | flow only (not a capability) | n/a |
-| Yes | FAB-024: Controlled impedance | **none yet** |
+| Option | Supplier form | Confirmed by | Website says (assumed) |
+|---|---|---|---|
+| No | flow only (not a capability) | n/a |  |
+| Yes | FAB-024: Controlled impedance | Lion Circuits | JLCPCB, PCBWay, Microplacer, AS&R Circuits India Pvt. Ltd., Megabytes Circuit Systems, Acme Circuits, PCB Power, Vinrox Technologies LLP, Metro Electronics, PCB Zone, Alica Technologies, Disha Elektronics, Aster Electronics, Epsilon Electronics, Mefron Technologies (India) Pvt Ltd, A7 Circuit, Fine Trak Systems, Jagat RF Solutions India Private Limited, PCB Globe (India) Pvt Ltd, Ronak Circuits Private Limited, S B Electronics, Rapid Circuit, Fineline Circuit Company, Confluence Circuits Pvt Ltd, NSM Circuits & Technologies, P C Process Pvt Ltd, Thinkcircuit Technologies Pvt Ltd, AT&S India Pvt Ltd, Fine-Line Circuits Ltd, Jabil Circuit India Pvt Ltd, Shogini Technoarts Pvt Ltd, Voidron Co., Auckam Technologies Pvt Ltd, Glonix Electronics Pvt Ltd, Nano Track, Visai Technologies, ARK Circuitry Ventures, Teqtis Info Pvt Ltd, Anuvega Technologies Pvt Ltd, Argus Embedded Systems Pvt Ltd, S B Circuits, Sulakshana Circuits Ltd, Veratroniks, Vision Tech Design Solution, Laxtech Electronics India Pvt Ltd |
 
 **Target impedance**
 
-| Option | Supplier form | Suppliers offering it |
-|---|---|---|
-| 20–200 Ω | FAB-111 | **none yet** |
+| Option | Supplier form | Confirmed by | Website says (assumed) |
+|---|---|---|---|
+| 20–200 Ω | FAB-111 | **none yet** |  |
 
 ### Vias and drilling
 
 
 **Via covering**
 
-| Option | Supplier form | Suppliers offering it |
-|---|---|---|
-| Tented | FAB-049: Tented vias (covered by solder mask) | **none yet** |
-| Untented | FAB-049: Untented vias (not covered) | **none yet** |
-| Plugged | FAB-049: Plugged vias (mask or epoxy plug) | **none yet** |
-| Resin filled & capped | FAB-049: Resin-filled and capped vias (VIPPO) | **none yet** |
-| Copper paste filled & capped | FAB-049: Copper paste filled and capped vias | **none yet** |
+| Option | Supplier form | Confirmed by | Website says (assumed) |
+|---|---|---|---|
+| Tented | FAB-049: Tented vias (covered by solder mask) | Lion Circuits | PCBWay |
+| Untented | FAB-049: Untented vias (not covered) | **none yet** | PCBWay |
+| Plugged | FAB-049: Plugged vias (mask or epoxy plug) | Lion Circuits | JLCPCB, PCBWay, Microplacer, BLG Electronics Ltd, Rapid Circuit |
+| Resin filled & capped | FAB-049: Resin-filled and capped vias (VIPPO) | **none yet** | JLCPCB, PCBWay, Microplacer |
+| Copper paste filled & capped | FAB-049: Copper paste filled and capped vias | **none yet** | JLCPCB, Microplacer |
 
 **Via plating method**
 
-| Option | Supplier form | Suppliers offering it |
-|---|---|---|
-| Horizontal electroless copper | FAB-117: Via plating method: horizontal electroless copper | **none yet** |
-| Conductive adhesive | FAB-117: Via plating method: conductive adhesive | **none yet** |
+| Option | Supplier form | Confirmed by | Website says (assumed) |
+|---|---|---|---|
+| Horizontal electroless copper | FAB-117: Via plating method: horizontal electroless copper | **none yet** |  |
+| Conductive adhesive | FAB-117: Via plating method: conductive adhesive | **none yet** |  |
 
 **Min drill size**
 
-| Option | Supplier form | Suppliers offering it |
-|---|---|---|
-| 0.10 mm | FAB-048: 0.10 mm | **none yet** |
-| 0.15 mm | FAB-048: 0.15 mm | **none yet** |
-| 0.20 mm | FAB-048: 0.20 mm | **none yet** |
-| 0.25 mm | FAB-048: 0.25 mm | **none yet** |
-| 0.30 mm | FAB-048: 0.30 mm | **none yet** |
-| Above 0.30 mm | FAB-048: Above 0.30 mm | **none yet** |
-| No drill | flow only (not a capability) | n/a |
+| Option | Supplier form | Confirmed by | Website says (assumed) |
+|---|---|---|---|
+| 0.10 mm | FAB-048: 0.10 mm | Lion Circuits | JLCPCB |
+| 0.15 mm | FAB-048: 0.15 mm | **none yet** | JLCPCB, PCBWay, Microplacer |
+| 0.20 mm | FAB-048: 0.20 mm | **none yet** | JLCPCB, PCBWay, Microplacer |
+| 0.25 mm | FAB-048: 0.25 mm | **none yet** | JLCPCB, PCBWay, Microplacer |
+| 0.30 mm | FAB-048: 0.30 mm | **none yet** | JLCPCB, PCBWay, Microplacer |
+| Above 0.30 mm | FAB-048: Above 0.30 mm | **none yet** | JLCPCB, PCBWay, Microplacer |
+| No drill | flow only (not a capability) | n/a |  |
 
 **Blind / buried / micro vias**
 
-| Option | Supplier form | Suppliers offering it |
-|---|---|---|
-| No | flow only (not a capability) | n/a |
-| Blind / buried | FAB-050: Blind vias | **none yet** |
-| Laser micro-vias | FAB-050: Laser microvias | **none yet** |
+| Option | Supplier form | Confirmed by | Website says (assumed) |
+|---|---|---|---|
+| No | flow only (not a capability) | n/a |  |
+| Blind / buried | FAB-050: Blind vias | **none yet** | JLCPCB, PCBWay, AS&R Circuits India Pvt. Ltd., Megabytes Circuit Systems, PCB Power, Vinrox Technologies LLP, A7 Circuit, Fine Trak Systems, Jagat RF Solutions India Private Limited, PCB Globe (India) Pvt Ltd, Ronak Circuits Private Limited, Caelum Electronics, Fineline Circuit Company, NSM Circuits & Technologies, P C Process Pvt Ltd, AT&S India Pvt Ltd, Epitome Components Ltd, Fine-Line Circuits Ltd, Giga Manufacturing Pvt Ltd, ARK Circuitry Ventures, Teqtis Info Pvt Ltd, Argus Embedded Systems Pvt Ltd, S B Circuits, Sulakshana Circuits Ltd |
+| Laser micro-vias | FAB-050: Laser microvias | **none yet** | JLCPCB, PCBWay, AS&R Circuits India Pvt. Ltd., Megabytes Circuit Systems, Acme Circuits, PCB Power, Alica Technologies, Disha Elektronics, RU Technologies, Aster Electronics, Eljos, A7 Circuit, Print Well PCB, Ronak Circuits Private Limited, Saica Electronics, Rapid Circuit, Fineline Circuit Company, PCB Scientist, Hi-Q Electronics Pvt Ltd, NSM Circuits & Technologies, P C Process Pvt Ltd, AT&S India Pvt Ltd, Fine-Line Circuits Ltd, Tekpa Designs, Visai Technologies, ARK Circuitry Ventures, Teqtis Info Pvt Ltd, Anuvega Technologies Pvt Ltd, Argus Embedded Systems Pvt Ltd, Sulakshana Circuits Ltd, Veratroniks, Laxtech Electronics India Pvt Ltd |
 
 ### Edges and special processes
 
 
 **Outline tolerance**
 
-| Option | Supplier form | Suppliers offering it |
-|---|---|---|
-| Standard | FAB-013: Board dimension tolerance, CNC routed | **none yet** |
-| Precision | FAB-125: Precision outline tolerance | **none yet** |
+| Option | Supplier form | Confirmed by | Website says (assumed) |
+|---|---|---|---|
+| Standard | FAB-013: Board dimension tolerance, CNC routed | **none yet** | JLCPCB, PCBWay, Microplacer |
+| Precision | FAB-125: Precision outline tolerance | **none yet** | JLCPCB, PCBWay, Microplacer |
 
 **Gold fingers**
 
-| Option | Supplier form | Suppliers offering it |
-|---|---|---|
-| No | flow only (not a capability) | n/a |
-| Yes | FAB-024: Gold fingers | **none yet** |
+| Option | Supplier form | Confirmed by | Website says (assumed) |
+|---|---|---|---|
+| No | flow only (not a capability) | n/a |  |
+| Yes | FAB-024: Gold fingers | **none yet** | JLCPCB, PCBWay, Microplacer, AS&R Circuits India Pvt. Ltd., PCB Power, Disha Elektronics, BLG Electronics Ltd, Ronak Circuits Private Limited, Rapid Circuit, Jabil Circuit India Pvt Ltd, Glonix Electronics Pvt Ltd, Sulakshana Circuits Ltd, Info Power Technologies Pvt Ltd |
 
 **Beveling**
 
-| Option | Supplier form | Suppliers offering it |
-|---|---|---|
-| No | flow only (not a capability) | n/a |
-| 20° | FAB-025: 20 degrees | **none yet** |
-| 30° | FAB-025: 30 degrees | **none yet** |
-| 45° | FAB-025: 45 degrees | **none yet** |
-| 60° | FAB-025: 60 degrees | **none yet** |
+| Option | Supplier form | Confirmed by | Website says (assumed) |
+|---|---|---|---|
+| No | flow only (not a capability) | n/a |  |
+| 20° | FAB-025: 20 degrees | **none yet** | PCBWay |
+| 30° | FAB-025: 30 degrees | **none yet** | PCBWay |
+| 45° | FAB-025: 45 degrees | **none yet** | PCBWay |
+| 60° | FAB-025: 60 degrees | **none yet** | PCBWay |
 
 **Castellated holes**
 
-| Option | Supplier form | Suppliers offering it |
-|---|---|---|
-| No | flow only (not a capability) | n/a |
-| Yes | FAB-024: Castellated holes (plated half-holes) | **none yet** |
+| Option | Supplier form | Confirmed by | Website says (assumed) |
+|---|---|---|---|
+| No | flow only (not a capability) | n/a |  |
+| Yes | FAB-024: Castellated holes (plated half-holes) | Lion Circuits | JLCPCB, PCBWay, Microplacer, AS&R Circuits India Pvt. Ltd., Acme Circuits, Jagat RF Solutions India Private Limited, NSM Circuits & Technologies, P C Process Pvt Ltd, Giga Manufacturing Pvt Ltd, Teqtis Info Pvt Ltd |
 
 **Other special processes**
 
-| Option | Supplier form | Suppliers offering it |
-|---|---|---|
-| Plated edges | FAB-024: Plated edges | **none yet** |
-| Blind slots / controlled-depth routing | FAB-024: Blind slots / controlled-depth routing | **none yet** |
-| Press-fit holes | FAB-024: Press-fit holes | **none yet** |
-| Back-drilling | FAB-050: Back-drilling | **none yet** |
-| Via in pad | FAB-049: Via-in-pad | **none yet** |
-| Countersink / counterbore | FAB-024: Countersink / counterbore | **none yet** |
-| Depth routing | FAB-024: Depth routing (non-plated) | **none yet** |
-| Carbon ink | FAB-024: Carbon ink / carbon contacts | **none yet** |
-| Embedded copper coin | FAB-024: Embedded copper coin / heat slug | **none yet** |
-| Peelable solder mask | FAB-061: Peelable solder mask | **none yet** |
-| Halogen-free FR-4 | FAB-004: Halogen-free FR4 | **none yet** |
-| Black FR-4 | FAB-004: Black FR4 core | **none yet** |
-| Cavity PCB | FAB-005: Cavity PCB | **none yet** |
-| Semi-flex | FAB-005: Semi-flex PCB | **none yet** |
-| Hybrid stack-up | FAB-005: Hybrid PCB (mixed materials in one stack-up) | **none yet** |
+| Option | Supplier form | Confirmed by | Website says (assumed) |
+|---|---|---|---|
+| Plated edges | FAB-024: Plated edges | Lion Circuits | JLCPCB, PCBWay, Microplacer, AS&R Circuits India Pvt. Ltd., Acme Circuits, PCB Power, Jagat RF Solutions India Private Limited, Rapid Circuit, P C Process Pvt Ltd, Giga Manufacturing Pvt Ltd, Glonix Electronics Pvt Ltd, Teqtis Info Pvt Ltd |
+| Blind slots / controlled-depth routing | FAB-024: Blind slots / controlled-depth routing | **none yet** | JLCPCB, Acme Circuits, Ronak Circuits Private Limited, Rapid Circuit |
+| Press-fit holes | FAB-024: Press-fit holes | Lion Circuits | JLCPCB, PCBWay, Microplacer, PCB Power, Touchlink PCB Pvt. Ltd., R & S Electronics, Fine-Line Circuits Ltd, Mitatronics, Jabil Circuit India Pvt Ltd, Argus Embedded Systems Pvt Ltd |
+| Back-drilling | FAB-050: Back-drilling | **none yet** | JLCPCB, PCBWay, Jagat RF Solutions India Private Limited, Teqtis Info Pvt Ltd |
+| Via in pad | FAB-049: Via-in-pad | Lion Circuits | JLCPCB, PCBWay, Microplacer, Jagat RF Solutions India Private Limited, Fineline Circuit Company, Fine-Line Circuits Ltd, Teqtis Info Pvt Ltd, Veratroniks |
+| Countersink / counterbore | FAB-024: Countersink / counterbore | **none yet** | JLCPCB, PCBWay, PCB Power, Ronak Circuits Private Limited, Rapid Circuit |
+| Depth routing | FAB-024: Depth routing (non-plated) | Lion Circuits |  |
+| Carbon ink | FAB-024: Carbon ink / carbon contacts | **none yet** | PCB Power, Aaraavi Circuit, A7 Circuit, Fine Trak Systems, Reeyaa Circuit And Electronics (OPC) Pvt Ltd, Rapid Circuit, Fineline Circuit Company, Circuitronix, Platinum Electronics |
+| Embedded copper coin | FAB-024: Embedded copper coin / heat slug | **none yet** |  |
+| Peelable solder mask | FAB-061: Peelable solder mask | **none yet** |  |
+| Halogen-free FR-4 | FAB-004: Halogen-free FR4 | **none yet** | PCBWay, AS&R Circuits India Pvt. Ltd., Acme Circuits, Metro Electronics, Ronak Circuits Private Limited, AT&S India Pvt Ltd, Fine-Line Circuits Ltd, Sulakshana Circuits Ltd |
+| Black FR-4 | FAB-004: Black FR4 core | **none yet** |  |
+| Cavity PCB | FAB-005: Cavity PCB | **none yet** |  |
+| Semi-flex | FAB-005: Semi-flex PCB | **none yet** |  |
+| Hybrid stack-up | FAB-005: Hybrid PCB (mixed materials in one stack-up) | **none yet** | PCBWay |
 
 ### Quality and delivery
 
 
 **IPC class**
 
-| Option | Supplier form | Suppliers offering it |
-|---|---|---|
-| Class 2 | FAB-096: IPC-6012 Class 2 | **none yet** |
-| Class 3 | FAB-096: IPC-6012 Class 3 | **none yet** |
+| Option | Supplier form | Confirmed by | Website says (assumed) |
+|---|---|---|---|
+| Class 2 | FAB-096: IPC-6012 Class 2 | **none yet** | Disha Elektronics, Jabil Circuit India Pvt Ltd, Sulakshana Circuits Ltd |
+| Class 3 | FAB-096: IPC-6012 Class 3 | **none yet** | Sulakshana Circuits Ltd |
 
 **Electrical test**
 
-| Option | Supplier form | Suppliers offering it |
-|---|---|---|
-| 100% of boards | FAB-090: 100% electrical test (flying probe or fixture) | **none yet** |
-| Random sample | FAB-090: Electrical test: random sample option (instead of 100%) | **none yet** |
+| Option | Supplier form | Confirmed by | Website says (assumed) |
+|---|---|---|---|
+| 100% of boards | FAB-090: 100% electrical test (flying probe or fixture) | Lion Circuits | PCBWay, Megabytes Circuit Systems, PCB Power, Aaraavi Circuit, Metro Electronics, Quantum PCB Tech, Alica Technologies, Touchlink PCB Pvt. Ltd., Disha Elektronics, PG Electroplast (PG Group), Supreme Circuits, Aster Electronics, Epsilon Electronics, Mefron Technologies (India) Pvt Ltd, Quantum Technologies, Vikin Electronics Pvt Ltd, A7 Circuit, Jagat RF Solutions India Private Limited, Ocean Electro Assemble Service, PCB Globe (India) Pvt Ltd, Print Well PCB, Reeyaa Circuit And Electronics (OPC) Pvt Ltd, Ronak Circuits Private Limited, S B Electronics, Rapid Circuit, Fineline Circuit Company, Shah Circuit System, Sara Circuits, Circuitronix, Centum Electronics Ltd, Hi-Q Electronics Pvt Ltd, Karni Tech Solutions Pvt Ltd, P C Process Pvt Ltd, Shara Circuits Pvt Ltd, Thinkcircuit Technologies Pvt Ltd, AT&S India Pvt Ltd, Epitome Components Ltd, Fine-Line Circuits Ltd, EPS PCB Technologies, Mitatronics, Jabil Circuit India Pvt Ltd, Shogini Technoarts Pvt Ltd, Tissconn Technocrafts Pvt Ltd, Auckam Technologies Pvt Ltd, Glonix Electronics Pvt Ltd, Teqtis Info Pvt Ltd, Argus Embedded Systems Pvt Ltd, Sulakshana Circuits Ltd, Laxtech Electronics India Pvt Ltd, Info Power Technologies Pvt Ltd |
+| Random sample | FAB-090: Electrical test: random sample option (instead of 100%) | Lion Circuits | JLCPCB |
 
 **Test reports**
 
-| Option | Supplier form | Suppliers offering it |
-|---|---|---|
-| Microsection report | FAB-090: Microsection report on request | **none yet** |
-| Ionic contamination test | FAB-090: Ionic contamination (cleanliness) testing | **none yet** |
-| Solderability test | FAB-090: Solderability testing | **none yet** |
+| Option | Supplier form | Confirmed by | Website says (assumed) |
+|---|---|---|---|
+| Microsection report | FAB-090: Microsection report on request | **none yet** | Megabytes Circuit Systems, PCB Power, Alica Technologies, Disha Elektronics, Supreme Circuits, Jagat RF Solutions India Private Limited, Ronak Circuits Private Limited, AT&S India Pvt Ltd, Jabil Circuit India Pvt Ltd, Sulakshana Circuits Ltd, Info Power Technologies Pvt Ltd |
+| Ionic contamination test | FAB-090: Ionic contamination (cleanliness) testing | Lion Circuits | Disha Elektronics, Epitome Components Ltd, Fine-Line Circuits Ltd, Jabil Circuit India Pvt Ltd, Sulakshana Circuits Ltd |
+| Solderability test | FAB-090: Solderability testing | Lion Circuits | Jagat RF Solutions India Private Limited, Jabil Circuit India Pvt Ltd, Sulakshana Circuits Ltd |
 
 **UL marking**
 
-| Option | Supplier form | Suppliers offering it |
-|---|---|---|
-| No | flow only (not a capability) | n/a |
-| Yes (any position) | FAB-062: UL marking (any position) | **none yet** |
-| Yes (specify position) | FAB-062: UL marking (specified position) | **none yet** |
+| Option | Supplier form | Confirmed by | Website says (assumed) |
+|---|---|---|---|
+| No | flow only (not a capability) | n/a |  |
+| Yes (any position) | FAB-062: UL marking (any position) | **none yet** |  |
+| Yes (specify position) | FAB-062: UL marking (specified position) | **none yet** |  |
 
 **Mark on PCB**
 
-| Option | Supplier form | Suppliers offering it |
-|---|---|---|
-| Remove mark | FAB-062: Remove supplier mark or order number | **none yet** |
-| Date code | FAB-062: Date code (supplier default) | **none yet** |
-| 2D barcode / serial | FAB-062: 2D barcode or serial number | **none yet** |
+| Option | Supplier form | Confirmed by | Website says (assumed) |
+|---|---|---|---|
+| Remove mark | FAB-062: Remove supplier mark or order number | **none yet** |  |
+| Date code | FAB-062: Date code (supplier default) | **none yet** |  |
+| 2D barcode / serial | FAB-062: 2D barcode or serial number | **none yet** |  |
 
 **Approve production files first**
 
-| Option | Supplier form | Suppliers offering it |
-|---|---|---|
-| No | flow only (not a capability) | n/a |
-| Yes | FAB-095: Customer CAM data approval before production | **none yet** |
+| Option | Supplier form | Confirmed by | Website says (assumed) |
+|---|---|---|---|
+| No | flow only (not a capability) | n/a |  |
+| Yes | FAB-095: Customer CAM data approval before production | **none yet** |  |
 
 **Humidity indicator card**
 
-| Option | Supplier form | Suppliers offering it |
-|---|---|---|
-| No | flow only (not a capability) | n/a |
-| Yes | FAB-095: Humidity indicator card in pack | **none yet** |
+| Option | Supplier form | Confirmed by | Website says (assumed) |
+|---|---|---|---|
+| No | flow only (not a capability) | n/a |  |
+| Yes | FAB-095: Humidity indicator card in pack | **none yet** |  |
 
 **Delivery**
 
-| Option | Supplier form | Suppliers offering it |
-|---|---|---|
-| Standard | flow only (not a capability) | n/a |
-| Express | FAB-093: 1 to 2 | **none yet** |
+| Option | Supplier form | Confirmed by | Website says (assumed) |
+|---|---|---|---|
+| Standard | flow only (not a capability) | n/a |  |
+| Express | FAB-093: 1 to 2 | **none yet** |  |

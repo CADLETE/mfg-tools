@@ -1,0 +1,140 @@
+{
+ "rows": [
+  {
+   "label": "PCB Size",
+   "value": "510mmx 400mm",
+   "src": "pcb-assembly",
+   "line": "PCB Size: 510mmx 400mm"
+  },
+  {
+   "label": "Smallest Trace/Space",
+   "value": "3/3 mils Smallest PadSize: 3 mils",
+   "src": "printed-circuit-board",
+   "line": "Smallest Trace/Space: 3/3 mils Smallest PadSize: 3 mils"
+  },
+  {
+   "label": "Board Thickness",
+   "value": "20-250 mils",
+   "src": "printed-circuit-board",
+   "line": "Board Thickness: 20-250 mils"
+  },
+  {
+   "label": "Min. Solder Mask Between Pads",
+   "value": "2.5 mils",
+   "src": "printed-circuit-board",
+   "line": "Min. Solder Mask Between Pads: 2.5 mils"
+  },
+  {
+   "label": "Min. Core Thickness",
+   "value": "2 mils (without copper), 5 mils (with copper)",
+   "src": "printed-circuit-board",
+   "line": "Min. Core Thickness: 2 mils (without copper), 5 mils (with copper)"
+  },
+  {
+   "label": "Smallest Drill Size",
+   "value": "3 mils (Mechanical), 3 mils (Laser)",
+   "src": "printed-circuit-board",
+   "line": "Smallest Drill Size: 3 mils (Mechanical), 3 mils (Laser)"
+  },
+  {
+   "label": "Smallest Finished Hole Size",
+   "value": "2 mils (Mechanical), 2 mils (Laser)",
+   "src": "printed-circuit-board",
+   "line": "Smallest Finished Hole Size: 2 mils (Mechanical), 2 mils (Laser)"
+  },
+  {
+   "label": "Minimum Solder Mask Between Pads",
+   "value": "2.5 mils",
+   "src": "printed-circuit-board",
+   "line": "Minimum Solder Mask Between Pads: 2.5 mils"
+  },
+  {
+   "label": "Min. Core Thickness",
+   "value": "2mils (without copper), 5 mils (with copper)",
+   "src": "printed-circuit-board",
+   "line": "Min. Core Thickness: 2mils (without copper), 5 mils (with copper)"
+  },
+  {
+   "label": "Smallest DrillSize",
+   "value": "3 mils (Mechanical), 3 mils (Laser)",
+   "src": "printed-circuit-board",
+   "line": "Smallest DrillSize: 3 mils (Mechanical), 3 mils (Laser)"
+  }
+ ],
+ "statements": [
+  {
+   "text": "ID used to identify users for 24 hours after last activity",
+   "src": "catalogues"
+  },
+  {
+   "text": "and fabrication allow for prototype creation in as fast as 72 hours. We also offer functional testing, programming,",
+   "src": "pcb-assembly"
+  },
+  {
+   "text": "SMT > 01005 to 102mm SMT Components Size",
+   "src": "pcb-assembly"
+  },
+  {
+   "text": "Minimum 0.4 mm BGA Pitch",
+   "src": "printed-circuit-board"
+  }
+ ],
+ "equipment": [
+  {
+   "text": ", like IPC and ISO, and implement rigorous",
+   "src": "home"
+  },
+  {
+   "text": "Our quality system ensures that employees are IPC-A-610 and IPC-J-STD Class III qualified, and all SMT areas are",
+   "src": "pcb-assembly"
+  },
+  {
+   "text": "Fuji GPX CII: Paste Printer",
+   "src": "pcb-assembly"
+  },
+  {
+   "text": "GKG G-TITAN: Paste Printer",
+   "src": "pcb-assembly"
+  },
+  {
+   "text": "KOH YOUNG KY8080: 3D SPI",
+   "src": "pcb-assembly"
+  },
+  {
+   "text": "FUJI AIMEX 3C: P & P",
+   "src": "pcb-assembly"
+  },
+  {
+   "text": "NORDSON: 3D AOI",
+   "src": "pcb-assembly"
+  },
+  {
+   "text": "FR-4 (Low Tg, or High Tg, UL Approved)",
+   "src": "printed-circuit-board"
+  },
+  {
+   "text": "Rogers Ceramic & Duroid",
+   "src": "printed-circuit-board"
+  },
+  {
+   "text": "Taconic Nelco",
+   "src": "printed-circuit-board"
+  },
+  {
+   "text": "Metal-Backed Rogers Duroid",
+   "src": "printed-circuit-board"
+  },
+  {
+   "text": "Dynamic Flexing",
+   "src": "printed-circuit-board"
+  },
+  {
+   "text": "ISO 9001:2015 certified processes and IPC-A-610/Class III compliant teams.",
+   "src": "who-we-are"
+  },
+  {
+   "text": "Global Reach and Export Capabilities",
+   "src": "your-trusted-partner-for-high-quality-electronic-components-and-semico"
+  }
+ ]
+}

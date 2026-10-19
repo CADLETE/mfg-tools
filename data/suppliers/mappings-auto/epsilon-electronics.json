@@ -1,0 +1,464 @@
+{
+ "supplier": "epsilon-electronics",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 114 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "2021-05",
+     "quote": "May, 2021 - PCB Assembly"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "Through-hole (THT) assembly",
+    "Mixed SMT + THT",
+    "Wave soldering",
+    "Selective soldering",
+    "BGA assembly",
+    "Flex PCB assembly"
+   ],
+   "evidence": [
+    {
+     "src": "2021-05",
+     "quote": "SMT vs THT Assembly – A Practical Guide for Engineers and Product Teams"
+    },
+    {
+     "src": "home-2",
+     "quote": "Mixed Assembly"
+    },
+    {
+     "src": "service-mixed-assembly",
+     "quote": "This can be done manually by soldering iron or through wave soldering, selective soldering, or other appropriate techniques."
+    },
+    {
+     "src": "service-mixed-assembly",
+     "quote": "can be done manually by soldering iron or through wave soldering, selective soldering, or other appropriate techniques."
+    },
+    {
+     "src": "manufacturing-setup",
+     "quote": "ROW: Mounted components: | from 0402 to 45х45 mm, LED, QFP, BGA, step outputs ≥ 0,5 mm"
+    },
+    {
+     "src": "2021-05",
+     "quote": "Flexible PCB Assembly"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-015",
+   "value": "01005",
+   "evidence": [
+    {
+     "src": "manufacturing-setup",
+     "quote": "ROW: Component Size: | Minimum component size down to 01005 (depending on setup)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-016",
+   "selected": [
+    "01005 package supported",
+    "QFP / TQFP / LQFP"
+   ],
+   "evidence": [
+    {
+     "src": "manufacturing-setup",
+     "quote": "ROW: Component Size: | Minimum component size down to 01005 (depending on setup)"
+    },
+    {
+     "src": "manufacturing-setup",
+     "quote": "ROW: Mounted components: | from 0402 to 45х45 mm, LED, QFP, BGA, step outputs ≥ 0,5 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-019",
+   "value": 6.5,
+   "evidence": [
+    {
+     "src": "manufacturing-setup",
+     "quote": "ROW: Maximum component height: | 6.5 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-025",
+   "selected": [
+    "Tray / tube / loose part handling"
+   ],
+   "evidence": [
+    {
+     "src": "manufacturing-setup",
+     "quote": "types supported: | Tape feeders (8–56 mm width), sticks, bulk, trays"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-026",
+   "value": "panasonic + ball screw + x/y linear guides",
+   "evidence": [
+    {
+     "src": "manufacturing-setup",
+     "quote": "ROW: Drivers: | servomotors Panasonic + ball screw + X/Y linear guides"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-029",
+   "selected": [
+    "Lead-free process (SAC305 or similar)",
+    "Leaded process (Sn63/Pb37)"
+   ],
+   "evidence": [
+    {
+     "src": "manufacturing-setup",
+     "quote": "8 Zone Lead Free compatible Reflow Oven"
+    },
+    {
+     "src": "the-crucial-role-of-solder-paste-in-pcb-assembly",
+     "quote": "Common solder alloys include tin-lead (Sn-Pb) and lead-free alloys like tin-silver-copper (Sn-Ag-Cu) or"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "Potting / encapsulation",
+    "MCU programming / firmware flashing",
+    "Serial number / label marking",
+    "Box build / enclosure and cable harness integration"
+   ],
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "is a company which is encapsulating a mighty blend of skilled engineers backed by rigid technical"
+    },
+    {
+     "src": "manufacturing-setup",
+     "quote": "/ Features: | Pre- and post-reflow inspection capability; automatic programming tools; component library; SPC (Statistical Process Control);"
+    },
+    {
+     "src": "internet-of-things-in-medical-healthcare",
+     "quote": "instrumentation, scales, wheelchairs, pumps and additional are often labelled with our more real-time location access products."
+    },
+    {
+     "src": "2021-05",
+     "quote": "Box Building Assembly"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-035",
+   "selected": [
+    "Cable and wire harness assembly"
+   ],
+   "evidence": [
+    {
+     "src": "service-box-building",
+     "quote": "Wiring and Cable Assembly"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "ISO 9001",
+    "IATF 16949 (automotive)",
+    "ISO 13485 (medical)",
+    "UL certified PCB (UL file number in Notes)",
+    "ISO 14001 (environment)",
+    "ISO / IEC 27001 (information security)",
+    "RoHS compliant process",
+    "REACH compliant"
+   ],
+   "evidence": [
+    {
+     "src": "service-turnkey-pcb-assembly-service",
+     "quote": "the vendor’s quality control processes, certifications (such as ISO 9001), and any quality guarantees they offer."
+    },
+    {
+     "src": "what-are-product-design-standards",
+     "quote": "Three essential standards are IATF 16949, AEC-Q100, and AEC-Q200."
+    },
+    {
+     "src": "what-are-product-design-standards",
+     "quote": "ISO 13485:"
+    },
+    {
+     "src": "services-certification-compliances",
+     "quote": "issued by UL placed on components that are intended to be part of a UL listed product."
+    },
+    {
+     "src": "what-are-product-design-standards",
+     "quote": "ISO 14001:"
+    },
+    {
+     "src": "what-are-product-design-standards",
+     "quote": "ISO 27001: ISO 27001"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Rogers / PTFE high-frequency laminates",
+    "Aluminium metal core PCB (MCPCB)",
+    "Copper core PCB",
+    "Polyimide flex PCB",
+    "Ceramic PCB"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-substrate-for-pcb-fabrication",
+     "quote": "High-Frequency Materials"
+    },
+    {
+     "src": "pcb-substrate-for-pcb-fabrication",
+     "quote": "Metal Core PCBs (MCPCBs)"
+    },
+    {
+     "src": "pcb-substrate-for-pcb-fabrication",
+     "quote": "that generate significant heat, metal core PCBs with aluminum or copper cores are suitable."
+    },
+    {
+     "src": "2021-05",
+     "quote": "Flexible PCB Assembly"
+    },
+    {
+     "src": "pcb-substrate-for-pcb-fabrication",
+     "quote": "Ceramic Substrates"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-008",
+   "value": 370.0,
+   "evidence": [
+    {
+     "src": "manufacturing-setup",
+     "quote": "ROW: Min frame dimensions with stencil: | 470×370 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-009",
+   "value": 100.0,
+   "evidence": [
+    {
+     "src": "manufacturing-setup",
+     "quote": "ROW: Maximum component size: | 32 mm × 100 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-010",
+   "value": 32.0,
+   "evidence": [
+    {
+     "src": "manufacturing-setup",
+     "quote": "ROW: Maximum component size: | 32 mm × 100 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-015",
+   "value": 0.2,
+   "evidence": [
+    {
+     "src": "manufacturing-setup",
+     "quote": "ROW: Thickness PCB: | 0.2-3 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-016",
+   "value": 3.0,
+   "evidence": [
+    {
+     "src": "manufacturing-setup",
+     "quote": "ROW: Thickness PCB: | 0.2-3 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-024",
+   "selected": [
+    "Controlled impedance"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-layout-design-tips-2",
+     "quote": "Use a solid ground plane to provide a low-impedance return path for signals and reduce EMI."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-090",
+   "selected": [
+    "100% electrical test (flying probe or fixture)"
+   ],
+   "evidence": [
+    {
+     "src": "pre-certified-radio-hardware-in-design",
+     "quote": "A project rarely fails thіѕ tеѕt аnd requires updates оr retesting."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-096",
+   "selected": [
+    "IATF 16949",
+    "ISO 13485"
+   ],
+   "evidence": [
+    {
+     "src": "what-are-product-design-standards",
+     "quote": "Three essential standards are IATF 16949, AEC-Q100, and AEC-Q200."
+    },
+    {
+     "src": "what-are-product-design-standards",
+     "quote": "ISO 13485:"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Solder paste inspection (SPI)",
+    "Automated optical inspection (AOI)",
+    "2D X-ray inspection",
+    "In-circuit test (ICT)",
+    "Functional test (FCT)",
+    "Boundary scan / JTAG test",
+    "Burn-in / thermal cycling",
+    "Manual visual inspection under magnification"
+   ],
+   "evidence": [
+    {
+     "src": "portfolio-single-board-computer",
+     "quote": "CAN, UART, SPI, I2C, GPIO"
+    },
+    {
+     "src": "manufacturing-setup",
+     "quote": "MIRTEC MV-2HTL AOI Machine"
+    },
+    {
+     "src": "common-pcb-issues-failures-guide",
+     "quote": "Regular Inspection and Testing: Use visual inspections, X-rays, and functional testing to catch issues before they lead to"
+    },
+    {
+     "src": "service-mixed-assembly",
+     "quote": "may include visual inspection, automated optical inspection (AOI), in-circuit testing (ICT), or functional testing."
+    },
+    {
+     "src": "common-pcb-issues-failures-guide",
+     "quote": "Regular Inspection and Testing: Use visual inspections, X-rays, and functional testing to catch issues before they lead to failures."
+    },
+    {
+     "src": "pcb-layout-design-tips-2",
+     "quote": "Use built-in self-test (BIST) techniques or boundary scan architectures when applicable."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-003",
+   "selected": [
+    "Serial number traceability for every board",
+    "Statistical process control used"
+   ],
+   "evidence": [
+    {
+     "src": "electronics-component-sourcing-supply-chain-challenges",
+     "quote": "authorized channels with full traceability"
+    },
+    {
+     "src": "manufacturing-setup",
+     "quote": "capability; automatic programming tools; component library; SPC (Statistical Process Control); component presence/absence, polarity,"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-001",
+   "selected": [
+    "Turnkey (you buy all components)",
+    "Global distributor sourcing"
+   ],
+   "evidence": [
+    {
+     "src": "2021-05",
+     "quote": "Why Do You Need a Turnkey Electronics Manufacturer ?"
+    },
+    {
+     "src": "electronics-component-sourcing-supply-chain-challenges",
+     "quote": "Authorized global distributors"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-007",
+   "selected": [
+    "Buys only from authorised distributors or manufacturers"
+   ],
+   "evidence": [
+    {
+     "src": "electronics-component-sourcing-supply-chain-challenges",
+     "quote": "authorized channels with full traceability"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

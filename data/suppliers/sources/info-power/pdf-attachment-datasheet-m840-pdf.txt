@@ -1,0 +1,95 @@
+SOURCE: https://www.iptl.in/attachment/datasheet/M840.pdf
+FETCHED: 2026-10-18
+
+M840 | 21.5" All In One System
+| Intel 8th core i
+| Intel | HD Webcam | Wireless LAN | 1080 Full HD | Stereo speaker
+Coffee Lake
+Thin Mini-ITX | Multi touch
+Feature
+● 21.5" Full HD TFT LCD with 30,000 hrs backlight lifetime
+● True-flat touchscreen with projected capacitive multi-touch control
+| I/O Interface
+● High-quality stereo sound
+Introduction
+| 2
+| 3
+| 4
+Maestro M840 is the sleek, stylish and multi-touched panel PC,
+| 5
+powered by latest Intel Skylake / Kabylake platform for best | 1 | 6
+computing and graphic performance. It is equipped with rich
+features like 21.5” full HD panel, 10 point touch screen, high-quality
+stereo sound output, HD-in external input display, 2 system color to
+choose and 2 aluminium stand options. All of these are aiming at
+fulfilling multi-purpose applications in different environments or
+| 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14
+scenarios like self-service terminals, Interactive signage, or stylish
+commercial and education pc. | 1 | Kensington lock | 6 | HDMI-in | 11 Giga LAN
+| 2 | ODD | 7 | DC-in | 12 USB 3.0
+| 3 | Card Reader | 8 | USB 3.0 | 13 Line-out
+| 4 | USB 2.0 | 9 | DisplayPort | 14 Mic-in
+| 5 | Power Key | 10 HDMI
+Dimension (mm)
+| 103
+| Industrial
+M840 | Panel PC
+Commercial Panel PC
+LCD
+Display Type | 21.5" TFT-LCD
+Max. Resolution | 1920 x 1080
+Max. Colors | 16.7M (6bit)
+Luminance | 250 cd/m2
+Viewing Angle | 170°/160°
+Led Backlight (Hours) | 30000
+TOUCH SCREEN
+Type | P-CAP
+Touch Screen | True-flat 10 points
+SYSTEM
+| ®
+| Processor | 8th GenIntel Coffee Lake LGA1151 Socket Processor, TDP Max. 65W
+| Chipset | H310
+| System Memory | DDR4 2666MHz, 2 x 260-pin SO-DIMM, Max. 32GB (Non-ECC)
+| Ethernet | Intel I219-LM Giga LAN + Intel I210-AT Giga LAN
+| ® | ®
+| 1 x DC Jack
+| 4 x USB 3.0
+| 1 x RJ-45
+| I/O Port
+PH12SI | 1 x DisplayPort 1.2
+| 1 x HDMI 1.4
+| 1 x Line-out , 1 x Mic-in
+| Watchdog Timer | 1~255 steps by software program
+| Storage Disk Drive | 1 x SATA 2.5”/3.5" HDD/SSD bay
+| Expansion Slot | 1 x M.2 2230 E key slot
+| 1 x M.2 2280 M key slot
+| Stereo Speaker | 2 x 2W
+| Os Support | Windows 10 64bit, Linux (support by request)
+SIDE I/O PORTS
+USB 2.0 | 2
+4-in-1 Card Reader | 1
+ODD | DVD super-multi double layer (optional), Blu-ray ODD support (optional)
+Webcam | 1.0 HD mega pixel, HD 720p 16:9 lens with array digital microphone
+System Button | Power
+POWER REQUIREMENT
+Power Input | DC 19V
+Power Adapter | AC to DC adapter
+MECHANICAL
+Mounting | VESA mount support 100mm x 100mm (optional)
+Dimension | 538mm x 429mm x 213mm (w/ Stand)
+Weight | 8.3kg (18.26 lb)
+ENVIRONMENTAL
+Operating Temperature | 0°C ~ 40°C
+Storage Temperature | -20°C ~ 60°C
+Storage Humidity | 10% ~ 95% @60°C non-condensing
+Vibration Resistance | Operating Random vibration Test 5-500Hz, 0.3Grms@with HDD
+Shock Resistance | Operating 50 G peak (3 ms duration)
+EMC | CE, FCC Class B
+Front Panel Protection | -
+Ordering Information
+| System I/O
+| USB 3.0 / 2.0 / | M.2 2230 E key /
+| Model Number | Chipset | DisplayPort | HDMI | Line out / Mic-in | LAN | RS232 | Wifi/BT | Power
+| CardReader | M.2 2243 M key
+M840-12FEI-H310-M2 | H310 | 1 | 1 | 4/2/1 | 1/1 | 1/1 | 1 | 0 | optional | DC-in 19V
+| 104

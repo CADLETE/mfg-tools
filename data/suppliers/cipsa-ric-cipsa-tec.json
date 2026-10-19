@@ -1,0 +1,244 @@
+{
+ "supplier": {
+  "id": "cipsa-ric-cipsa-tec",
+  "name": "CIPSA-RIC India Pvt Ltd (CIPSA-TEC)",
+  "basis": "extracted",
+  "website": "https://www.cipsatec.com",
+  "comment": null,
+  "sources": {
+   "career": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3e2e442658d585d9d5576c55a8f9e8dab71e21b74c141715d085cc38198a6677",
+    "status": 200,
+    "textLines": 20,
+    "url": "https://www.cipsatec.com/career/"
+   },
+   "contact-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a9250c43180711049039058eb2ec4c34ed9359ae6d2c7822a22da457ae629543",
+    "status": 200,
+    "textLines": 65,
+    "url": "https://www.cipsatec.com/contact-us/"
+   },
+   "corporate-policies": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7786329561f62b538c096a02e99e726281814a55e4b5e74c8748e4c422e38170",
+    "status": 200,
+    "textLines": 31,
+    "url": "https://www.cipsatec.com/corporate-policies/"
+   },
+   "gallery": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "633ee9c5b68378663925f53fb8d34817bf383298b83b3bec9d082eb323ae354d",
+    "status": 200,
+    "textLines": 393,
+    "url": "https://www.cipsatec.com/gallery/"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "74aa26a0ac992e2d0366462dfcf9bfd3cb8d9813a6edf444716a8b12022468da",
+    "status": 200,
+    "textLines": 77,
+    "url": "https://www.cipsatec.com/infrastructure"
+   },
+   "our-company": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "115436c1f16b565da79217cc7eafbed557ae7ddc42318b6318347088235a3969",
+    "status": 200,
+    "textLines": 79,
+    "url": "https://www.cipsatec.com/our-company/"
+   },
+   "products-services": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "34bae6685151f835aba92ba8eb0f96882cf141d3220500313760f9d9a53d68ee",
+    "status": 200,
+    "textLines": 50,
+    "url": "https://www.cipsatec.com/products-services/"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "CO-004": 2006,
+  "CO-021": [
+   "ISO 9001",
+   "IATF 16949 (automotive)",
+   "UL certified PCB (UL file number in Notes)",
+   "REACH compliant"
+  ],
+  "FAB-001": 2,
+  "FAB-005": [
+   "Aluminium metal core PCB (MCPCB)"
+  ],
+  "FAB-015": 0.8,
+  "FAB-016": 3.2,
+  "FAB-017": [
+   "0.8 mm",
+   "3.2 mm"
+  ],
+  "FAB-021": [
+   "2 oz"
+  ],
+  "FAB-023": 3.0,
+  "FAB-034": 0.3,
+  "FAB-055": [
+   "HASL / leaded",
+   "HASL / lead-free"
+  ],
+  "FAB-096": [
+   "IATF 16949"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "CMs & EMS"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "our-company",
+     "quote": "CIPSATEC Founded in 2006 at Doddaballapur by Acquiring Business From RIC ( Rao Insulating"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "our-company",
+     "quote": "adhere to world-class quality standards, holding IATF 16949:2016 and ISO 9001:2015 certifications."
+    },
+    {
+     "src": "our-company",
+     "quote": "We adhere to world-class quality standards, holding IATF 16949:2016 and ISO 9001:2015 certifications."
+    },
+    {
+     "src": "our-company",
+     "quote": "QMS Certifications (ISO 9001 & TS 16949) & UL Certifications."
+    },
+    {
+     "src": "home",
+     "quote": "Reach out to us for inquiries, support, or to learn more about our"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Indian-owned manufacturer specializing in high-quality double-sided and multi-layer printed circuit boards (PCBs)."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-services",
+     "quote": "Metal Clad PCBs"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-services",
+     "quote": "Thickness: 0.8mm to 3.2mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-services",
+     "quote": "Thickness: 0.8mm to 3.2mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-017": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-services",
+     "quote": "Thickness: 0.8mm to 3.2mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "0.8mm to 3.2mm thick, support up to 3 oz copper outer layers and 2 oz inner layers."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-023": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Our Multi-Layer Boards, 0.8mm to 3.2mm thick, support up to 3 oz copper outer layers and 2 oz inner layers."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-034": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Minimum hole size is 0.3mm, and surface finishes include HASL & HAL Lead-Free."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Minimum hole size is 0.3mm, and surface finishes include HASL & HAL Lead-Free."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-096": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "our-company",
+     "quote": "We adhere to world-class quality standards, holding IATF 16949:2016 and ISO 9001:2015 certifications."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

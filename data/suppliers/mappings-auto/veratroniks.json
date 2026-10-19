@@ -1,0 +1,177 @@
+{
+ "supplier": "veratroniks",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 11 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "Through-hole (THT) assembly",
+    "Mixed SMT + THT",
+    "Wave soldering",
+    "BGA assembly"
+   ],
+   "evidence": [
+    {
+     "src": "aboutus-htm",
+     "quote": "We are in the process of improving our infrastructure with automated SMT & through Hole Assemblies, Rapid Prototyping Machinery."
+    },
+    {
+     "src": "aboutus-htm",
+     "quote": "in the process of improving our infrastructure with automated SMT & through Hole Assemblies, Rapid Prototyping Machinery."
+    },
+    {
+     "src": "elec-mech-cable-assembly-htm",
+     "quote": "Through Hole Assembly (Manual, Wave Soldering)"
+    },
+    {
+     "src": "elec-mech-cable-assembly-htm",
+     "quote": "Surface Mount Assembly-SMT (BGA, Micro BGA, FPGA)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-016",
+   "selected": [
+    "QFN / DFN"
+   ],
+   "evidence": [
+    {
+     "src": "ourservices-htm",
+     "quote": "Design for Surface mount, through-hole & mixed technology with QFN, BGA, PGA & fine pitch components"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "MCU programming / firmware flashing",
+    "Box build / enclosure and cable harness integration"
+   ],
+   "evidence": [
+    {
+     "src": "ourservices-htm",
+     "quote": "PCB Assembling - SMT Programming"
+    },
+    {
+     "src": "elec-mech-cable-assembly-htm",
+     "quote": "Box Build"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-035",
+   "selected": [
+    "Cable and wire harness assembly"
+   ],
+   "evidence": [
+    {
+     "src": "elec-mech-cable-assembly-htm",
+     "quote": "Electro-Mechanical / PCB / Cable Assembly"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "ISO 9001"
+   ],
+   "evidence": [
+    {
+     "src": "aboutus-htm",
+     "quote": "As an ISO 9001:2008 Certified organization, we are being a customer centric"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-024",
+   "selected": [
+    "Controlled impedance"
+   ],
+   "evidence": [
+    {
+     "src": "ourservices-htm",
+     "quote": "PCB Layer management for signal integrity and impedance control DDR, DDR2, DDR3, SAS and differential pair routing expertise"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-049",
+   "selected": [
+    "Via-in-pad"
+   ],
+   "evidence": [
+    {
+     "src": "ourservices-htm",
+     "quote": "HDI Designs with micro vias and advanced materials - Via-in-Pad, Laser micro vias, ALIVH technology Component Library creation"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-050",
+   "selected": [
+    "Laser microvias"
+   ],
+   "evidence": [
+    {
+     "src": "ourservices-htm",
+     "quote": "HDI Designs with micro vias and advanced materials - Via-in-Pad, Laser"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Burn-in / thermal cycling",
+    "Manual visual inspection under magnification"
+   ],
+   "evidence": [
+    {
+     "src": "custom-built-products-htm",
+     "quote": "PCB design and manufacturing, Full test and inspection including burn-in Component Procurement, Design and product improvement assistance,"
+    },
+    {
+     "src": "ourservices-htm",
+     "quote": "Visual Inspection of the equipment."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-001",
+   "selected": [
+    "Turnkey (you buy all components)",
+    "Consigned / kitted (customer supplies all parts)"
+   ],
+   "evidence": [
+    {
+     "src": "aboutus-htm",
+     "quote": "welcome the opportunity to provide a quote for any of your kitted or turnkey requirements."
+    },
+    {
+     "src": "aboutus-htm",
+     "quote": "We would welcome the opportunity to provide a quote for any of your kitted or turnkey requirements."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

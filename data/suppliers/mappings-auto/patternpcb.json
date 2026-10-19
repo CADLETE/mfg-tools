@@ -1,0 +1,39 @@
+{
+ "supplier": "patternpcb",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 22 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "QA-002",
+   "selected": [
+    "Functional test (FCT)",
+    "Burn-in / thermal cycling"
+   ],
+   "evidence": [
+    {
+     "src": "design-development",
+     "quote": "Turnkey Board Assembly, Board Bring-up and Functional Testing"
+    },
+    {
+     "src": "about-us",
+     "quote": "reference boards, evaluation boards, ATE test interface boards, and burn-in boards, designed and manufactured to meet the needs of the"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-001",
+   "selected": [
+    "Turnkey (you buy all components)"
+   ],
+   "evidence": [
+    {
+     "src": "design-development",
+     "quote": "Turnkey Board Assembly, Board Bring-up and Functional Testing"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

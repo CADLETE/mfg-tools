@@ -1,0 +1,914 @@
+{
+ "rows": [
+  {
+   "label": "Trend",
+   "value": "Reason It Matters",
+   "src": "applications-pcb-electronics",
+   "line": "ROW: Trend | Reason It Matters"
+  },
+  {
+   "label": "Flexible boards",
+   "value": "Allow curved and folded assemblies in wearables and phones",
+   "src": "applications-pcb-electronics",
+   "line": "ROW: Flexible boards | Allow curved and folded assemblies in wearables and phones"
+  },
+  {
+   "label": "Metal core and ceramic boards",
+   "value": "Handle higher temperatures and power levels",
+   "src": "applications-pcb-electronics",
+   "line": "ROW: Metal core and ceramic boards | Handle higher temperatures and power levels"
+  },
+  {
+   "label": "High frequency materials",
+   "value": "Required for 5G and radar applications",
+   "src": "applications-pcb-electronics",
+   "line": "ROW: High frequency materials | Required for 5G and radar applications"
+  },
+  {
+   "label": "Embedded components",
+   "value": "Place passive parts inside the board to save surface area",
+   "src": "applications-pcb-electronics",
+   "line": "ROW: Embedded components | Place passive parts inside the board to save surface area"
+  },
+  {
+   "label": "Lead free and recyclable materials",
+   "value": "Meet environmental regulations in most markets",
+   "src": "applications-pcb-electronics",
+   "line": "ROW: Lead free and recyclable materials | Meet environmental regulations in most markets"
+  },
+  {
+   "label": "What happens to inspection data",
+   "value": "is it available to you if there is a problem?",
+   "src": "bms-manufacturer-india-selection-guide",
+   "line": "What happens to inspection data: is it available to you if there is a problem?"
+  },
+  {
+   "label": "Area",
+   "value": "Good Sign | Red Flag",
+   "src": "bms-manufacturer-india-selection-guide",
+   "line": "ROW: Area | Good Sign | Red Flag"
+  },
+  {
+   "label": "Inspection",
+   "value": "SPI, AOI and X-Ray with clear coverage | “We do visual checks”",
+   "src": "bms-manufacturer-india-selection-guide",
+   "line": "ROW: Inspection | SPI, AOI and X-Ray with clear coverage | “We do visual checks”"
+  },
+  {
+   "label": "DFM",
+   "value": "Written feedback before the first build | Quote only, no file review",
+   "src": "bms-manufacturer-india-selection-guide",
+   "line": "ROW: DFM | Written feedback before the first build | Quote only, no file review"
+  },
+  {
+   "label": "Sourcing",
+   "value": "Early shortage alerts, approved alternates only | Silent substitutions",
+   "src": "bms-manufacturer-india-selection-guide",
+   "line": "ROW: Sourcing | Early shortage alerts, approved alternates only | Silent substitutions"
+  },
+  {
+   "label": "Traceability",
+   "value": "Batch-level records, fast lot trace | Records “available on request” with no process",
+   "src": "bms-manufacturer-india-selection-guide",
+   "line": "ROW: Traceability | Batch-level records, fast lot trace | Records “available on request” with no process"
+  },
+  {
+   "label": "Testing",
+   "value": "Functional and burn-in options | Power-on check only",
+   "src": "bms-manufacturer-india-selection-guide",
+   "line": "ROW: Testing | Functional and burn-in options | Power-on check only"
+  },
+  {
+   "label": "Quote",
+   "value": "Itemised, assumptions stated | Single lump sum, vague exclusions",
+   "src": "bms-manufacturer-india-selection-guide",
+   "line": "ROW: Quote | Itemised, assumptions stated | Single lump sum, vague exclusions"
+  },
+  {
+   "label": "Application",
+   "value": "BMS Board Focus",
+   "src": "bms-pcb-assembly-battery-management-system-manufacturing",
+   "line": "ROW: Application | BMS Board Focus"
+  },
+  {
+   "label": "Electric two-wheelers and light EVs",
+   "value": "Compact, vibration-tolerant boards with CAN communication",
+   "src": "bms-pcb-assembly-battery-management-system-manufacturing",
+   "line": "ROW: Electric two-wheelers and light EVs | Compact, vibration-tolerant boards with CAN communication"
+  },
+  {
+   "label": "Solar and energy storage systems (ESS)",
+   "value": "Higher cell counts, robust protection circuits, long service life",
+   "src": "bms-pcb-assembly-battery-management-system-manufacturing",
+   "line": "ROW: Solar and energy storage systems (ESS) | Higher cell counts, robust protection circuits, long service life"
+  },
+  {
+   "label": "Telecom and UPS backup",
+   "value": "Reliability under constant float charging",
+   "src": "bms-pcb-assembly-battery-management-system-manufacturing",
+   "line": "ROW: Telecom and UPS backup | Reliability under constant float charging"
+  },
+  {
+   "label": "Industrial and portable equipment",
+   "value": "Compact packs with tight cost and size targets",
+   "src": "bms-pcb-assembly-battery-management-system-manufacturing",
+   "line": "ROW: Industrial and portable equipment | Compact packs with tight cost and size targets"
+  },
+  {
+   "label": "Battery-powered security and tracking devices",
+   "value": "Low-power design, such as in smart locks and GNSS trackers",
+   "src": "bms-pcb-assembly-battery-management-system-manufacturing",
+   "line": "ROW: Battery-powered security and tracking devices | Low-power design, such as in smart locks and GNSS trackers"
+  },
+  {
+   "label": "Your role",
+   "value": "What you get from our process",
+   "src": "bms-pcb-assembly-process-alica-technologies",
+   "line": "ROW: Your role | What you get from our process"
+  },
+  {
+   "label": "R&D / Hardware Engineering",
+   "value": "Written DFM feedback before the first build and 5 to 10 day NPI turnaround to keep revisions moving",
+   "src": "bms-pcb-assembly-process-alica-technologies",
+   "line": "ROW: R&D / Hardware Engineering | Written DFM feedback before the first build and 5 to 10 day NPI turnaround to keep revisions moving"
+  },
+  {
+   "label": "Procurement / Supply Chain",
+   "value": "Turnkey BOM management, early shortage alerts, approved alternates only, itemised costs, domestic manufacturing",
+   "src": "bms-pcb-assembly-process-alica-technologies",
+   "line": "ROW: Procurement / Supply Chain | Turnkey BOM management, early shortage alerts, approved alternates only, itemised costs, domestic manufacturing"
+  },
+  {
+   "label": "Operations / Plant Leadership",
+   "value": "IPC-compliant SOPs, layered SPI, AOI and X-Ray coverage, and box build with burn-in testing",
+   "src": "bms-pcb-assembly-process-alica-technologies",
+   "line": "ROW: Operations / Plant Leadership | IPC-compliant SOPs, layered SPI, AOI and X-Ray coverage, and box build with burn-in testing"
+  },
+  {
+   "label": "Checklist area",
+   "value": "Main risk if missed | Where it shows up",
+   "src": "bms-pcb-design-for-manufacturability",
+   "line": "ROW: Checklist area | Main risk if missed | Where it shows up"
+  },
+  {
+   "label": "Shunt and cell sensing (1 to 3)",
+   "value": "Measurement error, poor state-of-charge accuracy | Bench calibration, field drift",
+   "src": "bms-pcb-design-for-manufacturability",
+   "line": "ROW: Shunt and cell sensing (1 to 3) | Measurement error, poor state-of-charge accuracy | Bench calibration, field drift"
+  },
+  {
+   "label": "Power path and thermal (4 to 7)",
+   "value": "Hot spots, cold joints, lifted pads | Burn-in, field heat failures",
+   "src": "bms-pcb-design-for-manufacturability",
+   "line": "ROW: Power path and thermal (4 to 7) | Hot spots, cold joints, lifted pads | Burn-in, field heat failures"
+  },
+  {
+   "label": "Assembly and inspection (8 to 10)",
+   "value": "Voids, tombstones, misplacement | SPI, AOI, X-Ray",
+   "src": "bms-pcb-design-for-manufacturability",
+   "line": "ROW: Assembly and inspection (8 to 10) | Voids, tombstones, misplacement | SPI, AOI, X-Ray"
+  },
+  {
+   "label": "Test and handling (11 to 12)",
+   "value": "Untestable boards, integration delays | Functional test, box build",
+   "src": "bms-pcb-design-for-manufacturability",
+   "line": "ROW: Test and handling (11 to 12) | Untestable boards, integration delays | Functional test, box build"
+  },
+  {
+   "label": "Question",
+   "value": "Why It Matters",
+   "src": "choose-a-pcb-assembly-partner",
+   "line": "ROW: Question | Why It Matters"
+  },
+  {
+   "label": "What’s your current line utilisation?",
+   "value": "Reveals real turnaround capacity, not quoted capacity",
+   "src": "choose-a-pcb-assembly-partner",
+   "line": "ROW: What’s your current line utilisation? | Reveals real turnaround capacity, not quoted capacity"
+  },
+  {
+   "label": "Can you scale from prototype to 10,000+ units without re-qualification?",
+   "value": "Avoids a second vendor transition later",
+   "src": "choose-a-pcb-assembly-partner",
+   "line": "ROW: Can you scale from prototype to 10,000+ units without re-qualification? | Avoids a second vendor transition later"
+  },
+  {
+   "label": "What’s your typical lead time at your current load?",
+   "value": "Quoted lead time and actual lead time often differ",
+   "src": "choose-a-pcb-assembly-partner",
+   "line": "ROW: What’s your typical lead time at your current load? | Quoted lead time and actual lead time often differ"
+  },
+  {
+   "label": "Factor",
+   "value": "EMS | OEM (brand owner sense) | ODM",
+   "src": "ems-vs-oem-vs-odm-comparison",
+   "line": "ROW: Factor | EMS | OEM (brand owner sense) | ODM"
+  },
+  {
+   "label": "Who owns the design/IP",
+   "value": "You | You (the brand) | The ODM",
+   "src": "ems-vs-oem-vs-odm-comparison",
+   "line": "ROW: Who owns the design/IP | You | You (the brand) | The ODM"
+  },
+  {
+   "label": "Who does the engineering",
+   "value": "You (partner may assist via DFM) | You, in-house or outsourced | The ODM, largely pre-built",
+   "src": "ems-vs-oem-vs-odm-comparison",
+   "line": "ROW: Who does the engineering | You (partner may assist via DFM) | You, in-house or outsourced | The ODM, largely pre-built"
+  },
+  {
+   "label": "Customisation level",
+   "value": "Fully custom, built to your spec | Fully custom | Limited: cosmetic/firmware tweaks only",
+   "src": "ems-vs-oem-vs-odm-comparison",
+   "line": "ROW: Customisation level | Fully custom, built to your spec | Fully custom | Limited: cosmetic/firmware tweaks only"
+  },
+  {
+   "label": "Typical use case",
+   "value": "Custom hardware products, any volume | Any branded product | Fast market entry with a generic product",
+   "src": "ems-vs-oem-vs-odm-comparison",
+   "line": "ROW: Typical use case | Custom hardware products, any volume | Any branded product | Fast market entry with a generic product"
+  },
+  {
+   "label": "IP risk",
+   "value": "Low: your design stays yours | Low: your design stays yours | Higher: you don’t own the underlying design",
+   "src": "ems-vs-oem-vs-odm-comparison",
+   "line": "ROW: IP risk | Low: your design stays yours | Low: your design stays yours | Higher: you don’t own the underlying design"
+  },
+  {
+   "label": "Model",
+   "value": "Who Sources Components | Best For",
+   "src": "ems",
+   "line": "ROW: Model | Who Sources Components | Best For"
+  },
+  {
+   "label": "Turnkey",
+   "value": "EMS partner sources everything | OEMs without procurement function; faster time to market",
+   "src": "ems",
+   "line": "ROW: Turnkey | EMS partner sources everything | OEMs without procurement function; faster time to market"
+  },
+  {
+   "label": "Consignment",
+   "value": "OEM supplies all components | OEMs with existing supplier relationships; tighter BOM control",
+   "src": "ems",
+   "line": "ROW: Consignment | OEM supplies all components | OEMs with existing supplier relationships; tighter BOM control"
+  },
+  {
+   "label": "Partial Turnkey",
+   "value": "Split: OEM supplies some, EMS sources rest | Most real-world engagements; balances control and convenience",
+   "src": "ems",
+   "line": "ROW: Partial Turnkey | Split: OEM supplies some, EMS sources rest | Most real-world engagements; balances control and convenience"
+  },
+  {
+   "label": "Product",
+   "value": "Assembly Focus",
+   "src": "intrusion-detection-alarm-pcb-assembly",
+   "line": "ROW: Product | Assembly Focus"
+  },
+  {
+   "label": "PIR Motion Sensors",
+   "value": "Analog front-end calibration, low-power design",
+   "src": "intrusion-detection-alarm-pcb-assembly",
+   "line": "ROW: PIR Motion Sensors | Analog front-end calibration, low-power design"
+  },
+  {
+   "label": "Alarm Control Panels",
+   "value": "Mixed SMT/THT assembly, relay and communication module integration",
+   "src": "intrusion-detection-alarm-pcb-assembly",
+   "line": "ROW: Alarm Control Panels | Mixed SMT/THT assembly, relay and communication module integration"
+  },
+  {
+   "label": "Border Perimeter Sensor Boards",
+   "value": "Environmental durability, box build with outdoor enclosures",
+   "src": "intrusion-detection-alarm-pcb-assembly",
+   "line": "ROW: Border Perimeter Sensor Boards | Environmental durability, box build with outdoor enclosures"
+  },
+  {
+   "label": "Area",
+   "value": "What to Confirm",
+   "src": "pcb-assembly-services-cctv-camera-manufacturers",
+   "line": "ROW: Area | What to Confirm"
+  },
+  {
+   "label": "PCB design",
+   "value": "DFM review complete, no known production issues",
+   "src": "pcb-assembly-services-cctv-camera-manufacturers",
+   "line": "ROW: PCB design | DFM review complete, no known production issues"
+  },
+  {
+   "label": "BOM",
+   "value": "Correct part numbers, approved manufacturers listed",
+   "src": "pcb-assembly-services-cctv-camera-manufacturers",
+   "line": "ROW: BOM | Correct part numbers, approved manufacturers listed"
+  },
+  {
+   "label": "Components",
+   "value": "Availability confirmed, traceability documented",
+   "src": "pcb-assembly-services-cctv-camera-manufacturers",
+   "line": "ROW: Components | Availability confirmed, traceability documented"
+  },
+  {
+   "label": "SMT",
+   "value": "Placement and soldering requirements specified",
+   "src": "pcb-assembly-services-cctv-camera-manufacturers",
+   "line": "ROW: SMT | Placement and soldering requirements specified"
+  },
+  {
+   "label": "Through-hole",
+   "value": "Assembly and soldering process defined",
+   "src": "pcb-assembly-services-cctv-camera-manufacturers",
+   "line": "ROW: Through-hole | Assembly and soldering process defined"
+  },
+  {
+   "label": "Inspection",
+   "value": "SPI, AOI, X-ray requirements specified",
+   "src": "pcb-assembly-services-cctv-camera-manufacturers",
+   "line": "ROW: Inspection | SPI, AOI, X-ray requirements specified"
+  },
+  {
+   "label": "Testing",
+   "value": "Electrical and functional test procedures ready",
+   "src": "pcb-assembly-services-cctv-camera-manufacturers",
+   "line": "ROW: Testing | Electrical and functional test procedures ready"
+  },
+  {
+   "label": "Firmware",
+   "value": "Programming process documented, version confirmed",
+   "src": "pcb-assembly-services-cctv-camera-manufacturers",
+   "line": "ROW: Firmware | Programming process documented, version confirmed"
+  },
+  {
+   "label": "Quality",
+   "value": "Applicable IPC class specified",
+   "src": "pcb-assembly-services-cctv-camera-manufacturers",
+   "line": "ROW: Quality | Applicable IPC class specified"
+  },
+  {
+   "label": "Compliance",
+   "value": "RoHS and other market requirements determined",
+   "src": "pcb-assembly-services-cctv-camera-manufacturers",
+   "line": "ROW: Compliance | RoHS and other market requirements determined"
+  },
+  {
+   "label": "Environment",
+   "value": "Operating temperature and moisture conditions defined",
+   "src": "pcb-assembly-services-cctv-camera-manufacturers",
+   "line": "ROW: Environment | Operating temperature and moisture conditions defined"
+  },
+  {
+   "label": "Coating",
+   "value": "Conformal coating requirements specified if applicable",
+   "src": "pcb-assembly-services-cctv-camera-manufacturers",
+   "line": "ROW: Coating | Conformal coating requirements specified if applicable"
+  },
+  {
+   "label": "Documentation",
+   "value": "All production files current and approved",
+   "src": "pcb-assembly-services-cctv-camera-manufacturers",
+   "line": "ROW: Documentation | All production files current and approved"
+  },
+  {
+   "label": "Packaging",
+   "value": "ESD and product-specific packaging requirements defined",
+   "src": "pcb-assembly-services-cctv-camera-manufacturers",
+   "line": "ROW: Packaging | ESD and product-specific packaging requirements defined"
+  },
+  {
+   "label": "Biometric Door Locks",
+   "value": "Fingerprint sensor integration, low-power MCU assembly",
+   "src": "smart-lock-pcb-assembly-access-control",
+   "line": "ROW: Biometric Door Locks | Fingerprint sensor integration, low-power MCU assembly"
+  },
+  {
+   "label": "RFID Access Controllers",
+   "value": "RF front-end placement, secure element handling",
+   "src": "smart-lock-pcb-assembly-access-control",
+   "line": "ROW: RFID Access Controllers | RF front-end placement, secure element handling"
+  },
+  {
+   "label": "Video Doorbells",
+   "value": "Camera module + Wi-Fi radio co-location, thermal design",
+   "src": "smart-lock-pcb-assembly-access-control",
+   "line": "ROW: Video Doorbells | Camera module + Wi-Fi radio co-location, thermal design"
+  },
+  {
+   "label": "Electronic Padlocks",
+   "value": "Compact multi-layer board, battery management, ruggedized enclosure",
+   "src": "smart-lock-pcb-assembly-access-control",
+   "line": "ROW: Electronic Padlocks | Compact multi-layer board, battery management, ruggedized enclosure"
+  },
+  {
+   "label": "What Metering Teams Worry About",
+   "value": "How Alica Addresses It",
+   "src": "smart-meter-pcb-assembly-box-build-india",
+   "line": "ROW: What Metering Teams Worry About | How Alica Addresses It"
+  },
+  {
+   "label": "Zero-defect expectations at volume",
+   "value": "Inline SPI, AOI, and X-Ray inspection with 100% inspection coverage under IPC-compliant SOPs",
+   "src": "smart-meter-pcb-assembly-box-build-india",
+   "line": "ROW: Zero-defect expectations at volume | Inline SPI, AOI, and X-Ray inspection with 100% inspection coverage under IPC-compliant SOPs"
+  },
+  {
+   "label": "Slow prototype iterations",
+   "value": "5 to 10 day rapid NPI turnaround with early DFM review",
+   "src": "smart-meter-pcb-assembly-box-build-india",
+   "line": "ROW: Slow prototype iterations | 5 to 10 day rapid NPI turnaround with early DFM review"
+  },
+  {
+   "label": "Component shortages and multiple vendors",
+   "value": "Turnkey sourcing and BOM management with transparent costing",
+   "src": "smart-meter-pcb-assembly-box-build-india",
+   "line": "ROW: Component shortages and multiple vendors | Turnkey sourcing and BOM management with transparent costing"
+  },
+  {
+   "label": "Delivering a finished product, not just a board",
+   "value": "Box build with functional testing",
+   "src": "smart-meter-pcb-assembly-box-build-india",
+   "line": "ROW: Delivering a finished product, not just a board | Box build with functional testing"
+  },
+  {
+   "label": "Import and logistics friction",
+   "value": "Domestic manufacturing out of Ahmedabad",
+   "src": "smart-meter-pcb-assembly-box-build-india",
+   "line": "ROW: Import and logistics friction | Domestic manufacturing out of Ahmedabad"
+  },
+  {
+   "label": "Component Size",
+   "value": "Extremely small (down to 0201, 01005) | Larger footprint required",
+   "src": "smt-vs-tht-pcb-assembly",
+   "line": "ROW: Component Size | Extremely small (down to 0201, 01005) | Larger footprint required"
+  },
+  {
+   "label": "Board Density",
+   "value": "Very high — both sides can be populated | Lower — leads occupy space on both sides",
+   "src": "smt-vs-tht-pcb-assembly",
+   "line": "ROW: Board Density | Very high — both sides can be populated | Lower — leads occupy space on both sides"
+  },
+  {
+   "label": "Assembly Speed",
+   "value": "Very high (10,000–50,000+ components/hour) | Slower — insertion is more mechanical",
+   "src": "smt-vs-tht-pcb-assembly",
+   "line": "ROW: Assembly Speed | Very high (10,000–50,000+ components/hour) | Slower — insertion is more mechanical"
+  },
+  {
+   "label": "Automation Level",
+   "value": "Fully automated end-to-end | Partially automated, often needs manual handling",
+   "src": "smt-vs-tht-pcb-assembly",
+   "line": "ROW: Automation Level | Fully automated end-to-end | Partially automated, often needs manual handling"
+  },
+  {
+   "label": "Mechanical Strength",
+   "value": "Lower — solder joints only | Higher — mechanical anchoring through the board",
+   "src": "smt-vs-tht-pcb-assembly",
+   "line": "ROW: Mechanical Strength | Lower — solder joints only | Higher — mechanical anchoring through the board"
+  },
+  {
+   "label": "Cost per Joint",
+   "value": "Lower at scale | Higher due to process time",
+   "src": "smt-vs-tht-pcb-assembly",
+   "line": "ROW: Cost per Joint | Lower at scale | Higher due to process time"
+  },
+  {
+   "label": "Setup Cost",
+   "value": "Higher — stencils, feeders, programs | Lower — but scales poorly with volume",
+   "src": "smt-vs-tht-pcb-assembly",
+   "line": "ROW: Setup Cost | Higher — stencils, feeders, programs | Lower — but scales poorly with volume"
+  },
+  {
+   "label": "Rework Difficulty",
+   "value": "Harder — requires hot air, BGA rework stations | Easier — desolder, replace, resolder",
+   "src": "smt-vs-tht-pcb-assembly",
+   "line": "ROW: Rework Difficulty | Harder — requires hot air, BGA rework stations | Easier — desolder, replace, resolder"
+  },
+  {
+   "label": "Vibration Tolerance",
+   "value": "Lower — joints are the only anchor | Higher — mechanical support from board",
+   "src": "smt-vs-tht-pcb-assembly",
+   "line": "ROW: Vibration Tolerance | Lower — joints are the only anchor | Higher — mechanical support from board"
+  },
+  {
+   "label": "High-Frequency Performance",
+   "value": "Superior — shorter lead lengths, less parasitic inductance | Weaker — longer leads add inductance",
+   "src": "smt-vs-tht-pcb-assembly",
+   "line": "ROW: High-Frequency Performance | Superior — shorter lead lengths, less parasitic inductance | Weaker — longer leads add inductance"
+  },
+  {
+   "label": "Thermal Handling",
+   "value": "Sensitive to reflow profile | Handles higher power components better",
+   "src": "smt-vs-tht-pcb-assembly",
+   "line": "ROW: Thermal Handling | Sensitive to reflow profile | Handles higher power components better"
+  },
+  {
+   "label": "Design Factor",
+   "value": "Yield Impact",
+   "src": "solutions-for-high-yield-pcb-assembly",
+   "line": "ROW: Design Factor | Yield Impact"
+  },
+  {
+   "label": "Copper imbalance across board",
+   "value": "Uneven heat absorption, inconsistent reflow",
+   "src": "solutions-for-high-yield-pcb-assembly",
+   "line": "ROW: Copper imbalance across board | Uneven heat absorption, inconsistent reflow"
+  },
+  {
+   "label": "Surface finish vs. pitch/thermal demand",
+   "value": "Wetting quality, void formation",
+   "src": "solutions-for-high-yield-pcb-assembly",
+   "line": "ROW: Surface finish vs. pitch/thermal demand | Wetting quality, void formation"
+  },
+  {
+   "label": "High-mass component grouping",
+   "value": "Profiling consistency, fewer opens",
+   "src": "solutions-for-high-yield-pcb-assembly",
+   "line": "ROW: High-mass component grouping | Profiling consistency, fewer opens"
+  },
+  {
+   "label": "Sub-Sector",
+   "value": "Typical Products | Main Manufacturing Stress Point",
+   "src": "surveillance-security-electronics-manufacturing-india",
+   "line": "ROW: Sub-Sector | Typical Products | Main Manufacturing Stress Point"
+  },
+  {
+   "label": "CCTV & Video Surveillance",
+   "value": "IP cameras, NVR/DVR boards, AI-edge vision modules, ANPR cameras | Fine-pitch BGA/QFN density, hidden solder joints",
+   "src": "surveillance-security-electronics-manufacturing-india",
+   "line": "ROW: CCTV & Video Surveillance | IP cameras, NVR/DVR boards, AI-edge vision modules, ANPR cameras | Fine-pitch BGA/QFN density, hidden solder joints"
+  },
+  {
+   "label": "Smart Access & Digital Locks",
+   "value": "Biometric locks, RFID controllers, video doorbells, electronic padlocks | Compact low-power boards, mechanical durability",
+   "src": "surveillance-security-electronics-manufacturing-india",
+   "line": "ROW: Smart Access & Digital Locks | Biometric locks, RFID controllers, video doorbells, electronic padlocks | Compact low-power boards, mechanical durability"
+  },
+  {
+   "label": "Satellite & Aerospace Surveillance",
+   "value": "GNSS trackers, satellite comms modules, RF telemetry, radar electronics | RF sensitivity, thermal cycling, zero field failure tolerance",
+   "src": "surveillance-security-electronics-manufacturing-india",
+   "line": "ROW: Satellite & Aerospace Surveillance | GNSS trackers, satellite comms modules, RF telemetry, radar electronics | RF sensitivity, thermal cycling, zero field failure tolerance"
+  },
+  {
+   "label": "Intrusion Detection & Perimeter Defense",
+   "value": "PIR sensors, alarm panels, perimeter sensor boards | Long unattended life, mixed SMT/THT assembly",
+   "src": "surveillance-security-electronics-manufacturing-india",
+   "line": "ROW: Intrusion Detection & Perimeter Defense | PIR sensors, alarm panels, perimeter sensor boards | Long unattended life, mixed SMT/THT assembly"
+  },
+  {
+   "label": "Factor",
+   "value": "Turnkey | Consignment",
+   "src": "turnkey-pcb-assembly-benefits-process",
+   "line": "ROW: Factor | Turnkey | Consignment"
+  },
+  {
+   "label": "Component sourcing",
+   "value": "Handled entirely by the EMS partner | Handled by you",
+   "src": "turnkey-pcb-assembly-benefits-process",
+   "line": "ROW: Component sourcing | Handled entirely by the EMS partner | Handled by you"
+  },
+  {
+   "label": "Supplier relationships",
+   "value": "Single point of contact | Multiple vendors to manage yourself",
+   "src": "turnkey-pcb-assembly-benefits-process",
+   "line": "ROW: Supplier relationships | Single point of contact | Multiple vendors to manage yourself"
+  },
+  {
+   "label": "Component risk (shortages, counterfeits, EOL parts)",
+   "value": "Shifted to the EMS partner | Remains with you",
+   "src": "turnkey-pcb-assembly-benefits-process",
+   "line": "ROW: Component risk (shortages, counterfeits, EOL parts) | Shifted to the EMS partner | Remains with you"
+  },
+  {
+   "label": "Control over specific suppliers",
+   "value": "Lower, unless you specify approved vendors | Full control",
+   "src": "turnkey-pcb-assembly-benefits-process",
+   "line": "ROW: Control over specific suppliers | Lower, unless you specify approved vendors | Full control"
+  },
+  {
+   "label": "Operational overhead on your side",
+   "value": "Minimal | Significant — logistics, timing, inventory",
+   "src": "turnkey-pcb-assembly-benefits-process",
+   "line": "ROW: Operational overhead on your side | Minimal | Significant — logistics, timing, inventory"
+  },
+  {
+   "label": "Best fit for",
+   "value": "OEMs who want one accountable partner | Companies with existing component contracts or specific sourcing requirements",
+   "src": "turnkey-pcb-assembly-benefits-process",
+   "line": "ROW: Best fit for | OEMs who want one accountable partner | Companies with existing component contracts or specific sourcing requirements"
+  }
+ ],
+ "statements": [
+  {
+   "text": "Down to 0.3mm pitch on high-density boards",
+   "src": "smt-vs-tht-pcb-assembly"
+  },
+  {
+   "text": "Modern high-end SMT lines can place components as small as 01005 (0.4mm × 0.2mm) and fine-pitch ICs down to 0.3mm pitch. Most mainstream production uses 0201 or 0402 as the smallest passive, with fine-pitch ICs at 0.4mm–0.5mm pitch.",
+   "src": "smt-vs-tht-pcb-assembly"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "Medical equipment depends on boards that operate reliably over long periods. Manufacturers of these boards work under quality standards such as ISO 13485 and, in many markets, under additional regulatory approval.",
+   "src": "applications-pcb-electronics"
+  },
+  {
+   "text": "Boards used in aircraft, satellites, and defence equipment are built to the strictest reliability requirements in the industry. Manufacturers typically operate under AS9100 certification and maintain full traceability of materials.",
+   "src": "applications-pcb-electronics"
+  },
+  {
+   "text": "If a field issue appears in a battery product, the first question is which batch and which components were involved. Component traceability and IPC-compliant processes make that answer fast and give your quality team something solid to work with.",
+   "src": "bms-pcb-assembly-battery-management-system-manufacturing"
+  },
+  {
+   "text": "Batch consistency is everything when a board protects a pack. Alica applies IPC-compliant SOPs with full inspection coverage and can extend into",
+   "src": "bms-pcb-assembly-battery-management-system-manufacturing"
+  },
+  {
+   "text": "This guide explains what box build assembly means, how the process works, what IPC-A-630A covers, and what manufacturers should look for when selecting a box build manufacturing partner.",
+   "src": "box-build-assembly-explained"
+  },
+  {
+   "text": "IPC-A-630A specifically addresses many of these areas, including sheet metal processing, inserts, coatings, heatsinks, cable routing, strain relief, shield termination, connector damage, marking, and functional testing.",
+   "src": "box-build-assembly-explained"
+  },
+  {
+   "text": "IPC also provides DFM guidance based on different performance classes and producibility requirements.",
+   "src": "box-build-assembly-explained"
+  },
+  {
+   "text": "IPC-A-630A includes requirements and acceptance criteria related to sheet metal processing and other enclosure manufacturing processes.",
+   "src": "box-build-assembly-explained"
+  },
+  {
+   "text": "IPC-A-630A specifically includes cable routing, strain relief, shield termination, and connector-related requirements.",
+   "src": "box-build-assembly-explained"
+  },
+  {
+   "text": "IPC-A-630A includes heatsinks and thermal compounds among its technical areas.",
+   "src": "box-build-assembly-explained"
+  },
+  {
+   "text": "IPC-A-630A includes final functional testing within its scope.",
+   "src": "box-build-assembly-explained"
+  },
+  {
+   "text": "IPC-A-630A also addresses marking and label legibility.",
+   "src": "box-build-assembly-explained"
+  },
+  {
+   "text": "IPC-A-630A and Box Build Assembly",
+   "src": "box-build-assembly-explained"
+  },
+  {
+   "text": "IPC-A-630A is an important development for manufacturers working with electronic box assemblies.",
+   "src": "box-build-assembly-explained"
+  },
+  {
+   "text": "The Global Electronics Association released the standard on July 29, 2026. It is titled Requirements and Acceptance for Electronic Box Assemblies and supersedes the September 2013 edition of IPC-A-630.",
+   "src": "box-build-assembly-explained"
+  },
+  {
+   "text": "What Does IPC-A-630A Cover?",
+   "src": "box-build-assembly-explained"
+  },
+  {
+   "text": "This wider scope makes IPC-A-630A relevant to manufacturers that build complete electronic systems rather than only individual circuit boards.",
+   "src": "box-build-assembly-explained"
+  },
+  {
+   "text": "IPC-A-630A Product Classes",
+   "src": "box-build-assembly-explained"
+  },
+  {
+   "text": "IPC-A-630A uses three product classes.",
+   "src": "box-build-assembly-explained"
+  },
+  {
+   "text": "The earlier IPC-A-630 documentation also states that the user or customer is responsible for defining the product class, while the manufacturer may establish it if the parties do not define and document one.",
+   "src": "box-build-assembly-explained"
+  },
+  {
+   "text": "How IPC-A-630A Relates to Other IPC Standards",
+   "src": "box-build-assembly-explained"
+  },
+  {
+   "text": "Box build assembly often involves several manufacturing disciplines. This means manufacturers may use multiple IPC standards for different parts of the production process.",
+   "src": "box-build-assembly-explained"
+  },
+  {
+   "text": "IPC describes IPC-A-630A as working alongside related standards such as IPC-HDBK-630, IPC/WHMA-A-620, IPC-A-610, and IPC-A-640.",
+   "src": "box-build-assembly-explained"
+  },
+  {
+   "text": "Ask which IPC standards apply to the project and which product class is specified.",
+   "src": "box-build-assembly-explained"
+  },
+  {
+   "text": "Do not assume that a supplier’s general IPC certification automatically means every product is manufactured under the same class or requirements.",
+   "src": "box-build-assembly-explained"
+  },
+  {
+   "text": "Applicable IPC standards",
+   "src": "box-build-assembly-explained"
+  },
+  {
+   "text": "What is IPC-A-630A?",
+   "src": "box-build-assembly-explained"
+  },
+  {
+   "text": "IPC-A-630A is an IPC standard for the requirements and acceptance of electronic box assemblies. The Global Electronics Association released it on July 29, 2026, replacing the September 2013 edition of IPC-A-630.",
+   "src": "box-build-assembly-explained"
+  },
+  {
+   "text": "What does IPC-A-630A cover?",
+   "src": "box-build-assembly-explained"
+  },
+  {
+   "text": "IPC-A-630A covers areas including enclosure fabrication, mechanical assembly, PCB installation, electrical bonding, heatsinks, cable routing, strain relief, shield termination, connectors, marking, and functional testing.",
+   "src": "box-build-assembly-explained"
+  },
+  {
+   "text": "What are the three IPC-A-630A classes?",
+   "src": "box-build-assembly-explained"
+  },
+  {
+   "text": "The release of IPC-A-630A in July 2026 gives manufacturers an updated standard for evaluating electronic box assemblies across these different manufacturing stages.",
+   "src": "box-build-assembly-explained"
+  },
+  {
+   "text": "For companies outsourcing box build manufacturing, the key is to define the product requirements clearly. This includes the applicable IPC class, drawings, BOM, assembly instructions, testing requirements, traceability requirements, and acceptance criteria.",
+   "src": "box-build-assembly-explained"
+  },
+  {
+   "text": "No clear answer on which IPC class they build to",
+   "src": "choose-a-pcb-assembly-partner"
+  },
+  {
+   "text": "Ask which inspection stages run by default on every job, and which IPC-A-610 class they build to. Vague or evasive answers are a warning sign.",
+   "src": "choose-a-pcb-assembly-partner"
+  },
+  {
+   "text": "We are here to answer any question you may have. Feel free to reach via contact form.",
+   "src": "contact-us"
+  },
+  {
+   "text": "Have a project requirement, technical query, or manufacturing inquiry? Reach out to Alica Technologies LLP and our team will respond with the right technical support and guidance.",
+   "src": "contact-us"
+  },
+  {
+   "text": "IPC standards knowledge IPC-A-610 for assembled boards, IPC-7711/7721 for rework",
+   "src": "contract-manufacturing-vs-ems-partner-difference"
+  },
+  {
+   "text": "IPC familiarity — Do their technicians work to IPC-A-610 by default, or is it a term they’ve heard of?",
+   "src": "contract-manufacturing-vs-ems-partner-difference"
+  },
+  {
+   "text": "What certifications do you hold? (ISO 9001, IATF 16949, ISO 13485)",
+   "src": "contract-manufacturing-vs-ems-partner-difference"
+  },
+  {
+   "text": "Which IPC standards do your technicians work to?",
+   "src": "contract-manufacturing-vs-ems-partner-difference"
+  },
+  {
+   "text": "IPC-A-610 as the working standard for assembled boards across all product categories",
+   "src": "contract-manufacturing-vs-ems-partner-difference"
+  },
+  {
+   "text": "The global EMS industry is typically segmented into tiers based on revenue, geographic reach, and service breadth:",
+   "src": "ems"
+  },
+  {
+   "text": "If your product requires IPC Class 3 assembly, ISO 13485 (medical), IATF 16949 (automotive), or other regulated manufacturing standards, partnering with a certified EMS company is often faster and cheaper than achieving those certifications in-house.",
+   "src": "ems"
+  },
+  {
+   "text": "Indian EMS companies particularly in hubs like Bengaluru, Pune, Chennai, and Ahmedabad have invested significantly in SMT equipment, quality infrastructure, and IPC-trained workforces",
+   "src": "ems"
+  },
+  {
+   "text": "We combine advanced manufacturing equipment, trained technical teams, and IPC-recommended operating procedures to support reliable and repeatable production outcomes.",
+   "src": "end-to-end-electronic-manufacturing"
+  },
+  {
+   "text": "Through inline SPI, AOI, X-Ray, and strict IPC-A-610 standards enforced at every manufacturing milestone.",
+   "src": "end-to-end-electronic-manufacturing"
+  },
+  {
+   "text": "IPC-Recommended SOPs",
+   "src": "home"
+  },
+  {
+   "text": "Our automated SMT lines support components down to 01005 package sizes, fine-pitch BGA, QFN, CSP, and complex multi-layer boards. We handle single-sided, double-sided, rigid, and flexible PCB assemblies using both leaded and RoHS-compliant lead-free processes.",
+   "src": "home"
+  },
+  {
+   "text": ", backed by early DFM review, means new designs reach a testable prototype quickly, with SPI, AOI, and X-Ray data available from the very first build to validate solder quality on fine-pitch components.",
+   "src": "intrusion-detection-alarm-pcb-assembly"
+  },
+  {
+   "text": "Because perimeter sensors and alarm panels are hard to service once deployed, Operations and Plant Heads need confidence that every unit in a batch performs identically. Alica’s IPC-compliant SOPs and 100% inspection coverage extend into full",
+   "src": "intrusion-detection-alarm-pcb-assembly"
+  },
+  {
+   "text": ", the choices can be overwhelming and the cost of choosing wrong is high. A misaligned EMS partner leads to yield losses, missed timelines, and quality escapes that reach end customers.",
+   "src": "pcb-assembly-in-ahmedabad"
+  },
+  {
+   "text": "Quality Standards: IPC Certification and what it actually means",
+   "src": "pcb-assembly-in-ahmedabad"
+  },
+  {
+   "text": "The IPC (Institute for Printed Circuits) publishes the globally accepted standards for PCB assembly quality. The two most relevant for PCBA buyers are:",
+   "src": "pcb-assembly-in-ahmedabad"
+  },
+  {
+   "text": "IPC-A-610: Acceptability of electronic assemblies",
+   "src": "pcb-assembly-in-ahmedabad"
+  },
+  {
+   "text": "When evaluating an EMS partner, specify which IPC class your product requires. An EMS company building to Class 1 criteria is not equipped procedurally or culturally to build a Class 3 product, regardless of their equipment.",
+   "src": "pcb-assembly-in-ahmedabad"
+  },
+  {
+   "text": "IPC-7711/7721: Rework and repair",
+   "src": "pcb-assembly-in-ahmedabad"
+  },
+  {
+   "text": "Always ask to see the IPC certifications of the operators and inspectors, not just the company. IPC-A-610 Certified Inspection Specialists (CIS) and Certified IPC Trainers (CIT) are the individual-level credentials that demonstrate real process discipline.",
+   "src": "pcb-assembly-in-ahmedabad"
+  },
+  {
+   "text": "Moisture Sensitive Device (MSD) handling per IPC/JEDEC J-STD-033",
+   "src": "pcb-assembly-in-ahmedabad"
+  },
+  {
+   "text": "What IPC standard do you build to Class 1, 2, or 3?",
+   "src": "pcb-assembly-in-ahmedabad"
+  },
+  {
+   "text": "Are your operators and inspectors IPC-A-610 certified?",
+   "src": "pcb-assembly-in-ahmedabad"
+  },
+  {
+   "text": "What is your documented rework process, and do you follow IPC-7711/7721?",
+   "src": "pcb-assembly-in-ahmedabad"
+  },
+  {
+   "text": "X-ray inspection is used for solder joints that are not visible from the surface, particularly under BGA packages and similar hidden connections. IPC-A-610 provides acceptance criteria for these inspections.",
+   "src": "pcb-assembly-services-cctv-camera-manufacturers"
+  },
+  {
+   "text": "Manufacturers should specify the applicable IPC class in their documentation. The correct class depends on the product type and end-use environment and should not be assumed by the assembler.",
+   "src": "pcb-assembly-services-cctv-camera-manufacturers"
+  },
+  {
+   "text": "What IPC standards apply to PCB assembly?",
+   "src": "pcb-assembly-services-cctv-camera-manufacturers"
+  },
+  {
+   "text": "IPC J-STD-001 covers requirements for soldered assemblies and IPC-A-610 provides acceptance criteria for electronic assemblies. Both are used together and both received revision J updates in 2024.",
+   "src": "pcb-assembly-services-cctv-camera-manufacturers"
+  },
+  {
+   "text": "Yes, we strictly comply with RoHS and IPC standards, supporting both leaded and lead-free soldering processes.",
+   "src": "smt-tht-pcb-assembly"
+  },
+  {
+   "text": "For life-critical applications — aerospace, defence, medical — the IPC-A-610 Class 3 standard applies to both SMT and THT joints and defines acceptance criteria for each.",
+   "src": "smt-vs-tht-pcb-assembly"
+  },
+  {
+   "text": "Manual soldering stations staffed by IPC-A-610 trained operators for prototype builds and rework",
+   "src": "smt-vs-tht-pcb-assembly"
+  },
+  {
+   "text": "IPC-recommended SOPs applied consistently across all three assembly technologies",
+   "src": "smt-vs-tht-pcb-assembly"
+  },
+  {
+   "text": "How does IPC classify SMT vs THT quality?",
+   "src": "smt-vs-tht-pcb-assembly"
+  },
+  {
+   "text": "Ask your assembler how often Solder Paste Inspection (SPI) checks run on your build. Early SPI catches print defects before they ever reach the reflow oven.",
+   "src": "solutions-for-high-yield-pcb-assembly"
+  },
+  {
+   "text": "Are processes documented to IPC standards, with component traceability?",
+   "src": "surveillance-security-electronics-manufacturing-india"
+  },
+  {
+   "text": "Components are inspected on arrival to confirm they match specification before they ever reach the line.",
+   "src": "turnkey-pcb-assembly-benefits-process"
+  },
+  {
+   "text": "A PCB assembly order is not a standardized transaction. Every board has a unique combination of component types, layout density, thermal requirements, IPC class, and volume. These factors directly affect how a manufacturer must approach the project.",
+   "src": "where-order-pcb-assembly"
+  },
+  {
+   "text": "Does the manufacturer assemble to IPC-A-610 standards, and to which class?",
+   "src": "where-order-pcb-assembly"
+  }
+ ]
+}

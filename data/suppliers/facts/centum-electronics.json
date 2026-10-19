@@ -1,0 +1,602 @@
+{
+ "rows": [
+  {
+   "label": "Name",
+   "value": "Designation | Email",
+   "src": "contact-details",
+   "line": "ROW: Name | Designation | Email"
+  },
+  {
+   "label": "Process / Stage / Part /Material",
+   "value": "Manufacturing Capabilities",
+   "src": "microelectronics",
+   "line": "ROW: Process / Stage / Part /Material | Manufacturing Capabilities"
+  },
+  {
+   "label": "Ceramic Substrate",
+   "value": "Alumina (96%), Beryllia (BeO), Aluminum Nitride (AIN) 10, 15, 20, 25, 40, 50 mil thick",
+   "src": "microelectronics",
+   "line": "ROW: Ceramic Substrate | Alumina (96%), Beryllia (BeO), Aluminum Nitride (AIN) 10, 15, 20, 25, 40, 50 mil thick"
+  },
+  {
+   "label": "Printing",
+   "value": "6mil line and 6 mil gap",
+   "src": "microelectronics",
+   "line": "ROW: Printing | 6mil line and 6 mil gap"
+  },
+  {
+   "label": "6mil line and 6 mil gap",
+   "value": "10 conductor layers",
+   "src": "microelectronics",
+   "line": "ROW: 6mil line and 6 mil gap | 10 conductor layers"
+  },
+  {
+   "label": "Thick Film Pastes",
+   "value": "Conductor: Au, Ag, PtAg, PdAg, PtPdAg Resistor Dielectric, Overglaze, Protective Coating",
+   "src": "microelectronics",
+   "line": "ROW: Thick Film Pastes | Conductor: Au, Ag, PtAg, PdAg, PtPdAg Resistor Dielectric, Overglaze, Protective Coating"
+  },
+  {
+   "label": "Die size",
+   "value": "Solder attach, conductive / non-conductive epoxy attach",
+   "src": "microelectronics",
+   "line": "ROW: Die size | Solder attach, conductive / non-conductive epoxy attach"
+  },
+  {
+   "label": "Die attach",
+   "value": "Solder attach, conductive / non-conductive epoxy attach",
+   "src": "microelectronics",
+   "line": "ROW: Die attach | Solder attach, conductive / non-conductive epoxy attach"
+  },
+  {
+   "label": "Wire bonds",
+   "value": "Au (0.7-2mil), Al (0.7,1, 2, 8, 10, 15, 20) Au ribbon",
+   "src": "microelectronics",
+   "line": "ROW: Wire bonds | Au (0.7-2mil), Al (0.7,1, 2, 8, 10, 15, 20) Au ribbon"
+  },
+  {
+   "label": "Hermetic Sealing",
+   "value": "Seam sealing, Resistance welding, Laser welding",
+   "src": "microelectronics",
+   "line": "ROW: Hermetic Sealing | Seam sealing, Resistance welding, Laser welding"
+  },
+  {
+   "label": "Passive Components",
+   "value": "Large size tantalum cap attachment",
+   "src": "microelectronics",
+   "line": "ROW: Passive Components | Large size tantalum cap attachment"
+  },
+  {
+   "label": "Glob top",
+   "value": "Dam and fill",
+   "src": "microelectronics",
+   "line": "ROW: Glob top | Dam and fill"
+  },
+  {
+   "label": "Coil attachment",
+   "value": "Solder attach, lead frame attach",
+   "src": "microelectronics",
+   "line": "ROW: Coil attachment | Solder attach, lead frame attach"
+  },
+  {
+   "label": "Packages",
+   "value": "Metallic (Bath tub and Butterfly) and Ceramic Special packages with Molybase and Kovar ring frame TO-3, 8 pin packages",
+   "src": "microelectronics",
+   "line": "ROW: Packages | Metallic (Bath tub and Butterfly) and Ceramic Special packages with Molybase and Kovar ring frame TO-3, 8 pin packages"
+  },
+  {
+   "label": "ISO 13485",
+   "value": "Quality systems – Medical devices – Particular requirements for the application of ISO 9001.",
+   "src": "our-sectors-medical",
+   "line": "ROW: ISO 13485 | Quality systems – Medical devices – Particular requirements for the application of ISO 9001."
+  },
+  {
+   "label": "IEC CISPR11 / EN55011",
+   "value": "Industrial, scientific & medical radiofrequency equipment – electromagnetic disturbance characteristics – limits & methods of measurements.",
+   "src": "our-sectors-medical",
+   "line": "ROW: IEC CISPR11 / EN55011 | Industrial, scientific & medical radiofrequency equipment – electromagnetic disturbance characteristics – limits & methods of measurements."
+  },
+  {
+   "label": "IEC 62304 / prEN 624",
+   "value": "Medical device software – Software life-cycle processes.",
+   "src": "our-sectors-medical",
+   "line": "ROW: IEC 62304 / prEN 624 | Medical device software – Software life-cycle processes."
+  },
+  {
+   "label": "IEC / EN 60601-1-4",
+   "value": "Medical Equipment – Part1: General requirements for safety collateral standard 4: Programmable electrical medical systems.",
+   "src": "our-sectors-medical",
+   "line": "ROW: IEC / EN 60601-1-4 | Medical Equipment – Part1: General requirements for safety collateral standard 4: Programmable electrical medical systems."
+  },
+  {
+   "label": "IEC 60068 series",
+   "value": "Environment Tests.",
+   "src": "our-sectors-medical",
+   "line": "ROW: IEC 60068 series | Environment Tests."
+  },
+  {
+   "label": "ISO 14971",
+   "value": "Medical Devices – Application of risk management to medical devices.",
+   "src": "our-sectors-medical",
+   "line": "ROW: ISO 14971 | Medical Devices – Application of risk management to medical devices."
+  },
+  {
+   "label": "IEC 60825-1",
+   "value": "Safety of laser products – Part 1: Equipment classification and requirements.",
+   "src": "our-sectors-medical",
+   "line": "ROW: IEC 60825-1 | Safety of laser products – Part 1: Equipment classification and requirements."
+  },
+  {
+   "label": "IEC60825-2",
+   "value": "Safety of laser products – Part 2: Safety of optical fiber communication systems (OFCS).",
+   "src": "our-sectors-medical",
+   "line": "ROW: IEC60825-2 | Safety of laser products – Part 2: Safety of optical fiber communication systems (OFCS)."
+  },
+  {
+   "label": "IEC 60664",
+   "value": "Insulation requirements (Over Voltage Category III, pollution degree 2).",
+   "src": "our-sectors-medical",
+   "line": "ROW: IEC 60664 | Insulation requirements (Over Voltage Category III, pollution degree 2)."
+  },
+  {
+   "label": "IEC 61000-4-5 level 4",
+   "value": "Electromagnetic compatibility (EMC) – Part 4-5: Testing and measurement techniques – Surge immunity test.",
+   "src": "our-sectors-medical",
+   "line": "ROW: IEC 61000-4-5 level 4 | Electromagnetic compatibility (EMC) – Part 4-5: Testing and measurement techniques – Surge immunity test."
+  },
+  {
+   "label": "IEC 60364-7-710",
+   "value": "Requirements for special installations or locations Medical locations.",
+   "src": "our-sectors-medical",
+   "line": "ROW: IEC 60364-7-710 | Requirements for special installations or locations Medical locations."
+  },
+  {
+   "label": "IEC 61326-2-4",
+   "value": "Electrical equipment for measurement, control and laboratory use. EMC requirements. Particular requirements. Test configurations, operational conditions and performance criteria for insulation monitoring devices.",
+   "src": "our-sectors-medical",
+   "line": "ROW: IEC 61326-2-4 | Electrical equipment for measurement, control and laboratory use. EMC requirements. Particular requirements. Test configurations, operational conditions and performance criteria for insulation monitoring devices."
+  },
+  {
+   "label": "IEC 60601-1",
+   "value": "Medical Equipment – Part 1: general requirements for safety",
+   "src": "our-sectors-medical",
+   "line": "ROW: IEC 60601-1 | Medical Equipment – Part 1: general requirements for safety"
+  },
+  {
+   "label": "IEC 61557-8",
+   "value": "Electrical safety in low voltage distribution systems up to 1 000 V AC and 1 500 V DC – Equipment for testing, measuring or monitoring of protective measures – Part 8: Insulation monitoring devices for IT systems.",
+   "src": "our-sectors-medical",
+   "line": "ROW: IEC 61557-8 | Electrical safety in low voltage distribution systems up to 1 000 V AC and 1 500 V DC – Equipment for testing, measuring or monitoring of protective measures – Part 8: Insulation monitoring devices for IT systems."
+  },
+  {
+   "label": "Fuji-Nxt – Multiple SMT Lines including both Single and Double Sided",
+   "value": "Selective Wave",
+   "src": "overview-capabilities",
+   "line": "ROW: Fuji-Nxt – Multiple SMT Lines including both Single and Double Sided | Selective Wave"
+  },
+  {
+   "label": "IPC 610 Class 2 & 3 Assembly",
+   "value": "Quartz Crystal Processing",
+   "src": "overview-capabilities",
+   "line": "ROW: IPC 610 Class 2 & 3 Assembly | Quartz Crystal Processing"
+  },
+  {
+   "label": "Clean & No-Clean Process",
+   "value": "Thick / Thin Film Microelectronics",
+   "src": "overview-capabilities",
+   "line": "ROW: Clean & No-Clean Process | Thick / Thin Film Microelectronics"
+  },
+  {
+   "label": "PBGA (PITCH BALL GRID ARRAY) and FBGA (FINE BALL GRADE ARRAY) to 0.5mm",
+   "value": "High Melting Point Solder",
+   "src": "overview-capabilities",
+   "line": "ROW: PBGA (PITCH BALL GRID ARRAY) and FBGA (FINE BALL GRADE ARRAY) to 0.5mm | High Melting Point Solder"
+  },
+  {
+   "label": "Chip-on-Board / Wire Bond / Chip on chip",
+   "value": "HMLV (high-mix low-medium-volume) PCB Assembly",
+   "src": "overview-capabilities",
+   "line": "ROW: Chip-on-Board / Wire Bond / Chip on chip | HMLV (high-mix low-medium-volume) PCB Assembly"
+  },
+  {
+   "label": "Through Hole & SMT Mixed",
+   "value": "Complete end product assembly",
+   "src": "overview-capabilities",
+   "line": "ROW: Through Hole & SMT Mixed | Complete end product assembly"
+  },
+  {
+   "label": "Through Hole to SMT Conversion",
+   "value": "Avionics LRU assembly",
+   "src": "overview-capabilities",
+   "line": "ROW: Through Hole to SMT Conversion | Avionics LRU assembly"
+  },
+  {
+   "label": "Leadless Chip",
+   "value": "Overflow Assembly",
+   "src": "overview-capabilities",
+   "line": "ROW: Leadless Chip | Overflow Assembly"
+  },
+  {
+   "label": "Fine Pitch (0201 & 01005)",
+   "value": "Box Build / Final Assembly / System Integration",
+   "src": "overview-capabilities",
+   "line": "ROW: Fine Pitch (0201 & 01005) | Box Build / Final Assembly / System Integration"
+  },
+  {
+   "label": "Multi-Chip Modules",
+   "value": "In-Circuit & Functional Testing",
+   "src": "overview-capabilities",
+   "line": "ROW: Multi-Chip Modules | In-Circuit & Functional Testing"
+  },
+  {
+   "label": "Conformal Coating- Automated and manual",
+   "value": "BGA Rework",
+   "src": "overview-capabilities",
+   "line": "ROW: Conformal Coating- Automated and manual | BGA Rework"
+  },
+  {
+   "label": "Automated cleaning solutions",
+   "value": "Hotplate soldering",
+   "src": "overview-capabilities",
+   "line": "ROW: Automated cleaning solutions | Hotplate soldering"
+  },
+  {
+   "label": "Potting",
+   "value": "Track cutting & Additive pad fixing",
+   "src": "overview-capabilities",
+   "line": "ROW: Potting | Track cutting & Additive pad fixing"
+  },
+  {
+   "label": "Hot Plate Soldering",
+   "value": "Flex Rigid PCB Assembly & Test",
+   "src": "overview-capabilities",
+   "line": "ROW: Hot Plate Soldering | Flex Rigid PCB Assembly & Test"
+  },
+  {
+   "label": "In circuit Test – HP & Teradyne",
+   "value": "BGA Rework Stations",
+   "src": "overview-capabilities",
+   "line": "ROW: In circuit Test – HP & Teradyne | BGA Rework Stations"
+  },
+  {
+   "label": "Flying Probe Tester (Takaya)",
+   "value": "Environmental Stress & Screening (ESS) – Active & Passive",
+   "src": "overview-capabilities",
+   "line": "ROW: Flying Probe Tester (Takaya) | Environmental Stress & Screening (ESS) – Active & Passive"
+  },
+  {
+   "label": "2D&3D Automatic XRAY Inspection",
+   "value": "Functional Test Design, Development, Management",
+   "src": "overview-capabilities",
+   "line": "ROW: 2D&3D Automatic XRAY Inspection | Functional Test Design, Development, Management"
+  },
+  {
+   "label": "Automatic Optical Inspection",
+   "value": "Diagnostic Test",
+   "src": "overview-capabilities",
+   "line": "ROW: Automatic Optical Inspection | Diagnostic Test"
+  },
+  {
+   "label": "Automatic Solder paste inspection",
+   "value": "Firmware & System Test",
+   "src": "overview-capabilities",
+   "line": "ROW: Automatic Solder paste inspection | Firmware & System Test"
+  },
+  {
+   "label": "Synod & DITMICO cable test",
+   "value": "Calibration",
+   "src": "overview-capabilities",
+   "line": "ROW: Synod & DITMICO cable test | Calibration"
+  },
+  {
+   "label": "Multiple JTAG test systems",
+   "value": "NI & Key sight ATE",
+   "src": "overview-capabilities",
+   "line": "ROW: Multiple JTAG test systems | NI & Key sight ATE"
+  },
+  {
+   "label": "Boundary Scan",
+   "value": "Reverse engineering",
+   "src": "overview-capabilities",
+   "line": "ROW: Boundary Scan | Reverse engineering"
+  },
+  {
+   "label": "He / FC Bombing",
+   "value": "Liquid Thermal Shock",
+   "src": "overview-capabilities",
+   "line": "ROW: He / FC Bombing | Liquid Thermal Shock"
+  },
+  {
+   "label": "Internal / External Visual Inspection",
+   "value": "Thermal Humidity Bias Test",
+   "src": "overview-capabilities",
+   "line": "ROW: Internal / External Visual Inspection | Thermal Humidity Bias Test"
+  },
+  {
+   "label": "Fine & Gross Leak Testers",
+   "value": "Burn in Chambers",
+   "src": "overview-capabilities",
+   "line": "ROW: Fine & Gross Leak Testers | Burn in Chambers"
+  },
+  {
+   "label": "Temperature Cycling (-65 to 200 deg C)",
+   "value": "3.5 Ton Vibration",
+   "src": "overview-capabilities",
+   "line": "ROW: Temperature Cycling (-65 to 200 deg C) | 3.5 Ton Vibration"
+  },
+  {
+   "label": "Constant Acceleration",
+   "value": "Thermal Vacuum Chamber",
+   "src": "overview-capabilities",
+   "line": "ROW: Constant Acceleration | Thermal Vacuum Chamber"
+  }
+ ],
+ "statements": [
+  {
+   "text": "e2v and Centum Adeneo partner to create the world’s smallest, multicore computer, for aerospace applications – Centum",
+   "src": "e2v-and-centum-adeneo-partner-to-create-the-worlds-smallest-multicore-"
+  },
+  {
+   "text": "e2v and Centum Adeneo partner to create the world’s smallest, multicore computer, for aerospace applications",
+   "src": "e2v-and-centum-adeneo-partner-to-create-the-worlds-smallest-multicore-"
+  },
+  {
+   "text": "e2v has partnered with French electronic design specialists, Adeneo, to develop an innovative, powerful and pocket-sized avionics computer weighing less than 300g",
+   "src": "e2v-and-centum-adeneo-partner-to-create-the-worlds-smallest-multicore-"
+  },
+  {
+   "text": "We have hydraulic presses to cater the high accuracy sheet metal components, capable of processing sheet thickness from 0.05mm to 8 mm thick.",
+   "src": "manufacturing"
+  },
+  {
+   "text": "| (Management ald Administration) Rules, 2014 a,d companies (Management and",
+   "src": "pdf-scrutinizer-report-centum-final-pdf"
+  },
+  {
+   "text": "centum Electronics Limited held on the Friday, l4th september 2078 at t 1:30 A.M. at",
+   "src": "pdf-scrutinizer-report-centum-final-pdf"
+  },
+  {
+   "text": "| The compliance with the provisions of the companies Act, 2o13 a,d the Rules",
+   "src": "pdf-scrutinizer-report-centum-final-pdf"
+  },
+  {
+   "text": "| 10tr' september 2018 at 1o:00 a.m. and concluded on Thursday, 13tr, September 20 lg",
+   "src": "pdf-scrutinizer-report-centum-final-pdf"
+  },
+  {
+   "text": "Centum Electronics Limited held on the Friday, l4rh September 2018 at I l:30 A.M. at",
+   "src": "pdf-scrutinizer-report-centum-final-pdf"
+  },
+  {
+   "text": "Electronics Limited (the Compaiy) held on the 14'h September at l1:30 A.M. at No.44,",
+   "src": "pdf-scrutinizer-report-centum-final-pdf"
+  },
+  {
+   "text": "| i. The e-voting period commences on Tuesday, August 4, 2015 (9.00 a.m. IST) and ends on Thursday,",
+   "src": "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-annual-report-20"
+  },
+  {
+   "text": "| New Township Bangalore-560106. | 11.00 A.M | -",
+   "src": "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-annual-report-20"
+  },
+  {
+   "text": "| 2012-13 | August 7, 2013 | No 44,KHB Industrial Area Yelahanka | 10.30 A.M | 2",
+   "src": "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-annual-report-20"
+  },
+  {
+   "text": "| Date and Time | 7th August 2015 at 11.00 a.m.",
+   "src": "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-annual-report-20"
+  },
+  {
+   "text": "| received for dematerialisation are usually registered within 5 days from the date of the receipt if all",
+   "src": "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-annual-report-20"
+  },
+  {
+   "text": "| Firm registration number: 101248W/W-100022",
+   "src": "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-annual-report-20"
+  },
+  {
+   "text": "Firm Registration No. 101248W/W-100022",
+   "src": "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-annual-report-20"
+  },
+  {
+   "text": "| Meeting of the Company, to be held on Friday, the 7th August, 2015 at 11.30 A.M. at No. 44, KHB Industrial",
+   "src": "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-annual-report-20"
+  },
+  {
+   "text": "| Registered office of the Company, not less than 48 hours before the commencement of the",
+   "src": "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-annual-report-20"
+  },
+  {
+   "text": "| Twenty Second Annual General Meeting Friday, 7 August 2015 at 11.30 a.m.",
+   "src": "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-annual-report-20"
+  },
+  {
+   "text": "| Pick up at 10.15 a.m. Near Shantala Silks in Majestic, Koshy’s Hotel at St.Marks Road, Druvadesh Honda in Mekhri Circle.",
+   "src": "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-annual-report-20"
+  },
+  {
+   "text": "The e-voting period shall commence on Saturday, July 26, 2014 (9.00 a.m. IST) and end on",
+   "src": "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-e-voting-pdf"
+  },
+  {
+   "text": "| less than 48 hours before the meeting.",
+   "src": "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-notice-of-annual"
+  },
+  {
+   "text": "| 5. Nomination facility: Consequent to the introduction of Section 109A of the",
+   "src": "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-notice-of-annual"
+  },
+  {
+   "text": "i. | The e-voting period commences on Saturday, July 26, 2014 (9.00 a.m. IST)",
+   "src": "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-notice-of-annual"
+  },
+  {
+   "text": "| i. The e-voting period commences on Saturday, July 30, 2016 (9.00 a.m. IST) and ends on Monday,",
+   "src": "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-notice-of-the-23"
+  },
+  {
+   "text": "| 2014-15 | August 7, 2015 | No 44,KHB Industrial Area Yelahanka | 11.30 A.M | 1",
+   "src": "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-notice-of-the-23"
+  },
+  {
+   "text": "| Date and Time | 5th August 2016 at 11.30 a.m.",
+   "src": "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-notice-of-the-23"
+  },
+  {
+   "text": "| Meeting of the Company, to be held on Friday, the 5th August, 2016 at 11.30 A.M. at No. 44, KHB Industrial",
+   "src": "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-notice-of-the-23"
+  },
+  {
+   "text": "| Twenty Third Annual General Meeting Friday, 5th August 2016 at 11.30 a.m.",
+   "src": "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-notice-of-the-23"
+  },
+  {
+   "text": "(Firm Registration No.101049W/ E300004), be and",
+   "src": "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-notice-of-the-24"
+  },
+  {
+   "text": "Registration No.101248W/W-100022), to hold office | 2. The relative explanatory statement pursuant to",
+   "src": "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-notice-of-the-24"
+  },
+  {
+   "text": "| attorney, change of address, e-mail address, | accountants (Firm Registration No.101248W/W-",
+   "src": "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-notice-of-the-24"
+  },
+  {
+   "text": "| (Firm Registration No.101049W/E300004) as",
+   "src": "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-notice-of-the-24"
+  },
+  {
+   "text": "| No.101248W/W-100022) will hold office up to | folio number,",
+   "src": "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-notice-of-the-24"
+  },
+  {
+   "text": "| 7th July 2017 (9.00 a.m. IST) and ends on",
+   "src": "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-notice-of-the-24"
+  },
+  {
+   "text": "| Company, to be held on Tuesday, the 11th July, 2017 at 11.30 A.M. at ‘Avansa’, Plot -58P, Survey No.8, KIADB, Bangalore",
+   "src": "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-notice-of-the-24"
+  },
+  {
+   "text": "| the Company, not less than 48 hours before the commencement of the Meeting.",
+   "src": "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-notice-of-the-24"
+  },
+  {
+   "text": "| Twenty Fourth Annual General Meeting Tuesday, 11th July 2017 at 11.30 a.m.",
+   "src": "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-notice-of-the-24"
+  },
+  {
+   "text": "| Pick up at 10.00 a.m. Near Shantala Silks in Majestic, Koshy’s Hotel at St.Marks Road, Druvadesh Honda in Mekhri Circle.",
+   "src": "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-notice-of-the-24"
+  },
+  {
+   "text": "| Signature - minor | objection, if any, within 15 days",
+   "src": "pdf-wp-content-uploads-2022-06-instructions-investor-service-requests-cent"
+  },
+  {
+   "text": "Depository Participant to dematerialize my / our securities within 120 days from the date",
+   "src": "pdf-wp-content-uploads-2022-06-instructions-investor-service-requests-cent"
+  },
+  {
+   "text": "| securities holder/claimant, which is valid only for 120 days. Using this ‘Letter 󠄀of 󠄀Confirmation’,",
+   "src": "pdf-wp-content-uploads-2022-06-instructions-investor-service-requests-cent"
+  },
+  {
+   "text": "A special thanks to the Confederation of Indian Industry (CII) for organizing such a well-executed event. Their efforts have truly made Space Expo 2024 a massive success.",
+   "src": "space-expo-2024"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "AS9100, Rev D, Aerospace",
+   "src": "awards-certifications"
+  },
+  {
+   "text": "ISO 13485: 2003 Medical",
+   "src": "awards-certifications"
+  },
+  {
+   "text": "ISO 16949: 2009 Automotive",
+   "src": "awards-certifications"
+  },
+  {
+   "text": "Environmental Management System ISO 14001: 2015",
+   "src": "awards-certifications"
+  },
+  {
+   "text": "IPC-610, Class III & II",
+   "src": "awards-certifications"
+  },
+  {
+   "text": "RoHS Compliant",
+   "src": "awards-certifications"
+  },
+  {
+   "text": "Occupational Health and Safety Management System ISO 45001: 2018",
+   "src": "awards-certifications"
+  },
+  {
+   "text": "Thanks to National Instruments in making us reach out to our strategic partners and showcase our skillsets and innovative solutions.",
+   "src": "national-instruments-aerospace-defense-forum-2019-bangalore"
+  },
+  {
+   "text": "Design and Manufacture of Ultra-stable OCXOs with excellent phase noise under dynamic conditions. Timing devices (VCXO, CLOCK OSCILLATORS, TCXO and OCXOs) for mission critical application qualified to various MIL and SPACE standards.",
+   "src": "our-sectors-defence"
+  },
+  {
+   "text": "| iv. You will now reach password change Menu wherein you are required to mandatorily change your",
+   "src": "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-annual-report-20"
+  },
+  {
+   "text": "| to the notice). The duly completed Ballot form should reach the Scrutinizer at [The Scrutinizer, Unit:",
+   "src": "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-annual-report-20"
+  },
+  {
+   "text": "| Billion by 2020. At the current growth rate, the domestic production is expected to reach USD 100 Billion",
+   "src": "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-annual-report-20"
+  },
+  {
+   "text": "| dominated by companies like Ericsson, Nokia Siemens, Samsung, Alcatel – Lucent, Huawei etc., Telecom",
+   "src": "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-annual-report-20"
+  },
+  {
+   "text": "| reach and in line with our strategy, we have invested significantly in worldwide Sales & Marketing.",
+   "src": "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-annual-report-20"
+  },
+  {
+   "text": "Mr. Pranav worked in companies like, Siemens and at present works for GE. He is",
+   "src": "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-notice-of-annual"
+  },
+  {
+   "text": "| Mr. Pranav worked in companies like, Siemens and at present works for GE. He is",
+   "src": "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-notice-of-annual"
+  },
+  {
+   "text": "| iv. You will now reach the password change menu wherein you are required to mandatorily change your",
+   "src": "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-notice-of-the-23"
+  },
+  {
+   "text": "| to the notice). The duly completed Ballot form should reach the Scrutinizer at [The Scrutinizer, [Unit:",
+   "src": "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-notice-of-the-23"
+  },
+  {
+   "text": "| At the current growth rate, the domestic production is expected to reach USD 100 Billion leaving a gap of USD 300",
+   "src": "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-notice-of-the-23"
+  },
+  {
+   "text": "| in terms of specimen signature lodged with | iv. You will now reach the password change",
+   "src": "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-notice-of-the-24"
+  },
+  {
+   "text": "| or to Mr. Shiva Kumar, Contact No. 040- | completed Ballot form should reach the",
+   "src": "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-notice-of-the-24"
+  },
+  {
+   "text": "OF UNDERSTANDING (MOU) WITH GARDEN REACH SHIPBUILDERS & ENGINEERS LIMITED (GRSE)",
+   "src": "stock-exchange-filings"
+  }
+ ]
+}

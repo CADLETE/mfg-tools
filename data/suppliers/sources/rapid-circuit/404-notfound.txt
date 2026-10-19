@@ -1,0 +1,20 @@
+SOURCE: https://www.rapidcircuit.in/404-notfound/
+FETCHED: 2026-10-18
+
+Page Not Found: Decoding the Unrouted Net 404 Error
+PCB Design — DRC Log
+4
+0
+4
+DRC ERROR
+|
+NET: PAGE-404
+|
+STATUS
+UNROUTED
+(0/1)
+This net never got routed.
+Like an airwire waiting for its trace, this link doesn't connect to a real page. Jump back to the home page.
+Back to Home
+NET1
+Contact Us

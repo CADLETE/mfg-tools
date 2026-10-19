@@ -1,0 +1,79 @@
+{
+ "supplier": "nano-track",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 6 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-032",
+   "selected": [
+    "Box build / enclosure and cable harness integration"
+   ],
+   "evidence": [
+    {
+     "src": "products-html",
+     "quote": "Electrical connections between sub-assemblies to replace wire harnesses, which are heavier and bulkier, such as in cars, rockets and"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-035",
+   "selected": [
+    "Cable and wire harness assembly"
+   ],
+   "evidence": [
+    {
+     "src": "products-html",
+     "quote": "Electrical connections between sub-assemblies to replace wire harnesses, which are heavier and bulkier, such as in cars, rockets and"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Single-sided PCB means that wiring is available only on one side of the"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Aluminium metal core PCB (MCPCB)",
+    "Polyimide flex PCB"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Flexible and Metal Core"
+    },
+    {
+     "src": "home",
+     "quote": "Flexible electronics, also known as flex circuits, is a technology for assembling electronic circuits by mounting"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-024",
+   "selected": [
+    "Controlled impedance"
+   ],
+   "evidence": [
+    {
+     "src": "products-html",
+     "quote": "or where there are other reasons such as accurate control of line impedances or for earth screening."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

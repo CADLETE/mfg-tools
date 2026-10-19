@@ -1,0 +1,604 @@
+{
+ "rows": [
+  {
+   "label": "Number of feeders:",
+   "value": "70 pieces",
+   "src": "manufacturing-setup",
+   "line": "ROW: Number of feeders: | 70 pieces"
+  },
+  {
+   "label": "Feeders:",
+   "value": "8/12/16/24/32 mm, vibration feeders",
+   "src": "manufacturing-setup",
+   "line": "ROW: Feeders: | 8/12/16/24/32 mm, vibration feeders"
+  },
+  {
+   "label": "Number of pallets for IC:",
+   "value": "up to 12 pieces",
+   "src": "manufacturing-setup",
+   "line": "ROW: Number of pallets for IC: | up to 12 pieces"
+  },
+  {
+   "label": "Number of mounting heads:",
+   "value": "8 pieces",
+   "src": "manufacturing-setup",
+   "line": "ROW: Number of mounting heads: | 8 pieces"
+  },
+  {
+   "label": "Mounting accuracy:",
+   "value": "±60 μm (3σ)",
+   "src": "manufacturing-setup",
+   "line": "ROW: Mounting accuracy: | ±60 μm (3σ)"
+  },
+  {
+   "label": "Drivers:",
+   "value": "servomotors Panasonic + ball screw + X/Y linear guides",
+   "src": "manufacturing-setup",
+   "line": "ROW: Drivers: | servomotors Panasonic + ball screw + X/Y linear guides"
+  },
+  {
+   "label": "Video recognition:",
+   "value": "synchronous on 8 heads",
+   "src": "manufacturing-setup",
+   "line": "ROW: Video recognition: | synchronous on 8 heads"
+  },
+  {
+   "label": "Modes:",
+   "value": "manual, semi-automatic, automatic",
+   "src": "manufacturing-setup",
+   "line": "ROW: Modes: | manual, semi-automatic, automatic"
+  },
+  {
+   "label": "Max axis movement Z:",
+   "value": "20 mm",
+   "src": "manufacturing-setup",
+   "line": "ROW: Max axis movement Z: | 20 mm"
+  },
+  {
+   "label": "Max dimensions of the PCB:",
+   "value": "650х380 mm",
+   "src": "manufacturing-setup",
+   "line": "ROW: Max dimensions of the PCB: | 650х380 mm"
+  },
+  {
+   "label": "Mounted components:",
+   "value": "from 0402 to 45х45 mm, LED, QFP, BGA, step outputs ≥ 0,5 mm",
+   "src": "manufacturing-setup",
+   "line": "ROW: Mounted components: | from 0402 to 45х45 mm, LED, QFP, BGA, step outputs ≥ 0,5 mm"
+  },
+  {
+   "label": "Peak / theoretical placement speed:",
+   "value": "18,000 CPH (components per hour)",
+   "src": "manufacturing-setup",
+   "line": "ROW: Peak / theoretical placement speed: | 18,000 CPH (components per hour)"
+  },
+  {
+   "label": "Actual production speed:",
+   "value": "9,000–12,000 CPH, depending on PCB and part setup",
+   "src": "manufacturing-setup",
+   "line": "ROW: Actual production speed: | 9,000–12,000 CPH, depending on PCB and part setup"
+  },
+  {
+   "label": "Placement time per component:",
+   "value": "Chips: ~ 0.20 sec per chip QFPs: ~ 1.7 sec per QFP",
+   "src": "manufacturing-setup",
+   "line": "ROW: Placement time per component: | Chips: ~ 0.20 sec per chip QFPs: ~ 1.7 sec per QFP"
+  },
+  {
+   "label": "Placement / positional accuracy:",
+   "value": "±0.10 mm for chip components; ±0.08 mm for QFPs",
+   "src": "manufacturing-setup",
+   "line": "ROW: Placement / positional accuracy: | ±0.10 mm for chip components; ±0.08 mm for QFPs"
+  },
+  {
+   "label": "Minimum component size:",
+   "value": "0.6 mm × 0.3 mm",
+   "src": "manufacturing-setup",
+   "line": "ROW: Minimum component size: | 0.6 mm × 0.3 mm"
+  },
+  {
+   "label": "Maximum component size:",
+   "value": "32 mm × 100 mm",
+   "src": "manufacturing-setup",
+   "line": "ROW: Maximum component size: | 32 mm × 100 mm"
+  },
+  {
+   "label": "Maximum component height:",
+   "value": "6.5 mm",
+   "src": "manufacturing-setup",
+   "line": "ROW: Maximum component height: | 6.5 mm"
+  },
+  {
+   "label": "PCB / board size handled:",
+   "value": "Max: ~ 460 mm × 445 mm Min: ~ 50 mm × 50 mm",
+   "src": "manufacturing-setup",
+   "line": "ROW: PCB / board size handled: | Max: ~ 460 mm × 445 mm Min: ~ 50 mm × 50 mm"
+  },
+  {
+   "label": "Feeder / component supply types supported:",
+   "value": "Tape feeders (8–56 mm width), sticks, bulk, trays",
+   "src": "manufacturing-setup",
+   "line": "ROW: Feeder / component supply types supported: | Tape feeders (8–56 mm width), sticks, bulk, trays"
+  },
+  {
+   "label": "Number of component types / feeders:",
+   "value": "Up to ~100 types (8 mm tape), optional ~80 trays with YTF",
+   "src": "manufacturing-setup",
+   "line": "ROW: Number of component types / feeders: | Up to ~100 types (8 mm tape), optional ~80 trays with YTF"
+  },
+  {
+   "label": "Mounting angle / orientation flexibility:",
+   "value": "±180° with resolution of 0.01°",
+   "src": "manufacturing-setup",
+   "line": "ROW: Mounting angle / orientation flexibility: | ±180° with resolution of 0.01°"
+  },
+  {
+   "label": "Camera:",
+   "value": "High-resolution digital colour camera, 1.3 megapixel (1280 × 960)",
+   "src": "manufacturing-setup",
+   "line": "ROW: Camera: | High-resolution digital colour camera, 1.3 megapixel (1280 × 960)"
+  },
+  {
+   "label": "Lighting:",
+   "value": "Three-layer programmable LED light source — horizontal, vertical, coaxial lighting",
+   "src": "manufacturing-setup",
+   "line": "ROW: Lighting: | Three-layer programmable LED light source — horizontal, vertical, coaxial lighting"
+  },
+  {
+   "label": "PCB / Board Size Range:",
+   "value": "Minimum: ~50 mm × 50 mm Maximum: ~500 mm × 400 mm (≈ 19.7″ × 15.7″)",
+   "src": "manufacturing-setup",
+   "line": "ROW: PCB / Board Size Range: | Minimum: ~50 mm × 50 mm Maximum: ~500 mm × 400 mm (≈ 19.7″ × 15.7″)"
+  },
+  {
+   "label": "Component Size:",
+   "value": "Minimum component size down to 01005 (depending on setup)",
+   "src": "manufacturing-setup",
+   "line": "ROW: Component Size: | Minimum component size down to 01005 (depending on setup)"
+  },
+  {
+   "label": "Voltage / Power:",
+   "value": "100-240 V AC, 4.4 A, 50-60 Hz",
+   "src": "manufacturing-setup",
+   "line": "ROW: Voltage / Power: | 100-240 V AC, 4.4 A, 50-60 Hz"
+  },
+  {
+   "label": "Dimensions:",
+   "value": "Approx. 970 mm (W) × 1,130 mm (D) × 472 mm (H)",
+   "src": "manufacturing-setup",
+   "line": "ROW: Dimensions: | Approx. 970 mm (W) × 1,130 mm (D) × 472 mm (H)"
+  },
+  {
+   "label": "Weight:",
+   "value": "94 kg",
+   "src": "manufacturing-setup",
+   "line": "ROW: Weight: | 94 kg"
+  },
+  {
+   "label": "Software / Features:",
+   "value": "Pre- and post-reflow inspection capability; automatic programming tools; component library; SPC (Statistical Process Control); component presence/absence, polarity, misalignment, solder bridging, etc.",
+   "src": "manufacturing-setup",
+   "line": "ROW: Software / Features: | Pre- and post-reflow inspection capability; automatic programming tools; component library; SPC (Statistical Process Control); component presence/absence, polarity, misalignment, solder bridging, etc."
+  },
+  {
+   "label": "Inspection Speed / Throughput:",
+   "value": "0.25 seconds per frame (inspection frame)",
+   "src": "manufacturing-setup",
+   "line": "ROW: Inspection Speed / Throughput: | 0.25 seconds per frame (inspection frame)"
+  },
+  {
+   "label": "Other:",
+   "value": "Adjustable PCB holder; safety light curtain; network / LAN connectivity; CE marked (depending on model)",
+   "src": "manufacturing-setup",
+   "line": "ROW: Other: | Adjustable PCB holder; safety light curtain; network / LAN connectivity; CE marked (depending on model)"
+  },
+  {
+   "label": "Number of heating zones in the oven (top,bottom):",
+   "value": "8/8",
+   "src": "manufacturing-setup",
+   "line": "ROW: Number of heating zones in the oven (top,bottom): | 8/8"
+  },
+  {
+   "label": "Total length of heating zones:",
+   "value": "3200 mm",
+   "src": "manufacturing-setup",
+   "line": "ROW: Total length of heating zones: | 3200 mm"
+  },
+  {
+   "label": "Heating method:",
+   "value": "closed circuit circulation of hot air",
+   "src": "manufacturing-setup",
+   "line": "ROW: Heating method: | closed circuit circulation of hot air"
+  },
+  {
+   "label": "Number of cooling zones:",
+   "value": "2",
+   "src": "manufacturing-setup",
+   "line": "ROW: Number of cooling zones: | 2"
+  },
+  {
+   "label": "Cooling method:",
+   "value": "forced air flow",
+   "src": "manufacturing-setup",
+   "line": "ROW: Cooling method: | forced air flow"
+  },
+  {
+   "label": "Max PCB width:",
+   "value": "450 mm",
+   "src": "manufacturing-setup",
+   "line": "ROW: Max PCB width: | 450 mm"
+  },
+  {
+   "label": "PCB transportation height:",
+   "value": "880 ± 20 mm",
+   "src": "manufacturing-setup",
+   "line": "ROW: PCB transportation height: | 880 ± 20 mm"
+  },
+  {
+   "label": "Conveyor speed:",
+   "value": "0 – 2000 mm/min",
+   "src": "manufacturing-setup",
+   "line": "ROW: Conveyor speed: | 0 – 2000 mm/min"
+  },
+  {
+   "label": "Heating time:",
+   "value": "15-20 min",
+   "src": "manufacturing-setup",
+   "line": "ROW: Heating time: | 15-20 min"
+  },
+  {
+   "label": "Max heating temperature:",
+   "value": "400ºC",
+   "src": "manufacturing-setup",
+   "line": "ROW: Max heating temperature: | 400ºC"
+  },
+  {
+   "label": "Temperature control accuracy:",
+   "value": "±2ºC",
+   "src": "manufacturing-setup",
+   "line": "ROW: Temperature control accuracy: | ±2ºC"
+  },
+  {
+   "label": "Average temperature deviation:",
+   "value": "±2ºC",
+   "src": "manufacturing-setup",
+   "line": "ROW: Average temperature deviation: | ±2ºC"
+  },
+  {
+   "label": "Temperature adjustment:",
+   "value": "PID controller solid state relays",
+   "src": "manufacturing-setup",
+   "line": "ROW: Temperature adjustment: | PID controller solid state relays"
+  },
+  {
+   "label": "Management:",
+   "value": "PC + PLC",
+   "src": "manufacturing-setup",
+   "line": "ROW: Management: | PC + PLC"
+  },
+  {
+   "label": "Speed of rotation around axis of the mixer:",
+   "value": "400 turn/min",
+   "src": "manufacturing-setup",
+   "line": "ROW: Speed of rotation around axis of the mixer: | 400 turn/min"
+  },
+  {
+   "label": "Rotational speed around axis of the can:",
+   "value": "300 turn/min",
+   "src": "manufacturing-setup",
+   "line": "ROW: Rotational speed around axis of the can: | 300 turn/min"
+  },
+  {
+   "label": "Capacity:",
+   "value": "2 cans of 1000 g",
+   "src": "manufacturing-setup",
+   "line": "ROW: Capacity: | 2 cans of 1000 g"
+  },
+  {
+   "label": "Сans diameter:",
+   "value": "60-70 mm",
+   "src": "manufacturing-setup",
+   "line": "ROW: Сans diameter: | 60-70 mm"
+  },
+  {
+   "label": "Time setting:",
+   "value": "0.01 s tо 99 h 99 s, minute and second set",
+   "src": "manufacturing-setup",
+   "line": "ROW: Time setting: | 0.01 s tо 99 h 99 s, minute and second set"
+  },
+  {
+   "label": "Display:",
+   "value": "LED",
+   "src": "manufacturing-setup",
+   "line": "ROW: Display: | LED"
+  },
+  {
+   "label": "Min frame dimensions with stencil:",
+   "value": "470×370 mm",
+   "src": "manufacturing-setup",
+   "line": "ROW: Min frame dimensions with stencil: | 470×370 mm"
+  },
+  {
+   "label": "Max frame dimensions with stencil:",
+   "value": "650х550 mm",
+   "src": "manufacturing-setup",
+   "line": "ROW: Max frame dimensions with stencil: | 650х550 mm"
+  },
+  {
+   "label": "Max dimensions of the PCB:",
+   "value": "400х300 mm",
+   "src": "manufacturing-setup",
+   "line": "ROW: Max dimensions of the PCB: | 400х300 mm"
+  },
+  {
+   "label": "Dimensions table printing:",
+   "value": "500х320 mm",
+   "src": "manufacturing-setup",
+   "line": "ROW: Dimensions table printing: | 500х320 mm"
+  },
+  {
+   "label": "Thickness PCB:",
+   "value": "0.2-3 mm",
+   "src": "manufacturing-setup",
+   "line": "ROW: Thickness PCB: | 0.2-3 mm"
+  },
+  {
+   "label": "Print table stroke:",
+   "value": "± 10 mm (forward / backward, left / right)",
+   "src": "manufacturing-setup",
+   "line": "ROW: Print table stroke: | ± 10 mm (forward / backward, left / right)"
+  },
+  {
+   "label": "Accuracy/repeatability printing:",
+   "value": "± 0.02 mm",
+   "src": "manufacturing-setup",
+   "line": "ROW: Accuracy/repeatability printing: | ± 0.02 mm"
+  },
+  {
+   "label": "Accuracy/repeatability printing:",
+   "value": "0-100 mm/sec",
+   "src": "manufacturing-setup",
+   "line": "ROW: Accuracy/repeatability printing: | 0-100 mm/sec"
+  },
+  {
+   "label": "UV Spot Size",
+   "value": "6mm,7mm,8mm,9mm,10mm",
+   "src": "portfolio-cxl-instrument",
+   "line": "UV Spot Size: 6mm,7mm,8mm,9mm,10mm"
+  },
+  {
+   "label": "Project Type",
+   "value": "Preferred Tech | Reason",
+   "src": "smt-vs-tht-assembly-a-practical-guide-for-engineers-and-product-teams",
+   "line": "ROW: Project Type | Preferred Tech | Reason"
+  },
+  {
+   "label": "Smartwatch PCB",
+   "value": "SMT | Space-saving, cost-efficient",
+   "src": "smt-vs-tht-assembly-a-practical-guide-for-engineers-and-product-teams",
+   "line": "ROW: Smartwatch PCB | SMT | Space-saving, cost-efficient"
+  },
+  {
+   "label": "EV Motor Controller",
+   "value": "Mixed | SMT for logic, THT for power section",
+   "src": "smt-vs-tht-assembly-a-practical-guide-for-engineers-and-product-teams",
+   "line": "ROW: EV Motor Controller | Mixed | SMT for logic, THT for power section"
+  },
+  {
+   "label": "Agri Sensor Node",
+   "value": "SMT | Compact and low-cost",
+   "src": "smt-vs-tht-assembly-a-practical-guide-for-engineers-and-product-teams",
+   "line": "ROW: Agri Sensor Node | SMT | Compact and low-cost"
+  },
+  {
+   "label": "Railway Signaling Unit",
+   "value": "THT | Mechanical integrity in harsh conditions",
+   "src": "smt-vs-tht-assembly-a-practical-guide-for-engineers-and-product-teams",
+   "line": "ROW: Railway Signaling Unit | THT | Mechanical integrity in harsh conditions"
+  }
+ ],
+ "statements": [
+  {
+   "text": "8 Zone Lead Free compatible Reflow Oven",
+   "src": "manufacturing-setup"
+  },
+  {
+   "text": "High speed 1.2ghz, 32-bit Processor",
+   "src": "portfolio-auto-measurement-system"
+  },
+  {
+   "text": "Up to 1Ghz Processor Clock Speed",
+   "src": "portfolio-single-board-computer"
+  },
+  {
+   "text": "5 Inches Light Spot Diameter at 200mm",
+   "src": "portfolio-surgical-headlight-controller"
+  },
+  {
+   "text": "Operating Time 3.5 Hours",
+   "src": "portfolio-surgical-headlight-controller"
+  },
+  {
+   "text": "Charging Time 2.5 hrs",
+   "src": "portfolio-surgical-headlight-controller"
+  },
+  {
+   "text": "Nominal Operating Voltage Range from 10V to 72V DC",
+   "src": "portfolio-three-phase-bldc-motor-driver"
+  },
+  {
+   "text": "Input Voltage range is 12V-24VD.C, 1.5A via Regulated Source.",
+   "src": "portfolio-universal-data-logger"
+  },
+  {
+   "text": "SIMCOM SIM808 MODULE, GSM850MHZ, EGSM900MHZ, DCS1800MHZ, PCS 1900MHZ.",
+   "src": "portfolio-universal-data-logger"
+  },
+  {
+   "text": "2.4Ghz Wireless Wi-Fi Connectivity",
+   "src": "portfolio-wireless-beacons-gateway"
+  },
+  {
+   "text": "Battery operated with minimum back up of 8-10 Hrs",
+   "src": "portfolio-wireless-ecg-system"
+  },
+  {
+   "text": "2.4Ghz Wi-Fi Technology for wireless Transmission",
+   "src": "portfolio-wireless-eeg-machine"
+  },
+  {
+   "text": "Rechargable Battery for 8Hrs Back up time",
+   "src": "portfolio-wireless-eeg-machine"
+  },
+  {
+   "text": "want a source of AC or DC which is generally provided from the power grid. Domestic charging is regularly played at either 120V and 12A (1.5kW) or 240V and 20-50A (5kW to 12kW).",
+   "src": "what-are-product-design-standards"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "Reach out to",
+   "src": "common-pcb-issues-failures-guide"
+  },
+  {
+   "text": "Call or enter your information and we will reach you in a day.",
+   "src": "industry"
+  },
+  {
+   "text": "YAMAHA YV100X Pick & Place Machine",
+   "src": "manufacturing-setup"
+  },
+  {
+   "text": "Testing and Validation: Rigorous mechanical testing is necessary to ensure the reliability of flexible assemblies under dynamic conditions",
+   "src": "navigating-the-complexities-of-flexible-pcb-assembly"
+  },
+  {
+   "text": "Reach out to Epsilon Electronics for PCB Design, PCB Assembly, PCB Turnkey Project Requirements.",
+   "src": "pcb-layout-design-tips"
+  },
+  {
+   "text": "Reach out to Epsilon Electronics for your next Box Building Solution requirements.",
+   "src": "service-box-building"
+  },
+  {
+   "text": "Reach out to Epsilon Electronics for your next Mixed PCB Assembly requirements.",
+   "src": "service-mixed-assembly"
+  },
+  {
+   "text": "Reach out to Epsilon Electronics for your next SMT PCB Assembly requirements.",
+   "src": "service-smt-pcb-assembly"
+  },
+  {
+   "text": "RoHS Compliance Testing",
+   "src": "service-testing-inspection"
+  },
+  {
+   "text": "Verify compliance with RoHS (Restriction of Hazardous Substances) directives by testing for the presence of restricted substances, such as lead, mercury, cadmium, and certain flame retardants, within the PCB and its components.",
+   "src": "service-testing-inspection"
+  },
+  {
+   "text": "Reach out to Epsilon Electronics for your next PCB Testing & Inspection requirements.",
+   "src": "service-testing-inspection"
+  },
+  {
+   "text": "Reach out to Epsilon Electronics for your next Through Hole PCB Assembly requirements.",
+   "src": "service-through-hole-pcb-assembly"
+  },
+  {
+   "text": "Research the vendor’s reputation in the industry. Look for reviews, testimonials, or case studies from their previous clients. You may also ask for references and reach out to other customers to gather their feedback and experiences with the vendor.",
+   "src": "service-turnkey-pcb-assembly-service"
+  },
+  {
+   "text": "Reach out to Epsilon Electronics for your next Turnkey PCB Assembly requirements.",
+   "src": "service-turnkey-pcb-assembly-service"
+  },
+  {
+   "text": "If you are looking to develop the tracking solution for your industry then reach out to Epsilon Electronics.",
+   "src": "technologies-used-in-tracking-products"
+  },
+  {
+   "text": "Lead-free solder paste is formulated without lead to comply with environmental regulations like RoHS.",
+   "src": "the-crucial-role-of-solder-paste-in-pcb-assembly"
+  },
+  {
+   "text": "This is the intelligence layer that transforms a product from a static object into a dynamic relationship between customer and brand. It is the difference between a product that is sold once and one that earns trust continuously.",
+   "src": "voice-assistant-technology-how-smart-products-are-replacing-effort-edu-2"
+  },
+  {
+   "text": "ISO 9001: ISO 9001",
+   "src": "what-are-product-design-standards"
+  },
+  {
+   "text": "Performing an environmental control system obedient to ISO 14001 standards can help medical device sustainability and reduce waste.",
+   "src": "what-are-product-design-standards"
+  },
+  {
+   "text": "ISO 50001: ISO 14001",
+   "src": "what-are-product-design-standards"
+  },
+  {
+   "text": "OHSAS 18001 / ISO 45001:",
+   "src": "what-are-product-design-standards"
+  },
+  {
+   "text": "ISO 27001: ISO 27001",
+   "src": "what-are-product-design-standards"
+  },
+  {
+   "text": "Charging systems: IEC 61851 / IEC 62752/ UL 2202",
+   "src": "what-are-product-design-standards"
+  },
+  {
+   "text": "Protective Devices / Personnel Protection Systems: IEC 60755 / UL 2231",
+   "src": "what-are-product-design-standards"
+  },
+  {
+   "text": "Plugs, Socket-outlets, Connectors, Inlets: IEC 62196 / UL 2251",
+   "src": "what-are-product-design-standards"
+  },
+  {
+   "text": "Three essential standards are IATF 16949, AEC-Q100, and AEC-Q200.",
+   "src": "what-are-product-design-standards"
+  },
+  {
+   "text": "For the automotive industry’s design and manufacturing, safety and reliability are the essential components. Automotive Product Design is required to be certificated to IATF 16949, created by the International Automotive Task Force (IATF).",
+   "src": "what-are-product-design-standards"
+  },
+  {
+   "text": "Along with offering reliable products and services, ISO 45001 Health and Safety certification is a reasonable step for any organization’s senior management to support.",
+   "src": "what-are-product-design-standards"
+  },
+  {
+   "text": "Includes Wellness or Non-Medical Wearable: IEC/UL 62368-1",
+   "src": "what-are-product-design-standards"
+  },
+  {
+   "text": "Software Cyber security: ANSI/CAN/UL 2900 Standard for Software Cyber security for Network-Connectable Products.",
+   "src": "what-are-product-design-standards"
+  },
+  {
+   "text": "Biocompatibility: ISO 10993",
+   "src": "what-are-product-design-standards"
+  },
+  {
+   "text": "Software Lifecycle Process: ISO 62304",
+   "src": "what-are-product-design-standards"
+  },
+  {
+   "text": "NEW SAFETY SCIENCE: AR/VR/MR Equipment: ANSI/CAN/UL 8400 in growth, world’s first dedicated machine safety standard for AR/VR/MR.",
+   "src": "what-are-product-design-standards"
+  },
+  {
+   "text": "If we put the touch screen there, how are shorter nurses going to reach it?",
+   "src": "what-are-product-design-standards"
+  },
+  {
+   "text": "Look for ISO 9001, ISO 13485 (for medical electronics), or automotive-specific certifications like IATF 16949.",
+   "src": "what-new-original-equipment-manufacturers-should-know"
+  },
+  {
+   "text": "Ensure compliance with RoHS, REACH, or other industry-specific standards.",
+   "src": "what-new-original-equipment-manufacturers-should-know"
+  }
+ ]
+}

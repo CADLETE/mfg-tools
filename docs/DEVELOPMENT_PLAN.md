@@ -724,3 +724,5 @@ Fast Price from parameters with no login; PCB Configurator updates price and lea
 - https://www.makerverse.com/app/quote/upload/
 - https://spanflug.de/fertigungsteile-online/
 - https://www.pcbway.com/orderonline.aspx
+
+**Supplier data layer, first cut (17 October 2026).** `data/suppliers/` now holds Lion Circuits (imported from the returned form: 111 answers, no sheet marked Finished, sheets 9 to 11 empty) plus JLCPCB, PCBWay and Microplacer read from their public capability pages and mapped to form IDs with a verified quote per answer. `network.json` is the Cadlete capability envelope; `golive:check` now separates supplier-confirmed from website-assumed coverage (website data never satisfies the gate). The repeatable routine is in `docs/SUPPLIER_CAPABILITY_PROCESS.md`; the side-by-side is `docs/SUPPLIER_CAPABILITY_COMPARISON.md`. Still open: price and lead-time data, service tiers per supplier (Lion), quote ledger.

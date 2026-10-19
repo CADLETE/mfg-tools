@@ -1,0 +1,54 @@
+{
+ "rows": [],
+ "statements": [
+  {
+   "text": "Thickness of 0.9 to 5mm (with finish copper of 3oz)",
+   "src": "r-aluminium-metal-core-pcb-manufacturing-html"
+  },
+  {
+   "text": "Minimum finished hole size of 0.5mm",
+   "src": "r-aluminium-metal-core-pcb-manufacturing-html"
+  },
+  {
+   "text": "Thickness of 0.4 to 3.2mm (with finish copper of 3 oz)",
+   "src": "r-double-layer-pcb-manufacturing-html"
+  },
+  {
+   "text": "Line width and spacing of 6/6 mils (sample lots 5/5mils)",
+   "src": "r-double-layer-pcb-manufacturing-html"
+  },
+  {
+   "text": "Minimum finished hole size of 0.3mm",
+   "src": "r-double-layer-pcb-manufacturing-html"
+  },
+  {
+   "text": "Multi-layer PCB manufacturing (up to 8 Layers)",
+   "src": "r-multi-layer-pcb-manufacturing-html"
+  },
+  {
+   "text": "Thickness of 0.8 to 3.2mm (with finished copper of 3oz for outer layers and 2oz for inner layers)",
+   "src": "r-multi-layer-pcb-manufacturing-html"
+  },
+  {
+   "text": "Line width and spacing of 6/6mils (sample lots 5/5mils)",
+   "src": "r-multi-layer-pcb-manufacturing-html"
+  },
+  {
+   "text": "Thickness of 0.8 to 3.2mm, with finish copper of 2oz",
+   "src": "r-single-layer-pcb-manufacturing-html"
+  },
+  {
+   "text": "Line width and spacing of 6/6 mils",
+   "src": "r-single-layer-pcb-manufacturing-html"
+  },
+  {
+   "text": "Minimum drilled hole of 0.35mm",
+   "src": "r-single-layer-pcb-manufacturing-html"
+  },
+  {
+   "text": "Minimum punched hole of 0.9mm",
+   "src": "r-single-layer-pcb-manufacturing-html"
+  }
+ ],
+ "equipment": []
+}

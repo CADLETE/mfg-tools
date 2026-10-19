@@ -1,0 +1,339 @@
+{
+ "supplier": {
+  "id": "genus-electrotech",
+  "name": "Genus Electrotech Ltd",
+  "basis": "extracted",
+  "website": "https://genuselectrotech.co.in",
+  "comment": null,
+  "sources": {
+   "about-us-i": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5c5d8b06a6e74223fb432bdd7f28df070fcefd0bce9109b253e882161819673b",
+    "status": 200,
+    "textLines": 42,
+    "url": "https://genuselectrotech.co.in/about-us-i/"
+   },
+   "about-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "136a9067a50da41e58ad5db85b3414759fbd5a1c57d4a7cebaa17b932b020f07",
+    "status": 200,
+    "textLines": 26,
+    "url": "https://genuselectrotech.co.in/about-us/"
+   },
+   "air-cooler": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "abf6abf7111a1918abaff81632dc1d74fba0729d1376a15245718db3de4097ae",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://genuselectrotech.co.in/air-cooler/"
+   },
+   "blog-1": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "4d12e81aafc166946126e1d6d7969c4982c94c5592d09b8de3e2def3bf420a1f",
+    "status": 200,
+    "textLines": 85,
+    "url": "https://genuselectrotech.co.in/blog-1/"
+   },
+   "blogs": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "5304c87ac438039be03ce9721aad4935cc488a4ff57b5b0dd4c143e49ac0d908",
+    "status": 200,
+    "textLines": 69,
+    "url": "https://genuselectrotech.co.in/blogs/"
+   },
+   "career": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9ab4bb64950dc1b3c94e76ec38dd51bb4f5b340aa12aa1ca81fd380c3b1a0917",
+    "status": 200,
+    "textLines": 74,
+    "url": "https://genuselectrotech.co.in/career/"
+   },
+   "contact-us-i": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "56a4c9f7a841d0f70ca791fdcbee84a792639f79af61c4956179ce9ca1ac76ea",
+    "status": 200,
+    "textLines": 19,
+    "url": "https://genuselectrotech.co.in/contact-us-i/"
+   },
+   "contact-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bbb8ce52adbc238a351e0094e095379ef5095c9b387ae4651624e7b065a2ade3",
+    "status": 200,
+    "textLines": 17,
+    "url": "https://genuselectrotech.co.in/contact-us/"
+   },
+   "corporate-social-responsibility": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "33d05d3ee389eaff0d95ab413812f9baf95bde7aea1a4bcc58b5073048c09d83",
+    "status": 200,
+    "textLines": 63,
+    "url": "https://genuselectrotech.co.in/corporate-social-responsibility/"
+   },
+   "csr-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "da98b594e18eb40c1e24fd75020298d2e2fde3e13fb306b6f155ae789c23c950",
+    "status": 200,
+    "textLines": 30,
+    "url": "https://genuselectrotech.co.in/csr-2/"
+   },
+   "csr-copy": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3a0317f727959172f443299f610a61e370726685f30ad8d5700c0fdabfd9c711",
+    "status": 200,
+    "textLines": 30,
+    "url": "https://genuselectrotech.co.in/csr-copy/"
+   },
+   "displays-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4e133f654a791c3a5b551297d892b9a20708aa626ce77840194093198671b4ff",
+    "status": 200,
+    "textLines": 42,
+    "url": "https://genuselectrotech.co.in/displays-2/"
+   },
+   "events": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2650c7110c4cb8f8872b3bd8dd3ac093081a46269903b598a7dd5fe29d6d597c",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://genuselectrotech.co.in/events/"
+   },
+   "exhibitions": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3e720b4cee8f072a047f342649655c2984f180eacbf92e8a471b8de2fab3396e",
+    "status": 200,
+    "textLines": 14,
+    "url": "https://genuselectrotech.co.in/exhibitions/"
+   },
+   "home-page-backup-b": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3b7dd1a14cc5a1d300f5a2186ef0b2ae285586c0ed72af83beac1f610f8fa18f",
+    "status": 200,
+    "textLines": 55,
+    "url": "https://genuselectrotech.co.in/home-page-backup-b/"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a2b58ae0178d2d4c7ce6d2c886548497190fa404057f987ae24e2d625ba2292b",
+    "status": 200,
+    "textLines": 50,
+    "url": "https://genuselectrotech.co.in/pcb-plant"
+   },
+   "injection-moulding": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0c8fc43e791268b0e1b453646346e417620b471964794047b238c71ef18a13a0",
+    "status": 200,
+    "textLines": 19,
+    "url": "https://genuselectrotech.co.in/injection-moulding/"
+   },
+   "international-business": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "43dbf0c02865dc08cd48d866a44845867f235c536ee701cf0ffe96df475705e8",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://genuselectrotech.co.in/international-business/"
+   },
+   "led-lighting": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8b72c85ad65325299a9ae0e22954ba573768432cd6c781c81455cd68957c3a83",
+    "status": 200,
+    "textLines": 22,
+    "url": "https://genuselectrotech.co.in/led-lighting/"
+   },
+   "led-tv": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "242c6da782945f0582a62019144d1a768c88b6ccbc397f81d084148a7ca0a51c",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://genuselectrotech.co.in/led-tv/"
+   },
+   "lt-cable": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d931889b8a5df580a2b2e7768246e09ecf955ae87b01ad4c62d1fd4c1d628cd4",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://genuselectrotech.co.in/lt-cable/"
+   },
+   "media": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9d3b892769e3d444738156919da191aab2a30fde2769efb4d6bff16cf7a84d25",
+    "status": 200,
+    "textLines": 23,
+    "url": "https://genuselectrotech.co.in/media/"
+   },
+   "pdf-wp-content-uploads-2024-01-genus-flat-panel-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "da2d1ecb6da46fb90255659ecda9084e9c37abf5a99db254cc2319872a0ef4e0",
+    "status": 200,
+    "textLines": 134,
+    "url": "https://genuselectrotech.co.in/wp-content/uploads/2024/01/Genus-Flat-Panel.pdf"
+   },
+   "pdf-wp-content-uploads-2025-09-genus-corporate-presentation-short-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "32559c2bca2c93b99f833944d5237ab7451eb430ded71063a95b4f388887ab49",
+    "status": 200,
+    "textLines": 29,
+    "url": "https://genuselectrotech.co.in/wp-content/uploads/2025/09/Genus-Corporate-Presentation-Short.pdf"
+   },
+   "smt-mi": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9062381031cb96f06bd06e47ac0d6162787204458b736ab6e90634a69df5548a",
+    "status": 200,
+    "textLines": 28,
+    "url": "https://genuselectrotech.co.in/smt-mi/"
+   },
+   "washing-machine": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "a0d0c5f02d20825deca41ae166c018b0eb521ea7c13f3d6c1346fc6a919b7f44",
+    "status": 200,
+    "textLines": 59,
+    "url": "https://genuselectrotech.co.in/washing-machine/"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "Wave soldering"
+  ],
+  "ASM-015": "0402",
+  "CO-004": 1994,
+  "CO-021": [
+   "ISO 9001",
+   "ISO 14001 (environment)"
+  ],
+  "FAB-001": 2,
+  "FAB-005": [
+   "Aluminium metal core PCB (MCPCB)"
+  ],
+  "QA-002": [
+   "Automated optical inspection (AOI)"
+  ],
+  "QA-003": [
+   "Serial number traceability for every board"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us-i",
+     "quote": "The only EMS company in West India, boasting a"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us-i",
+     "quote": "Bare Board PCB, SMT, MI Lines, Injection Molding, LCM Lines, to Final Assembly"
+    },
+    {
+     "src": "smt-mi",
+     "quote": "Wave Soldering Machine – From OLS, WS-350TOP-LF."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "smt-mi",
+     "quote": "are capable of handling very small SMD jobs having package size of 0402 etc."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home-page-backup-b",
+     "quote": "1500+ Emplyess Since 1994"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us-i",
+     "quote": "ISO 9001:2015, ISO 14001:2015, and ISO 45001:2018."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home-page-backup-b",
+     "quote": "Our PCB plant team has established a new record of manufacturing double sided PCB’s in one single day."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home-page-backup-b",
+     "quote": "plant with manufacturing Capacity 15k sqm double side 3k single side/MCPCB."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home-page-backup-b",
+     "quote": "AOI for better inspection system and Provision to run all Pick & Place"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-003": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "smt-mi",
+     "quote": "With scrutinized systems for batch production and component traceability, In-Line set-up for high volume Automotive and Industrial jobs."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

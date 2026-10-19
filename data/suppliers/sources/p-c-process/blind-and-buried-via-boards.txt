@@ -1,0 +1,135 @@
+SOURCE: https://www.pcprocess.in/blind-and-buried-via-boards/
+FETCHED: 2026-10-18
+
+Blind Buried Via PCB Manufacturer Bangalore | PC Process
+Blind and Buried Via Boards Manufacturer
+Every layer laser-imaged, every via inspected. Nothing sampled, nothing outsourced. A blind and buried via board manufacturer serving design teams across Bangalore and India.
+Get a Free Quote
+Why It Matters
+Density Without Compromise
+Pack more connections into fewer layers, and the board gets smaller without losing signal integrity. That’s what blind via PCB boards and buried via PCB boards do that standard through-hole construction can’t. For high pin-count BGAs and RF layouts, that density isn’t optional; it’s the only way the design closes.
+The gap between a via designed as buried and one manufactured as reliably buried is where boards fail silently. As a Blind and Buried Via PCB manufacturer, PC Process has held that standard since 1983, LCSO certified under JSS 52302, because a via that isn’t fully filled rarely shows up until final test.
+Sub-25 Micron Accuracy
+Laser direct imaging holds registration across every layer pair.
+100% Inspection
+Every board is tested, not sampled, catching what visual checks miss.
+Design Considerations
+Getting the Stack-Up Right
+Aspect ratio limits on blind vias and stub length on buried vias aren’t formalities; they determine whether a stack-up is manufacturable as drawn. Layer-to-layer registration tolerance has to be planned into the design stage, not discovered after the first panel runs.
+Blind and buried via technology gets specified over standard through-hole approaches when space-constrained multilayer boards, high pin-count BGAs, or RF and high-speed signal paths demand it. Not every stack-up is buried-via-feasible without adjustment, and that’s worth flagging early.
+Call it ‘advanced PCB manufacturing’ if you want the label. What it actually means is a stack-up that survives the gap between design intent and what a panel does under lamination pressure.
+Aspect Ratio:
+Depth-to-diameter limits apply
+Stub Length:
+Shorter stubs cut signal loss
+Registration:
+Layer alignment sets tolerance
+Stack-Up Planning:
+Feasibility decided pre-fab
+BGA Density:
+Fine-pitch parts need buried vias
+RF Pathways:
+Shorter paths preserve signal
+Production Sequence
+From Gerber File to Finished Board
+Every Gerber upload starts with an engineer’s manufacturability review before fabrication begins, following the same sequence for a single prototype or a full production run.
+Inner Layer Imaging
+Inner layers are imaged and etched before any lamination cycle begins, setting the base circuit pattern.
+Sequential Lamination
+Layer pairs are laminated in sequence, with each cycle checked before the next begins to prevent drift.
+Drilling and Plating
+Laser or mechanical drilling per layer pair, followed by plating to form the buried or blind via connection.
+Step 4
+Outer Imaging and Test
+LDI images outer layers, then AOI, fly probe, and CMI checks verify every board before it ships.
+Related Capabilities
+Often Specified Alongside Blind and Buried Via
+Blind and buried via boards are frequently paired with other capabilities in the same build, all produced in-house under the same inspection standard.
+Multi-Layer PCB
+Up to 24 layers, built for complex, High Density PCB designs.
+Controlled Impedance PCB
+Signal integrity held to spec for high-speed circuits.
+Heavy Copper PCB
+Enhanced copper thickness for high-current applications.
+FR4 & Rogers PCB
+Substrate options suited to RF and standard designs alike.
+Custom Blind & Buried Via PCB
+Tailored via structures matched to stack-up needs.
+Quick Turn PCB
+Accelerated timelines without skipped inspection steps.
+Manufacturing Precision
+Where Registration and Fill Integrity Are Won
+Layer-to-layer registration accuracy starts with laser direct imaging, holding sub-25 micron accuracy on outer layers so each buried layer pair aligns exactly where the design calls for it.
+Via fill integrity is the harder problem. A void inside a buried via isn’t visible from outside the board, which is why AOI, fly probe testing, and CMI thickness checks run on every unit, not a sample batch.
+Blind and buried construction requires sequential lamination, more cycles than a standard Multilayer PCB, and more opportunity for registration drift between each pass. Most generic PCB copy skips this step entirely.
+In-house production from DFM to final test keeps registration and fill integrity controlled end to end. There’s no handoff risk between design review and electrical test, because both stages happen under the same roof.
+That discipline is why PC Process fabricates for programs, in Bangalore and across India, where a single missed layer pair isn’t something you catch later.
+Industries Served
+Built for Sectors Where Failure Isn't an Option
+Blind and buried via density matters most where board failure carries real consequences and where 100% inspection isn’t a preference but a requirement.
+Defence
+LCSO certified under JSS 52302 for defence-grade traceability.
+Aerospace & Space
+High-reliability builds for demanding operating environments.
+Medical Electronics
+Precision boards where signal integrity is non-negotiable.
+Telecom & IT
+Density and speed for high-throughput communication hardware.
+Industrial Automation
+Durable boards for continuous operational demands.
+Research Institutions
+Prototype-to-production support for R&D programs.
+Why PC Process
+Certified, Traceable, Proven
+ISO 9001:2015 and LCSO Certified:
+Quality management and defence-grade traceability under JSS 52302, verified standards a specification sheet alone can't claim.
+43+ Years in Fabrication:
+Since 1983, blind and buried via construction has run under the same in-house discipline, not outsourced at any stage.
+Trusted by ISRO, HAL, and BEL:
+High-reliability sectors have specified PC Process boards for programs where failure isn't recoverable after the fact.
+100% In-House, 100% Inspected:
+DFM to final test under one roof, with every board inspected, not sampled, before it ships.
+Client Feedback
+What Engineers Say
+Testimonial copy in this section requires client-supplied quotes. Per your data-transparency standard, none are fabricated here; structure is shown for layout reference only.
+Certificate of Recognition for Outstanding performance and contribution as a key supplier to Accolade Electronics.
+Deepak Jagadale, CEO & Director
+Accolade Electronics Pvt. Ltd
+Rated grade “A” on all criteria: Quality, Delivery, SCAR and Response.
+Siddartha GS
+Electrohms Private Limited
+Please to inform you that you have been adjudged as our “A” grade supplier calculated on the basis of supplies made by you this year
+HOD PURCHASE & GM (COMMERCIAL)
+Allengers Medical Systems Ltd
+Rated “EXCELLENT” as per the supplier rating calculated considering Quality, Delivery and Quantity.
+Girish Kumar
+Sanelec Excitation Systems Pvt. Ltd
+Our Clients
+Trusted Across High-Reliability Sectors
+PC Process has supplied boards to organisations across defence, aerospace, medical, and industrial electronics for over four decades.
+What's the difference between a blind via and a buried via?
+A blind via connects an outer layer to an inner layer without passing through the board. A buried via connects two inner layers only, invisible from either surface.
+What aspect ratio limits apply to blind via designs?
+Aspect ratio (depth-to-diameter) limits vary by stack-up and are confirmed during DFM review, since exceeding them risks incomplete fill or drilling accuracy loss.
+How is via fill integrity verified if it isn't visible externally?
+Fly probe testing, AOI, and CMI thickness checks run on every board, not a sample batch, since a buried via void won’t show up on visual inspection alone.
+Can blind and buried vias combine with controlled impedance requirements?
+Yes. Blind and buried via construction is frequently specified alongside controlled impedance for high-speed, space-constrained designs on the same board.
+Is blind and buried via construction available for prototype quantities?
+Yes. PC Process fabricates single prototypes and production runs under the same process, with no separate qualification step for smaller quantities.
+How does sequential lamination affect blind and buried via reliability?
+Each lamination cycle is checked before the next begins, since registration drift compounds across cycles in blind and buried construction more than standard multilayer boards.
+Is blind and buried via technology the same as HDI PCB design?
+They’re related but distinct. HDI PCB design often incorporates blind and buried via technology, though the two aren’t interchangeable specifications.
+What substrates are available for blind and buried via boards?
+FR4 and Rogers substrates are both available, selected based on the board’s signal integrity and frequency requirements.
+Does PC Process review the Gerber file before quoting a blind and buried via board?
+Yes. An engineer reviews every uploaded Gerber file for stack-up and via feasibility before any quote is issued.
+Is PC Process a blind and buried via boards manufacturer for both prototype and production runs?
+Yes. As a blind and buried via boards manufacturer, PC Process fabricates single prototypes and full production runs under the same in-house process, with no separate qualification step.
+Frequently Asked
+Blind and Buried Via: Common Questions
+Answers to the questions design engineers and procurement teams ask most often before specifying blind and buried via boards.
+Ready to Build Your Blind and Buried Via Board?
+Upload your Gerber files for a free DFM review. An engineer responds directly, checking stack-up and via feasibility first.
+Upload Gerber Files

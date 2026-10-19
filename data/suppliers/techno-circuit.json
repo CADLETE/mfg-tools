@@ -1,0 +1,200 @@
+{
+ "supplier": {
+  "id": "techno-circuit",
+  "name": "Techno Circuit Systems",
+  "basis": "extracted",
+  "website": "https://www.technocircuitsystems.com",
+  "comment": null,
+  "sources": {
+   "aboutus-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7f2b96f8d9fdd569eeaf80234c263eb39eb4e1f7c605dd17d495c45f474020e8",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://www.technocircuitsystems.com/aboutus.html"
+   },
+   "achievements-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "946761f4c38210bcfb5195eff18da96c8d5d3d00aae41b008d009b8f04602758",
+    "status": 200,
+    "textLines": 3,
+    "url": "https://www.technocircuitsystems.com/achievements.html"
+   },
+   "applications-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "568b49a792ea803339d06993695e6cde2cd9467de1f452669668f89786b17d9e",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://www.technocircuitsystems.com/applications.html"
+   },
+   "contact-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e3a1a611bd214da9af842c95bd140c9817fd9f21434c1b5e953d52e1a4c825ec",
+    "status": 200,
+    "textLines": 7,
+    "url": "https://www.technocircuitsystems.com/contact.html"
+   },
+   "download-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f59cb4f30211ade88f27cf5a61222d8dbc60961ad8379f2d7bac262ecc27405c",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://www.technocircuitsystems.com/download.html"
+   },
+   "facilities-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8229d8898cd50fbc997036d7146eefea60c7694b320505e9b541c18d6189f868",
+    "status": 200,
+    "textLines": 20,
+    "url": "https://www.technocircuitsystems.com/facilities.html"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "da0821da577c62c3347c41f35d303a2fca3b8006d67400dd642001a4b9455409",
+    "status": 200,
+    "textLines": 23,
+    "url": "https://www.technocircuitsystems.com"
+   },
+   "news-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "62522c841bc452c41965d2b290a0c9686fdafa52eddcc0cc6ef40f16270bc86f",
+    "status": 200,
+    "textLines": 6,
+    "url": "https://www.technocircuitsystems.com/news.html"
+   },
+   "ourteam-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ddcb2e00ab98f75db835e960991060f640fa02a442f0172df8135e20859cd155",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://www.technocircuitsystems.com/ourteam.html"
+   },
+   "products-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7af94e20556effcceddeb78eeca2d1122f75a301a127c07b4e6f4749ad3e0b18",
+    "status": 200,
+    "textLines": 33,
+    "url": "https://www.technocircuitsystems.com/products.html"
+   },
+   "rfq-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ae09c08c6770dc461e6b6cec39f12d4dc8502496a706b25b8b080c43d16e444a",
+    "status": 200,
+    "textLines": 7,
+    "url": "https://www.technocircuitsystems.com/rfq.html"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-029": [
+   "Lead-free process (SAC305 or similar)"
+  ],
+  "ASM-032": [
+   "MCU programming / firmware flashing"
+  ],
+  "CO-021": [
+   "ISO 9001"
+  ],
+  "FAB-001": 1,
+  "FAB-017": [
+   "0.8 mm",
+   "1.6 mm",
+   "2.4 mm",
+   "3.2 mm"
+  ],
+  "FAB-034": 0.4,
+  "FAB-055": [
+   "HASL / leaded",
+   "HASL / lead-free",
+   "ENIG (immersion gold)"
+  ]
+ },
+ "detail": {
+  "ASM-029": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-html",
+     "quote": "ROW: | Lead-Free HAL solder."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "facilities-html",
+     "quote": "Line width and spacing -6 mil (0.15 mm) | CNC Drilling / Routing / Programming Machine CNC Drilling Machine with variable spindle speed up to"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "ROW: An ISO 9001:2000 Company"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "aboutus-html",
+     "quote": "of the industry viz. Automobile, Electronics, Electrics, etc. Single sided, Double sided PTH PCBs duly SMOBC HAL, PISM / Thermal, Solder Masked"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-017": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-html",
+     "quote": "ROW: | PCB thickness – 0.8 mm / 1.6mm / 2.4mm / 3.2mm."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-034": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-html",
+     "quote": "ROW: | Minimum hole size - 0.4mm (finished)."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "facilities-html",
+     "quote": "repeatability. It produces consistent burr free drilled PCB panels | Hot Air Leveling Machine SMOBC PCBs are hot air leveled to achieve excellent"
+    },
+    {
+     "src": "products-html",
+     "quote": "ROW: | Electroless Nickel and immerson Gold."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

@@ -1,0 +1,187 @@
+{
+ "supplier": "sara-circuits",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 17 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "For fast SMT assembly"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "Through-hole (THT) assembly",
+    "Wave soldering",
+    "Hand soldering / manual wire soldering"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Clean edges, consistent pads, ready for your SMT line."
+    },
+    {
+     "src": "power",
+     "quote": "We supply bare boards, tested and ready for your SMT or through-hole assembly line."
+    },
+    {
+     "src": "appliances",
+     "quote": "Large pads for hand and wave soldering"
+    },
+    {
+     "src": "appliances",
+     "quote": "Appliance boards are often hand-soldered."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-025",
+   "selected": [
+    "Tray / tube / loose part handling"
+   ],
+   "evidence": [
+    {
+     "src": "lighting",
+     "quote": "Battens and tube boards are V-scored so they stay together on the assembly line and"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "emergency-bulb-pcb",
+     "quote": "boards on aluminium MCPCB and charging boards on CEM1 or CEM3, both single-sided."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Aluminium metal core PCB (MCPCB)"
+   ],
+   "evidence": [
+    {
+     "src": "automotive",
+     "quote": "MCPCB for high-power LEDs"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-024",
+   "selected": [
+    "Heavy copper (3 oz and above) boards"
+   ],
+   "evidence": [
+    {
+     "src": "projects",
+     "quote": "Heavy copper and wide output tracks for the charging current."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "HASL / leaded",
+    "HASL / lead-free",
+    "OSP"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "HASL, OSP"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-058",
+   "selected": [
+    "white"
+   ],
+   "evidence": [
+    {
+     "src": "lighting",
+     "quote": "White solder mask reflects light back out of the fitting."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-082",
+   "selected": [
+    "V-score (V-cut) offered"
+   ],
+   "evidence": [
+    {
+     "src": "appliances",
+     "quote": "line handles fewer, larger panels, then snaps them apart along V-cuts."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-090",
+   "selected": [
+    "100% electrical test (flying probe or fixture)"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Electrical test showing a pass result"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-003",
+   "selected": [
+    "Serial number traceability for every board"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Packed to your specification, with the job number traceable on every box."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-001",
+   "selected": [
+    "Parts from our own in-stock library"
+   ],
+   "evidence": [
+    {
+     "src": "emergency-bulb-pcb",
+     "quote": "Common sizes in stock"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

@@ -1,0 +1,347 @@
+{
+ "supplier": {
+  "id": "tissconn-technocrafts",
+  "name": "Tissconn Technocrafts Pvt Ltd",
+  "basis": "extracted",
+  "website": "http://tissconn.com",
+  "comment": null,
+  "sources": {
+   "about-us-8-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7fb55ebdce7ffe9cc8018ef71a42df9d4a390a4267ea21661340c85d7783919a",
+    "status": 200,
+    "textLines": 4,
+    "url": "http://tissconn.com/about-us/8-2/"
+   },
+   "about-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f2b6e9dfaf9bd7de0a7fca3873a6fe0e38ce8fb5d342f81e61b66bc96f9e6904",
+    "status": 200,
+    "textLines": 9,
+    "url": "http://tissconn.com/about-us/"
+   },
+   "capability-equipment": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3de766a99da99839ff8bf9b894a2f1b4325b5fac462871801fda8c3dcca1b18b",
+    "status": 200,
+    "textLines": 17,
+    "url": "http://tissconn.com/capability/equipment/"
+   },
+   "capability-strength": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2fa6503998b4fc4287b36062d2b0746c7741014b00eac901350090e760f7cb9c",
+    "status": 200,
+    "textLines": 17,
+    "url": "http://tissconn.com/capability/strength/"
+   },
+   "capability-technical-road-map": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6109726411cd5e6358bc8b6fb5118c6fb9402651f726bb408c94c8ee28419692",
+    "status": 200,
+    "textLines": 4,
+    "url": "http://tissconn.com/capability/technical-road-map/"
+   },
+   "capability": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "aa8e7698333b79df0b4864532c36acbcef4f2bf6b4f071afb00c5b4392a5bc69",
+    "status": 200,
+    "textLines": 16,
+    "url": "http://tissconn.com/capability/"
+   },
+   "careers": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3a2fd1d214465a9646c11930126fd4e713de617b794a9cc7d785af964e02ae02",
+    "status": 200,
+    "textLines": 11,
+    "url": "http://tissconn.com/careers/"
+   },
+   "contact-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2f31921bdbc104aea1243eb2c635d6cfa816ef7e8d6741d2364d9f2953ece115",
+    "status": 200,
+    "textLines": 20,
+    "url": "http://tissconn.com/contact-us/"
+   },
+   "home-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "40bb99af904ffc1d025e6ed8533e674612922fe5f2eb6de7cd4dd289f181aff3",
+    "status": 200,
+    "textLines": 4,
+    "url": "http://tissconn.com/home/"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c725ecbb97ba5ef7688f9df9a963200e0f1d8d9485673ac91e7bb135fa5ae9de",
+    "status": 200,
+    "textLines": 27,
+    "url": "http://tissconn.com"
+   },
+   "services-data-transfer": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b65341f899e78dfbdeb44b04fd0ede2dc3ed04bf6bcae592b82940b55a69744e",
+    "status": 200,
+    "textLines": 6,
+    "url": "http://tissconn.com/services/data-transfer/"
+   },
+   "services-products": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0ae7520beb603085d8f1ae395658010fafd3323c42140ec98eaff8c2273f9b42",
+    "status": 200,
+    "textLines": 9,
+    "url": "http://tissconn.com/services/products/"
+   },
+   "services": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a27044adf46c3459690f8da947b70de8a9a172f032808a96d6b9ad66bcdafe95",
+    "status": 200,
+    "textLines": 7,
+    "url": "http://tissconn.com/services/"
+   },
+   "vendors": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4a99bc01a7f54cd8fde7a177513455739a2ed7af6aacd50ec071439799ea6e1a",
+    "status": 200,
+    "textLines": 6,
+    "url": "http://tissconn.com/vendors/"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "CO-021": [
+   "RoHS compliant process"
+  ],
+  "FAB-001": 1,
+  "FAB-002": 10,
+  "FAB-004": [
+   "FR4 high Tg (170 C or above)"
+  ],
+  "FAB-005": [
+   "Rogers / PTFE high-frequency laminates",
+   "Aluminium metal core PCB (MCPCB)"
+  ],
+  "FAB-015": 0.5,
+  "FAB-016": 3.2,
+  "FAB-017": [
+   "3.2 mm"
+  ],
+  "FAB-020": [
+   "3 oz"
+  ],
+  "FAB-022": 3.0,
+  "FAB-034": 0.2,
+  "FAB-055": [
+   "HASL / leaded",
+   "HASL / lead-free",
+   "ENIG (immersion gold)",
+   "Hard gold (edge connectors)"
+  ],
+  "FAB-082": [
+   "V-score (V-cut) offered"
+  ],
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)"
+  ],
+  "QA-001": [
+   "Flying probe electrical test"
+  ],
+  "QA-002": [
+   "Automated optical inspection (AOI)"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "medical, aerospace, defense, consumer electronics and contract electronics manufacturing."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "capability-equipment",
+     "quote": "from CEMCO (UK) – one machine for Tin lead and one machine for ROHS compliant Lead free PCBs."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "capability",
+     "quote": "ROW: Layers | 1-10 layers"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "capability",
+     "quote": "ROW: Layers | 1-10 layers"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "capability",
+     "quote": "ROW: Materials | FR4 (Tg 135, Tg 180), RT/duroid, Teflon, Aluminum core, CEM3"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "capability",
+     "quote": "ROW: Materials | FR4 (Tg 135, Tg 180), RT/duroid, Teflon, Aluminum core, CEM3"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "capability",
+     "quote": "ROW: Laminate Thickness | 0.5 – 3.2 mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "capability",
+     "quote": "ROW: Laminate Thickness | 0.5 – 3.2 mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-017": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "capability",
+     "quote": "ROW: Laminate Thickness | 0.5 – 3.2 mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-020": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "capability",
+     "quote": "ROW: Base Copper | 17-105 um (1/2-3 oz)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-022": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "capability",
+     "quote": "ROW: Base Copper | 17-105 um (1/2-3 oz)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-034": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "capability",
+     "quote": "ROW: Min drilled hole | 0.20 mm (8 mil)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "capability-equipment",
+     "quote": "Hot Air Leveling machines from CEMCO (UK) – one machine for Tin lead and one"
+    },
+    {
+     "src": "home",
+     "quote": "for RoHS compliant boards, Electrolytic Gold over Nickel plating, ENIG, peelable solder mask, etc."
+    },
+    {
+     "src": "home",
+     "quote": "to meet your specialized requirements for RoHS compliant boards, Electrolytic Gold over Nickel plating, ENIG, peelable solder mask, etc."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-082": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "capability-equipment",
+     "quote": "V-Groove (scoring) from Telmec (Italy) to allow assembly with large panels"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "capability-equipment",
+     "quote": "Flying Probe Tester from Microcraft (Japan) to test prototype and low volume"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "capability-equipment",
+     "quote": "Flying Probe Tester from Microcraft (Japan) to test prototype and low volume"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "capability-equipment",
+     "quote": "Automated Optical Inspection (AOI) from Orbotech (Israel) to inspect inner layer"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

@@ -1,0 +1,799 @@
+{
+ "supplier": {
+  "id": "laxtech-electronics",
+  "name": "Laxtech Electronics India Pvt Ltd",
+  "basis": "extracted",
+  "website": "https://www.laxtechindia.com",
+  "comment": null,
+  "sources": {
+   "4g-modem-pcb-assembly-10218026-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b7c98585fa308961518c428b01e995612853eb56e9514db3e8dffcb32895bdf6",
+    "status": 200,
+    "textLines": 87,
+    "url": "https://www.laxtechindia.com/4g-modem-pcb-assembly-10218026.html"
+   },
+   "4g-modem-pcb-board-10174884-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "261c0845fd6ad26e652d2a626a981edc4ba2311be7283f3bb9964f9d39a65bff",
+    "status": 200,
+    "textLines": 28,
+    "url": "https://www.laxtechindia.com/4g-modem-pcb-board-10174884.html"
+   },
+   "4g-module-10218025-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "07e5ca43ca496a3ee2c09866f1136588125354316c811a8e0632657625194141",
+    "status": 200,
+    "textLines": 53,
+    "url": "https://www.laxtechindia.com/4g-module-10218025.html"
+   },
+   "4g-module-pcb-board-10174885-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "18cb1931d1d65aeb58fd9beb6d58f1a3fb6bd0bb4ba05279b44a857eccadbf03",
+    "status": 200,
+    "textLines": 29,
+    "url": "https://www.laxtechindia.com/4g-module-pcb-board-10174885.html"
+   },
+   "assembly-job-work-11757320-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2c59e7c3bfcb5c196eac112f72c1a21d984bc12898fb20da35be0af6e48f4dc4",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://www.laxtechindia.com/assembly-job-work-11757320.html"
+   },
+   "box-build-assembly-services-11757336-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a2e6778439a0e6753776117a4298a550547d93e8ca47a38fb9ae60054f2b8f25",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://www.laxtechindia.com/box-build-assembly-services-11757336.html"
+   },
+   "box-build-service-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "771da704472d7f8a32028b5551ad5b541996e3c34ec4a1aa887b605e8b09a502",
+    "status": 200,
+    "textLines": 5,
+    "url": "https://www.laxtechindia.com/box-build-service.html"
+   },
+   "cctv-camera-board-10218024-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e9e7c6cccc332d5e70ed1160fd14d9855610055aceb9e68784a5f34400e7aa3b",
+    "status": 200,
+    "textLines": 57,
+    "url": "https://www.laxtechindia.com/cctv-camera-board-10218024.html"
+   },
+   "cctv-camera-module-10218023-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0ba22d59f2068799d67f1473057219131ebf1373e7db8d9abd29dc532e335ff9",
+    "status": 200,
+    "textLines": 71,
+    "url": "https://www.laxtechindia.com/cctv-camera-module-10218023.html"
+   },
+   "cctv-camera-module-pcb-board-10174887-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e476797562abf293000e671039b33ce26847d06bc5bcae9a717a98c83cd2f90f",
+    "status": 200,
+    "textLines": 38,
+    "url": "https://www.laxtechindia.com/cctv-camera-module-pcb-board-10174887.html"
+   },
+   "cctv-camera-pcb-board-10174886-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5aa4ccebab18a2a1dfb85025c66c0e734b52fff3212f2b9330edd83964812e83",
+    "status": 200,
+    "textLines": 35,
+    "url": "https://www.laxtechindia.com/cctv-camera-pcb-board-10174886.html"
+   },
+   "company-profile-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5261412800973c32a59134845e7b5c79c1cde5fe993da0f8fce2128e1bc6c9c8",
+    "status": 200,
+    "textLines": 14,
+    "url": "https://www.laxtechindia.com/company-profile.html"
+   },
+   "contact-us-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "510aa20a4e405dccdf638eae9a796bd1f9d72b1d241625efd3ffe10281209aa3",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://www.laxtechindia.com/contact-us.html"
+   },
+   "controller-board-10218035-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a7d3d9734825dc60e1494cce595f67eeade02ab7547db0490a2d30015d973131",
+    "status": 200,
+    "textLines": 64,
+    "url": "https://www.laxtechindia.com/controller-board-10218035.html"
+   },
+   "controller-pcb-board-10174888-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "add1a1ea2ff3553109d5d6fe46e184b59892f7820dcbb10203ee1ad776b3ce94",
+    "status": 200,
+    "textLines": 38,
+    "url": "https://www.laxtechindia.com/controller-pcb-board-10174888.html"
+   },
+   "display-board-10218034-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "40ff776581590d5dbeef7a873d97f506a3618b82b598db22fb2609665439673d",
+    "status": 200,
+    "textLines": 18,
+    "url": "https://www.laxtechindia.com/display-board-10218034.html"
+   },
+   "display-pcb-board-10174889-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b770d3391ab30861a6b05015d8b4f0fa432387bd41527392bc5150ed4eea1427",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://www.laxtechindia.com/display-pcb-board-10174889.html"
+   },
+   "double-sided-pcb-11757327-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ea6f5cc71889ca122c58005cdafcfc23b2242e467ad23221883afd52585cf21d",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://www.laxtechindia.com/double-sided-pcb-11757327.html"
+   },
+   "double-sided-pcb-assembly-service-11757314-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2a26b35b33a1b9c4623efc8d834490efe865f96226727634c5035681e81ce139",
+    "status": 200,
+    "textLines": 17,
+    "url": "https://www.laxtechindia.com/double-sided-pcb-assembly-service-11757314.html"
+   },
+   "electronic-assembly-service-11757335-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c3675488f3b3723d00e241df39829f16885b2724905204a513a20aa7f9556774",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://www.laxtechindia.com/electronic-assembly-service-11757335.html"
+   },
+   "electronic-box-build-assembly-services-11757337-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d6bb87900d5ebe1b33a9b69d7d8da4950ca0e06e4b444a9630a8e5d76e9182ad",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://www.laxtechindia.com/electronic-box-build-assembly-services-11757337.html"
+   },
+   "electronic-component-sourcing-service-11757347-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6ce955f2912aaf5ad8e7bdd369b329cbd9eb753b6b5fe76cbcd60bbc53854a0c",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://www.laxtechindia.com/electronic-component-sourcing-service-11757347.html"
+   },
+   "electronic-pcb-assembly-service-11757323-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f80564d32fe035cf4172725af59dd9315cd482c862709c6cb2249e58787a932e",
+    "status": 200,
+    "textLines": 15,
+    "url": "https://www.laxtechindia.com/electronic-pcb-assembly-service-11757323.html"
+   },
+   "electronic-pcb-assembly-services-11757325-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7f4d65d93c8946512ec7831ce5a7fc36cec18e345f32892262d2b54de0bcff41",
+    "status": 200,
+    "textLines": 70,
+    "url": "https://www.laxtechindia.com/electronic-pcb-assembly-services-11757325.html"
+   },
+   "electronics-manufacturing-service-11757353-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "19aad2211854878a6ad7c38d7395929c80db9dd89ef70a5d3015eb8a8244e67f",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://www.laxtechindia.com/electronics-manufacturing-service-11757353.html"
+   },
+   "ev-charger-pcb-assembly-10218033-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "df39e8246db312bd2d051034ee6d2dd1521a4a4fcccabe32a03aadf8f44a7bb6",
+    "status": 200,
+    "textLines": 83,
+    "url": "https://www.laxtechindia.com/ev-charger-pcb-assembly-10218033.html"
+   },
+   "ev-charger-pcb-board-10174890-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ae80881ba824bb92503c314bfcd3d82079becaade5211188a14016ef38c4f1b6",
+    "status": 200,
+    "textLines": 28,
+    "url": "https://www.laxtechindia.com/ev-charger-pcb-board-10174890.html"
+   },
+   "gps-module-10218032-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d1b13cdcc59c2b62a0980436298ee91c4a6eecca3bd38b478de5db171de79dae",
+    "status": 200,
+    "textLines": 58,
+    "url": "https://www.laxtechindia.com/gps-module-10218032.html"
+   },
+   "gps-pcb-board-10174891-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1728f944c0f84f73a681b6ca26b8d9e6457e2e11ee8e7e29013a6aafbf262060",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://www.laxtechindia.com/gps-pcb-board-10174891.html"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ef22e097fdb790022fe486a8edf714978d4a1bfa5f070c9fb6a156244b2b213f",
+    "status": 200,
+    "textLines": 153,
+    "url": "https://www.laxtechindia.com/automotive-pcb-assembly-service-11757316.html"
+   },
+   "key-machine-controller-repair-services-10174879-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "82ba2c73288e986cd7aeb81e31d6cdb936e282427a532c3630aa4e298ab685ff",
+    "status": 200,
+    "textLines": 69,
+    "url": "https://www.laxtechindia.com/key-machine-controller-repair-services-10174879.html"
+   },
+   "led-light-pcb-assembly-11757322-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3f610a67f23f99dd6b87b4cfcaa6f6d2d63109a37a4d6b9cca66a50b528bd636",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://www.laxtechindia.com/led-light-pcb-assembly-11757322.html"
+   },
+   "lora-module-10218031-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1d6218552c837775bcab1506c5b98308df1faf5d7a00a72044b2f9948165b61d",
+    "status": 200,
+    "textLines": 53,
+    "url": "https://www.laxtechindia.com/lora-module-10218031.html"
+   },
+   "lora-module-pcb-board-10174892-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "014606313aa04e54488721e4179d8f70a9cabf33310d7144d819eaa815e40a67",
+    "status": 200,
+    "textLines": 28,
+    "url": "https://www.laxtechindia.com/lora-module-pcb-board-10174892.html"
+   },
+   "medical-equipment-pcb-assembly-10218029-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9677457bf755032d669df071b9c1eb6eb349c24074e24a7ea5a20d864e67e090",
+    "status": 200,
+    "textLines": 74,
+    "url": "https://www.laxtechindia.com/medical-equipment-pcb-assembly-10218029.html"
+   },
+   "medical-equipment-pcb-board-10174893-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "74d45f8976085529d81837ec88055a013ea062c9bfe2a33c72250d340a615cc1",
+    "status": 200,
+    "textLines": 26,
+    "url": "https://www.laxtechindia.com/medical-equipment-pcb-board-10174893.html"
+   },
+   "modem-pcb-board-10174894-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fd60601ed1c9a6da721e59e43b946e821fc6591274f8974f75bc4be58a202ca8",
+    "status": 200,
+    "textLines": 29,
+    "url": "https://www.laxtechindia.com/modem-pcb-board-10174894.html"
+   },
+   "modem-plate-pcb-assembly-10218030-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2c18172cf84286b17286cf8a6553b68fe94da2935faba2e2d9eeceeff0cdd1ed",
+    "status": 200,
+    "textLines": 93,
+    "url": "https://www.laxtechindia.com/modem-plate-pcb-assembly-10218030.html"
+   },
+   "mp4-player-pcb-assembly-10218028-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cf2f19ed9bf62988f3dc83ab678dce80fc0dd57067eedd7c89a1adf3a4b24d9b",
+    "status": 200,
+    "textLines": 74,
+    "url": "https://www.laxtechindia.com/mp4-player-pcb-assembly-10218028.html"
+   },
+   "mp4-player-pcb-board-10174895-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "73d93bc9b7aa939b74e0a24ff96d300fe0a1ffacced18ee54f3aabb3bf5b1dd5",
+    "status": 200,
+    "textLines": 26,
+    "url": "https://www.laxtechindia.com/mp4-player-pcb-board-10174895.html"
+   },
+   "pcb-assembly-11757326-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e0c323b7b034916218e4d06ec1022d62793050103d7aa4e59bd1ae88c8638365",
+    "status": 200,
+    "textLines": 18,
+    "url": "https://www.laxtechindia.com/pcb-assembly-11757326.html"
+   },
+   "pcb-assembly-board-11757324-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "24ba6afd1e823d43b87a7433ddbb428cbde87b531655ad56df3f0ae73302a88c",
+    "status": 200,
+    "textLines": 74,
+    "url": "https://www.laxtechindia.com/pcb-assembly-board-11757324.html"
+   },
+   "pcb-assembly-service-11757321-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7cee667a99cfe39dd2315c1a8120e9fa853a7575787b2164dea7bf33bb042ff0",
+    "status": 200,
+    "textLines": 32,
+    "url": "https://www.laxtechindia.com/pcb-assembly-service-11757321.html"
+   },
+   "pcb-board-reparing-services-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f0a9b62318153116e20f2f850e6beafcc4f0e6a5cc8504971ef47fb3f95d901c",
+    "status": 200,
+    "textLines": 5,
+    "url": "https://www.laxtechindia.com/pcb-board-reparing-services.html"
+   },
+   "pcb-mounting-soldering-service-11757343-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4431f08bc8f686ef9b3fa244c2a28b944931e1bc477e835c36f22a17fef06f3d",
+    "status": 200,
+    "textLines": 64,
+    "url": "https://www.laxtechindia.com/pcb-mounting-soldering-service-11757343.html"
+   },
+   "pcb-smt-soldering-service-11757341-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c81c6bd4ef145dd899d7a448a95bb4b2bc5b3e7889eda2a9960ec98e00c0b60d",
+    "status": 200,
+    "textLines": 64,
+    "url": "https://www.laxtechindia.com/pcb-smt-soldering-service-11757341.html"
+   },
+   "pcb-soldering-service-11757342-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5c6296077df877a34888960616fec657368d5c328fdcc0e1254abbf63c26c901",
+    "status": 200,
+    "textLines": 66,
+    "url": "https://www.laxtechindia.com/pcb-soldering-service-11757342.html"
+   },
+   "power-controller-pcb-assembly-10218027-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "909a2e9847aa4d49392041c741fe71166b3e4dd8e63e51b36de3eb6e099d9883",
+    "status": 200,
+    "textLines": 81,
+    "url": "https://www.laxtechindia.com/power-controller-pcb-assembly-10218027.html"
+   },
+   "power-controller-pcb-board-10174896-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1bc18542526b3b81e34d527672a5b3f10ef18cf2cba53af9ecf0ea159b2d9298",
+    "status": 200,
+    "textLines": 29,
+    "url": "https://www.laxtechindia.com/power-controller-pcb-board-10174896.html"
+   },
+   "printed-circuit-board-assembly-service-11757317-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4f2f9871684d87e790cad9eaf4fb44071d54e55925cc65e643e1a4aa10a5314a",
+    "status": 200,
+    "textLines": 15,
+    "url": "https://www.laxtechindia.com/printed-circuit-board-assembly-service-11757317.html"
+   },
+   "products-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2bbe355618c1452f47cd56e4a78a3cfc2c04701cf5fd5c8e0837f0b9952cba0d",
+    "status": 200,
+    "textLines": 34,
+    "url": "https://www.laxtechindia.com/products.html"
+   },
+   "single-sided-pcb-assembly-service-11757315-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9479b1e3d70f86fc7658e5d1b1a26007d56533d2385391d53ff008f24637f2a2",
+    "status": 200,
+    "textLines": 70,
+    "url": "https://www.laxtechindia.com/single-sided-pcb-assembly-service-11757315.html"
+   },
+   "sitemap-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2efbe239d123c2ac019fb13f862b41927ac9fc8735e8ded2bd91c691e803f868",
+    "status": 200,
+    "textLines": 56,
+    "url": "https://www.laxtechindia.com/sitemap.html"
+   },
+   "smt-pcb-assembly-11757344-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7005c2868d4a2b80addb68a59f9d7596c171b63fd33a55abf3fb9b6cfda048a1",
+    "status": 200,
+    "textLines": 63,
+    "url": "https://www.laxtechindia.com/smt-pcb-assembly-11757344.html"
+   },
+   "smt-pcb-assembly-service-11757318-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c910573efc0f383a214b4b9aa134e6996adf878167155b8b8412beb1f60bccf1",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://www.laxtechindia.com/smt-pcb-assembly-service-11757318.html"
+   },
+   "soldering-services-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f870ec3e03af9b8b4e809fd2f0a6987a0ae3a246ab9afee28a1376a2b5197e9b",
+    "status": 200,
+    "textLines": 5,
+    "url": "https://www.laxtechindia.com/soldering-services.html"
+   },
+   "telecom-pcb-assembly-services-11757319-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f578d2c41ad4f1c5def88519943228b1e379c0a9dcd79c54f6d8e6a2f01b68bf",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://www.laxtechindia.com/telecom-pcb-assembly-services-11757319.html"
+   },
+   "throwhole-pcb-assembly-11757328-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ec25195021deb3e269b3e281be7928e70b1460d38d89bd616f482523156b1340",
+    "status": 200,
+    "textLines": 17,
+    "url": "https://www.laxtechindia.com/throwhole-pcb-assembly-11757328.html"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "SMT double-sided",
+   "Through-hole (THT) assembly",
+   "Hand soldering / manual wire soldering"
+  ],
+  "ASM-015": "0201",
+  "ASM-016": [
+   "0201 package supported"
+  ],
+  "ASM-029": [
+   "Lead-free process (SAC305 or similar)",
+   "Leaded process (Sn63/Pb37)"
+  ],
+  "ASM-031": [
+   "ESD-controlled production area"
+  ],
+  "ASM-032": [
+   "Conformal coating",
+   "MCU programming / firmware flashing",
+   "Box build / enclosure and cable harness integration"
+  ],
+  "ASM-035": [
+   "Custom / branded packaging"
+  ],
+  "CO-004": 2017,
+  "CO-021": [
+   "RoHS compliant process",
+   "REACH compliant"
+  ],
+  "FAB-001": 1,
+  "FAB-005": [
+   "Polyimide flex PCB"
+  ],
+  "FAB-017": [
+   "1.6 mm"
+  ],
+  "FAB-020": [
+   "1 oz",
+   "2 oz"
+  ],
+  "FAB-022": 2.0,
+  "FAB-024": [
+   "Controlled impedance"
+  ],
+  "FAB-050": [
+   "Laser microvias"
+  ],
+  "FAB-055": [
+   "HASL / lead-free",
+   "ENIG (immersion gold)",
+   "OSP"
+  ],
+  "FAB-058": [
+   "green"
+  ],
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)"
+  ],
+  "QA-002": [
+   "Automated optical inspection (AOI)",
+   "2D X-ray inspection",
+   "In-circuit test (ICT)",
+   "Functional test (FCT)"
+  ],
+  "SRC-001": [
+   "Turnkey (you buy all components)",
+   "Partial turnkey (you buy some / customer supplies some)",
+   "Consigned / kitted (customer supplies all parts)"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "4g-modem-pcb-assembly-10218026-html",
+     "quote": "4G Modem PCB Assembly with Attractive Prices - Manufacturer & Supplier"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "4g-modem-pcb-assembly-10218026-html",
+     "quote": "Supports Single sided, Double sided, surface mount and through-hole Assembly"
+    },
+    {
+     "src": "4g-modem-pcb-assembly-10218026-html",
+     "quote": "Machine and manual soldering Options"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "is equipped to handle the smallest SMD packages, such as 1005 (0201), as well as the largest SMD components measuring up to 64 mm,"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronic-pcb-assembly-services-11757325-html",
+     "quote": "0201 metric"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-029": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "single-sided-pcb-assembly-service-11757315-html",
+     "quote": "solder mask color, and preferred surface finish including HASL, Lead Free HASL, OSP, or ENIG for truly tailored solutions."
+    },
+    {
+     "src": "4g-modem-pcb-assembly-10218026-html",
+     "quote": "PCB Assemblies (RHS, Leaded) with highest Quality and on-time delivery"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-031": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "single-sided-pcb-assembly-service-11757315-html",
+     "quote": "ESD Safe Packaging"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronic-pcb-assembly-services-11757325-html",
+     "quote": "Conformal Coating Option"
+    },
+    {
+     "src": "home",
+     "quote": "EMS solution, ranging from SMT, CKD, SKD, to in-house software programming."
+    },
+    {
+     "src": "box-build-assembly-services-11757336-html",
+     "quote": "Box Build Assembly Services at Best Price in Ghaziabad, Uttar Pradesh"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-035": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronic-pcb-assembly-services-11757325-html",
+     "quote": "Custom Packaging"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Our group was established in 2017 and engages itself in the manufacture of electronic with OEM"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "display-board-10218034-html",
+     "quote": "- RoHS/Non-RoHS"
+    },
+    {
+     "src": "4g-module-10218025-html",
+     "quote": "Contact your nearest distributor or reach out for bulk orders for fast, reliable exchange of goods."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "gps-module-10218032-html",
+     "quote": "Single Sided PCB Assembly Service"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "4g-modem-pcb-assembly-10218026-html",
+     "quote": "Assembly of Rigid, Semi, Rigid and Flex PCB"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-017": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "controller-pcb-board-10174888-html",
+     "quote": "PCB Board - Affordable Price, Specifications: HDI Base Material, 1.6mm Board Thickness, Lead-Free Surface Finish, Any Color, Warranty: 1"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-020": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "medical-equipment-pcb-assembly-10218029-html",
+     "quote": "PCB assemblies offer flexibility in copper thickness (ranging from 1oz to 2oz), solder mask color, and connector types, catering to custom"
+    },
+    {
+     "src": "medical-equipment-pcb-assembly-10218029-html",
+     "quote": "offer flexibility in copper thickness (ranging from 1oz to 2oz), solder mask color, and connector types, catering to custom"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-022": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "medical-equipment-pcb-assembly-10218029-html",
+     "quote": "offer flexibility in copper thickness (ranging from 1oz to 2oz), solder mask color, and connector types, catering to custom"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "medical-equipment-pcb-assembly-10218029-html",
+     "quote": "Impedance Control"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-050": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "4g-modem-pcb-assembly-10218026-html",
+     "quote": "Base Material : HDI"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "single-sided-pcb-assembly-service-11757315-html",
+     "quote": "HASL / Lead Free HASL / OSP / ENIG"
+    },
+    {
+     "src": "ev-charger-pcb-assembly-10218033-html",
+     "quote": "ENIG (Electroless Nickel Immersion Gold)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-058": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "ev-charger-pcb-assembly-10218033-html",
+     "quote": "The green solder mask offers extra protection against environmental impacts."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "lora-module-pcb-board-10174892-html",
+     "quote": "Tested with E-Test, this board is reliable and efficient, ensuring optimal performance."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronic-pcb-assembly-services-11757325-html",
+     "quote": "AOI, X-ray, ICT, Functional Testing"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronic-pcb-assembly-services-11757325-html",
+     "quote": "Consignment, Turnkey, or Partial Turnkey"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

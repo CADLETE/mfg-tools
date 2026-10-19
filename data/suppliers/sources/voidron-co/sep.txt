@@ -1,0 +1,50 @@
+SOURCE: https://www.voidron.com/sep
+FETCHED: 2026-10-18
+
+Secure Embedded Programming | Voidron Co.
+DEVICE PROGRAMMING
+Our Secure Device Programming Solution is a robust, secure, cross-platform and easy to use solution for code deployment in embedded systems
+The binary is stored on a cloud server and is accessed directly by the programming utility while flashing the binary onto an in-system chip with the help of a platform independent, authenticated flashing device
+This solution can be used in
+Service Environment
+On-site Production Environment
+Off-site Production Environment
+Mass Production Environment
+Highlights
+Code Protection
+The solution allows the binary to be directly uploaded to a cloud server after introducing reliable encryption
+Flasher Verification
+The solution ensures two-way authentication between software utility and programming device
+Multiple Binary Support
+The solution provides safe storage and access of multiple binaries which can be accessed on demand
+Revision Managment
+The solution offers easy management and selection of firmware revisions of binaries for deployment
+Gang Programming
+With the use of an extension hub, the solution can simultaneously program up to 20 targets
+Selective Programming
+The smart programming device allows sequential flashing of multiple unique targets on a multi-chip system
+User Management
+The solution provides user and access level management mechanism to enhance security
+Monitoring & Control
+The solution can accurately monitor, track and limit the number of code deployment cycles
+Easy Firmware Update
+The solution simplifies updating of firmware on embedded systems with a few clicks
++91 8424037980
+VOIDRON CO. 2026
+Specifications
+Major Platforms
+ST, Microchip, Nuvoton, NXP, Atmel
+Protocol Interface
+SWD, JTAG
+PC Communication Interface
+USB Type B
+Binary Storage
+Google Cloud
+Binary Protection
+RC4, 3DES, AES
+Clock Frequency
+SWD: 4MHz, JTAG: 40MHz
+Sequential Flashing
+Max 4 Unique Chip Modules
+Parallel Flashing
+Max 8 Chip Modules (w/Extension)

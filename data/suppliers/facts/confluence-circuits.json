@@ -1,0 +1,2513 @@
+{
+ "rows": [
+  {
+   "label": "Type of PCB",
+   "value": "Single Sided PCB",
+   "src": "bga-rework-station-html",
+   "line": "ROW: Type of PCB | Single Sided PCB"
+  },
+  {
+   "label": "Service Location",
+   "value": "Pan India",
+   "src": "bga-rework-station-html",
+   "line": "ROW: Service Location | Pan India"
+  },
+  {
+   "label": "Service Duration",
+   "value": "14 Days",
+   "src": "bga-rework-station-html",
+   "line": "ROW: Service Duration | 14 Days"
+  },
+  {
+   "label": "Payment Mode",
+   "value": "Online/Offline",
+   "src": "bga-rework-station-html",
+   "line": "ROW: Payment Mode | Online/Offline"
+  },
+  {
+   "label": "Service Availability",
+   "value": "24x7",
+   "src": "bga-rework-station-html",
+   "line": "ROW: Service Availability | 24x7"
+  },
+  {
+   "label": "Service Mode",
+   "value": "Offline",
+   "src": "bga-rework-station-html",
+   "line": "ROW: Service Mode | Offline"
+  },
+  {
+   "label": "Minimum Order Quantity",
+   "value": "50 Piece",
+   "src": "capacitor-html",
+   "line": "ROW: Minimum Order Quantity | 50 Piece"
+  },
+  {
+   "label": "Voltage",
+   "value": "50 V",
+   "src": "capacitor-html",
+   "line": "ROW: Voltage | 50 V"
+  },
+  {
+   "label": "Tolerance",
+   "value": "20%",
+   "src": "capacitor-html",
+   "line": "ROW: Tolerance | 20%"
+  },
+  {
+   "label": "Operating Temperature",
+   "value": "-40 C - 125 C",
+   "src": "capacitor-html",
+   "line": "ROW: Operating Temperature | -40 C - 125 C"
+  },
+  {
+   "label": "Dimensions",
+   "value": "0.406\" L x 0.406\" W (10.30mm x 10.30mm)",
+   "src": "capacitor-html",
+   "line": "ROW: Dimensions | 0.406\" L x 0.406\" W (10.30mm x 10.30mm)"
+  },
+  {
+   "label": "Warranty",
+   "value": "1 YEAR",
+   "src": "capacitor-html",
+   "line": "ROW: Warranty | 1 YEAR"
+  },
+  {
+   "label": "Minimum Order Quantity",
+   "value": "110 Piece",
+   "src": "capacitor-html",
+   "line": "ROW: Minimum Order Quantity | 110 Piece"
+  },
+  {
+   "label": "Country of Origin",
+   "value": "Made in India",
+   "src": "capacitor-html",
+   "line": "ROW: Country of Origin | Made in India"
+  },
+  {
+   "label": "Wattage",
+   "value": "Any watt",
+   "src": "circuit-board-html",
+   "line": "ROW: Wattage | Any watt"
+  },
+  {
+   "label": "Material",
+   "value": "Aluminum",
+   "src": "circuit-board-html",
+   "line": "ROW: Material | Aluminum"
+  },
+  {
+   "label": "LED Type",
+   "value": "SMD AND TH",
+   "src": "circuit-board-html",
+   "line": "ROW: LED Type | SMD AND TH"
+  },
+  {
+   "label": "Copper Thickness",
+   "value": "1.6 mm",
+   "src": "circuit-board-html",
+   "line": "ROW: Copper Thickness | 1.6 mm"
+  },
+  {
+   "label": "Power",
+   "value": "9 W",
+   "src": "circuit-board-html",
+   "line": "ROW: Power | 9 W"
+  },
+  {
+   "label": "Usage/Application",
+   "value": "Circuit Board",
+   "src": "circuit-board-html",
+   "line": "ROW: Usage/Application | Circuit Board"
+  },
+  {
+   "label": "Copper Thickness",
+   "value": "1 mm",
+   "src": "circuit-board-html",
+   "line": "ROW: Copper Thickness | 1 mm"
+  },
+  {
+   "label": "Thickness",
+   "value": "1.2 mm",
+   "src": "circuit-board-html",
+   "line": "ROW: Thickness | 1.2 mm"
+  },
+  {
+   "label": "Client Type",
+   "value": "Manufacturer",
+   "src": "circuit-board-html",
+   "line": "ROW: Client Type | Manufacturer"
+  },
+  {
+   "label": "Board Type",
+   "value": "Double layered",
+   "src": "circuit-board-html",
+   "line": "ROW: Board Type | Double layered"
+  },
+  {
+   "label": "Usage/Application",
+   "value": "Electronics",
+   "src": "circuit-board-html",
+   "line": "ROW: Usage/Application | Electronics"
+  },
+  {
+   "label": "Board Type",
+   "value": "Double sided",
+   "src": "circuit-board-html",
+   "line": "ROW: Board Type | Double sided"
+  },
+  {
+   "label": "Minimum Order Quantity",
+   "value": "5 Piece",
+   "src": "circuit-board-html",
+   "line": "ROW: Minimum Order Quantity | 5 Piece"
+  },
+  {
+   "label": "Layer Count",
+   "value": "Multilayer",
+   "src": "circuit-board-html",
+   "line": "ROW: Layer Count | Multilayer"
+  },
+  {
+   "label": "Board Type",
+   "value": "Multi layered",
+   "src": "circuit-board-html",
+   "line": "ROW: Board Type | Multi layered"
+  },
+  {
+   "label": "Base Material",
+   "value": "FR4",
+   "src": "circuit-board-html",
+   "line": "ROW: Base Material | FR4"
+  },
+  {
+   "label": "Thickness",
+   "value": "1.6mm",
+   "src": "circuit-board-html",
+   "line": "ROW: Thickness | 1.6mm"
+  },
+  {
+   "label": "Color",
+   "value": "green, blue, red",
+   "src": "circuit-board-html",
+   "line": "ROW: Color | green, blue, red"
+  },
+  {
+   "label": "Dimensions",
+   "value": "350 x 450",
+   "src": "circuit-board-html",
+   "line": "ROW: Dimensions | 350 x 450"
+  },
+  {
+   "label": "Minimum Order Quantity",
+   "value": "10 Piece",
+   "src": "circular-connectors-html",
+   "line": "ROW: Minimum Order Quantity | 10 Piece"
+  },
+  {
+   "label": "Number of Pins",
+   "value": "AS YOUR REFERENCE",
+   "src": "circular-connectors-html",
+   "line": "ROW: Number of Pins | AS YOUR REFERENCE"
+  },
+  {
+   "label": "Pitch Size",
+   "value": "0.5 mm",
+   "src": "circular-connectors-html",
+   "line": "ROW: Pitch Size | 0.5 mm"
+  },
+  {
+   "label": "Connector Type",
+   "value": "Male",
+   "src": "circular-connectors-html",
+   "line": "ROW: Connector Type | Male"
+  },
+  {
+   "label": "Part Number",
+   "value": "Any partn number as your reference",
+   "src": "development-boards-html",
+   "line": "ROW: Part Number | Any partn number as your reference"
+  },
+  {
+   "label": "Flash Memory",
+   "value": "48 KB",
+   "src": "development-boards-html",
+   "line": "ROW: Flash Memory | 48 KB"
+  },
+  {
+   "label": "Mounting Type",
+   "value": "Surface Mount",
+   "src": "development-boards-html",
+   "line": "ROW: Mounting Type | Surface Mount"
+  },
+  {
+   "label": "Material",
+   "value": "FRP",
+   "src": "electronic-appliances-circuit-boards-html",
+   "line": "ROW: Material | FRP"
+  },
+  {
+   "label": "Thickness",
+   "value": "2.5 mm",
+   "src": "electronic-appliances-circuit-boards-html",
+   "line": "ROW: Thickness | 2.5 mm"
+  },
+  {
+   "label": "Client Type",
+   "value": "Automation",
+   "src": "electronic-appliances-circuit-boards-html",
+   "line": "ROW: Client Type | Automation"
+  },
+  {
+   "label": "Brand",
+   "value": "Rapid",
+   "src": "electronic-appliances-circuit-boards-html",
+   "line": "ROW: Brand | Rapid"
+  },
+  {
+   "label": "Current Type",
+   "value": "AC",
+   "src": "electronic-appliances-circuit-boards-html",
+   "line": "ROW: Current Type | AC"
+  },
+  {
+   "label": "Frequency",
+   "value": "50 Hz",
+   "src": "electronic-appliances-circuit-boards-html",
+   "line": "ROW: Frequency | 50 Hz"
+  },
+  {
+   "label": "Material",
+   "value": "Plastic",
+   "src": "electronic-appliances-circuit-boards-html",
+   "line": "ROW: Material | Plastic"
+  },
+  {
+   "label": "Thickness",
+   "value": "4mm",
+   "src": "electronic-appliances-circuit-boards-html",
+   "line": "ROW: Thickness | 4mm"
+  },
+  {
+   "label": "Color",
+   "value": "Green",
+   "src": "electronic-appliances-circuit-boards-html",
+   "line": "ROW: Color | Green"
+  },
+  {
+   "label": "Shape",
+   "value": "Rectangular",
+   "src": "electronic-appliances-circuit-boards-html",
+   "line": "ROW: Shape | Rectangular"
+  },
+  {
+   "label": "Interface Type",
+   "value": "PCI",
+   "src": "gsm-gprs-module-html",
+   "line": "ROW: Interface Type | PCI"
+  },
+  {
+   "label": "Usage/Application",
+   "value": "Industrial",
+   "src": "gsm-gprs-module-html",
+   "line": "ROW: Usage/Application | Industrial"
+  },
+  {
+   "label": "Model Name/Number",
+   "value": "Refurbished GSM GPRS Module EC200UCNAA-N05-SGNSA",
+   "src": "gsm-gprs-module-html",
+   "line": "ROW: Model Name/Number | Refurbished GSM GPRS Module EC200UCNAA-N05-SGNSA"
+  },
+  {
+   "label": "Number Of Ports/Pins",
+   "value": "32",
+   "src": "gsm-gprs-module-html",
+   "line": "ROW: Number Of Ports/Pins | 32"
+  },
+  {
+   "label": "moq",
+   "value": "500",
+   "src": "gsm-gprs-module-html",
+   "line": "ROW: moq | 500"
+  },
+  {
+   "label": "location",
+   "value": "pan india",
+   "src": "gsm-gprs-module-html",
+   "line": "ROW: location | pan india"
+  },
+  {
+   "label": "model 2",
+   "value": "EC200U CN",
+   "src": "gsm-gprs-module-html",
+   "line": "ROW: model 2 | EC200U CN"
+  },
+  {
+   "label": "P/N",
+   "value": "Q1 A6886 EU0201",
+   "src": "gsm-gprs-module-html",
+   "line": "ROW: P/N | Q1 A6886 EU0201"
+  },
+  {
+   "label": "NW",
+   "value": "4.2",
+   "src": "gsm-gprs-module-html",
+   "line": "ROW: NW | 4.2"
+  },
+  {
+   "label": "F/W Ver",
+   "value": "EC200UCNAA-N05-SGNSA",
+   "src": "gsm-gprs-module-html",
+   "line": "ROW: F/W Ver | EC200UCNAA-N05-SGNSA"
+  },
+  {
+   "label": "Key Features",
+   "value": "LTE Cat 1 module optimized for M2M and IoT applications Worldwide LTE, GSM/ GPRS coverage Abundant f",
+   "src": "gsm-gprs-module-html",
+   "line": "ROW: Key Features | LTE Cat 1 module optimized for M2M and IoT applications Worldwide LTE, GSM/ GPRS coverage Abundant f"
+  },
+  {
+   "label": "Havells Led Tube Light",
+   "value": "FR4 1.6mm Single Sided Circuit Boards Exporter & Service Provider from Bengaluru",
+   "src": "havells-led-tube-light-html",
+   "line": "Havells Led Tube Light - FR4 1.6mm Single Sided Circuit Boards Exporter & Service Provider from Bengaluru"
+  },
+  {
+   "label": "Copper Thickness",
+   "value": "1 oz",
+   "src": "havells-led-tube-light-html",
+   "line": "ROW: Copper Thickness | 1 oz"
+  },
+  {
+   "label": "Surface Finish",
+   "value": "Whatever the requirements are",
+   "src": "havells-led-tube-light-html",
+   "line": "ROW: Surface Finish | Whatever the requirements are"
+  },
+  {
+   "label": "Light Color",
+   "value": "Cool White",
+   "src": "havells-led-tube-light-html",
+   "line": "ROW: Light Color | Cool White"
+  },
+  {
+   "label": "Color Temperature",
+   "value": "6500K",
+   "src": "havells-led-tube-light-html",
+   "line": "ROW: Color Temperature | 6500K"
+  },
+  {
+   "label": "Solder Mask",
+   "value": "Green",
+   "src": "havells-led-tube-light-html",
+   "line": "ROW: Solder Mask | Green"
+  },
+  {
+   "label": "Packaging Type",
+   "value": "Box",
+   "src": "havells-led-tube-light-html",
+   "line": "ROW: Packaging Type | Box"
+  },
+  {
+   "label": "Material",
+   "value": "Metal",
+   "src": "havells-led-tube-light-html",
+   "line": "ROW: Material | Metal"
+  },
+  {
+   "label": "Min Hole Size",
+   "value": "0.1mm",
+   "src": "havells-led-tube-light-html",
+   "line": "ROW: Min Hole Size | 0.1mm"
+  },
+  {
+   "label": "Board Thickness",
+   "value": "2.0mm",
+   "src": "havells-led-tube-light-html",
+   "line": "ROW: Board Thickness | 2.0mm"
+  },
+  {
+   "label": "IC Type",
+   "value": "nalog-to-digital converter",
+   "src": "ic-chip-html",
+   "line": "ROW: IC Type | nalog-to-digital converter"
+  },
+  {
+   "label": "Mounting Type",
+   "value": "SMD",
+   "src": "ic-chip-html",
+   "line": "ROW: Mounting Type | SMD"
+  },
+  {
+   "label": "Brand",
+   "value": "Texas Instruments",
+   "src": "ic-chip-html",
+   "line": "ROW: Brand | Texas Instruments"
+  },
+  {
+   "label": "Supply Voltage",
+   "value": "2.7V to 5.5V",
+   "src": "ic-chip-html",
+   "line": "ROW: Supply Voltage | 2.7V to 5.5V"
+  },
+  {
+   "label": "Package Type",
+   "value": "VSSOP-10",
+   "src": "ic-chip-html",
+   "line": "ROW: Package Type | VSSOP-10"
+  },
+  {
+   "label": "Operating Temperature",
+   "value": "-40°C to 125°C",
+   "src": "ic-chip-html",
+   "line": "ROW: Operating Temperature | -40°C to 125°C"
+  },
+  {
+   "label": "Number Of Channels",
+   "value": "2 Channel",
+   "src": "ic-chip-html",
+   "line": "ROW: Number Of Channels | 2 Channel"
+  },
+  {
+   "label": "Op Amp Type",
+   "value": "General Purpose",
+   "src": "ic-chip-html",
+   "line": "ROW: Op Amp Type | General Purpose"
+  },
+  {
+   "label": "Supply Voltage",
+   "value": "±15 V",
+   "src": "ic-chip-html",
+   "line": "ROW: Supply Voltage | ±15 V"
+  },
+  {
+   "label": "Gain-Bandwidth Product",
+   "value": "1 MHz",
+   "src": "ic-chip-html",
+   "line": "ROW: Gain-Bandwidth Product | 1 MHz"
+  },
+  {
+   "label": "Slew Rate",
+   "value": "0.5 V/µs",
+   "src": "ic-chip-html",
+   "line": "ROW: Slew Rate | 0.5 V/µs"
+  },
+  {
+   "label": "Package Type",
+   "value": "SOIC-8",
+   "src": "ic-chip-html",
+   "line": "ROW: Package Type | SOIC-8"
+  },
+  {
+   "label": "Input Offset Voltage",
+   "value": "1–3 mV",
+   "src": "ic-chip-html",
+   "line": "ROW: Input Offset Voltage | 1–3 mV"
+  },
+  {
+   "label": "Input Bias Current",
+   "value": "1–50 nA",
+   "src": "ic-chip-html",
+   "line": "ROW: Input Bias Current | 1–50 nA"
+  },
+  {
+   "label": "Operating Temperature",
+   "value": "−40–85°C",
+   "src": "ic-chip-html",
+   "line": "ROW: Operating Temperature | −40–85°C"
+  },
+  {
+   "label": "Part Number",
+   "value": "LPC2103FBD48",
+   "src": "ic-chip-html",
+   "line": "ROW: Part Number | LPC2103FBD48"
+  },
+  {
+   "label": "IC Type",
+   "value": "Microcontroller (MCU)",
+   "src": "ic-chip-html",
+   "line": "ROW: IC Type | Microcontroller (MCU)"
+  },
+  {
+   "label": "Type",
+   "value": "Microcontroller (MCU)",
+   "src": "ic-chip-html",
+   "line": "ROW: Type | Microcontroller (MCU)"
+  },
+  {
+   "label": "Core Architecture",
+   "value": "ARM7TDMI-S",
+   "src": "ic-chip-html",
+   "line": "ROW: Core Architecture | ARM7TDMI-S"
+  },
+  {
+   "label": "Program Memory Size",
+   "value": "32 KB",
+   "src": "ic-chip-html",
+   "line": "ROW: Program Memory Size | 32 KB"
+  },
+  {
+   "label": "Brand",
+   "value": "NXP",
+   "src": "ic-chip-html",
+   "line": "ROW: Brand | NXP"
+  },
+  {
+   "label": "RAM Size",
+   "value": "8 KB",
+   "src": "ic-chip-html",
+   "line": "ROW: RAM Size | 8 KB"
+  },
+  {
+   "label": "Supply Voltage",
+   "value": "3.3V",
+   "src": "ic-chip-html",
+   "line": "ROW: Supply Voltage | 3.3V"
+  },
+  {
+   "label": "Core Bit Width",
+   "value": "32-Bit",
+   "src": "ic-chip-html",
+   "line": "ROW: Core Bit Width | 32-Bit"
+  },
+  {
+   "label": "Package Type",
+   "value": "Lqfp 48",
+   "src": "ic-chip-html",
+   "line": "ROW: Package Type | Lqfp 48"
+  },
+  {
+   "label": "Pin Count",
+   "value": "48-Pin",
+   "src": "ic-chip-html",
+   "line": "ROW: Pin Count | 48-Pin"
+  },
+  {
+   "label": "Number of Pins",
+   "value": "48-Pin",
+   "src": "ic-chip-html",
+   "line": "ROW: Number of Pins | 48-Pin"
+  },
+  {
+   "label": "Operating Temperature",
+   "value": "-40°C to 85°C",
+   "src": "ic-chip-html",
+   "line": "ROW: Operating Temperature | -40°C to 85°C"
+  },
+  {
+   "label": "Operating Frequency",
+   "value": "72 MHz",
+   "src": "ic-chip-html",
+   "line": "ROW: Operating Frequency | 72 MHz"
+  },
+  {
+   "label": "Interface",
+   "value": "UART",
+   "src": "ic-chip-html",
+   "line": "ROW: Interface | UART"
+  },
+  {
+   "label": "Operating Temperature Range",
+   "value": "-40°C to 85°C",
+   "src": "ic-chip-html",
+   "line": "ROW: Operating Temperature Range | -40°C to 85°C"
+  },
+  {
+   "label": "IC Type",
+   "value": "phototransistor optocoupler",
+   "src": "ic-chip-html",
+   "line": "ROW: IC Type | phototransistor optocoupler"
+  },
+  {
+   "label": "Brand",
+   "value": "EVERLIGHT ELECTRONICS",
+   "src": "ic-chip-html",
+   "line": "ROW: Brand | EVERLIGHT ELECTRONICS"
+  },
+  {
+   "label": "Supply Voltage",
+   "value": "1.8V to 5.5V",
+   "src": "ic-chip-html",
+   "line": "ROW: Supply Voltage | 1.8V to 5.5V"
+  },
+  {
+   "label": "Package Type",
+   "value": "4-SMD",
+   "src": "ic-chip-html",
+   "line": "ROW: Package Type | 4-SMD"
+  },
+  {
+   "label": "IC Type",
+   "value": "serial-in, serial or parallel-out shift register",
+   "src": "ic-chip-html",
+   "line": "ROW: IC Type | serial-in, serial or parallel-out shift register"
+  },
+  {
+   "label": "Package Type",
+   "value": "SOIC",
+   "src": "ic-chip-html",
+   "line": "ROW: Package Type | SOIC"
+  },
+  {
+   "label": "Number of Pins",
+   "value": "16-Pin",
+   "src": "ic-chip-html",
+   "line": "ROW: Number of Pins | 16-Pin"
+  },
+  {
+   "label": "IC Type",
+   "value": "Fast Ethernet PHY Transceiver",
+   "src": "ic-chip-html",
+   "line": "ROW: IC Type | Fast Ethernet PHY Transceiver"
+  },
+  {
+   "label": "Brand",
+   "value": "IC plus",
+   "src": "ic-chip-html",
+   "line": "ROW: Brand | IC plus"
+  },
+  {
+   "label": "IC Type",
+   "value": "CAN Transceiver",
+   "src": "ic-chip-html",
+   "line": "ROW: IC Type | CAN Transceiver"
+  },
+  {
+   "label": "Number of Pins",
+   "value": "8-Pin",
+   "src": "ic-chip-html",
+   "line": "ROW: Number of Pins | 8-Pin"
+  },
+  {
+   "label": "IC Type",
+   "value": "multiplexer/demultiplexer",
+   "src": "ic-chip-html",
+   "line": "ROW: IC Type | multiplexer/demultiplexer"
+  },
+  {
+   "label": "Supply Voltage",
+   "value": "3 V to 18 V (Recommended), up to 20 V absolute maximum",
+   "src": "ic-chip-html",
+   "line": "ROW: Supply Voltage | 3 V to 18 V (Recommended), up to 20 V absolute maximum"
+  },
+  {
+   "label": "Package Type",
+   "value": "Soic 24",
+   "src": "ic-chip-html",
+   "line": "ROW: Package Type | Soic 24"
+  },
+  {
+   "label": "IC Type",
+   "value": "Analog-to-Digital Converter (ADC)",
+   "src": "ic-chip-html",
+   "line": "ROW: IC Type | Analog-to-Digital Converter (ADC)"
+  },
+  {
+   "label": "Brand",
+   "value": "Cirrus Logic",
+   "src": "ic-chip-html",
+   "line": "ROW: Brand | Cirrus Logic"
+  },
+  {
+   "label": "Supply Voltage",
+   "value": "4.5V to 5.5V",
+   "src": "ic-chip-html",
+   "line": "ROW: Supply Voltage | 4.5V to 5.5V"
+  },
+  {
+   "label": "Interface",
+   "value": "SPI",
+   "src": "ic-chip-html",
+   "line": "ROW: Interface | SPI"
+  },
+  {
+   "label": "Minimum Order Quantity",
+   "value": "5000 Piece",
+   "src": "ic-chip-html",
+   "line": "ROW: Minimum Order Quantity | 5000 Piece"
+  },
+  {
+   "label": "Part Number",
+   "value": "MIC M7",
+   "src": "ic-chip-html",
+   "line": "ROW: Part Number | MIC M7"
+  },
+  {
+   "label": "Voltage",
+   "value": "1000 V",
+   "src": "ic-chip-html",
+   "line": "ROW: Voltage | 1000 V"
+  },
+  {
+   "label": "Average Rectified Current",
+   "value": "1 A",
+   "src": "ic-chip-html",
+   "line": "ROW: Average Rectified Current | 1 A"
+  },
+  {
+   "label": "Reverse Voltage",
+   "value": "1000 V",
+   "src": "ic-chip-html",
+   "line": "ROW: Reverse Voltage | 1000 V"
+  },
+  {
+   "label": "Recovery Type",
+   "value": "Standard Recovery",
+   "src": "ic-chip-html",
+   "line": "ROW: Recovery Type | Standard Recovery"
+  },
+  {
+   "label": "Forward Voltage",
+   "value": "1.1 V",
+   "src": "ic-chip-html",
+   "line": "ROW: Forward Voltage | 1.1 V"
+  },
+  {
+   "label": "Package/Case",
+   "value": "SMA (DO-214AC)",
+   "src": "ic-chip-html",
+   "line": "ROW: Package/Case | SMA (DO-214AC)"
+  },
+  {
+   "label": "Recovery Time",
+   "value": "5 ns",
+   "src": "ic-chip-html",
+   "line": "ROW: Recovery Time | 5 ns"
+  },
+  {
+   "label": "Reverse Leakage Current",
+   "value": "5 µA",
+   "src": "ic-chip-html",
+   "line": "ROW: Reverse Leakage Current | 5 µA"
+  },
+  {
+   "label": "MIC M7",
+   "value": "1N4007 1A 1000V Diode DO-214AC SMD Package",
+   "src": "ic-chip-html",
+   "line": "MIC M7 – 1N4007 1A 1000V Diode DO-214AC SMD Package"
+  },
+  {
+   "label": "Voltage",
+   "value": "DC Reverse (Vr) (Max): 1000 V",
+   "src": "ic-chip-html",
+   "line": "Voltage – DC Reverse (Vr) (Max): 1000 V"
+  },
+  {
+   "label": "Current",
+   "value": "Average Rectified (Io): 1A",
+   "src": "ic-chip-html",
+   "line": "Current – Average Rectified (Io): 1A"
+  },
+  {
+   "label": "Operating Temperature",
+   "value": "Junction: -55°C to +125°C",
+   "src": "ic-chip-html",
+   "line": "Operating Temperature – Junction: -55°C to +125°C"
+  },
+  {
+   "label": "IC Type",
+   "value": "ADC",
+   "src": "integrated-circuits-html",
+   "line": "ROW: IC Type | ADC"
+  },
+  {
+   "label": "Number of Pins",
+   "value": "20",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Number of Pins | 20"
+  },
+  {
+   "label": "Mounting Type",
+   "value": "Surface Mount (SMD)",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Mounting Type | Surface Mount (SMD)"
+  },
+  {
+   "label": "Brand",
+   "value": "CIRRUS",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Brand | CIRRUS"
+  },
+  {
+   "label": "Package Type",
+   "value": "SSOP-20",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Package Type | SSOP-20"
+  },
+  {
+   "label": "Supply Voltage",
+   "value": "5V",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Supply Voltage | 5V"
+  },
+  {
+   "label": "IC Type",
+   "value": "Serial-In, Parallel-Out (SIPO) shift register",
+   "src": "integrated-circuits-html",
+   "line": "ROW: IC Type | Serial-In, Parallel-Out (SIPO) shift register"
+  },
+  {
+   "label": "Number of Pins",
+   "value": "16",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Number of Pins | 16"
+  },
+  {
+   "label": "Mounting Type",
+   "value": "Through-Hole",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Mounting Type | Through-Hole"
+  },
+  {
+   "label": "Package Type",
+   "value": "DIP",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Package Type | DIP"
+  },
+  {
+   "label": "IC Type",
+   "value": "non-inverting buffer and line driver",
+   "src": "integrated-circuits-html",
+   "line": "ROW: IC Type | non-inverting buffer and line driver"
+  },
+  {
+   "label": "Package Type",
+   "value": "TSSOP",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Package Type | TSSOP"
+  },
+  {
+   "label": "IC Type",
+   "value": "Octal D-Type Flip-Flop with 3-State Outputs",
+   "src": "integrated-circuits-html",
+   "line": "ROW: IC Type | Octal D-Type Flip-Flop with 3-State Outputs"
+  },
+  {
+   "label": "Supply Voltage",
+   "value": "+/-5V",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Supply Voltage | +/-5V"
+  },
+  {
+   "label": "IC Type",
+   "value": "1-cell Lithium-Ion/Lithium-Polymer battery protection IC",
+   "src": "integrated-circuits-html",
+   "line": "ROW: IC Type | 1-cell Lithium-Ion/Lithium-Polymer battery protection IC"
+  },
+  {
+   "label": "Number of Pins",
+   "value": "6",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Number of Pins | 6"
+  },
+  {
+   "label": "Brand",
+   "value": "Fortune semiconductor",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Brand | Fortune semiconductor"
+  },
+  {
+   "label": "Package Type",
+   "value": "SOT-23",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Package Type | SOT-23"
+  },
+  {
+   "label": "IC Type",
+   "value": "Real-Time Clock (RTC) IC",
+   "src": "integrated-circuits-html",
+   "line": "ROW: IC Type | Real-Time Clock (RTC) IC"
+  },
+  {
+   "label": "Number of Pins",
+   "value": "8",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Number of Pins | 8"
+  },
+  {
+   "label": "Operating Temperature",
+   "value": "0°C to 70°C",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Operating Temperature | 0°C to 70°C"
+  },
+  {
+   "label": "Interface",
+   "value": "I2C",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Interface | I2C"
+  },
+  {
+   "label": "IC Type",
+   "value": ": USB Host/File Management Controller",
+   "src": "integrated-circuits-html",
+   "line": "ROW: IC Type | : USB Host/File Management Controller"
+  },
+  {
+   "label": "Number of Pins",
+   "value": "28",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Number of Pins | 28"
+  },
+  {
+   "label": "Brand",
+   "value": "WCH",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Brand | WCH"
+  },
+  {
+   "label": "Package Type",
+   "value": "SSOP-28",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Package Type | SSOP-28"
+  },
+  {
+   "label": "IC Type",
+   "value": "Transceiver",
+   "src": "integrated-circuits-html",
+   "line": "ROW: IC Type | Transceiver"
+  },
+  {
+   "label": "Interface",
+   "value": "RS-485",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Interface | RS-485"
+  },
+  {
+   "label": "Part Number",
+   "value": "LP2950CDT-5.0RKG",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Part Number | LP2950CDT-5.0RKG"
+  },
+  {
+   "label": "Output Voltage",
+   "value": "5 V",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Output Voltage | 5 V"
+  },
+  {
+   "label": "Output Current",
+   "value": "100 mA",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Output Current | 100 mA"
+  },
+  {
+   "label": "Input Voltage",
+   "value": "6 V",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Input Voltage | 6 V"
+  },
+  {
+   "label": "Dropout Voltage",
+   "value": "1.2 V",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Dropout Voltage | 1.2 V"
+  },
+  {
+   "label": "PSSR",
+   "value": "49dB",
+   "src": "integrated-circuits-html",
+   "line": "ROW: PSSR | 49dB"
+  },
+  {
+   "label": "Manufacturer",
+   "value": "Onsemi",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Manufacturer | Onsemi"
+  },
+  {
+   "label": "Part Number",
+   "value": "LM2940T",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Part Number | LM2940T"
+  },
+  {
+   "label": "Output Current",
+   "value": "EXCESS OF 1A",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Output Current | EXCESS OF 1A"
+  },
+  {
+   "label": "Input Voltage",
+   "value": "6V TO 25V",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Input Voltage | 6V TO 25V"
+  },
+  {
+   "label": "Dropout Voltage",
+   "value": "0.45 V",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Dropout Voltage | 0.45 V"
+  },
+  {
+   "label": "Output Voltage",
+   "value": "Fixed options including 5 V, 8 V, 9 V, 10 V, and 12 V",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Output Voltage | Fixed options including 5 V, 8 V, 9 V, 10 V, and 12 V"
+  },
+  {
+   "label": "Minimum Order Quantity",
+   "value": "100 Piece",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Minimum Order Quantity | 100 Piece"
+  },
+  {
+   "label": "Number Of Pins",
+   "value": "8 Pin",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Number Of Pins | 8 Pin"
+  },
+  {
+   "label": "Package Type",
+   "value": "SOP",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Package Type | SOP"
+  },
+  {
+   "label": "IC Type",
+   "value": "LED DRIVER",
+   "src": "integrated-circuits-html",
+   "line": "ROW: IC Type | LED DRIVER"
+  },
+  {
+   "label": "Supply Voltage",
+   "value": "+/-15V",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Supply Voltage | +/-15V"
+  },
+  {
+   "label": "Interface",
+   "value": "RS-485/RS-422",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Interface | RS-485/RS-422"
+  },
+  {
+   "label": "Number of Channels",
+   "value": "1 Transmit (Tx) Channel and 1 Receive (Rx) Channel.",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Number of Channels | 1 Transmit (Tx) Channel and 1 Receive (Rx) Channel."
+  },
+  {
+   "label": "Max Data Rate",
+   "value": "500 kbps",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Max Data Rate | 500 kbps"
+  },
+  {
+   "label": "Supply Voltage",
+   "value": "3V to 5.5V",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Supply Voltage | 3V to 5.5V"
+  },
+  {
+   "label": "Duplex Mode",
+   "value": "Half-Duplex",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Duplex Mode | Half-Duplex"
+  },
+  {
+   "label": "Function",
+   "value": "Single-channel 16:1 multiplexer / 1:16 demultiplexer.",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Function | Single-channel 16:1 multiplexer / 1:16 demultiplexer."
+  },
+  {
+   "label": "Interface",
+   "value": "4 digital select pins, 1 enable pin, and 1 common analog/digital pin.",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Interface | 4 digital select pins, 1 enable pin, and 1 common analog/digital pin."
+  },
+  {
+   "label": "Supply Voltage",
+   "value": "2v to 6v",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Supply Voltage | 2v to 6v"
+  },
+  {
+   "label": "Max Clock Frequency",
+   "value": "Upto 89 MHz",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Max Clock Frequency | Upto 89 MHz"
+  },
+  {
+   "label": "Operating Temperature",
+   "value": "–55°C to +125°C.",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Operating Temperature | –55°C to +125°C."
+  },
+  {
+   "label": "RoHS Status",
+   "value": "RoHS Compliant",
+   "src": "integrated-circuits-html",
+   "line": "ROW: RoHS Status | RoHS Compliant"
+  },
+  {
+   "label": "Memory Density",
+   "value": "256 Kbit",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Memory Density | 256 Kbit"
+  },
+  {
+   "label": "Supply Voltage",
+   "value": "2.5–5.5 V",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Supply Voltage | 2.5–5.5 V"
+  },
+  {
+   "label": "Memory Organization",
+   "value": "32K × 8",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Memory Organization | 32K × 8"
+  },
+  {
+   "label": "Write Cycle Endurance",
+   "value": "1M cycles",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Write Cycle Endurance | 1M cycles"
+  },
+  {
+   "label": "Data Retention",
+   "value": "100 years",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Data Retention | 100 years"
+  },
+  {
+   "label": "Manufacturer",
+   "value": "Microchip",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Manufacturer | Microchip"
+  },
+  {
+   "label": "IC Type",
+   "value": "DC to DC",
+   "src": "integrated-circuits-html",
+   "line": "ROW: IC Type | DC to DC"
+  },
+  {
+   "label": "Package Type",
+   "value": "SOP-8",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Package Type | SOP-8"
+  },
+  {
+   "label": "Brand",
+   "value": "UTC",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Brand | UTC"
+  },
+  {
+   "label": "Part Number",
+   "value": "IR2184PBF",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Part Number | IR2184PBF"
+  },
+  {
+   "label": "Motor Supply Voltage",
+   "value": "10V to 20V",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Motor Supply Voltage | 10V to 20V"
+  },
+  {
+   "label": "Output Current",
+   "value": "1.5 A",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Output Current | 1.5 A"
+  },
+  {
+   "label": "Interface",
+   "value": "CMOS / TTL Compatible Logic",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Interface | CMOS / TTL Compatible Logic"
+  },
+  {
+   "label": "Output Configuration",
+   "value": "Half Bridge",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Output Configuration | Half Bridge"
+  },
+  {
+   "label": "Motor Type",
+   "value": "MOSFET / IGBT Driver",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Motor Type | MOSFET / IGBT Driver"
+  },
+  {
+   "label": "Function",
+   "value": "Control and Power Stage, Driver - Fully Integrated",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Function | Control and Power Stage, Driver - Fully Integrated"
+  },
+  {
+   "label": "Application",
+   "value": "General Purpose",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Application | General Purpose"
+  },
+  {
+   "label": "Manufacturer",
+   "value": "Infineon",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Manufacturer | Infineon"
+  },
+  {
+   "label": "Part Number",
+   "value": "DRV8833PWPR",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Part Number | DRV8833PWPR"
+  },
+  {
+   "label": "Motor Supply Voltage",
+   "value": "2.7V to 10.8V",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Motor Supply Voltage | 2.7V to 10.8V"
+  },
+  {
+   "label": "Output Current",
+   "value": "2 A",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Output Current | 2 A"
+  },
+  {
+   "label": "Interface",
+   "value": "PWM, Logic",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Interface | PWM, Logic"
+  },
+  {
+   "label": "Output Configuration",
+   "value": "Half Bridge (2)",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Output Configuration | Half Bridge (2)"
+  },
+  {
+   "label": "Motor Type",
+   "value": "DC Motor, Stepper Motor",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Motor Type | DC Motor, Stepper Motor"
+  },
+  {
+   "label": "Function",
+   "value": "Controller - Commutation",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Function | Controller - Commutation"
+  },
+  {
+   "label": "Manufacturer",
+   "value": "Texas Instruments",
+   "src": "integrated-circuits-html",
+   "line": "ROW: Manufacturer | Texas Instruments"
+  },
+  {
+   "label": "Minimum Order Quantity",
+   "value": "1 Piece",
+   "src": "led-string-light-html",
+   "line": "ROW: Minimum Order Quantity | 1 Piece"
+  },
+  {
+   "label": "Sensor Type",
+   "value": "Daylight Sensor",
+   "src": "led-string-light-html",
+   "line": "ROW: Sensor Type | Daylight Sensor"
+  },
+  {
+   "label": "Type",
+   "value": "Light Sensor",
+   "src": "led-string-light-html",
+   "line": "ROW: Type | Light Sensor"
+  },
+  {
+   "label": "Application",
+   "value": "Outdoor Lighting",
+   "src": "led-string-light-html",
+   "line": "ROW: Application | Outdoor Lighting"
+  },
+  {
+   "label": "Output Type",
+   "value": "Digital",
+   "src": "led-string-light-html",
+   "line": "ROW: Output Type | Digital"
+  },
+  {
+   "label": "Power Source",
+   "value": "220-240 V AC",
+   "src": "led-string-light-html",
+   "line": "ROW: Power Source | 220-240 V AC"
+  },
+  {
+   "label": "Power Frequency",
+   "value": "50 Hz",
+   "src": "led-string-light-html",
+   "line": "ROW: Power Frequency | 50 Hz"
+  },
+  {
+   "label": "Power Supply",
+   "value": "24 V DC",
+   "src": "led-string-light-html",
+   "line": "ROW: Power Supply | 24 V DC"
+  },
+  {
+   "label": "Mounting Type",
+   "value": "Panel Mount",
+   "src": "led-string-light-html",
+   "line": "ROW: Mounting Type | Panel Mount"
+  },
+  {
+   "label": "Brand",
+   "value": "Confluence",
+   "src": "led-string-light-html",
+   "line": "ROW: Brand | Confluence"
+  },
+  {
+   "label": "Thickness",
+   "value": "2.0mm",
+   "src": "metal-core-pcb-html",
+   "line": "ROW: Thickness | 2.0mm"
+  },
+  {
+   "label": "Board Thickness",
+   "value": "4mm",
+   "src": "metal-core-pcb-html",
+   "line": "ROW: Board Thickness | 4mm"
+  },
+  {
+   "label": "Copper Thickness",
+   "value": "30 microns",
+   "src": "metal-core-pcb-html",
+   "line": "ROW: Copper Thickness | 30 microns"
+  },
+  {
+   "label": "Usage/Application",
+   "value": "LED Lighting",
+   "src": "metal-core-pcb-html",
+   "line": "ROW: Usage/Application | LED Lighting"
+  },
+  {
+   "label": "No. of Layers",
+   "value": "2",
+   "src": "metal-core-pcb-html",
+   "line": "ROW: No. of Layers | 2"
+  },
+  {
+   "label": "Thickness",
+   "value": "0.8mm",
+   "src": "metal-core-pcb-html",
+   "line": "ROW: Thickness | 0.8mm"
+  },
+  {
+   "label": "Microchip Microcontroller",
+   "value": "Integrated-Circuits-Atmega8a-Au-Microchip-Technology-Atmel-125x125 Exporter & Service Provider from Bengaluru",
+   "src": "microchip-microcontroller-html",
+   "line": "Microchip Microcontroller - Integrated-Circuits-Atmega8a-Au-Microchip-Technology-Atmel-125x125 Exporter & Service Provider from Bengaluru"
+  },
+  {
+   "label": "Minimum Order Quantity",
+   "value": "1000 Piece",
+   "src": "microcontroller-html",
+   "line": "ROW: Minimum Order Quantity | 1000 Piece"
+  },
+  {
+   "label": "Core Size",
+   "value": "16 Bit",
+   "src": "microcontroller-html",
+   "line": "ROW: Core Size | 16 Bit"
+  },
+  {
+   "label": "Brand",
+   "value": "ST",
+   "src": "microcontroller-html",
+   "line": "ROW: Brand | ST"
+  },
+  {
+   "label": "RAM Size",
+   "value": "12KB",
+   "src": "microcontroller-html",
+   "line": "ROW: RAM Size | 12KB"
+  },
+  {
+   "label": "ADC Resolution",
+   "value": "12 BIT",
+   "src": "microcontroller-html",
+   "line": "ROW: ADC Resolution | 12 BIT"
+  },
+  {
+   "label": "Package Type",
+   "value": "SMT",
+   "src": "microcontroller-html",
+   "line": "ROW: Package Type | SMT"
+  },
+  {
+   "label": "Part Number",
+   "value": "STM32F103C8T6",
+   "src": "microcontroller-html",
+   "line": "ROW: Part Number | STM32F103C8T6"
+  },
+  {
+   "label": "Dimensions",
+   "value": "7MM",
+   "src": "microcontroller-html",
+   "line": "ROW: Dimensions | 7MM"
+  },
+  {
+   "label": "Mounting Type",
+   "value": "SMT",
+   "src": "microcontroller-html",
+   "line": "ROW: Mounting Type | SMT"
+  },
+  {
+   "label": "Pin Count",
+   "value": "LQFP-48",
+   "src": "microcontroller-html",
+   "line": "ROW: Pin Count | LQFP-48"
+  },
+  {
+   "label": "Part Number",
+   "value": "MS51PC0AE",
+   "src": "microcontroller-html",
+   "line": "ROW: Part Number | MS51PC0AE"
+  },
+  {
+   "label": "Core Architecture",
+   "value": "8051 (1T Core)",
+   "src": "microcontroller-html",
+   "line": "ROW: Core Architecture | 8051 (1T Core)"
+  },
+  {
+   "label": "RAM Size",
+   "value": "2 KB",
+   "src": "microcontroller-html",
+   "line": "ROW: RAM Size | 2 KB"
+  },
+  {
+   "label": "Core Bit Width",
+   "value": "8-Bit",
+   "src": "microcontroller-html",
+   "line": "ROW: Core Bit Width | 8-Bit"
+  },
+  {
+   "label": "Package Type",
+   "value": "32-LQFP",
+   "src": "microcontroller-html",
+   "line": "ROW: Package Type | 32-LQFP"
+  },
+  {
+   "label": "Connectivity",
+   "value": "UART/USART, SPI, I2C",
+   "src": "microcontroller-html",
+   "line": "ROW: Connectivity | UART/USART, SPI, I2C"
+  },
+  {
+   "label": "Operating Frequency",
+   "value": "20 MHz",
+   "src": "microcontroller-html",
+   "line": "ROW: Operating Frequency | 20 MHz"
+  },
+  {
+   "label": "Operating Temperature Range",
+   "value": "-40°C to 105°C",
+   "src": "microcontroller-html",
+   "line": "ROW: Operating Temperature Range | -40°C to 105°C"
+  },
+  {
+   "label": "Part Number",
+   "value": "MG82F6D17AE20",
+   "src": "microcontroller-html",
+   "line": "ROW: Part Number | MG82F6D17AE20"
+  },
+  {
+   "label": "Core Architecture",
+   "value": "8051",
+   "src": "microcontroller-html",
+   "line": "ROW: Core Architecture | 8051"
+  },
+  {
+   "label": "Program Memory Size",
+   "value": "16 KB",
+   "src": "microcontroller-html",
+   "line": "ROW: Program Memory Size | 16 KB"
+  },
+  {
+   "label": "RAM Size",
+   "value": "256B",
+   "src": "microcontroller-html",
+   "line": "ROW: RAM Size | 256B"
+  },
+  {
+   "label": "Package Type",
+   "value": "DIP-20",
+   "src": "microcontroller-html",
+   "line": "ROW: Package Type | DIP-20"
+  },
+  {
+   "label": "Connectivity",
+   "value": "SPI, I2C, UART/USART",
+   "src": "microcontroller-html",
+   "line": "ROW: Connectivity | SPI, I2C, UART/USART"
+  },
+  {
+   "label": "Mounting Type",
+   "value": "Through Hole",
+   "src": "microcontroller-html",
+   "line": "ROW: Mounting Type | Through Hole"
+  },
+  {
+   "label": "Part Number",
+   "value": "MPC89E515AE",
+   "src": "microcontroller-html",
+   "line": "ROW: Part Number | MPC89E515AE"
+  },
+  {
+   "label": "Core Architecture",
+   "value": "80C51 / 8051",
+   "src": "microcontroller-html",
+   "line": "ROW: Core Architecture | 80C51 / 8051"
+  },
+  {
+   "label": "Program Memory Size",
+   "value": "64 KB",
+   "src": "microcontroller-html",
+   "line": "ROW: Program Memory Size | 64 KB"
+  },
+  {
+   "label": "RAM Size",
+   "value": "256 Bytes + 1024 Bytes Auxiliary RAM",
+   "src": "microcontroller-html",
+   "line": "ROW: RAM Size | 256 Bytes + 1024 Bytes Auxiliary RAM"
+  },
+  {
+   "label": "Package Type",
+   "value": "DIP-40",
+   "src": "microcontroller-html",
+   "line": "ROW: Package Type | DIP-40"
+  },
+  {
+   "label": "Connectivity",
+   "value": "UART/USART",
+   "src": "microcontroller-html",
+   "line": "ROW: Connectivity | UART/USART"
+  },
+  {
+   "label": "Operating Frequency",
+   "value": "48 MHz",
+   "src": "microcontroller-html",
+   "line": "ROW: Operating Frequency | 48 MHz"
+  },
+  {
+   "label": "Part Number",
+   "value": "MS51FC0AE",
+   "src": "microcontroller-html",
+   "line": "ROW: Part Number | MS51FC0AE"
+  },
+  {
+   "label": "Package Type",
+   "value": "20-TSSOP",
+   "src": "microcontroller-html",
+   "line": "ROW: Package Type | 20-TSSOP"
+  },
+  {
+   "label": "Part Number",
+   "value": "MS51FB9AE",
+   "src": "microcontroller-html",
+   "line": "ROW: Part Number | MS51FB9AE"
+  },
+  {
+   "label": "Core Architecture",
+   "value": "8051(1T core)",
+   "src": "microcontroller-html",
+   "line": "ROW: Core Architecture | 8051(1T core)"
+  },
+  {
+   "label": "RAM Size",
+   "value": "1 KB",
+   "src": "microcontroller-html",
+   "line": "ROW: RAM Size | 1 KB"
+  },
+  {
+   "label": "Part Number",
+   "value": "MG87FE52AE",
+   "src": "microcontroller-html",
+   "line": "ROW: Part Number | MG87FE52AE"
+  },
+  {
+   "label": "Core Architecture",
+   "value": "(8051) silicon architecture",
+   "src": "microcontroller-html",
+   "line": "ROW: Core Architecture | (8051) silicon architecture"
+  },
+  {
+   "label": "Program Memory Size",
+   "value": "8 KB",
+   "src": "microcontroller-html",
+   "line": "ROW: Program Memory Size | 8 KB"
+  },
+  {
+   "label": "Package Type",
+   "value": "PDIP-40",
+   "src": "microcontroller-html",
+   "line": "ROW: Package Type | PDIP-40"
+  },
+  {
+   "label": "Operating Frequency",
+   "value": "32 MHz",
+   "src": "microcontroller-html",
+   "line": "ROW: Operating Frequency | 32 MHz"
+  },
+  {
+   "label": "Core Size",
+   "value": "8 Bit",
+   "src": "microcontroller-html",
+   "line": "ROW: Core Size | 8 Bit"
+  },
+  {
+   "label": "Core Architecture",
+   "value": "AVR ENHANCED RISC",
+   "src": "microcontroller-html",
+   "line": "ROW: Core Architecture | AVR ENHANCED RISC"
+  },
+  {
+   "label": "Part Number",
+   "value": "ATMEGA328P-PU-ND",
+   "src": "microcontroller-html",
+   "line": "ROW: Part Number | ATMEGA328P-PU-ND"
+  },
+  {
+   "label": "Program Memory Size",
+   "value": "32KB",
+   "src": "microcontroller-html",
+   "line": "ROW: Program Memory Size | 32KB"
+  },
+  {
+   "label": "RAM Size",
+   "value": "2K x 8",
+   "src": "microcontroller-html",
+   "line": "ROW: RAM Size | 2K x 8"
+  },
+  {
+   "label": "Pin Count",
+   "value": "28",
+   "src": "microcontroller-html",
+   "line": "ROW: Pin Count | 28"
+  },
+  {
+   "label": "Package Type",
+   "value": "28 PDIP",
+   "src": "microcontroller-html",
+   "line": "ROW: Package Type | 28 PDIP"
+  },
+  {
+   "label": "Maximum Operating Supply Voltage",
+   "value": "1.8V ~ 5.5V",
+   "src": "microcontroller-html",
+   "line": "ROW: Maximum Operating Supply Voltage | 1.8V ~ 5.5V"
+  },
+  {
+   "label": "Mounting Type",
+   "value": "DIP",
+   "src": "microcontroller-html",
+   "line": "ROW: Mounting Type | DIP"
+  },
+  {
+   "label": "Brand",
+   "value": "ATMEL",
+   "src": "microcontroller-html",
+   "line": "ROW: Brand | ATMEL"
+  },
+  {
+   "label": "Maximum Operating Temperature",
+   "value": "-40 DegreeC ~ 85 DegreeC (TA)",
+   "src": "microcontroller-html",
+   "line": "ROW: Maximum Operating Temperature | -40 DegreeC ~ 85 DegreeC (TA)"
+  },
+  {
+   "label": "Part Number",
+   "value": "STM32F407VET6",
+   "src": "microcontroller-html",
+   "line": "ROW: Part Number | STM32F407VET6"
+  },
+  {
+   "label": "Core Architecture",
+   "value": "ARM Cortex M4",
+   "src": "microcontroller-html",
+   "line": "ROW: Core Architecture | ARM Cortex M4"
+  },
+  {
+   "label": "Program Memory Size",
+   "value": "512 KB",
+   "src": "microcontroller-html",
+   "line": "ROW: Program Memory Size | 512 KB"
+  },
+  {
+   "label": "RAM Size",
+   "value": "192 KB",
+   "src": "microcontroller-html",
+   "line": "ROW: RAM Size | 192 KB"
+  },
+  {
+   "label": "Package Type",
+   "value": "100-LQFP",
+   "src": "microcontroller-html",
+   "line": "ROW: Package Type | 100-LQFP"
+  },
+  {
+   "label": "Core Size",
+   "value": "32 Bit",
+   "src": "microcontroller-html",
+   "line": "ROW: Core Size | 32 Bit"
+  },
+  {
+   "label": "Operating Frequency",
+   "value": "170 MHz",
+   "src": "microcontroller-html",
+   "line": "ROW: Operating Frequency | 170 MHz"
+  },
+  {
+   "label": "Mounting Type",
+   "value": "Circuit Board Mounted AND IC",
+   "src": "microcontroller-html",
+   "line": "ROW: Mounting Type | Circuit Board Mounted AND IC"
+  },
+  {
+   "label": "Color",
+   "value": "Black",
+   "src": "microcontroller-html",
+   "line": "ROW: Color | Black"
+  },
+  {
+   "label": "Shape",
+   "value": "Square",
+   "src": "microcontroller-html",
+   "line": "ROW: Shape | Square"
+  },
+  {
+   "label": "Brand",
+   "value": "ST MAKE",
+   "src": "microcontroller-html",
+   "line": "ROW: Brand | ST MAKE"
+  },
+  {
+   "label": "RAM Size",
+   "value": "20KB",
+   "src": "microcontroller-html",
+   "line": "ROW: RAM Size | 20KB"
+  },
+  {
+   "label": "Package Type",
+   "value": "TRAY, REEL",
+   "src": "microcontroller-html",
+   "line": "ROW: Package Type | TRAY, REEL"
+  },
+  {
+   "label": "Part Number",
+   "value": "STM32F10C8T6",
+   "src": "microcontroller-html",
+   "line": "ROW: Part Number | STM32F10C8T6"
+  },
+  {
+   "label": "Dimensions",
+   "value": "10MM",
+   "src": "microcontroller-html",
+   "line": "ROW: Dimensions | 10MM"
+  },
+  {
+   "label": "Lighting Type",
+   "value": "LED",
+   "src": "motion-sensor-light-html",
+   "line": "ROW: Lighting Type | LED"
+  },
+  {
+   "label": "Potentiometer Type",
+   "value": "Linear",
+   "src": "new-items-html",
+   "line": "ROW: Potentiometer Type | Linear"
+  },
+  {
+   "label": "Number Of Turns",
+   "value": "10",
+   "src": "new-items-html",
+   "line": "ROW: Number Of Turns | 10"
+  },
+  {
+   "label": "Resistance Range",
+   "value": "50 k",
+   "src": "new-items-html",
+   "line": "ROW: Resistance Range | 50 k"
+  },
+  {
+   "label": "Brand",
+   "value": "Bourns",
+   "src": "new-items-html",
+   "line": "ROW: Brand | Bourns"
+  },
+  {
+   "label": "Voltage",
+   "value": "Doesn't have a voltage source",
+   "src": "new-items-html",
+   "line": "ROW: Voltage | Doesn't have a voltage source"
+  },
+  {
+   "label": "Power Rating",
+   "value": "2 watt",
+   "src": "new-items-html",
+   "line": "ROW: Power Rating | 2 watt"
+  },
+  {
+   "label": "Number Of Turns",
+   "value": "10 turn",
+   "src": "new-items-html",
+   "line": "ROW: Number Of Turns | 10 turn"
+  },
+  {
+   "label": "Construction Type",
+   "value": "Wire Wound",
+   "src": "new-items-html",
+   "line": "ROW: Construction Type | Wire Wound"
+  },
+  {
+   "label": "Resistance Range",
+   "value": "200 kohm",
+   "src": "new-items-html",
+   "line": "ROW: Resistance Range | 200 kohm"
+  },
+  {
+   "label": "Voltage",
+   "value": "No voltage source",
+   "src": "new-items-html",
+   "line": "ROW: Voltage | No voltage source"
+  },
+  {
+   "label": "Power Rating",
+   "value": "2 W",
+   "src": "new-items-html",
+   "line": "ROW: Power Rating | 2 W"
+  },
+  {
+   "label": "PCB Type",
+   "value": "Rigid Flex, Single Layer, Double Layer, Multilayer",
+   "src": "pcb-designing-service-html",
+   "line": "ROW: PCB Type | Rigid Flex, Single Layer, Double Layer, Multilayer"
+  },
+  {
+   "label": "Type of PCB",
+   "value": "Multi Layer PCB",
+   "src": "pcb-designing-service-html",
+   "line": "ROW: Type of PCB | Multi Layer PCB"
+  },
+  {
+   "label": "Industry Served",
+   "value": "Telecom, Industrial, Automotive, IoT, Consumer, Medical",
+   "src": "pcb-designing-service-html",
+   "line": "ROW: Industry Served | Telecom, Industrial, Automotive, IoT, Consumer, Medical"
+  },
+  {
+   "label": "EDA Design Tool",
+   "value": "KiCad",
+   "src": "pcb-designing-service-html",
+   "line": "ROW: EDA Design Tool | KiCad"
+  },
+  {
+   "label": "Service Location",
+   "value": "Bangalore",
+   "src": "pcb-designing-service-html",
+   "line": "ROW: Service Location | Bangalore"
+  },
+  {
+   "label": "PCB Layers",
+   "value": "All layer",
+   "src": "pcb-designing-service-html",
+   "line": "ROW: PCB Layers | All layer"
+  },
+  {
+   "label": "Electronics Design Service",
+   "value": "Schematic + PCB, Redesign, PCB Only",
+   "src": "pcb-designing-service-html",
+   "line": "ROW: Electronics Design Service | Schematic + PCB, Redesign, PCB Only"
+  },
+  {
+   "label": "PCB Design Deliverables",
+   "value": "PDF, BOM, Assembly File, Gerber",
+   "src": "pcb-designing-service-html",
+   "line": "ROW: PCB Design Deliverables | PDF, BOM, Assembly File, Gerber"
+  },
+  {
+   "label": "Prototype Support",
+   "value": "Proto Build",
+   "src": "pcb-designing-service-html",
+   "line": "ROW: Prototype Support | Proto Build"
+  },
+  {
+   "label": "Service Mode",
+   "value": "Offline and online",
+   "src": "pcb-designing-service-html",
+   "line": "ROW: Service Mode | Offline and online"
+  },
+  {
+   "label": "Payment Mode",
+   "value": "Offline/Online",
+   "src": "pcb-designing-service-html",
+   "line": "ROW: Payment Mode | Offline/Online"
+  },
+  {
+   "label": "Minimum Order Quantity",
+   "value": "2 Piece",
+   "src": "pcb-designing-service-html",
+   "line": "ROW: Minimum Order Quantity | 2 Piece"
+  },
+  {
+   "label": "Minimum Order Quantity",
+   "value": "5 Number",
+   "src": "pcb-designing-service-html",
+   "line": "ROW: Minimum Order Quantity | 5 Number"
+  },
+  {
+   "label": "PCB Layer Count",
+   "value": "12",
+   "src": "pcb-designing-service-html",
+   "line": "ROW: PCB Layer Count | 12"
+  },
+  {
+   "label": "PCB Layer Count",
+   "value": "2",
+   "src": "pcb-designing-service-html",
+   "line": "ROW: PCB Layer Count | 2"
+  },
+  {
+   "label": "Production Service Type",
+   "value": "Prototype Only, SMT Soldering",
+   "src": "pcb-designing-service-html",
+   "line": "ROW: Production Service Type | Prototype Only, SMT Soldering"
+  },
+  {
+   "label": "Production Volume",
+   "value": "Prototype",
+   "src": "pcb-designing-service-html",
+   "line": "ROW: Production Volume | Prototype"
+  },
+  {
+   "label": "Soldering Technology",
+   "value": "Vapour Phase, Wave",
+   "src": "pcb-designing-service-html",
+   "line": "ROW: Soldering Technology | Vapour Phase, Wave"
+  },
+  {
+   "label": "Max Board Size",
+   "value": "Up to 150 mm",
+   "src": "pcb-designing-service-html",
+   "line": "ROW: Max Board Size | Up to 150 mm"
+  },
+  {
+   "label": "Solder Type",
+   "value": "Yes",
+   "src": "pcb-designing-service-html",
+   "line": "ROW: Solder Type | Yes"
+  },
+  {
+   "label": "Industry Served",
+   "value": "Medical, Consumer Electronics",
+   "src": "pcb-designing-service-html",
+   "line": "ROW: Industry Served | Medical, Consumer Electronics"
+  },
+  {
+   "label": "Certifications",
+   "value": "ISO 9001, RoHS Compliant",
+   "src": "pcb-designing-service-html",
+   "line": "ROW: Certifications | ISO 9001, RoHS Compliant"
+  },
+  {
+   "label": "Minimum Order Qty",
+   "value": "1 Board",
+   "src": "pcb-designing-service-html",
+   "line": "ROW: Minimum Order Qty | 1 Board"
+  },
+  {
+   "label": "Testing Service",
+   "value": "X-Ray, Visual Inspection",
+   "src": "pcb-designing-service-html",
+   "line": "ROW: Testing Service | X-Ray, Visual Inspection"
+  },
+  {
+   "label": "No. of Channels",
+   "value": "2",
+   "src": "power-amplifier-html",
+   "line": "ROW: No. of Channels | 2"
+  },
+  {
+   "label": "Impedance",
+   "value": "4 ohm",
+   "src": "power-amplifier-html",
+   "line": "ROW: Impedance | 4 ohm"
+  },
+  {
+   "label": "Noise Level (SNR)",
+   "value": "60 dB",
+   "src": "power-amplifier-html",
+   "line": "ROW: Noise Level (SNR) | 60 dB"
+  },
+  {
+   "label": "Connectivity",
+   "value": "XLR",
+   "src": "power-amplifier-html",
+   "line": "ROW: Connectivity | XLR"
+  },
+  {
+   "label": "Package Type",
+   "value": "LQFP",
+   "src": "power-semiconductors-html",
+   "line": "ROW: Package Type | LQFP"
+  },
+  {
+   "label": "Pin Count",
+   "value": "32 pins",
+   "src": "power-semiconductors-html",
+   "line": "ROW: Pin Count | 32 pins"
+  },
+  {
+   "label": "Brand",
+   "value": "ST Microelectronics",
+   "src": "power-semiconductors-html",
+   "line": "ROW: Brand | ST Microelectronics"
+  },
+  {
+   "label": "Part Number",
+   "value": "STM32G070KBT6",
+   "src": "power-semiconductors-html",
+   "line": "ROW: Part Number | STM32G070KBT6"
+  },
+  {
+   "label": "SRAM Memory",
+   "value": "36 Kb",
+   "src": "power-semiconductors-html",
+   "line": "ROW: SRAM Memory | 36 Kb"
+  },
+  {
+   "label": "Operating Voltage",
+   "value": "2.0 V to 3.6 V",
+   "src": "power-semiconductors-html",
+   "line": "ROW: Operating Voltage | 2.0 V to 3.6 V"
+  },
+  {
+   "label": "Clock Speed",
+   "value": "48 MHz",
+   "src": "power-semiconductors-html",
+   "line": "ROW: Clock Speed | 48 MHz"
+  },
+  {
+   "label": "CS5532ASZ INTEGRATED CIRCUITS , Number of Pins: 20, ADC",
+   "value": "SN74HC595N INTEGRATED CIRCUITS , 16 PIN",
+   "src": "products-and-services-html",
+   "line": "ROW: CS5532ASZ INTEGRATED CIRCUITS , Number of Pins: 20, ADC | SN74HC595N INTEGRATED CIRCUITS , 16 PIN"
+  },
+  {
+   "label": "74HC244PW IC BUFFER NON-INVERT 20 TSSOP",
+   "value": "74HC574PW Flip Flop 1 Element D-Type , 20 Pin",
+   "src": "products-and-services-html",
+   "line": "ROW: 74HC244PW IC BUFFER NON-INVERT 20 TSSOP | 74HC574PW Flip Flop 1 Element D-Type , 20 Pin"
+  },
+  {
+   "label": "MS51FB9AE Nuvoton Microcontroller",
+   "value": "MS51PC0AE NUVOTON MICROCONTROLLER",
+   "src": "products-and-services-html",
+   "line": "ROW: MS51FB9AE Nuvoton Microcontroller | MS51PC0AE NUVOTON MICROCONTROLLER"
+  },
+  {
+   "label": "MG82F6D17AE20 Megawin Microcontroller , 20pin Dip",
+   "value": "Mpc89E515Ae Megawin Microcontroller",
+   "src": "products-and-services-html",
+   "line": "ROW: MG82F6D17AE20 Megawin Microcontroller , 20pin Dip | Mpc89E515Ae Megawin Microcontroller"
+  },
+  {
+   "label": "ADS1115IDGSR ADC IC",
+   "value": "LM358DR2G On Semiconductor IC",
+   "src": "products-and-services-html",
+   "line": "ROW: ADS1115IDGSR ADC IC | LM358DR2G On Semiconductor IC"
+  },
+  {
+   "label": "LPC2103FBD48 IC MCU",
+   "value": "EL814S1A(TU)-V PHOTOTRANSISTOR EL",
+   "src": "products-and-services-html",
+   "line": "ROW: LPC2103FBD48 IC MCU | EL814S1A(TU)-V PHOTOTRANSISTOR EL"
+  },
+  {
+   "label": "Pcb Design Service",
+   "value": "Circuit Board Designing Services",
+   "src": "products-and-services-html",
+   "line": "ROW: Pcb Design Service | Circuit Board Designing Services"
+  },
+  {
+   "label": "Multilayer Pcb Design Service",
+   "value": "Multilayer PCB Design",
+   "src": "products-and-services-html",
+   "line": "ROW: Multilayer Pcb Design Service | Multilayer PCB Design"
+  },
+  {
+   "label": "Pcb Assembly Service",
+   "value": "Pcb Prototype Assembly",
+   "src": "products-and-services-html",
+   "line": "ROW: Pcb Assembly Service | Pcb Prototype Assembly"
+  },
+  {
+   "label": "BLDC PCB ASSEMBLY SERVICES",
+   "value": "Pcb Assembly Service",
+   "src": "products-and-services-html",
+   "line": "ROW: BLDC PCB ASSEMBLY SERVICES | Pcb Assembly Service"
+  },
+  {
+   "label": "Led Pcb Board",
+   "value": "Pcb Printed Circuit Board",
+   "src": "products-and-services-html",
+   "line": "ROW: Led Pcb Board | Pcb Printed Circuit Board"
+  },
+  {
+   "label": "Electronic Appliances Circuit Boards Machine",
+   "value": "Multilayer Pcb Fabrication",
+   "src": "products-and-services-html",
+   "line": "ROW: Electronic Appliances Circuit Boards Machine | Multilayer Pcb Fabrication"
+  },
+  {
+   "label": "FR4 AC Metal Core Printed Circuit Board",
+   "value": "Metal Core Pcb Manufacturers",
+   "src": "products-and-services-html",
+   "line": "ROW: FR4 AC Metal Core Printed Circuit Board | Metal Core Pcb Manufacturers"
+  },
+  {
+   "label": "Mil Dtl 38999 Series",
+   "value": "Round Shell Connector",
+   "src": "products-and-services-html",
+   "line": "ROW: Mil Dtl 38999 Series | Round Shell Connector"
+  },
+  {
+   "label": "Epcos Aluminum Capacitor",
+   "value": "Maxwell Supercapacitor",
+   "src": "products-and-services-html",
+   "line": "ROW: Epcos Aluminum Capacitor | Maxwell Supercapacitor"
+  },
+  {
+   "label": "DSEC60-06A , DSEC6006A",
+   "value": "B340LB-13-F Rectifier Diode Schottky Rectifiers Diodes",
+   "src": "products-and-services-html",
+   "line": "ROW: DSEC60-06A , DSEC6006A | B340LB-13-F Rectifier Diode Schottky Rectifiers Diodes"
+  },
+  {
+   "label": "Rectifiers Diodes .",
+   "value": "DSEC60-06A , DSEC6006A .",
+   "src": "products-and-services-html",
+   "line": "ROW: Rectifiers Diodes . | DSEC60-06A , DSEC6006A ."
+  },
+  {
+   "label": "Analog Devices AD521JDZ Semiconductor",
+   "value": "AD7755AR Obsolete Semiconductor Devices",
+   "src": "products-and-services-html",
+   "line": "ROW: Analog Devices AD521JDZ Semiconductor | AD7755AR Obsolete Semiconductor Devices"
+  },
+  {
+   "label": "Analog Devices AD526JNZ Semiconductor",
+   "value": "Analog Devices AD539JNZ Semiconductor",
+   "src": "products-and-services-html",
+   "line": "ROW: Analog Devices AD526JNZ Semiconductor | Analog Devices AD539JNZ Semiconductor"
+  },
+  {
+   "label": "Atmel Microcontroller Boards",
+   "value": "Pic Microcontroller Development Board",
+   "src": "products-and-services-html",
+   "line": "ROW: Atmel Microcontroller Boards | Pic Microcontroller Development Board"
+  },
+  {
+   "label": "Raspberry Pi Electronic Boards",
+   "value": "XC7S50 - 1FGGA484I .",
+   "src": "products-and-services-html",
+   "line": "ROW: Raspberry Pi Electronic Boards | XC7S50 - 1FGGA484I ."
+  },
+  {
+   "label": "XILINX XC7S50-1FGGA484I FPGA .",
+   "value": "XC7Z020-1CLG484I XILINX FPGA",
+   "src": "products-and-services-html",
+   "line": "ROW: XILINX XC7S50-1FGGA484I FPGA . | XC7Z020-1CLG484I XILINX FPGA"
+  },
+  {
+   "label": "24AA256-I SN Soic Semiconductor",
+   "value": "Semiconductors Device STM32F429ZIT6",
+   "src": "products-and-services-html",
+   "line": "ROW: 24AA256-I SN Soic Semiconductor | Semiconductors Device STM32F429ZIT6"
+  },
+  {
+   "label": "Analog Devices AD521LDZ Semiconductor",
+   "value": "Analog Devices AD210JN Semiconductor",
+   "src": "products-and-services-html",
+   "line": "ROW: Analog Devices AD521LDZ Semiconductor | Analog Devices AD210JN Semiconductor"
+  },
+  {
+   "label": "TIP2955 ST MICROELECTRONIC Bipolar Transistors",
+   "value": "IGBT Transistors",
+   "src": "products-and-services-html",
+   "line": "ROW: TIP2955 ST MICROELECTRONIC Bipolar Transistors | IGBT Transistors"
+  },
+  {
+   "label": "MMBZ5221BLT1G , MMBZ5221BLT1G",
+   "value": "0603 Smd Resistor",
+   "src": "products-and-services-html",
+   "line": "ROW: MMBZ5221BLT1G , MMBZ5221BLT1G | 0603 Smd Resistor"
+  },
+  {
+   "label": "Pcb Circuit Board",
+   "value": "Electronic Circuit Boards",
+   "src": "products-and-services-html",
+   "line": "ROW: Pcb Circuit Board | Electronic Circuit Boards"
+  },
+  {
+   "label": "Through Hole Pcb Assembly",
+   "value": "Pcb Assembly",
+   "src": "products-and-services-html",
+   "line": "ROW: Through Hole Pcb Assembly | Pcb Assembly"
+  },
+  {
+   "label": "L7908cv-Dg- Stm-Integrated-Circuits -125x125",
+   "value": "Ic-Uc3844bn-Stmicroelectr onics .",
+   "src": "products-and-services-html",
+   "line": "ROW: L7908cv-Dg- Stm-Integrated-Circuits -125x125 | Ic-Uc3844bn-Stmicroelectr onics ."
+  },
+  {
+   "label": "Microchip Integrated Circuits",
+   "value": "cd4013be-ti -flip-flops-dual-cmos- ic",
+   "src": "products-and-services-html",
+   "line": "ROW: Microchip Integrated Circuits | cd4013be-ti -flip-flops-dual-cmos- ic"
+  },
+  {
+   "label": "LT8627SPJV TRMPBF MOSFET",
+   "value": "Power Mosfet Transistor",
+   "src": "products-and-services-html",
+   "line": "ROW: LT8627SPJV TRMPBF MOSFET | Power Mosfet Transistor"
+  },
+  {
+   "label": "Integrated-Circuits-Ir215 1pbf-Infineon",
+   "value": "BSO220N03MSG , BSO220N03MSG .",
+   "src": "products-and-services-html",
+   "line": "ROW: Integrated-Circuits-Ir215 1pbf-Infineon | BSO220N03MSG , BSO220N03MSG ."
+  },
+  {
+   "label": "Integrated-Circuits-Atmeg a8a-Au-Microchip-Technolo gy-Atmel-125x125",
+   "value": "STM32F030K6T6 ST Microcontrollers",
+   "src": "products-and-services-html",
+   "line": "ROW: Integrated-Circuits-Atmeg a8a-Au-Microchip-Technolo gy-Atmel-125x125 | STM32F030K6T6 ST Microcontrollers"
+  },
+  {
+   "label": "BOURNS 3590S-2-503L Adjustable Pot",
+   "value": "BOURNS 3590S-2-201L",
+   "src": "products-and-services-html",
+   "line": "ROW: BOURNS 3590S-2-503L Adjustable Pot | BOURNS 3590S-2-201L"
+  },
+  {
+   "label": "Nature of Business",
+   "value": "Service Provider and Others",
+   "src": "profile-html",
+   "line": "ROW: Nature of Business | Service Provider and Others"
+  },
+  {
+   "label": "Additional Business",
+   "value": "Supplier of Services Office / Sale Office",
+   "src": "profile-html",
+   "line": "ROW: Additional Business | Supplier of Services Office / Sale Office"
+  },
+  {
+   "label": "Company CEO",
+   "value": "Naveen Kumar",
+   "src": "profile-html",
+   "line": "ROW: Company CEO | Naveen Kumar"
+  },
+  {
+   "label": "Registered Address",
+   "value": "No 62/1 Old No F54 4th Main Road, Kssidc Industrial EstateRajajinagar, Bengaluru - 560044, Karnataka, India",
+   "src": "profile-html",
+   "line": "ROW: Registered Address | No 62/1 Old No F54 4th Main Road, Kssidc Industrial EstateRajajinagar, Bengaluru - 560044, Karnataka, India"
+  },
+  {
+   "label": "Total Number of Employees",
+   "value": "26 to 50 People",
+   "src": "profile-html",
+   "line": "ROW: Total Number of Employees | 26 to 50 People"
+  },
+  {
+   "label": "Legal Status of Firm",
+   "value": "Limited Company",
+   "src": "profile-html",
+   "line": "ROW: Legal Status of Firm | Limited Company"
+  },
+  {
+   "label": "Annual Turnover",
+   "value": "1.5 - 5 Cr",
+   "src": "profile-html",
+   "line": "ROW: Annual Turnover | 1.5 - 5 Cr"
+  },
+  {
+   "label": "GST Partner Name",
+   "value": "Fakhro Abdulla Mohamed Adel, Devaraju Naveen Kumar",
+   "src": "profile-html",
+   "line": "ROW: GST Partner Name | Fakhro Abdulla Mohamed Adel, Devaraju Naveen Kumar"
+  },
+  {
+   "label": "Top Export Countries",
+   "value": "Russia United States Of America Saudi Arabia China (Hong Kong S.A.R.) United Arab Emirates",
+   "src": "profile-html",
+   "line": "ROW: Top Export Countries | Russia United States Of America Saudi Arabia China (Hong Kong S.A.R.) United Arab Emirates"
+  },
+  {
+   "label": "Export Percentage",
+   "value": "60-80%",
+   "src": "profile-html",
+   "line": "ROW: Export Percentage | 60-80%"
+  },
+  {
+   "label": "Import Export Code (IEC)",
+   "value": "AALCC5463D",
+   "src": "profile-html",
+   "line": "ROW: Import Export Code (IEC) | AALCC5463D"
+  },
+  {
+   "label": "Tan No.",
+   "value": "BLRC2*****",
+   "src": "profile-html",
+   "line": "ROW: Tan No. | BLRC2*****"
+  },
+  {
+   "label": "Banker",
+   "value": "HDFC Bank",
+   "src": "profile-html",
+   "line": "ROW: Banker | HDFC Bank"
+  },
+  {
+   "label": "GST No.",
+   "value": "29AALCC5463D1ZI",
+   "src": "profile-html",
+   "line": "ROW: GST No. | 29AALCC5463D1ZI"
+  },
+  {
+   "label": "CIN No.",
+   "value": "U46529KA2023PTC182860",
+   "src": "profile-html",
+   "line": "ROW: CIN No. | U46529KA2023PTC182860"
+  },
+  {
+   "label": "Payment Mode",
+   "value": "Online Cheque Cash Bank Transfer",
+   "src": "profile-html",
+   "line": "ROW: Payment Mode | Online Cheque Cash Bank Transfer"
+  },
+  {
+   "label": "Shipment Mode",
+   "value": "By Air By Cargo",
+   "src": "profile-html",
+   "line": "ROW: Shipment Mode | By Air By Cargo"
+  },
+  {
+   "label": "Rectifiers Diodes",
+   "value": "DSEC60-06A , DSEC6006A Exporter & Service Provider from Bengaluru",
+   "src": "rectifiers-diodes-html",
+   "line": "Rectifiers Diodes - DSEC60-06A , DSEC6006A Exporter & Service Provider from Bengaluru"
+  },
+  {
+   "label": "RAM Size",
+   "value": "8 GB",
+   "src": "screen-printing-machine-html",
+   "line": "ROW: RAM Size | 8 GB"
+  },
+  {
+   "label": "Package Type",
+   "value": "Box",
+   "src": "screen-printing-machine-html",
+   "line": "ROW: Package Type | Box"
+  },
+  {
+   "label": "Part Number",
+   "value": "5422",
+   "src": "screen-printing-machine-html",
+   "line": "ROW: Part Number | 5422"
+  },
+  {
+   "label": "Mounting Type",
+   "value": "Board Mounted",
+   "src": "screen-printing-machine-html",
+   "line": "ROW: Mounting Type | Board Mounted"
+  },
+  {
+   "label": "Pin Count",
+   "value": "8",
+   "src": "screen-printing-machine-html",
+   "line": "ROW: Pin Count | 8"
+  },
+  {
+   "label": "Vision Inspection System",
+   "value": "Atmega8a Pu Microcontroller Exporter & Service Provider from Bengaluru",
+   "src": "vision-inspection-system-html",
+   "line": "Vision Inspection System - Atmega8a Pu Microcontroller Exporter & Service Provider from Bengaluru"
+  },
+  {
+   "label": "Bit Support",
+   "value": "Yes",
+   "src": "vision-inspection-system-html",
+   "line": "ROW: Bit Support | Yes"
+  },
+  {
+   "label": "Flat Cable",
+   "value": "Yes",
+   "src": "vision-inspection-system-html",
+   "line": "ROW: Flat Cable | Yes"
+  },
+  {
+   "label": "Power Source",
+   "value": "Electric",
+   "src": "vision-inspection-system-html",
+   "line": "ROW: Power Source | Electric"
+  }
+ ],
+ "statements": [
+  {
+   "text": "350 F (EDLC) Supercapacitor 2.7 V Radial, Can - Snap-In - 4 Lead 3.2mOhm",
+   "src": "capacitor-html"
+  },
+  {
+   "text": "Manufacturer of a wide range of products which include fr4 1.6mm single sided circuit boards.",
+   "src": "havells-led-tube-light-html"
+  },
+  {
+   "text": "3.3 V CAN Transceiver with Standby Mode | D | 8 | -40 to 85",
+   "src": "ic-chip-html"
+  },
+  {
+   "text": "The 1N400x (or 1N4001 or 1N4000) series is a family of popular 1 A general-purpose silicon rectifier diodes commonly used in AC adapters for common household appliances.",
+   "src": "ic-chip-html"
+  },
+  {
+   "text": "LM2940T-5V 1.0A High-Voltage Vldo Voltage Regulator",
+   "src": "integrated-circuits-html"
+  },
+  {
+   "text": "The Texas Instruments CD74HC4067M96 is a high-speed, digitally controlled 16-channel analog multiplexer/demultiplexer IC MUX 16:1 160OHM 24SOIC",
+   "src": "integrated-circuits-html"
+  },
+  {
+   "text": "IR2184PBF 600 V half-bridge gate driver IC with shutdown",
+   "src": "integrated-circuits-html"
+  },
+  {
+   "text": "Our range of products include integrated-circuits-atmega8a-au-microchip-technology-atmel-125x125, stm32f030k6t6 st microcontrollers and microcontroller ic chip.",
+   "src": "microchip-microcontroller-html"
+  },
+  {
+   "text": "50k Ohm 1 Gang Linear Panel Mount Potentiometer 10.0 Turns Wirewound 2W Solder Lug",
+   "src": "new-items-html"
+  },
+  {
+   "text": "200 Ohm 1 Gang Linear Panel Mount Potentiometer 10.0 Turns Wirewound 2W Solder Lug",
+   "src": "new-items-html"
+  },
+  {
+   "text": "This PCB is 2 channel 27mhz reciever and transmitter pcb which is used in toy remote control car",
+   "src": "power-amplifier-html"
+  },
+  {
+   "text": "switching-controllers-regulating-pulse-ic-sg3524n-ti-125x125",
+   "src": "programmable-ic-html"
+  },
+  {
+   "text": "Triacs-40-Amp-600-Volt-Bta41-600brg-Stm-125x125",
+   "src": "sitemap-html"
+  }
+ ],
+ "equipment": []
+}

@@ -1,0 +1,130 @@
+{
+ "supplier": {
+  "id": "incap-contract-manufacturing-services",
+  "name": "Incap Contract Manufacturing Services Pvt Ltd",
+  "basis": "extracted",
+  "website": "https://incapcorp.com",
+  "comment": null,
+  "sources": {
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "3c4343b9fd8959fe5ae10b94682368e5318f1e0fb81782cb48c0683336457bc7",
+    "status": 200,
+    "textLines": 731,
+    "url": "https://incapcorp.com"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-032": [
+   "Box build / enclosure and cable harness integration"
+  ],
+  "ASM-035": [
+   "Cable and wire harness assembly"
+  ],
+  "CO-021": [
+   "ISO 9001",
+   "IATF 16949 (automotive)",
+   "ISO 13485 (medical)",
+   "AS9100 (aerospace)",
+   "ISO 14001 (environment)",
+   "REACH compliant"
+  ],
+  "FAB-096": [
+   "IATF 16949",
+   "ISO 13485"
+  ],
+  "SRC-001": [
+   "Global distributor sourcing"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "EMS-Production"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Cable & Wire Harness Assembly"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-035": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Cable & Wire Harness Assembly"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "ISO 9001"
+    },
+    {
+     "src": "home",
+     "quote": "IATF 16949"
+    },
+    {
+     "src": "home",
+     "quote": "ISO 13485"
+    },
+    {
+     "src": "home",
+     "quote": "AS 9100D"
+    },
+    {
+     "src": "home",
+     "quote": "ISO 14001"
+    },
+    {
+     "src": "home",
+     "quote": "Incap combines global manufacturing reach with a local, customer-focused operating model, helping you stay"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-096": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "IATF 16949"
+    },
+    {
+     "src": "home",
+     "quote": "ISO 13485"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Global Sourcing"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

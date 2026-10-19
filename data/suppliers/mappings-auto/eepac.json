@@ -1,0 +1,48 @@
+{
+ "supplier": "eepac",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 9 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-032",
+   "selected": [
+    "Box build / enclosure and cable harness integration"
+   ],
+   "evidence": [
+    {
+     "src": "r-home",
+     "quote": "AssemblyExpert wiring solutions for control panels and robust cable harnessing for industrial machinery and automotive applications.View"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "REACH compliant"
+   ],
+   "evidence": [
+    {
+     "src": "r-cp-1792356362323-access-mode-open-resume-true-command-quota-exceed-lan",
+     "quote": "reach their target groups."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-007",
+   "selected": [
+    "Buys only from authorised distributors or manufacturers"
+   ],
+   "evidence": [
+    {
+     "src": "r-about",
+     "quote": "HomeAbout UsProductsServicesAuthorized DealersGalleryContactContact Us NowEngineering Support+91 96733 08899Since"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

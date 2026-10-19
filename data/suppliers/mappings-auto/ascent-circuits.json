@@ -1,0 +1,49 @@
+{
+ "supplier": "ascent-circuits",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 1 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "EMS and Entertainment"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "SINGLE SIDED PCBs"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Aluminium metal core PCB (MCPCB)",
+    "Polyimide flex PCB"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "ALUMINIUM PCBs"
+    },
+    {
+     "src": "home",
+     "quote": "FLEXIBLE PCBs"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "rows": [
+  {
+   "label": "Mon",
+   "value": "09:00 am – 10:00 pm",
+   "src": "contact-us",
+   "line": "ROW: Mon | 09:00 am – 10:00 pm |"
+  },
+  {
+   "label": "Tue",
+   "value": "09:00 am – 10:00 pm",
+   "src": "contact-us",
+   "line": "ROW: Tue | 09:00 am – 10:00 pm |"
+  },
+  {
+   "label": "Wed",
+   "value": "09:00 am – 10:00 pm",
+   "src": "contact-us",
+   "line": "ROW: Wed | 09:00 am – 10:00 pm |"
+  },
+  {
+   "label": "Thu",
+   "value": "09:00 am – 10:00 pm",
+   "src": "contact-us",
+   "line": "ROW: Thu | 09:00 am – 10:00 pm |"
+  },
+  {
+   "label": "Fri",
+   "value": "09:00 am – 10:00 pm",
+   "src": "contact-us",
+   "line": "ROW: Fri | 09:00 am – 10:00 pm |"
+  },
+  {
+   "label": "Sat",
+   "value": "09:00 am – 10:00 pm",
+   "src": "contact-us",
+   "line": "ROW: Sat | 09:00 am – 10:00 pm |"
+  },
+  {
+   "label": "Sun",
+   "value": "09:00 am – 02:00 pm",
+   "src": "contact-us",
+   "line": "ROW: Sun | 09:00 am – 02:00 pm |"
+  }
+ ],
+ "statements": [
+  {
+   "text": "(1.6 mm Thickness, upto 100mm*100mm, 35um, HASL, 2L)",
+   "src": "brands-we-cater"
+  }
+ ],
+ "equipment": []
+}

@@ -1,0 +1,131 @@
+SOURCE: https://finetraksystems.com/pcb-technical-capabilities/
+FETCHED: 2026-10-18
+
+State-of-the-Art PCB Manufacturing Infrastructure | 9227020017
+PCB Technical Capabilities
+It’s help you understand if our capabilities are a match for your design.
+Technical Capabilities (All values are in mm)
+ROW: Specification | Value
+ROW: Max. no. of Layers | 24
+ROW: Max. Board Size (L x W) | 430 x 585 (For SS & DS) 415 x 565 (For Multi layers)
+ROW: Max. Board Thickness | 3.20
+ROW: Min. Finished Board Thickness | 0.20 (No HAL / Masking)
+Base Materials
+ROW: Specification | Value
+ROW: Base Material | FR4
+ROW: Inner Layer Copper Cladding |
+ROW: * Max. Cu Wt. For Planes (Oz.) | 2
+ROW: * Max. Cu Wt. For Signals (Oz.) | 2
+ROW: * Min. Cu Wt. (Oz.) | 0.5
+ROW: c) | Outer Layer Copper Clading
+ROW: * Max Cu Wt. (Oz.) | 3
+ROW: * Min Cu Wt. (Oz.) | 0.5
+Circuit Layers (All values are in mm)
+ROW: Specification | Value
+ROW: For Start Copper Thickness of 0.5 Oz. |
+ROW: For Outer Layer | Min Track Width | 0.09
+ROW: For Outer Layer | Min Spacing | 0.09
+ROW: For Inner Layer | Min Track Width | 0.125
+ROW: For Inner Layer | Min. Spacing | 0.125
+ROW: For Start Copper Thickness of 1.0 Oz. |
+ROW: Min Track Width | 0.15
+ROW: Min. Spacing | 0.15
+ROW: For Start Copper Thickness of 2.0 Oz. |
+ROW: Min Track Width | 0.175
+ROW: Min. Spacing | 0.20
+Drilling (All values are in mm)
+ROW: Specification | Value
+ROW: Min. Finished via Hole Size | 0.10
+ROW: Min. Finished via Pad Size |
+ROW: Outer Layers | 0.40
+ROW: Inner Layers | 0.45
+ROW: Min. Annular Ring | 0.10
+ROW: Drill to Drill Clearance | 0.15
+ROW: Min. Slot Size For PTH Slots (Tool size) | 0.50
+ROW: Blind & Buried vias Manufacturable | Yes
+ROW: Drill to Track Clearance For Inner Layers (upto 6 layer) | 0.25
+ROW: Drill to Track Clearance for Inner Layers (>6 layer) | 0.35
+ROW: Min. Drill Size For Plated Holes on Board Edge | 0.80
+ROW: Min. Drill to Drill Clearance For Plated Holes on Board Edge | 0.80
+Surface Finish
+ROW: Specification | Value
+ROW: HASL (Lead free & PB/Sn both) | Yes
+ROW: Electrolytic Gold | Yes
+ROW: Electroless Nickle / Gold | Yes
+ROW: Immersion Tin | Yes
+Layer construction Impedance Design (All values are in mm)
+ROW: Specification | Value
+ROW: Min. Core Thickness | 0.15
+ROW: Min. Possible Dielectric Thickness | 0.15
+ROW: Controlled Impedance Measurement | Yes
+Solder Mask (All values are in mm)
+ROW: Specification | Value
+ROW: Mask Opening |
+ROW: Green & Blue Masking | 0.06
+ROW: Min. Soldermask Web Width Between Pads | 0.08
+ROW: Mask Opening |
+ROW: Other than Green & Blue Masking | 0.120
+ROW: Min. Soldermask Web Width Between Pads | 0.120
+ROW: SM to Trace Clearance | 0.10
+ROW: Via Fill Max Drill Size | 0.40
+Legend (All values are in mm)
+ROW: Specification | Value
+ROW: Legend Line Width | 0.15 to 0.20
+ROW: Min. Character Height | 1.00
+Scoring
+ROW: Specification | Value
+ROW: Angle For v-cut | 30 degree
+ROW: Jump Scoring | Yes
+Routing (All values are in mm)
+ROW: Specification | Value
+ROW: Min. Router Size | 0.80
+Copper Clearance from PCB Edge (All values are in mm)
+ROW: Specification | Value
+ROW: For Routing | 0.25
+ROW: For Scoring | 0.45
+ROW: For Inner layer | 0.4
+Carbon (All values are in mm)
+ROW: Specification | Value
+ROW: Min. Line Width | 0.30
+ROW: Min. Carbon – Carbon Spacing | 0.25
+Peelable (All values are in mm)
+ROW: Specification | Value
+ROW: Minimum Width of Any Peel-off Element | 0.50
+ROW: Maximum Coverable Hole ENDSIZE | 6.00
+ROW: Minimum Overlap on Copper Pattern | 0.254
+ROW: Minimum Clearance to Free Copper | 0.254
+ROW: Minimum Distance From PCB Outline | 0.50
+Drill Tolerances (All values are in mm)
+ROW: PTH Hole Size | PTH Tolerance | NPTH Hole Size | NPTH Tolerance
+ROW: 0.50-3.50 | +/- 0.10 | 3 | +/- 0.10
+ROW: >3.50 | +/- 0.15 | >3 | +/- 0.15
+Other Tolerances
+ROW: PCB Size | PCB Thickness | Trace Width / Spacing | Copper Thickness Inside Hole | Bow & twist tolerance
+ROW: +/- 0.20 mm | +/- 20% (Up to 0.8 mm thickness) | +/- 0.20 % | >= 0.0002 | +/- 1%
+ROW: | +/- 10% (Above 1.0 mm thickness) | | |
+Available Finishes
+ROW: RoHS Compliances finishes | Non-RoHS Finish
+ROW: Lead Free HAL | HAL(sn PB)
+ROW: Immersion Tin | -
+ROW: Electroless Nickel Immerssion Gold (0.075-0.1 um AU + 3-5 um Ni) | -
+Legend Colours
+ROW: Color | Value
+ROW: White | Yes
+ROW: Black | Yes
+ROW: Yellow | Yes
+Solder
+Mask
+Colours
+ROW: Color | Value
+ROW: Green | Yes
+ROW: Black | Yes
+ROW: White | Yes
+ROW: Blue | Yes
+ROW: Red | Yes
+Technologies
+ROW: Color | Value
+ROW: Impedance Control | Yes
+ROW: Blind / Buried Vias | Yes
+ROW: Carbon Printing | Yes
+ROW: Hard Gold Tabs | Yes
+ROW: Peelable Solder Mask | Yes

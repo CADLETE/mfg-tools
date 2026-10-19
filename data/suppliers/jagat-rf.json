@@ -1,0 +1,592 @@
+{
+ "supplier": {
+  "id": "jagat-rf",
+  "name": "Jagat RF Solutions India Private Limited",
+  "basis": "extracted",
+  "website": "https://jagatrfs.com",
+  "comment": null,
+  "sources": {
+   "5g-pcb-blog-post": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "af5bb8bdfa7ede76189a65d0e4b97a0923f70354d9bab6c98adc32f1062728fe",
+    "status": 200,
+    "textLines": 21,
+    "url": "https://jagatrfs.com/5g-pcb-blog-post/"
+   },
+   "about-us-bg": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5e0f8b020521755b79761a1fdc5602fc9bcef42ab62de5f1bc7fbb1e7e61bf20",
+    "status": 200,
+    "textLines": 63,
+    "url": "https://jagatrfs.com/about-us-bg/"
+   },
+   "aci-corporate-headquarters": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8905a71e6abb258450c94f785ebabeae0d9ff545029c9958043a377e0deb1809",
+    "status": 200,
+    "textLines": 45,
+    "url": "https://jagatrfs.com/aci-corporate-headquarters/"
+   },
+   "aci-duluth": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a9e8edb906a0192d74f7dc5b06c9c6b38f068095d503222890e28d8874ed336c",
+    "status": 200,
+    "textLines": 30,
+    "url": "https://jagatrfs.com/aci-duluth/"
+   },
+   "advanced-circuitry-international-do-brasil": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "330d8620c8be4c3d81b24bd0330da72910b7b81de8dd69a775ad2bf2c2e2f303",
+    "status": 200,
+    "textLines": 33,
+    "url": "https://jagatrfs.com/advanced-circuitry-international-do-brasil/"
+   },
+   "antennas": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8c3904aa227c0412206796f2da5168eb663c75fb0ff3c0f2c8ba5072b0b14d0c",
+    "status": 200,
+    "textLines": 35,
+    "url": "https://jagatrfs.com/antennas/"
+   },
+   "articles": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7916707016d84dace9a2b5ccd31d7d233c76f69042964701cfea85b1e98c52f8",
+    "status": 200,
+    "textLines": 21,
+    "url": "https://jagatrfs.com/articles/"
+   },
+   "assembly-at-jagatrfs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "730f779815a70da72820cf181fb5072fb84c7a5c6a606993c5295fdc8a2b64b7",
+    "status": 200,
+    "textLines": 21,
+    "url": "https://jagatrfs.com/assembly-at-jagatrfs/"
+   },
+   "capabilities": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5c7b67a20fe344f5a6e3fdd91c20fb7a7cb9d0e4fd2aa8ae5276ab619f76fd70",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://jagatrfs.com/capabilities/"
+   },
+   "contact": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bc9e95a0525ba4ec608d89dcdffa4d69b99cd9f9e4ec276841691ec0db90a7e4",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://jagatrfs.com/contact/"
+   },
+   "dfm-assistance": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "29eb629bfae60c2a1a7232ceb12081a0ba57ad91a21bfa95a7ba59baaff5dd2d",
+    "status": 200,
+    "textLines": 31,
+    "url": "https://jagatrfs.com/dfm-assistance/"
+   },
+   "home-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a88b2a51405da3ec35532ddeb176e8ae1e2a8592013c8ab106c6e48e07b07879",
+    "status": 200,
+    "textLines": 98,
+    "url": "https://jagatrfs.com/home-2/"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7292a7d663bd2d888d24946e5c34d4c287bd17e05e58ff02794b746b86a99cfc",
+    "status": 200,
+    "textLines": 99,
+    "url": "https://jagatrfs.com/new-state-of-the-art-facility-equipment-technology"
+   },
+   "iso": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e323f965a4e0fadedd24eee803e751632344238b7f2be052f88d71dd77b28e49",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://jagatrfs.com/iso/"
+   },
+   "itar": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b9b68c801a59c5eec30d5ba0659311f05e7773c1f6f13e97dfc4e15c43a912d3",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://jagatrfs.com/itar/"
+   },
+   "large-format-pcbs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "dffeee41cb26e8cdb550f35ff65d3cfb8dbea73962eadcfe213e334148ed06f9",
+    "status": 200,
+    "textLines": 52,
+    "url": "https://jagatrfs.com/large-format-pcbs/"
+   },
+   "locations": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9c7cb2ce275849e769f2bc0fda48849ab0ef8820c2da512be589b0c961ba3e4c",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://jagatrfs.com/locations/"
+   },
+   "logistics": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "75b714ae1361cf703faefc79918433b7eb1ef69dc366ad553fa12d16b981be33",
+    "status": 200,
+    "textLines": 30,
+    "url": "https://jagatrfs.com/logistics/"
+   },
+   "market-served": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "79214e11ebe484e0a9e64803322d437b7db80fc0c86868cc799738a6d049d6d2",
+    "status": 200,
+    "textLines": 31,
+    "url": "https://jagatrfs.com/market-served/"
+   },
+   "materials": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bd95711fb03f1e8ff9836f7705d559e10b96f4f0174dc272fa5b162187225add",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://jagatrfs.com/materials/"
+   },
+   "multilayer-pcbs-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "999d03d346908ef6e3840fdf49b46e4ef9b366e2dab2530163ca943e0ac2abe3",
+    "status": 200,
+    "textLines": 64,
+    "url": "https://jagatrfs.com/multilayer-pcbs-2/"
+   },
+   "optimizing-system-pim": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e39927eeaa11ceea36e06a0cbf1a2a5146806eca3f820795ee9cd5a178a9fdf5",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://jagatrfs.com/optimizing-system-pim/"
+   },
+   "optimizing-system-signal-integrity": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a13a54451342f1f0eafc8bb791ac646a336f7223a0d0d7a7b500a5588ec71d6b",
+    "status": 200,
+    "textLines": 21,
+    "url": "https://jagatrfs.com/optimizing-system-signal-integrity/"
+   },
+   "pdf-wp-content-uploads-2021-04-capabilities-jagatrfs-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a8aee4a1f4bbdae7858de29b1490ae7dd2886709e99c55d48a4ff6720341712a",
+    "status": 200,
+    "textLines": 50,
+    "url": "https://jagatrfs.com/wp-content/uploads/2021/04/Capabilities_JagatRFS.pdf"
+   },
+   "pdf-wp-content-uploads-2021-04-jagat-iso-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "21aefea462a1ecd6642b5a07c944cd6b66d08797e7299998ebda0d559172cdf5",
+    "status": 200,
+    "textLines": 23,
+    "url": "https://jagatrfs.com/wp-content/uploads/2021/04/JAGAT_ISO.pdf"
+   },
+   "product-gallery": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a648b2a4a806cd458886a25a74bb46bbde0810eb04711694c9b3459893c509ea",
+    "status": 200,
+    "textLines": 44,
+    "url": "https://jagatrfs.com/product-gallery/"
+   },
+   "product-services": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "50048f3b5fc3f1cf83204628b393a19fa6631b40c13da988de4f6f00f540c6b0",
+    "status": 200,
+    "textLines": 32,
+    "url": "https://jagatrfs.com/product-services/"
+   },
+   "quality-conformance-testing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9646b20f5d499fd8f54846f687368bf04ff5a3069791fa173dfb05c97bce353f",
+    "status": 200,
+    "textLines": 24,
+    "url": "https://jagatrfs.com/quality-conformance-testing/"
+   },
+   "quality": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "82c9f62c3c3db818cbf2bca53625125eac554c7e20b9118b9d422786e8c7002d",
+    "status": 200,
+    "textLines": 17,
+    "url": "https://jagatrfs.com/quality/"
+   },
+   "rapid-prototyping": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8416ac4b506549c2ada2db239eca80d7206393dc86de7745c83fca8ed350625b",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://jagatrfs.com/rapid-prototyping/"
+   },
+   "request-a-quote": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "866c5e4d224dd15f9ca9b34cee592b7e2f51a6a1d29407e55daa9e35233d86c9",
+    "status": 200,
+    "textLines": 15,
+    "url": "https://jagatrfs.com/request-a-quote/"
+   },
+   "rf-microwave-antenna-pcb-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "91400ad92c8f0a31a4d974c15f21c7a57c0d5fc4227be24ac0a3f3f60798bbd9",
+    "status": 200,
+    "textLines": 35,
+    "url": "https://jagatrfs.com/rf-microwave-antenna-pcb-assembly/"
+   },
+   "rf-microwave-pcbs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "55885fb62daa5caa6ac37b4c3a71e3e97fa237a556a9cd908c992b0e6e233439",
+    "status": 200,
+    "textLines": 70,
+    "url": "https://jagatrfs.com/rf-microwave-pcbs/"
+   },
+   "rohs-reach": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6ae8a1f9ceecfa097702dc6f7dfa90722878082ec32cc21b67a148c60eb4b8c8",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://jagatrfs.com/rohs-reach/"
+   },
+   "technology": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bc20a1c1c2861867dd08595afc82b12daf6bc592df264f47eb373172e22ca2fe",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://jagatrfs.com/technology/"
+   },
+   "test": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c1ae5fd54fccb063795dfd1bdde4012fdeb5f9b2b4586b8f46e9136ad5b610dd",
+    "status": 200,
+    "textLines": 49,
+    "url": "https://jagatrfs.com/test/"
+   },
+   "ul": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8e0004beaba5fc4448a661ecf73e7998f164af9a64d025713360a34618d5992f",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://jagatrfs.com/ul/"
+   },
+   "wordpress-resources-at-siteground": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1633458e9c5fa14ea1f1335f94b6fc7e46ade1cba519d8e27c07bdfadc65c07b",
+    "status": 200,
+    "textLines": 43,
+    "url": "https://jagatrfs.com/wordpress-resources-at-siteground/"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "Hand soldering / manual wire soldering"
+  ],
+  "CO-004": 2011,
+  "CO-021": [
+   "ISO 9001",
+   "AS9100 (aerospace)",
+   "UL certified PCB (UL file number in Notes)",
+   "RoHS compliant process",
+   "REACH compliant"
+  ],
+  "FAB-005": [
+   "Rogers / PTFE high-frequency laminates"
+  ],
+  "FAB-020": [
+   "0.5 oz",
+   "1 oz"
+  ],
+  "FAB-022": 1.0,
+  "FAB-024": [
+   "Controlled impedance",
+   "Castellated holes (plated half-holes)",
+   "Plated edges"
+  ],
+  "FAB-049": [
+   "Via-in-pad"
+  ],
+  "FAB-050": [
+   "Blind vias",
+   "Buried vias",
+   "Back-drilling"
+  ],
+  "FAB-055": [
+   "HASL / leaded",
+   "HASL / lead-free",
+   "ENIG (immersion gold)",
+   "ENEPIG",
+   "Immersion silver",
+   "Immersion tin",
+   "Hard gold (edge connectors)"
+  ],
+  "FAB-058": [
+   "green",
+   "black",
+   "blue",
+   "red",
+   "white"
+  ],
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)",
+   "Microsection report on request",
+   "Solderability testing"
+  ],
+  "QA-001": [
+   "Flying probe electrical test",
+   "Microsection analysis"
+  ],
+  "QA-002": [
+   "Automated optical inspection (AOI)",
+   "2D X-ray inspection"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us-bg",
+     "quote": "to large scale production ramp-ups we supply many notable OEM’s and EMS service companies around the world."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pdf-wp-content-uploads-2021-04-capabilities-jagatrfs-pdf",
+     "quote": "-Telecom | -Complex Sub-Assembly Hand Soldering | -Electrolytic Soft Gold"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us-bg",
+     "quote": "JagatRFS was founded in 2011 in Gandhinagar, India to manufacture Hi-Reliability, RF/Microwave &"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home-2",
+     "quote": "JagatRFS is certified to ISO 9001:2008"
+    },
+    {
+     "src": "about-us-bg",
+     "quote": "is AS9100D / ISO:2015 certified and an ITAR registered company."
+    },
+    {
+     "src": "ul",
+     "quote": "Our UL Recognized Components are entered in UL’s Online Certifications Directory so"
+    },
+    {
+     "src": "home-2",
+     "quote": "ROHS & REACH"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us-bg",
+     "quote": "is a world class supplier of RF/Microwave and Antenna PCB’s."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-020": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "rf-microwave-pcbs",
+     "quote": "+/- .0005″ tolerance on etched features for un-plated 0.5oz copper"
+    },
+    {
+     "src": "rf-microwave-pcbs",
+     "quote": "+/- .001″ tolerance on etched features for un-plated 1oz copper"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-022": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "rf-microwave-pcbs",
+     "quote": "+/- .001″ tolerance on etched features for un-plated 1oz copper"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "dfm-assistance",
+     "quote": "Design impedance verification"
+    },
+    {
+     "src": "multilayer-pcbs-2",
+     "quote": "Castellated Vias"
+    },
+    {
+     "src": "product-gallery",
+     "quote": "Highlights: Targeted Edge Plating & Pocket Routing"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-049": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "multilayer-pcbs-2",
+     "quote": "Via Fill & Via-in-Pad Technology"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-050": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "multilayer-pcbs-2",
+     "quote": "Blind & Buried Vias"
+    },
+    {
+     "src": "multilayer-pcbs-2",
+     "quote": "Precision Back Drilling"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "multilayer-pcbs-2",
+     "quote": "Hot-Air-Solder Leveled (HASL)"
+    },
+    {
+     "src": "large-format-pcbs",
+     "quote": "ENEPIG – electroless nickel, electroless palladium, immersion gold"
+    },
+    {
+     "src": "multilayer-pcbs-2",
+     "quote": "Immersion Silver"
+    },
+    {
+     "src": "antennas",
+     "quote": "Providing Immersion Tin Plating with automated titration/chemical adds and fully automated"
+    },
+    {
+     "src": "pdf-wp-content-uploads-2021-04-capabilities-jagatrfs-pdf",
+     "quote": "-Defense | -Electrolytic Hard Gold"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-058": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "multilayer-pcbs-2",
+     "quote": "LPI Soldermask, Green, Blue, Black, White & Red"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "quality-conformance-testing",
+     "quote": "Flying probe electrical testing"
+    },
+    {
+     "src": "quality-conformance-testing",
+     "quote": "Complete Microsection lab"
+    },
+    {
+     "src": "quality-conformance-testing",
+     "quote": "Solderability testing per J-STD-003"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "quality-conformance-testing",
+     "quote": "Flying probe electrical testing"
+    },
+    {
+     "src": "quality-conformance-testing",
+     "quote": "Complete Microsection lab"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "quality-conformance-testing",
+     "quote": "AOI inner/outer layer verification"
+    },
+    {
+     "src": "wordpress-resources-at-siteground",
+     "quote": "Vision & x-ray drilling equipment"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

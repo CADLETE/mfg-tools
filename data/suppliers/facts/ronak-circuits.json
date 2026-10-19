@@ -1,0 +1,194 @@
+{
+ "rows": [
+  {
+   "label": "Tested",
+   "value": "-40°C to +85°C Thermal Stress",
+   "src": "flex-rigid-pcb",
+   "line": "Tested: -40°C to +85°C Thermal Stress"
+  },
+  {
+   "label": "Min drilled hole",
+   "value": "0.35mm | Min punched hole: 0.9mm",
+   "src": "single-layer-pcb",
+   "line": "Min drilled hole: 0.35mm | Min punched hole: 0.9mm"
+  },
+  {
+   "label": "Note",
+   "value": "For extra thin PCB, we can make it at 0.15mm, 0.20mm, 0.25mm, 0.30mm, with or without the soldermask, and copper thickness 1/2OZ, 1OZ.",
+   "src": "special-pcb",
+   "line": "Note: For extra thin PCB, we can make it at 0.15mm, 0.20mm, 0.25mm, 0.30mm, with or without the soldermask, and copper thickness 1/2OZ, 1OZ."
+  }
+ ],
+ "statements": [
+  {
+   "text": "Advanced Ceramic Circuit Solutions by Ronak Circuits — Engineered for Extreme Thermal Conditions (Up to 800°C), High Electrical Insulation, and High-Frequency RF Operations.",
+   "src": "ceramic-pcb"
+  },
+  {
+   "text": "High Operating Temperature Systems (Up to 800°C)",
+   "src": "ceramic-pcb"
+  },
+  {
+   "text": "0.2mm to 3.2mm (finished copper up to 3 oz)",
+   "src": "double-layer-pcb"
+  },
+  {
+   "text": "6 / 6 mils (Sample lots available at 5 / 5 mils)",
+   "src": "double-layer-pcb"
+  },
+  {
+   "text": "Precision drilled holes starting from 0.3mm",
+   "src": "double-layer-pcb"
+  },
+  {
+   "text": "Complete SMT and Through-Hole assembly services handling component package sizes down to 0201 and 0.4mm pitch.",
+   "src": "flexible-pcb"
+  },
+  {
+   "text": "1 Layer to 24 Layers",
+   "src": "home"
+  },
+  {
+   "text": "Up to 32 Layers",
+   "src": "home"
+  },
+  {
+   "text": "0.20 mm - 3.2 mm",
+   "src": "home"
+  },
+  {
+   "text": "0.20 mm - 6.0 mm",
+   "src": "home"
+  },
+  {
+   "text": "6 mils / 6 mils",
+   "src": "home"
+  },
+  {
+   "text": "3 mils / 3 mils",
+   "src": "home"
+  },
+  {
+   "text": "1 oz to 8 oz (Heavy Copper)",
+   "src": "home"
+  },
+  {
+   "text": "0.075 mm (Laser Micro-via)",
+   "src": "home"
+  },
+  {
+   "text": "- Coverlay Thickness: 0.5 mil to 2 mil PI Film",
+   "src": "home"
+  },
+  {
+   "text": "###### 3 Mil Lines & Spacing",
+   "src": "home"
+  },
+  {
+   "text": "0.02\" - 0.18\" (0.5mm - 4.6mm) | TG130° - TG170°",
+   "src": "metal-core-pcb"
+  },
+  {
+   "text": "0.2mm to 3.2mm (Finished copper: 3 oz outer layers, 2 oz inner layers)",
+   "src": "multi-layer-pcb"
+  },
+  {
+   "text": "6 / 6 mils standard (5 / 5 mils available for sample lots)",
+   "src": "multi-layer-pcb"
+  },
+  {
+   "text": "Minimum 0.2mm micro-drilled hole capability",
+   "src": "multi-layer-pcb"
+  },
+  {
+   "text": "0.2mm to 3.2mm (with finished copper up to 2 oz)",
+   "src": "single-layer-pcb"
+  },
+  {
+   "text": "Minimum line width and spacing of 6 / 6 mils",
+   "src": "single-layer-pcb"
+  },
+  {
+   "text": "This extra thin printed circuit means the thickness of printed circuit board is more thin than normal PCB. For most of FR4 PCB, Min thickness is 0.3mm or 0.4mm, whatever it is 1L or 2L. For 4L, it will be more about 0.6mm.",
+   "src": "special-pcb"
+  },
+  {
+   "text": "- Board Thickness: 0.1mm~0.3mm (0.004''~0.012'')",
+   "src": "special-pcb"
+  },
+  {
+   "text": "- Copper thickness: 0.5 OZ, 1.0 OZ",
+   "src": "special-pcb"
+  },
+  {
+   "text": "- Max Panel size: 600*500mm (23.62'' * 19.68'')",
+   "src": "special-pcb"
+  },
+  {
+   "text": "- Copper thickness: 4 OZ~10 OZ",
+   "src": "special-pcb"
+  },
+  {
+   "text": "- Extreme Heavy Copper: 20~200 OZ",
+   "src": "special-pcb"
+  },
+  {
+   "text": "- Max Panel size: 580*480mm (22.8'' * 18.9'')",
+   "src": "special-pcb"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "International IPC quality standards",
+   "src": "about-us"
+  },
+  {
+   "text": "Services and skills of Ronak Circuits Pvt. Ltd. — Dynamic Flex & Polyimide Circuit Boards Designed for Compact Electronics",
+   "src": "flexible-pcb"
+  },
+  {
+   "text": "100,000+ Dynamic Flex Cycles",
+   "src": "flexible-pcb"
+  },
+  {
+   "text": "ISO 9001:2015 Certified",
+   "src": "home-2"
+  },
+  {
+   "text": "- ISO 9001:2015 & IPC Compliant Quality",
+   "src": "home-2"
+  },
+  {
+   "text": "- RoHS Compliant Lead-Free Surface Finishes",
+   "src": "home-2"
+  },
+  {
+   "text": "##### IPC-Certified Quality",
+   "src": "home-2"
+  },
+  {
+   "text": "Manufactured in strict accordance with international IPC specifications to ensure peak performance and zero-defect reliability.",
+   "src": "home-2"
+  },
+  {
+   "text": "##### Lead-Free (RoHS) Compliance",
+   "src": "home-2"
+  },
+  {
+   "text": "Environmentally conscious production processes offering various RoHS-compliant lead-free surface finishes.",
+   "src": "home-2"
+  },
+  {
+   "text": "An ISO 9001:2015 And SMERA Certified Company.",
+   "src": "home-2"
+  },
+  {
+   "text": "ISO 9001:2015 & SMERA Certified",
+   "src": "home"
+  },
+  {
+   "text": "- Rogers Substrates: Copper from 1/4 OZ to 2 OZ (e.g. RO4233, RO4350, RO4003).",
+   "src": "special-pcb"
+  }
+ ]
+}

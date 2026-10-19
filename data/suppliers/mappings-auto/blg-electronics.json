@@ -1,0 +1,267 @@
+{
+ "supplier": "blg-electronics",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 13 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "CO-004",
+   "value": 1987,
+   "evidence": [
+    {
+     "src": "about-us-html",
+     "quote": "Established in 1987"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "ISO 9001",
+    "IATF 16949 (automotive)",
+    "UL certified PCB (UL file number in Notes)",
+    "ISO 14001 (environment)"
+   ],
+   "evidence": [
+    {
+     "src": "certificates-html",
+     "quote": "ISO 9001: 2015 Certificate"
+    },
+    {
+     "src": "quality-policy-html",
+     "quote": "IATF 16949 - In Process."
+    },
+    {
+     "src": "quality-policy-html",
+     "quote": "UL File No - E240968"
+    },
+    {
+     "src": "quality-policy-html",
+     "quote": "ISO 14001 - 2015 - In Process"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "specification-html",
+     "quote": "ROW: Layer of PCB's | 1 - 8 Layers"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-002",
+   "value": 8,
+   "evidence": [
+    {
+     "src": "specification-html",
+     "quote": "ROW: Layer of PCB's | 1 - 8 Layers"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-004",
+   "selected": [
+    "FR4 high Tg (170 C or above)"
+   ],
+   "evidence": [
+    {
+     "src": "our-products-html",
+     "quote": "ROW: Normal TG 135 and High TG 170"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Aluminium metal core PCB (MCPCB)"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Metal Clad PCB"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-015",
+   "value": 2.0,
+   "evidence": [
+    {
+     "src": "specification-html",
+     "quote": "ROW: Laminate thickness | .2mm to 3.2mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-016",
+   "value": 3.2,
+   "evidence": [
+    {
+     "src": "specification-html",
+     "quote": "ROW: Laminate thickness | .2mm to 3.2mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-017",
+   "selected": [
+    "3.2 mm"
+   ],
+   "evidence": [
+    {
+     "src": "specification-html",
+     "quote": "ROW: Laminate thickness | .2mm to 3.2mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-024",
+   "selected": [
+    "Gold fingers",
+    "Gold finger bevelling"
+   ],
+   "evidence": [
+    {
+     "src": "specification-html",
+     "quote": "| LEADFREE HAL / HAL / ENIG / OSP / CARBON / PEELABLE MASK / HARD GOLD FINGER."
+    },
+    {
+     "src": "infrastructure-html",
+     "quote": "PCB Bevelling Machine"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-049",
+   "selected": [
+    "Plugged vias (mask or epoxy plug)"
+   ],
+   "evidence": [
+    {
+     "src": "our-products-html",
+     "quote": "ROW: Plugged Vias"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "ENIG (immersion gold)",
+    "OSP",
+    "Hard gold (edge connectors)"
+   ],
+   "evidence": [
+    {
+     "src": "enquiry-php",
+     "quote": "ENIG"
+    },
+    {
+     "src": "enquiry-php",
+     "quote": "OSP"
+    },
+    {
+     "src": "specification-html",
+     "quote": "| LEADFREE HAL / HAL / ENIG / OSP / CARBON / PEELABLE MASK / HARD GOLD FINGER."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-058",
+   "selected": [
+    "black",
+    "blue",
+    "red",
+    "yellow"
+   ],
+   "evidence": [
+    {
+     "src": "about-us-html",
+     "quote": "Various Solder Mask Colours (Red /Blue /Black / Yellow)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-082",
+   "selected": [
+    "V-score (V-cut) offered"
+   ],
+   "evidence": [
+    {
+     "src": "infrastructure-html",
+     "quote": "PCB V Cut Machine"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-096",
+   "selected": [
+    "IATF 16949"
+   ],
+   "evidence": [
+    {
+     "src": "quality-policy-html",
+     "quote": "IATF 16949 - In Process."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Automated optical inspection (AOI)"
+   ],
+   "evidence": [
+    {
+     "src": "infrastructure-html",
+     "quote": "Automated Optical Inspection (AOI)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-003",
+   "selected": [
+    "Serial number traceability for every board"
+   ],
+   "evidence": [
+    {
+     "src": "about-us-html",
+     "quote": "ERP is there to track \"Job Movement\" / \"Material Traceability\""
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

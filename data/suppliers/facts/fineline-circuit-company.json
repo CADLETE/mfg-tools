@@ -1,0 +1,96 @@
+{
+ "rows": [
+  {
+   "label": "DOUBLE LAYER",
+   "value": "DIMENSIONS (MM) | Layer",
+   "src": "double-sided-board",
+   "line": "ROW: DOUBLE LAYER | DIMENSIONS (MM) | Layer"
+  },
+  {
+   "label": "LENGTH (X DIRECTION)",
+   "value": "WEIGHT Y DIRECTION",
+   "src": "double-sided-board",
+   "line": "ROW: | LENGTH (X DIRECTION) | WEIGHT Y DIRECTION |"
+  },
+  {
+   "label": "DOUBLE LAYER TOP",
+   "value": "284.48 ARRAY SIZE OF 4 PCBS/142.24 MM FOR SINGLE | 209.55 ARRAY SIZE OF 4 PCBS/100 MM FOR SINGLE | DOUBLE LAYER",
+   "src": "double-sided-board",
+   "line": "ROW: DOUBLE LAYER TOP | 284.48 ARRAY SIZE OF 4 PCBS/142.24 MM FOR SINGLE | 209.55 ARRAY SIZE OF 4 PCBS/100 MM FOR SINGLE | DOUBLE LAYER"
+  },
+  {
+   "label": "METAL CLAD SINGLE LAYER TOP",
+   "value": "76.2 | 127 | METAL CLAD SINGLE LAYER",
+   "src": "metal-cladded-pcb",
+   "line": "ROW: METAL CLAD SINGLE LAYER TOP | 76.2 | 127 | METAL CLAD SINGLE LAYER"
+  },
+  {
+   "label": "MULTI LAYER",
+   "value": "DIMENSIONS (MM) | Layer",
+   "src": "multi-layered-pcb",
+   "line": "ROW: MULTI LAYER | DIMENSIONS (MM) | Layer"
+  },
+  {
+   "label": "6 LAYER TOP",
+   "value": "319.68 | 482.6 | 6 LAYER",
+   "src": "multi-layered-pcb",
+   "line": "ROW: 6 LAYER TOP | 319.68 | 482.6 | 6 LAYER"
+  },
+  {
+   "label": "10 LAYER TOP",
+   "value": "250 | 214.9 | 10 LAYER",
+   "src": "multi-layered-pcb",
+   "line": "ROW: 10 LAYER TOP | 250 | 214.9 | 10 LAYER"
+  },
+  {
+   "label": "SINGLE LAYER",
+   "value": "DIMENSIONS (MM) | Layer",
+   "src": "single-layer-board",
+   "line": "ROW: SINGLE LAYER | DIMENSIONS (MM) | Layer"
+  },
+  {
+   "label": "SINGLE LAYER TOP",
+   "value": "228 | 17 | SINGLE LAYER",
+   "src": "single-layer-board",
+   "line": "ROW: SINGLE LAYER TOP | 228 | 17 | SINGLE LAYER"
+  },
+  {
+   "label": "TEFLON DOUBLE LAYER TOP",
+   "value": "56.7 | 62.85 | TEFLON DOUBLE LAYER",
+   "src": "teflon-pcb",
+   "line": "ROW: TEFLON DOUBLE LAYER TOP | 56.7 | 62.85 | TEFLON DOUBLE LAYER"
+  }
+ ],
+ "statements": [
+  {
+   "text": "6 OZ copper thickness boards",
+   "src": "about"
+  },
+  {
+   "text": "10 Layer boards with 4 mil line width and spacing",
+   "src": "about"
+  },
+  {
+   "text": "20 Layer boards",
+   "src": "about"
+  },
+  {
+   "text": "10 LAYER BOTTOM",
+   "src": "multi-layered-pcb"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "UL Certified PCB Manufacturer Ensuring Safety, Quality, and Global Compliance - FCC",
+   "src": "ul-certified-pcb-manufacturer-ensuring-safety-quality-and-global-compl"
+  },
+  {
+   "text": "UL Certified PCB Manufacturer Ensuring Safety, Quality, and Global Compliance",
+   "src": "ul-certified-pcb-manufacturer-ensuring-safety-quality-and-global-compl"
+  },
+  {
+   "text": "Manufacturers follow strict quality control processes, use automated inspection systems, and comply with certifications like ISO and UL to maintain consistent quality.",
+   "src": "ul-certified-pcb-manufacturer-ensuring-safety-quality-and-global-compl"
+  }
+ ]
+}

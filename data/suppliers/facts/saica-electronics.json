@@ -1,0 +1,44 @@
+{
+ "rows": [
+  {
+   "label": "Tape width",
+   "value": "8mm,12mm,16mm,24mm",
+   "src": "machinery",
+   "line": "Tape width : 8mm,12mm,16mm,24mm"
+  },
+  {
+   "label": "Max applicable PCB",
+   "value": "340*340mm",
+   "src": "machinery",
+   "line": "Max applicable PCB : 340*340mm"
+  }
+ ],
+ "statements": [
+  {
+   "text": "electronics-manufacturing-test-procedure_fix1920x880",
+   "src": "home"
+  },
+  {
+   "text": "250 μm thickness, it is applied to electronic circuitry to protect against moisture, dust, chemicals, and temperature extremes",
+   "src": "our-services"
+  },
+  {
+   "text": "| 250 μm thickness, it is applied to electronic circuitry to",
+   "src": "pdf-wp-content-uploads-2021-09-saica-electronics-pdf"
+  },
+  {
+   "text": "Tape width:8mm,12mm,16mm,24mm",
+   "src": "pdf-wp-content-uploads-2021-09-saica-electronics-pdf"
+  },
+  {
+   "text": "Max applicable PCB:340*340mm",
+   "src": "pdf-wp-content-uploads-2021-09-saica-electronics-pdf"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "Technology (PTH). Due to this need, we utilize the latest machinery of wave soldering for RoHS",
+   "src": "pdf-wp-content-uploads-2021-09-saica-electronics-pdf"
+  }
+ ]
+}

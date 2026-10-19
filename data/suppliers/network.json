@@ -1,0 +1,7366 @@
+{
+ "note": "Cadlete capability envelope across all suppliers. Best-of values are taken over reviewed suppliers only (hand-mapped or form); `extractedRange` and option lists also include auto-extracted vendors, whose basis is 'extracted' (unreviewed).",
+ "suppliers": {
+  "jlcpcb": {
+   "name": "JLCPCB",
+   "basis": "website"
+  },
+  "pcbway": {
+   "name": "PCBWay",
+   "basis": "website"
+  },
+  "microplacer": {
+   "name": "Microplacer",
+   "basis": "website"
+  },
+  "lion-circuits": {
+   "name": "Lion Circuits",
+   "basis": "supplier-form+website"
+  },
+  "as-r-circuits": {
+   "name": "AS&R Circuits India Pvt. Ltd.",
+   "basis": "extracted"
+  },
+  "megabytes-circuit": {
+   "name": "Megabytes Circuit Systems",
+   "basis": "extracted"
+  },
+  "acme-circuits": {
+   "name": "Acme Circuits",
+   "basis": "extracted"
+  },
+  "pcb-power": {
+   "name": "PCB Power",
+   "basis": "extracted"
+  },
+  "vinrox": {
+   "name": "Vinrox Technologies LLP",
+   "basis": "extracted"
+  },
+  "aaraavi-circuit": {
+   "name": "Aaraavi Circuit",
+   "basis": "extracted"
+  },
+  "circuitwala": {
+   "name": "Circuitwala",
+   "basis": "extracted"
+  },
+  "metro-electronics": {
+   "name": "Metro Electronics",
+   "basis": "extracted"
+  },
+  "pcb-zone": {
+   "name": "PCB Zone",
+   "basis": "extracted"
+  },
+  "quantum-pcb-tech": {
+   "name": "Quantum PCB Tech",
+   "basis": "extracted"
+  },
+  "alica": {
+   "name": "Alica Technologies",
+   "basis": "extracted"
+  },
+  "touchlink-pcb": {
+   "name": "Touchlink PCB Pvt. Ltd.",
+   "basis": "extracted"
+  },
+  "bcc-fuba": {
+   "name": "BCC Fuba India Ltd",
+   "basis": "extracted"
+  },
+  "disha-elektronics": {
+   "name": "Disha Elektronics",
+   "basis": "extracted"
+  },
+  "elin-electronics": {
+   "name": "Elin Electronics Ltd",
+   "basis": "extracted"
+  },
+  "pg-electroplast-pg-group": {
+   "name": "PG Electroplast (PG Group)",
+   "basis": "extracted"
+  },
+  "ru-technologies": {
+   "name": "RU Technologies",
+   "basis": "extracted"
+  },
+  "s-g-technologies": {
+   "name": "S G Technologies",
+   "basis": "extracted"
+  },
+  "supreme-circuits": {
+   "name": "Supreme Circuits",
+   "basis": "extracted"
+  },
+  "aster-electronics": {
+   "name": "Aster Electronics",
+   "basis": "extracted"
+  },
+  "eljos": {
+   "name": "Eljos",
+   "basis": "extracted"
+  },
+  "epsilon-electronics": {
+   "name": "Epsilon Electronics",
+   "basis": "extracted"
+  },
+  "mefron": {
+   "name": "Mefron Technologies (India) Pvt Ltd",
+   "basis": "extracted"
+  },
+  "quantum": {
+   "name": "Quantum Technologies",
+   "basis": "extracted"
+  },
+  "vikin-electronics": {
+   "name": "Vikin Electronics Pvt Ltd",
+   "basis": "extracted"
+  },
+  "apselon": {
+   "name": "Apselon Technology Pvt Ltd",
+   "basis": "extracted"
+  },
+  "genus-electrotech": {
+   "name": "Genus Electrotech Ltd",
+   "basis": "extracted"
+  },
+  "a7-circuit": {
+   "name": "A7 Circuit",
+   "basis": "extracted"
+  },
+  "blg-electronics": {
+   "name": "BLG Electronics Ltd",
+   "basis": "extracted"
+  },
+  "fine-trak": {
+   "name": "Fine Trak Systems",
+   "basis": "extracted"
+  },
+  "jagat-rf": {
+   "name": "Jagat RF Solutions India Private Limited",
+   "basis": "extracted"
+  },
+  "layer-tech-trader": {
+   "name": "Layer Tech Trader",
+   "basis": "extracted"
+  },
+  "ocean-electro-assemble-service": {
+   "name": "Ocean Electro Assemble Service",
+   "basis": "extracted"
+  },
+  "pcb-globe": {
+   "name": "PCB Globe (India) Pvt Ltd",
+   "basis": "extracted"
+  },
+  "print-well-pcb": {
+   "name": "Print Well PCB",
+   "basis": "extracted"
+  },
+  "reeyaa-circuit-and-electronics-opc": {
+   "name": "Reeyaa Circuit And Electronics (OPC) Pvt Ltd",
+   "basis": "extracted"
+  },
+  "ronak-circuits": {
+   "name": "Ronak Circuits Private Limited",
+   "basis": "extracted"
+  },
+  "s-b-electronics": {
+   "name": "S B Electronics",
+   "basis": "extracted"
+  },
+  "techno-advance": {
+   "name": "Techno Advance Systems",
+   "basis": "extracted"
+  },
+  "vishva-tech": {
+   "name": "Vishva Tech",
+   "basis": "extracted"
+  },
+  "saica-electronics": {
+   "name": "Saica Electronics",
+   "basis": "extracted"
+  },
+  "circuit-node": {
+   "name": "Circuit Node Technologies",
+   "basis": "extracted"
+  },
+  "rapid-circuit": {
+   "name": "Rapid Circuit",
+   "basis": "extracted"
+  },
+  "unique-pcb-solution": {
+   "name": "Unique PCB Solution",
+   "basis": "extracted"
+  },
+  "aptel-circuit": {
+   "name": "Aptel Circuit",
+   "basis": "extracted"
+  },
+  "analog": {
+   "name": "Analog Technologies",
+   "basis": "extracted"
+  },
+  "caelum-electronics": {
+   "name": "Caelum Electronics",
+   "basis": "extracted"
+  },
+  "fineline-circuit-company": {
+   "name": "Fineline Circuit Company",
+   "basis": "extracted"
+  },
+  "shah-circuit-system": {
+   "name": "Shah Circuit System",
+   "basis": "extracted"
+  },
+  "sara-circuits": {
+   "name": "Sara Circuits",
+   "basis": "extracted"
+  },
+  "circuitronix": {
+   "name": "Circuitronix",
+   "basis": "extracted"
+  },
+  "jumps-tronic": {
+   "name": "Jumps Tronic Private Limited",
+   "basis": "extracted"
+  },
+  "pcb-scientist": {
+   "name": "PCB Scientist",
+   "basis": "extracted"
+  },
+  "syrma-sgs": {
+   "name": "Syrma SGS Technology Ltd",
+   "basis": "extracted"
+  },
+  "garg-electronics": {
+   "name": "Garg Electronics",
+   "basis": "extracted"
+  },
+  "capronics": {
+   "name": "Capronics Pvt Ltd",
+   "basis": "extracted"
+  },
+  "centum-electronics": {
+   "name": "Centum Electronics Ltd",
+   "basis": "extracted"
+  },
+  "confluence-circuits": {
+   "name": "Confluence Circuits Pvt Ltd",
+   "basis": "extracted"
+  },
+  "hi-q-electronics": {
+   "name": "Hi-Q Electronics Pvt Ltd",
+   "basis": "extracted"
+  },
+  "hltronics": {
+   "name": "Hltronics India Pvt Ltd",
+   "basis": "extracted"
+  },
+  "incap-contract-manufacturing-services": {
+   "name": "Incap Contract Manufacturing Services Pvt Ltd",
+   "basis": "extracted"
+  },
+  "integrated": {
+   "name": "Integrated Systems Technologies Pvt Ltd",
+   "basis": "extracted"
+  },
+  "karni-tech": {
+   "name": "Karni Tech Solutions Pvt Ltd",
+   "basis": "extracted"
+  },
+  "nigama-circuits": {
+   "name": "Nigama Circuits",
+   "basis": "extracted"
+  },
+  "nsm-circuits": {
+   "name": "NSM Circuits & Technologies",
+   "basis": "extracted"
+  },
+  "p-c-process": {
+   "name": "P C Process Pvt Ltd",
+   "basis": "extracted"
+  },
+  "r-v-circuits": {
+   "name": "R V Circuits",
+   "basis": "extracted"
+  },
+  "shara-circuits": {
+   "name": "Shara Circuits Pvt Ltd",
+   "basis": "extracted"
+  },
+  "thinkcircuit": {
+   "name": "Thinkcircuit Technologies Pvt Ltd",
+   "basis": "extracted"
+  },
+  "cipsa-ric-cipsa-tec": {
+   "name": "CIPSA-RIC India Pvt Ltd (CIPSA-TEC)",
+   "basis": "extracted"
+  },
+  "r-s-electronics": {
+   "name": "R & S Electronics",
+   "basis": "extracted"
+  },
+  "dms-technologies-pvt-ltd": {
+   "name": "DMS Technologies Pvt Ltd",
+   "basis": "extracted"
+  },
+  "kaynes": {
+   "name": "Kaynes Technology India Ltd",
+   "basis": "extracted"
+  },
+  "rangsons-electronics": {
+   "name": "Rangsons Electronics Pvt Ltd",
+   "basis": "extracted"
+  },
+  "at-s": {
+   "name": "AT&S India Pvt Ltd",
+   "basis": "extracted"
+  },
+  "sfo-nest-group": {
+   "name": "SFO Technologies Pvt Ltd (NeST Group)",
+   "basis": "extracted"
+  },
+  "epitome-components": {
+   "name": "Epitome Components Ltd",
+   "basis": "extracted"
+  },
+  "fine-line-circuits": {
+   "name": "Fine-Line Circuits Ltd",
+   "basis": "extracted"
+  },
+  "eepac": {
+   "name": "Eepac Solutions",
+   "basis": "extracted"
+  },
+  "nextwave": {
+   "name": "Nextwave Technologies",
+   "basis": "extracted"
+  },
+  "eps-pcb": {
+   "name": "EPS PCB Technologies",
+   "basis": "extracted"
+  },
+  "mitatronics": {
+   "name": "Mitatronics",
+   "basis": "extracted"
+  },
+  "jabil-circuit": {
+   "name": "Jabil Circuit India Pvt Ltd",
+   "basis": "extracted"
+  },
+  "platinum-electronics": {
+   "name": "Platinum Electronics",
+   "basis": "extracted"
+  },
+  "savvytech-electronics": {
+   "name": "Savvytech Electronics",
+   "basis": "extracted"
+  },
+  "shogini-technoarts": {
+   "name": "Shogini Technoarts Pvt Ltd",
+   "basis": "extracted"
+  },
+  "techno-circuit": {
+   "name": "Techno Circuit Systems",
+   "basis": "extracted"
+  },
+  "zeal-electromech": {
+   "name": "Zeal Electromech Pvt Ltd",
+   "basis": "extracted"
+  },
+  "giga-manufacturing": {
+   "name": "Giga Manufacturing Pvt Ltd",
+   "basis": "extracted"
+  },
+  "voidron-co": {
+   "name": "Voidron Co.",
+   "basis": "extracted"
+  },
+  "tissconn-technocrafts": {
+   "name": "Tissconn Technocrafts Pvt Ltd",
+   "basis": "extracted"
+  },
+  "auckam": {
+   "name": "Auckam Technologies Pvt Ltd",
+   "basis": "extracted"
+  },
+  "bigcat-electronics": {
+   "name": "Bigcat Electronics Pvt Ltd",
+   "basis": "extracted"
+  },
+  "classic-tracks": {
+   "name": "Classic Tracks",
+   "basis": "extracted"
+  },
+  "glonix-electronics": {
+   "name": "Glonix Electronics Pvt Ltd",
+   "basis": "extracted"
+  },
+  "sakthi-cadd": {
+   "name": "Sakthi Cadd",
+   "basis": "extracted"
+  },
+  "soltronics": {
+   "name": "Soltronics",
+   "basis": "extracted"
+  },
+  "tekpa-designs": {
+   "name": "Tekpa Designs",
+   "basis": "extracted"
+  },
+  "enthu": {
+   "name": "Enthu Technology Solutions India Pvt Ltd",
+   "basis": "extracted"
+  },
+  "inno-mektronic": {
+   "name": "Inno Mektronic",
+   "basis": "extracted"
+  },
+  "lumens": {
+   "name": "Lumens Systems",
+   "basis": "extracted"
+  },
+  "nano-track": {
+   "name": "Nano Track",
+   "basis": "extracted"
+  },
+  "patternpcb": {
+   "name": "Patternpcb",
+   "basis": "extracted"
+  },
+  "queryl-electronics": {
+   "name": "Queryl Electronics",
+   "basis": "extracted"
+  },
+  "universal-circuits": {
+   "name": "Universal Circuits",
+   "basis": "extracted"
+  },
+  "pioneer-cirrcuits": {
+   "name": "Pioneer Cirrcuits",
+   "basis": "extracted"
+  },
+  "visai": {
+   "name": "Visai Technologies",
+   "basis": "extracted"
+  },
+  "ascent-circuits": {
+   "name": "Ascent Circuits Pvt Ltd",
+   "basis": "extracted"
+  },
+  "caddline": {
+   "name": "Caddline Systems Pvt Ltd",
+   "basis": "extracted"
+  },
+  "orion-electrotek": {
+   "name": "Orion Electrotek Pvt Ltd",
+   "basis": "extracted"
+  },
+  "ark-circuitry-ventures": {
+   "name": "ARK Circuitry Ventures",
+   "basis": "extracted"
+  },
+  "teqtis-info": {
+   "name": "Teqtis Info Pvt Ltd",
+   "basis": "extracted"
+  },
+  "anuvega": {
+   "name": "Anuvega Technologies Pvt Ltd",
+   "basis": "extracted"
+  },
+  "argus-embedded": {
+   "name": "Argus Embedded Systems Pvt Ltd",
+   "basis": "extracted"
+  },
+  "s-b-circuits": {
+   "name": "S B Circuits",
+   "basis": "extracted"
+  },
+  "sulakshana-circuits": {
+   "name": "Sulakshana Circuits Ltd",
+   "basis": "extracted"
+  },
+  "veratroniks": {
+   "name": "Veratroniks",
+   "basis": "extracted"
+  },
+  "aditya-circuit": {
+   "name": "Aditya Circuit Systems",
+   "basis": "extracted"
+  },
+  "vision-tech-design-solution": {
+   "name": "Vision Tech Design Solution",
+   "basis": "extracted"
+  },
+  "easy-ems": {
+   "name": "Easy EMS India",
+   "basis": "extracted"
+  },
+  "hmpcb": {
+   "name": "HMPCB Solutions",
+   "basis": "extracted"
+  },
+  "laxtech-electronics": {
+   "name": "Laxtech Electronics India Pvt Ltd",
+   "basis": "extracted"
+  },
+  "dixon": {
+   "name": "Dixon Technologies (India) Ltd",
+   "basis": "extracted"
+  },
+  "info-power": {
+   "name": "Info Power Technologies Pvt Ltd",
+   "basis": "extracted"
+  }
+ },
+ "questions": {
+  "CO-001": {
+   "text": "Legal company name",
+   "unit": "",
+   "sheet": "1_Company_Profile",
+   "bySupplier": {
+    "lion-circuits": "Lion Circuits"
+   }
+  },
+  "CO-002": {
+   "text": "Brand / trade name",
+   "unit": "",
+   "sheet": "1_Company_Profile",
+   "bySupplier": {
+    "lion-circuits": "Etapro Technologies Private Limited"
+   }
+  },
+  "CO-003": {
+   "text": "Company registration / GSTIN (or tax ID)",
+   "unit": "",
+   "sheet": "1_Company_Profile",
+   "bySupplier": {
+    "lion-circuits": "29AAECE4585F1ZE"
+   }
+  },
+  "CO-004": {
+   "text": "Year established",
+   "unit": "year",
+   "sheet": "1_Company_Profile",
+   "bySupplier": {
+    "lion-circuits": 2016,
+    "as-r-circuits": 1988,
+    "megabytes-circuit": 2021,
+    "acme-circuits": 2005,
+    "aaraavi-circuit": 2015,
+    "pcb-zone": 2003,
+    "quantum-pcb-tech": 2020,
+    "touchlink-pcb": 2015,
+    "disha-elektronics": 1997,
+    "elin-electronics": 1969,
+    "ru-technologies": 2010,
+    "s-g-technologies": 2000,
+    "supreme-circuits": 1990,
+    "quantum": 2020,
+    "apselon": 2021,
+    "genus-electrotech": 1994,
+    "blg-electronics": 1987,
+    "fine-trak": 1985,
+    "jagat-rf": 2011,
+    "print-well-pcb": 2008,
+    "ronak-circuits": 2012,
+    "s-b-electronics": 2000,
+    "rapid-circuit": 2017,
+    "unique-pcb-solution": 2005,
+    "caelum-electronics": 2018,
+    "fineline-circuit-company": 2001,
+    "shah-circuit-system": 1986,
+    "circuitronix": 2007,
+    "karni-tech": 2010,
+    "p-c-process": 1983,
+    "r-v-circuits": 1985,
+    "cipsa-ric-cipsa-tec": 2006,
+    "epitome-components": 1997,
+    "fine-line-circuits": 1990,
+    "jabil-circuit": 2021,
+    "shogini-technoarts": 1979,
+    "zeal-electromech": 2019,
+    "auckam": 2015,
+    "bigcat-electronics": 2022,
+    "tekpa-designs": 2022,
+    "enthu": 2007,
+    "pioneer-cirrcuits": 1994,
+    "teqtis-info": 2013,
+    "anuvega": 2013,
+    "sulakshana-circuits": 1988,
+    "aditya-circuit": 1998,
+    "laxtech-electronics": 2017,
+    "info-power": 2000
+   },
+   "extractedRange": {
+    "min": 1969,
+    "max": 2022,
+    "suppliers": 47
+   },
+   "range": {
+    "min": 2016,
+    "minBy": "lion-circuits",
+    "max": 2016,
+    "maxBy": "lion-circuits"
+   }
+  },
+  "CO-005": {
+   "text": "Head office city, state, country",
+   "unit": "",
+   "sheet": "1_Company_Profile",
+   "bySupplier": {
+    "lion-circuits": "Banglore,karantaka,India"
+   }
+  },
+  "CO-006": {
+   "text": "Factory / production site address",
+   "unit": "",
+   "sheet": "1_Company_Profile",
+   "bySupplier": {
+    "lion-circuits": ": 21-D1, 11/1, 1st Main Road, NTTF Road, Opposite Prerana Motors, 2nd Phase, Peenya Industrial Area, Shivapura, Bengaluru, Karnataka 560058, India"
+   }
+  },
+  "CO-007": {
+   "text": "Website",
+   "unit": "",
+   "sheet": "1_Company_Profile",
+   "bySupplier": {
+    "lion-circuits": "WWW.LIONCIRCUITS.COM"
+   }
+  },
+  "CO-008": {
+   "text": "Primary contact name and role",
+   "unit": "",
+   "sheet": "1_Company_Profile",
+   "bySupplier": {
+    "lion-circuits": "Kushal Narendra"
+   }
+  },
+  "CO-009": {
+   "text": "Primary contact email",
+   "unit": "",
+   "sheet": "1_Company_Profile",
+   "bySupplier": {
+    "lion-circuits": "sales@lioncircuits.com"
+   }
+  },
+  "CO-010": {
+   "text": "Primary contact phone / WhatsApp",
+   "unit": "",
+   "sheet": "1_Company_Profile",
+   "bySupplier": {
+    "lion-circuits": "080 4711 2351"
+   }
+  },
+  "CO-011": {
+   "text": "PCB fabrication model",
+   "unit": "",
+   "sheet": "1_Company_Profile",
+   "bySupplier": {
+    "lion-circuits": "In-house factory"
+   }
+  },
+  "CO-012": {
+   "text": "PCB assembly model",
+   "unit": "",
+   "sheet": "1_Company_Profile",
+   "bySupplier": {
+    "lion-circuits": "In-house factory"
+   }
+  },
+  "CO-013": {
+   "text": "Number of employees",
+   "unit": "",
+   "sheet": "1_Company_Profile",
+   "bySupplier": {
+    "lion-circuits": "51 to 200"
+   }
+  },
+  "CO-014": {
+   "text": "Factory floor area",
+   "unit": "sq m",
+   "sheet": "1_Company_Profile",
+   "bySupplier": {
+    "lion-circuits": 2000
+   },
+   "range": {
+    "min": 2000,
+    "minBy": "lion-circuits",
+    "max": 2000,
+    "maxBy": "lion-circuits"
+   }
+  },
+  "CO-018": {
+   "text": "Years of experience exporting PCBs",
+   "unit": "years",
+   "sheet": "1_Company_Profile",
+   "bySupplier": {
+    "lion-circuits": 10
+   },
+   "range": {
+    "min": 10,
+    "minBy": "lion-circuits",
+    "max": 10,
+    "maxBy": "lion-circuits"
+   }
+  },
+  "CO-019": {
+   "text": "Countries you regularly ship to",
+   "unit": "Select all that apply",
+   "sheet": "1_Company_Profile",
+   "options": {
+    "India (domestic)": [
+     "lion-circuits"
+    ]
+   }
+  },
+  "CO-021": {
+   "text": "Certifications and standards held",
+   "unit": "Select all that apply",
+   "sheet": "1_Company_Profile",
+   "options": {
+    "ISO 9001": [
+     "microplacer",
+     "lion-circuits",
+     "megabytes-circuit",
+     "acme-circuits",
+     "pcb-power",
+     "vinrox",
+     "alica",
+     "disha-elektronics",
+     "elin-electronics",
+     "pg-electroplast-pg-group",
+     "s-g-technologies",
+     "supreme-circuits",
+     "aster-electronics",
+     "epsilon-electronics",
+     "mefron",
+     "genus-electrotech",
+     "a7-circuit",
+     "blg-electronics",
+     "fine-trak",
+     "jagat-rf",
+     "ocean-electro-assemble-service",
+     "pcb-globe",
+     "ronak-circuits",
+     "s-b-electronics",
+     "shah-circuit-system",
+     "capronics",
+     "centum-electronics",
+     "confluence-circuits",
+     "incap-contract-manufacturing-services",
+     "integrated",
+     "nigama-circuits",
+     "p-c-process",
+     "thinkcircuit",
+     "cipsa-ric-cipsa-tec",
+     "at-s",
+     "fine-line-circuits",
+     "eps-pcb",
+     "mitatronics",
+     "jabil-circuit",
+     "shogini-technoarts",
+     "techno-circuit",
+     "zeal-electromech",
+     "auckam",
+     "soltronics",
+     "enthu",
+     "universal-circuits",
+     "teqtis-info",
+     "anuvega",
+     "argus-embedded",
+     "sulakshana-circuits",
+     "veratroniks",
+     "dixon",
+     "info-power"
+    ],
+    "IATF 16949 (automotive)": [
+     "alica",
+     "elin-electronics",
+     "pg-electroplast-pg-group",
+     "epsilon-electronics",
+     "mefron",
+     "blg-electronics",
+     "incap-contract-manufacturing-services",
+     "cipsa-ric-cipsa-tec",
+     "at-s",
+     "jabil-circuit",
+     "zeal-electromech",
+     "sulakshana-circuits",
+     "info-power"
+    ],
+    "ISO 13485 (medical)": [
+     "pcb-power",
+     "vinrox",
+     "alica",
+     "epsilon-electronics",
+     "mefron",
+     "centum-electronics",
+     "incap-contract-manufacturing-services",
+     "p-c-process",
+     "at-s",
+     "fine-line-circuits",
+     "jabil-circuit",
+     "auckam",
+     "argus-embedded"
+    ],
+    "AS9100 (aerospace)": [
+     "mefron",
+     "jagat-rf",
+     "centum-electronics",
+     "incap-contract-manufacturing-services",
+     "fine-line-circuits",
+     "jabil-circuit",
+     "anuvega",
+     "sulakshana-circuits"
+    ],
+    "UL certified PCB (UL file number in Notes)": [
+     "megabytes-circuit",
+     "acme-circuits",
+     "pcb-power",
+     "pcb-zone",
+     "disha-elektronics",
+     "ru-technologies",
+     "epsilon-electronics",
+     "blg-electronics",
+     "fine-trak",
+     "jagat-rf",
+     "ronak-circuits",
+     "fineline-circuit-company",
+     "cipsa-ric-cipsa-tec",
+     "jabil-circuit",
+     "classic-tracks",
+     "s-b-circuits",
+     "sulakshana-circuits",
+     "info-power"
+    ],
+    "ISO 14001 (environment)": [
+     "microplacer",
+     "lion-circuits",
+     "elin-electronics",
+     "pg-electroplast-pg-group",
+     "supreme-circuits",
+     "epsilon-electronics",
+     "mefron",
+     "genus-electrotech",
+     "blg-electronics",
+     "ocean-electro-assemble-service",
+     "s-b-electronics",
+     "centum-electronics",
+     "incap-contract-manufacturing-services",
+     "at-s",
+     "mitatronics",
+     "jabil-circuit",
+     "argus-embedded",
+     "sulakshana-circuits",
+     "dixon"
+    ],
+    "ISO / IEC 27001 (information security)": [
+     "epsilon-electronics",
+     "centum-electronics",
+     "at-s",
+     "fine-line-circuits"
+    ],
+    "RoHS compliant process": [
+     "megabytes-circuit",
+     "pcb-power",
+     "vinrox",
+     "metro-electronics",
+     "quantum-pcb-tech",
+     "alica",
+     "touchlink-pcb",
+     "pg-electroplast-pg-group",
+     "ru-technologies",
+     "s-g-technologies",
+     "aster-electronics",
+     "eljos",
+     "epsilon-electronics",
+     "mefron",
+     "quantum",
+     "vikin-electronics",
+     "a7-circuit",
+     "fine-trak",
+     "jagat-rf",
+     "ocean-electro-assemble-service",
+     "print-well-pcb",
+     "reeyaa-circuit-and-electronics-opc",
+     "ronak-circuits",
+     "s-b-electronics",
+     "vishva-tech",
+     "saica-electronics",
+     "rapid-circuit",
+     "caelum-electronics",
+     "shah-circuit-system",
+     "circuitronix",
+     "capronics",
+     "centum-electronics",
+     "confluence-circuits",
+     "nsm-circuits",
+     "r-v-circuits",
+     "r-s-electronics",
+     "at-s",
+     "eps-pcb",
+     "mitatronics",
+     "jabil-circuit",
+     "platinum-electronics",
+     "zeal-electromech",
+     "giga-manufacturing",
+     "tissconn-technocrafts",
+     "auckam",
+     "classic-tracks",
+     "glonix-electronics",
+     "sakthi-cadd",
+     "soltronics",
+     "tekpa-designs",
+     "lumens",
+     "caddline",
+     "ark-circuitry-ventures",
+     "teqtis-info",
+     "argus-embedded",
+     "sulakshana-circuits",
+     "laxtech-electronics",
+     "info-power"
+    ],
+    "REACH compliant": [
+     "as-r-circuits",
+     "megabytes-circuit",
+     "acme-circuits",
+     "pcb-power",
+     "vinrox",
+     "metro-electronics",
+     "quantum-pcb-tech",
+     "alica",
+     "elin-electronics",
+     "pg-electroplast-pg-group",
+     "s-g-technologies",
+     "aster-electronics",
+     "epsilon-electronics",
+     "mefron",
+     "quantum",
+     "apselon",
+     "a7-circuit",
+     "fine-trak",
+     "jagat-rf",
+     "ocean-electro-assemble-service",
+     "pcb-globe",
+     "reeyaa-circuit-and-electronics-opc",
+     "s-b-electronics",
+     "techno-advance",
+     "vishva-tech",
+     "rapid-circuit",
+     "circuitronix",
+     "centum-electronics",
+     "hi-q-electronics",
+     "hltronics",
+     "incap-contract-manufacturing-services",
+     "p-c-process",
+     "cipsa-ric-cipsa-tec",
+     "rangsons-electronics",
+     "at-s",
+     "fine-line-circuits",
+     "jabil-circuit",
+     "shogini-technoarts",
+     "giga-manufacturing",
+     "auckam",
+     "glonix-electronics",
+     "pioneer-cirrcuits",
+     "caddline",
+     "ark-circuitry-ventures",
+     "teqtis-info",
+     "s-b-circuits",
+     "sulakshana-circuits",
+     "laxtech-electronics",
+     "dixon",
+     "info-power"
+    ],
+    "IPC trained / certified inspectors (CIS/CIT) on staff": [
+     "pcb-power",
+     "alica",
+     "ronak-circuits"
+    ]
+   }
+  },
+  "CO-035": {
+   "text": "Payment terms offered",
+   "unit": "Select all that apply",
+   "sheet": "1_Company_Profile",
+   "options": {
+    "100% advance": [
+     "lion-circuits"
+    ]
+   }
+  },
+  "CO-036": {
+   "text": "Minimum order value",
+   "unit": "",
+   "sheet": "1_Company_Profile",
+   "bySupplier": {
+    "lion-circuits": 5
+   },
+   "range": {
+    "min": 5,
+    "minBy": "lion-circuits",
+    "max": 5,
+    "maxBy": "lion-circuits"
+   },
+   "network": {
+    "value": 5,
+    "by": "lion-circuits",
+    "reading": "lowest any supplier offers"
+   }
+  },
+  "CO-037": {
+   "text": "Accepted payment methods",
+   "unit": "Select all that apply",
+   "sheet": "1_Company_Profile",
+   "options": {
+    "Bank transfer (NEFT / RTGS)": [
+     "lion-circuits"
+    ],
+    "UPI": [
+     "lion-circuits"
+    ]
+   }
+  },
+  "QP-001": {
+   "text": "Design files you accept for quoting",
+   "unit": "Select all that apply",
+   "sheet": "2_Quote_Process",
+   "options": {
+    "Gerber RS-274X": [
+     "lion-circuits"
+    ],
+    "Pick and place (centroid) file": [
+     "lion-circuits"
+    ]
+   }
+  },
+  "QP-002": {
+   "text": "Quote turnaround, fabrication only",
+   "unit": "hours",
+   "sheet": "2_Quote_Process",
+   "bySupplier": {
+    "lion-circuits": 1
+   },
+   "range": {
+    "min": 1,
+    "minBy": "lion-circuits",
+    "max": 1,
+    "maxBy": "lion-circuits"
+   }
+  },
+  "QP-003": {
+   "text": "Quote turnaround, assembly only",
+   "unit": "hours",
+   "sheet": "2_Quote_Process",
+   "bySupplier": {
+    "lion-circuits": 1
+   },
+   "range": {
+    "min": 1,
+    "minBy": "lion-circuits",
+    "max": 1,
+    "maxBy": "lion-circuits"
+   }
+  },
+  "QP-004": {
+   "text": "Quote turnaround, turnkey (fab + parts + assembly)",
+   "unit": "hours",
+   "sheet": "2_Quote_Process",
+   "bySupplier": {
+    "lion-circuits": 2
+   },
+   "range": {
+    "min": 2,
+    "minBy": "lion-circuits",
+    "max": 2,
+    "maxBy": "lion-circuits"
+   }
+  },
+  "QP-005": {
+   "text": "Quote and review services",
+   "unit": "Select all that apply",
+   "sheet": "2_Quote_Process",
+   "options": {
+    "Free DFM / DFA review before order": [
+     "lion-circuits"
+    ],
+    "Instant online quote tool available": [
+     "lion-circuits"
+    ]
+   }
+  },
+  "QP-006": {
+   "text": "DFM review turnaround",
+   "unit": "hours",
+   "sheet": "2_Quote_Process",
+   "bySupplier": {
+    "lion-circuits": 2
+   },
+   "range": {
+    "min": 2,
+    "minBy": "lion-circuits",
+    "max": 2,
+    "maxBy": "lion-circuits"
+   }
+  },
+  "QP-007": {
+   "text": "Engineer reply time to technical queries",
+   "unit": "hours",
+   "sheet": "2_Quote_Process",
+   "bySupplier": {
+    "lion-circuits": 2
+   },
+   "range": {
+    "min": 2,
+    "minBy": "lion-circuits",
+    "max": 2,
+    "maxBy": "lion-circuits"
+   }
+  },
+  "QP-008": {
+   "text": "Quote validity",
+   "unit": "days",
+   "sheet": "2_Quote_Process",
+   "bySupplier": {
+    "lion-circuits": 6
+   },
+   "range": {
+    "min": 6,
+    "minBy": "lion-circuits",
+    "max": 6,
+    "maxBy": "lion-circuits"
+   }
+  },
+  "QP-009": {
+   "text": "Extra files you ask for assembly quotes",
+   "unit": "Select all that apply",
+   "sheet": "2_Quote_Process",
+   "options": {
+    "Drill file (Excellon)": [
+     "lion-circuits"
+    ],
+    "Test procedure": [
+     "lion-circuits"
+    ]
+   }
+  },
+  "QP-010": {
+   "text": "How customers can request a quote",
+   "unit": "Select all that apply",
+   "sheet": "2_Quote_Process",
+   "options": {
+    "Online instant quote": [
+     "lion-circuits"
+    ],
+    "Email": [
+     "lion-circuits"
+    ],
+    "Customer portal login": [
+     "lion-circuits"
+    ],
+    "WhatsApp": [
+     "lion-circuits"
+    ],
+    "Phone call": [
+     "lion-circuits"
+    ]
+   }
+  },
+  "QP-011": {
+   "text": "Standard production panel size used",
+   "unit": "mm x mm",
+   "sheet": "2_Quote_Process",
+   "bySupplier": {
+    "lion-circuits": "40 40"
+   }
+  },
+  "QP-012": {
+   "text": "Panelisation, customs and tracking",
+   "unit": "Select all that apply",
+   "sheet": "2_Quote_Process",
+   "options": {
+    "You panelise customer boards free of charge": [
+     "lion-circuits"
+    ],
+    "Customer-supplied panels accepted": [
+     "lion-circuits"
+    ],
+    "Customs / export documents handled by you": [
+     "lion-circuits"
+    ],
+    "Order tracking provided": [
+     "lion-circuits"
+    ]
+   }
+  },
+  "QP-013": {
+   "text": "Packing standard",
+   "unit": "Select all that apply",
+   "sheet": "2_Quote_Process",
+   "options": {
+    "Custom branded packing": [
+     "lion-circuits"
+    ]
+   }
+  },
+  "QP-015": {
+   "text": "Couriers / freight partners used",
+   "unit": "Select all that apply",
+   "sheet": "2_Quote_Process",
+   "options": {
+    "DHL": [
+     "lion-circuits"
+    ],
+    "Aramex": [
+     "lion-circuits"
+    ],
+    "Blue Dart": [
+     "lion-circuits"
+    ]
+   }
+  },
+  "QP-016": {
+   "text": "Documents supplied with each order",
+   "unit": "Select all that apply",
+   "sheet": "2_Quote_Process",
+   "options": {
+    "Certificate of conformance": [
+     "lion-circuits"
+    ],
+    "Test report": [
+     "lion-circuits"
+    ]
+   }
+  },
+  "QP-017": {
+   "text": "Other services you offer",
+   "unit": "Select all that apply",
+   "sheet": "2_Quote_Process",
+   "options": {
+    "Standalone component sourcing offered (without assembly)": [
+     "lion-circuits"
+    ]
+   }
+  },
+  "QP-018": {
+   "text": "PCB layout service: lead times (working days)",
+   "unit": "Select all that apply",
+   "sheet": "2_Quote_Process",
+   "options": {
+    "7": [
+     "lion-circuits"
+    ]
+   }
+  },
+  "QP-019": {
+   "text": "PCB layout service: component counts",
+   "unit": "Select all that apply",
+   "sheet": "2_Quote_Process",
+   "options": {
+    "75 or fewer": [
+     "lion-circuits"
+    ],
+    "76 to 150": [
+     "lion-circuits"
+    ],
+    "151 to 250": [
+     "lion-circuits"
+    ],
+    "More than 250": [
+     "lion-circuits"
+    ]
+   }
+  },
+  "NRE-001": {
+   "text": "Engineering / CAM setup fee, 1 to 2 layer",
+   "unit": "",
+   "sheet": "3_NRE_Stencil",
+   "bySupplier": {
+    "lion-circuits": 2200
+   },
+   "range": {
+    "min": 2200,
+    "minBy": "lion-circuits",
+    "max": 2200,
+    "maxBy": "lion-circuits"
+   }
+  },
+  "NRE-002": {
+   "text": "Engineering / CAM setup fee, 4 layer",
+   "unit": "",
+   "sheet": "3_NRE_Stencil",
+   "bySupplier": {
+    "lion-circuits": 3000
+   },
+   "range": {
+    "min": 3000,
+    "minBy": "lion-circuits",
+    "max": 3000,
+    "maxBy": "lion-circuits"
+   }
+  },
+  "NRE-009": {
+   "text": "Fabrication fee policies",
+   "unit": "Select all that apply",
+   "sheet": "3_NRE_Stencil",
+   "options": {
+    "Flying probe test: included in price": [
+     "lion-circuits"
+    ],
+    "Setup fee waived on repeat orders": [
+     "lion-circuits"
+    ]
+   }
+  },
+  "NRE-012": {
+   "text": "Stencil types you supply",
+   "unit": "Select all that apply",
+   "sheet": "3_NRE_Stencil",
+   "options": {
+    "Stencil supplied by you": [
+     "lion-circuits"
+    ],
+    "Laser-cut stainless steel stencil": [
+     "jlcpcb",
+     "pcbway",
+     "lion-circuits",
+     "pcb-power",
+     "metro-electronics",
+     "s-g-technologies",
+     "aster-electronics",
+     "a7-circuit",
+     "fine-trak",
+     "pcb-globe",
+     "s-b-electronics",
+     "saica-electronics",
+     "giga-manufacturing",
+     "tekpa-designs",
+     "argus-embedded",
+     "aditya-circuit"
+    ],
+    "Electropolished stencil": [
+     "jlcpcb",
+     "pcbway"
+    ],
+    "Nano-coated stencil": [
+     "jlcpcb",
+     "pcbway",
+     "pcb-power"
+    ],
+    "Step (stepped) stencil": [
+     "jlcpcb",
+     "a7-circuit",
+     "aditya-circuit"
+    ],
+    "Framed stencil": [
+     "jlcpcb",
+     "pcbway",
+     "lion-circuits",
+     "pcb-power",
+     "metro-electronics",
+     "aster-electronics",
+     "a7-circuit",
+     "fine-trak",
+     "s-b-electronics",
+     "giga-manufacturing",
+     "tekpa-designs"
+    ],
+    "Frameless stencil": [
+     "jlcpcb",
+     "pcbway",
+     "lion-circuits",
+     "pcb-power",
+     "aster-electronics",
+     "a7-circuit",
+     "fine-trak",
+     "s-b-electronics",
+     "giga-manufacturing",
+     "tekpa-designs"
+    ]
+   }
+  },
+  "NRE-013": {
+   "text": "Stencil thicknesses offered",
+   "unit": "Select all that apply",
+   "sheet": "3_NRE_Stencil",
+   "options": {
+    "0.10 mm": [
+     "pcbway"
+    ],
+    "0.12 mm": [
+     "pcbway"
+    ],
+    "0.13 mm": [
+     "pcbway"
+    ],
+    "0.15 mm": [
+     "pcbway"
+    ],
+    "0.20 mm or more": [
+     "pcbway"
+    ]
+   }
+  },
+  "NRE-017": {
+   "text": "Stencil lead time",
+   "unit": "working days",
+   "sheet": "3_NRE_Stencil",
+   "bySupplier": {
+    "jlcpcb": "0.5 (12 hours at the fastest)",
+    "lion-circuits": 2
+   },
+   "range": {
+    "min": 2,
+    "minBy": "lion-circuits",
+    "max": 2,
+    "maxBy": "lion-circuits"
+   }
+  },
+  "NRE-018": {
+   "text": "Express stencil lead time",
+   "unit": "working days",
+   "sheet": "3_NRE_Stencil",
+   "bySupplier": {
+    "lion-circuits": 1
+   },
+   "range": {
+    "min": 1,
+    "minBy": "lion-circuits",
+    "max": 1,
+    "maxBy": "lion-circuits"
+   }
+  },
+  "NRE-019": {
+   "text": "Stencil lead-time tiers offered (working days)",
+   "unit": "Select all that apply",
+   "sheet": "3_NRE_Stencil",
+   "options": {
+    "2": [
+     "lion-circuits"
+    ]
+   }
+  },
+  "NRE-021": {
+   "text": "Assembly line setup fee",
+   "unit": "",
+   "sheet": "3_NRE_Stencil",
+   "bySupplier": {
+    "lion-circuits": 2000
+   },
+   "range": {
+    "min": 2000,
+    "minBy": "lion-circuits",
+    "max": 2000,
+    "maxBy": "lion-circuits"
+   }
+  },
+  "NRE-023": {
+   "text": "Assembly fixture / jig fee",
+   "unit": "",
+   "sheet": "3_NRE_Stencil",
+   "bySupplier": {
+    "jlcpcb": "USD 23.57 per fixture (flex PCB assembly only)"
+   }
+  },
+  "NRE-027": {
+   "text": "Firmware flashing fixture / programming setup",
+   "unit": "",
+   "sheet": "3_NRE_Stencil",
+   "bySupplier": {
+    "lion-circuits": 1000
+   },
+   "range": {
+    "min": 1000,
+    "minBy": "lion-circuits",
+    "max": 1000,
+    "maxBy": "lion-circuits"
+   }
+  },
+  "NRE-029": {
+   "text": "Stencil sides and fiducials",
+   "unit": "Select all that apply",
+   "sheet": "3_NRE_Stencil",
+   "options": {
+    "Top and bottom on one stencil": [
+     "lion-circuits"
+    ],
+    "Top and bottom on separate stencils": [
+     "lion-circuits"
+    ],
+    "Existing fiducials half-lasered": [
+     "pcbway"
+    ]
+   }
+  },
+  "NRE-032": {
+   "text": "Frame sizes offered",
+   "unit": "Select all that apply",
+   "sheet": "3_NRE_Stencil",
+   "options": {
+    "20 x 20 inch": [
+     "lion-circuits"
+    ]
+   }
+  },
+  "FAB-001": {
+   "text": "Minimum layer count",
+   "unit": "layers",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 1,
+    "pcbway": 1,
+    "microplacer": 1,
+    "lion-circuits": 2,
+    "as-r-circuits": 1,
+    "megabytes-circuit": 1,
+    "acme-circuits": 1,
+    "pcb-power": 1,
+    "aaraavi-circuit": 1,
+    "metro-electronics": 1,
+    "pcb-zone": 1,
+    "quantum-pcb-tech": 1,
+    "alica": 1,
+    "touchlink-pcb": 1,
+    "disha-elektronics": 1,
+    "s-g-technologies": 1,
+    "supreme-circuits": 1,
+    "aster-electronics": 1,
+    "quantum": 1,
+    "genus-electrotech": 2,
+    "a7-circuit": 1,
+    "blg-electronics": 1,
+    "fine-trak": 1,
+    "ocean-electro-assemble-service": 2,
+    "pcb-globe": 1,
+    "print-well-pcb": 1,
+    "ronak-circuits": 1,
+    "s-b-electronics": 1,
+    "techno-advance": 1,
+    "vishva-tech": 1,
+    "rapid-circuit": 1,
+    "analog": 1,
+    "caelum-electronics": 1,
+    "fineline-circuit-company": 1,
+    "shah-circuit-system": 1,
+    "sara-circuits": 1,
+    "circuitronix": 2,
+    "capronics": 1,
+    "confluence-circuits": 1,
+    "nigama-circuits": 1,
+    "nsm-circuits": 1,
+    "p-c-process": 2,
+    "r-v-circuits": 1,
+    "shara-circuits": 1,
+    "cipsa-ric-cipsa-tec": 2,
+    "at-s": 2,
+    "epitome-components": 1,
+    "fine-line-circuits": 2,
+    "nextwave": 1,
+    "eps-pcb": 1,
+    "platinum-electronics": 1,
+    "savvytech-electronics": 1,
+    "shogini-technoarts": 1,
+    "techno-circuit": 1,
+    "zeal-electromech": 1,
+    "giga-manufacturing": 1,
+    "tissconn-technocrafts": 1,
+    "auckam": 1,
+    "classic-tracks": 1,
+    "sakthi-cadd": 1,
+    "tekpa-designs": 1,
+    "nano-track": 1,
+    "universal-circuits": 1,
+    "pioneer-cirrcuits": 1,
+    "visai": 1,
+    "ascent-circuits": 1,
+    "caddline": 1,
+    "teqtis-info": 1,
+    "s-b-circuits": 2,
+    "sulakshana-circuits": 1,
+    "aditya-circuit": 1,
+    "hmpcb": 1,
+    "laxtech-electronics": 1
+   },
+   "extractedRange": {
+    "min": 1,
+    "max": 2,
+    "suppliers": 69
+   },
+   "range": {
+    "min": 1,
+    "minBy": "jlcpcb",
+    "max": 2,
+    "maxBy": "lion-circuits"
+   },
+   "network": {
+    "value": 1,
+    "by": "jlcpcb",
+    "reading": "lowest any supplier offers"
+   }
+  },
+  "FAB-002": {
+   "text": "Maximum layer count",
+   "unit": "layers",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 32,
+    "pcbway": 64,
+    "microplacer": 32,
+    "lion-circuits": 32,
+    "as-r-circuits": 56,
+    "megabytes-circuit": 32,
+    "pcb-power": 24,
+    "metro-electronics": 50,
+    "touchlink-pcb": 8,
+    "disha-elektronics": 28,
+    "supreme-circuits": 12,
+    "a7-circuit": 32,
+    "blg-electronics": 8,
+    "fine-trak": 6,
+    "ocean-electro-assemble-service": 6,
+    "pcb-globe": 32,
+    "ronak-circuits": 56,
+    "s-b-electronics": 12,
+    "rapid-circuit": 16,
+    "caelum-electronics": 12,
+    "fineline-circuit-company": 6,
+    "shah-circuit-system": 6,
+    "circuitronix": 16,
+    "nsm-circuits": 2,
+    "p-c-process": 24,
+    "r-v-circuits": 40,
+    "dms-technologies-pvt-ltd": 24,
+    "at-s": 36,
+    "epitome-components": 8,
+    "fine-line-circuits": 24,
+    "nextwave": 22,
+    "eps-pcb": 6,
+    "platinum-electronics": 24,
+    "shogini-technoarts": 10,
+    "giga-manufacturing": 20,
+    "tissconn-technocrafts": 10,
+    "glonix-electronics": 24,
+    "sakthi-cadd": 22,
+    "caddline": 12,
+    "teqtis-info": 60,
+    "anuvega": 32,
+    "argus-embedded": 60,
+    "s-b-circuits": 22,
+    "sulakshana-circuits": 8
+   },
+   "extractedRange": {
+    "min": 2,
+    "max": 60,
+    "suppliers": 40
+   },
+   "range": {
+    "min": 32,
+    "minBy": "jlcpcb",
+    "max": 64,
+    "maxBy": "pcbway"
+   },
+   "network": {
+    "value": 64,
+    "by": "pcbway",
+    "reading": "highest any supplier offers"
+   }
+  },
+  "FAB-003": {
+   "text": "Layer counts offered",
+   "unit": "Select all that apply",
+   "sheet": "4_PCB_Fabrication",
+   "options": {
+    "1": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer"
+    ],
+    "2": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits"
+    ],
+    "4": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits"
+    ],
+    "6": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits"
+    ],
+    "8": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits"
+    ],
+    "10": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits"
+    ],
+    "12": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits"
+    ],
+    "14": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits"
+    ],
+    "16": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits"
+    ],
+    "18": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits"
+    ],
+    "20": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits"
+    ],
+    "22": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits"
+    ],
+    "24": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits"
+    ],
+    "26 to 32": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits"
+    ],
+    "More than 32": [
+     "pcbway"
+    ]
+   }
+  },
+  "FAB-004": {
+   "text": "FR4 grades offered",
+   "unit": "Select all that apply",
+   "sheet": "4_PCB_Fabrication",
+   "options": {
+    "FR4 standard Tg (130 to 140 C)": [
+     "jlcpcb",
+     "pcbway",
+     "lion-circuits",
+     "touchlink-pcb",
+     "ronak-circuits",
+     "s-b-electronics",
+     "nsm-circuits",
+     "giga-manufacturing"
+    ],
+    "FR4 mid Tg (150 to 170 C)": [
+     "jlcpcb",
+     "pcbway",
+     "touchlink-pcb",
+     "disha-elektronics",
+     "s-b-electronics",
+     "nsm-circuits",
+     "giga-manufacturing"
+    ],
+    "FR4 high Tg (170 C or above)": [
+     "jlcpcb",
+     "pcbway",
+     "lion-circuits",
+     "as-r-circuits",
+     "megabytes-circuit",
+     "acme-circuits",
+     "pcb-power",
+     "metro-electronics",
+     "touchlink-pcb",
+     "disha-elektronics",
+     "a7-circuit",
+     "blg-electronics",
+     "pcb-globe",
+     "ronak-circuits",
+     "s-b-electronics",
+     "rapid-circuit",
+     "nsm-circuits",
+     "epitome-components",
+     "fine-line-circuits",
+     "giga-manufacturing",
+     "tissconn-technocrafts",
+     "teqtis-info",
+     "sulakshana-circuits"
+    ],
+    "Halogen-free FR4": [
+     "pcbway",
+     "as-r-circuits",
+     "acme-circuits",
+     "metro-electronics",
+     "ronak-circuits",
+     "at-s",
+     "fine-line-circuits",
+     "sulakshana-circuits"
+    ],
+    "High-CTI FR4 (600 V and above)": [
+     "pcbway"
+    ],
+    "High-speed low-loss laminates (e.g. S1000-2M / Megtron)": [
+     "pcbway"
+    ]
+   }
+  },
+  "FAB-005": {
+   "text": "Special base materials offered",
+   "unit": "Select all that apply",
+   "sheet": "4_PCB_Fabrication",
+   "options": {
+    "Rogers / PTFE high-frequency laminates": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "as-r-circuits",
+     "megabytes-circuit",
+     "acme-circuits",
+     "pcb-power",
+     "metro-electronics",
+     "pcb-zone",
+     "alica",
+     "disha-elektronics",
+     "aster-electronics",
+     "eljos",
+     "epsilon-electronics",
+     "fine-trak",
+     "jagat-rf",
+     "pcb-globe",
+     "print-well-pcb",
+     "ronak-circuits",
+     "s-b-electronics",
+     "rapid-circuit",
+     "caelum-electronics",
+     "fineline-circuit-company",
+     "pcb-scientist",
+     "centum-electronics",
+     "p-c-process",
+     "epitome-components",
+     "fine-line-circuits",
+     "jabil-circuit",
+     "giga-manufacturing",
+     "voidron-co",
+     "tissconn-technocrafts",
+     "glonix-electronics",
+     "ark-circuitry-ventures",
+     "teqtis-info",
+     "sulakshana-circuits"
+    ],
+    "Aluminium metal core PCB (MCPCB)": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "as-r-circuits",
+     "megabytes-circuit",
+     "acme-circuits",
+     "pcb-power",
+     "aaraavi-circuit",
+     "metro-electronics",
+     "pcb-zone",
+     "alica",
+     "touchlink-pcb",
+     "disha-elektronics",
+     "s-g-technologies",
+     "supreme-circuits",
+     "aster-electronics",
+     "epsilon-electronics",
+     "genus-electrotech",
+     "a7-circuit",
+     "blg-electronics",
+     "fine-trak",
+     "layer-tech-trader",
+     "pcb-globe",
+     "reeyaa-circuit-and-electronics-opc",
+     "ronak-circuits",
+     "vishva-tech",
+     "rapid-circuit",
+     "aptel-circuit",
+     "analog",
+     "caelum-electronics",
+     "fineline-circuit-company",
+     "shah-circuit-system",
+     "sara-circuits",
+     "circuitronix",
+     "pcb-scientist",
+     "capronics",
+     "confluence-circuits",
+     "nigama-circuits",
+     "nsm-circuits",
+     "r-v-circuits",
+     "shara-circuits",
+     "cipsa-ric-cipsa-tec",
+     "at-s",
+     "epitome-components",
+     "fine-line-circuits",
+     "eps-pcb",
+     "jabil-circuit",
+     "platinum-electronics",
+     "savvytech-electronics",
+     "shogini-technoarts",
+     "giga-manufacturing",
+     "voidron-co",
+     "tissconn-technocrafts",
+     "classic-tracks",
+     "glonix-electronics",
+     "sakthi-cadd",
+     "enthu",
+     "nano-track",
+     "universal-circuits",
+     "pioneer-cirrcuits",
+     "visai",
+     "ascent-circuits",
+     "caddline",
+     "ark-circuitry-ventures",
+     "teqtis-info",
+     "argus-embedded",
+     "aditya-circuit",
+     "hmpcb",
+     "info-power"
+    ],
+    "Copper core PCB": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits",
+     "acme-circuits",
+     "epsilon-electronics",
+     "giga-manufacturing"
+    ],
+    "Polyimide flex PCB": [
+     "jlcpcb",
+     "pcbway",
+     "lion-circuits",
+     "as-r-circuits",
+     "megabytes-circuit",
+     "acme-circuits",
+     "pcb-power",
+     "metro-electronics",
+     "alica",
+     "disha-elektronics",
+     "aster-electronics",
+     "eljos",
+     "epsilon-electronics",
+     "mefron",
+     "a7-circuit",
+     "fine-trak",
+     "pcb-globe",
+     "print-well-pcb",
+     "ronak-circuits",
+     "s-b-electronics",
+     "saica-electronics",
+     "rapid-circuit",
+     "unique-pcb-solution",
+     "caelum-electronics",
+     "pcb-scientist",
+     "hltronics",
+     "nsm-circuits",
+     "p-c-process",
+     "r-v-circuits",
+     "at-s",
+     "epitome-components",
+     "fine-line-circuits",
+     "shogini-technoarts",
+     "zeal-electromech",
+     "giga-manufacturing",
+     "auckam",
+     "glonix-electronics",
+     "sakthi-cadd",
+     "tekpa-designs",
+     "nano-track",
+     "ascent-circuits",
+     "caddline",
+     "ark-circuitry-ventures",
+     "teqtis-info",
+     "anuvega",
+     "argus-embedded",
+     "s-b-circuits",
+     "sulakshana-circuits",
+     "aditya-circuit",
+     "laxtech-electronics"
+    ],
+    "Rigid-flex PCB": [
+     "pcbway",
+     "as-r-circuits",
+     "megabytes-circuit",
+     "acme-circuits",
+     "pcb-power",
+     "vinrox",
+     "aster-electronics",
+     "mefron",
+     "ronak-circuits",
+     "saica-electronics",
+     "rapid-circuit",
+     "confluence-circuits",
+     "hltronics",
+     "nsm-circuits",
+     "shara-circuits",
+     "at-s",
+     "fine-line-circuits",
+     "jabil-circuit",
+     "glonix-electronics",
+     "sakthi-cadd",
+     "caddline",
+     "ark-circuitry-ventures",
+     "teqtis-info",
+     "anuvega",
+     "argus-embedded",
+     "sulakshana-circuits"
+    ],
+    "Ceramic PCB": [
+     "pcbway",
+     "as-r-circuits",
+     "alica",
+     "epsilon-electronics",
+     "ronak-circuits",
+     "centum-electronics"
+    ],
+    "Hybrid PCB (mixed materials in one stack-up)": [
+     "pcbway"
+    ],
+    "PET (non-polyimide) flex": [
+     "jlcpcb",
+     "pcbway"
+    ]
+   },
+   "notOffered": {
+    "Rigid-flex PCB": [
+     "jlcpcb"
+    ]
+   }
+  },
+  "FAB-006": {
+   "text": "FR4 laminate brands used",
+   "unit": "Select all that apply",
+   "sheet": "4_PCB_Fabrication",
+   "options": {
+    "KB-6164 / KB-6165": [
+     "jlcpcb"
+    ],
+    "Shengyi S1000H / S1000-2M": [
+     "jlcpcb",
+     "pcbway"
+    ],
+    "ITEQ": [
+     "pcbway"
+    ],
+    "Isola 185HR": [
+     "lion-circuits"
+    ],
+    "Isola 370HR": [
+     "lion-circuits"
+    ],
+    "Isola (other)": [
+     "pcbway"
+    ],
+    "Nan Ya NP-140F / NP-155F / NP-175F": [
+     "jlcpcb",
+     "pcbway",
+     "lion-circuits"
+    ],
+    "ITERA MT": [
+     "pcbway"
+    ],
+    "Panasonic Megtron": [
+     "pcbway"
+    ],
+    "Taconic": [
+     "pcbway"
+    ]
+   }
+  },
+  "FAB-007": {
+   "text": "Aluminium core thermal conductivity options",
+   "unit": "Select all that apply",
+   "sheet": "4_PCB_Fabrication",
+   "options": {
+    "1.0": [
+     "jlcpcb",
+     "pcbway"
+    ],
+    "1.5": [
+     "pcbway"
+    ],
+    "2.0": [
+     "pcbway"
+    ],
+    "3.0": [
+     "pcbway"
+    ]
+   }
+  },
+  "FAB-008": {
+   "text": "Minimum board length / width",
+   "unit": "mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 3,
+    "pcbway": 3,
+    "microplacer": 3,
+    "lion-circuits": 3
+   },
+   "range": {
+    "min": 3,
+    "minBy": "jlcpcb",
+    "max": 3,
+    "maxBy": "jlcpcb"
+   },
+   "network": {
+    "value": 3,
+    "by": "jlcpcb",
+    "reading": "lowest any supplier offers"
+   }
+  },
+  "FAB-009": {
+   "text": "Maximum board length, 1 to 2 layer",
+   "unit": "mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 670,
+    "pcbway": 1200,
+    "microplacer": 670
+   },
+   "range": {
+    "min": 670,
+    "minBy": "jlcpcb",
+    "max": 1200,
+    "maxBy": "pcbway"
+   },
+   "network": {
+    "value": 1200,
+    "by": "pcbway",
+    "reading": "highest any supplier offers"
+   }
+  },
+  "FAB-010": {
+   "text": "Maximum board width, 1 to 2 layer",
+   "unit": "mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 600,
+    "pcbway": 600,
+    "microplacer": 600
+   },
+   "range": {
+    "min": 600,
+    "minBy": "jlcpcb",
+    "max": 600,
+    "maxBy": "jlcpcb"
+   },
+   "network": {
+    "value": 600,
+    "by": "jlcpcb",
+    "reading": "highest any supplier offers"
+   }
+  },
+  "FAB-011": {
+   "text": "Maximum board length, multilayer",
+   "unit": "mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 663,
+    "pcbway": 1150,
+    "microplacer": 670
+   },
+   "range": {
+    "min": 663,
+    "minBy": "jlcpcb",
+    "max": 1150,
+    "maxBy": "pcbway"
+   },
+   "network": {
+    "value": 1150,
+    "by": "pcbway",
+    "reading": "highest any supplier offers"
+   }
+  },
+  "FAB-012": {
+   "text": "Maximum board width, multilayer",
+   "unit": "mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 593,
+    "pcbway": 560,
+    "microplacer": 600,
+    "lion-circuits": 350
+   },
+   "range": {
+    "min": 350,
+    "minBy": "lion-circuits",
+    "max": 600,
+    "maxBy": "microplacer"
+   },
+   "network": {
+    "value": 600,
+    "by": "microplacer",
+    "reading": "highest any supplier offers"
+   }
+  },
+  "FAB-013": {
+   "text": "Board dimension tolerance, CNC routed",
+   "unit": "+/- mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 0.2,
+    "pcbway": 0.2,
+    "microplacer": 0.2
+   },
+   "range": {
+    "min": 0.2,
+    "minBy": "jlcpcb",
+    "max": 0.2,
+    "maxBy": "jlcpcb"
+   }
+  },
+  "FAB-014": {
+   "text": "Warp and twist, maximum",
+   "unit": "%",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "pcbway": 0.75
+   },
+   "range": {
+    "min": 0.75,
+    "minBy": "pcbway",
+    "max": 0.75,
+    "maxBy": "pcbway"
+   },
+   "network": {
+    "value": 0.75,
+    "by": "pcbway",
+    "reading": "highest any supplier offers"
+   }
+  },
+  "FAB-015": {
+   "text": "Minimum finished thickness",
+   "unit": "mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 0.4,
+    "pcbway": 0.2,
+    "microplacer": 0.4,
+    "as-r-circuits": 0.2,
+    "megabytes-circuit": 0.8,
+    "pcb-power": 0.4,
+    "metro-electronics": 0.2,
+    "touchlink-pcb": 0.6,
+    "disha-elektronics": 0.2,
+    "epsilon-electronics": 0.2,
+    "mefron": 0.4,
+    "blg-electronics": 2.0,
+    "ocean-electro-assemble-service": 0.4,
+    "print-well-pcb": 0.2,
+    "ronak-circuits": 0.2,
+    "s-b-electronics": 0.3,
+    "rapid-circuit": 0.4,
+    "aptel-circuit": 1.0,
+    "shah-circuit-system": 0.2,
+    "circuitronix": 0.8,
+    "centum-electronics": 0.05,
+    "cipsa-ric-cipsa-tec": 0.8,
+    "eps-pcb": 0.2,
+    "shogini-technoarts": 0.2,
+    "zeal-electromech": 0.3,
+    "giga-manufacturing": 0.4,
+    "tissconn-technocrafts": 0.5,
+    "classic-tracks": 0.6,
+    "enthu": 0.5,
+    "pioneer-cirrcuits": 1.6,
+    "ark-circuitry-ventures": 0.4,
+    "teqtis-info": 0.6
+   },
+   "extractedRange": {
+    "min": 0.05,
+    "max": 2.0,
+    "suppliers": 29
+   },
+   "range": {
+    "min": 0.2,
+    "minBy": "pcbway",
+    "max": 0.4,
+    "maxBy": "jlcpcb"
+   },
+   "network": {
+    "value": 0.2,
+    "by": "pcbway",
+    "reading": "lowest any supplier offers"
+   }
+  },
+  "FAB-016": {
+   "text": "Maximum finished thickness",
+   "unit": "mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 4.5,
+    "pcbway": 3.2,
+    "microplacer": 4.5,
+    "as-r-circuits": 3.2,
+    "megabytes-circuit": 2.4,
+    "pcb-power": 3.2,
+    "metro-electronics": 7.0,
+    "touchlink-pcb": 3.2,
+    "disha-elektronics": 7.0,
+    "epsilon-electronics": 3.0,
+    "mefron": 6.0,
+    "blg-electronics": 3.2,
+    "ocean-electro-assemble-service": 6.5,
+    "print-well-pcb": 5.0,
+    "ronak-circuits": 0.4,
+    "s-b-electronics": 3.2,
+    "rapid-circuit": 3.2,
+    "aptel-circuit": 3.0,
+    "shah-circuit-system": 3.2,
+    "circuitronix": 3.2,
+    "centum-electronics": 8.0,
+    "cipsa-ric-cipsa-tec": 3.2,
+    "eps-pcb": 3.2,
+    "shogini-technoarts": 3.2,
+    "zeal-electromech": 3.0,
+    "giga-manufacturing": 2.5,
+    "tissconn-technocrafts": 3.2,
+    "classic-tracks": 3.2,
+    "enthu": 5.0,
+    "pioneer-cirrcuits": 2.0,
+    "ark-circuitry-ventures": 1.6,
+    "teqtis-info": 4.5
+   },
+   "extractedRange": {
+    "min": 0.4,
+    "max": 8.0,
+    "suppliers": 29
+   },
+   "range": {
+    "min": 3.2,
+    "minBy": "pcbway",
+    "max": 4.5,
+    "maxBy": "jlcpcb"
+   },
+   "network": {
+    "value": 4.5,
+    "by": "jlcpcb",
+    "reading": "highest any supplier offers"
+   }
+  },
+  "FAB-017": {
+   "text": "Standard board thicknesses offered",
+   "unit": "Select all that apply",
+   "sheet": "4_PCB_Fabrication",
+   "options": {
+    "0.4 mm": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits",
+     "pcb-power",
+     "metro-electronics",
+     "disha-elektronics",
+     "ocean-electro-assemble-service",
+     "ronak-circuits",
+     "s-b-electronics",
+     "rapid-circuit",
+     "platinum-electronics",
+     "giga-manufacturing",
+     "ark-circuitry-ventures"
+    ],
+    "0.6 mm": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "s-g-technologies",
+     "s-b-electronics",
+     "vishva-tech",
+     "platinum-electronics",
+     "classic-tracks"
+    ],
+    "0.8 mm": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits",
+     "pcb-power",
+     "metro-electronics",
+     "disha-elektronics",
+     "fine-trak",
+     "rapid-circuit",
+     "confluence-circuits",
+     "nsm-circuits",
+     "cipsa-ric-cipsa-tec",
+     "platinum-electronics",
+     "techno-circuit"
+    ],
+    "1.0 mm": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "pcb-power",
+     "metro-electronics",
+     "s-g-technologies",
+     "fine-trak",
+     "vishva-tech",
+     "rapid-circuit",
+     "nsm-circuits",
+     "giga-manufacturing"
+    ],
+    "1.2 mm": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits",
+     "metro-electronics",
+     "vishva-tech",
+     "rapid-circuit",
+     "confluence-circuits",
+     "platinum-electronics"
+    ],
+    "1.6 mm": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits",
+     "megabytes-circuit",
+     "metro-electronics",
+     "touchlink-pcb",
+     "disha-elektronics",
+     "ru-technologies",
+     "ronak-circuits",
+     "s-b-electronics",
+     "vishva-tech",
+     "rapid-circuit",
+     "confluence-circuits",
+     "nsm-circuits",
+     "at-s",
+     "nextwave",
+     "platinum-electronics",
+     "techno-circuit",
+     "pioneer-cirrcuits",
+     "ark-circuitry-ventures",
+     "argus-embedded",
+     "laxtech-electronics"
+    ],
+    "2.0 mm": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits",
+     "metro-electronics",
+     "rapid-circuit",
+     "confluence-circuits",
+     "nsm-circuits",
+     "shogini-technoarts",
+     "pioneer-cirrcuits"
+    ],
+    "2.4 mm": [
+     "pcbway",
+     "megabytes-circuit",
+     "metro-electronics",
+     "disha-elektronics",
+     "vishva-tech",
+     "rapid-circuit",
+     "nsm-circuits",
+     "techno-circuit",
+     "argus-embedded"
+    ],
+    "3.2 mm": [
+     "pcbway",
+     "as-r-circuits",
+     "pcb-power",
+     "touchlink-pcb",
+     "blg-electronics",
+     "s-b-electronics",
+     "vishva-tech",
+     "rapid-circuit",
+     "shah-circuit-system",
+     "circuitronix",
+     "nsm-circuits",
+     "cipsa-ric-cipsa-tec",
+     "eps-pcb",
+     "shogini-technoarts",
+     "techno-circuit",
+     "tissconn-technocrafts",
+     "classic-tracks",
+     "teqtis-info"
+    ]
+   }
+  },
+  "FAB-018": {
+   "text": "Thickness tolerance, boards 1.0 mm and above",
+   "unit": "+/- %",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 10,
+    "pcbway": 10,
+    "microplacer": 10,
+    "lion-circuits": 10
+   },
+   "range": {
+    "min": 10,
+    "minBy": "jlcpcb",
+    "max": 10,
+    "maxBy": "jlcpcb"
+   }
+  },
+  "FAB-019": {
+   "text": "Thickness tolerance, boards below 1.0 mm",
+   "unit": "+/- mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 0.1,
+    "pcbway": 0.1,
+    "microplacer": 0.1
+   },
+   "range": {
+    "min": 0.1,
+    "minBy": "jlcpcb",
+    "max": 0.1,
+    "maxBy": "jlcpcb"
+   }
+  },
+  "FAB-020": {
+   "text": "Outer copper weights offered",
+   "unit": "Select all that apply",
+   "sheet": "4_PCB_Fabrication",
+   "options": {
+    "0.5 oz": [
+     "pcbway",
+     "as-r-circuits",
+     "pcb-power",
+     "metro-electronics",
+     "touchlink-pcb",
+     "fine-trak",
+     "jagat-rf",
+     "ronak-circuits",
+     "sulakshana-circuits"
+    ],
+    "1 oz": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits",
+     "as-r-circuits",
+     "pcb-power",
+     "aaraavi-circuit",
+     "metro-electronics",
+     "touchlink-pcb",
+     "disha-elektronics",
+     "s-g-technologies",
+     "a7-circuit",
+     "fine-trak",
+     "jagat-rf",
+     "ocean-electro-assemble-service",
+     "reeyaa-circuit-and-electronics-opc",
+     "ronak-circuits",
+     "s-b-electronics",
+     "vishva-tech",
+     "rapid-circuit",
+     "circuitronix",
+     "confluence-circuits",
+     "nsm-circuits",
+     "glonix-electronics",
+     "argus-embedded",
+     "sulakshana-circuits",
+     "laxtech-electronics"
+    ],
+    "2 oz": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits",
+     "as-r-circuits",
+     "pcb-power",
+     "metro-electronics",
+     "touchlink-pcb",
+     "disha-elektronics",
+     "fine-trak",
+     "reeyaa-circuit-and-electronics-opc",
+     "ronak-circuits",
+     "s-b-electronics",
+     "rapid-circuit",
+     "circuitronix",
+     "p-c-process",
+     "sulakshana-circuits",
+     "laxtech-electronics"
+    ],
+    "3 oz": [
+     "pcbway",
+     "lion-circuits",
+     "as-r-circuits",
+     "aaraavi-circuit",
+     "metro-electronics",
+     "a7-circuit",
+     "ronak-circuits",
+     "rapid-circuit",
+     "circuitronix",
+     "p-c-process",
+     "tissconn-technocrafts",
+     "glonix-electronics",
+     "sulakshana-circuits"
+    ],
+    "4 oz": [
+     "pcbway",
+     "as-r-circuits",
+     "disha-elektronics",
+     "print-well-pcb",
+     "ronak-circuits"
+    ],
+    "6 oz or heavier": [
+     "pcbway"
+    ],
+    "2.5 oz": [
+     "jlcpcb"
+    ],
+    "3.5 oz": [
+     "jlcpcb"
+    ],
+    "4.5 oz": [
+     "jlcpcb"
+    ],
+    "8 oz": [
+     "pcbway",
+     "ronak-circuits"
+    ],
+    "10 oz or heavier": [
+     "pcbway"
+    ]
+   }
+  },
+  "FAB-021": {
+   "text": "Inner copper weights offered",
+   "unit": "Select all that apply",
+   "sheet": "4_PCB_Fabrication",
+   "options": {
+    "0.5 oz": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits"
+    ],
+    "1 oz": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits",
+     "metro-electronics",
+     "s-b-electronics"
+    ],
+    "2 oz": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits",
+     "print-well-pcb",
+     "ronak-circuits",
+     "cipsa-ric-cipsa-tec"
+    ],
+    "3 oz or heavier": [
+     "pcbway"
+    ]
+   }
+  },
+  "FAB-022": {
+   "text": "Maximum outer copper weight",
+   "unit": "oz",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 4.5,
+    "pcbway": 15,
+    "microplacer": 2,
+    "lion-circuits": 3,
+    "as-r-circuits": 4.0,
+    "pcb-power": 2.0,
+    "aaraavi-circuit": 3.0,
+    "metro-electronics": 15.0,
+    "touchlink-pcb": 2.0,
+    "disha-elektronics": 6.0,
+    "s-g-technologies": 1.0,
+    "a7-circuit": 3.0,
+    "fine-trak": 2.0,
+    "jagat-rf": 1.0,
+    "ocean-electro-assemble-service": 1.0,
+    "print-well-pcb": 4.0,
+    "reeyaa-circuit-and-electronics-opc": 2.0,
+    "ronak-circuits": 10.0,
+    "s-b-electronics": 2.0,
+    "vishva-tech": 1.0,
+    "rapid-circuit": 3.0,
+    "fineline-circuit-company": 6.0,
+    "circuitronix": 3.0,
+    "confluence-circuits": 1.0,
+    "nsm-circuits": 1.0,
+    "p-c-process": 3.0,
+    "tissconn-technocrafts": 3.0,
+    "glonix-electronics": 3.0,
+    "argus-embedded": 1.0,
+    "sulakshana-circuits": 3.0,
+    "laxtech-electronics": 2.0
+   },
+   "extractedRange": {
+    "min": 1.0,
+    "max": 15.0,
+    "suppliers": 27
+   },
+   "range": {
+    "min": 2,
+    "minBy": "microplacer",
+    "max": 15,
+    "maxBy": "pcbway"
+   },
+   "network": {
+    "value": 15,
+    "by": "pcbway",
+    "reading": "highest any supplier offers"
+   }
+  },
+  "FAB-023": {
+   "text": "Maximum inner copper weight",
+   "unit": "oz",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 2,
+    "pcbway": 12,
+    "microplacer": 2,
+    "lion-circuits": 2,
+    "metro-electronics": 1.0,
+    "disha-elektronics": 6.0,
+    "ocean-electro-assemble-service": 12.0,
+    "print-well-pcb": 2.0,
+    "ronak-circuits": 3.0,
+    "s-b-electronics": 1.0,
+    "cipsa-ric-cipsa-tec": 3.0,
+    "fine-line-circuits": 6.0,
+    "teqtis-info": 4.0
+   },
+   "extractedRange": {
+    "min": 1.0,
+    "max": 12.0,
+    "suppliers": 9
+   },
+   "range": {
+    "min": 2,
+    "minBy": "jlcpcb",
+    "max": 12,
+    "maxBy": "pcbway"
+   },
+   "network": {
+    "value": 12,
+    "by": "pcbway",
+    "reading": "highest any supplier offers"
+   }
+  },
+  "FAB-024": {
+   "text": "Special processes offered",
+   "unit": "Select all that apply",
+   "sheet": "4_PCB_Fabrication",
+   "options": {
+    "Controlled impedance": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits",
+     "as-r-circuits",
+     "megabytes-circuit",
+     "acme-circuits",
+     "pcb-power",
+     "vinrox",
+     "metro-electronics",
+     "pcb-zone",
+     "alica",
+     "disha-elektronics",
+     "aster-electronics",
+     "epsilon-electronics",
+     "mefron",
+     "a7-circuit",
+     "fine-trak",
+     "jagat-rf",
+     "pcb-globe",
+     "ronak-circuits",
+     "s-b-electronics",
+     "rapid-circuit",
+     "fineline-circuit-company",
+     "confluence-circuits",
+     "nsm-circuits",
+     "p-c-process",
+     "thinkcircuit",
+     "at-s",
+     "fine-line-circuits",
+     "jabil-circuit",
+     "shogini-technoarts",
+     "voidron-co",
+     "auckam",
+     "glonix-electronics",
+     "nano-track",
+     "visai",
+     "ark-circuitry-ventures",
+     "teqtis-info",
+     "anuvega",
+     "argus-embedded",
+     "s-b-circuits",
+     "sulakshana-circuits",
+     "veratroniks",
+     "vision-tech-design-solution",
+     "laxtech-electronics"
+    ],
+    "Gold fingers": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "as-r-circuits",
+     "pcb-power",
+     "disha-elektronics",
+     "blg-electronics",
+     "ronak-circuits",
+     "rapid-circuit",
+     "jabil-circuit",
+     "glonix-electronics",
+     "sulakshana-circuits",
+     "info-power"
+    ],
+    "Gold finger bevelling": [
+     "pcbway",
+     "pcb-power",
+     "blg-electronics",
+     "circuitronix",
+     "jabil-circuit"
+    ],
+    "Castellated holes (plated half-holes)": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits",
+     "as-r-circuits",
+     "acme-circuits",
+     "jagat-rf",
+     "nsm-circuits",
+     "p-c-process",
+     "giga-manufacturing",
+     "teqtis-info"
+    ],
+    "Plated edges": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits",
+     "as-r-circuits",
+     "acme-circuits",
+     "pcb-power",
+     "jagat-rf",
+     "rapid-circuit",
+     "p-c-process",
+     "giga-manufacturing",
+     "glonix-electronics",
+     "teqtis-info"
+    ],
+    "Countersink / counterbore": [
+     "jlcpcb",
+     "pcbway",
+     "pcb-power",
+     "ronak-circuits",
+     "rapid-circuit"
+    ],
+    "Blind slots / controlled-depth routing": [
+     "jlcpcb",
+     "acme-circuits",
+     "ronak-circuits",
+     "rapid-circuit"
+    ],
+    "Press-fit holes": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits",
+     "pcb-power",
+     "touchlink-pcb",
+     "r-s-electronics",
+     "fine-line-circuits",
+     "mitatronics",
+     "jabil-circuit",
+     "argus-embedded"
+    ],
+    "Carbon ink / carbon contacts": [
+     "pcb-power",
+     "aaraavi-circuit",
+     "a7-circuit",
+     "fine-trak",
+     "reeyaa-circuit-and-electronics-opc",
+     "rapid-circuit",
+     "fineline-circuit-company",
+     "circuitronix",
+     "platinum-electronics"
+    ],
+    "Heavy copper (3 oz and above) boards": [
+     "jlcpcb",
+     "pcbway",
+     "disha-elektronics",
+     "ronak-circuits",
+     "rapid-circuit",
+     "sara-circuits",
+     "p-c-process",
+     "fine-line-circuits",
+     "sulakshana-circuits"
+    ],
+    "Customer-defined custom stack-up accepted": [
+     "pcbway",
+     "lion-circuits"
+    ],
+    "Depth routing (non-plated)": [
+     "lion-circuits"
+    ],
+    "Depth routing (plated through hole)": [
+     "lion-circuits"
+    ],
+    "Countersink (plated hole)": [
+     "lion-circuits"
+    ],
+    "Countersink (non-plated hole)": [
+     "pcbway",
+     "lion-circuits"
+    ]
+   }
+  },
+  "FAB-025": {
+   "text": "Gold finger bevel angles",
+   "unit": "Select all that apply",
+   "sheet": "4_PCB_Fabrication",
+   "options": {
+    "20 degrees": [
+     "pcbway"
+    ],
+    "30 degrees": [
+     "pcbway"
+    ],
+    "45 degrees": [
+     "pcbway"
+    ],
+    "60 degrees": [
+     "pcbway"
+    ]
+   }
+  },
+  "FAB-026": {
+   "text": "Minimum trace width, outer layer",
+   "unit": "mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 0.09,
+    "pcbway": 0.1,
+    "microplacer": 0.09,
+    "lion-circuits": 0.152,
+    "as-r-circuits": 0.076,
+    "megabytes-circuit": 0.038,
+    "acme-circuits": 0.076,
+    "vinrox": 0.051,
+    "disha-elektronics": 0.089,
+    "a7-circuit": 0.102,
+    "pcb-globe": 0.064,
+    "ronak-circuits": 0.152,
+    "s-b-electronics": 0.152,
+    "platinum-electronics": 0.127,
+    "glonix-electronics": 0.102
+   },
+   "extractedRange": {
+    "min": 0.038,
+    "max": 0.152,
+    "suppliers": 11
+   },
+   "range": {
+    "min": 0.09,
+    "minBy": "jlcpcb",
+    "max": 0.152,
+    "maxBy": "lion-circuits"
+   },
+   "network": {
+    "value": 0.09,
+    "by": "jlcpcb",
+    "reading": "lowest any supplier offers"
+   }
+  },
+  "FAB-027": {
+   "text": "Minimum spacing, outer layer",
+   "unit": "mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 0.09,
+    "pcbway": 0.1,
+    "microplacer": 0.09,
+    "lion-circuits": 0.152,
+    "as-r-circuits": 0.064,
+    "megabytes-circuit": 0.038,
+    "acme-circuits": 0.076,
+    "vinrox": 0.051,
+    "disha-elektronics": 0.102,
+    "a7-circuit": 0.102,
+    "pcb-globe": 0.064,
+    "ronak-circuits": 0.152,
+    "s-b-electronics": 0.152,
+    "platinum-electronics": 0.127,
+    "glonix-electronics": 0.102
+   },
+   "extractedRange": {
+    "min": 0.038,
+    "max": 0.152,
+    "suppliers": 11
+   },
+   "range": {
+    "min": 0.09,
+    "minBy": "jlcpcb",
+    "max": 0.152,
+    "maxBy": "lion-circuits"
+   },
+   "network": {
+    "value": 0.09,
+    "by": "jlcpcb",
+    "reading": "lowest any supplier offers"
+   }
+  },
+  "FAB-028": {
+   "text": "Minimum trace width, inner layer",
+   "unit": "mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "pcbway": 0.1,
+    "lion-circuits": 0.1
+   },
+   "range": {
+    "min": 0.1,
+    "minBy": "pcbway",
+    "max": 0.1,
+    "maxBy": "pcbway"
+   },
+   "network": {
+    "value": 0.1,
+    "by": "pcbway",
+    "reading": "lowest any supplier offers"
+   }
+  },
+  "FAB-029": {
+   "text": "Minimum spacing, inner layer",
+   "unit": "mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "pcbway": 0.1,
+    "lion-circuits": 0.1
+   },
+   "range": {
+    "min": 0.1,
+    "minBy": "pcbway",
+    "max": 0.1,
+    "maxBy": "pcbway"
+   },
+   "network": {
+    "value": 0.1,
+    "by": "pcbway",
+    "reading": "lowest any supplier offers"
+   }
+  },
+  "FAB-030": {
+   "text": "Minimum trace and spacing, 2 oz copper",
+   "unit": "mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 0.15,
+    "pcbway": 0.18,
+    "microplacer": 0.16,
+    "lion-circuits": 0.254
+   },
+   "range": {
+    "min": 0.15,
+    "minBy": "jlcpcb",
+    "max": 0.254,
+    "maxBy": "lion-circuits"
+   },
+   "network": {
+    "value": 0.15,
+    "by": "jlcpcb",
+    "reading": "lowest any supplier offers"
+   }
+  },
+  "FAB-031": {
+   "text": "Minimum trace and spacing, 3 oz or heavier",
+   "unit": "mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 0.25,
+    "pcbway": 0.25,
+    "lion-circuits": 0.305
+   },
+   "range": {
+    "min": 0.25,
+    "minBy": "jlcpcb",
+    "max": 0.305,
+    "maxBy": "lion-circuits"
+   },
+   "network": {
+    "value": 0.25,
+    "by": "jlcpcb",
+    "reading": "lowest any supplier offers"
+   }
+  },
+  "FAB-032": {
+   "text": "Trace width tolerance",
+   "unit": "+/- %",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 20,
+    "pcbway": 20,
+    "microplacer": 20,
+    "lion-circuits": 0.1
+   },
+   "range": {
+    "min": 0.1,
+    "minBy": "lion-circuits",
+    "max": 20,
+    "maxBy": "jlcpcb"
+   }
+  },
+  "FAB-033": {
+   "text": "Minimum track and spacing you offer (mil)",
+   "unit": "Select all that apply",
+   "sheet": "4_PCB_Fabrication",
+   "options": {
+    "3 / 3": [
+     "jlcpcb",
+     "lion-circuits"
+    ],
+    "3.5 / 3.5": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer"
+    ],
+    "4 / 4": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer"
+    ],
+    "5 / 5": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer"
+    ],
+    "6 / 6": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits"
+    ],
+    "8 / 8": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits"
+    ],
+    "Above 8 / 8": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits"
+    ]
+   }
+  },
+  "FAB-034": {
+   "text": "Minimum mechanical drill diameter",
+   "unit": "mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 0.15,
+    "pcbway": 0.15,
+    "microplacer": 0.15,
+    "lion-circuits": 0.25,
+    "as-r-circuits": 0.15,
+    "megabytes-circuit": 0.2,
+    "pcb-power": 0.25,
+    "vinrox": 0.2,
+    "aaraavi-circuit": 0.4,
+    "metro-electronics": 0.2,
+    "disha-elektronics": 0.1,
+    "ocean-electro-assemble-service": 0.15,
+    "pcb-globe": 0.3,
+    "reeyaa-circuit-and-electronics-opc": 0.25,
+    "ronak-circuits": 0.2,
+    "vishva-tech": 0.3,
+    "shah-circuit-system": 0.3,
+    "circuitronix": 0.25,
+    "confluence-circuits": 0.1,
+    "nsm-circuits": 0.3,
+    "cipsa-ric-cipsa-tec": 0.3,
+    "fine-line-circuits": 0.2,
+    "shogini-technoarts": 0.15,
+    "techno-circuit": 0.4,
+    "tissconn-technocrafts": 0.2,
+    "glonix-electronics": 0.2,
+    "teqtis-info": 0.1,
+    "s-b-circuits": 0.3
+   },
+   "extractedRange": {
+    "min": 0.1,
+    "max": 0.4,
+    "suppliers": 24
+   },
+   "range": {
+    "min": 0.15,
+    "minBy": "jlcpcb",
+    "max": 0.25,
+    "maxBy": "lion-circuits"
+   },
+   "network": {
+    "value": 0.15,
+    "by": "jlcpcb",
+    "reading": "lowest any supplier offers"
+   }
+  },
+  "FAB-035": {
+   "text": "Maximum drill diameter",
+   "unit": "mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 6.3,
+    "pcbway": 6.0,
+    "microplacer": 6.3,
+    "lion-circuits": 6.3
+   },
+   "range": {
+    "min": 6.0,
+    "minBy": "pcbway",
+    "max": 6.3,
+    "maxBy": "jlcpcb"
+   },
+   "network": {
+    "value": 6.3,
+    "by": "jlcpcb",
+    "reading": "highest any supplier offers"
+   }
+  },
+  "FAB-036": {
+   "text": "Minimum via pad diameter",
+   "unit": "mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 0.25,
+    "microplacer": 0.25
+   },
+   "range": {
+    "min": 0.25,
+    "minBy": "jlcpcb",
+    "max": 0.25,
+    "maxBy": "jlcpcb"
+   },
+   "network": {
+    "value": 0.25,
+    "by": "jlcpcb",
+    "reading": "lowest any supplier offers"
+   }
+  },
+  "FAB-037": {
+   "text": "Minimum PTH annular ring",
+   "unit": "mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 0.2,
+    "pcbway": 0.15,
+    "microplacer": 0.2,
+    "lion-circuits": 0.152
+   },
+   "range": {
+    "min": 0.15,
+    "minBy": "pcbway",
+    "max": 0.2,
+    "maxBy": "jlcpcb"
+   },
+   "network": {
+    "value": 0.15,
+    "by": "pcbway",
+    "reading": "lowest any supplier offers"
+   }
+  },
+  "FAB-038": {
+   "text": "Minimum NPTH annular ring (pad around non-plated hole)",
+   "unit": "mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 0.45,
+    "microplacer": 0.45
+   },
+   "range": {
+    "min": 0.45,
+    "minBy": "jlcpcb",
+    "max": 0.45,
+    "maxBy": "jlcpcb"
+   },
+   "network": {
+    "value": 0.45,
+    "by": "jlcpcb",
+    "reading": "lowest any supplier offers"
+   }
+  },
+  "FAB-039": {
+   "text": "Maximum aspect ratio (board thickness : drill)",
+   "unit": "ratio",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 16,
+    "pcbway": 8
+   },
+   "range": {
+    "min": 8,
+    "minBy": "pcbway",
+    "max": 16,
+    "maxBy": "jlcpcb"
+   },
+   "network": {
+    "value": 16,
+    "by": "jlcpcb",
+    "reading": "highest any supplier offers"
+   }
+  },
+  "FAB-040": {
+   "text": "PTH hole size tolerance, plus side",
+   "unit": "mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 0.13,
+    "pcbway": 0.08,
+    "microplacer": 0.13
+   },
+   "range": {
+    "min": 0.08,
+    "minBy": "pcbway",
+    "max": 0.13,
+    "maxBy": "jlcpcb"
+   }
+  },
+  "FAB-041": {
+   "text": "PTH hole size tolerance, minus side",
+   "unit": "mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 0.08,
+    "pcbway": 0.08,
+    "microplacer": 0.08
+   },
+   "range": {
+    "min": 0.08,
+    "minBy": "jlcpcb",
+    "max": 0.08,
+    "maxBy": "jlcpcb"
+   }
+  },
+  "FAB-042": {
+   "text": "NPTH hole size tolerance",
+   "unit": "+/- mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 0.05,
+    "pcbway": 0.05,
+    "microplacer": 0.2
+   },
+   "range": {
+    "min": 0.05,
+    "minBy": "jlcpcb",
+    "max": 0.2,
+    "maxBy": "microplacer"
+   }
+  },
+  "FAB-043": {
+   "text": "Hole position tolerance",
+   "unit": "+/- mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 0.075,
+    "pcbway": 0.075
+   },
+   "range": {
+    "min": 0.075,
+    "minBy": "jlcpcb",
+    "max": 0.075,
+    "maxBy": "jlcpcb"
+   }
+  },
+  "FAB-044": {
+   "text": "Press-fit hole tolerance",
+   "unit": "+/- mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 0.05,
+    "pcbway": 0.05,
+    "microplacer": 0.05
+   },
+   "range": {
+    "min": 0.05,
+    "minBy": "jlcpcb",
+    "max": 0.05,
+    "maxBy": "jlcpcb"
+   }
+  },
+  "FAB-045": {
+   "text": "Minimum plated slot width",
+   "unit": "mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 0.35,
+    "pcbway": 0.5,
+    "microplacer": 0.5,
+    "lion-circuits": 0.8
+   },
+   "range": {
+    "min": 0.35,
+    "minBy": "jlcpcb",
+    "max": 0.8,
+    "maxBy": "lion-circuits"
+   },
+   "network": {
+    "value": 0.35,
+    "by": "jlcpcb",
+    "reading": "lowest any supplier offers"
+   }
+  },
+  "FAB-046": {
+   "text": "Minimum non-plated slot width",
+   "unit": "mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 1.0,
+    "pcbway": 0.8,
+    "microplacer": 1.0
+   },
+   "range": {
+    "min": 0.8,
+    "minBy": "pcbway",
+    "max": 1.0,
+    "maxBy": "jlcpcb"
+   },
+   "network": {
+    "value": 0.8,
+    "by": "pcbway",
+    "reading": "lowest any supplier offers"
+   }
+  },
+  "FAB-047": {
+   "text": "Minimum non-plated hole",
+   "unit": "mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 0.5,
+    "microplacer": 0.5
+   },
+   "range": {
+    "min": 0.5,
+    "minBy": "jlcpcb",
+    "max": 0.5,
+    "maxBy": "jlcpcb"
+   },
+   "network": {
+    "value": 0.5,
+    "by": "jlcpcb",
+    "reading": "lowest any supplier offers"
+   }
+  },
+  "FAB-048": {
+   "text": "Finished via hole sizes offered",
+   "unit": "Select all that apply",
+   "sheet": "4_PCB_Fabrication",
+   "options": {
+    "0.10 mm": [
+     "jlcpcb",
+     "lion-circuits"
+    ],
+    "0.15 mm": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer"
+    ],
+    "0.20 mm": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer"
+    ],
+    "0.25 mm": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer"
+    ],
+    "0.30 mm": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer"
+    ],
+    "Above 0.30 mm": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer"
+    ]
+   }
+  },
+  "FAB-049": {
+   "text": "Via types and fills offered",
+   "unit": "Select all that apply",
+   "sheet": "4_PCB_Fabrication",
+   "options": {
+    "Tented vias (covered by solder mask)": [
+     "pcbway",
+     "lion-circuits"
+    ],
+    "Plugged vias (mask or epoxy plug)": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits",
+     "blg-electronics",
+     "rapid-circuit"
+    ],
+    "Resin-filled and capped vias (VIPPO)": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer"
+    ],
+    "Copper-filled vias": [
+     "jlcpcb",
+     "lion-circuits",
+     "at-s"
+    ],
+    "Via-in-pad": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits",
+     "jagat-rf",
+     "fineline-circuit-company",
+     "fine-line-circuits",
+     "teqtis-info",
+     "veratroniks"
+    ],
+    "Untented vias (not covered)": [
+     "pcbway"
+    ],
+    "Copper paste filled and capped vias": [
+     "jlcpcb",
+     "microplacer"
+    ],
+    "Non-conductive via fill (solder mask plug)": [
+     "jlcpcb",
+     "microplacer"
+    ]
+   }
+  },
+  "FAB-050": {
+   "text": "Blind, buried and microvia options",
+   "unit": "Select all that apply",
+   "sheet": "4_PCB_Fabrication",
+   "options": {
+    "Blind vias": [
+     "jlcpcb",
+     "pcbway",
+     "as-r-circuits",
+     "megabytes-circuit",
+     "pcb-power",
+     "vinrox",
+     "a7-circuit",
+     "fine-trak",
+     "jagat-rf",
+     "pcb-globe",
+     "ronak-circuits",
+     "caelum-electronics",
+     "fineline-circuit-company",
+     "nsm-circuits",
+     "p-c-process",
+     "at-s",
+     "epitome-components",
+     "fine-line-circuits",
+     "giga-manufacturing",
+     "ark-circuitry-ventures",
+     "teqtis-info",
+     "argus-embedded",
+     "s-b-circuits",
+     "sulakshana-circuits"
+    ],
+    "Buried vias": [
+     "jlcpcb",
+     "pcbway",
+     "as-r-circuits",
+     "megabytes-circuit",
+     "pcb-power",
+     "vinrox",
+     "a7-circuit",
+     "fine-trak",
+     "jagat-rf",
+     "ocean-electro-assemble-service",
+     "pcb-globe",
+     "ronak-circuits",
+     "caelum-electronics",
+     "fineline-circuit-company",
+     "nsm-circuits",
+     "p-c-process",
+     "at-s",
+     "epitome-components",
+     "fine-line-circuits",
+     "shogini-technoarts",
+     "teqtis-info",
+     "s-b-circuits",
+     "sulakshana-circuits"
+    ],
+    "Laser microvias": [
+     "jlcpcb",
+     "pcbway",
+     "as-r-circuits",
+     "megabytes-circuit",
+     "acme-circuits",
+     "pcb-power",
+     "alica",
+     "disha-elektronics",
+     "ru-technologies",
+     "aster-electronics",
+     "eljos",
+     "a7-circuit",
+     "print-well-pcb",
+     "ronak-circuits",
+     "saica-electronics",
+     "rapid-circuit",
+     "fineline-circuit-company",
+     "pcb-scientist",
+     "hi-q-electronics",
+     "nsm-circuits",
+     "p-c-process",
+     "at-s",
+     "fine-line-circuits",
+     "tekpa-designs",
+     "visai",
+     "ark-circuitry-ventures",
+     "teqtis-info",
+     "anuvega",
+     "argus-embedded",
+     "sulakshana-circuits",
+     "veratroniks",
+     "laxtech-electronics"
+    ],
+    "Stacked microvias": [
+     "pcbway"
+    ],
+    "Staggered microvias": [
+     "pcbway"
+    ],
+    "Back-drilling": [
+     "jlcpcb",
+     "pcbway",
+     "jagat-rf",
+     "teqtis-info"
+    ]
+   },
+   "notOffered": {
+    "Blind vias": [
+     "microplacer",
+     "lion-circuits"
+    ],
+    "Buried vias": [
+     "microplacer",
+     "lion-circuits"
+    ]
+   }
+  },
+  "FAB-051": {
+   "text": "Highest HDI build-up offered",
+   "unit": "",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": "3-step (3rd order) HDI",
+    "pcbway": "HDI 1+N+1 to 6+N+6 (6 steps and above need evaluation)"
+   }
+  },
+  "FAB-052": {
+   "text": "Minimum laser via diameter",
+   "unit": "mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 0.075,
+    "pcbway": 0.076
+   },
+   "range": {
+    "min": 0.075,
+    "minBy": "jlcpcb",
+    "max": 0.076,
+    "maxBy": "pcbway"
+   },
+   "network": {
+    "value": 0.075,
+    "by": "jlcpcb",
+    "reading": "lowest any supplier offers"
+   }
+  },
+  "FAB-053": {
+   "text": "Minimum buried via drill",
+   "unit": "mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 0.15,
+    "pcbway": 0.15
+   },
+   "range": {
+    "min": 0.15,
+    "minBy": "jlcpcb",
+    "max": 0.15,
+    "maxBy": "jlcpcb"
+   },
+   "network": {
+    "value": 0.15,
+    "by": "jlcpcb",
+    "reading": "lowest any supplier offers"
+   }
+  },
+  "FAB-054": {
+   "text": "Maximum sequential lamination cycles",
+   "unit": "cycles",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 3
+   },
+   "range": {
+    "min": 3,
+    "minBy": "jlcpcb",
+    "max": 3,
+    "maxBy": "jlcpcb"
+   },
+   "network": {
+    "value": 3,
+    "by": "jlcpcb",
+    "reading": "highest any supplier offers"
+   }
+  },
+  "FAB-055": {
+   "text": "Surface finishes offered",
+   "unit": "Select all that apply",
+   "sheet": "4_PCB_Fabrication",
+   "options": {
+    "HASL / leaded": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits",
+     "megabytes-circuit",
+     "acme-circuits",
+     "vinrox",
+     "s-g-technologies",
+     "supreme-circuits",
+     "jagat-rf",
+     "ocean-electro-assemble-service",
+     "s-b-electronics",
+     "rapid-circuit",
+     "shah-circuit-system",
+     "sara-circuits",
+     "circuitronix",
+     "capronics",
+     "shara-circuits",
+     "cipsa-ric-cipsa-tec",
+     "fine-line-circuits",
+     "nextwave",
+     "eps-pcb",
+     "techno-circuit",
+     "giga-manufacturing",
+     "tissconn-technocrafts",
+     "sakthi-cadd",
+     "tekpa-designs",
+     "pioneer-cirrcuits",
+     "info-power"
+    ],
+    "HASL / lead-free": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits",
+     "as-r-circuits",
+     "megabytes-circuit",
+     "pcb-power",
+     "vinrox",
+     "metro-electronics",
+     "touchlink-pcb",
+     "disha-elektronics",
+     "s-g-technologies",
+     "supreme-circuits",
+     "aster-electronics",
+     "a7-circuit",
+     "fine-trak",
+     "jagat-rf",
+     "ocean-electro-assemble-service",
+     "ronak-circuits",
+     "s-b-electronics",
+     "vishva-tech",
+     "rapid-circuit",
+     "caelum-electronics",
+     "shah-circuit-system",
+     "sara-circuits",
+     "circuitronix",
+     "capronics",
+     "nsm-circuits",
+     "p-c-process",
+     "r-v-circuits",
+     "shara-circuits",
+     "cipsa-ric-cipsa-tec",
+     "epitome-components",
+     "fine-line-circuits",
+     "nextwave",
+     "eps-pcb",
+     "jabil-circuit",
+     "techno-circuit",
+     "giga-manufacturing",
+     "tissconn-technocrafts",
+     "glonix-electronics",
+     "sakthi-cadd",
+     "tekpa-designs",
+     "pioneer-cirrcuits",
+     "sulakshana-circuits",
+     "laxtech-electronics",
+     "info-power"
+    ],
+    "ENIG (immersion gold)": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits",
+     "as-r-circuits",
+     "megabytes-circuit",
+     "acme-circuits",
+     "pcb-power",
+     "metro-electronics",
+     "touchlink-pcb",
+     "disha-elektronics",
+     "supreme-circuits",
+     "aster-electronics",
+     "a7-circuit",
+     "blg-electronics",
+     "fine-trak",
+     "jagat-rf",
+     "ocean-electro-assemble-service",
+     "print-well-pcb",
+     "ronak-circuits",
+     "s-b-electronics",
+     "rapid-circuit",
+     "caelum-electronics",
+     "fineline-circuit-company",
+     "shah-circuit-system",
+     "circuitronix",
+     "capronics",
+     "nsm-circuits",
+     "p-c-process",
+     "r-v-circuits",
+     "epitome-components",
+     "fine-line-circuits",
+     "eps-pcb",
+     "jabil-circuit",
+     "platinum-electronics",
+     "shogini-technoarts",
+     "techno-circuit",
+     "giga-manufacturing",
+     "voidron-co",
+     "tissconn-technocrafts",
+     "glonix-electronics",
+     "tekpa-designs",
+     "pioneer-cirrcuits",
+     "ark-circuitry-ventures",
+     "teqtis-info",
+     "sulakshana-circuits",
+     "laxtech-electronics",
+     "info-power"
+    ],
+    "ENEPIG": [
+     "pcbway",
+     "megabytes-circuit",
+     "touchlink-pcb",
+     "jagat-rf"
+    ],
+    "OSP": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "as-r-circuits",
+     "acme-circuits",
+     "pcb-power",
+     "vinrox",
+     "metro-electronics",
+     "pcb-zone",
+     "touchlink-pcb",
+     "disha-elektronics",
+     "supreme-circuits",
+     "aster-electronics",
+     "a7-circuit",
+     "blg-electronics",
+     "ocean-electro-assemble-service",
+     "ronak-circuits",
+     "s-b-electronics",
+     "vishva-tech",
+     "rapid-circuit",
+     "sara-circuits",
+     "circuitronix",
+     "p-c-process",
+     "r-v-circuits",
+     "epitome-components",
+     "jabil-circuit",
+     "shogini-technoarts",
+     "giga-manufacturing",
+     "glonix-electronics",
+     "tekpa-designs",
+     "teqtis-info",
+     "sulakshana-circuits",
+     "laxtech-electronics",
+     "info-power"
+    ],
+    "Immersion silver": [
+     "pcbway",
+     "as-r-circuits",
+     "megabytes-circuit",
+     "acme-circuits",
+     "metro-electronics",
+     "touchlink-pcb",
+     "disha-elektronics",
+     "jagat-rf",
+     "ocean-electro-assemble-service",
+     "ronak-circuits",
+     "rapid-circuit",
+     "p-c-process",
+     "fine-line-circuits",
+     "jabil-circuit",
+     "glonix-electronics",
+     "sulakshana-circuits"
+    ],
+    "Immersion tin": [
+     "pcbway",
+     "lion-circuits",
+     "as-r-circuits",
+     "pcb-power",
+     "touchlink-pcb",
+     "disha-elektronics",
+     "s-g-technologies",
+     "fine-trak",
+     "jagat-rf",
+     "ocean-electro-assemble-service",
+     "ronak-circuits",
+     "rapid-circuit",
+     "caelum-electronics",
+     "epitome-components",
+     "fine-line-circuits",
+     "tekpa-designs"
+    ],
+    "Hard gold (edge connectors)": [
+     "pcbway",
+     "as-r-circuits",
+     "pcb-power",
+     "touchlink-pcb",
+     "disha-elektronics",
+     "supreme-circuits",
+     "blg-electronics",
+     "fine-trak",
+     "jagat-rf",
+     "ocean-electro-assemble-service",
+     "ronak-circuits",
+     "rapid-circuit",
+     "fineline-circuit-company",
+     "circuitronix",
+     "epitome-components",
+     "fine-line-circuits",
+     "jabil-circuit",
+     "shogini-technoarts",
+     "tissconn-technocrafts",
+     "glonix-electronics",
+     "sulakshana-circuits",
+     "info-power"
+    ]
+   },
+   "notOffered": {
+    "Selective finish (two finishes on one board)": [
+     "pcbway"
+    ]
+   }
+  },
+  "FAB-056": {
+   "text": "ENIG gold thickness range",
+   "unit": "micro-inch",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "pcbway": "1 to 8 micro-inch",
+    "lion-circuits": "2oze"
+   }
+  },
+  "FAB-057": {
+   "text": "ENIG nickel thickness range",
+   "unit": "micro-inch",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "pcbway": "100 to 150 micro-inch"
+   }
+  },
+  "FAB-058": {
+   "text": "Solder mask colours offered",
+   "unit": "Select all that apply",
+   "sheet": "4_PCB_Fabrication",
+   "options": {
+    "green": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits",
+     "megabytes-circuit",
+     "pcb-power",
+     "aaraavi-circuit",
+     "metro-electronics",
+     "touchlink-pcb",
+     "disha-elektronics",
+     "s-g-technologies",
+     "jagat-rf",
+     "ocean-electro-assemble-service",
+     "print-well-pcb",
+     "ronak-circuits",
+     "s-b-electronics",
+     "vishva-tech",
+     "rapid-circuit",
+     "circuitronix",
+     "confluence-circuits",
+     "nsm-circuits",
+     "pioneer-cirrcuits",
+     "teqtis-info",
+     "argus-embedded",
+     "sulakshana-circuits",
+     "hmpcb",
+     "laxtech-electronics",
+     "info-power"
+    ],
+    "matte green": [
+     "pcbway",
+     "disha-elektronics"
+    ],
+    "black": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits",
+     "pcb-power",
+     "aaraavi-circuit",
+     "metro-electronics",
+     "touchlink-pcb",
+     "disha-elektronics",
+     "blg-electronics",
+     "jagat-rf",
+     "print-well-pcb",
+     "reeyaa-circuit-and-electronics-opc",
+     "ronak-circuits",
+     "s-b-electronics",
+     "rapid-circuit",
+     "circuitronix",
+     "nsm-circuits",
+     "teqtis-info",
+     "sulakshana-circuits",
+     "hmpcb",
+     "info-power"
+    ],
+    "matte black": [
+     "pcbway",
+     "disha-elektronics"
+    ],
+    "blue": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits",
+     "megabytes-circuit",
+     "pcb-power",
+     "aaraavi-circuit",
+     "metro-electronics",
+     "touchlink-pcb",
+     "disha-elektronics",
+     "blg-electronics",
+     "jagat-rf",
+     "print-well-pcb",
+     "reeyaa-circuit-and-electronics-opc",
+     "ronak-circuits",
+     "s-b-electronics",
+     "rapid-circuit",
+     "circuitronix",
+     "nsm-circuits",
+     "teqtis-info",
+     "sulakshana-circuits",
+     "hmpcb",
+     "info-power"
+    ],
+    "red": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits",
+     "pcb-power",
+     "aaraavi-circuit",
+     "metro-electronics",
+     "touchlink-pcb",
+     "disha-elektronics",
+     "blg-electronics",
+     "jagat-rf",
+     "print-well-pcb",
+     "reeyaa-circuit-and-electronics-opc",
+     "ronak-circuits",
+     "s-b-electronics",
+     "rapid-circuit",
+     "circuitronix",
+     "nsm-circuits",
+     "teqtis-info",
+     "sulakshana-circuits",
+     "hmpcb",
+     "info-power"
+    ],
+    "white": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits",
+     "pcb-power",
+     "aaraavi-circuit",
+     "metro-electronics",
+     "touchlink-pcb",
+     "disha-elektronics",
+     "jagat-rf",
+     "print-well-pcb",
+     "reeyaa-circuit-and-electronics-opc",
+     "ronak-circuits",
+     "s-b-electronics",
+     "vishva-tech",
+     "rapid-circuit",
+     "sara-circuits",
+     "circuitronix",
+     "nsm-circuits",
+     "teqtis-info",
+     "sulakshana-circuits",
+     "hmpcb",
+     "info-power"
+    ],
+    "yellow": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "pcb-power",
+     "disha-elektronics",
+     "blg-electronics",
+     "s-b-electronics",
+     "nsm-circuits"
+    ],
+    "purple": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "pcb-power"
+    ],
+    "Boards without solder mask": [
+     "pcbway"
+    ]
+   }
+  },
+  "FAB-059": {
+   "text": "Minimum solder mask bridge (dam), 1 oz",
+   "unit": "mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 0.1,
+    "pcbway": 0.1,
+    "microplacer": 0.1,
+    "lion-circuits": 0.152
+   },
+   "range": {
+    "min": 0.1,
+    "minBy": "jlcpcb",
+    "max": 0.152,
+    "maxBy": "lion-circuits"
+   },
+   "network": {
+    "value": 0.1,
+    "by": "jlcpcb",
+    "reading": "lowest any supplier offers"
+   }
+  },
+  "FAB-063": {
+   "text": "Mask, legend and peel sides",
+   "unit": "Select all that apply",
+   "sheet": "4_PCB_Fabrication",
+   "options": {
+    "Solder mask on top": [
+     "lion-circuits"
+    ],
+    "Solder mask on bottom": [
+     "lion-circuits"
+    ],
+    "Silkscreen on top": [
+     "lion-circuits"
+    ],
+    "Silkscreen on bottom": [
+     "lion-circuits"
+    ]
+   }
+  },
+  "FAB-064": {
+   "text": "Silkscreen colours offered",
+   "unit": "Select all that apply",
+   "sheet": "4_PCB_Fabrication",
+   "options": {
+    "White": [
+     "pcbway",
+     "lion-circuits"
+    ],
+    "Black": [
+     "pcbway"
+    ],
+    "Yellow": [
+     "pcbway"
+    ]
+   }
+  },
+  "FAB-065": {
+   "text": "Minimum silkscreen line width",
+   "unit": "mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 0.15,
+    "pcbway": 0.15,
+    "microplacer": 0.153,
+    "lion-circuits": 0.152
+   },
+   "range": {
+    "min": 0.15,
+    "minBy": "jlcpcb",
+    "max": 0.153,
+    "maxBy": "microplacer"
+   },
+   "network": {
+    "value": 0.15,
+    "by": "jlcpcb",
+    "reading": "lowest any supplier offers"
+   }
+  },
+  "FAB-066": {
+   "text": "Minimum silkscreen text height",
+   "unit": "mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 1.0,
+    "pcbway": 0.8,
+    "microplacer": 1.0,
+    "lion-circuits": 0.5842
+   },
+   "range": {
+    "min": 0.5842,
+    "minBy": "lion-circuits",
+    "max": 1.0,
+    "maxBy": "jlcpcb"
+   },
+   "network": {
+    "value": 0.5842,
+    "by": "lion-circuits",
+    "reading": "lowest any supplier offers"
+   }
+  },
+  "FAB-067": {
+   "text": "Impedance tolerance achievable",
+   "unit": "+/- %",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 10,
+    "pcbway": 10,
+    "as-r-circuits": 10,
+    "acme-circuits": 5,
+    "a7-circuit": 5,
+    "s-b-electronics": 10,
+    "p-c-process": 0,
+    "fine-line-circuits": 5,
+    "teqtis-info": 10
+   },
+   "extractedRange": {
+    "min": 0,
+    "max": 10,
+    "suppliers": 7
+   },
+   "range": {
+    "min": 10,
+    "minBy": "jlcpcb",
+    "max": 10,
+    "maxBy": "jlcpcb"
+   }
+  },
+  "FAB-068": {
+   "text": "Impedance control options",
+   "unit": "Select all that apply",
+   "sheet": "4_PCB_Fabrication",
+   "options": {
+    "Single-ended": [
+     "lion-circuits"
+    ],
+    "Differential pair": [
+     "lion-circuits"
+    ],
+    "Coplanar waveguide": [
+     "lion-circuits"
+    ],
+    "Stack-up defined by us": [
+     "pcbway",
+     "lion-circuits"
+    ],
+    "Stack-up supplied by the customer": [
+     "pcbway",
+     "lion-circuits"
+    ]
+   }
+  },
+  "FAB-069": {
+   "text": "Minimum castellated hole diameter",
+   "unit": "mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 0.5,
+    "pcbway": 0.4,
+    "microplacer": 0.6
+   },
+   "range": {
+    "min": 0.4,
+    "minBy": "pcbway",
+    "max": 0.6,
+    "maxBy": "microplacer"
+   },
+   "network": {
+    "value": 0.4,
+    "by": "pcbway",
+    "reading": "lowest any supplier offers"
+   }
+  },
+  "FAB-070": {
+   "text": "Thermal management offered",
+   "unit": "Select all that apply",
+   "sheet": "4_PCB_Fabrication",
+   "options": {
+    "Metal core thermal substrate": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer"
+    ],
+    "Heavy copper for current / heat spreading": [
+     "pcbway"
+    ],
+    "Copper core with direct heatsink structure": [
+     "jlcpcb",
+     "microplacer"
+    ]
+   }
+  },
+  "FAB-071": {
+   "text": "Flex minimum thickness",
+   "unit": "mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 0.07,
+    "pcbway": 0.1
+   },
+   "range": {
+    "min": 0.07,
+    "minBy": "jlcpcb",
+    "max": 0.1,
+    "maxBy": "pcbway"
+   },
+   "network": {
+    "value": 0.07,
+    "by": "jlcpcb",
+    "reading": "lowest any supplier offers"
+   }
+  },
+  "FAB-072": {
+   "text": "Flex minimum bend radius guideline",
+   "unit": "x thickness",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 6,
+    "pcbway": 3
+   },
+   "range": {
+    "min": 3,
+    "minBy": "pcbway",
+    "max": 6,
+    "maxBy": "jlcpcb"
+   },
+   "network": {
+    "value": 3,
+    "by": "pcbway",
+    "reading": "lowest any supplier offers"
+   }
+  },
+  "FAB-073": {
+   "text": "Stiffeners offered (FR4, polyimide, steel)",
+   "unit": "Select all that apply",
+   "sheet": "4_PCB_Fabrication",
+   "options": {
+    "FR4": [
+     "jlcpcb",
+     "lion-circuits"
+    ],
+    "Polyimide": [
+     "jlcpcb",
+     "pcbway"
+    ],
+    "Stainless steel": [
+     "jlcpcb"
+    ],
+    "Black FR4": [
+     "lion-circuits"
+    ],
+    "3M tape": [
+     "jlcpcb"
+    ]
+   }
+  },
+  "FAB-074": {
+   "text": "Flex and rigid-flex options",
+   "unit": "Select all that apply",
+   "sheet": "4_PCB_Fabrication",
+   "options": {
+    "Coverlay offered": [
+     "jlcpcb"
+    ],
+    "Flex cutting method: laser": [
+     "jlcpcb"
+    ],
+    "EMI shielding film on flex": [
+     "jlcpcb"
+    ],
+    "3M / Tesa pressure-sensitive adhesive on flex": [
+     "jlcpcb"
+    ]
+   }
+  },
+  "FAB-077": {
+   "text": "Flex coverlay colours",
+   "unit": "Select all that apply",
+   "sheet": "4_PCB_Fabrication",
+   "options": {
+    "Yellow": [
+     "jlcpcb"
+    ],
+    "White": [
+     "jlcpcb"
+    ],
+    "Black": [
+     "jlcpcb"
+    ],
+    "Transparent": [
+     "jlcpcb"
+    ]
+   }
+  },
+  "FAB-078": {
+   "text": "Flex finished copper weights",
+   "unit": "Select all that apply",
+   "sheet": "4_PCB_Fabrication",
+   "options": {
+    "1/3 oz": [
+     "jlcpcb"
+    ],
+    "1/2 oz": [
+     "jlcpcb",
+     "pcbway"
+    ],
+    "1 oz": [
+     "jlcpcb",
+     "pcbway"
+    ],
+    "2 oz or more": [
+     "pcbway"
+    ]
+   }
+  },
+  "FAB-079": {
+   "text": "Flex thicknesses offered",
+   "unit": "Select all that apply",
+   "sheet": "4_PCB_Fabrication",
+   "options": {
+    "0.11 mm": [
+     "jlcpcb",
+     "pcbway"
+    ],
+    "0.12 mm": [
+     "jlcpcb",
+     "pcbway"
+    ],
+    "0.2 mm": [
+     "jlcpcb",
+     "pcbway"
+    ],
+    "0.3 to 0.4 mm": [
+     "jlcpcb",
+     "pcbway"
+    ]
+   }
+  },
+  "FAB-080": {
+   "text": "Flex layer counts offered",
+   "unit": "Select all that apply",
+   "sheet": "4_PCB_Fabrication",
+   "options": {
+    "1": [
+     "jlcpcb",
+     "pcbway"
+    ],
+    "2": [
+     "jlcpcb",
+     "pcbway"
+    ],
+    "4": [
+     "jlcpcb",
+     "pcbway"
+    ],
+    "6": [
+     "pcbway"
+    ],
+    "8": [
+     "pcbway"
+    ],
+    "10 to 16": [
+     "pcbway"
+    ]
+   }
+  },
+  "FAB-081": {
+   "text": "Maximum rigid-flex layer count",
+   "unit": "layers",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "pcbway": 26
+   },
+   "range": {
+    "min": 26,
+    "minBy": "pcbway",
+    "max": 26,
+    "maxBy": "pcbway"
+   },
+   "network": {
+    "value": 26,
+    "by": "pcbway",
+    "reading": "highest any supplier offers"
+   }
+  },
+  "FAB-082": {
+   "text": "Panel and outline options",
+   "unit": "Select all that apply",
+   "sheet": "4_PCB_Fabrication",
+   "options": {
+    "V-score (V-cut) offered": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits",
+     "pcb-power",
+     "aaraavi-circuit",
+     "metro-electronics",
+     "touchlink-pcb",
+     "disha-elektronics",
+     "supreme-circuits",
+     "a7-circuit",
+     "blg-electronics",
+     "fine-trak",
+     "pcb-globe",
+     "reeyaa-circuit-and-electronics-opc",
+     "ronak-circuits",
+     "s-b-electronics",
+     "vishva-tech",
+     "rapid-circuit",
+     "sara-circuits",
+     "circuitronix",
+     "nsm-circuits",
+     "r-v-circuits",
+     "epitome-components",
+     "jabil-circuit",
+     "tissconn-technocrafts",
+     "glonix-electronics",
+     "pioneer-cirrcuits",
+     "teqtis-info",
+     "s-b-circuits",
+     "sulakshana-circuits",
+     "info-power"
+    ],
+    "Tab-route with mouse bites offered": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits",
+     "pcb-power",
+     "s-b-electronics",
+     "rapid-circuit",
+     "circuitronix",
+     "nsm-circuits",
+     "teqtis-info"
+    ],
+    "Break-away rails offered": [
+     "jlcpcb",
+     "pcbway",
+     "lion-circuits",
+     "pcb-globe",
+     "rapid-circuit",
+     "nsm-circuits",
+     "jabil-circuit",
+     "giga-manufacturing"
+    ],
+    "X-out (rejected boards in a panel) accepted": [
+     "lion-circuits"
+    ],
+    "Break-route (CNC routing) separation": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits"
+    ],
+    "V-score and break-route combined": [
+     "jlcpcb",
+     "pcbway",
+     "lion-circuits"
+    ]
+   }
+  },
+  "FAB-083": {
+   "text": "Panel border widths offered",
+   "unit": "Select all that apply",
+   "sheet": "4_PCB_Fabrication",
+   "options": {
+    "5 mm": [
+     "jlcpcb",
+     "pcbway",
+     "lion-circuits"
+    ],
+    "7 mm": [
+     "jlcpcb"
+    ]
+   }
+  },
+  "FAB-084": {
+   "text": "Gaps between boards in a panel offered",
+   "unit": "Select all that apply",
+   "sheet": "4_PCB_Fabrication",
+   "options": {
+    "0 mm (V-cut)": [
+     "jlcpcb",
+     "pcbway"
+    ],
+    "2 mm": [
+     "jlcpcb",
+     "pcbway",
+     "lion-circuits"
+    ],
+    "3 mm": [
+     "pcbway"
+    ]
+   }
+  },
+  "FAB-085": {
+   "text": "Delivery formats accepted",
+   "unit": "Select all that apply",
+   "sheet": "4_PCB_Fabrication",
+   "options": {
+    "Single pieces": [
+     "jlcpcb",
+     "pcbway",
+     "lion-circuits"
+    ],
+    "Panel by customer": [
+     "pcbway",
+     "lion-circuits"
+    ],
+    "Panel by supplier": [
+     "pcbway",
+     "lion-circuits"
+    ]
+   }
+  },
+  "FAB-086": {
+   "text": "V-score tolerance",
+   "unit": "+/- mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 0.4,
+    "pcbway": 0.5,
+    "microplacer": 0.4
+   },
+   "range": {
+    "min": 0.4,
+    "minBy": "jlcpcb",
+    "max": 0.5,
+    "maxBy": "pcbway"
+   }
+  },
+  "FAB-087": {
+   "text": "V-score angle options",
+   "unit": "Select all that apply",
+   "sheet": "4_PCB_Fabrication",
+   "options": {
+    "20": [
+     "pcbway"
+    ],
+    "30": [
+     "pcbway"
+    ],
+    "45": [
+     "pcbway"
+    ],
+    "60": [
+     "pcbway"
+    ]
+   }
+  },
+  "FAB-088": {
+   "text": "Minimum gap between boards in a panel",
+   "unit": "mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 1.6,
+    "pcbway": 1.6,
+    "microplacer": 1.6,
+    "lion-circuits": 2.0
+   },
+   "range": {
+    "min": 1.6,
+    "minBy": "jlcpcb",
+    "max": 2.0,
+    "maxBy": "lion-circuits"
+   },
+   "network": {
+    "value": 1.6,
+    "by": "jlcpcb",
+    "reading": "lowest any supplier offers"
+   }
+  },
+  "FAB-089": {
+   "text": "Maximum panel size",
+   "unit": "mm x mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": "475 x 475",
+    "pcbway": "20 x 24 inch (508 x 610 mm)",
+    "lion-circuits": 400
+   },
+   "range": {
+    "min": 400,
+    "minBy": "lion-circuits",
+    "max": 400,
+    "maxBy": "lion-circuits"
+   },
+   "network": {
+    "value": 400,
+    "by": "lion-circuits",
+    "reading": "highest any supplier offers"
+   }
+  },
+  "FAB-090": {
+   "text": "Quality services offered",
+   "unit": "Select all that apply",
+   "sheet": "4_PCB_Fabrication",
+   "options": {
+    "100% electrical test (flying probe or fixture)": [
+     "pcbway",
+     "lion-circuits",
+     "megabytes-circuit",
+     "pcb-power",
+     "aaraavi-circuit",
+     "metro-electronics",
+     "quantum-pcb-tech",
+     "alica",
+     "touchlink-pcb",
+     "disha-elektronics",
+     "pg-electroplast-pg-group",
+     "supreme-circuits",
+     "aster-electronics",
+     "epsilon-electronics",
+     "mefron",
+     "quantum",
+     "vikin-electronics",
+     "a7-circuit",
+     "jagat-rf",
+     "ocean-electro-assemble-service",
+     "pcb-globe",
+     "print-well-pcb",
+     "reeyaa-circuit-and-electronics-opc",
+     "ronak-circuits",
+     "s-b-electronics",
+     "rapid-circuit",
+     "fineline-circuit-company",
+     "shah-circuit-system",
+     "sara-circuits",
+     "circuitronix",
+     "centum-electronics",
+     "hi-q-electronics",
+     "karni-tech",
+     "p-c-process",
+     "shara-circuits",
+     "thinkcircuit",
+     "at-s",
+     "epitome-components",
+     "fine-line-circuits",
+     "eps-pcb",
+     "mitatronics",
+     "jabil-circuit",
+     "shogini-technoarts",
+     "tissconn-technocrafts",
+     "auckam",
+     "glonix-electronics",
+     "teqtis-info",
+     "argus-embedded",
+     "sulakshana-circuits",
+     "laxtech-electronics",
+     "info-power"
+    ],
+    "Electrical test: random sample option (instead of 100%)": [
+     "jlcpcb",
+     "lion-circuits"
+    ],
+    "Microsection report on request": [
+     "megabytes-circuit",
+     "pcb-power",
+     "alica",
+     "disha-elektronics",
+     "supreme-circuits",
+     "jagat-rf",
+     "ronak-circuits",
+     "at-s",
+     "jabil-circuit",
+     "sulakshana-circuits",
+     "info-power"
+    ],
+    "Ionic contamination (cleanliness) testing": [
+     "lion-circuits",
+     "disha-elektronics",
+     "epitome-components",
+     "fine-line-circuits",
+     "jabil-circuit",
+     "sulakshana-circuits"
+    ],
+    "Solderability testing": [
+     "lion-circuits",
+     "jagat-rf",
+     "jabil-circuit",
+     "sulakshana-circuits"
+    ],
+    "UL 94V-0 flame rating": [
+     "disha-elektronics",
+     "fine-trak",
+     "shah-circuit-system",
+     "eps-pcb",
+     "jabil-circuit",
+     "sulakshana-circuits"
+    ]
+   }
+  },
+  "FAB-091": {
+   "text": "Minimum order quantity (fabrication)",
+   "unit": "boards",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "lion-circuits": 1
+   },
+   "range": {
+    "min": 1,
+    "minBy": "lion-circuits",
+    "max": 1,
+    "maxBy": "lion-circuits"
+   },
+   "network": {
+    "value": 1,
+    "by": "lion-circuits",
+    "reading": "lowest any supplier offers"
+   }
+  },
+  "FAB-093": {
+   "text": "Fabrication lead-time tiers offered (working days)",
+   "unit": "Select all that apply",
+   "sheet": "4_PCB_Fabrication",
+   "options": {
+    "4 to 5": [
+     "lion-circuits"
+    ]
+   }
+  },
+  "FAB-094": {
+   "text": "Quantity ranges you quote",
+   "unit": "Select all that apply",
+   "sheet": "4_PCB_Fabrication",
+   "options": {
+    "1 to 10 (prototype)": [
+     "lion-circuits"
+    ],
+    "11 to 100": [
+     "lion-circuits"
+    ],
+    "101 to 1,000": [
+     "lion-circuits"
+    ]
+   }
+  },
+  "FAB-095": {
+   "text": "Order and packing options",
+   "unit": "Select all that apply",
+   "sheet": "4_PCB_Fabrication",
+   "options": {
+    "Prototype quantity of 1 board accepted": [
+     "lion-circuits"
+    ]
+   }
+  },
+  "FAB-096": {
+   "text": "Quality standards you can build to",
+   "unit": "Select all that apply",
+   "sheet": "4_PCB_Fabrication",
+   "options": {
+    "IPC-6012 Class 2": [
+     "disha-elektronics",
+     "jabil-circuit",
+     "sulakshana-circuits"
+    ],
+    "IPC-6012 Class 3": [
+     "sulakshana-circuits"
+    ],
+    "IPC-A-600 Class 2": [
+     "pcbway",
+     "lion-circuits",
+     "disha-elektronics",
+     "jabil-circuit"
+    ],
+    "IPC-A-600 Class 3": [
+     "pcbway"
+    ],
+    "IATF 16949": [
+     "alica",
+     "elin-electronics",
+     "pg-electroplast-pg-group",
+     "epsilon-electronics",
+     "mefron",
+     "blg-electronics",
+     "incap-contract-manufacturing-services",
+     "cipsa-ric-cipsa-tec",
+     "at-s",
+     "jabil-circuit",
+     "zeal-electromech",
+     "sulakshana-circuits",
+     "info-power"
+    ],
+    "ISO 13485": [
+     "pcb-power",
+     "vinrox",
+     "alica",
+     "epsilon-electronics",
+     "mefron",
+     "centum-electronics",
+     "incap-contract-manufacturing-services",
+     "p-c-process",
+     "at-s",
+     "fine-line-circuits",
+     "jabil-circuit",
+     "auckam",
+     "argus-embedded"
+    ]
+   }
+  },
+  "FAB-097": {
+   "text": "Different designs per panel, maximum",
+   "unit": "designs",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "lion-circuits": 5
+   },
+   "range": {
+    "min": 5,
+    "minBy": "lion-circuits",
+    "max": 5,
+    "maxBy": "lion-circuits"
+   },
+   "network": {
+    "value": 5,
+    "by": "lion-circuits",
+    "reading": "highest any supplier offers"
+   }
+  },
+  "FAB-098": {
+   "text": "Panel border (rail), minimum",
+   "unit": "mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 3,
+    "pcbway": 5,
+    "lion-circuits": 5
+   },
+   "range": {
+    "min": 3,
+    "minBy": "jlcpcb",
+    "max": 5,
+    "maxBy": "pcbway"
+   },
+   "network": {
+    "value": 3,
+    "by": "jlcpcb",
+    "reading": "lowest any supplier offers"
+   }
+  },
+  "FAB-100": {
+   "text": "High-frequency laminates, dielectric constant range available",
+   "unit": "Dk",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "pcbway": "2.2 to 10.2"
+   }
+  },
+  "FAB-101": {
+   "text": "Hole wall copper thickness, minimum",
+   "unit": "micron",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 18,
+    "pcbway": 18,
+    "microplacer": 18
+   },
+   "range": {
+    "min": 18,
+    "minBy": "jlcpcb",
+    "max": 18,
+    "maxBy": "jlcpcb"
+   },
+   "network": {
+    "value": 18,
+    "by": "jlcpcb",
+    "reading": "lowest any supplier offers"
+   }
+  },
+  "FAB-103": {
+   "text": "Non-conductive via fill (mask plug), maximum drill",
+   "unit": "mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 0.5
+   },
+   "range": {
+    "min": 0.5,
+    "minBy": "jlcpcb",
+    "max": 0.5,
+    "maxBy": "jlcpcb"
+   },
+   "network": {
+    "value": 0.5,
+    "by": "jlcpcb",
+    "reading": "highest any supplier offers"
+   }
+  },
+  "FAB-104": {
+   "text": "Minimum core thickness",
+   "unit": "mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "pcbway": 0.05
+   },
+   "range": {
+    "min": 0.05,
+    "minBy": "pcbway",
+    "max": 0.05,
+    "maxBy": "pcbway"
+   },
+   "network": {
+    "value": 0.05,
+    "by": "pcbway",
+    "reading": "lowest any supplier offers"
+   }
+  },
+  "FAB-105": {
+   "text": "Minimum solder mask opening / expansion",
+   "unit": "mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "pcbway": 0.05
+   },
+   "range": {
+    "min": 0.05,
+    "minBy": "pcbway",
+    "max": 0.05,
+    "maxBy": "pcbway"
+   },
+   "network": {
+    "value": 0.05,
+    "by": "pcbway",
+    "reading": "lowest any supplier offers"
+   }
+  },
+  "FAB-107": {
+   "text": "Minimum drill-to-drill clearance",
+   "unit": "mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 0.2,
+    "pcbway": 0.28,
+    "microplacer": 0.2,
+    "lion-circuits": 0.254
+   },
+   "range": {
+    "min": 0.2,
+    "minBy": "jlcpcb",
+    "max": 0.28,
+    "maxBy": "pcbway"
+   },
+   "network": {
+    "value": 0.2,
+    "by": "jlcpcb",
+    "reading": "lowest any supplier offers"
+   }
+  },
+  "FAB-108": {
+   "text": "Minimum copper clearance to board edge",
+   "unit": "mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 0.2,
+    "pcbway": 0.25,
+    "microplacer": 0.2,
+    "lion-circuits": 0.3
+   },
+   "range": {
+    "min": 0.2,
+    "minBy": "jlcpcb",
+    "max": 0.3,
+    "maxBy": "lion-circuits"
+   },
+   "network": {
+    "value": 0.2,
+    "by": "jlcpcb",
+    "reading": "lowest any supplier offers"
+   }
+  },
+  "FAB-109": {
+   "text": "Maximum board size, Rogers / PTFE",
+   "unit": "mm x mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": "590 x 438",
+    "microplacer": "590 x 438"
+   }
+  },
+  "FAB-110": {
+   "text": "Maximum board size, aluminium MCPCB",
+   "unit": "mm x mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": "602 x 506",
+    "microplacer": "602 x 506"
+   }
+  },
+  "FAB-112": {
+   "text": "Hard gold tab gold thickness",
+   "unit": "micron",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "pcbway": "1 to 30 micro-inch (0.03 to 0.76 micron)"
+   }
+  },
+  "FAB-113": {
+   "text": "Flex finished copper range",
+   "unit": "oz",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": "0.33 to 1",
+    "pcbway": "0.5 to 2"
+   }
+  },
+  "FAB-114": {
+   "text": "Flex maximum thickness",
+   "unit": "mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 0.45,
+    "pcbway": 1.0
+   },
+   "range": {
+    "min": 0.45,
+    "minBy": "jlcpcb",
+    "max": 1.0,
+    "maxBy": "pcbway"
+   },
+   "network": {
+    "value": 1.0,
+    "by": "pcbway",
+    "reading": "highest any supplier offers"
+   }
+  },
+  "FAB-115": {
+   "text": "Flex minimum trace and spacing",
+   "unit": "mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 0.076,
+    "pcbway": 0.05
+   },
+   "range": {
+    "min": 0.05,
+    "minBy": "pcbway",
+    "max": 0.076,
+    "maxBy": "jlcpcb"
+   },
+   "network": {
+    "value": 0.05,
+    "by": "pcbway",
+    "reading": "lowest any supplier offers"
+   }
+  },
+  "FAB-116": {
+   "text": "Flex maximum board size",
+   "unit": "mm x mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": "234 x 490",
+    "pcbway": "220 x 698"
+   }
+  },
+  "FAB-117": {
+   "text": "Via plating methods",
+   "unit": "Select all that apply",
+   "sheet": "4_PCB_Fabrication",
+   "options": {},
+   "notOffered": {
+    "Via plating method: conductive adhesive": [
+     "pcbway"
+    ]
+   }
+  },
+  "FAB-118": {
+   "text": "PTFE laminate grades offered",
+   "unit": "Select all that apply",
+   "sheet": "4_PCB_Fabrication",
+   "options": {
+    "Rogers RO4350B": [
+     "pcbway"
+    ],
+    "Rogers RO4003C": [
+     "pcbway"
+    ],
+    "Rogers RT5880": [
+     "pcbway"
+    ],
+    "Rogers RT5870": [
+     "pcbway"
+    ],
+    "Rogers RO6002": [
+     "pcbway"
+    ],
+    "Taconic": [
+     "pcbway"
+    ],
+    "Arlon": [
+     "pcbway"
+    ]
+   }
+  },
+  "FAB-121": {
+   "text": "Aluminium core dielectric breakdown voltage",
+   "unit": "V",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 3000
+   },
+   "range": {
+    "min": 3000,
+    "minBy": "jlcpcb",
+    "max": 3000,
+    "maxBy": "jlcpcb"
+   }
+  },
+  "FAB-122": {
+   "text": "Flex dielectric thickness options",
+   "unit": "Select all that apply",
+   "sheet": "4_PCB_Fabrication",
+   "options": {
+    "25 micron": [
+     "jlcpcb"
+    ],
+    "50 micron": [
+     "jlcpcb"
+    ],
+    "Transparent": [
+     "jlcpcb"
+    ]
+   }
+  },
+  "FAB-123": {
+   "text": "Flex coverlay thickness options",
+   "unit": "Select all that apply",
+   "sheet": "4_PCB_Fabrication",
+   "options": {
+    "PI 12.5 micron + adhesive 15 micron": [
+     "jlcpcb"
+    ],
+    "PI 25 micron + adhesive 25 micron": [
+     "jlcpcb"
+    ]
+   }
+  },
+  "FAB-124": {
+   "text": "Flex ENIG gold thickness options",
+   "unit": "Select all that apply",
+   "sheet": "4_PCB_Fabrication",
+   "options": {
+    "1 micro-inch": [
+     "jlcpcb"
+    ],
+    "2 micro-inch": [
+     "jlcpcb"
+    ]
+   }
+  },
+  "FAB-125": {
+   "text": "Precision outline tolerance",
+   "unit": "+/- mm",
+   "sheet": "4_PCB_Fabrication",
+   "bySupplier": {
+    "jlcpcb": 0.1,
+    "pcbway": 0.1,
+    "microplacer": 0.1
+   },
+   "range": {
+    "min": 0.1,
+    "minBy": "jlcpcb",
+    "max": 0.1,
+    "maxBy": "jlcpcb"
+   }
+  },
+  "FAB-126": {
+   "text": "Other board thicknesses offered",
+   "unit": "Select all that apply",
+   "sheet": "4_PCB_Fabrication",
+   "options": {
+    "0.2 mm": [
+     "pcbway"
+    ],
+    "2.8 mm": [
+     "pcbway"
+    ]
+   }
+  },
+  "ASM-001": {
+   "text": "PCB assembly offered at all",
+   "unit": "",
+   "sheet": "5_PCB_Assembly",
+   "bySupplier": {
+    "jlcpcb": "Yes",
+    "pcbway": "Yes",
+    "microplacer": "Yes",
+    "lion-circuits": "Yes",
+    "as-r-circuits": "Yes",
+    "megabytes-circuit": "Yes",
+    "acme-circuits": "Yes",
+    "pcb-power": "Yes",
+    "vinrox": "Yes",
+    "metro-electronics": "Yes",
+    "pcb-zone": "Yes",
+    "quantum-pcb-tech": "Yes",
+    "alica": "Yes",
+    "touchlink-pcb": "Yes",
+    "elin-electronics": "Yes",
+    "pg-electroplast-pg-group": "Yes",
+    "ru-technologies": "Yes",
+    "s-g-technologies": "Yes",
+    "aster-electronics": "Yes",
+    "epsilon-electronics": "Yes",
+    "mefron": "Yes",
+    "quantum": "Yes",
+    "vikin-electronics": "Yes",
+    "genus-electrotech": "Yes",
+    "a7-circuit": "Yes",
+    "fine-trak": "Yes",
+    "jagat-rf": "Yes",
+    "layer-tech-trader": "Yes",
+    "ocean-electro-assemble-service": "Yes",
+    "pcb-globe": "Yes",
+    "ronak-circuits": "Yes",
+    "s-b-electronics": "Yes",
+    "techno-advance": "Yes",
+    "vishva-tech": "Yes",
+    "saica-electronics": "Yes",
+    "rapid-circuit": "Yes",
+    "unique-pcb-solution": "Yes",
+    "aptel-circuit": "Yes",
+    "caelum-electronics": "Yes",
+    "fineline-circuit-company": "Yes",
+    "sara-circuits": "Yes",
+    "circuitronix": "Yes",
+    "jumps-tronic": "Yes",
+    "pcb-scientist": "Yes",
+    "centum-electronics": "Yes",
+    "confluence-circuits": "Yes",
+    "hltronics": "Yes",
+    "incap-contract-manufacturing-services": "Yes",
+    "integrated": "Yes",
+    "karni-tech": "Yes",
+    "p-c-process": "Yes",
+    "shara-circuits": "Yes",
+    "thinkcircuit": "Yes",
+    "cipsa-ric-cipsa-tec": "Yes",
+    "r-s-electronics": "Yes",
+    "at-s": "Yes",
+    "epitome-components": "Yes",
+    "fine-line-circuits": "Yes",
+    "nextwave": "Yes",
+    "eps-pcb": "Yes",
+    "mitatronics": "Yes",
+    "jabil-circuit": "Yes",
+    "zeal-electromech": "Yes",
+    "giga-manufacturing": "Yes",
+    "tissconn-technocrafts": "Yes",
+    "auckam": "Yes",
+    "bigcat-electronics": "Yes",
+    "classic-tracks": "Yes",
+    "glonix-electronics": "Yes",
+    "sakthi-cadd": "Yes",
+    "soltronics": "Yes",
+    "tekpa-designs": "Yes",
+    "enthu": "Yes",
+    "inno-mektronic": "Yes",
+    "lumens": "Yes",
+    "universal-circuits": "Yes",
+    "pioneer-cirrcuits": "Yes",
+    "visai": "Yes",
+    "ascent-circuits": "Yes",
+    "caddline": "Yes",
+    "orion-electrotek": "Yes",
+    "ark-circuitry-ventures": "Yes",
+    "teqtis-info": "Yes",
+    "anuvega": "Yes",
+    "argus-embedded": "Yes",
+    "sulakshana-circuits": "Yes",
+    "aditya-circuit": "Yes",
+    "vision-tech-design-solution": "Yes",
+    "easy-ems": "Yes",
+    "hmpcb": "Yes",
+    "laxtech-electronics": "Yes",
+    "dixon": "Yes",
+    "info-power": "Yes"
+   }
+  },
+  "ASM-002": {
+   "text": "Assembly types offered",
+   "unit": "Select all that apply",
+   "sheet": "5_PCB_Assembly",
+   "options": {
+    "SMT single-sided": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits",
+     "as-r-circuits",
+     "megabytes-circuit",
+     "acme-circuits",
+     "pcb-power",
+     "vinrox",
+     "metro-electronics",
+     "pcb-zone",
+     "quantum-pcb-tech",
+     "alica",
+     "touchlink-pcb",
+     "elin-electronics",
+     "pg-electroplast-pg-group",
+     "ru-technologies",
+     "s-g-technologies",
+     "aster-electronics",
+     "epsilon-electronics",
+     "mefron",
+     "quantum",
+     "vikin-electronics",
+     "genus-electrotech",
+     "a7-circuit",
+     "fine-trak",
+     "layer-tech-trader",
+     "ocean-electro-assemble-service",
+     "pcb-globe",
+     "print-well-pcb",
+     "ronak-circuits",
+     "s-b-electronics",
+     "techno-advance",
+     "saica-electronics",
+     "rapid-circuit",
+     "fineline-circuit-company",
+     "sara-circuits",
+     "circuitronix",
+     "jumps-tronic",
+     "pcb-scientist",
+     "centum-electronics",
+     "confluence-circuits",
+     "hltronics",
+     "integrated",
+     "nsm-circuits",
+     "r-v-circuits",
+     "shara-circuits",
+     "thinkcircuit",
+     "r-s-electronics",
+     "at-s",
+     "fine-line-circuits",
+     "nextwave",
+     "jabil-circuit",
+     "zeal-electromech",
+     "giga-manufacturing",
+     "auckam",
+     "bigcat-electronics",
+     "glonix-electronics",
+     "sakthi-cadd",
+     "soltronics",
+     "tekpa-designs",
+     "enthu",
+     "inno-mektronic",
+     "lumens",
+     "universal-circuits",
+     "pioneer-cirrcuits",
+     "visai",
+     "caddline",
+     "orion-electrotek",
+     "ark-circuitry-ventures",
+     "teqtis-info",
+     "anuvega",
+     "argus-embedded",
+     "sulakshana-circuits",
+     "veratroniks",
+     "aditya-circuit",
+     "easy-ems",
+     "hmpcb",
+     "laxtech-electronics",
+     "dixon",
+     "info-power"
+    ],
+    "SMT double-sided": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits",
+     "megabytes-circuit",
+     "pcb-power",
+     "alica",
+     "s-g-technologies",
+     "vikin-electronics",
+     "a7-circuit",
+     "fine-trak",
+     "ocean-electro-assemble-service",
+     "print-well-pcb",
+     "centum-electronics",
+     "r-v-circuits",
+     "fine-line-circuits",
+     "giga-manufacturing",
+     "pioneer-cirrcuits",
+     "caddline",
+     "ark-circuitry-ventures",
+     "sulakshana-circuits",
+     "aditya-circuit",
+     "laxtech-electronics"
+    ],
+    "Through-hole (THT) assembly": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits",
+     "megabytes-circuit",
+     "pcb-power",
+     "vinrox",
+     "metro-electronics",
+     "quantum-pcb-tech",
+     "alica",
+     "s-g-technologies",
+     "epsilon-electronics",
+     "mefron",
+     "quantum",
+     "vikin-electronics",
+     "a7-circuit",
+     "fine-trak",
+     "ocean-electro-assemble-service",
+     "pcb-globe",
+     "ronak-circuits",
+     "s-b-electronics",
+     "techno-advance",
+     "saica-electronics",
+     "rapid-circuit",
+     "sara-circuits",
+     "circuitronix",
+     "centum-electronics",
+     "confluence-circuits",
+     "integrated",
+     "nsm-circuits",
+     "shara-circuits",
+     "thinkcircuit",
+     "r-s-electronics",
+     "nextwave",
+     "jabil-circuit",
+     "zeal-electromech",
+     "giga-manufacturing",
+     "auckam",
+     "bigcat-electronics",
+     "glonix-electronics",
+     "soltronics",
+     "tekpa-designs",
+     "inno-mektronic",
+     "lumens",
+     "universal-circuits",
+     "visai",
+     "caddline",
+     "orion-electrotek",
+     "ark-circuitry-ventures",
+     "teqtis-info",
+     "argus-embedded",
+     "sulakshana-circuits",
+     "veratroniks",
+     "aditya-circuit",
+     "laxtech-electronics",
+     "info-power"
+    ],
+    "Mixed SMT + THT": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits",
+     "megabytes-circuit",
+     "acme-circuits",
+     "pcb-power",
+     "vinrox",
+     "metro-electronics",
+     "alica",
+     "epsilon-electronics",
+     "mefron",
+     "vikin-electronics",
+     "a7-circuit",
+     "fine-trak",
+     "ronak-circuits",
+     "s-b-electronics",
+     "techno-advance",
+     "saica-electronics",
+     "circuitronix",
+     "integrated",
+     "r-v-circuits",
+     "shara-circuits",
+     "r-s-electronics",
+     "nextwave",
+     "giga-manufacturing",
+     "auckam",
+     "bigcat-electronics",
+     "glonix-electronics",
+     "soltronics",
+     "tekpa-designs",
+     "inno-mektronic",
+     "lumens",
+     "caddline",
+     "ark-circuitry-ventures",
+     "teqtis-info",
+     "veratroniks",
+     "info-power"
+    ],
+    "Wave soldering": [
+     "jlcpcb",
+     "lion-circuits",
+     "megabytes-circuit",
+     "pcb-power",
+     "quantum-pcb-tech",
+     "alica",
+     "pg-electroplast-pg-group",
+     "s-g-technologies",
+     "epsilon-electronics",
+     "mefron",
+     "quantum",
+     "vikin-electronics",
+     "genus-electrotech",
+     "a7-circuit",
+     "s-b-electronics",
+     "techno-advance",
+     "saica-electronics",
+     "caelum-electronics",
+     "sara-circuits",
+     "integrated",
+     "r-s-electronics",
+     "epitome-components",
+     "zeal-electromech",
+     "giga-manufacturing",
+     "soltronics",
+     "lumens",
+     "universal-circuits",
+     "caddline",
+     "teqtis-info",
+     "argus-embedded",
+     "sulakshana-circuits",
+     "veratroniks",
+     "info-power"
+    ],
+    "Selective soldering": [
+     "jlcpcb",
+     "pcb-power",
+     "alica",
+     "epsilon-electronics",
+     "mefron",
+     "a7-circuit",
+     "s-b-electronics",
+     "bigcat-electronics",
+     "teqtis-info",
+     "argus-embedded"
+    ],
+    "Hand soldering / manual wire soldering": [
+     "jlcpcb",
+     "pcbway",
+     "lion-circuits",
+     "megabytes-circuit",
+     "pcb-power",
+     "alica",
+     "a7-circuit",
+     "fine-trak",
+     "jagat-rf",
+     "ocean-electro-assemble-service",
+     "s-b-electronics",
+     "saica-electronics",
+     "sara-circuits",
+     "r-s-electronics",
+     "jabil-circuit",
+     "zeal-electromech",
+     "giga-manufacturing",
+     "lumens",
+     "ark-circuitry-ventures",
+     "argus-embedded",
+     "sulakshana-circuits",
+     "laxtech-electronics"
+    ],
+    "Press-fit connector insertion": [
+     "lion-circuits"
+    ],
+    "BGA assembly": [
+     "jlcpcb",
+     "pcbway",
+     "lion-circuits",
+     "megabytes-circuit",
+     "pcb-power",
+     "alica",
+     "touchlink-pcb",
+     "elin-electronics",
+     "s-g-technologies",
+     "epsilon-electronics",
+     "mefron",
+     "a7-circuit",
+     "fine-trak",
+     "ocean-electro-assemble-service",
+     "s-b-electronics",
+     "circuitronix",
+     "centum-electronics",
+     "confluence-circuits",
+     "thinkcircuit",
+     "r-s-electronics",
+     "bigcat-electronics",
+     "soltronics",
+     "tekpa-designs",
+     "enthu",
+     "lumens",
+     "caddline",
+     "teqtis-info",
+     "argus-embedded",
+     "sulakshana-circuits",
+     "veratroniks",
+     "info-power"
+    ],
+    "Flex PCB assembly": [
+     "jlcpcb",
+     "pcbway",
+     "acme-circuits",
+     "pcb-power",
+     "epsilon-electronics",
+     "mefron",
+     "a7-circuit",
+     "hltronics",
+     "giga-manufacturing",
+     "ark-circuitry-ventures"
+    ],
+    "Rigid-flex assembly": [
+     "pcbway"
+    ]
+   }
+  },
+  "ASM-003": {
+   "text": "Production line type",
+   "unit": "",
+   "sheet": "5_PCB_Assembly",
+   "bySupplier": {
+    "lion-circuits": "Fully automatic SMT line with wave soldering (8-zone reflow oven)"
+   }
+  },
+  "ASM-004": {
+   "text": "Board shapes handled",
+   "unit": "Select all that apply",
+   "sheet": "5_PCB_Assembly",
+   "options": {
+    "Rectangular": [
+     "pcbway",
+     "lion-circuits"
+    ],
+    "Circular": [
+     "pcbway",
+     "lion-circuits"
+    ],
+    "Irregular outline": [
+     "pcbway",
+     "lion-circuits"
+    ],
+    "Panelised boards": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits"
+    ],
+    "Single pieces": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits"
+    ]
+   }
+  },
+  "ASM-005": {
+   "text": "Assembly lead-time tiers offered (working days)",
+   "unit": "Select all that apply",
+   "sheet": "5_PCB_Assembly",
+   "options": {
+    "1": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer"
+    ],
+    "2 to 3": [
+     "jlcpcb",
+     "microplacer",
+     "lion-circuits"
+    ]
+   }
+  },
+  "ASM-006": {
+   "text": "Assembly service tiers offered",
+   "unit": "Select all that apply",
+   "sheet": "5_PCB_Assembly",
+   "options": {
+    "Prototype / quick-turn": [
+     "lion-circuits"
+    ],
+    "Standard production": [
+     "jlcpcb",
+     "microplacer",
+     "lion-circuits"
+    ],
+    "Economic tier (restricted parts and boards)": [
+     "jlcpcb",
+     "microplacer"
+    ],
+    "Volume production": [
+     "jlcpcb",
+     "microplacer",
+     "lion-circuits"
+    ]
+   }
+  },
+  "ASM-007": {
+   "text": "Minimum single board size",
+   "unit": "mm x mm",
+   "sheet": "5_PCB_Assembly",
+   "bySupplier": {
+    "jlcpcb": "10 x 10",
+    "pcbway": "10 x 10",
+    "microplacer": "10 x 10",
+    "lion-circuits": "50 x 100"
+   }
+  },
+  "ASM-008": {
+   "text": "Maximum single board size",
+   "unit": "mm x mm",
+   "sheet": "5_PCB_Assembly",
+   "bySupplier": {
+    "jlcpcb": "470 x 500",
+    "pcbway": "250 x 500",
+    "microplacer": "470 x 500",
+    "lion-circuits": "510 x 460"
+   }
+  },
+  "ASM-009": {
+   "text": "Minimum panel size",
+   "unit": "mm x mm",
+   "sheet": "5_PCB_Assembly",
+   "bySupplier": {
+    "jlcpcb": "10 x 10",
+    "pcbway": "50 x 50",
+    "microplacer": "10 x 10",
+    "lion-circuits": 390
+   },
+   "range": {
+    "min": 390,
+    "minBy": "lion-circuits",
+    "max": 390,
+    "maxBy": "lion-circuits"
+   },
+   "network": {
+    "value": 390,
+    "by": "lion-circuits",
+    "reading": "lowest any supplier offers"
+   }
+  },
+  "ASM-010": {
+   "text": "Maximum panel size",
+   "unit": "mm x mm",
+   "sheet": "5_PCB_Assembly",
+   "bySupplier": {
+    "jlcpcb": "250 x 250",
+    "pcbway": "330 x 530",
+    "microplacer": "250 x 250"
+   }
+  },
+  "ASM-011": {
+   "text": "Board thickness range for assembly",
+   "unit": "mm",
+   "sheet": "5_PCB_Assembly",
+   "bySupplier": {
+    "jlcpcb": "0.8 to 1.6 (Economic); no limit (Standard)",
+    "microplacer": "0.8 to 1.6 (Economic); 0.4 to 2.0 (Standard)",
+    "lion-circuits": "0.4 to 2.0"
+   }
+  },
+  "ASM-013": {
+   "text": "Required rail / edge clearance",
+   "unit": "mm",
+   "sheet": "5_PCB_Assembly",
+   "bySupplier": {
+    "jlcpcb": 5,
+    "pcbway": 3.5,
+    "lion-circuits": 5
+   },
+   "range": {
+    "min": 3.5,
+    "minBy": "pcbway",
+    "max": 5,
+    "maxBy": "jlcpcb"
+   }
+  },
+  "ASM-014": {
+   "text": "Fiducials and tooling holes required",
+   "unit": "",
+   "sheet": "5_PCB_Assembly",
+   "bySupplier": {
+    "jlcpcb": "Required (Standard PCBA); not required (Economic)",
+    "pcbway": "Required (about 3 fiducials, 1.0 mm, and 4 mounting holes per panel)",
+    "microplacer": "Required (Standard PCBA); not required (Economic)"
+   }
+  },
+  "ASM-015": {
+   "text": "Smallest chip package",
+   "unit": "",
+   "sheet": "5_PCB_Assembly",
+   "bySupplier": {
+    "jlcpcb": "01005",
+    "pcbway": "01005",
+    "microplacer": "0201",
+    "lion-circuits": "0201",
+    "as-r-circuits": "0201",
+    "megabytes-circuit": "01005",
+    "acme-circuits": "01005",
+    "pcb-power": "01005",
+    "alica": "01005",
+    "touchlink-pcb": "0201",
+    "s-g-technologies": "0402",
+    "epsilon-electronics": "01005",
+    "mefron": "01005",
+    "vikin-electronics": "01005",
+    "genus-electrotech": "0402",
+    "a7-circuit": "01005",
+    "ronak-circuits": "0201",
+    "s-b-electronics": "0201",
+    "saica-electronics": "0402",
+    "centum-electronics": "01005",
+    "thinkcircuit": "0201",
+    "mitatronics": "0201",
+    "zeal-electromech": "01005",
+    "giga-manufacturing": "0201",
+    "soltronics": "01005",
+    "enthu": "0201",
+    "inno-mektronic": "01005",
+    "lumens": "01005",
+    "caddline": "0402",
+    "ark-circuitry-ventures": "01005",
+    "teqtis-info": "0201",
+    "laxtech-electronics": "0201",
+    "info-power": "01005"
+   }
+  },
+  "ASM-016": {
+   "text": "Component packages handled",
+   "unit": "Select all that apply",
+   "sheet": "5_PCB_Assembly",
+   "options": {
+    "01005 package supported": [
+     "jlcpcb",
+     "pcbway",
+     "megabytes-circuit",
+     "acme-circuits",
+     "pcb-power",
+     "alica",
+     "epsilon-electronics",
+     "mefron",
+     "vikin-electronics",
+     "a7-circuit",
+     "centum-electronics",
+     "zeal-electromech",
+     "soltronics",
+     "inno-mektronic",
+     "lumens",
+     "ark-circuitry-ventures",
+     "argus-embedded",
+     "info-power"
+    ],
+    "0201 package supported": [
+     "jlcpcb",
+     "pcbway",
+     "lion-circuits",
+     "as-r-circuits",
+     "megabytes-circuit",
+     "pcb-power",
+     "alica",
+     "touchlink-pcb",
+     "mefron",
+     "a7-circuit",
+     "ronak-circuits",
+     "s-b-electronics",
+     "centum-electronics",
+     "thinkcircuit",
+     "mitatronics",
+     "zeal-electromech",
+     "giga-manufacturing",
+     "enthu",
+     "teqtis-info",
+     "laxtech-electronics"
+    ],
+    "QFN / DFN": [
+     "jlcpcb",
+     "pcbway",
+     "lion-circuits",
+     "acme-circuits",
+     "pcb-power",
+     "alica",
+     "mefron",
+     "a7-circuit",
+     "fine-trak",
+     "s-b-electronics",
+     "saica-electronics",
+     "circuitronix",
+     "mitatronics",
+     "giga-manufacturing",
+     "auckam",
+     "soltronics",
+     "enthu",
+     "inno-mektronic",
+     "ark-circuitry-ventures",
+     "teqtis-info",
+     "argus-embedded",
+     "veratroniks",
+     "info-power"
+    ],
+    "LGA": [
+     "jlcpcb",
+     "alica",
+     "ocean-electro-assemble-service",
+     "mitatronics",
+     "argus-embedded"
+    ],
+    "QFP / TQFP / LQFP": [
+     "jlcpcb",
+     "pcbway",
+     "pcb-power",
+     "alica",
+     "epsilon-electronics",
+     "mefron",
+     "s-b-electronics",
+     "confluence-circuits",
+     "zeal-electromech",
+     "giga-manufacturing",
+     "soltronics",
+     "enthu",
+     "inno-mektronic",
+     "ark-circuitry-ventures",
+     "teqtis-info",
+     "argus-embedded",
+     "info-power"
+    ],
+    "PoP (package on package) / CSP / WLCSP": [
+     "pcbway",
+     "lion-circuits",
+     "acme-circuits",
+     "pcb-power",
+     "alica",
+     "elin-electronics",
+     "mefron",
+     "ocean-electro-assemble-service",
+     "mitatronics",
+     "jabil-circuit",
+     "soltronics",
+     "inno-mektronic",
+     "argus-embedded",
+     "info-power"
+    ],
+    "Odd-form components (large connectors / relays / transformers)": [
+     "alica",
+     "s-b-electronics"
+    ]
+   }
+  },
+  "ASM-017": {
+   "text": "Minimum fine-pitch IC lead spacing",
+   "unit": "mm",
+   "sheet": "5_PCB_Assembly",
+   "bySupplier": {
+    "jlcpcb": 0.35,
+    "pcbway": 0.25,
+    "microplacer": 0.35,
+    "alica": 0.3
+   },
+   "extractedRange": {
+    "min": 0.3,
+    "max": 0.3,
+    "suppliers": 1
+   },
+   "range": {
+    "min": 0.25,
+    "minBy": "pcbway",
+    "max": 0.35,
+    "maxBy": "jlcpcb"
+   },
+   "network": {
+    "value": 0.25,
+    "by": "pcbway",
+    "reading": "lowest any supplier offers"
+   }
+  },
+  "ASM-018": {
+   "text": "Minimum BGA pitch",
+   "unit": "mm",
+   "sheet": "5_PCB_Assembly",
+   "bySupplier": {
+    "jlcpcb": 0.3,
+    "pcbway": 0.3,
+    "microplacer": 0.35,
+    "s-b-electronics": 0.4,
+    "ark-circuitry-ventures": 0.3
+   },
+   "extractedRange": {
+    "min": 0.3,
+    "max": 0.4,
+    "suppliers": 2
+   },
+   "range": {
+    "min": 0.3,
+    "minBy": "jlcpcb",
+    "max": 0.35,
+    "maxBy": "microplacer"
+   },
+   "network": {
+    "value": 0.3,
+    "by": "jlcpcb",
+    "reading": "lowest any supplier offers"
+   }
+  },
+  "ASM-025": {
+   "text": "Component supply formats accepted",
+   "unit": "Select all that apply",
+   "sheet": "5_PCB_Assembly",
+   "options": {
+    "Tape and reel handling": [
+     "jlcpcb",
+     "pcbway",
+     "lion-circuits",
+     "pcb-power",
+     "saica-electronics"
+    ],
+    "Cut tape handling": [
+     "pcbway",
+     "lion-circuits",
+     "pcb-power"
+    ],
+    "Tray / tube / loose part handling": [
+     "jlcpcb",
+     "pcbway",
+     "lion-circuits",
+     "pcb-power",
+     "epsilon-electronics",
+     "saica-electronics",
+     "sara-circuits",
+     "jabil-circuit"
+    ]
+   }
+  },
+  "ASM-026": {
+   "text": "SMT machine make and model",
+   "unit": "",
+   "sheet": "5_PCB_Assembly",
+   "bySupplier": {
+    "megabytes-circuit": "fuji and yamaha high-speed pick-and-place li",
+    "elin-electronics": "panasonic-npmw2(m1+m2),",
+    "epsilon-electronics": "panasonic + ball screw + x/y linear guides",
+    "mefron": "fuji",
+    "vikin-electronics": "fuji",
+    "a7-circuit": "fuji and yamaha pick-and-place machines, all",
+    "centum-electronics": "fuji-nxt – multiple smt lines including both",
+    "hltronics": "fuji aimex pick & place machine",
+    "dixon": "panasonic india private limited to dapl",
+    "info-power": "juki smt lines with capability to assemble b"
+   }
+  },
+  "ASM-028": {
+   "text": "Reflow oven zones",
+   "unit": "zones",
+   "sheet": "5_PCB_Assembly",
+   "bySupplier": {
+    "lion-circuits": 8,
+    "enthu": 8
+   },
+   "extractedRange": {
+    "min": 8,
+    "max": 8,
+    "suppliers": 1
+   },
+   "range": {
+    "min": 8,
+    "minBy": "lion-circuits",
+    "max": 8,
+    "maxBy": "lion-circuits"
+   }
+  },
+  "ASM-029": {
+   "text": "Reflow and solder processes",
+   "unit": "Select all that apply",
+   "sheet": "5_PCB_Assembly",
+   "options": {
+    "Nitrogen reflow available": [
+     "jlcpcb",
+     "mefron",
+     "teqtis-info"
+    ],
+    "Lead-free process (SAC305 or similar)": [
+     "pcbway",
+     "lion-circuits",
+     "as-r-circuits",
+     "megabytes-circuit",
+     "pcb-power",
+     "quantum-pcb-tech",
+     "alica",
+     "touchlink-pcb",
+     "supreme-circuits",
+     "epsilon-electronics",
+     "mefron",
+     "quantum",
+     "a7-circuit",
+     "fine-trak",
+     "ocean-electro-assemble-service",
+     "reeyaa-circuit-and-electronics-opc",
+     "ronak-circuits",
+     "s-b-electronics",
+     "nsm-circuits",
+     "p-c-process",
+     "r-v-circuits",
+     "thinkcircuit",
+     "r-s-electronics",
+     "mitatronics",
+     "jabil-circuit",
+     "platinum-electronics",
+     "techno-circuit",
+     "auckam",
+     "soltronics",
+     "inno-mektronic",
+     "lumens",
+     "teqtis-info",
+     "argus-embedded",
+     "sulakshana-circuits",
+     "laxtech-electronics",
+     "info-power"
+    ],
+    "Leaded process (Sn63/Pb37)": [
+     "pcbway",
+     "lion-circuits",
+     "megabytes-circuit",
+     "pcb-power",
+     "quantum-pcb-tech",
+     "alica",
+     "s-g-technologies",
+     "epsilon-electronics",
+     "quantum",
+     "fine-trak",
+     "ocean-electro-assemble-service",
+     "s-b-electronics",
+     "caddline",
+     "sulakshana-circuits",
+     "laxtech-electronics"
+    ],
+    "Vapour-phase reflow": [
+     "confluence-circuits"
+    ]
+   }
+  },
+  "ASM-031": {
+   "text": "Handling and cleaning",
+   "unit": "Select all that apply",
+   "sheet": "5_PCB_Assembly",
+   "options": {
+    "MSD handling and baking oven": [
+     "jlcpcb",
+     "pcb-power",
+     "alica",
+     "mefron",
+     "hmpcb",
+     "info-power"
+    ],
+    "ESD-controlled production area": [
+     "megabytes-circuit",
+     "acme-circuits",
+     "pcb-power",
+     "vinrox",
+     "quantum-pcb-tech",
+     "alica",
+     "mefron",
+     "quantum",
+     "vikin-electronics",
+     "a7-circuit",
+     "saica-electronics",
+     "centum-electronics",
+     "confluence-circuits",
+     "thinkcircuit",
+     "r-s-electronics",
+     "at-s",
+     "mitatronics",
+     "jabil-circuit",
+     "zeal-electromech",
+     "giga-manufacturing",
+     "bigcat-electronics",
+     "soltronics",
+     "lumens",
+     "ark-circuitry-ventures",
+     "sulakshana-circuits",
+     "laxtech-electronics",
+     "dixon",
+     "info-power"
+    ],
+    "Board cleaning (ultrasonic / aqueous)": [
+     "s-b-electronics",
+     "mitatronics",
+     "caddline",
+     "sulakshana-circuits",
+     "info-power"
+    ]
+   }
+  },
+  "ASM-032": {
+   "text": "Post-assembly services",
+   "unit": "Select all that apply",
+   "sheet": "5_PCB_Assembly",
+   "options": {
+    "Conformal coating": [
+     "jlcpcb",
+     "pcbway",
+     "lion-circuits",
+     "megabytes-circuit",
+     "acme-circuits",
+     "pcb-power",
+     "vinrox",
+     "quantum-pcb-tech",
+     "alica",
+     "mefron",
+     "quantum",
+     "saica-electronics",
+     "centum-electronics",
+     "hltronics",
+     "integrated",
+     "r-v-circuits",
+     "fine-line-circuits",
+     "mitatronics",
+     "jabil-circuit",
+     "zeal-electromech",
+     "giga-manufacturing",
+     "teqtis-info",
+     "anuvega",
+     "argus-embedded",
+     "laxtech-electronics",
+     "info-power"
+    ],
+    "Potting / encapsulation": [
+     "acme-circuits",
+     "epsilon-electronics",
+     "mefron",
+     "rapid-circuit",
+     "centum-electronics",
+     "integrated",
+     "mitatronics",
+     "jabil-circuit",
+     "zeal-electromech",
+     "caddline",
+     "anuvega",
+     "sulakshana-circuits",
+     "info-power"
+    ],
+    "Glue / adhesive dispensing": [
+     "pcb-power",
+     "saica-electronics",
+     "circuitronix",
+     "jabil-circuit",
+     "soltronics",
+     "inno-mektronic",
+     "info-power"
+    ],
+    "MCU programming / firmware flashing": [
+     "jlcpcb",
+     "lion-circuits",
+     "acme-circuits",
+     "vinrox",
+     "quantum-pcb-tech",
+     "alica",
+     "touchlink-pcb",
+     "eljos",
+     "epsilon-electronics",
+     "mefron",
+     "quantum",
+     "a7-circuit",
+     "rapid-circuit",
+     "confluence-circuits",
+     "hltronics",
+     "thinkcircuit",
+     "at-s",
+     "mitatronics",
+     "techno-circuit",
+     "zeal-electromech",
+     "giga-manufacturing",
+     "voidron-co",
+     "auckam",
+     "sakthi-cadd",
+     "enthu",
+     "ark-circuitry-ventures",
+     "teqtis-info",
+     "veratroniks",
+     "laxtech-electronics",
+     "info-power"
+    ],
+    "BGA rework and reballing": [
+     "pcbway",
+     "megabytes-circuit",
+     "alica",
+     "elin-electronics",
+     "mefron",
+     "ocean-electro-assemble-service",
+     "centum-electronics",
+     "confluence-circuits",
+     "thinkcircuit",
+     "jabil-circuit",
+     "bigcat-electronics",
+     "enthu",
+     "argus-embedded"
+    ],
+    "Serial number / label marking": [
+     "acme-circuits",
+     "pcb-power",
+     "vinrox",
+     "quantum-pcb-tech",
+     "alica",
+     "elin-electronics",
+     "pg-electroplast-pg-group",
+     "ru-technologies",
+     "aster-electronics",
+     "epsilon-electronics",
+     "mefron",
+     "quantum",
+     "vikin-electronics",
+     "s-b-electronics",
+     "rapid-circuit",
+     "centum-electronics",
+     "confluence-circuits",
+     "p-c-process",
+     "at-s",
+     "fine-line-circuits",
+     "jabil-circuit",
+     "zeal-electromech",
+     "giga-manufacturing",
+     "ark-circuitry-ventures",
+     "dixon",
+     "info-power"
+    ],
+    "Box build / enclosure and cable harness integration": [
+     "pcbway",
+     "acme-circuits",
+     "pcb-power",
+     "vinrox",
+     "quantum-pcb-tech",
+     "alica",
+     "elin-electronics",
+     "pg-electroplast-pg-group",
+     "ru-technologies",
+     "epsilon-electronics",
+     "mefron",
+     "quantum",
+     "vikin-electronics",
+     "a7-circuit",
+     "fine-trak",
+     "ocean-electro-assemble-service",
+     "ronak-circuits",
+     "techno-advance",
+     "rapid-circuit",
+     "centum-electronics",
+     "hltronics",
+     "incap-contract-manufacturing-services",
+     "integrated",
+     "karni-tech",
+     "p-c-process",
+     "thinkcircuit",
+     "r-s-electronics",
+     "mitatronics",
+     "jabil-circuit",
+     "zeal-electromech",
+     "giga-manufacturing",
+     "voidron-co",
+     "auckam",
+     "glonix-electronics",
+     "sakthi-cadd",
+     "tekpa-designs",
+     "enthu",
+     "lumens",
+     "nano-track",
+     "visai",
+     "orion-electrotek",
+     "ark-circuitry-ventures",
+     "teqtis-info",
+     "anuvega",
+     "argus-embedded",
+     "sulakshana-circuits",
+     "veratroniks",
+     "laxtech-electronics",
+     "info-power"
+    ]
+   }
+  },
+  "ASM-033": {
+   "text": "Minimum order quantity (assembly)",
+   "unit": "boards",
+   "sheet": "5_PCB_Assembly",
+   "bySupplier": {
+    "jlcpcb": 2,
+    "pcbway": 5,
+    "microplacer": 2,
+    "lion-circuits": 1,
+    "acme-circuits": 1,
+    "pcb-power": 1,
+    "s-b-electronics": 1,
+    "rapid-circuit": 1,
+    "confluence-circuits": 1,
+    "giga-manufacturing": 1,
+    "auckam": 1
+   },
+   "extractedRange": {
+    "min": 1,
+    "max": 1,
+    "suppliers": 7
+   },
+   "range": {
+    "min": 1,
+    "minBy": "lion-circuits",
+    "max": 5,
+    "maxBy": "pcbway"
+   },
+   "network": {
+    "value": 1,
+    "by": "lion-circuits",
+    "reading": "lowest any supplier offers"
+   }
+  },
+  "ASM-034": {
+   "text": "Maximum order quantity (assembly)",
+   "unit": "boards",
+   "sheet": "5_PCB_Assembly",
+   "bySupplier": {
+    "jlcpcb": 80000,
+    "microplacer": 80000
+   },
+   "range": {
+    "min": 80000,
+    "minBy": "jlcpcb",
+    "max": 80000,
+    "maxBy": "jlcpcb"
+   },
+   "network": {
+    "value": 80000,
+    "by": "jlcpcb",
+    "reading": "highest any supplier offers"
+   }
+  },
+  "ASM-035": {
+   "text": "Assembly extras",
+   "unit": "Select all that apply",
+   "sheet": "5_PCB_Assembly",
+   "options": {
+    "Depanelling after assembly (routing / V-cut / laser)": [
+     "jlcpcb",
+     "sulakshana-circuits"
+    ],
+    "Cable and wire harness assembly": [
+     "pcbway",
+     "vinrox",
+     "quantum-pcb-tech",
+     "alica",
+     "epsilon-electronics",
+     "mefron",
+     "quantum",
+     "hltronics",
+     "incap-contract-manufacturing-services",
+     "integrated",
+     "mitatronics",
+     "jabil-circuit",
+     "zeal-electromech",
+     "giga-manufacturing",
+     "enthu",
+     "lumens",
+     "nano-track",
+     "orion-electrotek",
+     "ark-circuitry-ventures",
+     "anuvega",
+     "argus-embedded",
+     "veratroniks",
+     "info-power"
+    ],
+    "Custom / branded packaging": [
+     "vinrox",
+     "metro-electronics",
+     "quantum-pcb-tech",
+     "mefron",
+     "quantum",
+     "giga-manufacturing",
+     "tekpa-designs",
+     "laxtech-electronics"
+    ],
+    "ESD packaging": [
+     "jlcpcb",
+     "lion-circuits",
+     "pcb-power",
+     "quantum-pcb-tech",
+     "alica",
+     "quantum",
+     "caddline"
+    ],
+    "Prototype / single-board assembly with no minimum order": [
+     "lion-circuits"
+    ]
+   }
+  },
+  "ASM-037": {
+   "text": "Maximum component body size",
+   "unit": "mm (L x W x H)",
+   "sheet": "5_PCB_Assembly",
+   "bySupplier": {
+    "lion-circuits": "up to 102 (length)"
+   }
+  },
+  "SRC-001": {
+   "text": "Sourcing models offered",
+   "unit": "Select all that apply",
+   "sheet": "6_Sourcing_BOM",
+   "options": {
+    "Turnkey (you buy all components)": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits",
+     "as-r-circuits",
+     "megabytes-circuit",
+     "acme-circuits",
+     "pcb-power",
+     "vinrox",
+     "metro-electronics",
+     "alica",
+     "pg-electroplast-pg-group",
+     "epsilon-electronics",
+     "mefron",
+     "vikin-electronics",
+     "a7-circuit",
+     "fine-trak",
+     "ocean-electro-assemble-service",
+     "ronak-circuits",
+     "s-b-electronics",
+     "techno-advance",
+     "saica-electronics",
+     "centum-electronics",
+     "hltronics",
+     "integrated",
+     "karni-tech",
+     "shara-circuits",
+     "at-s",
+     "jabil-circuit",
+     "giga-manufacturing",
+     "voidron-co",
+     "auckam",
+     "bigcat-electronics",
+     "tekpa-designs",
+     "enthu",
+     "lumens",
+     "patternpcb",
+     "caddline",
+     "ark-circuitry-ventures",
+     "teqtis-info",
+     "anuvega",
+     "argus-embedded",
+     "veratroniks",
+     "laxtech-electronics",
+     "info-power"
+    ],
+    "Partial turnkey (you buy some / customer supplies some)": [
+     "jlcpcb",
+     "pcbway",
+     "lion-circuits",
+     "pcb-power",
+     "alica",
+     "a7-circuit",
+     "fine-trak",
+     "ark-circuitry-ventures",
+     "laxtech-electronics",
+     "info-power"
+    ],
+    "Consigned / kitted (customer supplies all parts)": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "pcb-power",
+     "alica",
+     "s-g-technologies",
+     "mefron",
+     "a7-circuit",
+     "fine-trak",
+     "s-b-electronics",
+     "vishva-tech",
+     "rapid-circuit",
+     "jabil-circuit",
+     "teqtis-info",
+     "argus-embedded",
+     "veratroniks",
+     "aditya-circuit",
+     "laxtech-electronics"
+    ],
+    "Customer-supplied parts accepted": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits",
+     "alica",
+     "aster-electronics",
+     "mefron",
+     "s-b-electronics",
+     "rapid-circuit",
+     "p-c-process",
+     "jabil-circuit",
+     "info-power"
+    ],
+    "Parts from our own in-stock library": [
+     "jlcpcb",
+     "pcb-power",
+     "alica",
+     "pg-electroplast-pg-group",
+     "pcb-globe",
+     "sara-circuits",
+     "jabil-circuit",
+     "giga-manufacturing",
+     "aditya-circuit"
+    ],
+    "Pre-order (we buy ahead of the order)": [
+     "jlcpcb"
+    ],
+    "Global distributor sourcing": [
+     "jlcpcb",
+     "acme-circuits",
+     "pcb-power",
+     "vinrox",
+     "alica",
+     "epsilon-electronics",
+     "mefron",
+     "ocean-electro-assemble-service",
+     "centum-electronics",
+     "incap-contract-manufacturing-services",
+     "integrated",
+     "giga-manufacturing",
+     "glonix-electronics",
+     "aditya-circuit"
+    ]
+   }
+  },
+  "SRC-002": {
+   "text": "BOM review turnaround",
+   "unit": "hours",
+   "sheet": "6_Sourcing_BOM",
+   "bySupplier": {
+    "lion-circuits": 3
+   },
+   "range": {
+    "min": 3,
+    "minBy": "lion-circuits",
+    "max": 3,
+    "maxBy": "lion-circuits"
+   }
+  },
+  "SRC-003": {
+   "text": "Component sourcing lead-time bands (working days)",
+   "unit": "Select all that apply",
+   "sheet": "6_Sourcing_BOM",
+   "options": {
+    "7 to 10": [
+     "jlcpcb",
+     "lion-circuits"
+    ],
+    "10 to 14": [
+     "jlcpcb"
+    ],
+    "14 to 18": [
+     "jlcpcb"
+    ]
+   }
+  },
+  "SRC-004": {
+   "text": "Part controls in place",
+   "unit": "Select all that apply",
+   "sheet": "6_Sourcing_BOM",
+   "options": {
+    "BOM cost shown line by line": [
+     "lion-circuits"
+    ],
+    "Substitution only with written customer approval": [
+     "microplacer"
+    ],
+    "Alternate part suggestions offered": [
+     "jlcpcb",
+     "lion-circuits"
+    ],
+    "Real-time stock and price visibility to customer": [
+     "lion-circuits"
+    ]
+   }
+  },
+  "SRC-007": {
+   "text": "Where you buy parts",
+   "unit": "Select all that apply",
+   "sheet": "6_Sourcing_BOM",
+   "options": {
+    "Buys only from authorised distributors or manufacturers": [
+     "jlcpcb",
+     "microplacer",
+     "lion-circuits",
+     "acme-circuits",
+     "alica",
+     "epsilon-electronics",
+     "a7-circuit",
+     "s-b-electronics",
+     "shara-circuits",
+     "bigcat-electronics",
+     "info-power"
+    ],
+    "Digi-Key": [
+     "lion-circuits",
+     "pcb-power",
+     "a7-circuit",
+     "ark-circuitry-ventures",
+     "teqtis-info"
+    ],
+    "Mouser": [
+     "lion-circuits",
+     "pcb-power",
+     "a7-circuit",
+     "ark-circuitry-ventures",
+     "teqtis-info"
+    ],
+    "Arrow / Avnet": [
+     "lion-circuits",
+     "a7-circuit",
+     "jabil-circuit"
+    ],
+    "LCSC": [
+     "lion-circuits"
+    ],
+    "Element14 / Farnell / RS": [
+     "lion-circuits"
+    ]
+   }
+  },
+  "SRC-014": {
+   "text": "Typical procurement time, common passives",
+   "unit": "working days",
+   "sheet": "6_Sourcing_BOM",
+   "bySupplier": {
+    "lion-circuits": 7.0
+   },
+   "range": {
+    "min": 7.0,
+    "minBy": "lion-circuits",
+    "max": 7.0,
+    "maxBy": "lion-circuits"
+   }
+  },
+  "FW-001": {
+   "text": "Firmware flashing services offered",
+   "unit": "Select all that apply",
+   "sheet": "7_Firmware_Testing",
+   "options": {
+    "Custom firmware flashing with files supplied by CADLETE": [
+     "pcbway"
+    ],
+    "Write unique data per board (serial number, MAC, keys, calibration)": [
+     "pcbway"
+    ]
+   }
+  },
+  "FW-004": {
+   "text": "Functional testing offered",
+   "unit": "Select all that apply",
+   "sheet": "7_Firmware_Testing",
+   "options": {
+    "Wireless check (Wi-Fi / BLE connects, RSSI within limit)": [
+     "pcbway"
+    ]
+   }
+  },
+  "FW-006": {
+   "text": "Standards that cover this work (certified or followed)",
+   "unit": "Select all that apply",
+   "sheet": "7_Firmware_Testing",
+   "options": {
+    "ISO 9001 (quality management)": [
+     "lion-circuits"
+    ]
+   }
+  },
+  "QA-001": {
+   "text": "Bare board tests offered",
+   "unit": "Select all that apply",
+   "sheet": "8_Testing_QA",
+   "options": {
+    "Flying probe electrical test": [
+     "jlcpcb",
+     "pcbway",
+     "lion-circuits",
+     "megabytes-circuit",
+     "metro-electronics",
+     "quantum-pcb-tech",
+     "alica",
+     "supreme-circuits",
+     "quantum",
+     "vikin-electronics",
+     "a7-circuit",
+     "jagat-rf",
+     "ocean-electro-assemble-service",
+     "reeyaa-circuit-and-electronics-opc",
+     "rapid-circuit",
+     "circuitronix",
+     "centum-electronics",
+     "p-c-process",
+     "thinkcircuit",
+     "epitome-components",
+     "fine-line-circuits",
+     "jabil-circuit",
+     "tissconn-technocrafts",
+     "argus-embedded",
+     "sulakshana-circuits",
+     "info-power"
+    ],
+    "Fixture / bed-of-nails electrical test": [
+     "pcb-power",
+     "alica",
+     "touchlink-pcb",
+     "mefron",
+     "ocean-electro-assemble-service",
+     "s-b-electronics",
+     "techno-advance",
+     "shah-circuit-system",
+     "integrated",
+     "p-c-process",
+     "jabil-circuit",
+     "argus-embedded",
+     "sulakshana-circuits"
+    ],
+    "Impedance test (TDR)": [
+     "s-b-electronics",
+     "p-c-process",
+     "thinkcircuit",
+     "ark-circuitry-ventures"
+    ],
+    "Microsection analysis": [
+     "megabytes-circuit",
+     "pcb-power",
+     "disha-elektronics",
+     "supreme-circuits",
+     "jagat-rf",
+     "ronak-circuits",
+     "jabil-circuit",
+     "sulakshana-circuits",
+     "info-power"
+    ],
+    "Ionic contamination test": [
+     "epitome-components",
+     "fine-line-circuits",
+     "jabil-circuit",
+     "sulakshana-circuits"
+    ],
+    "Bow and twist measurement": [
+     "pcb-power",
+     "fine-trak",
+     "s-b-electronics",
+     "sulakshana-circuits"
+    ]
+   }
+  },
+  "QA-002": {
+   "text": "Assembly inspection and tests offered",
+   "unit": "Select all that apply",
+   "sheet": "8_Testing_QA",
+   "options": {
+    "Solder paste inspection (SPI)": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "megabytes-circuit",
+     "acme-circuits",
+     "pcb-power",
+     "alica",
+     "pg-electroplast-pg-group",
+     "epsilon-electronics",
+     "mefron",
+     "vikin-electronics",
+     "a7-circuit",
+     "fine-trak",
+     "centum-electronics",
+     "confluence-circuits",
+     "jabil-circuit",
+     "zeal-electromech",
+     "voidron-co",
+     "auckam",
+     "glonix-electronics",
+     "teqtis-info",
+     "info-power"
+    ],
+    "Automated optical inspection (AOI)": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits",
+     "megabytes-circuit",
+     "acme-circuits",
+     "pcb-power",
+     "vinrox",
+     "quantum-pcb-tech",
+     "alica",
+     "touchlink-pcb",
+     "disha-elektronics",
+     "elin-electronics",
+     "pg-electroplast-pg-group",
+     "epsilon-electronics",
+     "mefron",
+     "quantum",
+     "vikin-electronics",
+     "genus-electrotech",
+     "a7-circuit",
+     "blg-electronics",
+     "fine-trak",
+     "jagat-rf",
+     "ocean-electro-assemble-service",
+     "ronak-circuits",
+     "s-b-electronics",
+     "rapid-circuit",
+     "syrma-sgs",
+     "hi-q-electronics",
+     "hltronics",
+     "integrated",
+     "p-c-process",
+     "shara-circuits",
+     "thinkcircuit",
+     "r-s-electronics",
+     "epitome-components",
+     "fine-line-circuits",
+     "jabil-circuit",
+     "zeal-electromech",
+     "tissconn-technocrafts",
+     "auckam",
+     "bigcat-electronics",
+     "glonix-electronics",
+     "soltronics",
+     "enthu",
+     "caddline",
+     "ark-circuitry-ventures",
+     "teqtis-info",
+     "argus-embedded",
+     "sulakshana-circuits",
+     "laxtech-electronics",
+     "info-power"
+    ],
+    "2D X-ray inspection": [
+     "jlcpcb",
+     "pcbway",
+     "microplacer",
+     "lion-circuits",
+     "megabytes-circuit",
+     "acme-circuits",
+     "pcb-power",
+     "vinrox",
+     "alica",
+     "touchlink-pcb",
+     "elin-electronics",
+     "epsilon-electronics",
+     "mefron",
+     "vikin-electronics",
+     "a7-circuit",
+     "fine-trak",
+     "jagat-rf",
+     "ocean-electro-assemble-service",
+     "centum-electronics",
+     "confluence-circuits",
+     "thinkcircuit",
+     "r-s-electronics",
+     "epitome-components",
+     "jabil-circuit",
+     "auckam",
+     "bigcat-electronics",
+     "lumens",
+     "caddline",
+     "ark-circuitry-ventures",
+     "teqtis-info",
+     "argus-embedded",
+     "sulakshana-circuits",
+     "laxtech-electronics"
+    ],
+    "In-circuit test (ICT)": [
+     "pcbway",
+     "lion-circuits",
+     "megabytes-circuit",
+     "vinrox",
+     "quantum-pcb-tech",
+     "alica",
+     "epsilon-electronics",
+     "mefron",
+     "quantum",
+     "vikin-electronics",
+     "fine-trak",
+     "ocean-electro-assemble-service",
+     "integrated",
+     "jabil-circuit",
+     "zeal-electromech",
+     "auckam",
+     "argus-embedded",
+     "laxtech-electronics",
+     "info-power"
+    ],
+    "Functional test (FCT)": [
+     "jlcpcb",
+     "pcbway",
+     "lion-circuits",
+     "megabytes-circuit",
+     "acme-circuits",
+     "vinrox",
+     "quantum-pcb-tech",
+     "alica",
+     "disha-elektronics",
+     "epsilon-electronics",
+     "mefron",
+     "quantum",
+     "vikin-electronics",
+     "a7-circuit",
+     "fine-trak",
+     "ocean-electro-assemble-service",
+     "s-b-electronics",
+     "techno-advance",
+     "rapid-circuit",
+     "centum-electronics",
+     "hltronics",
+     "integrated",
+     "thinkcircuit",
+     "r-s-electronics",
+     "mitatronics",
+     "jabil-circuit",
+     "zeal-electromech",
+     "giga-manufacturing",
+     "auckam",
+     "bigcat-electronics",
+     "glonix-electronics",
+     "tekpa-designs",
+     "lumens",
+     "patternpcb",
+     "caddline",
+     "ark-circuitry-ventures",
+     "teqtis-info",
+     "anuvega",
+     "argus-embedded",
+     "aditya-circuit",
+     "laxtech-electronics",
+     "info-power"
+    ],
+    "Boundary scan / JTAG test": [
+     "alica",
+     "epsilon-electronics",
+     "centum-electronics",
+     "jabil-circuit",
+     "voidron-co"
+    ],
+    "Burn-in / thermal cycling": [
+     "pcbway",
+     "megabytes-circuit",
+     "quantum-pcb-tech",
+     "alica",
+     "epsilon-electronics",
+     "mefron",
+     "quantum",
+     "ocean-electro-assemble-service",
+     "ronak-circuits",
+     "centum-electronics",
+     "p-c-process",
+     "at-s",
+     "mitatronics",
+     "jabil-circuit",
+     "zeal-electromech",
+     "giga-manufacturing",
+     "auckam",
+     "patternpcb",
+     "ark-circuitry-ventures",
+     "anuvega",
+     "argus-embedded",
+     "sulakshana-circuits",
+     "veratroniks",
+     "info-power"
+    ],
+    "High-pot / safety test": [
+     "pg-electroplast-pg-group",
+     "mefron",
+     "jabil-circuit",
+     "info-power"
+    ],
+    "Manual visual inspection under magnification": [
+     "jlcpcb",
+     "pcbway",
+     "megabytes-circuit",
+     "vinrox",
+     "alica",
+     "touchlink-pcb",
+     "disha-elektronics",
+     "s-g-technologies",
+     "aster-electronics",
+     "epsilon-electronics",
+     "mefron",
+     "fine-trak",
+     "ocean-electro-assemble-service",
+     "ronak-circuits",
+     "s-b-electronics",
+     "rapid-circuit",
+     "centum-electronics",
+     "confluence-circuits",
+     "p-c-process",
+     "r-s-electronics",
+     "epitome-components",
+     "jabil-circuit",
+     "zeal-electromech",
+     "giga-manufacturing",
+     "auckam",
+     "ark-circuitry-ventures",
+     "argus-embedded",
+     "sulakshana-circuits",
+     "veratroniks",
+     "info-power"
+    ],
+    "Customer-provided test jig / procedure accepted": [
+     "pcbway",
+     "lion-circuits"
+    ]
+   }
+  },
+  "QA-003": {
+   "text": "Quality system in place",
+   "unit": "Select all that apply",
+   "sheet": "8_Testing_QA",
+   "options": {
+    "First article inspection (FAI) report": [
+     "alica",
+     "mefron",
+     "centum-electronics",
+     "p-c-process",
+     "jabil-circuit",
+     "argus-embedded",
+     "sulakshana-circuits",
+     "info-power"
+    ],
+    "Serial number traceability for every board": [
+     "acme-circuits",
+     "pcb-power",
+     "vinrox",
+     "alica",
+     "elin-electronics",
+     "aster-electronics",
+     "epsilon-electronics",
+     "mefron",
+     "vikin-electronics",
+     "genus-electrotech",
+     "blg-electronics",
+     "s-b-electronics",
+     "rapid-circuit",
+     "sara-circuits",
+     "centum-electronics",
+     "p-c-process",
+     "shara-circuits",
+     "r-s-electronics",
+     "mitatronics",
+     "jabil-circuit",
+     "giga-manufacturing",
+     "auckam",
+     "bigcat-electronics",
+     "glonix-electronics",
+     "ark-circuitry-ventures",
+     "sulakshana-circuits",
+     "dixon",
+     "info-power"
+    ],
+    "Statistical process control used": [
+     "alica",
+     "aster-electronics",
+     "epsilon-electronics",
+     "s-b-electronics",
+     "fine-line-circuits",
+     "jabil-circuit",
+     "inno-mektronic",
+     "sulakshana-circuits",
+     "info-power"
+    ],
+    "8D / corrective action report on every defect": [
+     "pg-electroplast-pg-group",
+     "syrma-sgs",
+     "at-s",
+     "info-power"
+    ],
+    "Test report supplied with shipment": [
+     "lion-circuits",
+     "pcb-power",
+     "alica",
+     "mefron",
+     "fine-trak",
+     "ocean-electro-assemble-service",
+     "s-b-electronics",
+     "jabil-circuit",
+     "giga-manufacturing",
+     "bigcat-electronics"
+    ],
+    "MSL moisture-barrier packaging with humidity card": [
+     "pcb-power",
+     "mefron",
+     "mitatronics"
+    ]
+   }
+  },
+  "QA-005": {
+   "text": "Inspection standard applied to assemblies",
+   "unit": "",
+   "sheet": "8_Testing_QA",
+   "bySupplier": {
+    "pcbway": "IPC-A-610 (rev D)"
+   }
+  }
+ }
+}

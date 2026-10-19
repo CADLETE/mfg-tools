@@ -1,0 +1,35 @@
+{
+ "rows": [],
+ "statements": [
+  {
+   "text": "First-pass yield consistent with 60 PPM; over 98% for repeated production runs.",
+   "src": "about-us-php"
+  },
+  {
+   "text": "Stringent quality commitment with an average of 60 PPM post-inspection.",
+   "src": "about-us-php"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "Engineers collaborate directly with clients to support rapid dynamic changes.",
+   "src": "about-us-php"
+  },
+  {
+   "text": "EPS SWSM300D – 12″ RoHS compliant wave soldering",
+   "src": "facility-php"
+  },
+  {
+   "text": "OKI RoHS soldering stations",
+   "src": "facility-php"
+  },
+  {
+   "text": "IPC-A-610 trained workforce",
+   "src": "facility-php"
+  },
+  {
+   "text": "RoHS soldering stations",
+   "src": "home"
+  }
+ ]
+}

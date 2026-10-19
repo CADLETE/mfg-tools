@@ -1,0 +1,90 @@
+SOURCE: https://www.iptl.in/attachment/datasheet/P100-10AS.pdf
+FETCHED: 2026-10-18
+
+P100-10AS | 10.1” Panel PC
+| Intel® Apollo Lake Celeron Processor
+| Apollo Lake
+| Intel | Dual LAN | 2 COM port | 1280 x 800 | P-cap Touch
+Apollo Lake | panel | (Air bounding
+| with panel)
+Alumium front | Fanless Design | Full | IP65 (in front)
+| bezel w / | Regulation | dust & water
+hairline pattern | resistant
+Feature
+● 10.1" TFT LCD with 30,000 hrs backlight lifetime
+● Front panel IP65-rated, fanless design
+● Inside Intel® Apollo Lake-M N3350 Processor
+| Retail Terminal | I/O Interface
+| ● Retail POS Terminal
+| ● Self service Terminal
+| ● Hospitality Terminal
+| 1
+| Display System
+| 2
+| ● Digital Signage Terminal
+| ● Clinical Monitor
+| ● Transportation Display
+| Industrial Automation
+| 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11
+| ● Automation Controller
+| ● Embedded Device Dashboard | 1 Power | 5 COM | 9 Giga LAN
+| ● Production Line Controller | 2 Reset | 6 HDMI | 10 USB 3.0
+| 3 8 bit GPIO | 7 VGA | 11 USB 3.0
+| 4 DC-in | 8 Giga LAN
+Dimension (mm)
+| 177.80 | 136.10
+| 217.46
+| 259.80
+| 93
+| Industrial
+P100-10AS | Panel PC
+Industrial Panel PC
+LCD
+Display Type | 10.1" TFT-LCD
+Max. Resolution | 1280 x 800
+Max. Colors | 16.7M (8 bit/color)
+Luminance | 400
+Viewing Angle | 170°/170°
+Led Backlight (Hours) | 30,000
+TOUCH SCREEN
+Type | P-CAP
+Touch Screen | True-flat 10 points
+SYSTEM
+| Processor | Intel® Apollo Lake-M N3350 Processor Option: N4200
+| Chipset | Intel® SoC integrated
+| System Memory | DDR3L 1866 MHz, 204-pin SO-DIMM x 1, Max. 8GB (Non-ECC)
+| Ethernet | 2 x Intel® I210-AT Giga LAN
+| 1 x 3-pin Phoenix type terminal block DC input
+| 4 x USB3.0
+| 2 x RS232 (one supports RS232/422/485)
+| I/O Port
+PD10AS | 1 x VGA
+| 1 x HDMI
+| 1 x 8bit GPIO terminal block
+| Watchdog Timer | 1~255 steps by software program
+| Storage Disk Drive | 1 x SATA 2.5” HDD/SSD bay
+| 1 x mPCIe Full size (USB / PCIe / SATA)
+| Expansion Slot
+| 1 x M.2 2230 E key(PCIe / USB)
+| Stereo Speaker | -
+| Os Support | Windows 10 64bit (UEFI only no legacy support), Linux (support by request)
+POWER REQUIREMENT
+Power Input | DC 8 ~ 24V
+Power Adapter | AC to DC, DC19V 65W adapter
+MECHANICAL
+Dimension | 178 mm x 260 mm x 46.5 mm
+Weight | 1.65kg
+ENVIRONMENTAL
+Operating Temperature | -10°C ~ 50°C
+Storage Temperature | -20°C ~ 60°C
+Storage Humidity | 10% ~ 95% @40°C non-condensing
+Vibration Resistance | Operating Random vibration Test 5-500Hz, 0.3Grms@with HDD
+Shock Resistance | Operating 50 G peak (3 ms duration)
+EMC | CE, FCC Class A
+Front Panel Protection | IP65 Compliant
+Ordering Information
+| System I/O
+Model Number | CPU | VGA | HDMI | USB 3.0 / 2.0 | 8bit GPIO | RS-232 | LAN | Wifi / BT | Power
+P100-10AS-N3350 | N3350 | 1 | 1 | 4/0 | 1 | 2 | 2 | Optional | 8~24V
+P100-10AS-N4200 | N4200 | 1 | 1 | 4/0 | 1 | 2 | 2 | Optional | 8~24V
+| 94

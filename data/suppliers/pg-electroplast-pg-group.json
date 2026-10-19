@@ -1,0 +1,416 @@
+{
+ "supplier": {
+  "id": "pg-electroplast-pg-group",
+  "name": "PG Electroplast (PG Group)",
+  "basis": "extracted",
+  "website": "https://pgel.in",
+  "comment": null,
+  "sources": {
+   "affilations-certifications-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fa67acdfc71b11bc9954ebbc2652af7cc50456a6089513913c15006755f5996b",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://pgel.in/affilations_certifications.html"
+   },
+   "air-conditioner-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d827aa15bbbcba350fde1e58dc71521f5ebb740f8b8fb2d373b1b547f2bcfa8a",
+    "status": 200,
+    "textLines": 37,
+    "url": "https://pgel.in/air_conditioner.html"
+   },
+   "air-coolers-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2e912bfd9df6a142f07e08e06a890b8d6e5b76579bc720baeb6038df5c1d8358",
+    "status": 200,
+    "textLines": 20,
+    "url": "https://pgel.in/air_coolers.html"
+   },
+   "annual-reports-html": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "e819e8d442a46422ebdd87868b5a1d8b8300a74e78ddea4e6e58cc6b3e6ad066",
+    "status": 200,
+    "textLines": 284,
+    "url": "https://pgel.in/annual_reports.html"
+   },
+   "annual-returns-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fb1e58f0f4e0b560e215028737171a418d4c073b21c23fcaf188704a8579de6a",
+    "status": 200,
+    "textLines": 24,
+    "url": "https://pgel.in/annual_returns.html"
+   },
+   "assets-pdf-board-meeting-intimation-2025-2026-outcome-board-meeting-di": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "db2117dcc644cb67bb5cfd1ac52f10acfdd715748ce83f647366ff49407e7fe3",
+    "status": 200,
+    "textLines": 44,
+    "url": "https://pgel.in/assets/pdf/board_meeting_intimation/2025-2026/Outcome_Board_meeting-Dividend28052026.html"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "17e5d057cb7922b65b7ae3dd02b4aabe4291e2583dfeab2dbb2381b16c33ce60",
+    "status": 200,
+    "textLines": 63,
+    "url": "https://pgel.in/finished_product_assemblies.html"
+   },
+   "led-televisions-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5b1a400dfefdb750ed457b4bf8a436541abc66c8b5a65ca52c8dcc3463a16e82",
+    "status": 200,
+    "textLines": 26,
+    "url": "https://pgel.in/LED_televisions.html"
+   },
+   "pdf-assets-images-annula-report-annual-report-2010-11-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0f8d9d997d2cf0f34302b4abac7e11fbe37cd87649c134447ece8472d1b552a3",
+    "status": 200,
+    "textLines": 266,
+    "url": "https://pgel.in/assets/images/annula_report/Annual_Report_2010-11.pdf"
+   },
+   "pdf-assets-images-annula-report-annual-report-2011-12-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c6e2f57882e1929e6c05db06b281c8b2220f75f44571b19201a6c488b2118a53",
+    "status": 200,
+    "textLines": 45,
+    "url": "https://pgel.in/assets/images/annula_report/Annual_Report_2011-12.pdf"
+   },
+   "pdf-assets-images-annula-report-annual-report-2013-14-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "eb419c2e59265f37707725302d3fd7f2aa53f147be1c9ec1e3cee2a7edd187a0",
+    "status": 200,
+    "textLines": 2495,
+    "url": "https://pgel.in/assets/images/annula_report/Annual_Report_2013-14.pdf"
+   },
+   "pdf-assets-images-annula-report-annual-report-2015-16-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ab7f4d3fb26db934172b10fd6c84e0b0a1102e52224af5aa895cfa4956dea4e3",
+    "status": 200,
+    "textLines": 3774,
+    "url": "https://pgel.in/assets/images/annula_report/Annual_Report_2015-16.pdf"
+   },
+   "pdf-assets-images-annula-report-annual-report-2016-17-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "08f900b6edb49a638902c73e11fda64d1dc4c2ef23f646b52a0daff662662ab3",
+    "status": 200,
+    "textLines": 3628,
+    "url": "https://pgel.in/assets/images/annula_report/Annual_Report_2016-17.pdf"
+   },
+   "pdf-assets-images-annula-report-annual-report-2017-18-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e0ce62d83aebb1b011475e9e3ae5e47b108fb909362455ca87c7894d323ee7e5",
+    "status": 200,
+    "textLines": 4951,
+    "url": "https://pgel.in/assets/images/annula_report/Annual_Report_2017-18.pdf"
+   },
+   "pdf-assets-images-annula-report-annual-report-2018-19-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bad4e4a15cc0650d6638f414f955ae1204d839f2ad5bfe70691f5dd2d6d41e1c",
+    "status": 200,
+    "textLines": 6164,
+    "url": "https://pgel.in/assets/images/annula_report/Annual_Report_2018-19.pdf"
+   },
+   "pdf-assets-images-annula-report-annual-report-2019-20-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "968115587a03f519bb09603868fa2ca32a665c9725730346d40a38a8609a2257",
+    "status": 200,
+    "textLines": 5148,
+    "url": "https://pgel.in/assets/images/annula_report/Annual_Report_2019-20.pdf"
+   },
+   "pdf-assets-images-annula-report-annual-report-2020-21-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0d2ae4d99197f85be7777260d6ff92f311331b468b62e29a58b566eef3fe3ee0",
+    "status": 200,
+    "textLines": 8825,
+    "url": "https://pgel.in/assets/images/annula_report/Annual_Report_2020-21.pdf"
+   },
+   "pdf-assets-images-annula-report-annual-report-2022-23-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4f1870afb3a47ba75167089ca98f7b11445fca58cb323767bcfc08d60aae248d",
+    "status": 200,
+    "textLines": 12948,
+    "url": "https://pgel.in/assets/images/annula_report/Annual_Report_2022-23.pdf"
+   },
+   "pdf-assets-images-codes-and-policies-brpolicy-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cabfb88971d4fabab7b57940593dde4a5b27551bc0453967d9e61964f2045cb6",
+    "status": 200,
+    "textLines": 181,
+    "url": "https://pgel.in/assets/images/codes_and_policies/BRpolicy.pdf"
+   },
+   "pdf-assets-images-codes-and-policies-code-20of-20conduct-20for-20prohibiti": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "59286a36a2ce108b05765caf7278edd742fbe00139d0f69884cb0c379ad035ec",
+    "status": 200,
+    "textLines": 737,
+    "url": "https://pgel.in/assets/images/codes_and_policies/Code%20of%20Conduct%20for%20Prohibition%20of%20Insider%20Trading.pdf"
+   },
+   "pdf-assets-images-codes-and-policies-code-20of-20practices-20and-20procedu": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ae84bd53e866cd3865c88af5ebc92936ca7efd08d65b80c75e2ab58004e41f14",
+    "status": 200,
+    "textLines": 431,
+    "url": "https://pgel.in/assets/images/codes_and_policies/Code%20of%20Practices%20and%20Procedure%20for%20fair%20discloure%20of%20UPSI.pdf"
+   },
+   "pdf-assets-images-codes-and-policies-codeofconductforboardmember-seniorman": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "231abe26683980020b896177b242f9707d613e9b7f29f674509eb48b36b4888b",
+    "status": 200,
+    "textLines": 275,
+    "url": "https://pgel.in/assets/images/codes_and_policies/CodeofConductforBoardMember_SeniorManagement.pdf"
+   },
+   "pdf-assets-images-codes-and-policies-composition-20of-20board-20committees": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "325554772a58bab2559580b5552e42e041db938464608a2ad54b9c5ad7459c77",
+    "status": 200,
+    "textLines": 59,
+    "url": "https://pgel.in/assets/images/codes_and_policies/Composition%20of%20Board%20Committees.pdf"
+   },
+   "pdf-assets-images-codes-and-policies-csr-policy-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2e903ea6dcbc307fc7e96f627e562d96ecdc2d0bee01924e3757d9de4af95607",
+    "status": 200,
+    "textLines": 156,
+    "url": "https://pgel.in/assets/images/codes_and_policies/CSR_POLICY.pdf"
+   },
+   "pdf-assets-pdf-disclosure-events-information-2025-2026-certificate-20under": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "88148e5b0138feed7f345a3d5f6e84487dfe463cf7fa558ef6370a30fd8986d1",
+    "status": 200,
+    "textLines": 78,
+    "url": "https://pgel.in/assets/pdf/disclosure_events_information/2025-2026/Certificate%20under%20Regulation%2074(5)_31.12.2025.pdf"
+   },
+   "pdf-assets-pdf-disclosure-events-information-2026-2027-certificate-20under": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e2cc5ab0a2a451f7c1ffa06255176acec1719b71044ef6d18cb89db934db6fbd",
+    "status": 200,
+    "textLines": 78,
+    "url": "https://pgel.in/assets/pdf/disclosure_events_information/2026-2027/Certificate%20under%20Regulation%2074(5)%2030.06.2026.pdf"
+   },
+   "printed-circuit-boards-assemblies-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d009ad8a57f2ac51306787cc7d5cfa7a9a28da7893ab357588676dd96388d574",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://pgel.in/printed_circuit_boards_assemblies.html"
+   },
+   "sheet-metal-components-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "986c6e7384fda4a7e5576a1640edbfc77812d4548c2342e8e5d0863ba0bb0932",
+    "status": 200,
+    "textLines": 15,
+    "url": "https://pgel.in/sheet_metal_components.html"
+   },
+   "tool-manufacturing-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "59363db8947b903e167900cecdab0e2cd8e575f451e2fcd40c480e79a2c813da",
+    "status": 200,
+    "textLines": 15,
+    "url": "https://pgel.in/tool_manufacturing.html"
+   },
+   "washing-machine-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8d32cc53b005b442bf8b7c822baa64f8ff7cb4d5884a90bd51ba6c121aa94211",
+    "status": 200,
+    "textLines": 20,
+    "url": "https://pgel.in/washing_machine.html"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "Wave soldering"
+  ],
+  "ASM-032": [
+   "Serial number / label marking",
+   "Box build / enclosure and cable harness integration"
+  ],
+  "CO-021": [
+   "ISO 9001",
+   "IATF 16949 (automotive)",
+   "ISO 14001 (environment)",
+   "RoHS compliant process",
+   "REACH compliant"
+  ],
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)"
+  ],
+  "FAB-096": [
+   "IATF 16949"
+  ],
+  "QA-002": [
+   "Solder paste inspection (SPI)",
+   "Automated optical inspection (AOI)",
+   "High-pot / safety test"
+  ],
+  "QA-003": [
+   "8D / corrective action report on every defect"
+  ],
+  "SRC-001": [
+   "Turnkey (you buy all components)",
+   "Parts from our own in-stock library"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "annual-reports-html",
+     "quote": "PCB Assembly"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "led-televisions-html",
+     "quote": "plastic injection molding, sheet metal stamping, and advanced SMT and MI capabilities."
+    },
+    {
+     "src": "pdf-assets-images-annula-report-annual-report-2020-21-pdf",
+     "quote": "| SMT lines & Wave Soldering machines are equipped to handle both RoHS & Non-RoHS PCB Assembly"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf",
+     "quote": "The Star Labelling Programme has led to significant"
+    },
+    {
+     "src": "pdf-assets-images-annula-report-annual-report-2017-18-pdf",
+     "quote": "b) PCB Assemblies | facility and box building capabilities."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pdf-assets-images-annula-report-annual-report-2017-18-pdf",
+     "quote": "The facilities have been certified with some of industry’s best | ISO 9001 2015"
+    },
+    {
+     "src": "pdf-assets-images-annula-report-annual-report-2017-18-pdf",
+     "quote": "| IATF 16949 2016"
+    },
+    {
+     "src": "pdf-assets-images-annula-report-annual-report-2017-18-pdf",
+     "quote": "| ISO 14001 2015"
+    },
+    {
+     "src": "pdf-assets-images-annula-report-annual-report-2020-21-pdf",
+     "quote": "| SMT lines & Wave Soldering machines are equipped to handle both RoHS & Non-RoHS PCB Assembly work."
+    },
+    {
+     "src": "pdf-assets-images-annula-report-annual-report-2015-16-pdf",
+     "quote": "| You will reach the Password change menu, wherein you are required to mandatorily"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pdf-assets-images-annula-report-annual-report-2018-19-pdf",
+     "quote": "progressive work culture, and time-tested processes."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-096": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pdf-assets-images-annula-report-annual-report-2017-18-pdf",
+     "quote": "| IATF 16949 2016"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "printed-circuit-boards-assemblies-html",
+     "quote": "are equipped to handle both RoHS & Non-RoHS assemblies, with 3D SPI and AOI inspection."
+    },
+    {
+     "src": "printed-circuit-boards-assemblies-html",
+     "quote": "equipped to handle both RoHS & Non-RoHS assemblies, with 3D SPI and AOI inspection."
+    },
+    {
+     "src": "pdf-assets-images-annula-report-annual-report-2020-21-pdf",
+     "quote": "The Company extends end-to-end assembly | today has very high potential."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-003": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf",
+     "quote": "| (f) Total amount spent for the Financial Year (8b+8c+8d+8e): H 34.00 Lakh"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pdf-assets-images-annula-report-annual-report-2017-18-pdf",
+     "quote": "We specialize in turnkey solutions"
+    },
+    {
+     "src": "pdf-assets-images-annula-report-annual-report-2017-18-pdf",
+     "quote": "| Purchase in Stock in trade | 1,779.69 | - | 1,779.69"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "rows": [],
+ "statements": [
+  {
+   "text": "- Finish Copper thickness 1 oz(35μ), 2 oz(70μ)",
+   "src": "home"
+  },
+  {
+   "text": "- Maximum board size 350 X 450 mm",
+   "src": "home"
+  },
+  {
+   "text": "Minimum Track width8 mil(0.2 mm)",
+   "src": "home"
+  },
+  {
+   "text": "Minimum finish hole size10 mil(0.25 mm)",
+   "src": "home"
+  },
+  {
+   "text": "Maximum Finish PTH hole240 mil(6 mm)",
+   "src": "home"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "- RoHS Compliance",
+   "src": "home"
+  }
+ ]
+}

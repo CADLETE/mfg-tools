@@ -1,0 +1,105 @@
+SOURCE: https://www.pcbpower.com/technology/technical-capabilities-flexible-pcb
+FETCHED: 2026-10-18
+
+Flexible PCB Technical Capabilities & Specifications | PCB Power
+Flexible PCB Technical Specifications & Design Capabilities
+Technical Capablities Flexible PCB
+PCB
+Details
+(All values are in mm)
+ROW: Specification | Value
+ROW: Maximum No. of Layers | 2
+ROW: Board Type | Single PCB / Customer panel
+ROW: Maximum Board Size (L x W) | 260 x 415
+ROW: Maximum FPC Thickness | 0.18
+ROW: Minimum FPC Thickness | 0.06
+Base
+Material
+ROW: Specification | Value
+ROW: Base Material | Polyimide
+Outer Layer
+Finished Copper
+(All values are in oz)
+ROW: Specification | Value
+ROW: *Max Cu Wt. | 35
+ROW: *Min Cu Wt. | 12
+Circuit
+Layers
+(All capabilities in mm)
+ROW: Specification | Value
+ROW: Minimum Track Width | 0.10
+ROW: Minimum Spacing | 0.10
+Drilling (All values are in mm)
+ROW: Specification | Value
+ROW: Minimum Finished Via Hole Size (End Dia) | 0.10
+ROW: Minimum Finished Via Pad Size | 0.40
+ROW: Minimum Annular Ring | 0.10
+ROW: Drill to Drill Clearance | 0.15
+ROW: Minimum Slot Size for PTH Slots (Tool Size) | 0.50
+ROW: Minimum Slot Size for NPTH Slots (Tool Size) | 0.50
+ROW: Counter Sunk (NPTH) | 6.00/6.50/7.00/7.50 tool diameter
+Drilling Minimum hole
+Size Tolerance
+(All values are in mm)
+ROW: PTH Hole Size < 3.5 | NPTH Hole Size > 3.0 | NPTH Hole Size < 3.0 | PTH Hole Size > 3.5
+ROW: +/- 0.10 | +/- 0.15 | +/- 0.10 | +/- 0.15
+Surface
+Finish
+(All values are in micron)
+ROW: Specification | Value | Remark
+ROW: Electrolytic Gold (Gold Tabs) | Yes | Nickle : 3 to 5 Gold : 0.3 to 0.50
+ROW: Electroless Nickle / Gold | Yes | Nickle : 3 to 5 Gold : 0.05 to 0.075
+ROW: Immersion Tin | Yes |
+Controlled Impedance
+Measurement
+(All values are in ohm)
+ROW: Specification | Value | Remark
+ROW: Controlled Impedance Measurement | Yes- (25 to 120) | As per requirement
+PCB Thickness
+Tolerance
+(All values are in mm)
+ROW: Specification | Value
+ROW: PCB Thickness Tolerance | 0.05
+Coverlay
+ROW: Specification | Value
+ROW: Coverlay | Yellow coverlay - Without / Top / Bottom / Both sides
+Legend (All values are in mm)
+ROW: Specification | Value
+ROW: Legend | White
+ROW: Legend Line Width | 0.10
+ROW: Minimum Character Height | 1.00
+Copper Clearance from
+PCB edge
+(All values are in mm)
+ROW: Specification | Value
+ROW: For Outer Layers | 0.20
+Routing (All values are in mm)
+ROW: Specification | Value
+ROW: Minimum Router Size | 0.50
+Scoring
+ROW: Specification | Value
+ROW: Scoring | Not possible
+Carbon (All values are in mm)
+ROW: Specification | Value
+ROW: Minimum Line Width | 0.30
+ROW: Minimum Carbon – Carbon Spacing | 0.25
+Peelable (All values are in mm)
+ROW: Specification | Value
+ROW: Minimum Width of any Peel-off Element | 0.50
+ROW: Maximum Coverable Hole End Size | 6.00
+ROW: Minimum Overlap on Copper Pattern | 0.254
+ROW: Minimum Clearance to Free Copper | 0.254
+ROW: Minimum Distance from PCB Outline | 0.50
+Serialization
+ROW: Specification | Value
+ROW: Serialization | Yes for single pcb
+Hatch
+Pattern
+(All values are in mm)
+ROW: Specification | Value
+ROW: Hatch Pattern | Track width : 0.15, Track to track : 0.15
+Stiffener
+ROW: Specification | Value
+ROW: Material | FR-4 / Polyimide - Without / Top / Bottom / Both sides
+ROW: Surface Finish | ENIG / Immersion tin
+ROW: Finish Copper | 12 micron / 35 micron

@@ -1,0 +1,789 @@
+{
+ "supplier": {
+  "id": "sulakshana-circuits",
+  "name": "Sulakshana Circuits Ltd",
+  "basis": "extracted",
+  "website": "https://sclpcb.com",
+  "comment": null,
+  "sources": {
+   "2025-09-26-indias-pcb-renaissance-how-govt-policy-pli-onshoring-are-fu": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b7dfc6c9afaee41f54b2da9e8ae558fe56392fa5d64255f08a6320f9012d13b6",
+    "status": 200,
+    "textLines": 86,
+    "url": "https://sclpcb.com/2025/09/26/indias-pcb-renaissance-how-govt-policy-pli-onshoring-are-fueling-a-local-boom/"
+   },
+   "2025-09-26-sustainability-the-next-gen-pcb-recyclable-renewable-reconf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "38a4cb6be68a4e4e4647650c5a3585b70e7d8ad8fd2a92aa205ceabd5693afe3",
+    "status": 200,
+    "textLines": 93,
+    "url": "https://sclpcb.com/2025/09/26/sustainability-the-next-gen-pcb-recyclable-renewable-reconfigurable-boards/"
+   },
+   "2026-07-01-how-to-choose-the-right-pcb-manufacturer-in-india-sulakshan": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a264144a52188285dab84b1dcdd3246bda03f1ab687c8ca281300537bc066a30",
+    "status": 200,
+    "textLines": 104,
+    "url": "https://sclpcb.com/2026/07/01/how-to-choose-the-right-pcb-manufacturer-in-india-sulakshana-circuits/"
+   },
+   "2026-07-10-copper-plating-thickness-report-what-every-pcb-designer-sho": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "dc81f28c3a02775a8330e173122dbb75a8893d9545784c84388f19fe1fc04d68",
+    "status": 200,
+    "textLines": 154,
+    "url": "https://sclpcb.com/2026/07/10/copper-plating-thickness-report-what-every-pcb-designer-should-ask-for/"
+   },
+   "2026-07-18-achieving-iatf-16949-certification-driving-zero-defect-reli": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "878ccdc909ac7df44340fecc1f05f3f942f45abaca4dfcde188dff581a5a1370",
+    "status": 200,
+    "textLines": 105,
+    "url": "https://sclpcb.com/2026/07/18/achieving-iatf-16949-certification-driving-zero-defect-reliability-in-electronics-manufacturing/"
+   },
+   "2026-07-20-ipc-class-2-annular-ring-requirements-the-complete-pcb-desi": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "34d6bb3d5224d11055d706bf77488858ff35ff4bf889ef5eff3c6795ba7a6b99",
+    "status": 200,
+    "textLines": 134,
+    "url": "https://sclpcb.com/2026/07/20/ipc-class-2-annular-ring-requirements-the-complete-pcb-designers-guide-2026/"
+   },
+   "2026-07-22-pth-microsection-analysis-plated-through-hole-quality-guide": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7ff8fb1fd9d0bc428e6f448b8e5883f8915b81e970db49fa0a4168e6215098d4",
+    "status": 200,
+    "textLines": 125,
+    "url": "https://sclpcb.com/2026/07/22/pth-microsection-analysis-plated-through-hole-quality-guide-sulakshana-circuits-2026/"
+   },
+   "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "30b288c4b00021d8750740f8c9e9aecb2efdb296465a06ecb9bcad20df9d63b5",
+    "status": 200,
+    "textLines": 144,
+    "url": "https://sclpcb.com/2026/07/28/iso-9001-certified-pcb-manufacturer-in-india-what-it-means-for-quality/"
+   },
+   "2026-08-03-ul-certified-pcb-manufacturer-india-ul-94-ul-796-scl": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cb0bec9c6d696c773d0ad65b7542936916ac979d5db3c1f355e11755210c6642",
+    "status": 200,
+    "textLines": 93,
+    "url": "https://sclpcb.com/2026/08/03/ul-certified-pcb-manufacturer-india-ul-94-ul-796-scl/"
+   },
+   "2026-08-07-what-is-a-pcb-how-printed-circuit-boards-are-made-2026-guid": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8ce1fbc0c358956fe24bf36a1b2483975ade55bb71bca89ce39a5309306241a2",
+    "status": 200,
+    "textLines": 131,
+    "url": "https://sclpcb.com/2026/08/07/what-is-a-pcb-how-printed-circuit-boards-are-made-2026-guide/"
+   },
+   "2026-08-10-pcb-surface-finishes-hasl-vs-enig-vs-osp-2026-guide": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d0fef5e5a237787a9f5395e6cf3b9033d0f4d02644d19b078f248039169d13fb",
+    "status": 200,
+    "textLines": 118,
+    "url": "https://sclpcb.com/2026/08/10/pcb-surface-finishes-hasl-vs-enig-vs-osp-2026-guide/"
+   },
+   "2026-08-10-what-is-solder-mask-types-process-defects-2026-guide": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "95611892e8141b890c3f46e023651dfa924f8de5dc49d7677ef54a7c61e3080c",
+    "status": 200,
+    "textLines": 124,
+    "url": "https://sclpcb.com/2026/08/10/what-is-solder-mask-types-process-defects-2026-guide/"
+   },
+   "2026-08-12-pcb-laminate-price-consumption-in-2026-fr-4-cost-material-u": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3f63dc72cf78eff1f310d91635e7d021e6ac61c5c615ef220db1ceb9be3938cd",
+    "status": 200,
+    "textLines": 124,
+    "url": "https://sclpcb.com/2026/08/12/pcb-laminate-price-consumption-in-2026-fr-4-cost-material-usage-calculation-guide/"
+   },
+   "2026-08-25-multilayer-pcb-manufacturing-process-stack-up-materials-202": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ceb2c1115ec9e9a141ee9966222da4ca4de1de56502d72cb46ed919d4f05408e",
+    "status": 200,
+    "textLines": 136,
+    "url": "https://sclpcb.com/2026/08/25/multilayer-pcb-manufacturing-process-stack-up-materials-2026-guide/"
+   },
+   "2026-08-27-pcb-plating-process-copper-plating-electroplating-thickness": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "388b003796cf3bc410bd11c2afe895d4f05f176efa92779ef152bee0fe36e265",
+    "status": 200,
+    "textLines": 126,
+    "url": "https://sclpcb.com/2026/08/27/pcb-plating-process-copper-plating-electroplating-thickness-2026-guide-sulakshana-circuits/"
+   },
+   "2026-08-29-pcb-manufacturing-lead-time-sulakshana-circuits": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f982522b260935dadf032e5f9d0547f884eef580c02b87e8285f33d5889f13bb",
+    "status": 200,
+    "textLines": 109,
+    "url": "https://sclpcb.com/2026/08/29/pcb-manufacturing-lead-time-sulakshana-circuits/"
+   },
+   "2026-09-01-pcb-raw-material-price-increases-2026-why-ccl-and-prepreg-c": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8f1840bf11e6c7c1fe1c30a8ea1e4c52b90be3247a56161ed825ec72ce678332",
+    "status": 200,
+    "textLines": 90,
+    "url": "https://sclpcb.com/2026/09/01/pcb-raw-material-price-increases-2026-why-ccl-and-prepreg-costs-keep-rising/"
+   },
+   "2026-09-17-sustainable-eco-friendly-pcb-materials-in-2026-halogen-free": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9343574de6e9e32ff7ca8ab1d13f7f7968df6cec7a6d3e8dceb972ff60fd1f9d",
+    "status": 200,
+    "textLines": 75,
+    "url": "https://sclpcb.com/2026/09/17/sustainable-eco-friendly-pcb-materials-in-2026-halogen-free-rohs-compliant-recyclable-pcb-guide/"
+   },
+   "about-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4d2a198e0e8ddd92df0d7daebdc5d7c27debab8a61c834482d75eeddc1c139c2",
+    "status": 200,
+    "textLines": 87,
+    "url": "https://sclpcb.com/about-us/"
+   },
+   "blogs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b1a18ef48f39119e54b4b7a3a4ff06a9a97d1caff78acb79c893b70d386843f3",
+    "status": 200,
+    "textLines": 76,
+    "url": "https://sclpcb.com/blogs/"
+   },
+   "contact": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7a50dae07a7e6b06d41245b235cd6b1b6445c5532909bd84d6ce604378fb338b",
+    "status": 200,
+    "textLines": 54,
+    "url": "https://sclpcb.com/contact/"
+   },
+   "equipment": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "781d623c556f473268be68a5b24e1d1a52f62957f2e92ec3a1f7e63d0e492706",
+    "status": 200,
+    "textLines": 122,
+    "url": "https://sclpcb.com/equipment/"
+   },
+   "faqs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3429c6a9c0b7461efb2910aba25e95d23fd97779cffffdce854cb8eae887adb2",
+    "status": 200,
+    "textLines": 167,
+    "url": "https://sclpcb.com/faqs/"
+   },
+   "home-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fbc64da45b6b9f56651e0a46dcf91c9f2284d9854038458eeab901871d15b92c",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://order.sclpcb.com/"
+   },
+   "home-elementskit-template-footer": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "21ac9777dc5d545ef4bdd746b3945ecb161a7f48a69ed092d767b4ed7293d4c4",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://sclpcb.com/?elementskit_template=footer"
+   },
+   "home-elementskit-template-header": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "922d49682a0064b86763891fc22412ce6e807bf52e6bbf63fa800b0a4c7c9e74",
+    "status": 200,
+    "textLines": 30,
+    "url": "https://sclpcb.com/?elementskit_template=header"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4b1178e568d6a8d02ef5a741bbec61aa5c0474918c565dffec10d9207e0fd6a8",
+    "status": 200,
+    "textLines": 108,
+    "url": "https://sclpcb.com/2025/09/26/hdi-vs-flexible-rigid-flex-pcbs-choosing-the-right-technology-for-5g-wearables-iot-in-2025"
+   },
+   "landing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5c26d8aa9626239943dfd13a9cf5aa27ad9805aca1137988efc36f18c1f67187",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://sclpcb.com/landing/"
+   },
+   "our-journey": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4363e10825041695bcdfd13e359b501a325952346845fd7c387e76f702acfcde",
+    "status": 200,
+    "textLines": 51,
+    "url": "https://sclpcb.com/our-journey/"
+   },
+   "products-capabilities": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3e21a40ca93182fd032a4bea503cfa198b562d2b723b531777a6b39e8e38048d",
+    "status": 200,
+    "textLines": 125,
+    "url": "https://sclpcb.com/products-capabilities/"
+   },
+   "strengths": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6486cc41100a761fd743b4704860572bf9a8effbed8d1f24decc4a4f4b65ee5a",
+    "status": 200,
+    "textLines": 77,
+    "url": "https://sclpcb.com/strengths/"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "SMT double-sided",
+   "Through-hole (THT) assembly",
+   "Wave soldering",
+   "Hand soldering / manual wire soldering",
+   "BGA assembly"
+  ],
+  "ASM-029": [
+   "Lead-free process (SAC305 or similar)",
+   "Leaded process (Sn63/Pb37)"
+  ],
+  "ASM-031": [
+   "ESD-controlled production area",
+   "Board cleaning (ultrasonic / aqueous)"
+  ],
+  "ASM-032": [
+   "Potting / encapsulation",
+   "Box build / enclosure and cable harness integration"
+  ],
+  "ASM-035": [
+   "Depanelling after assembly (routing / V-cut / laser)"
+  ],
+  "CO-004": 1988,
+  "CO-021": [
+   "ISO 9001",
+   "IATF 16949 (automotive)",
+   "AS9100 (aerospace)",
+   "UL certified PCB (UL file number in Notes)",
+   "ISO 14001 (environment)",
+   "RoHS compliant process",
+   "REACH compliant"
+  ],
+  "FAB-001": 1,
+  "FAB-002": 8,
+  "FAB-004": [
+   "FR4 high Tg (170 C or above)",
+   "Halogen-free FR4"
+  ],
+  "FAB-005": [
+   "Rogers / PTFE high-frequency laminates",
+   "Polyimide flex PCB",
+   "Rigid-flex PCB"
+  ],
+  "FAB-020": [
+   "0.5 oz",
+   "1 oz",
+   "2 oz",
+   "3 oz"
+  ],
+  "FAB-022": 3.0,
+  "FAB-024": [
+   "Controlled impedance",
+   "Gold fingers",
+   "Heavy copper (3 oz and above) boards"
+  ],
+  "FAB-050": [
+   "Blind vias",
+   "Buried vias",
+   "Laser microvias"
+  ],
+  "FAB-055": [
+   "HASL / lead-free",
+   "ENIG (immersion gold)",
+   "OSP",
+   "Immersion silver",
+   "Hard gold (edge connectors)"
+  ],
+  "FAB-058": [
+   "green",
+   "black",
+   "blue",
+   "red",
+   "white"
+  ],
+  "FAB-082": [
+   "V-score (V-cut) offered"
+  ],
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)",
+   "Microsection report on request",
+   "Ionic contamination (cleanliness) testing",
+   "Solderability testing",
+   "UL 94V-0 flame rating"
+  ],
+  "FAB-096": [
+   "IPC-6012 Class 2",
+   "IPC-6012 Class 3",
+   "IATF 16949"
+  ],
+  "QA-001": [
+   "Flying probe electrical test",
+   "Fixture / bed-of-nails electrical test",
+   "Microsection analysis",
+   "Ionic contamination test",
+   "Bow and twist measurement"
+  ],
+  "QA-002": [
+   "Automated optical inspection (AOI)",
+   "2D X-ray inspection",
+   "Burn-in / thermal cycling",
+   "Manual visual inspection under magnification"
+  ],
+  "QA-003": [
+   "First article inspection (FAI) report",
+   "Serial number traceability for every board",
+   "Statistical process control used"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "2025-09-26-indias-pcb-renaissance-how-govt-policy-pli-onshoring-are-fu",
+     "quote": "past few years, India has been making bold moves to strengthen its electronics manufacturing sector."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "2026-08-10-pcb-surface-finishes-hasl-vs-enig-vs-osp-2026-guide",
+     "quote": "coating applied directly on bare copper | High-volume, flat SMT boards assembled soon after fabrication"
+    },
+    {
+     "src": "equipment",
+     "quote": "You get faster turnaround on single-sided, double-sided and multilayer boards, with holes that line up properly at plating"
+    },
+    {
+     "src": "2026-07-20-ipc-class-2-annular-ring-requirements-the-complete-pcb-desi",
+     "quote": "Every plated through-hole (PTH) or via needs a certain amount of copper remaining around the"
+    },
+    {
+     "src": "2026-08-10-pcb-surface-finishes-hasl-vs-enig-vs-osp-2026-guide",
+     "quote": "Provides a wettable surface for solder paste or wave soldering during reflow"
+    },
+    {
+     "src": "faqs",
+     "quote": "specific board areas — such as gold fingers or test pads — during hand soldering of temperature-sensitive components, and is simply peeled off"
+    },
+    {
+     "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-",
+     "quote": "inspection | Inner-layer registration, buried via alignment, and BGA solder joint voiding on assembled boards."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-029": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "2026-08-10-pcb-surface-finishes-hasl-vs-enig-vs-osp-2026-guide",
+     "quote": "OSP (Organic Solderability Preservative) is a thin, flat, lead-free organic coating that's cost-effective but has a shorter shelf life"
+    },
+    {
+     "src": "2026-08-10-pcb-surface-finishes-hasl-vs-enig-vs-osp-2026-guide",
+     "quote": "ROW: HASL (Leaded) | Board is dipped in molten tin-lead solder, then levelled with hot"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-031": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "2026-08-29-pcb-manufacturing-lead-time-sulakshana-circuits",
+     "quote": "Individual boards are cut from the panel, packed to moisture/ESD standards, and shipped — with transit time added separately from"
+    },
+    {
+     "src": "2026-08-10-pcb-surface-finishes-hasl-vs-enig-vs-osp-2026-guide",
+     "quote": "— checks OSP and bare-board cleanliness before coating"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "2026-07-10-copper-plating-thickness-report-what-every-pcb-designer-sho",
+     "quote": "The coupon is encapsulated in epoxy resin and cured, giving the technician a rigid block that"
+    },
+    {
+     "src": "faqs",
+     "quote": ", allowing us to match board rigidity and thermal behavior to your enclosure and application requirements."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-035": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "2026-08-12-pcb-laminate-price-consumption-in-2026-fr-4-cost-material-u",
+     "quote": "— spacing needed between boards for depanelization"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "About Us -PCB Manufacturer in Hyderabad Since 1988"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-",
+     "quote": "ISO 9001 Certified PCB Manufacturer in India | What It Means for Quality"
+    },
+    {
+     "src": "2026-07-18-achieving-iatf-16949-certification-driving-zero-defect-reli",
+     "quote": "IATF 16949 Certification for PCB Manufacturing | SCL"
+    },
+    {
+     "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-",
+     "quote": "ROW: AS9100 | Aerospace-specific extension of ISO 9001, required for aviation"
+    },
+    {
+     "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-",
+     "quote": "UL Certified"
+    },
+    {
+     "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-",
+     "quote": "Environmental management is covered separately under ISO 14001, and occupational health and safety under ISO 45001."
+    },
+    {
+     "src": "2025-09-26-indias-pcb-renaissance-how-govt-policy-pli-onshoring-are-fu",
+     "quote": "ROHS-compliant boards"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "2026-08-29-pcb-manufacturing-lead-time-sulakshana-circuits",
+     "quote": "A simple 1-2 layer PCB with standard FR-4 and a common finish can ship in as little as"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "2026-07-18-achieving-iatf-16949-certification-driving-zero-defect-reli",
+     "quote": "Up to 8 Layers"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-",
+     "quote": "— copper foil lots, prepreg batches, laminate (FR4, high-Tg, Rogers) certificates, and solder mask chemistry are logged against"
+    },
+    {
+     "src": "2026-08-12-pcb-laminate-price-consumption-in-2026-fr-4-cost-material-u",
+     "quote": "Standard FR-4 vs high-Tg, halogen-free, or high-speed grades"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "2025-09-26-indias-pcb-renaissance-how-govt-policy-pli-onshoring-are-fu",
+     "quote": "ENIG finishes, HDI, and exotic substrates like Rogers"
+    },
+    {
+     "src": "2025-09-26-indias-pcb-renaissance-how-govt-policy-pli-onshoring-are-fu",
+     "quote": "reliance on imports, especially for multilayer, HDI, and rigid-flex boards."
+    },
+    {
+     "src": "2025-09-26-indias-pcb-renaissance-how-govt-policy-pli-onshoring-are-fu",
+     "quote": "reduces reliance on imports, especially for multilayer, HDI, and rigid-flex boards."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-020": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "2026-07-10-copper-plating-thickness-report-what-every-pcb-designer-sho",
+     "quote": "Outer layer copper is specified separately by weight — commonly 0.5 oz (~17 µm), 1 oz (~35 µm), or 2 oz (~70 µm) — depending on the"
+    },
+    {
+     "src": "2026-07-10-copper-plating-thickness-report-what-every-pcb-designer-sho",
+     "quote": "copper is specified separately by weight — commonly 0.5 oz (~17 µm), 1 oz (~35 µm), or 2 oz (~70 µm) — depending on the current-carrying"
+    },
+    {
+     "src": "2026-07-10-copper-plating-thickness-report-what-every-pcb-designer-sho",
+     "quote": "separately by weight — commonly 0.5 oz (~17 µm), 1 oz (~35 µm), or 2 oz (~70 µm) — depending on the current-carrying requirements of the"
+    },
+    {
+     "src": "products-capabilities",
+     "quote": "Base copper up to 3 oz for power electronics, EV chargers, and boards carrying high current"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-022": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-capabilities",
+     "quote": "Base copper up to 3 oz for power electronics, EV chargers, and boards carrying high current"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-",
+     "quote": "Consistent impedance and reliability"
+    },
+    {
+     "src": "2026-08-10-pcb-surface-finishes-hasl-vs-enig-vs-osp-2026-guide",
+     "quote": "plated with a thin immersion gold layer over it | Fine-pitch BGAs, gold fingers, boards needing a flat surface and long shelf life"
+    },
+    {
+     "src": "products-capabilities",
+     "quote": "double-sided, multilayer, heavy copper, and rigid boards"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-050": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "2026-08-29-pcb-manufacturing-lead-time-sulakshana-circuits",
+     "quote": "Blind/buried vias, microvias, and tight impedance control add processing steps"
+    },
+    {
+     "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-",
+     "quote": "ROW: X-ray inspection | Inner-layer registration, buried via alignment, and BGA solder joint voiding on assembled boards."
+    },
+    {
+     "src": "2025-09-26-indias-pcb-renaissance-how-govt-policy-pli-onshoring-are-fu",
+     "quote": "base reduces reliance on imports, especially for multilayer, HDI, and rigid-flex boards."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "2026-07-18-achieving-iatf-16949-certification-driving-zero-defect-reli",
+     "quote": "HASL, RoHS-compliant Lead-Free HASL, Electrolytic Gold over Nickel, and ENIG (Electroless Nickel"
+    },
+    {
+     "src": "2025-09-26-indias-pcb-renaissance-how-govt-policy-pli-onshoring-are-fu",
+     "quote": "ENIG finishes, HDI, and exotic substrates like Rogers"
+    },
+    {
+     "src": "2026-07-10-copper-plating-thickness-report-what-every-pcb-designer-sho",
+     "quote": "PCB Surface Finishes: HASL vs ENIG vs OSP (2026 Guide) - Sulakshana Circuits Limited"
+    },
+    {
+     "src": "2026-09-17-sustainable-eco-friendly-pcb-materials-in-2026-halogen-free",
+     "quote": "HASL replaced with ENIG, OSP, or immersion silver/tin; lead-free solder alloys used downstream in assembly."
+    },
+    {
+     "src": "2026-07-18-achieving-iatf-16949-certification-driving-zero-defect-reli",
+     "quote": "HASL, RoHS-compliant Lead-Free HASL, Electrolytic Gold over Nickel, and ENIG (Electroless Nickel Immersion Gold)."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-058": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "equipment",
+     "quote": "The green coating on a PCB is solder mask."
+    },
+    {
+     "src": "faqs",
+     "quote": "We offer solder mask in green, white, blue, black, and red, in both glossy and matte finishes — matte is often"
+    },
+    {
+     "src": "faqs",
+     "quote": "We offer solder mask in green, white, blue, black, and red, in both glossy and matte finishes — matte is often preferred where"
+    },
+    {
+     "src": "faqs",
+     "quote": "We offer solder mask in green, white, blue, black, and red, in both glossy and matte finishes — matte is"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-082": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "2026-08-12-pcb-laminate-price-consumption-in-2026-fr-4-cost-material-u",
+     "quote": "Routing / V-Score Clearance"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "2026-07-10-copper-plating-thickness-report-what-every-pcb-designer-sho",
+     "quote": "None of this shows up on a flying probe test, AOI, or a visual inspection."
+    },
+    {
+     "src": "2026-07-10-copper-plating-thickness-report-what-every-pcb-designer-sho",
+     "quote": "A microsection reveals copper plating thickness inside the via barrel, at the knee,"
+    },
+    {
+     "src": "2026-08-10-pcb-surface-finishes-hasl-vs-enig-vs-osp-2026-guide",
+     "quote": "Ionic Contamination Testing"
+    },
+    {
+     "src": "2026-08-10-pcb-surface-finishes-hasl-vs-enig-vs-osp-2026-guide",
+     "quote": "Solderability Testing"
+    },
+    {
+     "src": "2026-08-03-ul-certified-pcb-manufacturer-india-ul-94-ul-796-scl",
+     "quote": "(such as UL 94V-0) and"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-096": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "2026-07-10-copper-plating-thickness-report-what-every-pcb-designer-sho",
+     "quote": "For IPC-6012 Class 2 or Class 3 work, a report on file is exactly what auditors"
+    },
+    {
+     "src": "2026-07-10-copper-plating-thickness-report-what-every-pcb-designer-sho",
+     "quote": "— where IPC-6012 Class 3 compliance is a contractual requirement, and a microsection"
+    },
+    {
+     "src": "2026-07-18-achieving-iatf-16949-certification-driving-zero-defect-reli",
+     "quote": "IATF 16949 Certification for PCB Manufacturing | SCL"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "2026-07-10-copper-plating-thickness-report-what-every-pcb-designer-sho",
+     "quote": "None of this shows up on a flying probe test, AOI, or a visual inspection."
+    },
+    {
+     "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-",
+     "quote": "ROW: Electrical test (flying probe / bed-of-nails) | Net-to-net continuity and isolation across the finished board,"
+    },
+    {
+     "src": "2026-07-10-copper-plating-thickness-report-what-every-pcb-designer-sho",
+     "quote": "A microsection reveals copper plating thickness inside the via barrel, at the knee,"
+    },
+    {
+     "src": "2026-08-10-pcb-surface-finishes-hasl-vs-enig-vs-osp-2026-guide",
+     "quote": "Ionic Contamination Testing"
+    },
+    {
+     "src": "2026-08-25-multilayer-pcb-manufacturing-process-stack-up-materials-202",
+     "quote": "Warpage / Bow and Twist"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "2026-07-10-copper-plating-thickness-report-what-every-pcb-designer-sho",
+     "quote": "None of this shows up on a flying probe test, AOI, or a visual inspection."
+    },
+    {
+     "src": "2026-07-10-copper-plating-thickness-report-what-every-pcb-designer-sho",
+     "quote": "Q3: How is microsectioning different from an X-ray inspection?"
+    },
+    {
+     "src": "2026-07-10-copper-plating-thickness-report-what-every-pcb-designer-sho",
+     "quote": "Barrel cracking under thermal cycling"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-003": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "2026-07-10-copper-plating-thickness-report-what-every-pcb-designer-sho",
+     "quote": "volume production to a new supplier, a microsection report on the first article confirms the vendor can actually hit the copper spec they quoted,"
+    },
+    {
+     "src": "2026-07-10-copper-plating-thickness-report-what-every-pcb-designer-sho",
+     "quote": "report with micrographs and measurements is evidence — signed off, traceable, and defensible if a customer or auditor ever asks for it."
+    },
+    {
+     "src": "2026-07-18-achieving-iatf-16949-certification-driving-zero-defect-reli",
+     "quote": "SPC"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

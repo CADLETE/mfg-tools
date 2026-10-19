@@ -1,0 +1,165 @@
+{
+ "rows": [
+  {
+   "label": "CEM-1",
+   "value": "With OSP",
+   "src": "our-products-html",
+   "line": "ROW: CEM-1 | With OSP"
+  },
+  {
+   "label": "FR-4",
+   "value": "With HAL / HAL (PB FREE) / OSP / ENIG / PEELABLE MASK/ CARBON",
+   "src": "our-products-html",
+   "line": "ROW: FR-4 | With HAL / HAL (PB FREE) / OSP / ENIG / PEELABLE MASK/ CARBON"
+  },
+  {
+   "label": "FR-4",
+   "value": "With HAL / HAL (PB FREE) / OSP / ENIG / PEELABLE / CARBON",
+   "src": "our-products-html",
+   "line": "ROW: FR-4 | With HAL / HAL (PB FREE) / OSP / ENIG / PEELABLE / CARBON"
+  },
+  {
+   "label": "4-8 Layers",
+   "value": "With HAL / HAL (PB FREE) / OSP / ENIG / PEELABLE MASK / CARBON",
+   "src": "our-products-html",
+   "line": "ROW: 4-8 Layers | With HAL / HAL (PB FREE) / OSP / ENIG / PEELABLE MASK / CARBON"
+  },
+  {
+   "label": "Aluminum",
+   "value": "TC 1 / TC 2",
+   "src": "our-products-html",
+   "line": "ROW: Aluminum | TC 1 / TC 2"
+  },
+  {
+   "label": "Standard",
+   "value": "Ipc-A-6oo-Class2",
+   "src": "specification-html",
+   "line": "ROW: Standard | Ipc-A-6oo-Class2"
+  },
+  {
+   "label": "Layer of PCB's",
+   "value": "1 - 8 Layers",
+   "src": "specification-html",
+   "line": "ROW: Layer of PCB's | 1 - 8 Layers"
+  },
+  {
+   "label": "Maximum Board Size",
+   "value": "580mm to 360mm.",
+   "src": "specification-html",
+   "line": "ROW: Maximum Board Size | 580mm to 360mm."
+  },
+  {
+   "label": "Laminate thickness",
+   "value": ".2mm to 3.2mm",
+   "src": "specification-html",
+   "line": "ROW: Laminate thickness | .2mm to 3.2mm"
+  },
+  {
+   "label": "Finish copper Thickness",
+   "value": "37.5Microns To 150 Microns",
+   "src": "specification-html",
+   "line": "ROW: Finish copper Thickness | 37.5Microns To 150 Microns"
+  },
+  {
+   "label": "Inner Layer Copper Foil Thickness",
+   "value": "18microns/35 microns/70 microns",
+   "src": "specification-html",
+   "line": "ROW: Inner Layer Copper Foil Thickness | 18microns/35 microns/70 microns"
+  },
+  {
+   "label": "Minimum Line Spacing",
+   "value": "5 Mil (.125mm)",
+   "src": "specification-html",
+   "line": "ROW: Minimum Line Spacing | 5 Mil (.125mm)"
+  },
+  {
+   "label": "Minimum Line width",
+   "value": "5 Mil (.125mm)",
+   "src": "specification-html",
+   "line": "ROW: Minimum Line width | 5 Mil (.125mm)"
+  },
+  {
+   "label": "Minimum plating thickness in holes",
+   "value": "25 Microns",
+   "src": "specification-html",
+   "line": "ROW: Minimum plating thickness in holes | 25 Microns"
+  },
+  {
+   "label": "PCB Thickness Tolerence",
+   "value": "+-10%",
+   "src": "specification-html",
+   "line": "ROW: PCB Thickness Tolerence | +-10%"
+  },
+  {
+   "label": "PCB Dimention Tolerence",
+   "value": "+-.2mm",
+   "src": "specification-html",
+   "line": "ROW: PCB Dimention Tolerence | +-.2mm"
+  },
+  {
+   "label": "PCB Final Finishes",
+   "value": "LEADFREE HAL / HAL / ENIG / OSP / CARBON / PEELABLE MASK / HARD GOLD FINGER.",
+   "src": "specification-html",
+   "line": "ROW: PCB Final Finishes | LEADFREE HAL / HAL / ENIG / OSP / CARBON / PEELABLE MASK / HARD GOLD FINGER."
+  }
+ ],
+ "statements": [],
+ "equipment": [
+  {
+   "text": "ISO 9001: 2015 Certificate",
+   "src": "certificates-html"
+  },
+  {
+   "text": "UL APPROVAL CERTIFICATE",
+   "src": "certificates-html"
+  },
+  {
+   "text": "UL permits the reproduction of the material contained in the Online Certification Directory subject to the following conditions:",
+   "src": "certificates-html"
+  },
+  {
+   "text": "Enhanced searching capability for this category can be found in UL's iQ Family of Databases (iq.ul.com).",
+   "src": "certificates-html"
+  },
+  {
+   "text": "| ISO 9001:2015",
+   "src": "pdf-pdf-iso9001-certificate-pdf"
+  },
+  {
+   "text": "| UL APPROVAL CERTIFICATE",
+   "src": "pdf-pdf-ul-approval-certificate-pdf"
+  },
+  {
+   "text": "products so identified have been manufactured under UL's Follow-Up Service. Only those products",
+   "src": "pdf-pdf-ul-approval-certificate-pdf"
+  },
+  {
+   "text": "bearing the UL Mark should be considered to be Listed and covered under UL's Follow-Up Service.",
+   "src": "pdf-pdf-ul-approval-certificate-pdf"
+  },
+  {
+   "text": "UL permits the reproduction of the material contained in the Online Certification Directory subject",
+   "src": "pdf-pdf-ul-approval-certificate-pdf"
+  },
+  {
+   "text": "Enhanced searching capability for this category can be found in UL's iQ Family of Databases",
+   "src": "pdf-pdf-ul-approval-certificate-pdf"
+  },
+  {
+   "text": "(iq.ul.com).",
+   "src": "pdf-pdf-ul-approval-certificate-pdf"
+  },
+  {
+   "text": "ISO 9001-2015 - certified",
+   "src": "quality-policy-html"
+  },
+  {
+   "text": "UL File No - E240968",
+   "src": "quality-policy-html"
+  },
+  {
+   "text": "IATF 16949 - In Process.",
+   "src": "quality-policy-html"
+  }
+ ]
+}

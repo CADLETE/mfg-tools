@@ -1,0 +1,651 @@
+{
+ "supplier": {
+  "id": "as-r-circuits",
+  "name": "AS&R Circuits India Pvt. Ltd.",
+  "basis": "extracted",
+  "website": "https://ascrpcb.com",
+  "comment": null,
+  "sources": {
+   "about-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "24a97f73f6d7a3033409dd2820a22276667b2e8a3ba87be4e68a9161b3dc1280",
+    "status": 200,
+    "textLines": 17,
+    "url": "https://www.ascrpcb.com/about-us/"
+   },
+   "design-services": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1239c480c866ed0f269ced904a03f4fdb3220dd8b0bbae39987681e6470732a2",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://www.ascrpcb.com/design-services/"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7f6dbab92990b4e5b8655dc8b0d68071455ef5327410d86ee9732c4c1f4f5e6c",
+    "status": 200,
+    "textLines": 84,
+    "url": "https://www.ascrpcb.com/services/rf-test-capabilities"
+   },
+   "online-dfm": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3e094cb9d5a84b78cb11b00267cc2dc6f38982c21ca3b10d70f32f4060c395cf",
+    "status": 200,
+    "textLines": 7,
+    "url": "https://www.ascrpcb.com/online-dfm/"
+   },
+   "pcb-manufacturer-berkshire": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "23b233ad2454e183c5f2e1b375903cb9062fcc06facb5f4fc850408334dbbc63",
+    "status": 200,
+    "textLines": 37,
+    "url": "https://www.ascrpcb.com/pcb-manufacturer-berkshire/"
+   },
+   "pcb-manufacturer-buckingham": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9b5ae930d91ef0f3875b1cc28313732789bc92a9d65d5fcd8fd81a374aadfb27",
+    "status": 200,
+    "textLines": 39,
+    "url": "https://www.ascrpcb.com/pcb-manufacturer-buckingham/"
+   },
+   "pcb-manufacturer-london": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "612ff249558bd891d836f252446d41a5f34343d0f0e98415ba1b97f2f73c96b5",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://www.ascrpcb.com/pcb-manufacturer-london/"
+   },
+   "pcb-manufacturer-surrey": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8988e5fb6ff51cfab51a383865dbde146e492c456b5df2309cfe77f059b0756d",
+    "status": 200,
+    "textLines": 38,
+    "url": "https://www.ascrpcb.com/pcb-manufacturer-surrey/"
+   },
+   "products-ceramic-pcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1d9c4918500ed267f4ac67a2af9553511ac5cd2b2a874239b5c83f1fd42ccf53",
+    "status": 200,
+    "textLines": 6,
+    "url": "https://www.ascrpcb.com/products/ceramic-pcb/"
+   },
+   "products-digital": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5385b9fbbd71ea2523f8707c3c65f3f6a07d60e2c289861a7b1f51f7db68696e",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://www.ascrpcb.com/products/digital/"
+   },
+   "products-double-layer-pcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d50a276db6b5e19e860dfca8e197906b4bd7b45fbd3d42f06f5c591b4f34c771",
+    "status": 200,
+    "textLines": 14,
+    "url": "https://www.ascrpcb.com/products/double-layer-pcb/"
+   },
+   "products-flexible-pcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d2378de9af36fbef7374b193e1ea7284525367edaf14499dabd5dd18c578537b",
+    "status": 200,
+    "textLines": 18,
+    "url": "https://www.ascrpcb.com/products/flexible-pcb/"
+   },
+   "products-metal-clad": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fbc5cdf1a1a37ae38f9b0d2115fafa5d165832c6e2e2dd09cf35244b0e270241",
+    "status": 200,
+    "textLines": 7,
+    "url": "https://www.ascrpcb.com/products/metal-clad/"
+   },
+   "products-multi-layer-pcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ad3fd0e0f291512ff66bd89ee97b4da283172d407e5696cf60cd98fccc78c539",
+    "status": 200,
+    "textLines": 22,
+    "url": "https://www.ascrpcb.com/products/multi-layer-pcb/"
+   },
+   "products-rf-metal-backed": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "26aeea90c61e664fd20ca55dc10f98f7f1d44e1bbeedc256bbbfdc83cc08b526",
+    "status": 200,
+    "textLines": 23,
+    "url": "https://www.ascrpcb.com/products/rf-metal-backed/"
+   },
+   "products-rf-microwave": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7d41505bc6735da389f9801aa9e124c514d3668eb6a557e7432e89d59ff4e2d8",
+    "status": 200,
+    "textLines": 34,
+    "url": "https://www.ascrpcb.com/products/rf-microwave/"
+   },
+   "products-rf-rigid-flex": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7e856e9654423dffe2de7e23e63435fd05ca0c502ed3d857b070179159b150ae",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://www.ascrpcb.com/products/rf-rigid-flex/"
+   },
+   "products-single-layer-pcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "82b5b2a04197f749d5ffe14ebf9c0826c982c9cb9511990d1a9626536335feee",
+    "status": 200,
+    "textLines": 14,
+    "url": "https://www.ascrpcb.com/products/single-layer-pcb/"
+   },
+   "products-special-pcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6f12a1f0c6b872b32ef44309294227e2630552cd746e5d35b72605097a6f0891",
+    "status": 200,
+    "textLines": 6,
+    "url": "https://www.ascrpcb.com/products/special-pcb/"
+   },
+   "products": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "db3bc30c703261f781864fe51c70dd4d58fbe3d8819737d6000dc423664dbe74",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://www.ascrpcb.com/products/"
+   },
+   "reach-to-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "549b4b1b1f75f09266864b24d820b4e6386e2d61f9c3aa67da5fdafad6d75c1b",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://www.ascrpcb.com/reach-to-us/"
+   },
+   "request-a-quote": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "316a68202643cd84fda749e7ab4731cb6090a2b4a5684544e550365a748c9707",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://www.ascrpcb.com/request-a-quote/"
+   },
+   "services-consulting": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f0c1e9d1917b4294405307f7e386ebf40ce8b901868ab8d77e635840400a142c",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://www.ascrpcb.com/services/consulting/"
+   },
+   "services-machinining": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "da1f24683f4eed1bb34dd91a60c4fde25eb035bc0f396016944e21b82102449c",
+    "status": 200,
+    "textLines": 6,
+    "url": "https://www.ascrpcb.com/services/machinining/"
+   },
+   "services-supply-chain": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "16256d1fb2093d235a034a7a786c1219e9bafb0586c6ca18a7f585f75c750b0d",
+    "status": 200,
+    "textLines": 22,
+    "url": "https://www.ascrpcb.com/services/supply-chain/"
+   },
+   "services": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9f1ec2c928f33ba29df066d44f3d0da337fde575e4d1e313531600a547a45f2d",
+    "status": 200,
+    "textLines": 6,
+    "url": "https://www.ascrpcb.com/services/"
+   },
+   "support-customer-service": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "520290c3a45838d24c1fd8e3e31beb35d6185fe9b41fc399d50ad306b847a869",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://www.ascrpcb.com/support/customer-service/"
+   },
+   "support-sales-team": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "275bb1d27a91380beff97870b85aa0771f6c77d2ca66f9bcc2af2485297ef7a4",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://www.ascrpcb.com/support/sales-team/"
+   },
+   "support": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d18f39a060055ef8614abf657303603a3dfa3ce28d239a0ef54345a54c8e0087",
+    "status": 200,
+    "textLines": 6,
+    "url": "https://www.ascrpcb.com/support/"
+   },
+   "technology-capabilities": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "88b485b0758328a7a494a78760da54a9f55aac0722cba4409d8f91bf3214db38",
+    "status": 200,
+    "textLines": 55,
+    "url": "https://www.ascrpcb.com/technology/capabilities/"
+   },
+   "technology-materials": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "383a010c7cd877e2e28532faff2fe0d7f232996c82b7d764bce9ca8c8c551f53",
+    "status": 200,
+    "textLines": 23,
+    "url": "https://www.ascrpcb.com/technology/materials/"
+   },
+   "technology": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "eb9b8edabd793651cd32cb0bb04f9bc524db51e0f58b886fd4aa8180f8d0b71f",
+    "status": 200,
+    "textLines": 14,
+    "url": "https://www.ascrpcb.com/technology/"
+   },
+   "webinars": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ccaf8f05d85688037ba8295457deb711fe756b85e8533b6a4830630e409545b9",
+    "status": 200,
+    "textLines": 342,
+    "url": "https://www.ascrpcb.com/webinars/"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided"
+  ],
+  "ASM-015": "0201",
+  "ASM-016": [
+   "0201 package supported"
+  ],
+  "ASM-029": [
+   "Lead-free process (SAC305 or similar)"
+  ],
+  "CO-004": 1988,
+  "CO-021": [
+   "REACH compliant"
+  ],
+  "FAB-001": 1,
+  "FAB-002": 56,
+  "FAB-004": [
+   "FR4 high Tg (170 C or above)",
+   "Halogen-free FR4"
+  ],
+  "FAB-005": [
+   "Rogers / PTFE high-frequency laminates",
+   "Aluminium metal core PCB (MCPCB)",
+   "Polyimide flex PCB",
+   "Rigid-flex PCB",
+   "Ceramic PCB"
+  ],
+  "FAB-015": 0.2,
+  "FAB-016": 3.2,
+  "FAB-017": [
+   "3.2 mm"
+  ],
+  "FAB-020": [
+   "0.5 oz",
+   "1 oz",
+   "2 oz",
+   "3 oz",
+   "4 oz"
+  ],
+  "FAB-022": 4.0,
+  "FAB-024": [
+   "Controlled impedance",
+   "Gold fingers",
+   "Castellated holes (plated half-holes)",
+   "Plated edges"
+  ],
+  "FAB-026": 0.076,
+  "FAB-027": 0.064,
+  "FAB-034": 0.15,
+  "FAB-050": [
+   "Blind vias",
+   "Buried vias",
+   "Laser microvias"
+  ],
+  "FAB-055": [
+   "HASL / lead-free",
+   "ENIG (immersion gold)",
+   "OSP",
+   "Immersion silver",
+   "Immersion tin",
+   "Hard gold (edge connectors)"
+  ],
+  "FAB-067": 10,
+  "SRC-001": [
+   "Turnkey (you buy all components)"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-flexible-pcb",
+     "quote": "SMT and thru hole assembly services."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-flexible-pcb",
+     "quote": "SMT and thru hole assembly services."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-flexible-pcb",
+     "quote": "Package sizes down to 0201 & .4mm pitch."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-flexible-pcb",
+     "quote": "Package sizes down to 0201 & .4mm pitch."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-029": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-double-layer-pcb",
+     "quote": "Surface finish of Solder leveling / Lead free hot air leveling / Chemical Tin / Chemical Gold."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "ASC is a premier PCB manufacturing company established in 1988 and has a manufacturing facility in USA."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "reach-to-us",
+     "quote": "Reach to Us - AS&R Circuits India Pvt."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Single Layer PCB"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "FR-4,Single Layer,Double Layer and Multi Layers up to 56 Layers"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-digital",
+     "quote": "– FR-4, High Tg FR-4, Polyimide, Low loss / High-speed Materials."
+    },
+    {
+     "src": "technology-capabilities",
+     "quote": "ROW: Available Laminate Material | CEM-3, FR-4 (High TG,High CTI,Halogen Free,High Frequency), PET, Ceramic Base, Metal Core Flex cyanate Easter &"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "ASC’s core strengths are RF / Microwave, Flex, Rigid-Flex, Metal-backed,Metal Core, High Speed Digital and"
+    },
+    {
+     "src": "about-us",
+     "quote": "ASC’s core strengths are RF / Microwave, Flex, Rigid-Flex, Metal-backed,Metal Core, High Speed Digital and HDI PCBs."
+    },
+    {
+     "src": "about-us",
+     "quote": "),RF/microwave, RF/microwave metal-backed, hybrid, flex, and rigid-flex PCBs for the medical, automotive,industrial, defense, and aerospace"
+    },
+    {
+     "src": "products-ceramic-pcb",
+     "quote": "Ceramic PCB"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-double-layer-pcb",
+     "quote": "Thickness of 0.2 to 3.2mm (with finish copper of 3 oz)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-double-layer-pcb",
+     "quote": "Thickness of 0.2 to 3.2mm (with finish copper of 3 oz)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-017": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-double-layer-pcb",
+     "quote": "Thickness of 0.2 to 3.2mm (with finish copper of 3 oz)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-020": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "technology-capabilities",
+     "quote": "ROW: Width/Space(Min) | Copper weight upto 0.5OZ | 0.06mm"
+    },
+    {
+     "src": "technology-capabilities",
+     "quote": "ROW: Copper weight upto 0.5-1OZ | 0.075mm"
+    },
+    {
+     "src": "products-single-layer-pcb",
+     "quote": "Thickness of 0.2 to 3.2mm (with finish copper of 2 oz)"
+    },
+    {
+     "src": "products-double-layer-pcb",
+     "quote": "Thickness of 0.2 to 3.2mm (with finish copper of 3 oz)"
+    },
+    {
+     "src": "technology-capabilities",
+     "quote": "ROW: Base Copper Thickness | 1/4 -2OZ | 1/4-2OZ for flex, 1/4-4OZ for rigid"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-022": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "technology-capabilities",
+     "quote": "ROW: Base Copper Thickness | 1/4 -2OZ | 1/4-2OZ for flex, 1/4-4OZ for rigid"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-digital",
+     "quote": "boards on a daily basis with blind / buried vias, controlled impedance, conductive and non-conductive via fill, edge plating and"
+    },
+    {
+     "src": "products-single-layer-pcb",
+     "quote": "dealing in single sided Nickel tab PCBs, Conductive carbon PCBs, and Gold finger PCBs and impendence Control board A single-layer or single-sided PCB"
+    },
+    {
+     "src": "products-digital",
+     "quote": "impedance, conductive and non-conductive via fill, edge plating and castellations."
+    },
+    {
+     "src": "products-digital",
+     "quote": "vias, controlled impedance, conductive and non-conductive via fill, edge plating and castellations."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-026": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "technology-capabilities",
+     "quote": "ROW: Min. Line Width/Space | 3/3 mil | 3/ 2.5mil"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-027": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "technology-capabilities",
+     "quote": "ROW: Min. Line Width/Space | 3/3 mil | 3/ 2.5mil"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-034": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "technology-capabilities",
+     "quote": "ROW: Hole(Min) | Drill | 0.15mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-050": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-digital",
+     "quote": "We manufacture boards on a daily basis with blind / buried vias, controlled impedance, conductive and non-conductive via fill, edge"
+    },
+    {
+     "src": "products-digital",
+     "quote": "We manufacture boards on a daily basis with blind / buried vias, controlled impedance, conductive and non-conductive via fill,"
+    },
+    {
+     "src": "about-us",
+     "quote": "Flex, Rigid-Flex, Metal-backed,Metal Core, High Speed Digital and HDI PCBs."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-double-layer-pcb",
+     "quote": "Surface finish of Solder leveling / Lead free hot air leveling / Chemical Tin / Chemical Gold."
+    },
+    {
+     "src": "products-flexible-pcb",
+     "quote": "makes Flexible PCBs with Immersion Silver, Immersion gold and OSP."
+    },
+    {
+     "src": "products-rf-rigid-flex",
+     "quote": "Electro-less Nickel immersion gold, Tin Platting, Immersion Silver, Immersion Tin,OSP and Hard Gold."
+    },
+    {
+     "src": "products-rf-rigid-flex",
+     "quote": "gold, Tin Platting, Immersion Silver, Immersion Tin,OSP and Hard Gold."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-067": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "technology-capabilities",
+     "quote": "ROW: Impedance Control | 10% ohm | 5% ohm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "design-services",
+     "quote": "skill set to handle a wide range of product applications, including turnkey: specific design service support, integration, product testing and"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

@@ -1,0 +1,622 @@
+{
+ "supplier": {
+  "id": "confluence-circuits",
+  "name": "Confluence Circuits Pvt Ltd",
+  "basis": "extracted",
+  "website": "https://confluencecircuits.in",
+  "comment": null,
+  "sources": {
+   "bga-rework-station-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0d251e0c3e19f737672b9306431a8af1431c879ae761aa11b06528cda36bdc9e",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://www.confluencecircuits.in/bga-rework-station.html"
+   },
+   "capacitor-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5a7d26e4eb3eeef592e8186f414fef3690a9690f612569b5ab9911d61cccdfdf",
+    "status": 200,
+    "textLines": 33,
+    "url": "https://www.confluencecircuits.in/capacitor.html"
+   },
+   "circuit-board-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "45afbfdba765303aed127a081fc6c2f2fd88b934b284e4d64815ed717f1a99a7",
+    "status": 200,
+    "textLines": 58,
+    "url": "https://www.confluencecircuits.in/circuit-board.html"
+   },
+   "circular-connectors-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8fe050a49078166d0a260f66ece3354bb28e5cd862bdfffef59be22e91e9e86b",
+    "status": 200,
+    "textLines": 18,
+    "url": "https://www.confluencecircuits.in/circular-connectors.html"
+   },
+   "development-boards-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "14fccef8df7f88d35da52d725e949262b2cfe5db9e3b44f3c051c45a9659132f",
+    "status": 200,
+    "textLines": 15,
+    "url": "https://www.confluencecircuits.in/development-boards.html"
+   },
+   "electronic-appliances-circuit-boards-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6d8c258c87a3da13034ad045b633f9404279df23bf5c2e838cf534d7b3316dd8",
+    "status": 200,
+    "textLines": 23,
+    "url": "https://www.confluencecircuits.in/electronic-appliances-circuit-boards.html"
+   },
+   "electronic-components-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7bfc88801592237eef91dbc5715ac8b10b5a43d53e3d21f2b8c083e7952086a2",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.confluencecircuits.in/electronic-components.html"
+   },
+   "electronic-development-boards-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0ed0efd3d326da285b116fa60d154727dae53931aa47a2d09cc7a5b7a643cdb9",
+    "status": 200,
+    "textLines": 5,
+    "url": "https://www.confluencecircuits.in/electronic-development-boards.html"
+   },
+   "enquiry-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "61547178da170bc7d6dd2e6e8e2009e29f7e7b8d1cde74c42fe95063c371036d",
+    "status": 200,
+    "textLines": 5,
+    "url": "https://www.confluencecircuits.in/enquiry.html"
+   },
+   "gsm-gprs-module-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2295fe7e45c7cdf1e17568e65127cabd7b893c8ba4c6f66b96ccc12728eebcd0",
+    "status": 200,
+    "textLines": 22,
+    "url": "https://www.confluencecircuits.in/gsm-gprs-module.html"
+   },
+   "gsm-module-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2500fe28efb01a25cf60298cd1a9b05499b508c4b957a9adbda351a4e050fed1",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.confluencecircuits.in/gsm-module.html"
+   },
+   "havells-led-tube-light-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "67c47e148a0ed5c8e9185f56a90b250b9cc049f1ebdbd56157f6aacffc630474",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://www.confluencecircuits.in/havells-led-tube-light.html"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "741756dd833136b49166aac3a3707ddd6b1f0569bbf8eb3fff10eff997e9092e",
+    "status": 200,
+    "textLines": 110,
+    "url": "https://www.confluencecircuits.in/pcb-assembly-services.html"
+   },
+   "ic-chip-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2feb3901cfefd3faf11313b601d7636ac9e86d44cbe52d409821b9d4c70a1c52",
+    "status": 200,
+    "textLines": 143,
+    "url": "https://www.confluencecircuits.in/ic-chip.html"
+   },
+   "integrated-circuits-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "37abe176cec7584b4b42a624c7e63b6fbb941ef1d373c5da828795a2bedb8bc7",
+    "status": 200,
+    "textLines": 214,
+    "url": "https://www.confluencecircuits.in/integrated-circuits.html"
+   },
+   "led-string-light-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bd19eb767308c7d7084ebafbe1810f83cfb7acaff01d7839480bb116f4d164c4",
+    "status": 200,
+    "textLines": 24,
+    "url": "https://www.confluencecircuits.in/led-string-light.html"
+   },
+   "metal-core-pcb-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a348ea485e16b7a15ed8a64111b052bc2148fb28d44c9beff788c330928915dc",
+    "status": 200,
+    "textLines": 20,
+    "url": "https://www.confluencecircuits.in/metal-core-pcb.html"
+   },
+   "microchip-microcontroller-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "56b475683e268153e83cd286d558c15de8fc106a8ba241662214285bec67478f",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.confluencecircuits.in/microchip-microcontroller.html"
+   },
+   "microchips-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d7e514394498727808a9b720bbef292f02d79b1bc7735dd11004ab76d3b86dd4",
+    "status": 200,
+    "textLines": 5,
+    "url": "https://www.confluencecircuits.in/microchips.html"
+   },
+   "microcontroller-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a2458b4ba748a22c4183fc831c5c806827b6664eb7c7a99ac50613c32685f733",
+    "status": 200,
+    "textLines": 172,
+    "url": "https://www.confluencecircuits.in/microcontroller.html"
+   },
+   "moc3083m-on-optocouplers-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9bacea89138541e05a4e7c17e439526280f13f48a638658282ad04a60aaf9fc1",
+    "status": 200,
+    "textLines": 5,
+    "url": "https://www.confluencecircuits.in/moc3083m-on-optocouplers.html"
+   },
+   "mosfet-transistors-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "afdad2b0a627ce2955f6c154291f7dc6d0b9254cb4ad45451e4ab8224d5e7c8c",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://www.confluencecircuits.in/mosfet-transistors.html"
+   },
+   "motion-sensor-light-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3fb5eceea98f14f15abf0b737f24b03ac2c3cf131553d19007b15649ba797179",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://www.confluencecircuits.in/motion-sensor-light.html"
+   },
+   "new-items-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "765edc542fe9b7b2f8c08d0d62056d82eecf9c28f6c9f282547a6567da4ae328",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://www.confluencecircuits.in/new-items.html"
+   },
+   "pcb-designing-service-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e544b224a1828f4f6b37f49fe63ccff3088d6bd19bc0df36215530e99de4de75",
+    "status": 200,
+    "textLines": 76,
+    "url": "https://www.confluencecircuits.in/pcb-designing-service.html"
+   },
+   "photos-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3af1afc167f8dc14e87135715e16d3a60dafbc7d3779255a3d6a794d43d4fd73",
+    "status": 200,
+    "textLines": 114,
+    "url": "https://www.confluencecircuits.in/photos.html"
+   },
+   "power-amplifier-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "50219b422285cba679ab120aa3ccc24ed09ea39eccf5b7d40afa80bb767e0049",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://www.confluencecircuits.in/power-amplifier.html"
+   },
+   "power-ic-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a17d1599f2293d047edf6b1a335f4607e07f271ef4933002406f712dd9fdc595",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.confluencecircuits.in/power-ic.html"
+   },
+   "power-modules-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "93dbee2376f2de5740af7e2d8afa91b765dcb92a938cd038a9ac4725cf2db377",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.confluencecircuits.in/power-modules.html"
+   },
+   "power-semiconductors-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "918e02e658afae18d41fee9e910161f79777a12a0c95b56da55206656af3ebe0",
+    "status": 200,
+    "textLines": 18,
+    "url": "https://www.confluencecircuits.in/power-semiconductors.html"
+   },
+   "products-and-services-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4460c17efcd53e9f3e1cd4e5762ebf4ebff48abb06ce0b91531e6c08f3500e0b",
+    "status": 200,
+    "textLines": 123,
+    "url": "https://www.confluencecircuits.in/products-and-services.html"
+   },
+   "profile-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "06184f4cd703d9b62459b403fa460198712a72f2364384ea8849995c864b03d4",
+    "status": 200,
+    "textLines": 36,
+    "url": "https://www.confluencecircuits.in/profile.html"
+   },
+   "programmable-ic-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "aac2c589d92090149e38911872355318bfa5d7e12ee85f0927d9c5114c321356",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://www.confluencecircuits.in/programmable-ic.html"
+   },
+   "rectifiers-diodes-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "291ccd210b2a5a1889e0fbf4f3163a00f783bf3a7ef30d9c44819f99679bcef4",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://www.confluencecircuits.in/rectifiers-diodes.html"
+   },
+   "rectifiers-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "67e2c72845d310e7d25f3a1e8c8fe04a7b2049ed0a375b2d32c225debbab5743",
+    "status": 200,
+    "textLines": 5,
+    "url": "https://www.confluencecircuits.in/rectifiers.html"
+   },
+   "schottky-diode-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e1400d814a58a176a4028072e2cfc36db7c833c3ec8492b9229d775072dacd63",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.confluencecircuits.in/schottky-diode.html"
+   },
+   "screen-printing-machine-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "413951a5d85e8fa0371212802b02e7cc1934e98b246239249fe71003cb33c9bc",
+    "status": 200,
+    "textLines": 14,
+    "url": "https://www.confluencecircuits.in/screen-printing-machine.html"
+   },
+   "semiconductor-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a3966eb36fb5552cd7b34f2d535f008501ce0ba5d49d6c98aa17dbfa6e8d259c",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://www.confluencecircuits.in/semiconductor.html"
+   },
+   "semiconductors-device-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "419e3203a241b73dece72016665d07946f06c850c29ef67daed2ce2d089741e9",
+    "status": 200,
+    "textLines": 5,
+    "url": "https://www.confluencecircuits.in/semiconductors-device.html"
+   },
+   "sitemap-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bb4a057a07c1006fb8fca6995f6248ec56b10128f3f52e7829a015c5d591c4a8",
+    "status": 200,
+    "textLines": 123,
+    "url": "https://www.confluencecircuits.in/sitemap.html"
+   },
+   "testimonial-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5a5c548ab6501c65684364a397ce2485c8c93a543274fe7a7654b26592dee657",
+    "status": 200,
+    "textLines": 111,
+    "url": "https://www.confluencecircuits.in/testimonial.html"
+   },
+   "transistors-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2e212070058a628b8d2e4c15f5445302f61eeb0411d2c68f91e472f5d8a2023e",
+    "status": 200,
+    "textLines": 5,
+    "url": "https://www.confluencecircuits.in/transistors.html"
+   },
+   "vision-inspection-system-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cb99dd469c4d742ca8819b529d9a0af8bf29816ad88e121025bc9b7b471eaf76",
+    "status": 200,
+    "textLines": 15,
+    "url": "https://www.confluencecircuits.in/vision-inspection-system.html"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "Through-hole (THT) assembly",
+   "BGA assembly"
+  ],
+  "ASM-016": [
+   "QFP / TQFP / LQFP"
+  ],
+  "ASM-029": [
+   "Vapour-phase reflow"
+  ],
+  "ASM-031": [
+   "ESD-controlled production area"
+  ],
+  "ASM-032": [
+   "MCU programming / firmware flashing",
+   "BGA rework and reballing",
+   "Serial number / label marking"
+  ],
+  "ASM-033": 1,
+  "CO-021": [
+   "ISO 9001",
+   "RoHS compliant process"
+  ],
+  "FAB-001": 1,
+  "FAB-005": [
+   "Aluminium metal core PCB (MCPCB)",
+   "Rigid-flex PCB"
+  ],
+  "FAB-017": [
+   "0.8 mm",
+   "1.2 mm",
+   "1.6 mm",
+   "2.0 mm"
+  ],
+  "FAB-020": [
+   "1 oz"
+  ],
+  "FAB-022": 1.0,
+  "FAB-024": [
+   "Controlled impedance"
+  ],
+  "FAB-034": 0.1,
+  "FAB-058": [
+   "green"
+  ],
+  "QA-002": [
+   "Solder paste inspection (SPI)",
+   "2D X-ray inspection",
+   "Manual visual inspection under magnification"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronic-appliances-circuit-boards-html",
+     "quote": "include pcb circuit board, electronic circuit boards, through hole pcb assembly and pcb assembly."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "development-boards-html",
+     "quote": "ROW: Mounting Type | Surface Mount"
+    },
+    {
+     "src": "electronic-appliances-circuit-boards-html",
+     "quote": "products which include pcb circuit board, electronic circuit boards, through hole pcb assembly and pcb assembly."
+    },
+    {
+     "src": "bga-rework-station-html",
+     "quote": "Bga Rework Station - PCB Printing and Manufacturing Exporter & Service"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "ic-chip-html",
+     "quote": "ROW: Package Type | Lqfp 48"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-029": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-designing-service-html",
+     "quote": "ROW: Soldering Technology | Vapour Phase, Wave"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-031": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "integrated-circuits-html",
+     "quote": "$\\pm40\\text{ kV}$ ESD and"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "microchip-microcontroller-html",
+     "quote": "Its versatile peripherals, reliable performance, and easy programming make it a practical choice for a wide range of embedded-system"
+    },
+    {
+     "src": "bga-rework-station-html",
+     "quote": "Bga Rework Station - PCB Printing and Manufacturing Exporter & Service Provider"
+    },
+    {
+     "src": "gsm-gprs-module-html",
+     "quote": "metallic texture, better heat dissipation capability and durable label information, which makes it ideally suited for automation"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-033": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "new-items-html",
+     "quote": "adjustable pot, bourns 3590s-2-201l and smd crystal oscillator (no moq)."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-designing-service-html",
+     "quote": "ROW: Certifications | ISO 9001, RoHS Compliant"
+    },
+    {
+     "src": "integrated-circuits-html",
+     "quote": "ROW: RoHS Status | RoHS Compliant"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "bga-rework-station-html",
+     "quote": "ROW: Type of PCB | Single Sided PCB"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Metal Core Pcb"
+    },
+    {
+     "src": "pcb-designing-service-html",
+     "quote": "ROW: PCB Type | Rigid Flex, Single Layer, Double Layer, Multilayer"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-017": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "metal-core-pcb-html",
+     "quote": "ROW: Thickness | 0.8mm"
+    },
+    {
+     "src": "circuit-board-html",
+     "quote": "ROW: Thickness | 1.2 mm"
+    },
+    {
+     "src": "circuit-board-html",
+     "quote": "ROW: Copper Thickness | 1.6 mm"
+    },
+    {
+     "src": "havells-led-tube-light-html",
+     "quote": "ROW: Board Thickness | 2.0mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-020": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "havells-led-tube-light-html",
+     "quote": "ROW: Copper Thickness | 1 oz"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-022": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "havells-led-tube-light-html",
+     "quote": "ROW: Copper Thickness | 1 oz"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "power-amplifier-html",
+     "quote": "ROW: Impedance | 4 ohm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-034": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "havells-led-tube-light-html",
+     "quote": "ROW: Min Hole Size | 0.1mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-058": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "havells-led-tube-light-html",
+     "quote": "ROW: Solder Mask | Green"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "ic-chip-html",
+     "quote": "ROW: Interface | SPI"
+    },
+    {
+     "src": "pcb-designing-service-html",
+     "quote": "ROW: Testing Service | X-Ray, Visual Inspection"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

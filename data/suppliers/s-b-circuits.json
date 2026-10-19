@@ -1,0 +1,184 @@
+{
+ "supplier": {
+  "id": "s-b-circuits",
+  "name": "S B Circuits",
+  "basis": "extracted",
+  "website": "https://sbcircuits.com",
+  "comment": null,
+  "sources": {
+   "about-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "101a10a10af7912a774197c2a8643aa2ac766bd65488a25a4b7e688ce633c5e2",
+    "status": 200,
+    "textLines": 43,
+    "url": "https://sbcircuits.com/about-us/"
+   },
+   "contact-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c236ba3bc7aabac8d776e90fbd27de9f47d904195429883155343dea65d5dcee",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://sbcircuits.com/contact-us/"
+   },
+   "hello-world-replytocom-1": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2a6848fe4b33948fcff590acfaa549f7ca02123cd71f0ab2c526927fba5a5b08",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://sbcircuits.com/hello-world/?replytocom=1"
+   },
+   "hello-world": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "54325e7053f8afc4ca6284f72519b288f5439316f19ad80c2643edddb56b77e7",
+    "status": 200,
+    "textLines": 15,
+    "url": "https://sbcircuits.com/hello-world/"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9a0f806ceb649d69201bf824b07e43d15089a94f8f95630ce209b2b921f62919",
+    "status": 200,
+    "textLines": 95,
+    "url": "https://sbcircuits.com/pcb-assembly"
+   },
+   "industries": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9f0c95de9d5b37adac38786726e59c86e3cb5eb403a11867e04ed5dd0a68567c",
+    "status": 200,
+    "textLines": 46,
+    "url": "https://sbcircuits.com/industries/"
+   },
+   "order": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8e4e42f97a8f05a6beebe5da552030ae03dc82106f073aa511d1e60c4060d6f2",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://web.sbcircuits.com/order"
+   },
+   "pcb-fabrication": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a96f475c4e77929bc280238b0d84ffd8309c323f03e49eae1e6f0ffdece0467c",
+    "status": 200,
+    "textLines": 65,
+    "url": "https://sbcircuits.com/pcb-fabrication/"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "CO-021": [
+   "UL certified PCB (UL file number in Notes)",
+   "REACH compliant"
+  ],
+  "FAB-001": 2,
+  "FAB-002": 22,
+  "FAB-005": [
+   "Polyimide flex PCB"
+  ],
+  "FAB-024": [
+   "Controlled impedance"
+  ],
+  "FAB-034": 0.3,
+  "FAB-050": [
+   "Blind vias",
+   "Buried vias"
+  ],
+  "FAB-082": [
+   "V-score (V-cut) offered"
+  ]
+ },
+ "detail": {
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "ROW: UL approved | Yes | No"
+    },
+    {
+     "src": "pcb-fabrication",
+     "quote": "Reach us at info@sbcircuit.com for support."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "We specialize in 2 layer to 6 layer rigid PCBs with standard 4-layer and 6-layer stackups."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "ROW: Layer Count | 2/4/6 Layers | 4-22 Layers"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "Flexible PCB"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "ROW: Impedance | Yes | Yes"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-034": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "ROW: Minimum drill diameter | 0.3mm | 0.15mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-050": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "ROW: Blind and buried vias | Not supported | Sequential build up supported"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-082": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "ROW: V-Groove | No | Yes | No"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

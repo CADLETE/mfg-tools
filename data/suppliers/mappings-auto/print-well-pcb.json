@@ -1,0 +1,266 @@
+{
+ "supplier": "print-well-pcb",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 16 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "SMT double-sided"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Surface Mount Technology (SMT) Assembly"
+    },
+    {
+     "src": "products-double-sided-pth-pcb-html",
+     "quote": "Today the double sided printed circuit board technology remains the workhorse of the"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-004",
+   "value": 2008,
+   "evidence": [
+    {
+     "src": "about-us-html",
+     "quote": "Printwell PCB Established in the year 2008 at Gandhinagar, Gujarat, India."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "RoHS compliant process"
+   ],
+   "evidence": [
+    {
+     "src": "about-us-html",
+     "quote": "they meet international standards such as IPC-A-600, IPC-A-610, and RoHS compliance."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "home-html",
+     "quote": "development, and manufacturing of a wide range of PCBs, from simple single-sided boards to complex high-density interconnect (HDI) boards."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Rogers / PTFE high-frequency laminates",
+    "Polyimide flex PCB"
+   ],
+   "evidence": [
+    {
+     "src": "facility-tour-html",
+     "quote": "ROW: Heater Capacity | : | 2000 W (Teflon Coats)"
+    },
+    {
+     "src": "about-us-html",
+     "quote": "PCB, Double Side PCB, PTH and NON-PTH PCB, FR2/FR4/CEM material PCB, Flexible circuits, PCB Designing & Art work."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-009",
+   "value": 550.0,
+   "evidence": [
+    {
+     "src": "capability-html",
+     "quote": "ROW: Maximum board size | 450 mm x 550 mm | 450 mm x 550 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-010",
+   "value": 450.0,
+   "evidence": [
+    {
+     "src": "capability-html",
+     "quote": "ROW: Maximum board size | 450 mm x 550 mm | 450 mm x 550 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-015",
+   "value": 0.2,
+   "evidence": [
+    {
+     "src": "facility-tour-html",
+     "quote": "ROW: Board Thickness | : | 0.2 mm to 5 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-016",
+   "value": 5.0,
+   "evidence": [
+    {
+     "src": "facility-tour-html",
+     "quote": "ROW: Board Thickness | : | 0.2 mm to 5 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-020",
+   "selected": [
+    "4 oz"
+   ],
+   "evidence": [
+    {
+     "src": "capability-html",
+     "quote": "ROW: Maximum outer layer copper thickness | 4Oz (100 microns) | 4Oz (100 microrns)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-021",
+   "selected": [
+    "2 oz"
+   ],
+   "evidence": [
+    {
+     "src": "capability-html",
+     "quote": "ROW: maximum inner layer copper thickness | 2Oz (35 MICRONS) | 2Oz (35 microrns)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-022",
+   "value": 4.0,
+   "evidence": [
+    {
+     "src": "capability-html",
+     "quote": "ROW: Maximum outer layer copper thickness | 4Oz (100 microns) | 4Oz (100 microrns)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-023",
+   "value": 2.0,
+   "evidence": [
+    {
+     "src": "capability-html",
+     "quote": "ROW: maximum inner layer copper thickness | 2Oz (35 MICRONS) | 2Oz (35 microrns)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-034",
+   "value": 0.254,
+   "evidence": [
+    {
+     "src": "capability-html",
+     "quote": "ROW: Mimimum Plated hole size | 10 mils( 0.254mm) | 10 mils( 0.254mm)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-039",
+   "value": 1.0,
+   "evidence": [
+    {
+     "src": "capability-html",
+     "quote": "ROW: Aspect Ratio | 1:8"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-050",
+   "selected": [
+    "Laser microvias"
+   ],
+   "evidence": [
+    {
+     "src": "about-us-html",
+     "quote": "boards, Flexible Circuits, and High-Density Interconnect (HDI) boards, we offer a diverse product portfolio to meet varied"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "ENIG (immersion gold)"
+   ],
+   "evidence": [
+    {
+     "src": "capability-html",
+     "quote": "ROW: Single side | HAL, Lead Free HAL, ENIG, Lacquer"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-058",
+   "selected": [
+    "green",
+    "black",
+    "blue",
+    "red",
+    "white"
+   ],
+   "evidence": [
+    {
+     "src": "capability-html",
+     "quote": "ROW: Solder Mask colour | Green, White, Black, Blue ,Red"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-090",
+   "selected": [
+    "100% electrical test (flying probe or fixture)"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Advanced Electrical Testing"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

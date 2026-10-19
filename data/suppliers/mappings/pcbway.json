@@ -1,0 +1,1983 @@
+{
+ "supplier": "pcbway",
+ "comment": "Read from pcbway.com capability pages on 2026-10-17. Standard table, difficulty-tiered table, advanced page, assembly pages, stencil, flex and rigid-flex. The standard page and the advanced page disagree in places (maximum layers, maximum size); both numbers are in the notes.",
+ "answers": [
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "1-14 layers"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "FAB-002",
+   "value": 64,
+   "evidence": [
+    {
+     "src": "rigid-advanced",
+     "quote": "Max layer count | 64 layers"
+    }
+   ],
+   "basis": "stated",
+   "note": "Standard page: 1 to 14 layers. Difficulty table: up to 16 layers normal, 18 to 24 medium, 24 and above high difficulty. The advanced page claims 64."
+  },
+  {
+   "id": "FAB-003",
+   "selected": [
+    "1",
+    "2",
+    "4",
+    "6",
+    "8",
+    "10",
+    "12",
+    "14",
+    "16",
+    "18",
+    "20",
+    "22",
+    "24",
+    "26 to 32",
+    "More than 32"
+   ],
+   "evidence": [
+    {
+     "src": "rigid-advanced",
+     "quote": "Max layer count | 64 layers"
+    },
+    {
+     "src": "rigid",
+     "quote": "1-14 layers"
+    },
+    {
+     "src": "rigid-advanced",
+     "quote": "Number of Layers | General PCB board | 2-36 | 2-40 | 2-64"
+    }
+   ],
+   "basis": "derived",
+   "note": "Everything up to 14 layers is standard; 16 normal and 18 to 24 medium difficulty in the tiered table; beyond that on request."
+  },
+  {
+   "id": "FAB-004",
+   "selected": [
+    "FR4 standard Tg (130 to 140 C)",
+    "FR4 mid Tg (150 to 170 C)",
+    "FR4 high Tg (170 C or above)",
+    "Halogen-free FR4",
+    "High-CTI FR4 (600 V and above)",
+    "High-speed low-loss laminates (e.g. S1000-2M / Megtron)"
+   ],
+   "evidence": [
+    {
+     "src": "rigid-advanced",
+     "quote": "Medium Tg Halogen-free: | shengyi S1150G Halogen-free TG150"
+    },
+    {
+     "src": "rigid-advanced",
+     "quote": "General Tg FR4： | shengyi S1141"
+    },
+    {
+     "src": "rigid-advanced",
+     "quote": "High-Tg Halogen-free: | shengyi S1170G Halogen-free TG170"
+    },
+    {
+     "src": "rigid-advanced",
+     "quote": "High Halogen-free CTI"
+    },
+    {
+     "src": "rigid-advanced",
+     "quote": "High Tg FR4： | S1000-2， S1000-2M,IT180A"
+    },
+    {
+     "src": "rigid-advanced",
+     "quote": "High Speed( 1-5G) | MEG4"
+    }
+   ],
+   "basis": "derived"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Rogers / PTFE high-frequency laminates",
+    "Aluminium metal core PCB (MCPCB)",
+    "Copper core PCB",
+    "Polyimide flex PCB",
+    "Rigid-flex PCB",
+    "Ceramic PCB",
+    "Hybrid PCB (mixed materials in one stack-up)",
+    "PET (non-polyimide) flex"
+   ],
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "FR-4, Aluminum, Copper Base"
+    },
+    {
+     "src": "rigid-advanced",
+     "quote": "Base material | FR-4｜High Tg｜Halogen-free｜PTFE｜ Ceramic PCB (Scrap rate is too high) ｜Polyimide"
+    },
+    {
+     "src": "rigid",
+     "quote": "Rogers4 series + FR-4 mixed"
+    },
+    {
+     "src": "flex",
+     "quote": "polyester(PET)"
+    },
+    {
+     "src": "rigid-flex",
+     "quote": "Rigid-flex PCB Fabrication Service"
+    }
+   ],
+   "basis": "derived",
+   "note": "Ceramic is offered but the page warns the scrap rate is too high. Pure PTFE multilayer is not made (lamination temperature)."
+  },
+  {
+   "id": "FAB-006",
+   "selected": [
+    "Shengyi S1000H / S1000-2M",
+    "ITEQ",
+    "Panasonic Megtron",
+    "Nan Ya NP-140F / NP-155F / NP-175F",
+    "ITERA MT",
+    "Taconic",
+    "Isola (other)"
+   ],
+   "evidence": [
+    {
+     "src": "rigid-advanced",
+     "quote": "General Tg FR4： | shengyi S1141,Kingboard KB6160A"
+    },
+    {
+     "src": "rigid-advanced",
+     "quote": "High Tg FR4： | S1000-2， S1000-2M,IT180A"
+    },
+    {
+     "src": "rigid-advanced",
+     "quote": "MEG4"
+    },
+    {
+     "src": "rigid-advanced",
+     "quote": "Isola-FR408HR"
+    },
+    {
+     "src": "rigid-advanced",
+     "quote": "NP175FM(Nanya)"
+    },
+    {
+     "src": "rigid-advanced",
+     "quote": "I-Tera MT40(Isola)"
+    },
+    {
+     "src": "rigid-advanced",
+     "quote": "Taconic"
+    }
+   ],
+   "basis": "derived",
+   "note": "Brand level: Shengyi, ITEQ (IT-xxx), Isola, Panasonic Megtron (MEG4/6/7), Nanya, Isola I-Tera, Taconic. Kingboard (KB6160A/C) is also used but is not the form's KB-6164/6165 grade. Matching to the form's labels is by brand."
+  },
+  {
+   "id": "FAB-008",
+   "value": 3,
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "min 3*3mm"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "FAB-009",
+   "value": 1200,
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Single-sided PCB and double-sided PCB: 600*1200mm"
+    }
+   ],
+   "basis": "stated",
+   "note": "Standard page. The tiered table says 508 x 610 mm in the normal process and reviews anything above."
+  },
+  {
+   "id": "FAB-010",
+   "value": 600,
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Single-sided PCB and double-sided PCB: 600*1200mm"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "FAB-011",
+   "value": 1150,
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Multilayer PCB: 560*1150mm"
+    }
+   ],
+   "basis": "stated",
+   "note": "Standard page. Tiered table: 508 x 600 mm normal process."
+  },
+  {
+   "id": "FAB-012",
+   "value": 560,
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Multilayer PCB: 560*1150mm"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "FAB-013",
+   "value": 0.2,
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "±0.2mm for CNC routing"
+    }
+   ],
+   "basis": "stated",
+   "note": "Advanced page: +/-0.1 mm."
+  },
+  {
+   "id": "FAB-125",
+   "value": 0.1,
+   "evidence": [
+    {
+     "src": "rigid-advanced",
+     "quote": "Tolerance of the dimension size | | ±0.1mm"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "FAB-014",
+   "value": 0.75,
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "bow and twist≤0.75%"
+    }
+   ],
+   "basis": "stated",
+   "note": "Asymmetric boards 1.2%."
+  },
+  {
+   "id": "FAB-015",
+   "value": 0.2,
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "0.2-3.2mm"
+    }
+   ],
+   "basis": "stated",
+   "note": "Advanced page: 0.21 mm."
+  },
+  {
+   "id": "FAB-016",
+   "value": 3.2,
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "0.2-3.2mm"
+    }
+   ],
+   "basis": "stated",
+   "note": "Standard. Advanced page: up to 6.0 mm (6.3 in the tolerance table); 4.5 mm is 'medium difficulty' in the tiered table."
+  },
+  {
+   "id": "FAB-017",
+   "selected": [
+    "0.4 mm",
+    "0.6 mm",
+    "0.8 mm",
+    "1.0 mm",
+    "1.2 mm",
+    "1.6 mm",
+    "2.0 mm",
+    "2.4 mm",
+    "3.2 mm"
+   ],
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "0.2,0.4, 0.6, 0.8, 1.0, 1.2, 1.6, 2.0, 2.4, 2.6, 2.8, 3.0, 3.2mm"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "FAB-126",
+   "selected": [
+    "0.2 mm",
+    "2.8 mm"
+   ],
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "0.2,0.4, 0.6, 0.8, 1.0, 1.2, 1.6, 2.0, 2.4, 2.6, 2.8, 3.0, 3.2mm"
+    }
+   ],
+   "basis": "stated",
+   "note": "Also 2.6 and 3.0 mm, which the form does not list."
+  },
+  {
+   "id": "FAB-018",
+   "value": 10,
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Board Thickness Tolerance(t≥1.0mm) | - | ±10%"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "FAB-019",
+   "value": 0.1,
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Board Thickness Tolerance(t<1.0mm) | - | ±0.1mm"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "FAB-021",
+   "selected": [
+    "0.5 oz",
+    "1 oz",
+    "2 oz",
+    "3 oz or heavier"
+   ],
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "1oz/1.5oz/2oz/3oz/4oz"
+    },
+    {
+     "src": "rigid-advanced",
+     "quote": "Min base copper thickness | 1/3 OZ (12um)"
+    }
+   ],
+   "basis": "derived",
+   "note": "Inner copper 1 to 4 oz on request for 4 to 10 layer boards; advanced page to 8 oz."
+  },
+  {
+   "id": "FAB-025",
+   "selected": [
+    "20 degrees",
+    "30 degrees",
+    "45 degrees",
+    "60 degrees"
+   ],
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Bevel angle | 20°30°45°60°"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "FAB-026",
+   "value": 0.1,
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Min Trace |  | 0.1mm/4mil"
+    }
+   ],
+   "basis": "stated",
+   "note": "Local 3.5/3.5 mil in BGA areas; the advanced page claims 3 mil outer, 2 mil in parts."
+  },
+  {
+   "id": "FAB-027",
+   "value": 0.1,
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Min manufacturable spacing is 4mil(0.1mm)"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "FAB-028",
+   "value": 0.1,
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "The min width/spacing of inner layer"
+    }
+   ],
+   "basis": "stated",
+   "note": "18 micron copper 4/4 mil normal, 4/3.5 medium; 35 micron 4/5 mil normal."
+  },
+  {
+   "id": "FAB-029",
+   "value": 0.1,
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "The min width/spacing of inner layer"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "FAB-030",
+   "value": 0.18,
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "copper thickness 70um"
+    }
+   ],
+   "basis": "derived",
+   "note": "70 micron (2 oz): 7/8 mil outer normal process = 0.18 / 0.20 mm."
+  },
+  {
+   "id": "FAB-031",
+   "value": 0.25,
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "copper thickness 105um"
+    }
+   ],
+   "basis": "derived",
+   "note": "105 micron (3 oz): 10/12 mil outer normal process = 0.25 / 0.30 mm."
+  },
+  {
+   "id": "FAB-032",
+   "value": 20,
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "width tolerance:≥±20%"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "FAB-033",
+   "selected": [
+    "3.5 / 3.5",
+    "4 / 4",
+    "5 / 5",
+    "6 / 6",
+    "8 / 8",
+    "Above 8 / 8"
+   ],
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Min Spacing"
+    },
+    {
+     "src": "rigid",
+     "quote": "Min Trace |  | 0.1mm/4mil"
+    },
+    {
+     "src": "rigid",
+     "quote": "Local 3.5/3.5mil"
+    }
+   ],
+   "basis": "derived",
+   "note": "Normal 4/4 mil (35 micron copper 5/6 mil). 3.5/3.5 mil locally in BGA areas. 3/3 mil and 2/2 mil are claimed on the advanced page for parts of a board."
+  },
+  {
+   "id": "FAB-034",
+   "value": 0.15,
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Min drill size is 0.15mm, max drill is 6.0mm"
+    }
+   ],
+   "basis": "stated",
+   "note": "Under 0.2 mm costs extra."
+  },
+  {
+   "id": "FAB-035",
+   "value": 6.0,
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Min drill size is 0.15mm, max drill is 6.0mm"
+    }
+   ],
+   "basis": "stated",
+   "note": "Advanced table: 6.5 mm (larger milled)."
+  },
+  {
+   "id": "FAB-037",
+   "value": 0.15,
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Min width for Annular Ring is 0.15mm(6mil)"
+    }
+   ],
+   "basis": "stated",
+   "note": "Advanced page: 3 mil for vias."
+  },
+  {
+   "id": "FAB-039",
+   "value": 8,
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Thickness to diameter ratio≤8"
+    }
+   ],
+   "basis": "stated",
+   "note": "Normal 8:1, medium difficulty up to 10:1; the advanced page claims 12:1 to 20:1."
+  },
+  {
+   "id": "FAB-040",
+   "value": 0.08,
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "PTH: +/-0.08mm, NPTH: +/-0.05mm"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "FAB-041",
+   "value": 0.08,
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "PTH: +/-0.08mm, NPTH: +/-0.05mm"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "FAB-042",
+   "value": 0.05,
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "PTH: +/-0.08mm, NPTH: +/-0.05mm"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "FAB-043",
+   "value": 0.075,
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Hole position tolerances | ±0.075mm"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "FAB-044",
+   "value": 0.05,
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "pressfit | ≤±0.05"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "FAB-045",
+   "value": 0.5,
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Plated slot ≥0.5mm Non-plated slot ≥0.8mm"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "FAB-046",
+   "value": 0.8,
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Plated slot ≥0.5mm Non-plated slot ≥0.8mm"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "FAB-048",
+   "selected": [
+    "0.15 mm",
+    "0.20 mm",
+    "0.25 mm",
+    "0.30 mm",
+    "Above 0.30 mm"
+   ],
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Finished Hole Diameter (CNC) |  | 0.15-6.0mm"
+    }
+   ],
+   "basis": "derived"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "HASL / leaded",
+    "HASL / lead-free",
+    "ENIG (immersion gold)",
+    "ENEPIG",
+    "OSP",
+    "Immersion silver",
+    "Immersion tin",
+    "Hard gold (edge connectors)"
+   ],
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "HASL with lead, HASL lead free, Immersion gold, OSP, Hard Gold, Immersion Silver, Immersion Tin, ENEPIG"
+    },
+    {
+     "src": "rigid",
+     "quote": "(Not two different surface finish)"
+    }
+   ],
+   "basis": "stated",
+   "notOffered": [
+    "Selective finish (two finishes on one board)"
+   ],
+   "note": "Two different finishes on one board are not allowed (except gold fingers with HASL, OSP or immersion tin/gold)."
+  },
+  {
+   "id": "FAB-056",
+   "value": "1 to 8 micro-inch",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "gold thickness | 1-8 µin"
+    }
+   ],
+   "basis": "stated",
+   "note": "Normal process; above 8 micro-inch is high difficulty."
+  },
+  {
+   "id": "FAB-057",
+   "value": "100 to 150 micro-inch",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Nickel thickness | 100-150 µin"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "FAB-112",
+   "value": "1 to 30 micro-inch (0.03 to 0.76 micron)",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "gold finger | Nickel thickness | 120-150 µin"
+    }
+   ],
+   "basis": "derived",
+   "note": "Gold finger gold 1 to 30 micro-inch normal process."
+  },
+  {
+   "id": "FAB-058",
+   "selected": [
+    "green",
+    "matte green",
+    "black",
+    "matte black",
+    "blue",
+    "red",
+    "white",
+    "yellow",
+    "purple",
+    "Boards without solder mask"
+   ],
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Green ,Red, Yellow, Blue, White, Black, Matt green, Matte black, Purple, none;"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "FAB-059",
+   "value": 0.1,
+   "evidence": [
+    {
+     "src": "rigid-advanced",
+     "quote": "Min. SM bridge for green soldermask | | 3mil"
+    }
+   ],
+   "basis": "stated",
+   "note": "3 mil on the advanced page, 4 mil in the tiered table (normal process); black 4 mil."
+  },
+  {
+   "id": "FAB-105",
+   "value": 0.05,
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "green solder mask opening"
+    }
+   ],
+   "basis": "derived",
+   "note": "2 mil (0.05 mm) normal; 1.5 and 1 mil on request near BGAs."
+  },
+  {
+   "id": "FAB-064",
+   "selected": [
+    "White",
+    "Black",
+    "Yellow"
+   ],
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Silkscreen |  | White, Black, Yellow, None"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "FAB-065",
+   "value": 0.15,
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Minimum Character Width(Legend)"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "FAB-066",
+   "value": 0.8,
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Minimum Character Height (Legend)"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "FAB-067",
+   "value": 10,
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Impedance control tolerance | ±10%"
+    }
+   ],
+   "basis": "stated",
+   "note": "50 ohm and below: +/-5 ohm."
+  },
+  {
+   "id": "FAB-069",
+   "value": 0.4,
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Minimum Diameter of Plated Half Holes"
+    }
+   ],
+   "basis": "stated",
+   "note": "Tiered table: 0.5 mm normal, 0.4 mm medium difficulty."
+  },
+  {
+   "id": "FAB-070",
+   "selected": [
+    "Metal core thermal substrate",
+    "Heavy copper for current / heat spreading"
+   ],
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "FR-4, Aluminum, Copper Base"
+    },
+    {
+     "src": "rigid",
+     "quote": "1oz/2oz/3oz/4oz/5oz/6oz/7oz/8oz"
+    }
+   ],
+   "basis": "derived"
+  },
+  {
+   "id": "FAB-082",
+   "selected": [
+    "V-score (V-cut) offered",
+    "Tab-route with mouse bites offered",
+    "Break-route (CNC routing) separation",
+    "V-score and break-route combined",
+    "Break-away rails offered"
+   ],
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "V-scoring, Tab-routing, Tab-routing with Perforation (Stamp Holes)"
+    },
+    {
+     "src": "assembly-panel",
+     "quote": "Panel with both V-scoring and tab routes"
+    },
+    {
+     "src": "assembly-reminders",
+     "quote": "Break-away rails (Break-away tabs) must be added"
+    }
+   ],
+   "basis": "derived"
+  },
+  {
+   "id": "FAB-085",
+   "selected": [
+    "Single pieces",
+    "Panel by customer",
+    "Panel by supplier"
+   ],
+   "evidence": [
+    {
+     "src": "assembly-panel",
+     "quote": "Panel design can be provided by you or we do the panel design according to your request"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "FAB-086",
+   "value": 0.5,
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "±0.5mm for V-scoring"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "FAB-087",
+   "selected": [
+    "20",
+    "30",
+    "45",
+    "60"
+   ],
+   "evidence": [
+    {
+     "src": "rigid-advanced",
+     "quote": "V-Cut | CNC V-cut, degree | 20\\30\\45\\60"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "FAB-088",
+   "value": 1.6,
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Leave min clearance of 1.6mm between boards for break-routing"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "FAB-089",
+   "value": "20 x 24 inch (508 x 610 mm)",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "the Maximum panel size"
+    }
+   ],
+   "basis": "derived",
+   "note": "Tiered table: 'the Maximum panel size ≤20*24 inch'. Minimum 100 x 120 mm."
+  },
+  {
+   "id": "FAB-090",
+   "selected": [
+    "100% electrical test (flying probe or fixture)"
+   ],
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Fly Probe Testing (Free) and A.O.I. testing(free)"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "FAB-096",
+   "selected": [
+    "IPC-A-600 Class 2",
+    "IPC-A-600 Class 3"
+   ],
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "IPC standard"
+    },
+    {
+     "src": "assembly",
+     "quote": "IATF 16949"
+    }
+   ],
+   "basis": "derived",
+   "note": "Page says 'IPC2 level standard' (normal) and 'IPC Level 3 standard' (high difficulty) without naming the document; read as acceptability (IPC-A-600). The older assembly page lists ISO 9001, ISO 13485, IATF 16949, UL; the newer one only ISO 9001."
+  },
+  {
+   "id": "FAB-101",
+   "value": 18,
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Hole copper thickness"
+    }
+   ],
+   "basis": "derived",
+   "note": "Through-hole 18 to 25 micron normal process; 30 to 50 medium; above 50 high difficulty."
+  },
+  {
+   "id": "FAB-108",
+   "value": 0.25,
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Line to board edge distance"
+    }
+   ],
+   "basis": "derived",
+   "note": "CNC milling 0.25 mm normal, 0.20 medium difficulty."
+  },
+  {
+   "id": "FAB-071",
+   "value": 0.1,
+   "evidence": [
+    {
+     "src": "flex",
+     "quote": "Board thickness (without stiffener) | 4‐40 mil"
+    }
+   ],
+   "basis": "stated",
+   "note": "4 mil."
+  },
+  {
+   "id": "FAB-114",
+   "value": 1.0,
+   "evidence": [
+    {
+     "src": "flex",
+     "quote": "Board thickness (without stiffener) | 4‐40 mil"
+    }
+   ],
+   "basis": "stated",
+   "note": "40 mil, 1.02 mm, without stiffener."
+  },
+  {
+   "id": "FAB-072",
+   "value": 3,
+   "evidence": [
+    {
+     "src": "flex",
+     "quote": "Min. bend radius of single layer | 3‐6 times of board thickness"
+    }
+   ],
+   "basis": "stated",
+   "note": "Single layer 3 to 6x; double 7 to 10x; multilayer 10 to 15x."
+  },
+  {
+   "id": "FAB-073",
+   "selected": [
+    "Polyimide"
+   ],
+   "evidence": [
+    {
+     "src": "flex",
+     "quote": "Tolerance of board thickness (including PI stiffener)"
+    }
+   ],
+   "basis": "derived"
+  },
+  {
+   "id": "FAB-080",
+   "selected": [
+    "1",
+    "2",
+    "4",
+    "6",
+    "8",
+    "10 to 16"
+   ],
+   "evidence": [
+    {
+     "src": "flex",
+     "quote": "Layer | 1-12"
+    }
+   ],
+   "basis": "derived"
+  },
+  {
+   "id": "FAB-081",
+   "value": 26,
+   "evidence": [
+    {
+     "src": "rigid-flex",
+     "quote": "Layer | 26L"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "FAB-113",
+   "value": "0.5 to 2",
+   "evidence": [
+    {
+     "src": "rigid-flex",
+     "quote": "Finish copper (Flex Part) | 0.5-2oz"
+    }
+   ],
+   "basis": "stated",
+   "note": "From the rigid-flex page (flex part)."
+  },
+  {
+   "id": "FAB-115",
+   "value": 0.05,
+   "evidence": [
+    {
+     "src": "flex",
+     "quote": "Inner Layer Trace/ Space | 2/ 2 mil"
+    }
+   ],
+   "basis": "stated",
+   "note": "2/2 mil, inner and outer."
+  },
+  {
+   "id": "FAB-116",
+   "value": "220 x 698",
+   "evidence": [
+    {
+     "src": "flex",
+     "quote": "Max. board size | 8.668” * 27.5”"
+    }
+   ],
+   "basis": "stated",
+   "note": "8.668 x 27.5 inch."
+  },
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "assembly-overview",
+     "quote": "PCB Assembly Services"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "SMT double-sided",
+    "Through-hole (THT) assembly",
+    "Mixed SMT + THT",
+    "Hand soldering / manual wire soldering",
+    "BGA assembly",
+    "Flex PCB assembly",
+    "Rigid-flex assembly"
+   ],
+   "evidence": [
+    {
+     "src": "assembly-overview",
+     "quote": "We offer Surface Mount (SMT), Thru-Hole (THT) and hybrid of both. We also offer single or double-sided placement."
+    },
+    {
+     "src": "assembly-tht",
+     "quote": "either manually or using an automated soldering machine"
+    },
+    {
+     "src": "assembly-bga",
+     "quote": "PCBWay BGA Assembly Capabilities"
+    },
+    {
+     "src": "assembly-overview",
+     "quote": "flex and rigid-flex"
+    }
+   ],
+   "basis": "derived",
+   "note": "Flex and rigid-flex assembly is 'on request' by email."
+  },
+  {
+   "id": "ASM-004",
+   "selected": [
+    "Rectangular",
+    "Circular",
+    "Irregular outline",
+    "Panelised boards",
+    "Single pieces"
+   ],
+   "evidence": [
+    {
+     "src": "assembly-overview",
+     "quote": "We can assemble boards in Rectangular, Circular and any Odd Shapes."
+    }
+   ],
+   "basis": "derived"
+  },
+  {
+   "id": "ASM-005",
+   "selected": [
+    "1"
+   ],
+   "evidence": [
+    {
+     "src": "assembly-overview",
+     "quote": "Our assembly time ranges from 24 Hours to a few weeks."
+    }
+   ],
+   "basis": "derived"
+  },
+  {
+   "id": "ASM-007",
+   "value": "10 x 10",
+   "evidence": [
+    {
+     "src": "assembly-overview",
+     "quote": "Min Board Size: 10mm x 10mm"
+    }
+   ],
+   "basis": "stated",
+   "note": "Current page. An older PCBWay page still says 50 x 100 mm with smaller boards panelised."
+  },
+  {
+   "id": "ASM-008",
+   "value": "250 x 500",
+   "evidence": [
+    {
+     "src": "assembly-overview",
+     "quote": "Max Board Size: 250mm x 500mm"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "ASM-009",
+   "value": "50 x 50",
+   "evidence": [
+    {
+     "src": "assembly-panel",
+     "quote": "Min panel for assembly can be 50*50mm and max can be 330*530mm"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "ASM-010",
+   "value": "330 x 530",
+   "evidence": [
+    {
+     "src": "assembly-panel",
+     "quote": "Min panel for assembly can be 50*50mm and max can be 330*530mm"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "ASM-013",
+   "value": 3.5,
+   "evidence": [
+    {
+     "src": "assembly-reminders",
+     "quote": "clearance between the board’s edge and copper features is less than 3.5mm"
+    }
+   ],
+   "basis": "stated",
+   "note": "Break-away rails are required on the two long edges when copper is closer than 3.5 mm to the edge, or the board is panelised."
+  },
+  {
+   "id": "ASM-014",
+   "value": "Required (about 3 fiducials, 1.0 mm, and 4 mounting holes per panel)",
+   "evidence": [
+    {
+     "src": "assembly-panel",
+     "quote": "Fiducial marks are needed during assembly"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "ASM-015",
+   "value": "01005",
+   "evidence": [
+    {
+     "src": "assembly-overview",
+     "quote": "as small as 01005, 0201,0402"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "ASM-016",
+   "selected": [
+    "01005 package supported",
+    "0201 package supported",
+    "QFN / DFN",
+    "QFP / TQFP / LQFP",
+    "PoP (package on package) / CSP / WLCSP"
+   ],
+   "evidence": [
+    {
+     "src": "assembly-overview",
+     "quote": "as small as 01005, 0201,0402"
+    },
+    {
+     "src": "assembly-smt",
+     "quote": "Quad Flat Pack No-Lead (QFN)"
+    },
+    {
+     "src": "assembly-smt",
+     "quote": "Quad Flat Package (QFP)"
+    },
+    {
+     "src": "assembly-smt",
+     "quote": "Package-On-Package (PoP)"
+    }
+   ],
+   "basis": "derived"
+  },
+  {
+   "id": "ASM-017",
+   "value": 0.25,
+   "evidence": [
+    {
+     "src": "assembly-overview",
+     "quote": "Fine Pitch Parts: we can assemble 0.25mm fine pitch parts"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "ASM-018",
+   "value": 0.3,
+   "evidence": [
+    {
+     "src": "assembly-overview",
+     "quote": "BGA of 0.3mm pitch for rigid PCBs and 0.4mm for flex boards"
+    }
+   ],
+   "basis": "stated",
+   "note": "Flex boards 0.4 mm. An older page says 0.25 mm."
+  },
+  {
+   "id": "ASM-025",
+   "selected": [
+    "Tape and reel handling",
+    "Cut tape handling",
+    "Tray / tube / loose part handling"
+   ],
+   "evidence": [
+    {
+     "src": "assembly-overview",
+     "quote": "We accept parts in Reels, Cut Tape, Tube & Tray, Loose Parts and Bulk."
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "ASM-029",
+   "selected": [
+    "Lead-free process (SAC305 or similar)",
+    "Leaded process (Sn63/Pb37)"
+   ],
+   "evidence": [
+    {
+     "src": "assembly-overview",
+     "quote": "We offer both leaded and lead-free (RoHS Compliant) assembly services"
+    }
+   ],
+   "basis": "derived"
+  },
+  {
+   "id": "ASM-033",
+   "value": 5,
+   "evidence": [
+    {
+     "src": "assembly-overview",
+     "quote": "Our minimum is as low as 5 pieces"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "ASM-035",
+   "selected": [
+    "Cable and wire harness assembly"
+   ],
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "Cable assembly and PCB enclosures box"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "SRC-001",
+   "selected": [
+    "Turnkey (you buy all components)",
+    "Partial turnkey (you buy some / customer supplies some)",
+    "Consigned / kitted (customer supplies all parts)",
+    "Customer-supplied parts accepted"
+   ],
+   "evidence": [
+    {
+     "src": "assembly-overview",
+     "quote": "Turn-key | With our wide and powerful network of parts sourcing, we offer Turn-key PCBA service."
+    },
+    {
+     "src": "assembly-overview",
+     "quote": "Partial Turn-key/Combo"
+    },
+    {
+     "src": "assembly-overview",
+     "quote": "Consigned/kitted"
+    }
+   ],
+   "basis": "derived",
+   "note": "'We do not mark up on the parts cost.' Asks approval before buying."
+  },
+  {
+   "id": "QA-001",
+   "selected": [
+    "Flying probe electrical test"
+   ],
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Fly Probe Testing (Free)"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "QA-005",
+   "value": "IPC-A-610 (rev D)",
+   "evidence": [
+    {
+     "src": "assembly-overview",
+     "quote": "IPC610－D Test specification"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "NRE-012",
+   "selected": [
+    "Laser-cut stainless steel stencil",
+    "Electropolished stencil",
+    "Nano-coated stencil",
+    "Framed stencil",
+    "Frameless stencil"
+   ],
+   "evidence": [
+    {
+     "src": "stencil",
+     "quote": "Stencil type | Framework,Non-framework"
+    },
+    {
+     "src": "assembly-overview",
+     "quote": "laser cut stainless steel stencils"
+    },
+    {
+     "src": "stencil",
+     "quote": "Electropolishing | Yes"
+    },
+    {
+     "src": "assembly-overview",
+     "quote": "Nano coating is available upon request"
+    }
+   ],
+   "basis": "derived"
+  },
+  {
+   "id": "NRE-013",
+   "selected": [
+    "0.10 mm",
+    "0.12 mm",
+    "0.13 mm",
+    "0.15 mm",
+    "0.20 mm or more"
+   ],
+   "evidence": [
+    {
+     "src": "stencil",
+     "quote": "Thickness | 0.1-0.2mm"
+    }
+   ],
+   "basis": "derived"
+  },
+  {
+   "id": "NRE-029",
+   "selected": [
+    "Existing fiducials half-lasered"
+   ],
+   "evidence": [
+    {
+     "src": "stencil",
+     "quote": "Existing fiducials | Half lasered,lasered through"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "FAB-020",
+   "selected": [
+    "0.5 oz",
+    "1 oz",
+    "2 oz",
+    "3 oz",
+    "4 oz",
+    "6 oz or heavier",
+    "8 oz",
+    "10 oz or heavier"
+   ],
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "1oz/2oz/3oz/4oz/5oz/6oz/7oz/8oz"
+    },
+    {
+     "src": "rigid-advanced",
+     "quote": "Min base copper thickness | 1/3 OZ (12um)"
+    },
+    {
+     "src": "thick-copper",
+     "quote": "Max Outer Layer Copper Weight(Finished) | 15oz"
+    }
+   ],
+   "basis": "derived",
+   "note": "Standard table 1 to 8 oz; the heavy-copper page says up to 15 oz outer and 12 oz inner (4 oz: 13/13 mil, 6 oz: 18/18 mil, 12 oz: 20/32 mil)."
+  },
+  {
+   "id": "FAB-022",
+   "value": 15,
+   "evidence": [
+    {
+     "src": "thick-copper",
+     "quote": "Max Outer Layer Copper Weight(Finished) | 15oz"
+    }
+   ],
+   "basis": "stated",
+   "note": "Heavy-copper product. Standard table: 8 oz."
+  },
+  {
+   "id": "FAB-023",
+   "value": 12,
+   "evidence": [
+    {
+     "src": "thick-copper",
+     "quote": "Max Inner Layer Copper Weight | 12oz"
+    }
+   ],
+   "basis": "stated",
+   "note": "Heavy-copper product. Standard table: 4 oz."
+  },
+  {
+   "id": "FAB-024",
+   "selected": [
+    "Controlled impedance",
+    "Gold fingers",
+    "Gold finger bevelling",
+    "Castellated holes (plated half-holes)",
+    "Plated edges",
+    "Countersink / counterbore",
+    "Press-fit holes",
+    "Heavy copper (3 oz and above) boards",
+    "Countersink (non-plated hole)",
+    "Customer-defined custom stack-up accepted"
+   ],
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Minimum Diameter of Plated Half Holes"
+    },
+    {
+     "src": "rigid",
+     "quote": "Beveling for gold finger"
+    },
+    {
+     "src": "rigid",
+     "quote": "impedance control"
+    },
+    {
+     "src": "rigid",
+     "quote": "Castellated Holes diameter"
+    },
+    {
+     "src": "rigid",
+     "quote": "countersink"
+    },
+    {
+     "src": "rigid",
+     "quote": "pressfit"
+    },
+    {
+     "src": "thick-copper",
+     "quote": "Max Outer Layer Copper Weight(Finished) | 15oz"
+    },
+    {
+     "src": "rigid",
+     "quote": "non-plated Countersink/Counterbore holes"
+    },
+    {
+     "src": "sideplating",
+     "quote": "side plating, sometimes called Castellation or Edge plating"
+    },
+    {
+     "src": "multilayer-structure",
+     "quote": "If you need custom stackup or control impedance, we will manufacture according to your"
+    }
+   ],
+   "basis": "derived",
+   "note": "Edge plating: immersion gold or silver recommended; 0.5 mm copper overlap."
+  },
+  {
+   "id": "FAB-049",
+   "selected": [
+    "Tented vias (covered by solder mask)",
+    "Plugged vias (mask or epoxy plug)",
+    "Untented vias (not covered)",
+    "Resin-filled and capped vias (VIPPO)",
+    "Via-in-pad"
+   ],
+   "evidence": [
+    {
+     "src": "aluminum-pcb",
+     "quote": "Via Process | Tenting Vias, Plugged Vias, Vias not covered"
+    },
+    {
+     "src": "via-in-pad",
+     "quote": "requires resin filling, with an electroplated cap"
+    },
+    {
+     "src": "hdi",
+     "quote": "Diameter range of resin-filled vias | 0.254-6.5mm"
+    }
+   ],
+   "basis": "derived",
+   "note": "Via process listed on the aluminium, heavy-copper and HF pages (same on all). Resin fill with plated cap is the default for BGA vias-in-pad. Resin-filled via diameter 0.254 to 6.5 mm."
+  },
+  {
+   "id": "FAB-050",
+   "selected": [
+    "Blind vias",
+    "Buried vias",
+    "Laser microvias",
+    "Stacked microvias",
+    "Staggered microvias",
+    "Back-drilling"
+   ],
+   "evidence": [
+    {
+     "src": "rigid-advanced",
+     "quote": "HDI（buried and blind vias) | HDI(2+N+2) staggered and stacked vias"
+    },
+    {
+     "src": "rigid",
+     "quote": "Blind and Buried Vias | HDI(1+1+....+N+......+1+1)"
+    },
+    {
+     "src": "rigid-advanced",
+     "quote": "Min. finished hole size(laser hole) | 0.076mm"
+    },
+    {
+     "src": "hdi",
+     "quote": "Via Types | Blind via, buried via, through-hole via"
+    },
+    {
+     "src": "backdrill",
+     "quote": "Minimum diameter for back-drilled through holes is 0.15mm"
+    }
+   ],
+   "basis": "derived",
+   "note": "Back-drill: through holes from 0.15 mm, blind vias from 0.25 mm, depth tolerance +/-0.1 mm, board thickness not limited (0.8 mm acceptable)."
+  },
+  {
+   "id": "FAB-051",
+   "value": "HDI 1+N+1 to 6+N+6 (6 steps and above need evaluation)",
+   "evidence": [
+    {
+     "src": "hdi",
+     "quote": "HDI builds | 1+N+1, 2+N+2 , ... , 6+N+6（≥6 orders require evaluation）"
+    }
+   ],
+   "basis": "stated",
+   "note": "The advanced page's roadmap claims 7+N+7."
+  },
+  {
+   "id": "FAB-052",
+   "value": 0.076,
+   "evidence": [
+    {
+     "src": "rigid-advanced",
+     "quote": "Min. finished hole size(laser hole) | 0.076mm"
+    },
+    {
+     "src": "hdi",
+     "quote": "Min. laser drilling | Standard 4 mil, 3 mil require evaluation"
+    }
+   ],
+   "basis": "stated",
+   "note": "HDI page: standard 4 mil (0.1 mm), 3 mil with evaluation, maximum 8 mil. Rigid-flex page: 2 mil laser."
+  },
+  {
+   "id": "FAB-053",
+   "value": 0.15,
+   "evidence": [
+    {
+     "src": "hdi",
+     "quote": "Min. mechanical drilling | 0.15mm"
+    }
+   ],
+   "basis": "stated",
+   "note": "HDI page, mechanical drilling."
+  },
+  {
+   "id": "FAB-084",
+   "selected": [
+    "0 mm (V-cut)",
+    "2 mm",
+    "3 mm"
+   ],
+   "evidence": [
+    {
+     "src": "panel-creation",
+     "quote": "For V-scoring panelization, space between boards can be 0mm or 2mm"
+    },
+    {
+     "src": "assembly-panel",
+     "quote": "space between boards can be 0mm or 3mm"
+    }
+   ],
+   "basis": "stated",
+   "note": "Fabrication page says 0 or 2 mm; the assembly panel page says 0 or 3 mm. Tab-route panels 1.6 mm."
+  },
+  {
+   "id": "FAB-083",
+   "selected": [
+    "5 mm"
+   ],
+   "evidence": [
+    {
+     "src": "v-scoring",
+     "quote": "Breakaway rails should have a minimum width of 5mm."
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "FAB-098",
+   "value": 5,
+   "evidence": [
+    {
+     "src": "v-scoring",
+     "quote": "Breakaway rails should have a minimum width of 5mm."
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "FAB-007",
+   "selected": [
+    "1.0",
+    "1.5",
+    "2.0",
+    "3.0"
+   ],
+   "evidence": [
+    {
+     "src": "aluminum-pcb",
+     "quote": "Thermal Conductivity | 1.0W/(m⋅K) 1.5W/(m⋅K) 2.0W/(m⋅K) 3.0W/(m⋅K)"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "FAB-104",
+   "value": 0.05,
+   "evidence": [
+    {
+     "src": "rigid-advanced",
+     "quote": "Min thickness for insulating layer | 2mil"
+    }
+   ],
+   "basis": "derived",
+   "note": "2 mil insulating layer; impedance page: minimum dielectric between layers 50 micron."
+  },
+  {
+   "id": "FAB-068",
+   "selected": [
+    "Stack-up defined by us",
+    "Stack-up supplied by the customer"
+   ],
+   "evidence": [
+    {
+     "src": "multilayer-structure",
+     "quote": "If you need custom stackup or control impedance, we will manufacture according to your"
+    }
+   ],
+   "basis": "derived",
+   "note": "298 stackups are listed for standard orders; custom stack-up and impedance under 'Customized Services and Advanced Options'."
+  },
+  {
+   "id": "FAB-118",
+   "selected": [
+    "Rogers RO4350B",
+    "Rogers RO4003C",
+    "Rogers RT5880",
+    "Rogers RT5870",
+    "Rogers RO6002",
+    "Taconic",
+    "Arlon"
+   ],
+   "evidence": [
+    {
+     "src": "high-frequency",
+     "quote": "Material | RO4003C, RO4350B, Ro3003, Ro3010, RT5880"
+    },
+    {
+     "src": "rigid-advanced",
+     "quote": "Ceramic powder filled high frequency | Rogers4003, Rogers4350, Arlon25N,shengyi S7136"
+    },
+    {
+     "src": "rigid-advanced",
+     "quote": "High Frequency PCB DK 2.33 | RO5870"
+    },
+    {
+     "src": "rigid-advanced",
+     "quote": "High Frequency PCB DK 2.92-2.94 | RO6002"
+    }
+   ],
+   "basis": "derived",
+   "note": "Also RO3003, RO3010, RO3203, TMM series, many Taconic / Arlon / Shengyi grades; 0.1 mm RO4450 prepreg."
+  },
+  {
+   "id": "FAB-100",
+   "value": "2.2 to 10.2",
+   "evidence": [
+    {
+     "src": "rigid-advanced",
+     "quote": "High Frequency PCB DK 2.2-2.25"
+    },
+    {
+     "src": "rigid-advanced",
+     "quote": "High Frequency PCB DK 10.0-10.2"
+    }
+   ],
+   "basis": "derived"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Solder paste inspection (SPI)",
+    "Automated optical inspection (AOI)",
+    "2D X-ray inspection",
+    "In-circuit test (ICT)",
+    "Functional test (FCT)",
+    "Customer-provided test jig / procedure accepted",
+    "Burn-in / thermal cycling",
+    "Manual visual inspection under magnification"
+   ],
+   "evidence": [
+    {
+     "src": "assembly-testing",
+     "quote": "ICT (In-Circuit Test)"
+    },
+    {
+     "src": "assembly-testing",
+     "quote": "Flying Probe Test"
+    },
+    {
+     "src": "assembly-testing",
+     "quote": "Functional Testing confirms the assembled PCBA works as intended"
+    },
+    {
+     "src": "assembly-testing",
+     "quote": "AOI"
+    },
+    {
+     "src": "assembly-testing",
+     "quote": "X-Ray Inspection"
+    },
+    {
+     "src": "assembly-testing",
+     "quote": "Burn-in Test"
+    },
+    {
+     "src": "assembly-testing",
+     "quote": "Thermal Cycling Test"
+    },
+    {
+     "src": "assembly-testing",
+     "quote": "Visual Inspection"
+    },
+    {
+     "src": "assembly-testing",
+     "quote": "Provide Test Requirement"
+    },
+    {
+     "src": "assembly-smt",
+     "quote": "3D SPI machine"
+    }
+   ],
+   "basis": "derived",
+   "note": "Also vibration, temperature/humidity tests, and a flying-probe test of assembled boards. Customer test plan / procedure / acceptance criteria are taken as input."
+  },
+  {
+   "id": "FW-001",
+   "selected": [
+    "Write unique data per board (serial number, MAC, keys, calibration)",
+    "Custom firmware flashing with files supplied by CADLETE"
+   ],
+   "evidence": [
+    {
+     "src": "assembly-testing",
+     "quote": "MAC address / SN writing"
+    },
+    {
+     "src": "assembly-testing",
+     "quote": "MCU / EEPROM / Flash programming"
+    },
+    {
+     "src": "assembly-testing",
+     "quote": "Firmware upgrade"
+    }
+   ],
+   "basis": "derived",
+   "note": "Programming / software services: MCU, EEPROM and flash programming, firmware upgrade, parameter configuration / calibration, MAC / serial number writing."
+  },
+  {
+   "id": "FW-004",
+   "selected": [
+    "Wireless check (Wi-Fi / BLE connects, RSSI within limit)"
+   ],
+   "evidence": [
+    {
+     "src": "assembly-testing",
+     "quote": "RF / GPS / Bluetooth / Wi-Fi functional testing"
+    }
+   ],
+   "basis": "derived",
+   "note": "Functional tests are built from the customer's test requirements: power-on, buttons/LED/display, CAN/UART/USB/RS485/Ethernet, power consumption, RF/GPS/BT/Wi-Fi."
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "Conformal coating",
+    "BGA rework and reballing",
+    "Box build / enclosure and cable harness integration"
+   ],
+   "evidence": [
+    {
+     "src": "assembly-overview",
+     "quote": "Our BGA reballing service"
+    },
+    {
+     "src": "assembly",
+     "quote": "Box build assembly"
+    },
+    {
+     "src": "assembly-bga",
+     "quote": "conformal coating may be performed after BGA assembly"
+    }
+   ],
+   "basis": "derived"
+  },
+  {
+   "id": "FAB-078",
+   "selected": [
+    "1/2 oz",
+    "1 oz",
+    "2 oz or more"
+   ],
+   "evidence": [
+    {
+     "src": "rigid-flex",
+     "quote": "Finish copper (Flex Part) | 0.5-2oz"
+    }
+   ],
+   "basis": "derived",
+   "note": "From the rigid-flex page (flex part)."
+  },
+  {
+   "id": "FAB-079",
+   "selected": [
+    "0.11 mm",
+    "0.12 mm",
+    "0.2 mm",
+    "0.3 to 0.4 mm"
+   ],
+   "evidence": [
+    {
+     "src": "flex",
+     "quote": "Board thickness (without stiffener) | 4‐40 mil"
+    }
+   ],
+   "basis": "derived",
+   "note": "Flex thickness 0.1 to 1.0 mm (4 to 40 mil) without stiffener; the form's list is filled from that range."
+  },
+  {
+   "id": "FAB-107",
+   "value": 0.28,
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Hole to hole spacing | component hole | ≥16MIL"
+    }
+   ],
+   "basis": "derived",
+   "note": "Via (0.45 mm or smaller) hole to hole: 11 mil (0.28 mm); component hole 16 mil (0.41 mm). Tiered table, normal process."
+  },
+  {
+   "id": "FAB-117",
+   "selected": [],
+   "evidence": [
+    {
+     "src": "quickturn",
+     "quote": "Refuse conductive adhesive technology to save costs"
+    }
+   ],
+   "basis": "stated",
+   "notOffered": [
+    "Via plating method: conductive adhesive"
+   ],
+   "note": "Vias and pads are metallised by chemical (electroless) copper; conductive-adhesive plating is refused."
+  }
+ ]
+}

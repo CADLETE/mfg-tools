@@ -1,0 +1,224 @@
+{
+ "supplier": "quantum",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 10 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "region and around the globe by delivering the best and most complete PCB assembly service solutions available."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "Through-hole (THT) assembly",
+    "Wave soldering"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "been your one-stop solution for PCB Layout, Fabrication, Assembly, SMT Stencil Fabrication, Electronic Components, Cable Assembly, Labels,"
+    },
+    {
+     "src": "home",
+     "quote": "Through Hole Assembly Process"
+    },
+    {
+     "src": "home",
+     "quote": "Wave Soldering"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-029",
+   "selected": [
+    "Lead-free process (SAC305 or similar)",
+    "Leaded process (Sn63/Pb37)"
+   ],
+   "evidence": [
+    {
+     "src": "smt",
+     "quote": "Lead-Free and Leaded Soldering"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-031",
+   "selected": [
+    "ESD-controlled production area"
+   ],
+   "evidence": [
+    {
+     "src": "packaging",
+     "quote": "in an anti-static bag to protect it from electrostatic discharge (ESD)."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "Conformal coating",
+    "MCU programming / firmware flashing",
+    "Serial number / label marking",
+    "Box build / enclosure and cable harness integration"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Assembly, Labels, Packaging, Plastic Molding, Metal Parts, Overlays, Conformal Coating, Box Build, and PCB Programming & Testing."
+    },
+    {
+     "src": "home",
+     "quote": "Metal Parts, Overlays, Conformal Coating, Box Build, and PCB Programming & Testing."
+    },
+    {
+     "src": "home",
+     "quote": "SMT Stencil Fabrication, Electronic Components, Cable Assembly, Labels, Packaging, Plastic Molding, Metal Parts, Overlays, Conformal"
+    },
+    {
+     "src": "home",
+     "quote": "Plastic Molding, Metal Parts, Overlays, Conformal Coating, Box Build, and PCB Programming & Testing."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-035",
+   "selected": [
+    "Cable and wire harness assembly",
+    "Custom / branded packaging",
+    "ESD packaging"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Assembly, SMT Stencil Fabrication, Electronic Components, Cable Assembly, Labels, Packaging, Plastic Molding, Metal Parts, Overlays,"
+    },
+    {
+     "src": "packaging",
+     "quote": "Custom packaging options"
+    },
+    {
+     "src": "packaging",
+     "quote": "Each PCB is first sealed in an anti-static bag to protect it from electrostatic discharge (ESD)."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-004",
+   "value": 2020,
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Since 2020, we’ve been your one-stop solution for PCB Layout, Fabrication,"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "RoHS compliant process",
+    "REACH compliant"
+   ],
+   "evidence": [
+    {
+     "src": "smt",
+     "quote": ": We comply with RoHS standards, offering both lead-free and traditional soldering options."
+    },
+    {
+     "src": "packaging",
+     "quote": "Our packaging solutions are meticulously designed to ensure your PCBs reach you without any damage during transit."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "pcb-layout-design",
+     "quote": "Multi-layer and single-layer PCB designs"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-090",
+   "selected": [
+    "100% electrical test (flying probe or fixture)"
+   ],
+   "evidence": [
+    {
+     "src": "testing",
+     "quote": "Flying Probe Testing:"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-001",
+   "selected": [
+    "Flying probe electrical test"
+   ],
+   "evidence": [
+    {
+     "src": "testing",
+     "quote": "Flying Probe Testing:"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Automated optical inspection (AOI)",
+    "In-circuit test (ICT)",
+    "Functional test (FCT)",
+    "Burn-in / thermal cycling"
+   ],
+   "evidence": [
+    {
+     "src": "testing",
+     "quote": "Automated Optical Inspection (AOI):"
+    },
+    {
+     "src": "testing",
+     "quote": "In-Circuit Testing (ICT):"
+    },
+    {
+     "src": "smt",
+     "quote": ": Every assembled PCB undergoes strict quality control and functional testing to ensure performance and reliability."
+    },
+    {
+     "src": "testing",
+     "quote": "Burn-in Testing:"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

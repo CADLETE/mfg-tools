@@ -1,0 +1,225 @@
+{
+ "supplier": "saica-electronics",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 7 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "facilities",
+     "quote": "oven is an essential machine of the thermal processing of solder for electronics manufacturing."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "Through-hole (THT) assembly",
+    "Mixed SMT + THT",
+    "Wave soldering",
+    "Hand soldering / manual wire soldering"
+   ],
+   "evidence": [
+    {
+     "src": "facilities",
+     "quote": "is used for both through-hole printed circuit assemblies, and surface mount."
+    },
+    {
+     "src": "facilities",
+     "quote": "Wave soldering is used for both through-hole printed circuit assemblies, and surface mount."
+    },
+    {
+     "src": "our-services",
+     "quote": "Mixed Technology PCB Assembly"
+    },
+    {
+     "src": "facilities",
+     "quote": "WAVE SOLDERING"
+    },
+    {
+     "src": "facilities",
+     "quote": "process is much faster and can create a higher quality product than manual soldering of components."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-015",
+   "value": "0402",
+   "evidence": [
+    {
+     "src": "machinery",
+     "quote": "Applicable Components : 0402, 0606, 0805, SOP8, QFN"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-016",
+   "selected": [
+    "QFN / DFN"
+   ],
+   "evidence": [
+    {
+     "src": "machinery",
+     "quote": "Applicable Components : 0402, 0606, 0805, SOP8, QFN"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-025",
+   "selected": [
+    "Tape and reel handling",
+    "Tray / tube / loose part handling"
+   ],
+   "evidence": [
+    {
+     "src": "machinery",
+     "quote": "Components Supply : Tape reel, Bulk package (IC)Tube"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-031",
+   "selected": [
+    "ESD-controlled production area"
+   ],
+   "evidence": [
+    {
+     "src": "facilities",
+     "quote": "ESD Flooring"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "Conformal coating",
+    "Glue / adhesive dispensing"
+   ],
+   "evidence": [
+    {
+     "src": "our-services",
+     "quote": "Conformal Coating"
+    },
+    {
+     "src": "facilities",
+     "quote": "In the latter case, the components are glued by the placement equipment onto the printed circuit board surface"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "RoHS compliant process"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "to this need, we utilize the latest machinery of wave soldering for RoHS compliance products supported with our Blundell Crop-matic, we are"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Polyimide flex PCB",
+    "Rigid-flex PCB"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "working with PCB materials, including conventional PCBs, HDI PCBs, flexible PCBs, rigid-flex PCBs, backplane assemblies."
+    },
+    {
+     "src": "home",
+     "quote": "PCB materials, including conventional PCBs, HDI PCBs, flexible PCBs, rigid-flex PCBs, backplane assemblies."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-009",
+   "value": 340.0,
+   "evidence": [
+    {
+     "src": "machinery",
+     "quote": "Max applicable PCB : 340*340mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-010",
+   "value": 340.0,
+   "evidence": [
+    {
+     "src": "machinery",
+     "quote": "Max applicable PCB : 340*340mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-050",
+   "selected": [
+    "Laser microvias"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "in working with PCB materials, including conventional PCBs, HDI PCBs, flexible PCBs, rigid-flex PCBs, backplane assemblies."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "NRE-012",
+   "selected": [
+    "Laser-cut stainless steel stencil"
+   ],
+   "evidence": [
+    {
+     "src": "our-services",
+     "quote": "A PCB Stencil is a sheet of stainless steel with laser-cut openings used to place solder paste on a PCB board for surface mount"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-001",
+   "selected": [
+    "Turnkey (you buy all components)"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "manufacturing methodologies, Saica Electronics provides flexible turnkey assembly solutions to niche and high-reliability sectors."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

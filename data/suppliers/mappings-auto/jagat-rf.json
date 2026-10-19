@@ -1,0 +1,293 @@
+{
+ "supplier": "jagat-rf",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 38 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "about-us-bg",
+     "quote": "to large scale production ramp-ups we supply many notable OEM’s and EMS service companies around the world."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "Hand soldering / manual wire soldering"
+   ],
+   "evidence": [
+    {
+     "src": "pdf-wp-content-uploads-2021-04-capabilities-jagatrfs-pdf",
+     "quote": "-Telecom | -Complex Sub-Assembly Hand Soldering | -Electrolytic Soft Gold"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-004",
+   "value": 2011,
+   "evidence": [
+    {
+     "src": "about-us-bg",
+     "quote": "JagatRFS was founded in 2011 in Gandhinagar, India to manufacture Hi-Reliability, RF/Microwave &"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "ISO 9001",
+    "AS9100 (aerospace)",
+    "UL certified PCB (UL file number in Notes)",
+    "RoHS compliant process",
+    "REACH compliant"
+   ],
+   "evidence": [
+    {
+     "src": "home-2",
+     "quote": "JagatRFS is certified to ISO 9001:2008"
+    },
+    {
+     "src": "about-us-bg",
+     "quote": "is AS9100D / ISO:2015 certified and an ITAR registered company."
+    },
+    {
+     "src": "ul",
+     "quote": "Our UL Recognized Components are entered in UL’s Online Certifications Directory so"
+    },
+    {
+     "src": "home-2",
+     "quote": "ROHS & REACH"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Rogers / PTFE high-frequency laminates"
+   ],
+   "evidence": [
+    {
+     "src": "about-us-bg",
+     "quote": "is a world class supplier of RF/Microwave and Antenna PCB’s."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-020",
+   "selected": [
+    "0.5 oz",
+    "1 oz"
+   ],
+   "evidence": [
+    {
+     "src": "rf-microwave-pcbs",
+     "quote": "+/- .0005″ tolerance on etched features for un-plated 0.5oz copper"
+    },
+    {
+     "src": "rf-microwave-pcbs",
+     "quote": "+/- .001″ tolerance on etched features for un-plated 1oz copper"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-022",
+   "value": 1.0,
+   "evidence": [
+    {
+     "src": "rf-microwave-pcbs",
+     "quote": "+/- .001″ tolerance on etched features for un-plated 1oz copper"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-024",
+   "selected": [
+    "Controlled impedance",
+    "Castellated holes (plated half-holes)",
+    "Plated edges"
+   ],
+   "evidence": [
+    {
+     "src": "dfm-assistance",
+     "quote": "Design impedance verification"
+    },
+    {
+     "src": "multilayer-pcbs-2",
+     "quote": "Castellated Vias"
+    },
+    {
+     "src": "product-gallery",
+     "quote": "Highlights: Targeted Edge Plating & Pocket Routing"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-049",
+   "selected": [
+    "Via-in-pad"
+   ],
+   "evidence": [
+    {
+     "src": "multilayer-pcbs-2",
+     "quote": "Via Fill & Via-in-Pad Technology"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-050",
+   "selected": [
+    "Blind vias",
+    "Buried vias",
+    "Back-drilling"
+   ],
+   "evidence": [
+    {
+     "src": "multilayer-pcbs-2",
+     "quote": "Blind & Buried Vias"
+    },
+    {
+     "src": "multilayer-pcbs-2",
+     "quote": "Precision Back Drilling"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "HASL / leaded",
+    "HASL / lead-free",
+    "ENIG (immersion gold)",
+    "ENEPIG",
+    "Immersion silver",
+    "Immersion tin",
+    "Hard gold (edge connectors)"
+   ],
+   "evidence": [
+    {
+     "src": "multilayer-pcbs-2",
+     "quote": "Hot-Air-Solder Leveled (HASL)"
+    },
+    {
+     "src": "large-format-pcbs",
+     "quote": "ENEPIG – electroless nickel, electroless palladium, immersion gold"
+    },
+    {
+     "src": "multilayer-pcbs-2",
+     "quote": "Immersion Silver"
+    },
+    {
+     "src": "antennas",
+     "quote": "Providing Immersion Tin Plating with automated titration/chemical adds and fully automated"
+    },
+    {
+     "src": "pdf-wp-content-uploads-2021-04-capabilities-jagatrfs-pdf",
+     "quote": "-Defense | -Electrolytic Hard Gold"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-058",
+   "selected": [
+    "green",
+    "black",
+    "blue",
+    "red",
+    "white"
+   ],
+   "evidence": [
+    {
+     "src": "multilayer-pcbs-2",
+     "quote": "LPI Soldermask, Green, Blue, Black, White & Red"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-090",
+   "selected": [
+    "100% electrical test (flying probe or fixture)",
+    "Microsection report on request",
+    "Solderability testing"
+   ],
+   "evidence": [
+    {
+     "src": "quality-conformance-testing",
+     "quote": "Flying probe electrical testing"
+    },
+    {
+     "src": "quality-conformance-testing",
+     "quote": "Complete Microsection lab"
+    },
+    {
+     "src": "quality-conformance-testing",
+     "quote": "Solderability testing per J-STD-003"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-001",
+   "selected": [
+    "Flying probe electrical test",
+    "Microsection analysis"
+   ],
+   "evidence": [
+    {
+     "src": "quality-conformance-testing",
+     "quote": "Flying probe electrical testing"
+    },
+    {
+     "src": "quality-conformance-testing",
+     "quote": "Complete Microsection lab"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Automated optical inspection (AOI)",
+    "2D X-ray inspection"
+   ],
+   "evidence": [
+    {
+     "src": "quality-conformance-testing",
+     "quote": "AOI inner/outer layer verification"
+    },
+    {
+     "src": "wordpress-resources-at-siteground",
+     "quote": "Vision & x-ray drilling equipment"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

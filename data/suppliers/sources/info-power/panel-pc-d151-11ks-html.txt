@@ -1,0 +1,148 @@
+SOURCE: https://www.iptl.in/panel-pc/D151-11KS.html
+FETCHED: 2026-10-18
+
+MiTAC Panel PC - D151-11KS
+D151-11KS
+Panel PC
+D151-11KS
+Commercial Panel PC
+Industrial Panel PC
+Overview
+Key Features
+Dimension
+Specification
+Datasheet
+D151 series is a 15.6" ultra-thin wide-screen fanless Panel PC featuring Intel Kaby Lake ULV Core-i CPU. The distinct aluminum extrusion frame with matte black or silver finish gives the system an understated luxury and elegant look. The series also featuring a bright TFT-LCD with LED backlight display and true flat 10-point projective capacitive multi-touch front panel that's IP65 compliant, along with optional universal snap-in peripherals (MSR, Smart card reader, NFC/ RFID reader, barcode scanner, camera), making it perfect for diversified self-service and interactive signage markets including retail, hospitality, gaming, corporate, healthcare and light industrial applications.
+Fanless Design
+IP65(in front) Dust & Water resistant
+Sleek yet Ruggedized
+Peripheral Options
+Ultra Slim Frame
+Peripheral options
+Peripheral Datasheet
+Magnetic Stripe Card Reader
+PERIF-01
+Magnetic Stripe Card Reader for
+D210 Series
+ROW: Specifications
+ROW: Interface | USB
+ROW: Track Configuration | Three tracks support
+ROW: Media Formats | ISO 7811, AAMVA, and other F2F formats
+ROW: Read Speed | 5 to 65 ips (7.6 to 165 cm/s)
+ROW: Magnetic Head Life | 1,000,000 times
+ROW: OS Support | Windows 7/10
+ROW: Dimensions | 90 x 52 x 35mm
+ROW: Operating Temperature | 0 ~ 40°C
+Magnetic Stripe + Smart Card 2-in-1 Reader
+PERIF-02
+Magnetic Stripe Card +
+Smart Card 2-in-1 Reader for D210 Series
+ROW: Specifications
+ROW: Interface | USB
+ROW: EMV Card Reader / Reliability | 500,000 cycles
+ROW: Media Formats | MSR: ISO 7811, AAMVA
+ROW: EMV: ISO 7816
+ROW: MSR Read Speed | 3 to 60 inches per second, bidirectional
+ROW: Magnetic Head Life | 1,000,000 times
+ROW: OS Support | Windows 7/10
+ROW: Dimensions | 128 x 54 x 50mm
+ROW: Operating Temperature | 0 ~ 40°C
+RFID Reader
+PERIF-03
+RFID Reader for D210 Series
+ROW: Specifications
+ROW: Interface | USB
+ROW: Frequency | 13.56MHz
+ROW: NFC R/W Mode | NFCIP-1 (ISO/IEC 18092) /
+ROW: NFCIP-2 (ISO/IEC21481)
+ROW: HF RFID R/W | ISO15693, ISO14443A/B, Felica, Mifare, Tag-it,
+ROW: ST LRI 1K, ST M24LRXX
+ROW: Reading Range | 4cm ± 1cm
+ROW: OS Support | Windows 7/10
+ROW: Dimensions | 119 x 48 x 40mm
+ROW: Operating Temperature | 0 ~ 40°C
+5M Camera Module
+PERIF-06
+5M Camera Module for D210 Series
+ROW: Specifications
+ROW: Interface | USB
+ROW: Image Resolution | 2592 (H) x 1944 (V)
+ROW: Focusing Range | 10 cm ~ ∞ ; support auto focus
+ROW: Frame Rate | 640 x 480 @ 30 fps max
+ROW: 1024 x 768 @ 30 fps max
+ROW: 1920 x 1080 @ 30 fps max
+ROW: 1600 x 1200 @ 15 fps max
+ROW: Video Format | MJPEG
+ROW: OS Support | Windows 7/10
+ROW: Dimensions | 119 x 48 x 40mm
+ROW: Operating Temperature | 0 ~ 40°C
+1D/2D Barcode Reader
+PERIF-07
+1D/2D Barcode Reader for D210 Series
+ROW: Specifications
+ROW: Interface | USB
+ROW: Scanning Performance | Scan angle: 42.0° (horizontal), 28.0° (vertical)
+ROW: Image Resolution: 640 (h) X 400 (v) pixels
+ROW: Optical Resolution: 5.0 mil (Code 39)
+ROW: 6.6 mil (PDF417)
+ROW: Typical Reading Distances Standard | Symbology | Density | Min.Dist. | Max.Dist.
+ROW: Code 39 | 5.0 mil | 2.0 in / 5.1 cm | 6.4 in / 16.2 cm
+ROW: PDF417 | 6.6 mil | 2.5 in / 6.3 cm | 6.3 in / 16.0 cm
+ROW: UPC | 13 mil | 2.0 in / 5.0 cm* | 12.5 in / 31.7 cm
+ROW: Data Matrix | 20 mil | 1.5 in / 3.8 cm | 13.5 in / 34.3 cm
+ROW: QR Code | 20 mil | 1.5 in / 3.8 cm | 11.0 in / 27.9 cm
+ROW: *Limited by width of bar code in field of view.
+ROW: Symbologies | 1D Symbologies: UPC-A; UPC-E; EAN-8/JAN 8;
+ROW: EAN-13/JAN 13; GS1 DataBar-14;
+ROW: GS1 DataBar Limited; GS1 DataBar Expanded
+ROW: 2D Symbologies: PDF417; Data Matrix;
+ROW: QR Code; MicroQR; Aztec
+ROW: Postal Codes: Transmit US Postal Check Digit;
+ROW: Transmit UK Postal Check Digit;
+ROW: Australia Post Format
+ROW: OS Support | Windows 7/10
+ROW: Dimensions | 119 x 48 x 40mm
+ROW: Operating Temperature | 0 ~ 40°C
+ROW: Model Name | D151-11KS
+ROW: Motherboard | PD11KS
+ROW: Processor | Intel Kaby Lake-U i3-7100U with integrated graphics (Compatible with Skylake 3955U / i3-6100U / i5-6300U / i7-6600U and Kabylake 3965U / i5-7300U / i7-7600U)
+ROW: System Memory | 2 x DDR4 SO-DIMM, support up to 32GB
+ROW: Processor Graphic | Intel® HD Graphics 620 (Graphics Burst Frequency 1.10GHz)
+ROW: Touch Display |
+ROW: LCD Size | 15.6" TFT LCD with LED Backlight 50000 lifetime
+ROW: Brightness | 500nits
+ROW: Resolution | 1366 x 768
+ROW: Viewing Angle | 170°/160°
+ROW: Touch Screen | True-flat 10 points projective capacitive touch
+ROW: Storage |
+ROW: HDD/SSD | 1 x 2.5 internal HDD/SSD bay
+ROW: Expansion |
+ROW: M.2 (2230) | 1 x M.2 E key for wireless network
+ROW: mPCIe | 1 x full length mPCIe supporting mSATA
+ROW: I/O Ports |
+ROW: DC Jack | 1 (8V to 24V wide-range voltage input)
+ROW: GigaLAN (10/100/1000) | 2
+ROW: Display-Port (support 4K 3840x2160) | 1
+ROW: Audio Jack | 1 x combo jack w/mic-in and line-out
+ROW: HDMI-out | 1
+ROW: Serial Port | 1 x RS-232, 1 x RS-232/422/485
+ROW: Thermal Solution |
+ROW: Thermal Solution | Fanless
+ROW: Audio |
+ROW: Stereo Speaker | 2W x 2
+ROW: Power |
+ROW: Power Supply | 65W/19V
+ROW: Certification |
+ROW: EMC & Safety | CE/FCC Class A
+ROW: Environment |
+ROW: Operating Temperature | 0°C ~ 40°C (32°F~104°F)
+ROW: Storage Temperature | -20°C ~ 60°C(-4°F~140°F)
+ROW: Relative Humidity | 10%~95% @40°C non-condensing
+ROW: Front Panel Protection | IP65 Compliant
+ROW: Dimension | 400 x 250 x 44 (mm)
+ROW: Weight | 4.8kg (10.58 lb)
+ROW: Mounting | 100mm x 100mm VESA
+ROW: Operating System | Skylake: win7, win8.1, win10, linux support by request
+ROW: Kabylake: win10, linux support by request
+Copyright © 2020 -
+Infopower Technologies Ltd.

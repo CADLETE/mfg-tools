@@ -1,0 +1,471 @@
+{
+ "supplier": "acme-circuits",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 39 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "2022-06",
+     "quote": "The PCB assembly process involves placing and soldering components onto the board."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "Mixed SMT + THT",
+    "Flex PCB assembly"
+   ],
+   "evidence": [
+    {
+     "src": "complete-guide-to-pcba-assembly-turnkey-pcb-assembly-services-in-the-u-2",
+     "quote": "SMT PCB Assembly in the USA"
+    },
+    {
+     "src": "pcb-assembly",
+     "quote": "We provide contract manufacturing with high-speed SMT and through-hole lines for both prototypes and large"
+    },
+    {
+     "src": "pcb-assembly",
+     "quote": "Flex & Rigid-Flex PCB Assembly"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-015",
+   "value": "01005",
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "SMT > 01005 to 102mm SMT Components Size"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-016",
+   "selected": [
+    "01005 package supported",
+    "QFN / DFN",
+    "PoP (package on package) / CSP / WLCSP"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "SMT > 01005 to 102mm SMT Components Size"
+    },
+    {
+     "src": "pcb-assembly",
+     "quote": "SMT > Micro BGA/Large BGA, CSP, Flip-Chip, Fine Pitch, QFN & Modules/SOM"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-031",
+   "selected": [
+    "ESD-controlled production area"
+   ],
+   "evidence": [
+    {
+     "src": "our-infrastructure-machinery",
+     "quote": "with centrally air-conditioned, ESD-protected production zone."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "Conformal coating",
+    "Potting / encapsulation",
+    "MCU programming / firmware flashing",
+    "Serial number / label marking",
+    "Box build / enclosure and cable harness integration"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "Conformal Coating"
+    },
+    {
+     "src": "pcb-assembly",
+     "quote": "Epoxy Potting"
+    },
+    {
+     "src": "pcb-assembly",
+     "quote": "We also offer functional testing, programming,"
+    },
+    {
+     "src": "end-to-end-electronics-manufacturing-solutions-powering-innovation-acr",
+     "quote": "For brands looking to outsource complete production under their own label,"
+    },
+    {
+     "src": "box-building",
+     "quote": "Box Building - Acme Circuits"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-033",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "No MOQ, Proto, High-Mix Low"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-004",
+   "value": 2005,
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Since 2005, our company has been a leading manufacturer, supplier and exporter"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "ISO 9001",
+    "UL certified PCB (UL file number in Notes)",
+    "REACH compliant"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "We are an ISO 9001:2015 certified company working with a commitment to adhere to the"
+    },
+    {
+     "src": "printed-circuit-board",
+     "quote": "FR-4 (Low Tg, or High Tg, UL Approved)"
+    },
+    {
+     "src": "your-trusted-partner-for-high-quality-electronic-components-and-semico",
+     "quote": "Global Reach and Export Capabilities"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Whether you need single-layer, multi-layer, or custom PCBs, we provide innovative solutions to"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-004",
+   "selected": [
+    "FR4 high Tg (170 C or above)",
+    "Halogen-free FR4"
+   ],
+   "evidence": [
+    {
+     "src": "printed-circuit-board",
+     "quote": "FR-4 (Low Tg, or High Tg, UL Approved)"
+    },
+    {
+     "src": "printed-circuit-board",
+     "quote": "Halogen-free"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Rogers / PTFE high-frequency laminates",
+    "Aluminium metal core PCB (MCPCB)",
+    "Copper core PCB",
+    "Polyimide flex PCB",
+    "Rigid-flex PCB"
+   ],
+   "evidence": [
+    {
+     "src": "printed-circuit-board",
+     "quote": "Rogers Ceramic & Duroid"
+    },
+    {
+     "src": "printed-circuit-board",
+     "quote": "Manufacturing includes single-sided, Metal core, and multi-layer constructions using an array of base"
+    },
+    {
+     "src": "printed-circuit-board",
+     "quote": "Copper Core"
+    },
+    {
+     "src": "pcb-assembly",
+     "quote": "Flex & Rigid-Flex PCB Assembly"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-009",
+   "value": 510.0,
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "PCB Size: 510mmx 400mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-010",
+   "value": 400.0,
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "PCB Size: 510mmx 400mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-015",
+   "value": 20.0,
+   "evidence": [
+    {
+     "src": "printed-circuit-board",
+     "quote": "Board Thickness: 20-250 mils"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-016",
+   "value": 250.0,
+   "evidence": [
+    {
+     "src": "printed-circuit-board",
+     "quote": "Board Thickness: 20-250 mils"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-024",
+   "selected": [
+    "Controlled impedance",
+    "Castellated holes (plated half-holes)",
+    "Plated edges",
+    "Blind slots / controlled-depth routing"
+   ],
+   "evidence": [
+    {
+     "src": "printed-circuit-board",
+     "quote": "Impedance Tolerance: 5%"
+    },
+    {
+     "src": "printed-circuit-board",
+     "quote": "Plated Edges / Castellations"
+    },
+    {
+     "src": "printed-circuit-board",
+     "quote": "Control Depth Routing"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-026",
+   "value": 0.076,
+   "evidence": [
+    {
+     "src": "printed-circuit-board",
+     "quote": "Smallest Trace/Space: 3/3 mils Smallest PadSize: 3 mils"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-027",
+   "value": 0.076,
+   "evidence": [
+    {
+     "src": "printed-circuit-board",
+     "quote": "Smallest Trace/Space: 3/3 mils Smallest PadSize: 3 mils"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-034",
+   "value": 0.076,
+   "evidence": [
+    {
+     "src": "printed-circuit-board",
+     "quote": "Smallest Drill Size: 3 mils (Mechanical), 3 mils (Laser)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-050",
+   "selected": [
+    "Laser microvias"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "single-sided, double-sided, multi-layered, flexible, rigid, HDI, and prototype PCBs."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "HASL / leaded",
+    "ENIG (immersion gold)",
+    "OSP",
+    "Immersion silver"
+   ],
+   "evidence": [
+    {
+     "src": "printed-circuit-board",
+     "quote": "HASL (lead or lead-free):"
+    },
+    {
+     "src": "printed-circuit-board",
+     "quote": "ENIG :"
+    },
+    {
+     "src": "printed-circuit-board",
+     "quote": "OSP"
+    },
+    {
+     "src": "printed-circuit-board",
+     "quote": "Immersion Silver :"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-067",
+   "value": 5,
+   "evidence": [
+    {
+     "src": "printed-circuit-board",
+     "quote": "Impedance Tolerance: 5%"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Solder paste inspection (SPI)",
+    "Automated optical inspection (AOI)",
+    "2D X-ray inspection",
+    "Functional test (FCT)"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "KOH YOUNG KY8080: 3D SPI"
+    },
+    {
+     "src": "complete-guide-to-pcba-assembly-turnkey-pcb-assembly-services-in-the-u-2",
+     "quote": "Leading manufacturers employ advanced testing methods, including automated optical inspection, functional testing, and traceability systems."
+    },
+    {
+     "src": "pcb-assembly",
+     "quote": "GLENBROOKE: X-Ray"
+    },
+    {
+     "src": "complete-guide-to-pcba-assembly-turnkey-pcb-assembly-services-in-the-u-2",
+     "quote": "advanced testing methods, including automated optical inspection, functional testing, and traceability systems."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-003",
+   "selected": [
+    "Serial number traceability for every board"
+   ],
+   "evidence": [
+    {
+     "src": "box-building",
+     "quote": "printers, and marking machines to streamline operations and enhance traceability."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-001",
+   "selected": [
+    "Turnkey (you buy all components)",
+    "Global distributor sourcing"
+   ],
+   "evidence": [
+    {
+     "src": "2025-12",
+     "quote": "At the heart of this industry are PCBA (Assembly & Turnkey) in the USA, which provide end-to-end solutions for electronics"
+    },
+    {
+     "src": "2026-02",
+     "quote": "Global sourcing of electronic components has become increasingly complex as"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-007",
+   "selected": [
+    "Buys only from authorised distributors or manufacturers"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "All major global authorised distributors"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

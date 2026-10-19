@@ -1,0 +1,227 @@
+{
+ "supplier": "epitome-components",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 18 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "electronic-manufacturing-progression-and-status-in-india-php",
+     "quote": "Next the government has targeted the PCB assembly in India and imposed duties on the populated PCB."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "Wave soldering"
+   ],
+   "evidence": [
+    {
+     "src": "key-facilities-php",
+     "quote": "Proto setup for reflow and wave solder"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-004",
+   "value": 1997,
+   "evidence": [
+    {
+     "src": "about-php",
+     "quote": "Since 1997"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "about-php",
+     "quote": "telecom, industrial electronics, defense, and aerospace, offering single-sided, double-sided, multi-layered, and RF PCB solutions."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-002",
+   "value": 8,
+   "evidence": [
+    {
+     "src": "multi-layer-php",
+     "quote": "Up to 8 layers"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-004",
+   "selected": [
+    "FR4 high Tg (170 C or above)"
+   ],
+   "evidence": [
+    {
+     "src": "double-sided-printed-circuit-board-php",
+     "quote": "FR4, High TG FR 4, PTFE, CEM3"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Rogers / PTFE high-frequency laminates",
+    "Aluminium metal core PCB (MCPCB)",
+    "Polyimide flex PCB"
+   ],
+   "evidence": [
+    {
+     "src": "double-sided-printed-circuit-board-php",
+     "quote": "FR4, High TG FR 4, PTFE, CEM3"
+    },
+    {
+     "src": "contact-us-php",
+     "quote": "Single Sided PCB & Metal Clad PCB Plant (Unit 1 & 2)"
+    },
+    {
+     "src": "careers-php",
+     "quote": "From single layer PCBs, RF PCBs, multilayer PCBs to flexible PCBs, we offer a dynamic environment where your skills can thrive, and"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-050",
+   "selected": [
+    "Blind vias",
+    "Buried vias"
+   ],
+   "evidence": [
+    {
+     "src": "double-sided-printed-circuit-board-php",
+     "quote": "Carbon Key, Peelable, Via Filling, Blind and Buried Vias"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "HASL / lead-free",
+    "ENIG (immersion gold)",
+    "OSP",
+    "Immersion tin",
+    "Hard gold (edge connectors)"
+   ],
+   "evidence": [
+    {
+     "src": "key-facilities-php",
+     "quote": "Surface finishes - ENIG, immersion tin, OSP, HASL, lead free HASL, electrolytic gold"
+    },
+    {
+     "src": "double-sided-printed-circuit-board-php",
+     "quote": "HAL (Lead Free/ Tin Lead) Immersion Tin, Electrolytic Gold Plating, ENIG"
+    },
+    {
+     "src": "double-sided-printed-circuit-board-php",
+     "quote": "OSP, HAL (Lead Free/ Tin Lead) Immersion Tin, Electrolytic Gold Plating,"
+    },
+    {
+     "src": "double-sided-printed-circuit-board-php",
+     "quote": "OSP, HAL (Lead Free/ Tin Lead) Immersion Tin, Electrolytic Gold Plating, ENIG"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-082",
+   "selected": [
+    "V-score (V-cut) offered"
+   ],
+   "evidence": [
+    {
+     "src": "single-sided-printed-circuit-board-php",
+     "quote": "Fully automatic guide hole drillers, BBTs and V-cut machine"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-090",
+   "selected": [
+    "100% electrical test (flying probe or fixture)",
+    "Ionic contamination (cleanliness) testing"
+   ],
+   "evidence": [
+    {
+     "src": "double-sided-printed-circuit-board-php",
+     "quote": "Auto BBT, Universal BBT, Flying Probe Testers"
+    },
+    {
+     "src": "key-facilities-php",
+     "quote": "Ionic contamination tester"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-001",
+   "selected": [
+    "Flying probe electrical test",
+    "Ionic contamination test"
+   ],
+   "evidence": [
+    {
+     "src": "double-sided-printed-circuit-board-php",
+     "quote": "Auto BBT, Universal BBT, Flying Probe Testers"
+    },
+    {
+     "src": "key-facilities-php",
+     "quote": "Ionic contamination tester"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Automated optical inspection (AOI)",
+    "2D X-ray inspection",
+    "Manual visual inspection under magnification"
+   ],
+   "evidence": [
+    {
+     "src": "double-sided-printed-circuit-board-php",
+     "quote": "Automatic Optical Inspection (AOI), SES, DES"
+    },
+    {
+     "src": "multi-layer-php",
+     "quote": "X-ray driller"
+    },
+    {
+     "src": "key-facilities-php",
+     "quote": "100% Automatic Optical Inspection (AOI) and Automatic Visual Inspection (AVI)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

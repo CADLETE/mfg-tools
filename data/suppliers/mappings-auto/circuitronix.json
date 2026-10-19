@@ -1,0 +1,360 @@
+{
+ "supplier": "circuitronix",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 25 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "company-profile",
+     "quote": "of industrial experience in PCB design, PCB CAM, PCB manufacturing, PCB assembly and R&D (entire cycle of design)."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "Through-hole (THT) assembly",
+    "Mixed SMT + THT",
+    "BGA assembly"
+   ],
+   "evidence": [
+    {
+     "src": "pdf-wp-content-uploads-2021-09-2021-company-profile-pdf",
+     "quote": "Surface Mount Technology (SMT) Assembly Process,"
+    },
+    {
+     "src": "pdf-wp-content-uploads-2021-09-2021-company-profile-pdf",
+     "quote": "Thru-Hole Technology (THT) Assembly Process,"
+    },
+    {
+     "src": "pdf-wp-content-uploads-2021-09-2021-company-profile-pdf",
+     "quote": "Mixed Technology"
+    },
+    {
+     "src": "services-pcb-design-cam-work",
+     "quote": "Design for Surface mount, through-hole & mixed technology with QFN,BGA, PGA & fine pitch components."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-016",
+   "selected": [
+    "QFN / DFN"
+   ],
+   "evidence": [
+    {
+     "src": "services-pcb-design-cam-work",
+     "quote": "Design for Surface mount, through-hole & mixed technology with QFN,BGA, PGA & fine pitch components."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "Glue / adhesive dispensing"
+   ],
+   "evidence": [
+    {
+     "src": "services-pcb-design-cam-work",
+     "quote": "Glue & Paste Stencil design as per SMT requirement."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-004",
+   "value": 2007,
+   "evidence": [
+    {
+     "src": "company-profile",
+     "quote": "is a professional PCB manufacturing & PCB design company since 2007 having wide industrial experience in PCB design & PCB CAM, PCB"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "RoHS compliant process",
+    "REACH compliant"
+   ],
+   "evidence": [
+    {
+     "src": "our-capability",
+     "quote": "ROW: 15 | ROHS Compliance | Yes | Yes"
+    },
+    {
+     "src": "brighter-prospects-for-electronic-hardware-manufacturing-in-india",
+     "quote": "Reach out to us from our contact form and we will get back to you shortly."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 2,
+   "evidence": [
+    {
+     "src": "fabricate-manufacture-your-pcb-sample-on-urgent-in-india",
+     "quote": "for quick turn Prototypes & Bulk Quantity manufacturing for Single & Double Sided PCBs."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-002",
+   "value": 16,
+   "evidence": [
+    {
+     "src": "services-pcb-design-cam-work",
+     "quote": "Single-sided, double-sided, and multi-layer boards (up to 16 layers) with high density design handing capabilities."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Aluminium metal core PCB (MCPCB)"
+   ],
+   "evidence": [
+    {
+     "src": "company-profile",
+     "quote": "PCB Manufacturer for Single side, Double side (PTH PCB), Aluminium (Metal core, MC PCB)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-009",
+   "value": 1500.0,
+   "evidence": [
+    {
+     "src": "our-technology",
+     "quote": "ROW: Dimensions (L x W x H) : | 1500mm x 690mm x 1830mm."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-010",
+   "value": 690.0,
+   "evidence": [
+    {
+     "src": "our-technology",
+     "quote": "ROW: Dimensions (L x W x H) : | 1500mm x 690mm x 1830mm."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-015",
+   "value": 0.8,
+   "evidence": [
+    {
+     "src": "pdf-wp-content-uploads-2021-09-2021-company-profile-pdf",
+     "quote": "Double Side, 0.8-3.2 mm,FR4,Glass Epoxy, 35-70-105 µm FINISH Cu thickness,"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-016",
+   "value": 3.2,
+   "evidence": [
+    {
+     "src": "pdf-wp-content-uploads-2021-09-2021-company-profile-pdf",
+     "quote": "Double Side, 0.8-3.2 mm,FR4,Glass Epoxy, 35-70-105 µm FINISH Cu thickness,"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-017",
+   "selected": [
+    "3.2 mm"
+   ],
+   "evidence": [
+    {
+     "src": "pdf-wp-content-uploads-2021-09-2021-company-profile-pdf",
+     "quote": "Double Side, 0.8-3.2 mm,FR4,Glass Epoxy, 35-70-105 µm FINISH Cu thickness,"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-020",
+   "selected": [
+    "1 oz",
+    "2 oz",
+    "3 oz"
+   ],
+   "evidence": [
+    {
+     "src": "our-capability",
+     "quote": "ROW: 4 | Finish Copper Thickness | 1 oz (35 µ), 2 oz (70 µ), 3 oz(105 µ) | 1 oz (35 µ), 2 oz (70 µ), 3"
+    },
+    {
+     "src": "our-capability",
+     "quote": "ROW: 4 | Finish Copper Thickness | 1 oz (35 µ), 2 oz (70 µ), 3 oz(105 µ) | 1 oz (35 µ), 2 oz (70 µ), 3 oz(105 µ)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-022",
+   "value": 3.0,
+   "evidence": [
+    {
+     "src": "our-capability",
+     "quote": "ROW: 4 | Finish Copper Thickness | 1 oz (35 µ), 2 oz (70 µ), 3 oz(105 µ) | 1 oz (35 µ), 2 oz (70 µ), 3 oz(105 µ)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-024",
+   "selected": [
+    "Gold finger bevelling",
+    "Carbon ink / carbon contacts"
+   ],
+   "evidence": [
+    {
+     "src": "our-technology",
+     "quote": "PE-UHMW spur gears & bevel gears and side holders for longer life"
+    },
+    {
+     "src": "our-capability",
+     "quote": "ROW: 14 | Special Requirement | Carbon Printing on Push Button , Selective Gold & Nickel plating on Connecting"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-034",
+   "value": 0.25,
+   "evidence": [
+    {
+     "src": "our-capability",
+     "quote": "ROW: 7 | Minimum Finish Hole size | 10mil(0.25mm) | 10mil(0.25mm)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "HASL / leaded",
+    "HASL / lead-free",
+    "ENIG (immersion gold)",
+    "OSP",
+    "Hard gold (edge connectors)"
+   ],
+   "evidence": [
+    {
+     "src": "pdf-wp-content-uploads-2021-09-2021-company-profile-pdf",
+     "quote": "| [ Hot Air Leveling]"
+    },
+    {
+     "src": "our-capability",
+     "quote": "ROW: 13 | Surface Finish | HAL, ENIG, OSP, Lacquer, Nickel | HAL, ENIG, OSP, Lacquer, Nickel"
+    },
+    {
+     "src": "services-pcb-design-cam-work",
+     "quote": "Hard gold editing."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-058",
+   "selected": [
+    "green",
+    "black",
+    "blue",
+    "red",
+    "white"
+   ],
+   "evidence": [
+    {
+     "src": "our-capability",
+     "quote": "ROW: 11 | Mask colour | No mask, Green, Red, White, Black, Blue | No mask, Green, Red, White, Black, Blue"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-082",
+   "selected": [
+    "V-score (V-cut) offered",
+    "Tab-route with mouse bites offered"
+   ],
+   "evidence": [
+    {
+     "src": "our-capability",
+     "quote": "ROW: 9 | Cutting Option | Routing , V groove , Punching | Routing , V groove , Punching"
+    },
+    {
+     "src": "services-pcb-design-cam-work",
+     "quote": "Multiboards tab rout with mouse bits."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-090",
+   "selected": [
+    "100% electrical test (flying probe or fixture)"
+   ],
+   "evidence": [
+    {
+     "src": "fabricate-manufacture-your-pcb-sample-on-urgent-in-india",
+     "quote": "few of them can give you on-time delivery with quality assurance and electrical testing."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-001",
+   "selected": [
+    "Flying probe electrical test"
+   ],
+   "evidence": [
+    {
+     "src": "our-technology",
+     "quote": "ESL-608 (Flying Probe Testing)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

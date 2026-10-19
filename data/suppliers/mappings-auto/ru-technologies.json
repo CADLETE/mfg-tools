@@ -1,0 +1,122 @@
+{
+ "supplier": "ru-technologies",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 18 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Electronics Manufacturing Service"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "We also offer comprehensive services including SMT Components Job Work, EMS Services and Ultrasonic Plastic Job Work."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "Serial number / label marking",
+    "Box build / enclosure and cable harness integration"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "CLICK 24V Power Adapter for TSC Barcode Printer"
+    },
+    {
+     "src": "cctv-power-supplies-html",
+     "quote": "Fan-less Sealed Metal Enclosure"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-004",
+   "value": 2010,
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Founded in 2010 RU Technologies specializes in Manufacturing High-Quality Power"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "UL certified PCB (UL file number in Notes)",
+    "RoHS compliant process"
+   ],
+   "evidence": [
+    {
+     "src": "cctv-power-supplies-html",
+     "quote": "UL Certified Output Connector"
+    },
+    {
+     "src": "profile-html",
+     "quote": "by incorporating “GREEN” technologies in our products by using RoHS certified components and high efficiency circuit designs."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-017",
+   "selected": [
+    "1.6 mm"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-board-html",
+     "quote": "ROW: Thickness | 1.6 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-050",
+   "selected": [
+    "Laser microvias"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-design-html",
+     "quote": "PCBs, as well as high-speed and high-density interconnect (HDI) boards."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-091",
+   "value": 20,
+   "evidence": [
+    {
+     "src": "mini-pc-thin-client-adapter-html",
+     "quote": "Minimum Order Quantity: 20 Pieces"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

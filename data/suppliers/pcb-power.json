@@ -1,0 +1,2690 @@
+{
+ "supplier": {
+  "id": "pcb-power",
+  "name": "PCB Power",
+  "basis": "extracted",
+  "website": "https://pcbpower.com",
+  "comment": null,
+  "sources": {
+   "aashayvasani": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4ceab50d3e720d724645b6d35dadd2e62f61e7db3ea3120f524ac1b0fa22f1e1",
+    "status": 200,
+    "textLines": 17,
+    "url": "https://www.pcbpower.com/AashayVasani"
+   },
+   "allsearchresult": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7c2fa98846cd80bdf238d0833724cdee10b94c0f8c7975f8e15a8d019ca39c06",
+    "status": 200,
+    "textLines": 6,
+    "url": "https://www.pcbpower.com/allsearchresult"
+   },
+   "blog-detail-10-types-of-pcb-surface-finishes-benefits-and-drawbacks": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "78376de41029b8863c07cb29e3692a38702c9bd6c8ae99bc7db9b28645643f53",
+    "status": 200,
+    "textLines": 118,
+    "url": "https://www.pcbpower.com/blog-detail/10-types-of-pcb-surface-finishes-benefits-and-drawbacks"
+   },
+   "blog-detail-5-best-practices-to-build-efficient-bill-of-materials": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "339848d4f93f17e89f8193731e8f49afbc7717b1ebd8f44a2a7bbf09d12187e4",
+    "status": 200,
+    "textLines": 53,
+    "url": "https://www.pcbpower.com/blog-detail/5-best-practices-to-build-efficient-bill-of-materials"
+   },
+   "blog-detail-6-ways-pcb-customer-portal-saves-time": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5823d7d9ba6842576071bf445b99475e8d6d49b8f21b57b865e973e95a7c2973",
+    "status": 200,
+    "textLines": 119,
+    "url": "https://www.pcbpower.com/blog-detail/6-ways-pcb-customer-portal-saves-time"
+   },
+   "blog-detail-7-common-exceptions-while-ordering-pcbs-online": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "093150ed865670168ee680830f3b5f3cbc26090727b882cd5da9e55ebc27de6e",
+    "status": 200,
+    "textLines": 45,
+    "url": "https://www.pcbpower.com/blog-detail/7-common-exceptions-while-ordering-pcbs-online"
+   },
+   "blog-detail-all-about-vias": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "72507c1933b2d32943fa53c8f382ad98768153bb739399557d1217575ddf89c0",
+    "status": 200,
+    "textLines": 56,
+    "url": "https://www.pcbpower.com/blog-detail/all-about-vias"
+   },
+   "blog-detail-alternate-parts-in-component-sourcing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8c7b0632b131382b21c981ae8b90adfe26bf8bbfb00fd994055c7fb016ef9bf1",
+    "status": 200,
+    "textLines": 71,
+    "url": "https://www.pcbpower.com/blog-detail/alternate-parts-in-component-sourcing"
+   },
+   "blog-detail-another-quality-benchmark-achieved": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ef61617b57136134e73cb01e78b780e430c59f914120a3b0fd6fcae119812dcb",
+    "status": 200,
+    "textLines": 32,
+    "url": "https://www.pcbpower.com/blog-detail/another-quality-benchmark-achieved"
+   },
+   "blog-detail-application-and-use-of-pcbs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7c67d1ae838b759961b80e666bc6a18fa6181b3d2c2cdbb7b47f675518f9b627",
+    "status": 200,
+    "textLines": 71,
+    "url": "https://www.pcbpower.com/blog-detail/application-and-use-of-pcbs"
+   },
+   "blog-detail-benefits-of-machine-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2e8ef9d20885554b94918e410800e780a4a6c693eace5f3476066215c728e13c",
+    "status": 200,
+    "textLines": 51,
+    "url": "https://www.pcbpower.com/blog-detail/benefits-of-machine-assembly"
+   },
+   "blog-detail-benefits-of-multilayered-printed-circuit-boards": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "83425a702ffa99fa45ce1d83d727618d048bf0d9a7dc243c91b6cda3563ca81e",
+    "status": 200,
+    "textLines": 63,
+    "url": "https://www.pcbpower.com/blog-detail/benefits-of-multilayered-printed-circuit-boards"
+   },
+   "blog-detail-benefits-of-single-and-double-sided-printed-circuit-boards": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "28faaa29ddb81a7023c30f85931e905193c3826bddab3399e9d0eb0e79a843f4",
+    "status": 200,
+    "textLines": 82,
+    "url": "https://www.pcbpower.com/blog-detail/benefits-of-single-and-double-sided-printed-circuit-boards"
+   },
+   "blog-detail-benefits-of-using-turnkey-assembly-service-with-pcb-power": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e2e710823f4b159860de24919cc203bd15cc5658aab559f74e2d6a616d695f42",
+    "status": 200,
+    "textLines": 224,
+    "url": "https://www.pcbpower.com/blog-detail/benefits-of-using-turnkey-assembly-service-with-pcb-power"
+   },
+   "blog-detail-best-metal-core-pcb-india": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "87215949ea1bd698c91d33c117faa9f5383b4beabc1a829fc768077e9c539f27",
+    "status": 200,
+    "textLines": 41,
+    "url": "https://www.pcbpower.com/blog-detail/best-metal-core-pcb-india"
+   },
+   "blog-detail-blind-and-buried-via-in-pcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "898a1270e2c85754a63ae66a700d6b90ce50a9fff5f9f8c2fab8a429a98ef53d",
+    "status": 200,
+    "textLines": 66,
+    "url": "https://www.pcbpower.com/blog-detail/blind-and-buried-via-in-pcb"
+   },
+   "blog-detail-bom-automation-oem-turnaround": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "70c91b170dfc021576eab50a86dea39128750fe16714bc080f7747c1df1df3e1",
+    "status": 200,
+    "textLines": 93,
+    "url": "https://www.pcbpower.com/blog-detail/bom-automation-oem-turnaround"
+   },
+   "blog-detail-buy-electronic-components-online": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "47cb593b57c996bf558f2c4b7ef3c573efb248b91f59972d192f580d72fc4367",
+    "status": 200,
+    "textLines": 92,
+    "url": "https://www.pcbpower.com/blog-detail/buy-electronic-components-online"
+   },
+   "blog-detail-calculate-wattage-smd-tht-resistors": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7d364ded168f00a35c4e0094b9494b550a873d2885bcfa04a14580b2ee3c7b95",
+    "status": 200,
+    "textLines": 58,
+    "url": "https://www.pcbpower.com/blog-detail/calculate-wattage-smd-tht-resistors"
+   },
+   "blog-detail-case-study-djs-antariksh-international-rover": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1d510b7c2df33cc029446f6b419ed52cd94a3e4c7791f554eb6be1c4aab4153b",
+    "status": 200,
+    "textLines": 66,
+    "url": "https://www.pcbpower.com/blog-detail/case-study-djs-antariksh-international-rover"
+   },
+   "blog-detail-case-study-powering-a-winning-ride-how-pcb-power-helped-te": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "83cc349a2e5f8c1bfac1ad2b506e810193a6f3ef6eca43924ed3a93f5fcfd2a8",
+    "status": 200,
+    "textLines": 52,
+    "url": "https://www.pcbpower.com/blog-detail/case-study-powering-a-winning-ride-how-pcb-power-helped-team-solarium-win-esvc-3000"
+   },
+   "blog-detail-choose-flex-pcb-manufacturer-before-order": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5f19fb84874a2c6a16504b73374b9e77421b3f1df078cc06bea2c9dacea1c460",
+    "status": 200,
+    "textLines": 116,
+    "url": "https://www.pcbpower.com/blog-detail/choose-flex-pcb-manufacturer-before-order"
+   },
+   "blog-detail-choose-right-pcb-manufacturer-india-ev-projects": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3da3a1effc9fc796614f3e8f7060516437ec4a6c926812d1150afc15d93986b9",
+    "status": 200,
+    "textLines": 116,
+    "url": "https://www.pcbpower.com/blog-detail/choose-right-pcb-manufacturer-india-ev-projects"
+   },
+   "blog-detail-choosing-the-best-surface-finish-for-printed-circuit-board": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2a007a1db0bcd23069ba7a887ead07a4ea6f79951314f8dbee28425daf2d54b7",
+    "status": 200,
+    "textLines": 65,
+    "url": "https://www.pcbpower.com/blog-detail/choosing-the-best-surface-finish-for-printed-circuit-boards"
+   },
+   "blog-detail-circuit-board-assembly-an-introduction": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "32d87992dc60613c4a48f68493ddff332ace281454397fb68aa7791653b24296",
+    "status": 200,
+    "textLines": 113,
+    "url": "https://www.pcbpower.com/blog-detail/circuit-board-assembly--an-introduction"
+   },
+   "blog-detail-circuit-board-components-selection-guide": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4d4e04064750773d6aaf6fd342b6d96a274d9dcde587a01571449a4da8531f79",
+    "status": 200,
+    "textLines": 127,
+    "url": "https://www.pcbpower.com/blog-detail/circuit-board-components-selection-guide"
+   },
+   "blog-detail-comparison-between-through-hole-assembly-and-surface-mount": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "51c69e3c91ca9d0ec3c42ebf85f5b7439d6df60bdb83d67cd9a5d38df3e7802b",
+    "status": 200,
+    "textLines": 56,
+    "url": "https://www.pcbpower.com/blog-detail/comparison-between-through-hole-assembly-and-surface-mount-assembly"
+   },
+   "blog-detail-component-sourcing-quality-control": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2cbc18b0e1b6ebab5a2085558d7f631827b0e6cdd3b83f12cfdf8a3cf57f7f36",
+    "status": 200,
+    "textLines": 52,
+    "url": "https://www.pcbpower.com/blog-detail/component-sourcing-quality-control"
+   },
+   "blog-detail-crucial-factors-in-pcb-manufacturing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a625b1e528a5b770161be6a40f1d2585170915d59e3e1219ac8892506d7405b2",
+    "status": 200,
+    "textLines": 34,
+    "url": "https://www.pcbpower.com/blog-detail/crucial-factors-in-pcb-manufacturing"
+   },
+   "blog-detail-defining-pth-and-npth-in-pcb-circuit-design": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "380d81ebcb15912e44160edef0a623b1d5fea21a5eafdc2a2a61cbacf12003af",
+    "status": 200,
+    "textLines": 52,
+    "url": "https://www.pcbpower.com/blog-detail/defining-pth-and-npth-in-pcb-circuit-design"
+   },
+   "blog-detail-demystifying-rogers-4000-series-high-performance-material-": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "580c94c2e765ad3e54e3da8230418f12036341c1de5f8b329dea1b435550c6fb",
+    "status": 200,
+    "textLines": 55,
+    "url": "https://www.pcbpower.com/blog-detail/demystifying-rogers-4000-series-high-performance-material-for-you-demanding-pcbs"
+   },
+   "blog-detail-designing-boards-for-high-speed-applications": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "64941f19cbcd80b41eed4ff62372f1d45efa1cb07996d2af7c7b182dcbeb8c2c",
+    "status": 200,
+    "textLines": 29,
+    "url": "https://www.pcbpower.com/blog-detail/designing-boards-for-high-speed-applications"
+   },
+   "blog-detail-designing-pcbs-with-surface-mount-components": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d0bb733b51eaa54d594631cef36275e34906a7e23a7aae2a77d325bb60cef38f",
+    "status": 200,
+    "textLines": 26,
+    "url": "https://www.pcbpower.com/blog-detail/designing-pcbs-with-surface-mount-components"
+   },
+   "blog-detail-dfm-barriers-india-pcb-power": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ecae62e5d1e67d1f45c28e77149ee3375175196d5597cc256f98a8b06a458b0c",
+    "status": 200,
+    "textLines": 51,
+    "url": "https://www.pcbpower.com/blog-detail/dfm-barriers-india-pcb-power"
+   },
+   "blog-detail-dfm-guidelines-for-solder-mask-design": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5a42c348d1f46e7aeea1a74ff4190055457c2c63f31d1389570823bd5c6b98e3",
+    "status": 200,
+    "textLines": 43,
+    "url": "https://www.pcbpower.com/blog-detail/dfm-guidelines-for-solder-mask-design"
+   },
+   "blog-detail-does-your-pcb-need-a-microsection-analysis-understand-what": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0b4b7f5d1733aff0829942c0152845de3b527dec577b477e14dd8f5b8278382a",
+    "status": 200,
+    "textLines": 58,
+    "url": "https://www.pcbpower.com/blog-detail/does-your-pcb-need-a-microsection-analysis-understand-what-microsection-analysis-is-for-your-pcb"
+   },
+   "blog-detail-effective-cleaning-after-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "838226ce3f3db66e1781a2cffe55e0ad56786cc342805b6386c1c7e145ec95b6",
+    "status": 200,
+    "textLines": 41,
+    "url": "https://www.pcbpower.com/blog-detail/effective-cleaning-after-assembly"
+   },
+   "blog-detail-electroless-copper-vs-direct-metallisation-pcb-fabrication": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "af1ad610a744debf2d87dac05b9c9eb1ccce04df0f41a09a51da4f87e910d1f7",
+    "status": 200,
+    "textLines": 64,
+    "url": "https://www.pcbpower.com/blog-detail/electroless-copper-vs-direct-metallisation-pcb-fabrication"
+   },
+   "blog-detail-electronic-component-bom-analysis-pcb-cost-reduction": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6475c77aa0e0e61dd83bc43e2e64c9e8d516e2bd65c0373aa067f53082fbae3f",
+    "status": 200,
+    "textLines": 73,
+    "url": "https://www.pcbpower.com/blog-detail/electronic-component-bom-analysis-pcb-cost-reduction"
+   },
+   "blog-detail-electronic-component-bom-file-pcb-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2fd2863c3ded7560a23a29969a161df1fc9f11d2aa2197de59f3927c4d3856ec",
+    "status": 200,
+    "textLines": 101,
+    "url": "https://www.pcbpower.com/blog-detail/electronic-component-bom-file-pcb-assembly"
+   },
+   "blog-detail-electronic-component-sourcing-hidden-costs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bb9724c65e387b1f7ab3f2737ab69353a4ab29aa44f97c85c4a81be667650bc4",
+    "status": 200,
+    "textLines": 43,
+    "url": "https://www.pcbpower.com/blog-detail/electronic-component-sourcing-hidden-costs"
+   },
+   "blog-detail-electronic-components-online-for-pcb-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6ac9a86e24eff0a1ad77d9a340f179c5df4d03cdbe74cbd1832e904609912cf0",
+    "status": 200,
+    "textLines": 167,
+    "url": "https://www.pcbpower.com/blog-detail/electronic-components-online-for-pcb-assembly"
+   },
+   "blog-detail-electronic-components-online-store-india": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "494940a85915be8305f93e4e810eedd92cb992648b887488edf8e0f956845d26",
+    "status": 200,
+    "textLines": 159,
+    "url": "https://www.pcbpower.com/blog-detail/electronic-components-online-store-india"
+   },
+   "blog-detail-engineers-questions-before-pcb-assembly-partner": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8021f110bde4bdc3abcfe07a532b9d6d5992c5d86551a3fd3a56a89a41e8fc7b",
+    "status": 200,
+    "textLines": 60,
+    "url": "https://www.pcbpower.com/blog-detail/engineers-questions-before-pcb-assembly-partner"
+   },
+   "blog-detail-everything-you-wanted-to-know-about-automated-inspection-s": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "83f18c705da596422362a3f3dde42c5fa1aec3b5f3f051631b6e3d935b80e7ac",
+    "status": 200,
+    "textLines": 63,
+    "url": "https://www.pcbpower.com/blog-detail/everything-you-wanted-to-know-about-automated-inspection-systems"
+   },
+   "blog-detail-factors-affecting-the-cost-of-pcb-fabrication": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d45b522a719c8fc409a30e991efd3dd0339940776cd35381daea1a6204912b36",
+    "status": 200,
+    "textLines": 72,
+    "url": "https://www.pcbpower.com/blog-detail/factors-affecting-the-cost-of-pcb-fabrication"
+   },
+   "blog-detail-fast-track-query-resolution-with-our-teams": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "35d0cde43b6a7ee24c5b9136c05618a550b2946e8e712932abfe259f1c11226b",
+    "status": 200,
+    "textLines": 36,
+    "url": "https://www.pcbpower.com/blog-detail/fast-track-query-resolution-with-our-teams"
+   },
+   "blog-detail-files-critical-for-pcb-manufacturing-a-complete-guide": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7d6a30175b4bf60a8098c3cd05922b04766f4e3ec80891b4f762c5950e3a6d4e",
+    "status": 200,
+    "textLines": 108,
+    "url": "https://www.pcbpower.com/blog-detail/files-critical-for-pcb-manufacturing-a-complete-guide"
+   },
+   "blog-detail-flexible-pcb-manufacturing-process-how-flex-pcbs-are-manuf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "736722ed340834b43bee18f6bf436466adf81a3634a2397df4c2539771d9016a",
+    "status": 200,
+    "textLines": 49,
+    "url": "https://www.pcbpower.com/blog-detail/flexible-pcb-manufacturing-process-how-flex-pcbs-are-manufactured"
+   },
+   "blog-detail-flexible-printed-circuit-boards-a-guide-to-their-use-const": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0e4c24ea1ee0968e2c617f8a04c988fcd5fda71f9662412de2c1ed47a27b3ed5",
+    "status": 200,
+    "textLines": 63,
+    "url": "https://www.pcbpower.com/blog-detail/flexible-printed-circuit-boards-a-guide-to-their-use-construction-types-and-potential-applications"
+   },
+   "blog-detail-flexible-printed-circuit-boards-and-their-advantages": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "33b6efebb44f73d7597108568189bddb5c16a362e83610fb5474f54d04d99a49",
+    "status": 200,
+    "textLines": 59,
+    "url": "https://www.pcbpower.com/blog-detail/flexible-printed-circuit-boards-and-their-advantages"
+   },
+   "blog-detail-fool-proof-way-to-minimize-pcb-design-manufacturing-gaps": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "06a1261c99ccbbbd1af4cfbf0ea77b62d6284e098d9361b98ccb1aef25c066f4",
+    "status": 200,
+    "textLines": 49,
+    "url": "https://www.pcbpower.com/blog-detail/fool-proof-way-to-minimize-pcb-design-manufacturing-gaps"
+   },
+   "blog-detail-fr4-printed-circuit-boards-why-use-them-for-electronic-app": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7649149e351c4de5d3787ae0570ac7ad64b32d291b3b0b4eff608fa01823952d",
+    "status": 200,
+    "textLines": 66,
+    "url": "https://www.pcbpower.com/blog-detail/fr4-printed-circuit-boards-why-use-them-for-electronic-applications"
+   },
+   "blog-detail-future-of-pcb-manufacturing-india-2026-27": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "65579966af128d81a5c6c76e1ce77b96634ce8162fda9266922dc982dc139546",
+    "status": 200,
+    "textLines": 69,
+    "url": "https://www.pcbpower.com/blog-detail/future-of-pcb-manufacturing-india-2026-27"
+   },
+   "blog-detail-fy-2024-25-a-year-of-growth-innovation-and-transformation-": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c2ca5d1cf1f33d849d82723196197697da0f9cc40f5c2876fa53bea371674f3b",
+    "status": 200,
+    "textLines": 127,
+    "url": "https://www.pcbpower.com/blog-detail/fy-2024-25-a-year-of-growth-innovation-and-transformation-at-pcb-power"
+   },
+   "blog-detail-gold-plating-vs-immersion-gold-in-pcbs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3d60a9a452d9619d50220af1b96902bb981779d3b01dec2183616dcdad04d439",
+    "status": 200,
+    "textLines": 51,
+    "url": "https://www.pcbpower.com/blog-detail/gold-plating-vs-immersion-gold-in-pcbs"
+   },
+   "blog-detail-high-frequency-pcb-design": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "931e3a9e9100a191eb1d300d1808a4c8857226fde2acbc8e4e8e403369d3d5c4",
+    "status": 200,
+    "textLines": 136,
+    "url": "https://www.pcbpower.com/blog-detail/high-frequency-pcb-design"
+   },
+   "blog-detail-high-power-pcb-design-tips": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "256477cd91f52710f7c5e3245c3af06ebf3ddef1464ed0c278acace57249d676",
+    "status": 200,
+    "textLines": 51,
+    "url": "https://www.pcbpower.com/blog-detail/high-power-pcb-design-tips"
+   },
+   "blog-detail-high-speed-multilayer-pcb-signal-integrity": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "48dccd85f026177ac78b03ebba8f2ebe5246c55041fc9dd03499e6dfa08de2ea",
+    "status": 200,
+    "textLines": 100,
+    "url": "https://www.pcbpower.com/blog-detail/high-speed-multilayer-pcb-signal-integrity"
+   },
+   "blog-detail-high-yield-pcb-assembly-guide": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ba98dfd000174a2d5b8a698854dc5ecb6c2279931579e82ffa10be000609a3bc",
+    "status": 200,
+    "textLines": 64,
+    "url": "https://www.pcbpower.com/blog-detail/high-yield-pcb-assembly-guide"
+   },
+   "blog-detail-how-can-a-better-pcb-layout-help-make-better-and-faster-pc": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "39bd4ce96cc17d10458d4fa72ad91dbfbe90ffcc95834b314f2fa26476470149",
+    "status": 200,
+    "textLines": 74,
+    "url": "https://www.pcbpower.com/blog-detail/how-can-a-better-pcb-layout-help-make-better-and-faster-pcb"
+   },
+   "blog-detail-how-do-you-assemble-pop-components": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f6d389361539758d1e5c878522dffd94cdcaee97353ed281c93513f93e05368e",
+    "status": 200,
+    "textLines": 48,
+    "url": "https://www.pcbpower.com/blog-detail/how-do-you-assemble-pop-components"
+   },
+   "blog-detail-how-does-a-pcb-assembly-process-work": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "74a994f892eb975d8a81a33708c498319f64d2004ba39dcfee459c1f603c5172",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://www.pcbpower.com/blog-detail/how-does-a-pcb-assembly-process-work"
+   },
+   "blog-detail-how-indias-semiconductor-wafer-fabs-will-transform-global-": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f0b074ca0af128b13b37ab8707ced23d982bbce0cdf9d95d164bdd82501baa84",
+    "status": 200,
+    "textLines": 47,
+    "url": "https://www.pcbpower.com/blog-detail/how-indias-semiconductor-wafer-fabs-will-transform-global-manufacturing-by-2030-and-its-impact-on-pc"
+   },
+   "blog-detail-how-reliable-your-pcbs-are-laminates-using-high-tg-materia": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0bff236ae482dd523bf8e73dd559c8d2d33101171a1cef39eb5be37e1dfcee7e",
+    "status": 200,
+    "textLines": 32,
+    "url": "https://www.pcbpower.com/blog-detail/how-reliable-your-pcbs-are-laminates-using-high-tg-material"
+   },
+   "blog-detail-how-to-answer-queries-effectively-raised-by-a-pcb-manufact": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "28ea75065c7751ce96a7f615e170a614d7475dbe1e7634c02805dbf296a11449",
+    "status": 200,
+    "textLines": 24,
+    "url": "https://www.pcbpower.com/blog-detail/how-to-answer-queries-effectively-raised-by-a-pcb-manufacturer"
+   },
+   "blog-detail-how-to-avoid-delays-for-your-order": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "249c9d087659490448287b35726b84f0171b4c69a2d2ed6095a687d9f5cce945",
+    "status": 200,
+    "textLines": 68,
+    "url": "https://www.pcbpower.com/blog-detail/how-to-avoid-delays-for-your-order"
+   },
+   "blog-detail-how-to-check-component-sourcing-offer": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f80dec9c0950eb4e419ecf82d22b8d2fb024af5a0774f551e1971e0c895095a2",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://www.pcbpower.com/blog-detail/how-to-check-component-sourcing-offer"
+   },
+   "blog-detail-how-to-choose-electronic-component-suppliers-india": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1d49692f38e1afc288973b8af37564d3653010e34a2efe9bc8ed945f0bd22c28",
+    "status": 200,
+    "textLines": 64,
+    "url": "https://www.pcbpower.com/blog-detail/how-to-choose-electronic-component-suppliers-india"
+   },
+   "blog-detail-how-to-choose-the-correct-one-for-your-requirements": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3e02373c0200c13296dad6ec49f0bbfde6e4a6de381f2b3297499d8ef0ecb378",
+    "status": 200,
+    "textLines": 22,
+    "url": "https://www.pcbpower.com/blog-detail/how-to-choose-the-correct-one-for-your-requirements"
+   },
+   "blog-detail-how-to-ensure-a-high-quality-pcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3b3cc848e47060a9097a567180a87161b37590327e88ad355183ece63d6f18ed",
+    "status": 200,
+    "textLines": 34,
+    "url": "https://www.pcbpower.com/blog-detail/how-to-ensure-a-high-quality-pcb"
+   },
+   "blog-detail-how-to-find-faulty-components-on-a-pcb-a-practical-guide": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e7b72a8a41e2c7a8d88c38a9aac3354cf47641841e2a3bad6b29c99dfee12883",
+    "status": 200,
+    "textLines": 79,
+    "url": "https://www.pcbpower.com/blog-detail/how-to-find-faulty-components-on-a-pcb-a-practical-guide"
+   },
+   "blog-detail-how-to-generate-pick-and-place-file-for-pcb-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bc843b13db0205c0f3f2ac0672ae2bc2c8443116e6bcfdaca16fd35b06a1ca5f",
+    "status": 200,
+    "textLines": 106,
+    "url": "https://www.pcbpower.com/blog-detail/how-to-generate-pick-and-place-file-for-pcb-assembly"
+   },
+   "blog-detail-how-to-get-the-right-parts-for-your-pcb-project": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1e3df5be25dd00135b93013b29a1a819b62c07c835076fb918b5a72397af5b45",
+    "status": 200,
+    "textLines": 55,
+    "url": "https://www.pcbpower.com/blog-detail/how-to-get-the-right-parts-for-your-pcb-project"
+   },
+   "blog-detail-how-to-get-your-controlled-impedance-right-the-first-time": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b20e7f4decc1a8a7569ea0c6227c5eb31d84c5dc4038fed02d4c9a9e80fedff3",
+    "status": 200,
+    "textLines": 69,
+    "url": "https://www.pcbpower.com/blog-detail/how-to-get-your-controlled-impedance-right-the-first-time"
+   },
+   "blog-detail-how-to-select-electronic-component-suppliers": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "895b98c9a2c99d57ac44f13919d58085305568f8ea072b2af18307f4e3a3abf3",
+    "status": 200,
+    "textLines": 76,
+    "url": "https://www.pcbpower.com/blog-detail/how-to-select-electronic-component-suppliers"
+   },
+   "blog-detail-how-to-select-your-pcb-manufacturing-partner-in-india": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0279938bbe1ad2bf5eaddcac9bccad2e30c5d9a43cd50de276ec8549fb702324",
+    "status": 200,
+    "textLines": 55,
+    "url": "https://www.pcbpower.com/blog-detail/how-to-select-your-pcb-manufacturing-partner-in-india"
+   },
+   "blog-detail-how-to-use-pcbpower-ticket-portal": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1fa4e9f54041f4819e0d64ef00a080a80a99e549a824ce2bbd9afab889c6a3b4",
+    "status": 200,
+    "textLines": 69,
+    "url": "https://www.pcbpower.com/blog-detail/how-to-use-pcbpower-ticket-portal"
+   },
+   "blog-detail-impact-of-quality-of-pcbs-on-assembly-and-product-life-cyc": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ecf3d8a51dfaea1bbfa962fb420c967bac0dbdcb660292e87a0d1cfce68bf2f7",
+    "status": 200,
+    "textLines": 78,
+    "url": "https://www.pcbpower.com/blog-detail/impact-of-quality-of-pcbs-on-assembly-and-product-life-cycle"
+   },
+   "blog-detail-impedance-formula-controlled-pcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b3f9e54a7dcef1932d7b9eadf4f5bc5a1a77a35cb98e502da60439796c84d2c0",
+    "status": 200,
+    "textLines": 251,
+    "url": "https://www.pcbpower.com/blog-detail/impedance-formula-controlled-pcb"
+   },
+   "blog-detail-importance-of-materials-selection-for-printed-circuit-boar": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f16fcd8b4db5c0729a0627274912d5fd48ac87bb794a1a8f3ef0246756e4c4c2",
+    "status": 200,
+    "textLines": 62,
+    "url": "https://www.pcbpower.com/blog-detail/importance-of-materials-selection-for-printed-circuit-boards"
+   },
+   "blog-detail-importance-of-pcb-thickness": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "eab573babc1623f310c5a8257ec992d2f6437a38defa23b9b94f27c96603aa96",
+    "status": 200,
+    "textLines": 96,
+    "url": "https://www.pcbpower.com/blog-detail/importance-of-pcb-thickness"
+   },
+   "blog-detail-importance-of-stencil-for-pcb-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4917330b55f0d24f9c2430047ba0882a1d4da8c72caf4dec6fbc1649722161ec",
+    "status": 200,
+    "textLines": 51,
+    "url": "https://www.pcbpower.com/blog-detail/importance-of-stencil-for-pcb-assembly"
+   },
+   "blog-detail-important-considerations-for-pcb-circuit-design-of-a-multi-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "992b24512bb44488fd0c3f9d16fc37f9f6bc49539f8b014c1c1fa56ddd7ed011",
+    "status": 200,
+    "textLines": 81,
+    "url": "https://www.pcbpower.com/blog-detail/important-considerations-for-pcb-circuit-design-of-a-multi-layered-board-part-ii"
+   },
+   "blog-detail-important-considerations-for-pcb-circuit-design-of-a-multi": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9b91f527bd2e71b2791e1b08edb9b2bec1f0a58e2d0699d084574f9f2025a734",
+    "status": 200,
+    "textLines": 91,
+    "url": "https://www.pcbpower.com/blog-detail/important-considerations-for-pcb-circuit-design-of-a-multi-layered-board-part-i"
+   },
+   "blog-detail-industrial-automation-oem-short-circuit-diagnosis": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "412de3e2ff74583fad834956b4a56b03a7f0bd4bd32ca0dfd57eb0ea7743dbbf",
+    "status": 200,
+    "textLines": 46,
+    "url": "https://www.pcbpower.com/blog-detail/industrial-automation-oem-short-circuit-diagnosis"
+   },
+   "blog-detail-innovations-and-their-transformative-impact-on-thermal-man": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bd86e2b178ccd7f8519a8e413435570832d06fe9597d34a024c20c5ddbf80f41",
+    "status": 200,
+    "textLines": 37,
+    "url": "https://www.pcbpower.com/blog-detail/innovations-and-their-transformative-impact-on-thermal-management-in-electronics"
+   },
+   "blog-detail-insights-into-different-pcb-materials": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ddf544e0a2c83535c5b9759b4eece3a003b3e8e4d2519c09a9bcce4a78c2ec38",
+    "status": 200,
+    "textLines": 32,
+    "url": "https://www.pcbpower.com/blog-detail/insights-into-different-pcb-materials"
+   },
+   "blog-detail-introducing-a-smart-tool-powerbom-how-to-use-it-a-step-by-": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8a9df837cbaa0815d11f825cdda55d6d41c356cc796309676a56d1c61f3bb6e4",
+    "status": 200,
+    "textLines": 95,
+    "url": "https://www.pcbpower.com/blog-detail/introducing-a-smart-tool-powerbom-how-to-use-it-a-step-by-step-guide"
+   },
+   "blog-detail-inverter-pcb-boards-functions-applications": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "dc81e42fbec375f226f56b7ec199c11321e9552af263a510099a183f99e0ac7b",
+    "status": 200,
+    "textLines": 111,
+    "url": "https://www.pcbpower.com/blog-detail/inverter-pcb-boards-functions-applications"
+   },
+   "blog-detail-iot-product-development-lifecycle-and-checklist": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "55bcb6a0f3213576be64f702e0af5788daf967b54425272fc9f70b336a580f29",
+    "status": 200,
+    "textLines": 89,
+    "url": "https://www.pcbpower.com/blog-detail/iot-product-development-lifecycle-and-checklist"
+   },
+   "blog-detail-key-dfa-and-dfm-rules-for-aerospace-and-defence-pcb-assemb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4888acb005aa7b9ff765096ec0c160b3b23acdb495edbbaa1684f4a1c181c28a",
+    "status": 200,
+    "textLines": 61,
+    "url": "https://www.pcbpower.com/blog-detail/key-dfa-and-dfm-rules-for-aerospace-and-defence-pcb-assembly-projects"
+   },
+   "blog-detail-key-questions-to-ask-while-choosing-a-manufacturer": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8dcea9b254c7d5431917d0705b9455124cfbac8258949c786f0a443586ca9173",
+    "status": 200,
+    "textLines": 62,
+    "url": "https://www.pcbpower.com/blog-detail/key-questions-to-ask-while-choosing-a-manufacturer"
+   },
+   "blog-detail-know-how-pcb-cavity-can-significantly-impact-the-performan": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "aecac8fbb91a491c85f7aecc55e02f86c080365d0567e7aee52f39f72bdeff43",
+    "status": 200,
+    "textLines": 45,
+    "url": "https://www.pcbpower.com/blog-detail/know-how-pcb-cavity-can-significantly-impact-the-performance-and-reliability-of-electronic-devices"
+   },
+   "blog-detail-lets-go-through-a-brief-description-of-all-the-steps-invol-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3515d219a6affaab3010ff50e092cdd9fb9872620eb07027facabef96d6b2edc",
+    "status": 200,
+    "textLines": 63,
+    "url": "https://www.pcbpower.com/blog-detail/lets-go-through-a-brief-description-of-all-the-steps-involved-in-the-process-of-pcb-designing-part-2"
+   },
+   "blog-detail-lets-go-through-a-brief-description-of-all-the-steps-invol": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8e4ed75f9e39ff3410da4ae0943bc7eae1146a70d71e31008ae533cc68cde518",
+    "status": 200,
+    "textLines": 32,
+    "url": "https://www.pcbpower.com/blog-detail/lets-go-through-a-brief-description-of-all-the-steps-involved-in-the-process-of-pcb-designing-part-1"
+   },
+   "blog-detail-mistakes-to-avoid-while-placing-pcb-assembly-order": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "65bf86e548f7c5ca46ddcc6f97675cb492fb37237439195f67d7e73c05c69e9f",
+    "status": 200,
+    "textLines": 36,
+    "url": "https://www.pcbpower.com/blog-detail/mistakes-to-avoid-while-placing-pcb-assembly-order"
+   },
+   "blog-detail-multilayer-pcb-design-mistakes": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "22f8775d6316873da79e9d17f76437773e9bb8fdb7e9fe7e9a6da4bf89aacf29",
+    "status": 200,
+    "textLines": 272,
+    "url": "https://www.pcbpower.com/blog-detail/multilayer-pcb-design-mistakes"
+   },
+   "blog-detail-online-pcb-fabrication-for-prototypes-india": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8c2595c4e67db2f907315d2043e391559dc8c8e568147b26080ae2cbd44741ec",
+    "status": 200,
+    "textLines": 65,
+    "url": "https://www.pcbpower.com/blog-detail/online-pcb-fabrication-for-prototypes-india"
+   },
+   "blog-detail-order-pcb-and-electronic-components-online": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "86357468d2ae3abf5124d0a8d3f6dff7b31e210574b7fb81d3b1c95b8ffba553",
+    "status": 200,
+    "textLines": 144,
+    "url": "https://www.pcbpower.com/blog-detail/order-pcb-and-electronic-components-online"
+   },
+   "blog-detail-pcb-assembly-challenges-solves-by-pcb-power": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ab638c48ea60a24a36a610b150d33780e279875bd7387c1c38f230f4b8baa733",
+    "status": 200,
+    "textLines": 52,
+    "url": "https://www.pcbpower.com/blog-detail/pcb-assembly-challenges-solves-by-pcb-power"
+   },
+   "blog-detail-pcb-assembly-design-for-humanoid-robotics": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "68ec129512bee52a349a0951e9a0c8b9bdba5cc9dee353da28943bb0d9d52886",
+    "status": 200,
+    "textLines": 52,
+    "url": "https://www.pcbpower.com/blog-detail/pcb-assembly-design-for-humanoid-robotics"
+   },
+   "blog-detail-pcb-assembly-drawings-guide": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9d286137ad1fe11af26ad2b11428e5021a49704c3db5e7dbc792a269b2e2fc0e",
+    "status": 200,
+    "textLines": 236,
+    "url": "https://www.pcbpower.com/blog-detail/pcb-assembly-drawings-guide"
+   },
+   "blog-detail-pcb-clearance-rules-minimum-clearance-design": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "439afdfd9bd29a2908c999ed72dfe42f12486942172fca471a7fd2e0aac5c392",
+    "status": 200,
+    "textLines": 94,
+    "url": "https://www.pcbpower.com/blog-detail/pcb-clearance-rules-minimum-clearance-design"
+   },
+   "blog-detail-pcb-data-package-gerber-files-guide": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "15336f17f87c8f04c4280fa42bbddf07cd01b2c456a8ba9a47232abd7e26b20b",
+    "status": 200,
+    "textLines": 85,
+    "url": "https://www.pcbpower.com/blog-detail/pcb-data-package-gerber-files-guide"
+   },
+   "blog-detail-pcb-design-for-smt-assembly-process": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "686cbca11d7af5ea0813d3d944b4687f290be56758c5b861e10bf5a86bbd7530",
+    "status": 200,
+    "textLines": 83,
+    "url": "https://www.pcbpower.com/blog-detail/pcb-design-for-smt-assembly-process"
+   },
+   "blog-detail-pcb-design-review-checklist-for-manufacturin": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0c803b219132087ebdaff635dd70ff1b7f65bd48350c296179f93eb335d181a3",
+    "status": 200,
+    "textLines": 70,
+    "url": "https://www.pcbpower.com/blog-detail/pcb-design-review-checklist-for-manufacturin"
+   },
+   "blog-detail-pcb-designer-component-placement-guide": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ea2d085d21214e4919149377fc0ebc0de4058e463279176e57a95fae1c9ecaee",
+    "status": 200,
+    "textLines": 64,
+    "url": "https://www.pcbpower.com/blog-detail/pcb-designer-component-placement-guide"
+   },
+   "blog-detail-pcb-embedded-components-active-vs-passive": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cfd422e0d6b554087e6dbf10a864780668db1e3fa5248a376d78cf0ae3ae5e16",
+    "status": 200,
+    "textLines": 93,
+    "url": "https://www.pcbpower.com/blog-detail/pcb-embedded-components-active-vs-passive"
+   },
+   "blog-detail-pcb-gold-fingers-all-you-need-to-know": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a9c064c2bd2ca77d4a8983d48d853a5724dab8ddbd37d9539b7ede9e9c4aa7e2",
+    "status": 200,
+    "textLines": 81,
+    "url": "https://www.pcbpower.com/blog-detail/pcb-gold-fingers-all-you-need-to-know"
+   },
+   "blog-detail-pcb-layouts-price-india": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d4c0d8b076def3bb9d66f105efeb0f1e8f7014e35370414210da6ba7335ca90e",
+    "status": 200,
+    "textLines": 72,
+    "url": "https://www.pcbpower.com/blog-detail/pcb-layouts-price-india"
+   },
+   "blog-detail-pcb-legend-print": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "dd950d1353f957de17d99c5977b6b5b68988bdb0b66a7da8040c5a58f57a1eeb",
+    "status": 200,
+    "textLines": 69,
+    "url": "https://www.pcbpower.com/blog-detail/pcb-legend-print"
+   },
+   "blog-detail-pcb-power-eurocircuits-avedon-partnership-pcb-pcba-prototy": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f7b14187d8ef7f4f5fd2b69b1a102d1098e581e2385477e4b958897bd9d29f51",
+    "status": 200,
+    "textLines": 34,
+    "url": "https://www.pcbpower.com/blog-detail/pcb-power-eurocircuits-avedon-partnership-pcb-pcba-prototyping"
+   },
+   "blog-detail-pcb-power-launched-online-high-quality-power-stencils": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "afa641017eba42095861b71ba51b7fab5f693907debec42e404cfe8b4fe4af2e",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://www.pcbpower.com/blog-detail/pcb-power-launched-online-high-quality-power-stencils"
+   },
+   "blog-detail-pcb-power-market-your-one-stop-shop-for-pcb-manufacturing-": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "377678783dfc70ab746b83802f90b827c9609ef27f2bae0729e20d94598e970d",
+    "status": 200,
+    "textLines": 20,
+    "url": "https://www.pcbpower.com/blog-detail/pcb-power-market-your-one-stop-shop-for-pcb-manufacturing-and-assembly-services"
+   },
+   "blog-detail-pcb-thermal-management-techniques": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7d7d892108ce1cc7440daca31d3121c8fcd039daf0e0a4c10f5caa2701a3515e",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://www.pcbpower.com/blog-detail/pcb-thermal-management-techniques"
+   },
+   "blog-detail-pcbs-in-electric-vehicle-design": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a717116f41c5016745a241d335d3f77d6a439604a75784a8c9e5113b8e76e662",
+    "status": 200,
+    "textLines": 68,
+    "url": "https://www.pcbpower.com/blog-detail/pcbs-in-electric-vehicle-design"
+   },
+   "blog-detail-power-supply-pcb-layout-design-tips": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "69b0efc3cecd184650f2cb11c9ccc9af163e2605ae031e4f7c379944b7ad7e2e",
+    "status": 200,
+    "textLines": 97,
+    "url": "https://www.pcbpower.com/blog-detail/power-supply-pcb-layout-design-tips"
+   },
+   "blog-detail-powerbom-live-bom-pricing-and-validation-tool": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "aa118361feeaf5224bbd3e0f05001c1050615cea86c9cb53e43c07eeb969bd58",
+    "status": 200,
+    "textLines": 91,
+    "url": "https://www.pcbpower.com/blog-detail/powerbom-live-bom-pricing-and-validation-tool"
+   },
+   "blog-detail-preventing-conductive-anodic-filament-in-pcbs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b1260858660a195e3cb38dcecb79a0c2f57aa165ce4382ed41a5cd8e32a8ace9",
+    "status": 200,
+    "textLines": 55,
+    "url": "https://www.pcbpower.com/blog-detail/preventing-conductive-anodic-filament-in-pcbs"
+   },
+   "blog-detail-printed-circuit-board-layers": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a23d90c1fe1e345f91189e5373aec90712338632f90f2b6d3ae4f356c5e6f38e",
+    "status": 200,
+    "textLines": 66,
+    "url": "https://www.pcbpower.com/blog-detail/printed-circuit-board-layers"
+   },
+   "blog-detail-pth-fitment-pcb-stencil-challenges-pcb-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "33c3a50fbfca7ab9069c49f674f5ad6449043b04728e95f3c8b4fba21ed02ddd",
+    "status": 200,
+    "textLines": 50,
+    "url": "https://www.pcbpower.com/blog-detail/pth-fitment-pcb-stencil-challenges-pcb-assembly"
+   },
+   "blog-detail-qfn-package-a-complete-guide-to-understanding-and-utilizin": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4c0f82a6adcd990911fb011d9835c0986b33cfd392b14243e360eda4420becc4",
+    "status": 200,
+    "textLines": 48,
+    "url": "https://www.pcbpower.com/blog-detail/qfn-package-a-complete-guide-to-understanding-and-utilizing"
+   },
+   "blog-detail-relationship-between-solder-wicking-and-surface-finish": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7d4ba9586504cdf33387edd9f36df0c7f5e32801f5b5b0d8052281806a5d7031",
+    "status": 200,
+    "textLines": 52,
+    "url": "https://www.pcbpower.com/blog-detail/relationship-between-solder-wicking-and-surface-finish"
+   },
+   "blog-detail-revolutionizing-electronics-manufacturing-with-mixed-pcb-a": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7874dc84407040956094dffc35a82721e3f10bd5f7af89be3347e8c5372d8e65",
+    "status": 200,
+    "textLines": 29,
+    "url": "https://www.pcbpower.com/blog-detail/revolutionizing-electronics-manufacturing-with-mixed-pcb-assembly"
+   },
+   "blog-detail-revolutionizing-pcb-design-and-manufacturing-with-ai-and-m": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "df9247520fdec00a8c91461c8ff6e9db3c3e202dfa7f177c77c0a8fa4ecb667b",
+    "status": 200,
+    "textLines": 51,
+    "url": "https://www.pcbpower.com/blog-detail/revolutionizing-pcb-design-and-manufacturing-with-ai-and-machine-learning"
+   },
+   "blog-detail-rf-design-and-high-frequency-board-manufacturing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8cb7f81488e3885153946651b3382ea16b1effd20fff9f5e8cd645bf575047e2",
+    "status": 200,
+    "textLines": 80,
+    "url": "https://www.pcbpower.com/blog-detail/rf-design-and-high-frequency-board-manufacturing"
+   },
+   "blog-detail-rogers-pcb-and-fr4-pcb-what-is-the-difference": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "985397a0fb8dba35e373a7b52b401871e6819e81fbf59e0edb098305d8388e4b",
+    "status": 200,
+    "textLines": 63,
+    "url": "https://www.pcbpower.com/blog-detail/rogers-pcb-and-fr4-pcb-what-is-the-difference"
+   },
+   "blog-detail-role-of-pcb-in-renewable-energy-systems": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "eb82970b07aef2e248587723dd54cb9edf3506cc24174d276b605ffa0c391086",
+    "status": 200,
+    "textLines": 51,
+    "url": "https://www.pcbpower.com/blog-detail/role-of-pcb-in-renewable-energy-systems"
+   },
+   "blog-detail-role-of-test-coupons-in-pcb-fabrication-quality-control": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "49d35993d4c7504f8df407edd0ba85e31f0b2a52db1389b7ce35f85bce276175",
+    "status": 200,
+    "textLines": 54,
+    "url": "https://www.pcbpower.com/blog-detail/role-of-test-coupons-in-pcb-fabrication-quality-control"
+   },
+   "blog-detail-semiconductor-impact-on-pcb-design-fabrication": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e2b52c85ce21b5c720b538385536f320c125a25b26eefeae827f641a8cbf1493",
+    "status": 200,
+    "textLines": 109,
+    "url": "https://www.pcbpower.com/blog-detail/semiconductor-impact-on-pcb-design-fabrication"
+   },
+   "blog-detail-smart-agriculture-transforming-farming-with-pcb-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d3d87683f45eac1edb0f4e6308c098d4e3f440639a2653018bddb1630443a195",
+    "status": 200,
+    "textLines": 68,
+    "url": "https://www.pcbpower.com/blog-detail/smart-agriculture-transforming-farming-with-pcb-assembly"
+   },
+   "blog-detail-smt-vs-smd-vs-through-hole-vs-bga-choosing-the-best-method": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9b995908e4eebf7c78e6ae967cc55a5c87ad4edfee0f3383860b5a41347727b7",
+    "status": 200,
+    "textLines": 93,
+    "url": "https://www.pcbpower.com/blog-detail/smt-vs-smd-vs-through-hole-vs-bga-choosing-the-best-method-for-pcb-assembly"
+   },
+   "blog-detail-standard-pcb-specifications-reduce-cost": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "df7408b6da5ee34c9bc779a12307b767ce149ff1598f9e7ec2faf2dc709557ea",
+    "status": 200,
+    "textLines": 66,
+    "url": "https://www.pcbpower.com/blog-detail/standard-pcb-specifications-reduce-cost"
+   },
+   "blog-detail-stencil-quality-solder-paste-impact-smt-assembly-build": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cec3f038d2525069d84730145c88520e6ce7768a2380762ee1761c78ab7b0684",
+    "status": 200,
+    "textLines": 72,
+    "url": "https://www.pcbpower.com/blog-detail/stencil-quality-solder-paste-impact-smt-assembly-build"
+   },
+   "blog-detail-step-by-step-guide-to-place-pcb-assembly-order-with-pcb-po": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "02dbcac8bb81b955daa1319bd9629370556ec7dd73a5311e6509671c7491be01",
+    "status": 200,
+    "textLines": 82,
+    "url": "https://www.pcbpower.com/blog-detail/step-by-step-guide-to-place-pcb-assembly-order-with-pcb-power"
+   },
+   "blog-detail-surface-mount-technology-assembly-cost-india": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9b9ac7305376f8a017b9baa61aefeabf078ec29c3006d48df3e650747a934e75",
+    "status": 200,
+    "textLines": 136,
+    "url": "https://www.pcbpower.com/blog-detail/surface-mount-technology-assembly-cost-india"
+   },
+   "blog-detail-taking-care-of-warpage-and-thermal-profile-issues-during-a": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3c0ca2daa9ed3bc6f4fd8c61a734284968c73defe7544425e40ffef86586076b",
+    "status": 200,
+    "textLines": 32,
+    "url": "https://www.pcbpower.com/blog-detail/taking-care-of-warpage-and-thermal-profile-issues-during-assembly"
+   },
+   "blog-detail-testing-solder-joints-after-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b63f60b80c051c933117e00da49aeb572a5e0bc18e6ae8c5bf51c469bc2973bc",
+    "status": 200,
+    "textLines": 33,
+    "url": "https://www.pcbpower.com/blog-detail/testing-solder-joints-after-assembly"
+   },
+   "blog-detail-the-importance-of-copper-pour-in-empty-areas-on-pcbs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "dfb33f48e52d770c3af0aa1bbe553e8ce8b6a2b0b89ddb20c72533d5f4bf7e77",
+    "status": 200,
+    "textLines": 36,
+    "url": "https://www.pcbpower.com/blog-detail/the-importance-of-copper-pour-in-empty-areas-on-pcbs"
+   },
+   "blog-detail-the-importance-of-countersink-holes-in-pcb-fabrication": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cff6cdec8aa11fd64407f7026147cf76bc707e9c2473f76a71f13ee32674edb0",
+    "status": 200,
+    "textLines": 60,
+    "url": "https://www.pcbpower.com/blog-detail/the-importance-of-countersink-holes-in-pcb-fabrication"
+   },
+   "blog-detail-the-smt-footprint-guide-every-engineer-should-bookmark": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "276d363183f1196f4dd5df23af9f9c8bbcfb5610505d6349debc08e70e520e71",
+    "status": 200,
+    "textLines": 98,
+    "url": "https://www.pcbpower.com/blog-detail/the-smt-footprint-guide-every-engineer-should-bookmark"
+   },
+   "blog-detail-the-use-case-of-pcb-panelization": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fce707a3824cbe2caa916eea01b28aaf57cea7c38a58e61c83215296b9849d46",
+    "status": 200,
+    "textLines": 43,
+    "url": "https://www.pcbpower.com/blog-detail/the-use-case-of-pcb-panelization"
+   },
+   "blog-detail-the-why-and-how-of-switching-layers-from-1-or-2-layer-to-4": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a0fd1195ffa3ccfa591eb199c73e7605d8131df5a309a405ff9103c7899d759b",
+    "status": 200,
+    "textLines": 20,
+    "url": "https://www.pcbpower.com/blog-detail/the-why-and-how-of-switching-layers-from-1-or-2-layer-to-4-layer-and-higher"
+   },
+   "blog-detail-three-ways-to-achieve-the-right-pcb-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8ca27b3613e0ab8abd48e0dbd833aed8709c8543e44563a2924fc74dfa486812",
+    "status": 200,
+    "textLines": 32,
+    "url": "https://www.pcbpower.com/blog-detail/three-ways-to-achieve-the-right-pcb-assembly"
+   },
+   "blog-detail-top-advantages-of-turnkey-pcb-assembly-for-entrepreneurs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "702f12a3a673f7c1c0eeb51afbe6d4ffcbb218c2c4a5317bf0d51c5e3cf2a492",
+    "status": 200,
+    "textLines": 73,
+    "url": "https://www.pcbpower.com/blog-detail/top-advantages-of-turnkey-pcb-assembly-for-entrepreneurs"
+   },
+   "blog-detail-trends-in-surface-mount-technology-and-its-relevance-with-": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "64c0dcf3b94c251e01cfb27f3daaf79bf1cf216a3720d9e7b4dd7315b2ee1bce",
+    "status": 200,
+    "textLines": 52,
+    "url": "https://www.pcbpower.com/blog-detail/trends-in-surface-mount-technology-and-its-relevance-with-pcb-surface-finish"
+   },
+   "blog-detail-turnkey-pcb-assembly-vs-consigned-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "86530ac1048eb9fc4b0f12d200dff86aed065e771f12b0d6ffb6d70ecb12b038",
+    "status": 200,
+    "textLines": 69,
+    "url": "https://www.pcbpower.com/blog-detail/turnkey-pcb-assembly-vs-consigned-assembly"
+   },
+   "blog-detail-types-of-pcb-vias": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8b4fb874231536325b29af89cec43b0684099fc15c1adf7cd4bf547deb6ac715",
+    "status": 200,
+    "textLines": 104,
+    "url": "https://www.pcbpower.com/blog-detail/types-of-pcb-vias"
+   },
+   "blog-detail-understanding-gerber-layers-gko-vs-mechanical-layer": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "03faaaa1d51b4745905cf4faa433ab72944d05d3db698bb8321a50e96ce0de17",
+    "status": 200,
+    "textLines": 80,
+    "url": "https://www.pcbpower.com/blog-detail/understanding-gerber-layers-gko-vs-mechanical-layer"
+   },
+   "blog-detail-understanding-pcb-drilling-process": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f5f293037ff585ab4e489fe09d2838369e94701abfb3297e43a5d5a42da513cd",
+    "status": 200,
+    "textLines": 39,
+    "url": "https://www.pcbpower.com/blog-detail/understanding-pcb-drilling-process"
+   },
+   "blog-detail-unlock-cost-efficiency-and-quality-with-pcb-power-complime": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "09b94debdb0fc4599997718d5ac28005c9e22e02783c54b66af432302423a8d4",
+    "status": 200,
+    "textLines": 29,
+    "url": "https://www.pcbpower.com/blog-detail/unlock-cost-efficiency-and-quality-with-pcb-power-complimentary-generic-components"
+   },
+   "blog-detail-unveiling-the-advancements-in-pcb-assembly-the-ball-grid-a": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8bd8cb4a18fdef9ef29ff717b672fabed0dd1a13d0fc79bb35e78e58d775aa03",
+    "status": 200,
+    "textLines": 92,
+    "url": "https://www.pcbpower.com/blog-detail/unveiling-the-advancements-in-pcb-assembly-the-ball-grid-array-bga"
+   },
+   "blog-detail-unveiling-the-significance-of-pcb-assembly-in-iot-evolutio": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "233cdbbd797b3122101be10a8c6db4bcaecea62a2479b3f1bbf4c19025d59c35",
+    "status": 200,
+    "textLines": 26,
+    "url": "https://www.pcbpower.com/blog-detail/unveiling-the-significance-of-pcb-assembly-in-iot-evolution"
+   },
+   "blog-detail-vdd-vs-vcc": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2d5324f5a1cb085a1ccf0df4f330ed5c13402daee2b7ff1b7c737442d6ee94b0",
+    "status": 200,
+    "textLines": 239,
+    "url": "https://www.pcbpower.com/blog-detail/vdd-vs-vcc"
+   },
+   "blog-detail-what-are-copper-clad-laminates": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "dd075e7b0d43d8086de0de1fe9054c54f6c6e652340ffbcba16d696a1768b073",
+    "status": 200,
+    "textLines": 90,
+    "url": "https://www.pcbpower.com/blog-detail/What-are-Copper-Clad-Laminates"
+   },
+   "blog-detail-what-are-fiducial-marks-and-where-do-you-use-them": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0b58960e55fe25a35d5bf506f45700483501c6d4756fdcd6a373b80f7db45b10",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://www.pcbpower.com/blog-detail/what-are-fiducial-marks-and-where-do-you-use-them"
+   },
+   "blog-detail-what-are-peel-off-countersunk-and-impedance-control-in-pri": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a02fdc5c7c6a75b26a91de9b73bc72c03948381f4f00d03f95c33e78708107cb",
+    "status": 200,
+    "textLines": 64,
+    "url": "https://www.pcbpower.com/blog-detail/what-are-peel-off-countersunk-and-impedance-control-in-printed-circuit-boards"
+   },
+   "blog-detail-what-are-the-different-finishes-for-pcbs-and-their-impact-": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1b0ff62d7c5de0ab18dfcb833da534955249d375f6f1577dc03d4257ea96538c",
+    "status": 200,
+    "textLines": 107,
+    "url": "https://www.pcbpower.com/blog-detail/what-are-the-different-finishes-for-pcbs-and-their-impact-on-assembly"
+   },
+   "blog-detail-what-are-vias-and-why-do-you-need-them": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "286989e3971c663f86a428ba5076bf47bdbf5f37661ed5f86344cb66ae91b94a",
+    "status": 200,
+    "textLines": 50,
+    "url": "https://www.pcbpower.com/blog-detail/what-are-vias-and-why-do-you-need-them"
+   },
+   "blog-detail-what-is-conformal-coating": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "adae8db7a50d08d9fff1fac2116d47eaf576ca9a2723e779a257833ffeee7d21",
+    "status": 200,
+    "textLines": 59,
+    "url": "https://www.pcbpower.com/blog-detail/what-is-conformal-coating"
+   },
+   "blog-detail-what-is-the-smt-manufacturing-process": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "914f5e8de7f2a0da0977786280da7c35cb32279bbbc2d42b140550deeed8fcc0",
+    "status": 200,
+    "textLines": 57,
+    "url": "https://www.pcbpower.com/blog-detail/what-is-the-smt-manufacturing-process"
+   },
+   "blog-detail-what-is-warpage-in-pcb-and-techniques-to-avoid-it": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "38f3a51c6c0f618baf9f2c6ce904b689ad946119a5cc0d87f0c60641f39d3274",
+    "status": 200,
+    "textLines": 59,
+    "url": "https://www.pcbpower.com/blog-detail/what-is-warpage-in-pcb-and-techniques-to-avoid-it"
+   },
+   "blog-detail-what-purpose-does-solder-mask-serve": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b803428664a1dd485a01c009f4a2c327329641f5293df09c44b5985d852374c5",
+    "status": 200,
+    "textLines": 19,
+    "url": "https://www.pcbpower.com/blog-detail/what-purpose-does-solder-mask-serve"
+   },
+   "blog-detail-why-automated-soldering-is-better-than-manual-for-electron": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "72b06f54899da7771967e993fcd4ba7eef8bbc692248ab8f9386c54be66aa374",
+    "status": 200,
+    "textLines": 64,
+    "url": "https://www.pcbpower.com/blog-detail/why-automated-soldering-is-better-than-manual-for-electronic-circuit-boards"
+   },
+   "blog-detail-why-controlled-impedance-matters-in-multilayer-pcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e2b45aa16b3344b03eeb84aec9600bc90ecd1d21387ada361b2860eb49193223",
+    "status": 200,
+    "textLines": 51,
+    "url": "https://www.pcbpower.com/blog-detail/why-controlled-impedance-matters-in-multilayer-pcb"
+   },
+   "blog-detail-why-is-a-printed-circuit-board-necessary": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5d4249c048be99ac5d416b4d9f57db14b0a3d72ab59a624651935503d687d882",
+    "status": 200,
+    "textLines": 49,
+    "url": "https://www.pcbpower.com/blog-detail/Why-is-a-Printed-Circuit-Board-Necessary"
+   },
+   "blog-detail-why-is-thickness-so-crucial-for-printed-circuit-boards": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cd16053c6817a2984c2d4f24528e33cf7327ec72493fc01f9cbf4f4f796ad306",
+    "status": 200,
+    "textLines": 37,
+    "url": "https://www.pcbpower.com/blog-detail/why-is-thickness-so-crucial-for-printed-circuit-boards"
+   },
+   "blog-detail-why-it-is-important-to-get-pcb-fabricated-from-the-experie": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a9b88de65568447988c853e3cde1800f2dd52dc18d8882ad6315b1444cd31184",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://www.pcbpower.com/blog-detail/why-it-is-important-to-get-pcb-fabricated-from-the-experienced-company"
+   },
+   "blog-detail-why-you-need-a-pcb-and-how-do-you-design-one": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b5eb5960e17286074125e0edcdf6e7f4b2db4ba35ba37117a601dab92cde0166",
+    "status": 200,
+    "textLines": 30,
+    "url": "https://www.pcbpower.com/blog-detail/why-you-need-a-pcb-and-how-do-you-design-one"
+   },
+   "blog-detail-xray-inspection-in-pcb-assembly-quality-control": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "220e9416d29152f3c386681fa6f9aac3751cd17326e158a11688c56d6ba91fc8",
+    "status": 200,
+    "textLines": 41,
+    "url": "https://www.pcbpower.com/blog-detail/xray-inspection-in-pcb-assembly-quality-control"
+   },
+   "blogs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3cf1b5209f13e47085163c919797269155237fb1e2a549481043c5f6646b93d1",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.pcbpower.com/blogs"
+   },
+   "careers": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1df4990330349387c2f50083ec4f23d6c9ddcd7693dcad2e3a23041b8542018b",
+    "status": 200,
+    "textLines": 81,
+    "url": "https://www.pcbpower.com/careers"
+   },
+   "certificates": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0631d55c72acc71e9cb98f50456f94d6f59113007124fb74fdb9e2ba802b29ad",
+    "status": 200,
+    "textLines": 15,
+    "url": "https://www.pcbpower.com/certificates"
+   },
+   "components-packaging-guideline": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4483c877aad6ee19a9b456f066309a1408a5abe5cc3fad1b1eff9450c62109b2",
+    "status": 200,
+    "textLines": 64,
+    "url": "https://www.pcbpower.com/components-packaging-guideline"
+   },
+   "contact-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "84eaab4cbe294f6548fe1539d9caeed0a2a08de6526e004fd81ec8480b3ea766",
+    "status": 200,
+    "textLines": 53,
+    "url": "https://www.pcbpower.com/contact-us"
+   },
+   "design-guideline-pcba": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "52c8f4ced6d406621122efccc4e71350b62952d3510fdc69cf4e78a59654547c",
+    "status": 200,
+    "textLines": 98,
+    "url": "https://www.pcbpower.com/design-guideline-pcba"
+   },
+   "electronics-exhibitions-india-automation-expo-2026": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "51b6a608716d2a28a599fcd0b1df792788ba054814369cc89b103665d4c81a4a",
+    "status": 200,
+    "textLines": 26,
+    "url": "https://www.pcbpower.com/electronics-exhibitions-india/automation-expo-2026"
+   },
+   "electronics-exhibitions-india-electronica-expo-2026": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "92d65b19f0bde9aabfb66af49e3997fec7f50db763c6bc10fe2c8f2eb5c3e5fa",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://www.pcbpower.com/electronics-exhibitions-india/electronica-expo-2026"
+   },
+   "electronics-exhibitions-india-india-electronics-week-bengaluru-2026": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6ca09415d32373d17d170d85cd324ca73d2e000e7847e4f6bb704bb4edc096d2",
+    "status": 200,
+    "textLines": 18,
+    "url": "https://www.pcbpower.com/electronics-exhibitions-india/india-electronics-week-bengaluru-2026"
+   },
+   "electronics-exhibitions-india": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d8bed41a25affeb8d31e307af9429e588b71495f3a8997af67b050ab0736db7f",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://www.pcbpower.com/electronics-exhibitions-india"
+   },
+   "escalation-form": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "82e6fca4e5122940b49e1b452409d85090fbe1bcf580722d8d3c9c19c80bb7f6",
+    "status": 200,
+    "textLines": 23,
+    "url": "https://www.pcbpower.com/escalation-form"
+   },
+   "escalation": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "375050dc465f5c11061eecf9df5b051b586472fc38fa6726ff1bfcc714555ff6",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://www.pcbpower.com/escalation"
+   },
+   "forgot-password": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2a953e541ee8f81e4c2656db38bfe509d01114a1860623fddf93220a019c7f54",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://www.pcbpower.com/Forgot-Password"
+   },
+   "general-faqs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "49b3944641cdb5ed99713bc9bf98f2abcf6c202ac1767e1b05d89f7bc4fa4931",
+    "status": 200,
+    "textLines": 514,
+    "url": "https://www.pcbpower.com/general-faqs"
+   },
+   "generic-components": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8e664231e5591294487b280d7fbc6c01f9f0ec21ee23b667747dfad8bcb81eaa",
+    "status": 200,
+    "textLines": 48,
+    "url": "https://www.pcbpower.com/generic-components"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b2b402a9af013734dafac2c877125e3d66f0b085652a96bc6eb26631b17329da",
+    "status": 200,
+    "textLines": 180,
+    "url": "https://www.pcbpower.com/blog-detail/pcb-design-for-emerging-technologies-india"
+   },
+   "impedance-controlled-standard-build-ups": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8e654a432d9c0198e0e4aa2e71f4f8c1b76ae4f0d06a5dc6fd8d4b1a6461626b",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://www.pcbpower.com/impedance-controlled-standard-build-ups"
+   },
+   "khushalpanchal": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d999b0de8e2ee9bbba4492b3cf3a858bd3a7fe40c7b3ed61aa95d14f110a5662",
+    "status": 200,
+    "textLines": 19,
+    "url": "https://www.pcbpower.com/KhushalPanchal"
+   },
+   "kicad-design-guidelines": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "790eb2dbb06bbf0e767d435fb22fa9fbb77795a6750e153c521ab18b7a03b3df",
+    "status": 200,
+    "textLines": 26,
+    "url": "https://www.pcbpower.com/kicad-design-guidelines"
+   },
+   "leadership": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0c055c7184f8832681447c187ac5e5a225421939f70b5cbf0c42c31a6f73ffaa",
+    "status": 200,
+    "textLines": 22,
+    "url": "https://www.pcbpower.com/leadership"
+   },
+   "miscellaneous-blogs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f4010e2e82277ae286d514722cdf8ae0214ee34410c85b1496a0138bc6c65bad",
+    "status": 200,
+    "textLines": 103,
+    "url": "https://www.pcbpower.com/miscellaneous-blogs"
+   },
+   "our-expos": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0d3f1fd113ccb8b7b77f7832b9c15f6dcfaddc40f783faf13c36e48b963c093f",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://www.pcbpower.com/our-expos"
+   },
+   "page-about-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6fe3d000ea290e841d03b5481aa618f8dd4197510d5c7eaf22ee05e34a3326e1",
+    "status": 200,
+    "textLines": 127,
+    "url": "https://www.pcbpower.com/page/about-us"
+   },
+   "page-design-guideline": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9fe65154e70b1e898c8aba6c85b65ed98f3f37d34ca5e2b7afc22c2ba62823d6",
+    "status": 200,
+    "textLines": 249,
+    "url": "https://www.pcbpower.com/page/design-guideline"
+   },
+   "page-disclaimer": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "457acbd79f7cb4008271776b277e76254b84075e6f305fe3a0f0fca51376794b",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://www.pcbpower.com/page/disclaimer"
+   },
+   "page-flexpcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4cc21932f2391deada3387f009b6476d5298425bda94a946fbb77df07520dbb5",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://www.pcbpower.com/page/flexpcb"
+   },
+   "page-pcb-fabrication": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8966fc60d364a2fde6cfd5b0a7fbffc67e55addc672d794f3dbddb4a8fd21dcb",
+    "status": 200,
+    "textLines": 134,
+    "url": "https://www.pcbpower.com/page/pcb-fabrication"
+   },
+   "page-pcb-layout": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2739946c8d5055a69180008d7b82bb1e69e308cd384745a9f028e899f9cbd162",
+    "status": 200,
+    "textLines": 57,
+    "url": "https://www.pcbpower.com/page/pcb-layout"
+   },
+   "page-power-stencils": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7967863f5cf99ad2b2d088562d8d02ea914d0e6274621dcd5000895d1e5a09c1",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://www.pcbpower.com/page/power-stencils"
+   },
+   "page-term-of-use": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "aa85c9b3d6efb7890cc9ad14f8bca2dacf1cd4aba6d105a750496199812813f5",
+    "status": 200,
+    "textLines": 31,
+    "url": "https://www.pcbpower.com/page/term-of-use"
+   },
+   "panel-guidelines": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "95600b04944a831ebb1b6f36f03abd5abe1fe798fd1c03e132339c17ec871450",
+    "status": 200,
+    "textLines": 63,
+    "url": "https://www.pcbpower.com/panel-guidelines"
+   },
+   "pareshvasani": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e9e9d50ad10328122195c6decb9800512f4e1b0f99dd2a2cfb2f01a5fd6f6f1d",
+    "status": 200,
+    "textLines": 18,
+    "url": "https://www.pcbpower.com/PareshVasani"
+   },
+   "pcb-assembly-blogs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "68fbfe6cd4a9b9672630740071de49f9174ecf080be9db83a3abc932f90a3cf1",
+    "status": 200,
+    "textLines": 122,
+    "url": "https://www.pcbpower.com/pcb-assembly-blogs"
+   },
+   "pcb-components-blogs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "17748e5472bccb4ba32177e587fb705a6825412522b6749a080c356e39448669",
+    "status": 200,
+    "textLines": 80,
+    "url": "https://www.pcbpower.com/pcb-components-blogs"
+   },
+   "pcb-fabrication-blogs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "39bbba8c6c86e9e90415926538e6fe874cc931985b7b7ab77d42a7edad3acc85",
+    "status": 200,
+    "textLines": 179,
+    "url": "https://www.pcbpower.com/pcb-fabrication-blogs"
+   },
+   "pcb-layout-india": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "611b97b3d4b24513b35570c53a71102b0c3f343e2a15afc65b1408ae1be00757",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://www.pcbpower.com/pcb-layout-india"
+   },
+   "pcb-layouts-blogs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "69492d8dc1fa76a6a15b0a682f11b2a9f8e6371b590db6403bb2d579c668faad",
+    "status": 200,
+    "textLines": 61,
+    "url": "https://www.pcbpower.com/pcb-layouts-blogs"
+   },
+   "pcb-manufacturing-process": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4febffd8317bace2eed19538f0135542fdb4f795754902c0dde8227fe3693f28",
+    "status": 200,
+    "textLines": 80,
+    "url": "https://www.pcbpower.com/pcb-manufacturing-process"
+   },
+   "pcb-materials-and-specifications": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4e418e9a889f591f957c0e5f3e77bad135a42fa2d47e4561504a1f701b54ee15",
+    "status": 200,
+    "textLines": 14,
+    "url": "https://www.pcbpower.com/pcb-materials-and-specifications"
+   },
+   "pcb-stencil-blogs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "027cd4192d31c54cd0c60f3e1e0498c0fa0ed79987cf654bc095a57e077c605f",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://www.pcbpower.com/pcb-stencil-blogs"
+   },
+   "pcbassembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "106a2155f6b273c9e785e3998208f81a1a8e84127c3e87da21aa375d71e65b2a",
+    "status": 200,
+    "textLines": 73,
+    "url": "https://www.pcbpower.com/pcbassembly"
+   },
+   "pcbcomponentsourcing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "70c6fd2783220decccf38b28850de016ad0dc023e12e185eb74032cc9391f8fc",
+    "status": 200,
+    "textLines": 41,
+    "url": "https://www.pcbpower.com/pcbcomponentsourcing"
+   },
+   "pcbflexible": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "eb002624c4a25502130a32fffa2f26b430a6c9474a818775444c2d3769415bd5",
+    "status": 200,
+    "textLines": 68,
+    "url": "https://www.pcbpower.com/pcbflexible"
+   },
+   "pcbmanufacturing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9aea43e1f93017c25e33ddb4768c3b0950a6942acd411799946eae8aa6624170",
+    "status": 200,
+    "textLines": 75,
+    "url": "https://www.pcbpower.com/pcbmanufacturing"
+   },
+   "pcbplaceinquiry": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6db54c3c7dac9dc4205b7c5fc24b1102b70bb9dfb0096a63a03c944b5cf91834",
+    "status": 200,
+    "textLines": 6,
+    "url": "https://www.pcbpower.com/PCBPlaceInquiry"
+   },
+   "pcbpower-componentsourcing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "48db1854dd5ca196e346f6573850d2d702e7735b2dbbca2b7c52d5251408d985",
+    "status": 200,
+    "textLines": 106,
+    "url": "https://www.pcbpower.com/pcbpower/componentsourcing"
+   },
+   "pcbpower-sign-in": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "193d066e2fc88133a77a46f01fdb1b509d46b2774714ff8d8ceb3da2d715cb58",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://www.pcbpower.com/Pcbpower/sign-in"
+   },
+   "pcbstencil": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fccecfcd51b9c2dd74be7e4757325a34babe0883ffe21edc441b9be35e30cdd3",
+    "status": 200,
+    "textLines": 41,
+    "url": "https://www.pcbpower.com/pcbstencil"
+   },
+   "pdf-static-base-images-resources-dfm-checklist-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c37158628f35854e315d2cd11f0c15e2690325e36dc7d0cc473d0fa035ec9801",
+    "status": 200,
+    "textLines": 579,
+    "url": "https://www.pcbpower.com/static/base/images/resources/DFM_Checklist.pdf"
+   },
+   "pdf-static-base-images-resources-factors-20affecting-20cost-20of-20pcb-20f": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "56968ee547c94f8ba3c6ff32cba7674749fba431fd5e7da73dfcee80998aacc7",
+    "status": 200,
+    "textLines": 271,
+    "url": "https://www.pcbpower.com/static/base/images/resources/Factors%20affecting%20cost%20of%20PCB%20Fabrication.pdf"
+   },
+   "pdf-static-base-images-resources-iso-certificate-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c1cfcb182efcce667995f5c91097218063d78450b2c2cf27270247ec41f8e7c5",
+    "status": 200,
+    "textLines": 74,
+    "url": "https://www.pcbpower.com/static/base/images/resources/ISO-CERTIFICATE.pdf"
+   },
+   "pdf-static-base-images-resources-ro3000-20laminate-20data-20sheet-20ro3003": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fa3a360d822571a24958caf5dfa84e26622ae9e0bc2d6009745adbb055b38421",
+    "status": 200,
+    "textLines": 176,
+    "url": "https://www.pcbpower.com/static/base/images/resources/RO3000%20Laminate%20Data%20Sheet%20RO3003%20-%20%20RO3006%20-%20%20RO3010%20-%20%20RO3035.pdf"
+   },
+   "pdf-static-base-images-resources-ro4000-20laminates-20ro4003c-20and-20ro43": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "51b920d81356884d6924e608ead6f8555ce1bd2ac635ebd255102d040e6afd0d",
+    "status": 200,
+    "textLines": 160,
+    "url": "https://www.pcbpower.com/static/base/images/resources/RO4000%20Laminates%20RO4003C%20and%20RO4350B%20-%20Data%20Sheet.pdf"
+   },
+   "pdf-static-base-images-resources-ro4400-20series-20bondply-20data-20sheet-": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "99507a5d083d7ee48cd229a2db2263b2652bac6a2bfb9a511d2d7b61301c4a17",
+    "status": 200,
+    "textLines": 119,
+    "url": "https://www.pcbpower.com/static/base/images/resources/RO4400%20Series%20Bondply%20Data%20Sheet%20-%20RO4450F%20and%20RO4460G2%20Bondply.pdf"
+   },
+   "pdf-static-base-images-resources-ro4500-20series-20cost-20performance-20an": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "941b311f71a6a1eaebe4c2dd220ee8b35074b902e5f2a236c2463ed1a71e7d76",
+    "status": 200,
+    "textLines": 119,
+    "url": "https://www.pcbpower.com/static/base/images/resources/RO4500%20Series%20Cost%20Performance%20Antenna%20Grade%20Laminates.pdf"
+   },
+   "pdf-static-base-images-resources-rt-duroid-205870-20-205880-20data-20sheet": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "65928dde6b9630eca447b59a73f70aeb11618ae630a93bfc4c5e0a64a495d1cf",
+    "status": 200,
+    "textLines": 132,
+    "url": "https://www.pcbpower.com/static/base/images/resources/RT-duroid%205870%20-%205880%20Data%20Sheet.pdf"
+   },
+   "pdf-static-base-images-resources-rt-duroid-206002-20laminate-20data-20shee": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a1b63f385e1ddb2a9e2b51de58a3e137ab88b49b76f6e8856b4fa353adbdbee5",
+    "status": 200,
+    "textLines": 114,
+    "url": "https://www.pcbpower.com/static/base/images/resources/RT-duroid%206002%20Laminate%20Data%20Sheet.pdf"
+   },
+   "pdf-static-base-images-resources-smt-20foot-20print-20guide-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "49131889f574e60e9fc5ccf74ef4367e3e68dfb8a53206a55c588549210ff56c",
+    "status": 200,
+    "textLines": 186,
+    "url": "https://www.pcbpower.com/static/base/images/resources/SMT%20Foot%20Print%20Guide.pdf"
+   },
+   "pdf-static-base-images-resources-ul-certificate-csil-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2bfb60044c4d56ab19c6b893bb6d5da6da64e7ca88d16bc655daeab48d0ed453",
+    "status": 200,
+    "textLines": 97,
+    "url": "https://www.pcbpower.com/static/base/images/resources/UL_Certificate_CSIL.pdf"
+   },
+   "pre-production-engineering-steps-for-pcb-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6e684e2a58d221d915572bcb9b58efa911bb47a48269b77367626b6bcea1093f",
+    "status": 200,
+    "textLines": 83,
+    "url": "https://www.pcbpower.com/pre-production-engineering-steps-for-pcb-assembly"
+   },
+   "pre-production-engineering-steps-for-pcb-fabrication": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "33fa3d4692d63d6b946154232d7ab33e8f0061033b69699a5166b340b85db88c",
+    "status": 200,
+    "textLines": 65,
+    "url": "https://www.pcbpower.com/pre-production-engineering-steps-for-pcb-fabrication"
+   },
+   "preetichouksey": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b8559e0cf30db2452a8c958440803d4dc7bdfb8d90dbba510ea6c6da547d4d53",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://www.pcbpower.com/PreetiChouksey"
+   },
+   "rogers-laminate-data-sheet": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6475e0d5cd89f74ae3ac87cc1fb43e46e0936fe198e214506744f217c2d58745",
+    "status": 200,
+    "textLines": 41,
+    "url": "https://www.pcbpower.com/rogers-laminate-data-sheet"
+   },
+   "sapanchokshi": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a912b41e03b6fae3835970b512f3792fdc5f2774dc0c15d18514caafdfc0852c",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://www.pcbpower.com/SapanChokshi"
+   },
+   "smitamewada": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ec81471c58e59c4963e357f444f0984e10765795ae4992968171fb0deda45916",
+    "status": 200,
+    "textLines": 17,
+    "url": "https://www.pcbpower.com/SmitaMewada"
+   },
+   "sponsorship": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b9d31018871567b29f44acc185b3c190d522905c3be07bfbb06b73149490a94d",
+    "status": 200,
+    "textLines": 29,
+    "url": "https://www.pcbpower.com/sponsorship"
+   },
+   "standard-pcb-buildup": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "73b2d7d1a3262220d68b7a405f3aa3cb8764b68293a6d38a99702e610eeaf358",
+    "status": 200,
+    "textLines": 14,
+    "url": "https://www.pcbpower.com/standard-pcb-buildup"
+   },
+   "submit-testimonial": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6c081009f2df0d0105c2ab479b26f808399c95c1193acae534aa56db94f5e32c",
+    "status": 200,
+    "textLines": 23,
+    "url": "https://www.pcbpower.com/submit-testimonial"
+   },
+   "technical-faqs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c26456fb0a38bec940b157e7470e1bc58a09e5c5e838d529730ee96117b845d4",
+    "status": 200,
+    "textLines": 284,
+    "url": "https://www.pcbpower.com/technical-faqs"
+   },
+   "technology-pcb-stencil-capabilities": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "63a5fd441ac6be161a6e871dfb4e18d6db2c3b2553bdf47cb0fb83dfe8656517",
+    "status": 200,
+    "textLines": 30,
+    "url": "https://www.pcbpower.com/technology/pcb-stencil-capabilities"
+   },
+   "technology-technical-capabilities-flexible-pcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1de6d269d71a9ee9453bc074ca54521e0b8da1f8aa6d2bd5cf721117a4f0f1b7",
+    "status": 200,
+    "textLines": 105,
+    "url": "https://www.pcbpower.com/technology/technical-capabilities-flexible-pcb"
+   },
+   "technology-technical-capabilities-pcba": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f11bc83c584b1ef979cb84c978aa41acdbbe9db9237c4c607833ee2973289a6d",
+    "status": 200,
+    "textLines": 98,
+    "url": "https://www.pcbpower.com/technology/technical-capabilities-pcba"
+   },
+   "technology-technical-capabilities-rigid-pcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4f769fdc67c7e0677e753b67f753959683cb6a2f037d27fa611a158488bc3836",
+    "status": 200,
+    "textLines": 183,
+    "url": "https://www.pcbpower.com/technology/technical-capabilities-rigid-pcb"
+   },
+   "understanding-our-offer-evaluation-process": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "72d00e484164e5987faaaa3c028257fd9d1644ec418cd81d121c9871937d3b44",
+    "status": 200,
+    "textLines": 46,
+    "url": "https://www.pcbpower.com/understanding-our-offer-evaluation-process"
+   },
+   "understanding-solder-paste-data-preparation": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "09b8f6375b3e1727429bb291b128a2976c05f25f98590ff78a5a0b1eb1343532",
+    "status": 200,
+    "textLines": 163,
+    "url": "https://www.pcbpower.com/understanding-solder-paste-data-preparation"
+   },
+   "whypcb-power": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "84ac8735ea0e77474d50e2aa5860261d8b2f8b1563ad51ecd52e31b9fef4c688",
+    "status": 200,
+    "textLines": 59,
+    "url": "https://www.pcbpower.com/whypcb-power"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "SMT double-sided",
+   "Through-hole (THT) assembly",
+   "Mixed SMT + THT",
+   "Wave soldering",
+   "Selective soldering",
+   "Hand soldering / manual wire soldering",
+   "BGA assembly",
+   "Flex PCB assembly"
+  ],
+  "ASM-015": "01005",
+  "ASM-016": [
+   "01005 package supported",
+   "0201 package supported",
+   "QFN / DFN",
+   "QFP / TQFP / LQFP",
+   "PoP (package on package) / CSP / WLCSP"
+  ],
+  "ASM-025": [
+   "Tape and reel handling",
+   "Cut tape handling",
+   "Tray / tube / loose part handling"
+  ],
+  "ASM-029": [
+   "Lead-free process (SAC305 or similar)",
+   "Leaded process (Sn63/Pb37)"
+  ],
+  "ASM-031": [
+   "MSD handling and baking oven",
+   "ESD-controlled production area"
+  ],
+  "ASM-032": [
+   "Conformal coating",
+   "Glue / adhesive dispensing",
+   "Serial number / label marking",
+   "Box build / enclosure and cable harness integration"
+  ],
+  "ASM-033": 1,
+  "ASM-035": [
+   "ESD packaging"
+  ],
+  "CO-021": [
+   "ISO 9001",
+   "ISO 13485 (medical)",
+   "UL certified PCB (UL file number in Notes)",
+   "RoHS compliant process",
+   "REACH compliant",
+   "IPC trained / certified inspectors (CIS/CIT) on staff"
+  ],
+  "FAB-001": 1,
+  "FAB-002": 24,
+  "FAB-004": [
+   "FR4 high Tg (170 C or above)"
+  ],
+  "FAB-005": [
+   "Rogers / PTFE high-frequency laminates",
+   "Aluminium metal core PCB (MCPCB)",
+   "Polyimide flex PCB",
+   "Rigid-flex PCB"
+  ],
+  "FAB-015": 0.4,
+  "FAB-016": 3.2,
+  "FAB-017": [
+   "0.4 mm",
+   "0.8 mm",
+   "1.0 mm",
+   "3.2 mm"
+  ],
+  "FAB-020": [
+   "0.5 oz",
+   "1 oz",
+   "2 oz"
+  ],
+  "FAB-022": 2.0,
+  "FAB-024": [
+   "Controlled impedance",
+   "Gold fingers",
+   "Gold finger bevelling",
+   "Plated edges",
+   "Countersink / counterbore",
+   "Press-fit holes",
+   "Carbon ink / carbon contacts"
+  ],
+  "FAB-034": 0.25,
+  "FAB-050": [
+   "Blind vias",
+   "Buried vias",
+   "Laser microvias"
+  ],
+  "FAB-055": [
+   "HASL / lead-free",
+   "ENIG (immersion gold)",
+   "OSP",
+   "Immersion tin",
+   "Hard gold (edge connectors)"
+  ],
+  "FAB-058": [
+   "green",
+   "black",
+   "blue",
+   "red",
+   "white",
+   "yellow",
+   "purple"
+  ],
+  "FAB-082": [
+   "V-score (V-cut) offered",
+   "Tab-route with mouse bites offered"
+  ],
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)",
+   "Microsection report on request"
+  ],
+  "FAB-096": [
+   "ISO 13485"
+  ],
+  "NRE-012": [
+   "Laser-cut stainless steel stencil",
+   "Nano-coated stencil",
+   "Framed stencil",
+   "Frameless stencil"
+  ],
+  "QA-001": [
+   "Fixture / bed-of-nails electrical test",
+   "Microsection analysis",
+   "Bow and twist measurement"
+  ],
+  "QA-002": [
+   "Solder paste inspection (SPI)",
+   "Automated optical inspection (AOI)",
+   "2D X-ray inspection"
+  ],
+  "QA-003": [
+   "Serial number traceability for every board",
+   "Test report supplied with shipment",
+   "MSL moisture-barrier packaging with humidity card"
+  ],
+  "SRC-001": [
+   "Turnkey (you buy all components)",
+   "Partial turnkey (you buy some / customer supplies some)",
+   "Consigned / kitted (customer supplies all parts)",
+   "Parts from our own in-stock library",
+   "Global distributor sourcing"
+  ],
+  "SRC-007": [
+   "Digi-Key",
+   "Mouser"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "aashayvasani",
+     "quote": "Under his leadership, PCB Power launched the PCB Layout and PCB Assembly services and expanded operations in Ahmedabad (India) and Los"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "design-guideline-pcba",
+     "quote": "Surface Mount Technology:"
+    },
+    {
+     "src": "pcbassembly",
+     "quote": "Through-Hole (THT), Mixed Technology (SMT / Through-Hole) Single or double-sided placement"
+    },
+    {
+     "src": "design-guideline-pcba",
+     "quote": "This process integrates both the Through Hole Technology and Surface Mount Technology for SMD connections on the"
+    },
+    {
+     "src": "design-guideline-pcba",
+     "quote": "Mixed Technology:"
+    },
+    {
+     "src": "pcbassembly",
+     "quote": "2.5 D AOI Verification, X-Ray Inspection, and Automatic Wave Soldering Through Hole Components"
+    },
+    {
+     "src": "design-guideline-pcba",
+     "quote": "common soldering techniques include using a solder wave machine, a selective solder wave machine, a manual soldering process, or a pin-in-paste"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "design-guideline-pcba",
+     "quote": "ROW: Smallest Package for Passive Components | 01005, 0201, 0402"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "components-packaging-guideline",
+     "quote": "ROW: 01005 | 50 Nos. | 40.00% | 25.00% | 20.00% | 15.00%"
+    },
+    {
+     "src": "components-packaging-guideline",
+     "quote": "ROW: 0201 | 25 Nos. | 30.00% | 20.00% | 15.00% | 10.00%"
+    },
+    {
+     "src": "components-packaging-guideline",
+     "quote": "Retain the original packaging for BGA, QFN, and QFP parts."
+    },
+    {
+     "src": "pcb-components-blogs",
+     "quote": "How do You Assemble PoP Components?"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-025": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "components-packaging-guideline",
+     "quote": "Use reels for components:"
+    },
+    {
+     "src": "pcbassembly",
+     "quote": "ROW: Component Package | Reels Cut Tape (must be continuous and 12 inches or longer) Tube & Tray Max"
+    },
+    {
+     "src": "general-faqs",
+     "quote": "BGA Components: Use a tray for secure handling."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-029": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcbassembly",
+     "quote": "ROW: Types of Solder | Leaded Lead-free (RoHS Compliant)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-031": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "components-packaging-guideline",
+     "quote": "Moisture-sensitive devices:"
+    },
+    {
+     "src": "components-packaging-guideline",
+     "quote": "Part Number (MPN), and quantity are clearly labeled on the ESD bag or packet."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-assembly-blogs",
+     "quote": "What is Conformal Coating?"
+    },
+    {
+     "src": "pcbstencil",
+     "quote": "Unlike their contemporaries, frameless stencils are not glued onto the frame."
+    },
+    {
+     "src": "components-packaging-guideline",
+     "quote": "Designator, Manufacturer Part Number (MPN), and quantity are clearly labeled on the ESD bag or packet."
+    },
+    {
+     "src": "contact-us",
+     "quote": "ecosystem, and discover the ideal technology platforms in the form of enclosures and soldering solutions."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-033": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcbmanufacturing",
+     "quote": "with Minimum Order Quantity is 1 Unit"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-035": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "components-packaging-guideline",
+     "quote": "Part Number (MPN), and quantity are clearly labeled on the ESD bag or packet."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "certificates",
+     "quote": "ISO 9001:2015 and ISO 13485:2016"
+    },
+    {
+     "src": "certificates",
+     "quote": "and single-layered wiring boards have been awarded the UL Certification, illustrating our investments in high safety standards and"
+    },
+    {
+     "src": "general-faqs",
+     "quote": "RoHS Compliance"
+    },
+    {
+     "src": "contact-us",
+     "quote": "reach out to us using any of the below-mentioned channels."
+    },
+    {
+     "src": "page-about-us",
+     "quote": "RF PCBs and impedance-controlled boards — manufactured in ISO- and IPC-certified facilities to meet demanding standards across aerospace, medical,"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "certificates",
+     "quote": "PCB Power’s mass-laminated, multi-layered, and single-layered wiring boards have been awarded the UL Certification, illustrating"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "technology-technical-capabilities-rigid-pcb",
+     "quote": "ROW: Maximum Supported Layers | Up to 24 layers with a maximum of 3 press cycles. (Extra press cycle refers to an"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "impedance-controlled-standard-build-ups",
+     "quote": "- These impedance values are calculated based on high-Tg FR4 material with a dielectric constant (DK) of 4.3."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "impedance-controlled-standard-build-ups",
+     "quote": "are crucial in maintaining signal integrity and performance in high-frequency PCB applications."
+    },
+    {
+     "src": "pcb-fabrication-blogs",
+     "quote": "How to choose the best metal core printed circuit board in India"
+    },
+    {
+     "src": "electronics-exhibitions-india-automation-expo-2026",
+     "quote": "Rigid and Flex PCB Fabrication"
+    },
+    {
+     "src": "miscellaneous-blogs",
+     "quote": "PCB design for IoT, EVs, medical, aerospace and robotics using HDI, rigid-flex and controlled stack-ups."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "technology-technical-capabilities-pcba",
+     "quote": "ROW: PCB Board Thickness: (0.40 mm - 0.80 mm) | 200 x 200"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcbmanufacturing",
+     "quote": "ROW: PCB Thickness | 0.5 mm to 3.2 mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-017": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcbassembly",
+     "quote": "Board Dimension | Min Board Size: 50mm x 50mm Min. Board Thickness: 0.4 mm Max. Board Thickness: 3.20 mm"
+    },
+    {
+     "src": "technology-technical-capabilities-pcba",
+     "quote": "ROW: PCB Board Thickness: (0.8 mm - 3.2 mm) | 430 x 585 (Effective Printing Area 430 x 460)"
+    },
+    {
+     "src": "technology-technical-capabilities-rigid-pcb",
+     "quote": "ROW: | +/- 10% (Above 1.0 mm thickness) | | |"
+    },
+    {
+     "src": "design-guideline-pcba",
+     "quote": "ROW: Maximum Board Thickness | 3.2 mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-020": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "technology-technical-capabilities-rigid-pcb",
+     "quote": "ROW: For Start Copper Thickness of 0.5 Oz. |"
+    },
+    {
+     "src": "technology-technical-capabilities-rigid-pcb",
+     "quote": "ROW: For Start Copper Thickness of 1.0 Oz. |"
+    },
+    {
+     "src": "technology-technical-capabilities-rigid-pcb",
+     "quote": "ROW: For Start Copper Thickness of 2.0 Oz. |"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-022": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "technology-technical-capabilities-rigid-pcb",
+     "quote": "ROW: For Start Copper Thickness of 2.0 Oz. |"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "impedance-controlled-standard-build-ups",
+     "quote": "Impedance Controlled Standard Build-ups"
+    },
+    {
+     "src": "pcb-fabrication-blogs",
+     "quote": "PCB Gold Fingers: All You Need to Know"
+    },
+    {
+     "src": "pcbmanufacturing",
+     "quote": "ROW: Bevelling | Available"
+    },
+    {
+     "src": "pcbmanufacturing",
+     "quote": "ROW: Edge Plating | Available"
+    },
+    {
+     "src": "pcb-components-blogs",
+     "quote": "The Importance of Countersink Holes in PCB Fabrication"
+    },
+    {
+     "src": "pcb-fabrication-blogs",
+     "quote": "The real issue: Their press-fit assembly process was causing layer-to-layer contact."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-034": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "kicad-design-guidelines",
+     "quote": "Minimum via drill = 0.25mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-050": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "page-pcb-layout",
+     "quote": "ROW: HDI designs with blind & buried vias | Designs with FPGA & ASIC"
+    },
+    {
+     "src": "page-pcb-layout",
+     "quote": "Blind or Buried Vias"
+    },
+    {
+     "src": "miscellaneous-blogs",
+     "quote": "adapt PCB design for IoT, EVs, medical, aerospace and robotics using HDI, rigid-flex and controlled stack-ups."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcbmanufacturing",
+     "quote": "ROW: Surface Finish | HASL (Lead free & PB/Sn both), Electrolytic Gold, Electroless Nickle / Gold"
+    },
+    {
+     "src": "pcb-fabrication-blogs",
+     "quote": "Top 10 PCB Surface Finishes Compared: ENIG, HASL, OSP & More"
+    },
+    {
+     "src": "pcbmanufacturing",
+     "quote": "Gold, Electroless Nickle / Gold Immersion, Silver Immersion, Immersion Tin"
+    },
+    {
+     "src": "pcb-fabrication-blogs",
+     "quote": "PCB Gold Fingers: All You Need to Know"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-058": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcbmanufacturing",
+     "quote": "ROW: Solder Mask | Green, Blue, Red, Black, White, Purple, Yellow, Orange"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-082": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "panel-guidelines",
+     "quote": "V-cut or break routing separation method can be used if your customers"
+    },
+    {
+     "src": "pcb-fabrication-blogs",
+     "quote": "Dive into V-Score, Tab Routing, and Solid Tab methods, each offering unique strengths."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-manufacturing-process",
+     "quote": "Electrical Testing"
+    },
+    {
+     "src": "miscellaneous-blogs",
+     "quote": "Does your PCB Need a Microsection Analysis?"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-096": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "certificates",
+     "quote": "ISO 9001:2015 and ISO 13485:2016"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "NRE-012": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcbstencil",
+     "quote": "Laser-cut solder paste stencils"
+    },
+    {
+     "src": "pcbstencil",
+     "quote": "having finer pitch-components, use the Framed Stencils with F3 Nano Coating and witness higher throughput performance."
+    },
+    {
+     "src": "pcbstencil",
+     "quote": "Framed Stencils"
+    },
+    {
+     "src": "general-faqs",
+     "quote": "🡪 PCB Stencil 🡪Select the “Stencil Side” 🡪 Enter the “Dimensions(for Frameless)” & “Stencil Thickness” 🡪 Select the required “Lead Time”🡪Upload"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-manufacturing-process",
+     "quote": "Using a test fixture, which consists of a series of pins, every circuit is tested."
+    },
+    {
+     "src": "miscellaneous-blogs",
+     "quote": "Does your PCB Need a Microsection Analysis?"
+    },
+    {
+     "src": "technology-technical-capabilities-rigid-pcb",
+     "quote": "Thickness | Trace Width / Spacing | Copper Thickness Inside Hole | Bow & Twist Tolerance"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-stencil-blogs",
+     "quote": "maintain cleaning discipline, and validate paste behavior with SPI and AOI are non negotiables."
+    },
+    {
+     "src": "miscellaneous-blogs",
+     "quote": "PCB assembly process using stencil modifications, hole optimization, AOI, and X-ray validation to ensure first-pass quality."
+    },
+    {
+     "src": "miscellaneous-blogs",
+     "quote": "process using stencil modifications, hole optimization, AOI, and X-ray validation to ensure first-pass quality."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-003": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "khushalpanchal",
+     "quote": "Over the years, he has evolved into a professional with traceable expertise in systems, automation, digitization, and data-driven"
+    },
+    {
+     "src": "technical-faqs",
+     "quote": "We provided a test report that showcases the quality standards of our offerings with every"
+    },
+    {
+     "src": "components-packaging-guideline",
+     "quote": "an indicator when needed.If original packaging is not available, use moisture barrier bags to prevent moisture exposure during storage."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronics-exhibitions-india-automation-expo-2026",
+     "quote": "turnkey PCB manufacturing, with companies seeking a single manufacturing"
+    },
+    {
+     "src": "generic-components",
+     "quote": "This exclusive offer is available for Turnkey or Combo component sourcing modes."
+    },
+    {
+     "src": "general-faqs",
+     "quote": "How to ship components for Consigned assembly orders?"
+    },
+    {
+     "src": "pcbcomponentsourcing",
+     "quote": "Tens of Thousands of Components in Stock"
+    },
+    {
+     "src": "page-about-us",
+     "quote": "We source electronic components from trusted global distributors like Digi-Key and Mouser, ensuring availability, traceability, and"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-007": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "page-about-us",
+     "quote": "We source electronic components from trusted global distributors like Digi-Key and Mouser, ensuring availability, traceability, and verified"
+    },
+    {
+     "src": "page-about-us",
+     "quote": "components from trusted global distributors like Digi-Key and Mouser, ensuring availability, traceability, and verified alternates for"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

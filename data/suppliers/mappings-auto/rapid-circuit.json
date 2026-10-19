@@ -1,0 +1,508 @@
+{
+ "supplier": "rapid-circuit",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 72 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "pcb-manufacturer-in-andhra-pradesh",
+     "quote": "The electronics manufacturing sector in Andhra Pradesh has grown significantly in recent years,"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "Through-hole (THT) assembly"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-reverse-engineering-faqs",
+     "quote": "Yes, we can clone PCBs that incorporate both Surface-Mount Devices (SMDs) and through-hole components.​"
+    },
+    {
+     "src": "pcb-reverse-engineering-faqs",
+     "quote": "clone PCBs that incorporate both Surface-Mount Devices (SMDs) and through-hole components.​"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "Potting / encapsulation",
+    "MCU programming / firmware flashing",
+    "Serial number / label marking",
+    "Box build / enclosure and cable harness integration"
+   ],
+   "evidence": [
+    {
+     "src": "postscript-to-gerber",
+     "quote": "PostScript (PS) and Encapsulated PostScript (EPS) files are commonly used in design environments"
+    },
+    {
+     "src": "services-pcb-cam-engineering-services",
+     "quote": "Programming & Outputs"
+    },
+    {
+     "src": "services-pcb-design-services",
+     "quote": "Add net labels"
+    },
+    {
+     "src": "pcb-manufacturer-in-ahmedabad",
+     "quote": "Product enclosure fit"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-033",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "pcb-reverse-engineering-faqs",
+     "quote": "The minimum order quantity is one unit."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-004",
+   "value": 2017,
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "Support Since 2017"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "RoHS compliant process",
+    "REACH compliant"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-manufacturer-in-kerala",
+     "quote": "Add certifications such as ISO, RoHS compliance, UL approval, AOI inspection, flying probe testing, or"
+    },
+    {
+     "src": "pcb-manufacturer-in-odisha",
+     "quote": "Odisha with dependable nationwide shipping, ensuring PCB orders reach businesses efficiently and securely."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "Our services include single-layer, double-layer, and multilayer PCB manufacturing, along with PCB"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-002",
+   "value": 16,
+   "evidence": [
+    {
+     "src": "products-multilayer-pcb-manufacturer",
+     "quote": "• 4 to 16 layers PCB fabrication"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-004",
+   "selected": [
+    "FR4 high Tg (170 C or above)"
+   ],
+   "evidence": [
+    {
+     "src": "antenna-pcb-manufacturing",
+     "quote": "High-TG Options"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Rogers / PTFE high-frequency laminates",
+    "Aluminium metal core PCB (MCPCB)",
+    "Polyimide flex PCB",
+    "Rigid-flex PCB"
+   ],
+   "evidence": [
+    {
+     "src": "antenna-pcb-manufacturing",
+     "quote": "FR4 & Rogers Materials"
+    },
+    {
+     "src": "certificate-zed-certificate",
+     "quote": "- Aluminium PCB"
+    },
+    {
+     "src": "home",
+     "quote": "Flexible PCB Manufacturing for Different"
+    },
+    {
+     "src": "services-pcb-cam-engineering-services",
+     "quote": "manufacturing technologies, including single-layer, multilayer, HDI, rigid-flex, RF/microwave, and high-speed digital circuit boards."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-015",
+   "value": 0.4,
+   "evidence": [
+    {
+     "src": "pcb-manufacturer-in-ahmedabad",
+     "quote": "Board thicknesses may range from 0.4 mm to 3.2 mm, while common"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-016",
+   "value": 3.2,
+   "evidence": [
+    {
+     "src": "pcb-manufacturer-in-ahmedabad",
+     "quote": "Board thicknesses may range from 0.4 mm to 3.2 mm, while common"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-017",
+   "selected": [
+    "0.4 mm",
+    "0.8 mm",
+    "1.0 mm",
+    "1.2 mm",
+    "1.6 mm",
+    "2.0 mm",
+    "2.4 mm",
+    "3.2 mm"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-manufacturer-in-ahmedabad",
+     "quote": "on the selected material and design, thickness options may include 0.4 mm, 0.8"
+    },
+    {
+     "src": "pcb-manufacturer-in-bangalore",
+     "quote": "selected material and design, thickness options may include 0.4 mm, 0.8 mm, 1.0 mm, 1.2 mm, 1.6 mm, 2.0 mm, 2.4 mm and 3.2 mm."
+    },
+    {
+     "src": "pcb-manufacturer-in-bangalore",
+     "quote": "material and design, thickness options may include 0.4 mm, 0.8 mm, 1.0 mm, 1.2 mm, 1.6 mm, 2.0 mm, 2.4 mm and 3.2 mm."
+    },
+    {
+     "src": "pcb-manufacturer-in-bangalore",
+     "quote": "and design, thickness options may include 0.4 mm, 0.8 mm, 1.0 mm, 1.2 mm, 1.6 mm, 2.0 mm, 2.4 mm and 3.2 mm."
+    },
+    {
+     "src": "pcb-manufacturer-in-bangalore",
+     "quote": "thickness options may include 0.4 mm, 0.8 mm, 1.0 mm, 1.2 mm, 1.6 mm, 2.0 mm, 2.4 mm and 3.2 mm."
+    },
+    {
+     "src": "pcb-manufacturer-in-bangalore",
+     "quote": "options may include 0.4 mm, 0.8 mm, 1.0 mm, 1.2 mm, 1.6 mm, 2.0 mm, 2.4 mm and 3.2 mm."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-020",
+   "selected": [
+    "1 oz",
+    "2 oz",
+    "3 oz"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-manufacturer-in-ahmedabad",
+     "quote": "copper requirements include 1 oz, 2 oz and 3 oz."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-022",
+   "value": 3.0,
+   "evidence": [
+    {
+     "src": "pcb-manufacturer-in-ahmedabad",
+     "quote": "copper requirements include 1 oz, 2 oz and 3 oz."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-024",
+   "selected": [
+    "Controlled impedance",
+    "Gold fingers",
+    "Plated edges",
+    "Countersink / counterbore",
+    "Blind slots / controlled-depth routing",
+    "Carbon ink / carbon contacts",
+    "Heavy copper (3 oz and above) boards"
+   ],
+   "evidence": [
+    {
+     "src": "antenna-pcb-manufacturing",
+     "quote": "Tight tolerance fabrication with accurate trace widths and controlled impedance to ensure repeatable, high-quality antenna performance."
+    },
+    {
+     "src": "services-pcb-cam-engineering-services",
+     "quote": "Gold finger processing"
+    },
+    {
+     "src": "services-pcb-cam-engineering-services",
+     "quote": "Routing programs for plated edges after drilling and before etching"
+    },
+    {
+     "src": "services-pcb-cam-engineering-services",
+     "quote": "Counterbore and countersink programming"
+    },
+    {
+     "src": "services-pcb-cam-engineering-services",
+     "quote": "Controlled-depth routing programs"
+    },
+    {
+     "src": "services-pcb-cam-engineering-services",
+     "quote": "Via plugging, peelable mask, and carbon ink processing"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-049",
+   "selected": [
+    "Plugged vias (mask or epoxy plug)"
+   ],
+   "evidence": [
+    {
+     "src": "services-pcb-cam-engineering-services",
+     "quote": "Via plugging, peelable mask, and carbon ink processing"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-050",
+   "selected": [
+    "Laser microvias"
+   ],
+   "evidence": [
+    {
+     "src": "contact-us",
+     "quote": "with our PCB manufacturing experts for Prototype, Multilayer, HDI, RF, and Production PCB solutions."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "HASL / leaded",
+    "HASL / lead-free",
+    "ENIG (immersion gold)",
+    "OSP",
+    "Immersion silver",
+    "Immersion tin",
+    "Hard gold (edge connectors)"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-manufacturer-in-ahmedabad",
+     "quote": "tin-lead HASL, lead-free HASL and OSP."
+    },
+    {
+     "src": "antenna-pcb-manufacturing",
+     "quote": "ENIG Surface Finish"
+    },
+    {
+     "src": "products-double-layer-pcb-manufacturer",
+     "quote": "• Immersion Silver"
+    },
+    {
+     "src": "products-double-layer-pcb-manufacturer",
+     "quote": "Surface finishes such as HASL, Lead-Free HASL, ENIG, Immersion Tin,"
+    },
+    {
+     "src": "services-pcb-cam-engineering-services",
+     "quote": "Gold finger processing"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-058",
+   "selected": [
+    "green",
+    "black",
+    "blue",
+    "red",
+    "white"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-manufacturer-in-bangalore",
+     "quote": "Green is commonly selected, while white, black, blue, red and other"
+    },
+    {
+     "src": "pcb-manufacturer-in-ahmedabad",
+     "quote": "is commonly selected, while white, black, blue, red and other confirmed solder-mask colours may be available"
+    },
+    {
+     "src": "pcb-manufacturer-in-ahmedabad",
+     "quote": "is commonly selected, while white, black, blue, red and other confirmed solder-mask colours may be"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-082",
+   "selected": [
+    "V-score (V-cut) offered",
+    "Tab-route with mouse bites offered",
+    "Break-away rails offered"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-manufacturer-in-ahmedabad",
+     "quote": "CNC routing, V-scoring or precision punching may be considered according to the"
+    },
+    {
+     "src": "pcb-quote",
+     "quote": "Tab Routing"
+    },
+    {
+     "src": "pcb-manufacturer-in-ahmedabad",
+     "quote": "Edge rails"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-090",
+   "selected": [
+    "100% electrical test (flying probe or fixture)"
+   ],
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "PCB manufacturing supported by inspection and applicable electrical testing processes."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-001",
+   "selected": [
+    "Flying probe electrical test"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-manufacturer-in-andhra-pradesh",
+     "quote": "Flying probe testing"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Automated optical inspection (AOI)",
+    "Functional test (FCT)",
+    "Manual visual inspection under magnification"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-manufacturer-in-andhra-pradesh",
+     "quote": "AOI (Automated Optical Inspection)"
+    },
+    {
+     "src": "pcb-manufacturer-in-coimbatore",
+     "quote": "Early functional testing"
+    },
+    {
+     "src": "pcb-manufacturer-in-ahmedabad",
+     "quote": "Visual inspection"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-003",
+   "selected": [
+    "Serial number traceability for every board"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-manufacturer-in-madhya-pradesh",
+     "quote": "Material traceability"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-001",
+   "selected": [
+    "Consigned / kitted (customer supplies all parts)",
+    "Customer-supplied parts accepted"
+   ],
+   "evidence": [
+    {
+     "src": "shipping-policy",
+     "quote": "may include the courier name, Airway Bill number, docket number, consignment number, tracking link, or other shipment reference details,"
+    },
+    {
+     "src": "pcb-manufacturer-in-bangalore",
+     "quote": "We manufacture PCBs according to customer-supplied Gerber files, fabrication drawings and technical specifications."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

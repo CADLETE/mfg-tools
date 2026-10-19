@@ -1,0 +1,446 @@
+{
+ "supplier": {
+  "id": "argus-embedded",
+  "name": "Argus Embedded Systems Pvt Ltd",
+  "basis": "extracted",
+  "website": "https://emsysargus.com",
+  "comment": null,
+  "sources": {
+   "electronic-contract-manufacturing-service-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "611e6c05444f2c56e3f87f703b06d4dd9df247429b54de516ee4883276f4f130",
+    "status": 200,
+    "textLines": 394,
+    "url": "https://www.emsysargus.com/electronic-contract-manufacturing-service.html"
+   },
+   "electronics-assembly-services-html": {
+    "fetched": "2026-10-18",
+    "how": "curl",
+    "rawSha256": "b62d6186c420cba559c069a8d6e551b04a33f1b0f4b4adea8f078e1d38f3d7c6",
+    "status": 200,
+    "textLines": 322,
+    "url": "https://www.emsysargus.com/electronics-assembly-services.html"
+   },
+   "electronics-manufacturing-services-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "59c44df296e74e0b42f444333ea9dd5c12723d0fd521d4a7c6394643cdd017ec",
+    "status": 200,
+    "textLines": 603,
+    "url": "https://www.emsysargus.com/electronics-manufacturing-services.html"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "85d38d90166e2bf2417bd23b71a22924c3be01f4e2dd0aaeb8632ad7fec1dbb1",
+    "status": 200,
+    "textLines": 561,
+    "url": "https://www.emsysargus.com/bga-assembly-and-rework-services.html"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "Through-hole (THT) assembly",
+   "Wave soldering",
+   "Selective soldering",
+   "Hand soldering / manual wire soldering",
+   "BGA assembly"
+  ],
+  "ASM-016": [
+   "01005 package supported",
+   "QFN / DFN",
+   "LGA",
+   "QFP / TQFP / LQFP",
+   "PoP (package on package) / CSP / WLCSP"
+  ],
+  "ASM-029": [
+   "Lead-free process (SAC305 or similar)"
+  ],
+  "ASM-032": [
+   "Conformal coating",
+   "BGA rework and reballing",
+   "Box build / enclosure and cable harness integration"
+  ],
+  "ASM-035": [
+   "Cable and wire harness assembly"
+  ],
+  "CO-021": [
+   "ISO 9001",
+   "ISO 13485 (medical)",
+   "ISO 14001 (environment)",
+   "RoHS compliant process"
+  ],
+  "FAB-002": 60,
+  "FAB-005": [
+   "Aluminium metal core PCB (MCPCB)",
+   "Polyimide flex PCB",
+   "Rigid-flex PCB"
+  ],
+  "FAB-017": [
+   "1.6 mm",
+   "2.4 mm"
+  ],
+  "FAB-020": [
+   "1 oz"
+  ],
+  "FAB-022": 1.0,
+  "FAB-024": [
+   "Controlled impedance",
+   "Press-fit holes"
+  ],
+  "FAB-050": [
+   "Blind vias",
+   "Laser microvias"
+  ],
+  "FAB-058": [
+   "green"
+  ],
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)"
+  ],
+  "FAB-096": [
+   "ISO 13485"
+  ],
+  "NRE-012": [
+   "Laser-cut stainless steel stencil"
+  ],
+  "QA-001": [
+   "Flying probe electrical test",
+   "Fixture / bed-of-nails electrical test"
+  ],
+  "QA-002": [
+   "Automated optical inspection (AOI)",
+   "2D X-ray inspection",
+   "In-circuit test (ICT)",
+   "Functional test (FCT)",
+   "Burn-in / thermal cycling",
+   "Manual visual inspection under magnification"
+  ],
+  "QA-003": [
+   "First article inspection (FAI) report"
+  ],
+  "SRC-001": [
+   "Turnkey (you buy all components)",
+   "Consigned / kitted (customer supplies all parts)"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronic-contract-manufacturing-service-html",
+     "quote": "Electronic Contract Manufacturing Service - Electronics Manufacturing Services Exporter & Manufacturer from Hyderabad"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronic-contract-manufacturing-service-html",
+     "quote": "SMT Carrier pallet"
+    },
+    {
+     "src": "electronic-contract-manufacturing-service-html",
+     "quote": "Pcb Through Hole Assembly"
+    },
+    {
+     "src": "electronic-contract-manufacturing-service-html",
+     "quote": "Wave Solder Pallet"
+    },
+    {
+     "src": "electronics-manufacturing-services-html",
+     "quote": "| Reflow Soldering, Wave Soldering, Manual Soldering, Dip Soldering, Selective Soldering"
+    },
+    {
+     "src": "electronics-manufacturing-services-html",
+     "quote": "ROW: Soldering Method | Reflow Soldering, Wave Soldering, Manual Soldering, Dip Soldering, Selective Soldering"
+    },
+    {
+     "src": "electronic-contract-manufacturing-service-html",
+     "quote": "BGA Assembly and Rework Services (3)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "BGA, QFN, 01005"
+    },
+    {
+     "src": "electronics-manufacturing-services-html",
+     "quote": "with packages such as CBGA, PBGA, Micro BGA, Flip-chip, CSP, LGA and QFN."
+    },
+    {
+     "src": "electronics-manufacturing-services-html",
+     "quote": "devices with packages such as CBGA, PBGA, Micro BGA, Flip-chip, CSP, LGA and QFN."
+    },
+    {
+     "src": "home",
+     "quote": "TQFP"
+    },
+    {
+     "src": "electronics-manufacturing-services-html",
+     "quote": "for devices with packages such as CBGA, PBGA, Micro BGA, Flip-chip, CSP, LGA and QFN."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-029": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronic-contract-manufacturing-service-html",
+     "quote": "The use of lead-free circuit assemblies in many electronic products"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronics-manufacturing-services-html",
+     "quote": "ROW: additional service | conformal coating"
+    },
+    {
+     "src": "electronic-contract-manufacturing-service-html",
+     "quote": "Bga Reballing Services"
+    },
+    {
+     "src": "electronic-contract-manufacturing-service-html",
+     "quote": "Box Build Assembly Services"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-035": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronic-contract-manufacturing-service-html",
+     "quote": "Wire Harness Assemblies (3)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronic-contract-manufacturing-service-html",
+     "quote": "ROW: Standards | ISO 14001, ISO 9001"
+    },
+    {
+     "src": "electronics-manufacturing-services-html",
+     "quote": "Our facilities are ISO 13485:2003 & ISO9001:2008 certified; FDA and Singapore HSA registered"
+    },
+    {
+     "src": "electronic-contract-manufacturing-service-html",
+     "quote": "ROW: Material | RoHS"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronics-manufacturing-services-html",
+     "quote": "Multilayer boards up to 60 layers"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronic-contract-manufacturing-service-html",
+     "quote": "MCPCB (3)"
+    },
+    {
+     "src": "electronic-contract-manufacturing-service-html",
+     "quote": "Flexible PCB (6)"
+    },
+    {
+     "src": "electronic-contract-manufacturing-service-html",
+     "quote": "Flex & Rigid-Flex PCB"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-017": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronics-manufacturing-services-html",
+     "quote": "ROW: Board Thickness | 1.6 mm"
+    },
+    {
+     "src": "electronic-contract-manufacturing-service-html",
+     "quote": "ROW: Board Thickness | 0.8/1.6/2.0/2.4mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-020": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronics-manufacturing-services-html",
+     "quote": "ROW: Copper Thickness | 1 oz"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-022": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronics-manufacturing-services-html",
+     "quote": "ROW: Copper Thickness | 1 oz"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronics-manufacturing-services-html",
+     "quote": "Impedance controlled"
+    },
+    {
+     "src": "electronic-contract-manufacturing-service-html",
+     "quote": "Press fit PCB assembly"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-050": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronics-manufacturing-services-html",
+     "quote": "HDI/Blind/Buried technology"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-058": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronics-manufacturing-services-html",
+     "quote": "ROW: Solder Mask | Green"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronic-contract-manufacturing-service-html",
+     "quote": "Flying Probes Testing Service"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-096": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronics-manufacturing-services-html",
+     "quote": "Our facilities are ISO 13485:2003 & ISO9001:2008 certified; FDA and Singapore HSA registered"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "NRE-012": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronic-contract-manufacturing-service-html",
+     "quote": "Smt Laser Cut Stencils PCB"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronic-contract-manufacturing-service-html",
+     "quote": "Flying Probes Testing Service"
+    },
+    {
+     "src": "electronics-manufacturing-services-html",
+     "quote": "Testing (flying probe, Test fixture)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronic-contract-manufacturing-service-html",
+     "quote": "Automated Optical Inspection Pcb"
+    },
+    {
+     "src": "electronics-manufacturing-services-html",
+     "quote": "PCB assembly includes Solder Joint quality analysis with x-ray inspection and digital stereoscope as per IPC-A-610 Acceptable"
+    },
+    {
+     "src": "electronics-manufacturing-services-html",
+     "quote": "PCB Assembly testing mainly includes In-Circuit Testing (ICT), Functional Testing (FCT), Aging Testing, Temperature and"
+    },
+    {
+     "src": "electronic-contract-manufacturing-service-html",
+     "quote": "Pcba Functional Test Jig"
+    },
+    {
+     "src": "electronics-manufacturing-services-html",
+     "quote": "ROW: Testing Offered | Burn In, Functional Test, Visual Inspection, In Circuit Test, X Ray"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-003": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronic-contract-manufacturing-service-html",
+     "quote": "First Article Inspection PCBA"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronic-contract-manufacturing-service-html",
+     "quote": "Turnkey Pcb Assembly"
+    },
+    {
+     "src": "electronic-contract-manufacturing-service-html",
+     "quote": "ROW: Type of Product | Kitted"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

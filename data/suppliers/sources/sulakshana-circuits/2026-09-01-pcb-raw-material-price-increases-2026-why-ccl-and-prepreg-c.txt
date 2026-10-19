@@ -1,0 +1,90 @@
+SOURCE: https://sclpcb.com/2026/09/01/pcb-raw-material-price-increases-2026-why-ccl-and-prepreg-costs-keep-rising/
+FETCHED: 2026-10-18
+
+PCB Raw Material Price Increase 2026 | CCL & Prepreg Costs
+Brought to you by
+Sulakshana Circuits
+— your trusted PCB manufacturer.
+If your latest PCB quote came in higher than the last one — even for the same design — you're not being singled out. Since early 2026, laminate suppliers across Asia have issued a wave of formal price-increase notices on copper-clad laminate (CCL) and prepreg, some running as high as 30%. This isn't a one-off adjustment from a single vendor; it's a structural squeeze running through the entire upstream supply chain, from resin to glass fabric to copper foil.
+This article breaks down what's actually driving the increases, who has announced what, and what it means for anyone sourcing PCBs in the second half of 2026.
+Quick Answer
+Major CCL and prepreg manufacturers — including Panasonic, Kingboard (KB), Nanya Plastics, Shengyi, and Taiwan Union Technology — have announced formal double-digit price increases through August 2026, with some categories up 30%. The root causes are a global PPE resin shortage (Saudi Arabia alone accounts for roughly 70% of global capacity), tightening glass-fabric and copper-foil supply, and rising energy and logistics costs. PCB fabrication capacity is also constrained, pushing lead times out and making advance planning more important than ever.
+Who Has Announced Price Increases
+Formal notices have stacked up in quick succession rather than trickling in gradually:
+1
+Panasonic
+Announced CCL price increases of up to 30% in August 2026, citing rising costs of copper foil, glass cloth, auxiliary materials, energy, and logistics
+2
+Kingboard (KB)
+Issued another notice on 28 August 2026 — board materials +10%, PP (prepreg) +20% — on top of earlier increases this year
+3
+Nanya Plastics
+Announced formal double-digit price increases in August 2026, adding to the broader pressure across the CCL and prepreg supply chain
+Shengyi and Taiwan Union Technology have also implemented multiple PP price adjustments through the year — with cumulative increases for thin-glass-fabric PP reportedly exceeding 200% since the pressure began.
+Panasonic's August 2026 Price Adjustment, In Detail
+Panasonic's notice specifically covers six plants — Koriyama, Yokkaichi South, Guangzhou, Suzhou, Taiwan, and Oseong South — and lays out increases by product category:
+ROW: Product Category | Copper-Clad Laminate | Prepreg
+ROW: General multilayer substrate (halogen-free glass-epoxy) | +30% | +30%
+ROW: Low-transmission-loss multilayer (MEGTRON / XPEDION) | +15% | +15%
+ROW: Semiconductor package substrate (LEXCM GX) | +30% | +30%
+ROW: Glass-composite substrate (CEM-3) | +30% | —
+ROW: Flexible circuit materials (FCCL) | +15% | —
+The adjustment applies to shipments from 1 September 2026 on an ex-factory basis. Notably, R-1515V and R-G635 are excluded — a detail worth checking if your bill of materials specifies either grade.
+Why CEM-3 isn't a workaround:
+Some buyers have looked at CEM-3 as a cheaper alternative to standard FR-4 to soften the impact. Panasonic's own notice shows a 30% increase on CEM-3 as well — because it still relies on glass fibre and glass fabric in its manufacturing bill of materials, it's exposed to exactly the same upstream pressures as everything else.
+What's Actually Driving the Increases
+Three separate pressures are compounding at the same time, which is why the increases have been so large and so widespread:
+1. A Global PPE Resin Shortage
+The shutdown of global PPE resin capacity — with Saudi Arabia accounting for roughly 70% of global supply — has directly tightened the availability of a key input into prepreg manufacturing.
+2. Persistent Glass-Fabric and Copper-Foil Shortages
+Copper-foil processing charges and glass-cloth prices have been rising steadily through 2026, and high-end electronic glass fabric remains in short supply. Upstream PP (prepreg) supply is reported to be fully constrained heading into September, with major CCL manufacturers tightening material allocation and some warehouses reporting no PP spot stock at all.
+3. Rising Energy and Logistics Costs
+On top of raw material shortages, energy and logistics costs have climbed enough that manufacturers say they can no longer absorb the combined impact through efficiency improvements and process rationalisation alone.
+Knock-On Effects for PCB Buyers
+PCB capacity is tightening
+— fabricators that remain fully active are running at capacity, with order lead times already scheduled into December in some markets
+Pricing rules are shifting
+— 2-layer PCB batch pricing has reportedly reached RMB 700+/m², with small-quantity pricing approaching 4-layer through-hole board levels
+Manufacturers are prioritizing long-term, reliable customers
+— and in some cases reducing capacity allocated to conventional double-sided boards in favor of higher-value orders
+Low-price sourcing carries more risk than usual
+— when a quoted price sits below the combined raw-material and processing cost, it's a signal that non-standard or substandard materials may be involved
+Shorter payment terms or prepayment
+are increasingly being requested by suppliers to support their own upstream purchasing and cash flow
+How to Plan Around This
+Share demand forecasts early
+Providing preliminary demand visibility for Q4 2026 and H1 2027 — even at a rough level — helps secure material allocation and production capacity ahead of tighter windows.
+Lock in specifications in advance
+Reviewing critical PCB materials and specifications before you need them reduces the risk of last-minute substitutions when a specific laminate grade is unavailable.
+Flag urgent requirements ahead of time
+For time-critical orders, discuss material reservation, capacity planning, and any prepayment or expedited arrangements before the deadline is close.
+Treat unusually low quotes with caution
+Compare any target price against current raw-material and processing costs. A price that looks too good given today's market usually means a shortcut somewhere in the material chain.
+The Bigger Picture: Why This Matters Beyond One Quarter
+While these price notices land as month-to-month news, they sit inside a larger shift in where global electronics manufacturing capacity is heading. Southeast Asia — Thailand in particular — has drawn over 30.5 billion USD in electronics-sector investment since 2023, including roughly 10.1 billion USD specifically in PCB manufacturing, backed by clear government strategy through the Thailand Board of Investment. That kind of coordinated, nationwide investment in both PCB capacity and the surrounding raw-material and equipment supply chain is exactly the kind of long-term positioning that determines who has secure material access when a squeeze like this one hits — and who doesn't.
+Frequently Asked Questions
+Why are PCB and CCL prices increasing so much in 2026?
+The increases stem from three compounding factors: a global PPE resin shortage (with Saudi Arabia representing about 70% of capacity), tightening glass-fabric and copper-foil supply, and rising energy and logistics costs that manufacturers say can no longer be absorbed through efficiency measures alone.
+Is CEM-3 a cheaper alternative to avoid these price increases?
+Not really. CEM-3 still uses glass fibre and glass fabric in its manufacturing bill of materials, so it's exposed to the same upstream pressures as FR-4 and other laminates. Panasonic's August 2026 notice includes a 30% increase on CEM-3 specifically.
+Which companies have announced CCL price increases in 2026?
+Panasonic, Kingboard (KB), Nanya Plastics, Shengyi, and Taiwan Union Technology have all issued formal price-increase notices during 2026, with Panasonic and KB both announcing further increases in August.
+Will PCB lead times get longer because of this?
+Likely, in markets where PP and CCL supply is tightest. Fabricators running at full capacity with constrained material allocation tend to prioritize confirmed, higher-value, and long-term orders first, which can push lead times for smaller or last-minute orders further out.
+How can I protect my PCB project from this price volatility?
+Share demand forecasts early, lock in material specifications ahead of time, avoid unusually low quotes that may signal substandard materials, and work with a manufacturer that reviews material sourcing transparently rather than absorbing cost pressure through quality shortcuts.
+How is Sulakshana Circuits managing rising material costs?
+Sulakshana Circuits, a PCB manufacturer in Hyderabad, sources laminate and prepreg through vetted, standard-grade channels and reviews every order at the DFM stage — so customers get transparent pricing based on actual material cost, not shortcuts that create quality risk down the line.
+Final Thoughts
+The current round of CCL and prepreg price increases isn't a temporary blip — it's the visible result of a resin shortage, a tightening glass-fabric and copper-foil market, and rising energy costs all landing at once. For anyone sourcing PCBs through the rest of 2026, the practical response is the same regardless of industry: plan further ahead, lock in specifications early, and be skeptical of quotes that don't reflect current material realities.
+Sulakshana Circuits
+, a leading
+PCB manufacturer in Hyderabad
+, works directly with vetted laminate suppliers and keeps customers informed on material availability — so your production schedule isn't derailed by a surprise later in the process.
+Planning Your Next PCB Order?
+Talk to our team early about material availability and lock in your specification before the next round of price adjustments — get a transparent quote and a realistic delivery date.
+→ Request a Quick Quote
+→ Product & Capabilities
+Reach our engineering team directly at
+— typical DFM turnaround is within one business day.
+SCLPCB — PCB Manufacturing India | PCB Raw Material Price Increase 2026 | CCL Price Increase | Prepreg Shortage | PCB Supply Chain | PCB Manufacturing Hyderabad

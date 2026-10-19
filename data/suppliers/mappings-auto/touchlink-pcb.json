@@ -1,0 +1,420 @@
+{
+ "supplier": "touchlink-pcb",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 18 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "We are also Providing Services like PCB Design, PCB Fabrication, PCB Assembly, PCB CAM Work, Prototype PCB, PCB Stencil Work."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "BGA assembly"
+   ],
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "At Touch Link PCB PVT.LTD we provide PCB prototype and SMT assembly service."
+    },
+    {
+     "src": "pcb-assembly",
+     "quote": "We can place many surface mount packages including BGA, Chip Scale Packages and passives down to 0201."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-015",
+   "value": "0201",
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "packages including BGA, Chip Scale Packages and passives down to 0201."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-016",
+   "selected": [
+    "0201 package supported"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "packages including BGA, Chip Scale Packages and passives down to 0201."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-029",
+   "selected": [
+    "Lead-free process (SAC305 or similar)"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-manufacturing-process",
+     "quote": "Hot air solder leveling (HASL): cost-effective, lead-free, contains lead, no RoHS compile."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "MCU programming / firmware flashing"
+   ],
+   "evidence": [
+    {
+     "src": "our-services",
+     "quote": "solutions with programming"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-004",
+   "value": 2015,
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "We Touch Link PCB PVT.LTD established in the year 2015 at Gandhinagar, Gujarat, India."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "RoHS compliant process"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-manufacturing-process",
+     "quote": "Immersion Silver: Low signal loss, lead-free, RoHS compliant, finishing with oxidize and tarnish."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 4,
+   "evidence": [
+    {
+     "src": "multilayer-pcb",
+     "quote": "ROW: Layer Count | 4 to 8 Layer"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-002",
+   "value": 8,
+   "evidence": [
+    {
+     "src": "multilayer-pcb",
+     "quote": "ROW: Layer Count | 4 to 8 Layer"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-004",
+   "selected": [
+    "FR4 standard Tg (130 to 140 C)",
+    "FR4 mid Tg (150 to 170 C)",
+    "FR4 high Tg (170 C or above)"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-manufacturer-in-india",
+     "quote": "ROW: Material | FR-4: TG130/TG150/ TG170 | XPC, FR1, CEM1, CEM3, FR4, MC PCB, POLYMIDE"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Aluminium metal core PCB (MCPCB)"
+   ],
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "We are a prominent name engaged in manufacturing and Supplying of Metal Core PCB, Aluminium PCB, Single Side PCB, Double Side PCB, Proto Type"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-009",
+   "value": 500.0,
+   "evidence": [
+    {
+     "src": "pcb-manufacturer-in-india",
+     "quote": "ROW: Max. PCB area | 350x500 mm | 350x1200 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-010",
+   "value": 350.0,
+   "evidence": [
+    {
+     "src": "pcb-manufacturer-in-india",
+     "quote": "ROW: Max. PCB area | 350x500 mm | 350x1200 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-015",
+   "value": 25.0,
+   "evidence": [
+    {
+     "src": "aluminum-pcb",
+     "quote": "ROW: Copper Thickness | 25 μm, 35 μm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-016",
+   "value": 35.0,
+   "evidence": [
+    {
+     "src": "aluminum-pcb",
+     "quote": "ROW: Copper Thickness | 25 μm, 35 μm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-017",
+   "selected": [
+    "1.6 mm",
+    "3.2 mm"
+   ],
+   "evidence": [
+    {
+     "src": "aluminum-pcb",
+     "quote": "ROW: Thickness | 0.8, 1.0, 1.6 mm"
+    },
+    {
+     "src": "double-side-pcb",
+     "quote": "ROW: Thickness | 0.6, 0.8, 1.0, 1.2, 1.6, 2.0, 3.2 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-020",
+   "selected": [
+    "0.5 oz",
+    "1 oz",
+    "2 oz"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-manufacturer-in-india",
+     "quote": "ROW: Finish Copper Thickness | 1 oz , 2 oz | 0.5 oz , 1 oz , 2 oz"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-022",
+   "value": 2.0,
+   "evidence": [
+    {
+     "src": "pcb-manufacturer-in-india",
+     "quote": "ROW: Finish Copper Thickness | 1 oz , 2 oz | 0.5 oz , 1 oz , 2 oz"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-024",
+   "selected": [
+    "Press-fit holes"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-manufacturing-process",
+     "quote": "Immersion tin: suitable for press-fit applications, high tolerance for holes, RoHS compliant, Soldering"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-034",
+   "value": 0.4,
+   "evidence": [
+    {
+     "src": "pcb-manufacturer-in-india",
+     "quote": "ROW: Min. Finish hole size | 0.4 mm | 0.4 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "HASL / lead-free",
+    "ENIG (immersion gold)",
+    "ENEPIG",
+    "OSP",
+    "Immersion silver",
+    "Immersion tin",
+    "Hard gold (edge connectors)"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-manufacturer-in-india",
+     "quote": "ROW: Surface Finish | HAL, Lead free HASL, OSP, LACQUER, TIN PLATED | HAL, Lead free HASL, OSP, LACQUER, TIN"
+    },
+    {
+     "src": "pcb-manufacturing-process",
+     "quote": "Electroless nickel immersion gold: Provide most common finish, long shelf life, RoHS"
+    },
+    {
+     "src": "pcb-manufacturing-process",
+     "quote": "Electroless nickel electroless palladium immersion gold (ENEPIG): Maximum solder strength, less corrosion, less cost-effective."
+    },
+    {
+     "src": "aluminum-pcb",
+     "quote": "ROW: Surface Finish | HAL, TIN, LACQUER, OSP"
+    },
+    {
+     "src": "pcb-manufacturing-process",
+     "quote": "Immersion Silver: Low signal loss, lead-free, RoHS compliant, finishing with oxidize"
+    },
+    {
+     "src": "pcb-manufacturing-process",
+     "quote": "Immersion tin: suitable for press-fit applications, high tolerance for holes, RoHS"
+    },
+    {
+     "src": "pcb-manufacturer-in-india",
+     "quote": "ROW: Surface Finish | HAL, Lead free HASL, OSP, LACQUER, TIN PLATED | HAL, Lead free HASL, OSP, LACQUER, TIN PLATED"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-058",
+   "selected": [
+    "green",
+    "black",
+    "blue",
+    "red",
+    "white"
+   ],
+   "evidence": [
+    {
+     "src": "aluminum-pcb",
+     "quote": "ROW: Solder Mask Color | Green / White / Black / Red / Blue"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-082",
+   "selected": [
+    "V-score (V-cut) offered"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-manufacturer-in-india",
+     "quote": "ROW: Pcb Seperation Method | V-CUT , CNC ROUTING , DIE PUNCHING | V-CUT , CNC ROUTING , DIE PUNCHING"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-090",
+   "selected": [
+    "100% electrical test (flying probe or fixture)"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-manufacturer-in-india",
+     "quote": "ROW: Electrical Testing | FPT | FPT"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-001",
+   "selected": [
+    "Fixture / bed-of-nails electrical test"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-manufacturing-process",
+     "quote": "The next test is “bed of nails” test."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Automated optical inspection (AOI)",
+    "2D X-ray inspection",
+    "Manual visual inspection under magnification"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-manufacturing-process",
+     "quote": "For no defects, the Automated Optical Inspection or AOI compare the PCB with the Extended Gerber Design."
+    },
+    {
+     "src": "pcb-manufacturing-process",
+     "quote": "The X-ray machine is used to locate drill spots before drilling."
+    },
+    {
+     "src": "pcb-manufacturing-process",
+     "quote": "Visual Inspection & Quality Check"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

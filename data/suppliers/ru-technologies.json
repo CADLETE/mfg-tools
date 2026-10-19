@@ -1,0 +1,257 @@
+{
+ "supplier": {
+  "id": "ru-technologies",
+  "name": "RU Technologies",
+  "basis": "extracted",
+  "website": "https://rutechnologies.in",
+  "comment": null,
+  "sources": {
+   "cctv-power-supplies-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cc353faa364e3cddf6c8ee1b1fd9a2c74b701a00039312c2f1a5c917658b76fe",
+    "status": 200,
+    "textLines": 30,
+    "url": "https://www.rutechnologies.in/cctv-power-supplies.html"
+   },
+   "enquiry-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "05d104ae8a0bdc4fc731d87254d3ed07bbd121b52e86a9f93efb634bed60a0f4",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://www.rutechnologies.in/enquiry.html"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d181642977001bce82ff79109dcf99d7fbe10c53d23234e9419f3184cfdee839",
+    "status": 200,
+    "textLines": 322,
+    "url": "https://www.rutechnologies.in/electronics-manufacturing-service.html"
+   },
+   "job-work-service-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ac29c4abff583ad2090b0e76e3bb50af22ccff5c20405bf619bf54ad232ed0e0",
+    "status": 200,
+    "textLines": 34,
+    "url": "https://www.rutechnologies.in/job-work-service.html"
+   },
+   "jobs-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "351314f1e0e5bf665c928760bc54aa3bc4f9f94b81eea166a323a0ae5e382213",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://www.rutechnologies.in/jobs.html"
+   },
+   "laptop-adapters-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "edce5376010477fc7f6fe8482408cccd2b6657c970f9af8b198a386999f14d17",
+    "status": 200,
+    "textLines": 111,
+    "url": "https://www.rutechnologies.in/laptop-adapters.html"
+   },
+   "mini-pc-thin-client-adapter-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ee42b8287e940dd9718e2b64ced8ad8be141c57a9b64c636306bb8f31875d65c",
+    "status": 200,
+    "textLines": 62,
+    "url": "https://www.rutechnologies.in/mini-pc-thin-client-adapter.html"
+   },
+   "mobile-laptop-accessories-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "147bafafa20bad373257833353fc84c2ab3e67d7dfe5ea42ca62eaa264b66a90",
+    "status": 200,
+    "textLines": 30,
+    "url": "https://www.rutechnologies.in/mobile-laptop-accessories.html"
+   },
+   "mobile-usb-chargers-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "64e14da3c095f335fc847b4baf40c98dfafb04fd911ebb3d35b0d58480731fd3",
+    "status": 200,
+    "textLines": 23,
+    "url": "https://www.rutechnologies.in/mobile-usb-chargers.html"
+   },
+   "new-items-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3e975763808341db38084614fa16a565b846ed51f0edf22f1d888909d8bdecfa",
+    "status": 200,
+    "textLines": 21,
+    "url": "https://www.rutechnologies.in/new-items.html"
+   },
+   "pcb-board-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6fcb2fffaab2145e8a818ea06a7d05a7f60eef1de8bca1f3beba7cb658e81ab7",
+    "status": 200,
+    "textLines": 36,
+    "url": "https://www.rutechnologies.in/pcb-board.html"
+   },
+   "pcb-design-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6c8f1d478e4b52dc66135eeb5b0b0d3848e779b0740b5e60404094f3ed4d701e",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://www.rutechnologies.in/pcb-design.html"
+   },
+   "photos-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "15c70c65506d2f38da373bc7b630ec40e3c8ba8b8bd997063dd97cffc9a7a69c",
+    "status": 200,
+    "textLines": 56,
+    "url": "https://www.rutechnologies.in/photos.html"
+   },
+   "pos-printer-adapters-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "debb8133ee7e628269bceaad81ed8f2b6aecd99164070fc6f0e44b43ccc215ed",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://www.rutechnologies.in/pos-printer-adapters.html"
+   },
+   "power-adapters-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7f35f3aa845bd23619647b064269f1ad728d62c2290e5fe630bc2298fb1dc776",
+    "status": 200,
+    "textLines": 218,
+    "url": "https://www.rutechnologies.in/power-adapters.html"
+   },
+   "profile-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ad90dec706d5aea14aaf5b18e7d43fe89fb3d46bc95c2b53db35ab65008627de",
+    "status": 200,
+    "textLines": 75,
+    "url": "https://www.rutechnologies.in/profile.html"
+   },
+   "sitemap-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4716f8eca0b7e6b56c0f384366195bd91af949f85b588b9fc242ef5005e6adac",
+    "status": 200,
+    "textLines": 52,
+    "url": "https://www.rutechnologies.in/sitemap.html"
+   },
+   "testimonial-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3fe4ae7aa5faa71605a6da5bf980c2766d9fecb5b84a0625c48a82769d757f66",
+    "status": 200,
+    "textLines": 137,
+    "url": "https://www.rutechnologies.in/testimonial.html"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided"
+  ],
+  "ASM-032": [
+   "Serial number / label marking",
+   "Box build / enclosure and cable harness integration"
+  ],
+  "CO-004": 2010,
+  "CO-021": [
+   "UL certified PCB (UL file number in Notes)",
+   "RoHS compliant process"
+  ],
+  "FAB-017": [
+   "1.6 mm"
+  ],
+  "FAB-050": [
+   "Laser microvias"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Electronics Manufacturing Service"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "We also offer comprehensive services including SMT Components Job Work, EMS Services and Ultrasonic Plastic Job Work."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "CLICK 24V Power Adapter for TSC Barcode Printer"
+    },
+    {
+     "src": "cctv-power-supplies-html",
+     "quote": "Fan-less Sealed Metal Enclosure"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Founded in 2010 RU Technologies specializes in Manufacturing High-Quality Power"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "cctv-power-supplies-html",
+     "quote": "UL Certified Output Connector"
+    },
+    {
+     "src": "profile-html",
+     "quote": "by incorporating “GREEN” technologies in our products by using RoHS certified components and high efficiency circuit designs."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-017": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-board-html",
+     "quote": "ROW: Thickness | 1.6 mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-050": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-design-html",
+     "quote": "PCBs, as well as high-speed and high-density interconnect (HDI) boards."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

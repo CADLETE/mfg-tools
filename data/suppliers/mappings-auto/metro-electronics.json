@@ -1,0 +1,501 @@
+{
+ "supplier": "metro-electronics",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 44 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "aluminium-pcb-html",
+     "quote": "We are also Providing Services like PCB Design Service, PCB Assembly Service & CADCAM for PCB Designing Service."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "Through-hole (THT) assembly",
+    "Mixed SMT + THT"
+   ],
+   "evidence": [
+    {
+     "src": "circuit-board-html",
+     "quote": "ROW: Assembly Type | Mixed Technology, THT (Through-Hole), SMT (Surface Mount)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-035",
+   "selected": [
+    "Custom / branded packaging"
+   ],
+   "evidence": [
+    {
+     "src": "profile-html",
+     "quote": "ROW: Customized Packaging | Yes"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "RoHS compliant process",
+    "REACH compliant"
+   ],
+   "evidence": [
+    {
+     "src": "d-s-pcb-html",
+     "quote": "✔ RoHS Compliant Material"
+    },
+    {
+     "src": "double-side-printed-circuit-board-html",
+     "quote": "Further Our Strong Customer Reach And Streamlined Distribution Modules Are Backed With Technological"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "metal-core-printed-circuit-boards-html",
+     "quote": "ROW: layer | 1-6 layer"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-002",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "aluminium-pcb-html",
+     "quote": "ROW: Layer Count | 1 Layer"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-004",
+   "selected": [
+    "FR4 high Tg (170 C or above)",
+    "Halogen-free FR4"
+   ],
+   "evidence": [
+    {
+     "src": "metal-core-printed-circuit-boards-html",
+     "quote": "ROW: Material type | FR-4, CEM-1, CEM-3, High TG, FR4 Halogen Free, Rogers, Polyimide"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Rogers / PTFE high-frequency laminates",
+    "Aluminium metal core PCB (MCPCB)",
+    "Polyimide flex PCB"
+   ],
+   "evidence": [
+    {
+     "src": "metal-core-printed-circuit-boards-html",
+     "quote": "ROW: Material type | FR-4, CEM-1, CEM-3, High TG, FR4 Halogen Free, Rogers, Polyimide"
+    },
+    {
+     "src": "aluminium-pcb-html",
+     "quote": "Aluminium PCB - Aluminum Single Side PCB Exporter & Manufacturer from Gandhinagar"
+    },
+    {
+     "src": "metal-core-pcbs-html",
+     "quote": "1—12 layer FR4 PCB,1 layer Aluminum PCB,1-4 layer Flexible PCB."
+    },
+    {
+     "src": "aluminium-pcb-html",
+     "quote": "ROW: Base Material | Aluminum Base"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-009",
+   "value": 100.0,
+   "evidence": [
+    {
+     "src": "blank-pcb-manufacturer-html",
+     "quote": "ROW: Board Size | 100 x 100 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-010",
+   "value": 100.0,
+   "evidence": [
+    {
+     "src": "blank-pcb-manufacturer-html",
+     "quote": "ROW: Board Size | 100 x 100 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-015",
+   "value": 0.8,
+   "evidence": [
+    {
+     "src": "d-s-pcb-html",
+     "quote": "Board Thickness: 0.8 mm to 2.4 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-016",
+   "value": 2.4,
+   "evidence": [
+    {
+     "src": "d-s-pcb-html",
+     "quote": "Board Thickness: 0.8 mm to 2.4 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-017",
+   "selected": [
+    "0.4 mm",
+    "0.8 mm",
+    "1.0 mm",
+    "1.2 mm",
+    "1.6 mm",
+    "2.0 mm",
+    "2.4 mm"
+   ],
+   "evidence": [
+    {
+     "src": "mc-pc-board-html",
+     "quote": "ROW: Board thickness | 0.4mm to 7.0mm"
+    },
+    {
+     "src": "d-s-pcb-html",
+     "quote": "Board Thickness: 0.8 mm to 2.4 mm"
+    },
+    {
+     "src": "custom-fr4-bare-pcb-html",
+     "quote": "ROW: Board Thickness | 1.0 mm"
+    },
+    {
+     "src": "aluminium-pcb-html",
+     "quote": "ROW: Thickness | 1.2 mm"
+    },
+    {
+     "src": "circuit-board-html",
+     "quote": "ROW: Copper Thickness | 1.6 mm"
+    },
+    {
+     "src": "d-s-pcb-html",
+     "quote": "ROW: Board Thickness | 0.8 mm – 2.0 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-020",
+   "selected": [
+    "0.5 oz",
+    "1 oz",
+    "2 oz",
+    "3 oz"
+   ],
+   "evidence": [
+    {
+     "src": "mc-pcb-html",
+     "quote": "ROW: Copper thickness | 0.5 OZ to 15 oz"
+    },
+    {
+     "src": "d-s-pcb-html",
+     "quote": "Copper Thickness: 1 oz / 35 Micron"
+    },
+    {
+     "src": "double-side-pcbs-html",
+     "quote": "✔ Copper Thickness: 1 Oz / 2 Oz"
+    },
+    {
+     "src": "metal-core-pcbs-html",
+     "quote": "1—3oz copper thickness."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-021",
+   "selected": [
+    "1 oz"
+   ],
+   "evidence": [
+    {
+     "src": "custom-fr4-bare-pcb-html",
+     "quote": "ROW: Outer/inner Copper | 1OZ/1OZ"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-022",
+   "value": 15.0,
+   "evidence": [
+    {
+     "src": "mc-pcb-html",
+     "quote": "ROW: Copper thickness | 0.5 OZ to 15 oz"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-023",
+   "value": 1.0,
+   "evidence": [
+    {
+     "src": "custom-fr4-bare-pcb-html",
+     "quote": "ROW: Outer/inner Copper | 1OZ/1OZ"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-024",
+   "selected": [
+    "Controlled impedance"
+   ],
+   "evidence": [
+    {
+     "src": "d-s-pcb-html",
+     "quote": "ROW: Impedance Control | No"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-026",
+   "value": 0.1,
+   "evidence": [
+    {
+     "src": "custom-fr4-bare-pcb-html",
+     "quote": "ROW: Min Line Width/Space | 0.1/0.1mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-027",
+   "value": 0.1,
+   "evidence": [
+    {
+     "src": "custom-fr4-bare-pcb-html",
+     "quote": "ROW: Min Line Width/Space | 0.1/0.1mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-034",
+   "value": 0.5,
+   "evidence": [
+    {
+     "src": "aluminium-pcb-html",
+     "quote": "ROW: Min Hole Size | 0.50 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-037",
+   "value": 0.3,
+   "evidence": [
+    {
+     "src": "circuit-board-html",
+     "quote": "ROW: Minimum Annular Ring | 0.30 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "HASL / lead-free",
+    "ENIG (immersion gold)",
+    "OSP",
+    "Immersion silver"
+   ],
+   "evidence": [
+    {
+     "src": "circuit-board-html",
+     "quote": "ROW: Surface Finish | HASL Lead Free"
+    },
+    {
+     "src": "metal-core-pcbs-html",
+     "quote": "Surface finishing: ENIG"
+    },
+    {
+     "src": "aluminium-pcb-html",
+     "quote": "ROW: Surface Finish | OSP"
+    },
+    {
+     "src": "metal-core-printed-circuit-boards-html",
+     "quote": "ROW: Surface finishing | HASL / HASL lead free, HAL, Chemical tin, Immersion Silver/Gold, OSP, Gold platin"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-058",
+   "selected": [
+    "green",
+    "black",
+    "blue",
+    "red",
+    "white"
+   ],
+   "evidence": [
+    {
+     "src": "bare-pcb-html",
+     "quote": "ROW: Solder Mask | Green"
+    },
+    {
+     "src": "circuit-board-html",
+     "quote": "ROW: Solder Mask Color | Black"
+    },
+    {
+     "src": "blank-pcb-manufacturer-html",
+     "quote": "ROW: Solder Mask Color | Blue"
+    },
+    {
+     "src": "custom-fr4-bare-pcb-html",
+     "quote": "ROW: Solder Mask | Red"
+    },
+    {
+     "src": "aluminium-pcb-html",
+     "quote": "ROW: Solder Mask Color | White"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-082",
+   "selected": [
+    "V-score (V-cut) offered"
+   ],
+   "evidence": [
+    {
+     "src": "pth-pcb-html",
+     "quote": "Metro Electronics utilizes CNC V-groove scoring technology to achieve accurate and consistent scoring of PCB"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-090",
+   "selected": [
+    "100% electrical test (flying probe or fixture)"
+   ],
+   "evidence": [
+    {
+     "src": "d-s-pcb-html",
+     "quote": "Testing: Electrical Testing Available"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-091",
+   "value": 100,
+   "evidence": [
+    {
+     "src": "aluminium-pcb-html",
+     "quote": "ROW: Minimum Order Quantity | 100 Piece"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "NRE-012",
+   "selected": [
+    "Laser-cut stainless steel stencil",
+    "Framed stencil"
+   ],
+   "evidence": [
+    {
+     "src": "smt-stencil-html",
+     "quote": "Metal stencil manufacturing with high end quality laser cutting machine with state of art manufacturing plant."
+    },
+    {
+     "src": "smt-stencil-html",
+     "quote": "Metro Electronics is one of the leading Manufacturer of Framed Stencils, Handy Stencils, Message Stencils, Mylar Stencils."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-001",
+   "selected": [
+    "Flying probe electrical test"
+   ],
+   "evidence": [
+    {
+     "src": "double-side-pcbs-html",
+     "quote": "✔ Testing: Flying Probe / Electrical Test"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-001",
+   "selected": [
+    "Turnkey (you buy all components)"
+   ],
+   "evidence": [
+    {
+     "src": "circuit-board-manufacturer-html",
+     "quote": "ROW: Service Scope | Component Sourcing, Soldering/Rework, Turnkey (Full), Prototyping, Testing & Inspection, Board Fabrication"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

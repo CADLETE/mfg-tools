@@ -1,0 +1,160 @@
+SOURCE: https://www.sbelectronics.co.in/products/pcb-stencil/
+FETCHED: 2026-10-18
+
+Laser-Cut PCB Stencils India – SMT Paste Stencils | S.B. Electronics
+Precision Laser-Cut · Stainless Steel · Gandhinagar, Gujarat
+PCB Stencils
+Precision Laser-Cut
+Laser-cut stainless steel stencils from your Gerber aperture data — consistent solder paste deposition for reliable SMT assembly. Framed, frameless, and stepped options available.
+Laser-Cut Stainless Steel
+Framed & Frameless
+Stepped Stencils
+Fine-Pitch Support
+Custom Panel Sizing
+Gerber & ODB++ Accepted
+Get Stencil Quote
+Talk to Engineering
+0.08 mm
+Min. aperture size
+±0.01 mm
+Aperture tolerance
+0.08–0.2 mm
+Thickness range
+SUS304
+Stainless steel grade
+Any size
+Custom panel dimensions on request
+Service Overview
+Consistent Paste Deposition.
+Every Print, Every Board.
+Stencil quality is the foundation of SMT yield. Poor aperture accuracy or inconsistent thickness is one of the leading root causes of solder defects — bridging, insufficient solder, and component tombstoning all trace back to paste deposition.
+Our stencils are
+laser-cut from stainless steel
+directly from your Gerber aperture data and sized precisely to your paste printer and panel arrangement. We cut to your squeegee width, fiducial position, and frame type.
+Framed Stencil
+Frameless (Foil)
+Stepped Stencil
+Electroformed
+Prototype Stencil
+Production Stencil
+Laser-cut precision — apertures directly from Gerber data
+Sized to your specific printer and squeegee setup
+Matched to your PCB panel and fiducial marks
+Key Specifications
+0.08 mm
+Minimum aperture size
+±0.01 mm
+Aperture tolerance
+0.08–0.2 mm
+Stencil thickness range
+SUS304
+Material grade (SS)
+0.5 mm
+Min. QFP / fine-pitch
+Custom
+Frame & foil dimensions
+Stencil Types
+Framed (Fixed)
+Frameless Foil
+Stepped
+Electroformed
+Accepted File Formats
+Gerber RS-274X
+ODB++
+DXF
+Get Stencil Quote
+Send your Gerber file and panel dimensions — we'll confirm pricing and lead time quickly.
+Gerber (cream/paste layer) required
+Specify framed or frameless
+Include panel size and squeegee width
+Stepped stencils — include height map
+Aperture modification advice available
+Talk to our engineering team
+Stencil Types
+Which stencil type is right for you?
+Each stencil type serves a different production environment and board complexity. We help you choose the right format.
+Most Common
+Framed Stencil
+Stainless steel foil permanently tensioned in an aluminium frame. Provides consistent tension and repeatability — the standard choice for medium to high-volume SMT lines.
+Best for: Production lines, consistent tension
+Cost Effective
+Frameless (Foil) Stencil
+Bare stainless steel foil without a frame — used with a universal reusable frame adapter. Lower cost per stencil, easier storage and shipping. Ideal for prototypes and small runs.
+Best for: Prototypes, R&D, cost-sensitive runs
+Advanced
+Stepped Stencil
+Variable-thickness stencil with different foil heights in different zones — essential for boards with a mix of standard SMT components and large connectors or fine-pitch devices that need different paste volumes.
+Best for: Mixed-height assemblies, high-density boards
+Premium
+Electroformed Stencil
+Nickel stencil grown by electrodeposition — ultra-smooth aperture walls for superior paste release, especially for micro-pitch BGA and ultra-fine apertures below 0.08 mm. Higher cost but maximum precision.
+Best for: Ultra-fine pitch, micro-BGA, maximum yield
+Technical Specifications
+Stencil manufacturing specifications
+Standard capability parameters — contact us for non-standard dimensions or tolerances.
+ROW: Parameter | Specification
+ROW: Material | Stainless steel SUS304 (standard); Nickel (electroformed)
+ROW: Thickness Options | 0.08 mm, 0.10 mm, 0.12 mm, 0.15 mm, 0.18 mm, 0.20 mm
+ROW: Aperture Tolerance | ±0.01 mm (laser-cut); ±0.005 mm (electroformed)
+ROW: Min. Aperture Size | 0.08 mm (laser); 0.05 mm (electroformed)
+ROW: Min. Pitch Support | 0.4 mm QFN / BGA; 0.5 mm QFP (laser-cut)
+ROW: Stencil Types | Framed, Frameless (foil), Stepped, Electroformed
+ROW: Frame Material | Aluminium frame (standard sizes or custom)
+ROW: Max. Stencil Size | Up to 750 × 750 mm (custom dimensions available)
+ROW: Aperture Wall Finish | Laser-cut: standard; Electropolished finish on request for improved paste release
+ROW: Accepted Files | Gerber RS-274X (paste/cream layer), ODB++, DXF
+Simple Process
+How to Order PCB Stencils in 3 Steps
+From Gerber upload to delivered stencil — a quick, straightforward process.
+01
+Upload Gerber Paste Layer
+Upload your solder paste (cream) Gerber layer and specify your stencil requirements — type (framed/frameless), thickness, panel dimensions, and squeegee width.
+Gerber paste layer (top and/or bottom)
+Specify stencil type and thickness
+Include panel size and frame requirements
+02
+Review Aperture Data & Quote
+We review your paste apertures, check area ratios for good paste release, and flag any apertures that may cause printing issues. You receive a confirmed quote with lead time.
+Area ratio check for paste release
+Fine-pitch aperture review included
+Modification recommendations if needed
+03
+Production & Fast Delivery
+Once approved, your stencil is laser-cut, inspected dimensionally, and dispatched. We pack stencils carefully to prevent damage in transit — delivered flat, not rolled.
+Dimensional inspection before dispatch
+Delivered flat in rigid packaging
+Pan-India courier delivery
+Step 1 image
+Add your screenshot here
+Step 2 image
+Add your screenshot here
+Step 3 image
+Add your screenshot here
+Order Your Stencil
+Talk to an engineer first
+Design Guidelines
+Stencil design best practices
+Following these guidelines improves paste transfer and reduces defects. Our team will flag issues during review.
+AR
+Area Ratio ≥ 0.66
+Aperture area ÷ wall area should be ≥ 0.66 for reliable paste release. Small apertures with thick stencils retain paste — reduce thickness or increase aperture size.
+-5%
+Aperture Reduction
+Reduce apertures 5–10% on each side versus pad size to prevent bridging — especially on fine-pitch QFP and 0402 pads.
+BGA Aperture Shape
+Round apertures with 1:1 ratio to ball diameter for BGA. For 0.4 mm pitch BGA, keep aperture at 0.30–0.35 mm diameter with 0.12 mm stencil thickness.
+Thickness Selection
+Use 0.12–0.15 mm for general SMT. Use 0.10 mm for 0402/0201 and fine-pitch. Use stepped stencil when you need different paste volumes on the same board.
+Fiducial Marks
+Include at least 3 fiducial marks on panel corners in the Gerber. Global fiducials for printer alignment; local fiducials for fine-pitch components.
+Paste Layer Cleanliness
+Ensure the paste Gerber layer has no stray flashes, text, or non-aperture objects. We review and will flag issues — but a clean layer speeds up production.
+Related
+Our other services
+Fabrication, assembly, and sourcing — complete support for your build.
+PCB Fabrication
+PCB Assembly
+Ready to order your stencil?
+Share your Gerber paste layer and panel details — we'll respond with pricing and lead time.
+Get instant quote
+Contact us

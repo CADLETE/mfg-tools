@@ -1,0 +1,96 @@
+{
+ "rows": [
+  {
+   "label": "High thermal conductivity",
+   "value": "137W/m.K",
+   "src": "services-html",
+   "line": "High thermal conductivity: 137W/m.K"
+  },
+  {
+   "label": "Quality Grade:",
+   "value": "FR4,TG135 LESON",
+   "src": "services-html",
+   "line": "ROW: Quality Grade: | FR4,TG135 LESON"
+  },
+  {
+   "label": "Prototype:",
+   "value": "Minimum 4pc",
+   "src": "services-html",
+   "line": "ROW: Prototype: | Minimum 4pc"
+  },
+  {
+   "label": "Order Quantity:",
+   "value": "100pc - 10,000+pcs",
+   "src": "services-html",
+   "line": "ROW: Order Quantity: | 100pc - 10,000+pcs"
+  },
+  {
+   "label": "Build Time:",
+   "value": "1 - 5 days(ProtoType), 1 - 2 weeks(Production), or scheduled deliveries",
+   "src": "services-html",
+   "line": "ROW: Build Time: | 1 - 5 days(ProtoType), 1 - 2 weeks(Production), or scheduled deliveries"
+  },
+  {
+   "label": "PCB Spec Requirements:",
+   "value": "PCB whose width/length is less than 50mm should be panelized Max board size: 200x400 mm Board Type: Rigid PCBs, Flexible PCBs,Metal core PCBs Surface finish: lead/lead-free HASL, ENIG, Silver,OSP",
+   "src": "services-html",
+   "line": "ROW: PCB Spec Requirements: | PCB whose width/length is less than 50mm should be panelized Max board size: 200x400 mm Board Type: Rigid PCBs, Flexible PCBs,Metal core PCBs Surface finish: lead/lead-free HASL, ENIG, Silver,OSP"
+  },
+  {
+   "label": "Assembly Types:",
+   "value": "Surface mount Thro-hole Mixed technology (SMD & Thru-hole) Single or double sided placement Conformal coating Shield cover assembly for EMI emission control",
+   "src": "services-html",
+   "line": "ROW: Assembly Types: | Surface mount Thro-hole Mixed technology (SMD & Thru-hole) Single or double sided placement Conformal coating Shield cover assembly for EMI emission control"
+  },
+  {
+   "label": "Solder Type:",
+   "value": "Lead , ENIG & Lead-free - RoHS",
+   "src": "services-html",
+   "line": "ROW: Solder Type: | Lead , ENIG & Lead-free - RoHS"
+  },
+  {
+   "label": "Board Teting via under list of proces:",
+   "value": "BBT and FBT",
+   "src": "services-html",
+   "line": "ROW: Board Teting via under list of proces: | BBT and FBT"
+  },
+  {
+   "label": "PCB Masking Colour Type's:",
+   "value": "GREEN RED BLUE BLACK WHITE",
+   "src": "services-html",
+   "line": "ROW: PCB Masking Colour Type's: | GREEN RED BLUE BLACK WHITE"
+  }
+ ],
+ "statements": [
+  {
+   "text": "Double Sided PCB, Copper is applied to both sides of the substrate. In lower cost electronic gadgets the PCB may have copper on only one side. also name 2 Layer PCB or double layer pcb .",
+   "src": "home"
+  },
+  {
+   "text": "0.8, 1.0, 1.5, 2.0, 3.0 W/m.K.",
+   "src": "services-html"
+  },
+  {
+   "text": "0.5mm~3.0mm(0.02\"~0.12\")",
+   "src": "services-html"
+  },
+  {
+   "text": "0.5 OZ, 1.0 OZ, 2.0 OZ, 3.0 OZ.",
+   "src": "services-html"
+  },
+  {
+   "text": "0.5 OZ, 1.0 OZ, 2.0 OZ, 3.0 OZ",
+   "src": "services-html"
+  },
+  {
+   "text": "High Power LED (up to 200W)",
+   "src": "services-html"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "Immersion Gold, HASL,ROHS",
+   "src": "services-html"
+  }
+ ]
+}

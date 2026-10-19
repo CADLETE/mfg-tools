@@ -1,0 +1,131 @@
+{
+ "supplier": "inno-mektronic",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 2 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "PCB Assembling | PCB Assembly Job Work | S.M.D."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "Through-hole (THT) assembly",
+    "Mixed SMT + THT"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Surface Mount Technology Solutions"
+    },
+    {
+     "src": "home",
+     "quote": "THT Assembly"
+    },
+    {
+     "src": "home",
+     "quote": "We offer you customer specific solutions for electronics SMT & THT pcb assembly, realised with nationof-the-art production and"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-015",
+   "value": "01005",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "the latest component spectrum from 01005 to QFP,QFN,BGA, BGA,"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-016",
+   "selected": [
+    "01005 package supported",
+    "QFN / DFN",
+    "QFP / TQFP / LQFP",
+    "PoP (package on package) / CSP / WLCSP"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "the latest component spectrum from 01005 to QFP,QFN,BGA, BGA,"
+    },
+    {
+     "src": "home",
+     "quote": "µBGA, CSP and flip-chip and many more."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-029",
+   "selected": [
+    "Lead-free process (SAC305 or similar)"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "100% forced air Convection Stainless Steel Conveyor Pb Free Reflow"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "Glue / adhesive dispensing"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Stencil Printer For Glue & Solder Paste"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "REACH compliant"
+   ],
+   "evidence": [
+    {
+     "src": "r-cp-1792356377274-access-mode-open-resume-true-command-quota-exceed-lan",
+     "quote": "reach their target groups."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-003",
+   "selected": [
+    "Statistical process control used"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "also features SPC fault monitoring & reporting."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

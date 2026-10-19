@@ -1,0 +1,180 @@
+{
+ "rows": [
+  {
+   "label": "Material",
+   "value": "Main Characteristics | Typical Applications",
+   "src": "complete-guide-to-pcb-manufacturing-in-india",
+   "line": "ROW: Material | Main Characteristics | Typical Applications"
+  },
+  {
+   "label": "FR4",
+   "value": "Strong, economical, flame resistant | General electronics",
+   "src": "complete-guide-to-pcb-manufacturing-in-india",
+   "line": "ROW: FR4 | Strong, economical, flame resistant | General electronics"
+  },
+  {
+   "label": "Aluminum Core",
+   "value": "Excellent heat transfer | LED lighting",
+   "src": "complete-guide-to-pcb-manufacturing-in-india",
+   "line": "ROW: Aluminum Core | Excellent heat transfer | LED lighting"
+  },
+  {
+   "label": "Copper",
+   "value": "Conductive circuit layer | All PCB types",
+   "src": "complete-guide-to-pcb-manufacturing-in-india",
+   "line": "ROW: Copper | Conductive circuit layer | All PCB types"
+  },
+  {
+   "label": "Solder Mask",
+   "value": "Surface protection | All PCBs",
+   "src": "complete-guide-to-pcb-manufacturing-in-india",
+   "line": "ROW: Solder Mask | Surface protection | All PCBs"
+  },
+  {
+   "label": "Silkscreen Ink",
+   "value": "Component identification | Assembly guidance",
+   "src": "complete-guide-to-pcb-manufacturing-in-india",
+   "line": "ROW: Silkscreen Ink | Component identification | Assembly guidance"
+  },
+  {
+   "label": "Surface Finish",
+   "value": "Prevents copper oxidation | Reliable soldering",
+   "src": "complete-guide-to-pcb-manufacturing-in-india",
+   "line": "ROW: Surface Finish | Prevents copper oxidation | Reliable soldering"
+  },
+  {
+   "label": "Surface Finish",
+   "value": "Advantages | Typical Usage",
+   "src": "complete-guide-to-pcb-manufacturing-in-india",
+   "line": "ROW: Surface Finish | Advantages | Typical Usage"
+  },
+  {
+   "label": "HASL",
+   "value": "Economical | Consumer electronics",
+   "src": "complete-guide-to-pcb-manufacturing-in-india",
+   "line": "ROW: HASL | Economical | Consumer electronics"
+  },
+  {
+   "label": "Lead-Free HASL",
+   "value": "RoHS compliant | General electronics",
+   "src": "complete-guide-to-pcb-manufacturing-in-india",
+   "line": "ROW: Lead-Free HASL | RoHS compliant | General electronics"
+  },
+  {
+   "label": "ENIG",
+   "value": "Flat surface, excellent solderability | Fine-pitch components",
+   "src": "complete-guide-to-pcb-manufacturing-in-india",
+   "line": "ROW: ENIG | Flat surface, excellent solderability | Fine-pitch components"
+  },
+  {
+   "label": "OSP",
+   "value": "Low cost | High-volume manufacturing",
+   "src": "complete-guide-to-pcb-manufacturing-in-india",
+   "line": "ROW: OSP | Low cost | High-volume manufacturing"
+  },
+  {
+   "label": "Standard",
+   "value": "Purpose",
+   "src": "complete-guide-to-pcb-manufacturing-in-india",
+   "line": "ROW: Standard | Purpose"
+  },
+  {
+   "label": "IPC-A-600",
+   "value": "PCB acceptability",
+   "src": "complete-guide-to-pcb-manufacturing-in-india",
+   "line": "ROW: IPC-A-600 | PCB acceptability"
+  },
+  {
+   "label": "IPC-6012",
+   "value": "Qualification and performance",
+   "src": "complete-guide-to-pcb-manufacturing-in-india",
+   "line": "ROW: IPC-6012 | Qualification and performance"
+  },
+  {
+   "label": "IPC-2221",
+   "value": "PCB design standard",
+   "src": "complete-guide-to-pcb-manufacturing-in-india",
+   "line": "ROW: IPC-2221 | PCB design standard"
+  },
+  {
+   "label": "RoHS",
+   "value": "Restriction of hazardous substances",
+   "src": "complete-guide-to-pcb-manufacturing-in-india",
+   "line": "ROW: RoHS | Restriction of hazardous substances"
+  },
+  {
+   "label": "ISO 9001",
+   "value": "Quality management system",
+   "src": "complete-guide-to-pcb-manufacturing-in-india",
+   "line": "ROW: ISO 9001 | Quality management system"
+  },
+  {
+   "label": "Defect",
+   "value": "Possible Cause",
+   "src": "complete-guide-to-pcb-manufacturing-in-india",
+   "line": "ROW: Defect | Possible Cause"
+  },
+  {
+   "label": "Open Circuit",
+   "value": "Broken copper trace",
+   "src": "complete-guide-to-pcb-manufacturing-in-india",
+   "line": "ROW: Open Circuit | Broken copper trace"
+  },
+  {
+   "label": "Short Circuit",
+   "value": "Insufficient spacing",
+   "src": "complete-guide-to-pcb-manufacturing-in-india",
+   "line": "ROW: Short Circuit | Insufficient spacing"
+  },
+  {
+   "label": "Misregistration",
+   "value": "Layer alignment error",
+   "src": "complete-guide-to-pcb-manufacturing-in-india",
+   "line": "ROW: Misregistration | Layer alignment error"
+  },
+  {
+   "label": "Delamination",
+   "value": "Poor lamination process",
+   "src": "complete-guide-to-pcb-manufacturing-in-india",
+   "line": "ROW: Delamination | Poor lamination process"
+  },
+  {
+   "label": "Copper Peel",
+   "value": "Weak adhesion",
+   "src": "complete-guide-to-pcb-manufacturing-in-india",
+   "line": "ROW: Copper Peel | Weak adhesion"
+  },
+  {
+   "label": "Solder Mask Shift",
+   "value": "Printing misalignment",
+   "src": "complete-guide-to-pcb-manufacturing-in-india",
+   "line": "ROW: Solder Mask Shift | Printing misalignment"
+  },
+  {
+   "label": "Burr Formation",
+   "value": "Poor drilling parameters",
+   "src": "complete-guide-to-pcb-manufacturing-in-india",
+   "line": "ROW: Burr Formation | Poor drilling parameters"
+  }
+ ],
+ "statements": [
+  {
+   "text": "We offering 24X7 service to full-fill our clients need and for fast service availability.",
+   "src": "home"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "In 1930 - Global Reach",
+   "src": "about-us"
+  },
+  {
+   "text": "Environmental regulations are encouraging cleaner chemical processes, better waste management, and increased use of RoHS-compliant materials.",
+   "src": "complete-guide-to-pcb-manufacturing-in-india"
+  },
+  {
+   "text": "High-frequency PCBs are engineered to reduce signal losses and improve performance, which is crucial in systems where speed and clarity matter. Materials like Rogers and PTFE are commonly used due to their excellent dielectric properties.",
+   "src": "discover-various-types-of-printed-circuit-boards"
+  }
+ ]
+}

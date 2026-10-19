@@ -1,0 +1,92 @@
+{
+ "rows": [
+  {
+   "label": "Layers",
+   "value": "1-10 layers",
+   "src": "capability",
+   "line": "ROW: Layers | 1-10 layers"
+  },
+  {
+   "label": "Laminate Thickness",
+   "value": "0.5 – 3.2 mm",
+   "src": "capability",
+   "line": "ROW: Laminate Thickness | 0.5 – 3.2 mm"
+  },
+  {
+   "label": "Materials",
+   "value": "FR4 (Tg 135, Tg 180), RT/duroid, Teflon, Aluminum core, CEM3",
+   "src": "capability",
+   "line": "ROW: Materials | FR4 (Tg 135, Tg 180), RT/duroid, Teflon, Aluminum core, CEM3"
+  },
+  {
+   "label": "Base Copper",
+   "value": "17-105 um (1/2-3 oz)",
+   "src": "capability",
+   "line": "ROW: Base Copper | 17-105 um (1/2-3 oz)"
+  },
+  {
+   "label": "Line/space",
+   "value": "0.10/0.10mm (4 mil)",
+   "src": "capability",
+   "line": "ROW: Line/space | 0.10/0.10mm (4 mil)"
+  },
+  {
+   "label": "Min drilled hole",
+   "value": "0.20 mm (8 mil)",
+   "src": "capability",
+   "line": "ROW: Min drilled hole | 0.20 mm (8 mil)"
+  },
+  {
+   "label": "Min Annular Ring",
+   "value": "0.10 mm (4 mil)",
+   "src": "capability",
+   "line": "ROW: Min Annular Ring | 0.10 mm (4 mil)"
+  },
+  {
+   "label": "Web thickness tolerance on V scoring",
+   "value": "+/- 0.075 mm (3mil)",
+   "src": "capability",
+   "line": "ROW: Web thickness tolerance on V scoring | +/- 0.075 mm (3mil)"
+  },
+  {
+   "label": "AOI",
+   "value": "0.10/0.10 (4 mil) Inner Layer",
+   "src": "capability",
+   "line": "ROW: AOI | 0.10/0.10 (4 mil) Inner Layer"
+  },
+  {
+   "label": "BBT",
+   "value": "Double sided, double density SMDs from low to high volume",
+   "src": "capability",
+   "line": "ROW: BBT | Double sided, double density SMDs from low to high volume"
+  }
+ ],
+ "statements": [
+  {
+   "text": "PCB upto 10 layer",
+   "src": "services-products"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "Automated Optical Inspection (AOI) from Orbotech (Israel) to inspect inner layer imaging prior to pressing",
+   "src": "capability-equipment"
+  },
+  {
+   "text": "Computer controlled (CNC) drillers and routers from Excellon (USA) to accurately drill high quality holes as small as 0.20 mm (200 microns, 0.008 inches, 8 microns) and rout the most complex shapes.",
+   "src": "capability-equipment"
+  },
+  {
+   "text": "Multi-layer (ML) press from Burkle (Germany) with 4 daylight openings and hot and cold presses for high capacity ML production.",
+   "src": "capability-equipment"
+  },
+  {
+   "text": "Hot Air Leveling machines from CEMCO (UK) – one machine for Tin lead and one machine for ROHS compliant Lead free PCBs. The resulting flat surface, cost effectiveness and durability are unmatched by other finishes",
+   "src": "capability-equipment"
+  },
+  {
+   "text": "We have associate partners in India & China whom we represent for LCDs & LCMs and UL & LCSO approved PCBs for our esteemed customers at no extra cost. For more details of the products please visit:",
+   "src": "services"
+  }
+ ]
+}

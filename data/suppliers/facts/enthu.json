@@ -1,0 +1,1605 @@
+{
+ "rows": [
+  {
+   "label": "Minimum Order Quantity",
+   "value": "1 Piece",
+   "src": "3d-printer-html",
+   "line": "ROW: Minimum Order Quantity | 1 Piece"
+  },
+  {
+   "label": "Usage/Application",
+   "value": "Academics",
+   "src": "3d-printer-html",
+   "line": "ROW: Usage/Application | Academics"
+  },
+  {
+   "label": "Connectivity",
+   "value": "USB",
+   "src": "3d-printer-html",
+   "line": "ROW: Connectivity | USB"
+  },
+  {
+   "label": "Automatic Grade/Machine Type",
+   "value": "Automatic",
+   "src": "3d-printer-html",
+   "line": "ROW: Automatic Grade/Machine Type | Automatic"
+  },
+  {
+   "label": "Heated Bed",
+   "value": "300 Degree C",
+   "src": "3d-printer-html",
+   "line": "ROW: Heated Bed | 300 Degree C"
+  },
+  {
+   "label": "Speed",
+   "value": "10-150mm/s",
+   "src": "3d-printer-html",
+   "line": "ROW: Speed | 10-150mm/s"
+  },
+  {
+   "label": "Interface",
+   "value": "usb",
+   "src": "3d-printer-html",
+   "line": "ROW: Interface | usb"
+  },
+  {
+   "label": "Power Rating",
+   "value": "500w",
+   "src": "3d-printer-html",
+   "line": "ROW: Power Rating | 500w"
+  },
+  {
+   "label": "Nature of Business",
+   "value": "Manufacturer",
+   "src": "about-us-html",
+   "line": "ROW: Nature of Business | Manufacturer"
+  },
+  {
+   "label": "Additional Business",
+   "value": "Factory / Manufacturing Retail Business Service Provision Export Supplier of Services Import",
+   "src": "about-us-html",
+   "line": "ROW: Additional Business | Factory / Manufacturing Retail Business Service Provision Export Supplier of Services Import"
+  },
+  {
+   "label": "Company CEO",
+   "value": "Moorthi Kanagaraj",
+   "src": "about-us-html",
+   "line": "ROW: Company CEO | Moorthi Kanagaraj"
+  },
+  {
+   "label": "Registered Address",
+   "value": "No. 88 & 89, Peelamedu Pudhur SSN Square, Coimbatore- 641004, Tamil Nadu, India",
+   "src": "about-us-html",
+   "line": "ROW: Registered Address | No. 88 & 89, Peelamedu Pudhur SSN Square, Coimbatore- 641004, Tamil Nadu, India"
+  },
+  {
+   "label": "Total Number of Employees",
+   "value": "26 to 50 People",
+   "src": "about-us-html",
+   "line": "ROW: Total Number of Employees | 26 to 50 People"
+  },
+  {
+   "label": "Legal Status of Firm",
+   "value": "Limited Company",
+   "src": "about-us-html",
+   "line": "ROW: Legal Status of Firm | Limited Company"
+  },
+  {
+   "label": "Annual Turnover",
+   "value": "25 - 100 Cr",
+   "src": "about-us-html",
+   "line": "ROW: Annual Turnover | 25 - 100 Cr"
+  },
+  {
+   "label": "GST Partner Name",
+   "value": "Moorthi Kanagaraj, Gowri Sankar Palani, Rathinasamy Koonampatti Sadaiyappan, Shanmugam Kanagaraj",
+   "src": "about-us-html",
+   "line": "ROW: GST Partner Name | Moorthi Kanagaraj, Gowri Sankar Palani, Rathinasamy Koonampatti Sadaiyappan, Shanmugam Kanagaraj"
+  },
+  {
+   "label": "Tan No.",
+   "value": "CMBE0*****",
+   "src": "about-us-html",
+   "line": "ROW: Tan No. | CMBE0*****"
+  },
+  {
+   "label": "Banker",
+   "value": "BANK OF INDIA BANK OF INDIA",
+   "src": "about-us-html",
+   "line": "ROW: Banker | BANK OF INDIA BANK OF INDIA"
+  },
+  {
+   "label": "GST No.",
+   "value": "33AADCE9083H1ZJ",
+   "src": "about-us-html",
+   "line": "ROW: GST No. | 33AADCE9083H1ZJ"
+  },
+  {
+   "label": "CIN No.",
+   "value": "U72300TZ2015PTC021189",
+   "src": "about-us-html",
+   "line": "ROW: CIN No. | U72300TZ2015PTC021189"
+  },
+  {
+   "label": "Payment Mode",
+   "value": "Cash Cheque DD",
+   "src": "about-us-html",
+   "line": "ROW: Payment Mode | Cash Cheque DD"
+  },
+  {
+   "label": "Shipment Mode",
+   "value": "By Road",
+   "src": "about-us-html",
+   "line": "ROW: Shipment Mode | By Road"
+  },
+  {
+   "label": "Brand",
+   "value": "Meta",
+   "src": "ar-vr-lab-html",
+   "line": "ROW: Brand | Meta"
+  },
+  {
+   "label": "Model Name/Number",
+   "value": "HOLOLENS",
+   "src": "ar-vr-lab-html",
+   "line": "ROW: Model Name/Number | HOLOLENS"
+  },
+  {
+   "label": "Accessory Type",
+   "value": "VR Headset",
+   "src": "ar-vr-lab-html",
+   "line": "ROW: Accessory Type | VR Headset"
+  },
+  {
+   "label": "Compatible Devices",
+   "value": "Intex, Micromax, Samsung",
+   "src": "ar-vr-lab-html",
+   "line": "ROW: Compatible Devices | Intex, Micromax, Samsung"
+  },
+  {
+   "label": "Color",
+   "value": "Blue",
+   "src": "ar-vr-lab-html",
+   "line": "ROW: Color | Blue"
+  },
+  {
+   "label": "Glass Type",
+   "value": "Spectacle",
+   "src": "ar-vr-lab-html",
+   "line": "ROW: Glass Type | Spectacle"
+  },
+  {
+   "label": "Brand",
+   "value": "SMT and TH Components assembly",
+   "src": "cctv-camera-html",
+   "line": "ROW: Brand | SMT and TH Components assembly"
+  },
+  {
+   "label": "Type",
+   "value": "EMS Assembly services",
+   "src": "cctv-camera-html",
+   "line": "ROW: Type | EMS Assembly services"
+  },
+  {
+   "label": "CPH",
+   "value": "30000 components per hour",
+   "src": "cctv-camera-html",
+   "line": "ROW: CPH | 30000 components per hour"
+  },
+  {
+   "label": "Least Package",
+   "value": "0201",
+   "src": "cctv-camera-html",
+   "line": "ROW: Least Package | 0201"
+  },
+  {
+   "label": "Reflow",
+   "value": "8 zone reflow",
+   "src": "cctv-camera-html",
+   "line": "ROW: Reflow | 8 zone reflow"
+  },
+  {
+   "label": "Type of Drilling Machine",
+   "value": "CNC",
+   "src": "drilling-machine-html",
+   "line": "ROW: Type of Drilling Machine | CNC"
+  },
+  {
+   "label": "Body Material",
+   "value": "METAL",
+   "src": "drilling-machine-html",
+   "line": "ROW: Body Material | METAL"
+  },
+  {
+   "label": "Type",
+   "value": "SMT and TH",
+   "src": "electric-control-panel-html",
+   "line": "ROW: Type | SMT and TH"
+  },
+  {
+   "label": "Brand",
+   "value": "EMS Assembly services",
+   "src": "electric-control-panel-html",
+   "line": "ROW: Brand | EMS Assembly services"
+  },
+  {
+   "label": "CPH",
+   "value": "30000 CPH",
+   "src": "electric-control-panel-html",
+   "line": "ROW: CPH | 30000 CPH"
+  },
+  {
+   "label": "SMT",
+   "value": "3 fully automated smt lines",
+   "src": "electric-control-panel-html",
+   "line": "ROW: SMT | 3 fully automated smt lines"
+  },
+  {
+   "label": "Type",
+   "value": "SMT and TH components",
+   "src": "electric-control-panel-html",
+   "line": "ROW: Type | SMT and TH components"
+  },
+  {
+   "label": "Project",
+   "value": "Job work or Turnky projecta",
+   "src": "electric-control-panel-html",
+   "line": "ROW: Project | Job work or Turnky projecta"
+  },
+  {
+   "label": "Capacity",
+   "value": "3 fully automated SMT Lines",
+   "src": "electric-control-panel-html",
+   "line": "ROW: Capacity | 3 fully automated SMT Lines"
+  },
+  {
+   "label": "CPH",
+   "value": "30000 Components per Hour",
+   "src": "electric-control-panel-html",
+   "line": "ROW: CPH | 30000 Components per Hour"
+  },
+  {
+   "label": "TH Type",
+   "value": "Manual and DIP Soldering",
+   "src": "electric-control-panel-html",
+   "line": "ROW: TH Type | Manual and DIP Soldering"
+  },
+  {
+   "label": "Least PAckage",
+   "value": "0201",
+   "src": "electric-control-panel-html",
+   "line": "ROW: Least PAckage | 0201"
+  },
+  {
+   "label": "Reflow",
+   "value": "8 Zone automated Reflow",
+   "src": "electric-control-panel-html",
+   "line": "ROW: Reflow | 8 Zone automated Reflow"
+  },
+  {
+   "label": "TYpe",
+   "value": "SMT and TH",
+   "src": "electric-control-panel-html",
+   "line": "ROW: TYpe | SMT and TH"
+  },
+  {
+   "label": "SMT",
+   "value": "3 fully automated SMT lines",
+   "src": "electric-control-panel-html",
+   "line": "ROW: SMT | 3 fully automated SMT lines"
+  },
+  {
+   "label": "Service Location",
+   "value": "Coimbatore",
+   "src": "electric-control-panel-html",
+   "line": "ROW: Service Location | Coimbatore"
+  },
+  {
+   "label": "Type",
+   "value": "Electrical Panel Assembly",
+   "src": "electric-control-panel-html",
+   "line": "ROW: Type | Electrical Panel Assembly"
+  },
+  {
+   "label": "Application",
+   "value": "SMart buildings",
+   "src": "electric-control-panel-html",
+   "line": "ROW: Application | SMart buildings"
+  },
+  {
+   "label": "Usage/Application",
+   "value": "Textile Industry",
+   "src": "electric-control-panel-html",
+   "line": "ROW: Usage/Application | Textile Industry"
+  },
+  {
+   "label": "Reverse Rotation",
+   "value": "Yes",
+   "src": "electric-control-panel-html",
+   "line": "ROW: Reverse Rotation | Yes"
+  },
+  {
+   "label": "Material",
+   "value": "MS Panel",
+   "src": "electric-control-panel-html",
+   "line": "ROW: Material | MS Panel"
+  },
+  {
+   "label": "Packaging Type",
+   "value": "Box",
+   "src": "electric-control-panel-html",
+   "line": "ROW: Packaging Type | Box"
+  },
+  {
+   "label": "Type",
+   "value": "EMS Assembly Services",
+   "src": "electric-control-panel-html",
+   "line": "ROW: Type | EMS Assembly Services"
+  },
+  {
+   "label": "Standard",
+   "value": "As per IPC standards",
+   "src": "electric-control-panel-html",
+   "line": "ROW: Standard | As per IPC standards"
+  },
+  {
+   "label": "Application",
+   "value": "Smart Buildings",
+   "src": "electric-control-panel-html",
+   "line": "ROW: Application | Smart Buildings"
+  },
+  {
+   "label": "Brand",
+   "value": "Any Brand",
+   "src": "electric-control-panel-html",
+   "line": "ROW: Brand | Any Brand"
+  },
+  {
+   "label": "Model/Type",
+   "value": "SMD and TH",
+   "src": "electric-control-panel-html",
+   "line": "ROW: Model/Type | SMD and TH"
+  },
+  {
+   "label": "Material",
+   "value": "Aliminum PCB and FR4 PCB",
+   "src": "electric-control-panel-html",
+   "line": "ROW: Material | Aliminum PCB and FR4 PCB"
+  },
+  {
+   "label": "Production Capacity",
+   "value": "30000 components per hour",
+   "src": "electric-control-panel-html",
+   "line": "ROW: Production Capacity | 30000 components per hour"
+  },
+  {
+   "label": "Material",
+   "value": "Brass",
+   "src": "iot-solutions-html",
+   "line": "ROW: Material | Brass"
+  },
+  {
+   "label": "Brand",
+   "value": "Akvodrops",
+   "src": "iot-solutions-html",
+   "line": "ROW: Brand | Akvodrops"
+  },
+  {
+   "label": "Application Media",
+   "value": "Water",
+   "src": "iot-solutions-html",
+   "line": "ROW: Application Media | Water"
+  },
+  {
+   "label": "Usage/Application",
+   "value": "Domestic, Commercial Apartments, Industires",
+   "src": "iot-solutions-html",
+   "line": "ROW: Usage/Application | Domestic, Commercial Apartments, Industires"
+  },
+  {
+   "label": "Model Name/Number",
+   "value": "ADWL,ADW,ADWV",
+   "src": "iot-solutions-html",
+   "line": "ROW: Model Name/Number | ADWL,ADW,ADWV"
+  },
+  {
+   "label": "Flow Media Type",
+   "value": "Water",
+   "src": "iot-solutions-html",
+   "line": "ROW: Flow Media Type | Water"
+  },
+  {
+   "label": "Display",
+   "value": "Digital",
+   "src": "iot-solutions-html",
+   "line": "ROW: Display | Digital"
+  },
+  {
+   "label": "Packaging Type",
+   "value": "IP68",
+   "src": "iot-solutions-html",
+   "line": "ROW: Packaging Type | IP68"
+  },
+  {
+   "label": "Power Supply",
+   "value": "Battery Operated Or Power Operated",
+   "src": "iot-solutions-html",
+   "line": "ROW: Power Supply | Battery Operated Or Power Operated"
+  },
+  {
+   "label": "Accuracy",
+   "value": "0.05 %",
+   "src": "iot-solutions-html",
+   "line": "ROW: Accuracy | 0.05 %"
+  },
+  {
+   "label": "Electronics Enclosure",
+   "value": "yes",
+   "src": "iot-solutions-html",
+   "line": "ROW: Electronics Enclosure | yes"
+  },
+  {
+   "label": "Flow Range",
+   "value": "Depends Upon Size Of Meters",
+   "src": "iot-solutions-html",
+   "line": "ROW: Flow Range | Depends Upon Size Of Meters"
+  },
+  {
+   "label": "Frequency",
+   "value": "Indian *(865 - 867)",
+   "src": "iot-solutions-html",
+   "line": "ROW: Frequency | Indian *(865 - 867)"
+  },
+  {
+   "label": "Size",
+   "value": "Starts From DN15 To DN400",
+   "src": "iot-solutions-html",
+   "line": "ROW: Size | Starts From DN15 To DN400"
+  },
+  {
+   "label": "SMT",
+   "value": "Fully Automated Assembly lines",
+   "src": "mechanical-design-services-html",
+   "line": "ROW: SMT | Fully Automated Assembly lines"
+  },
+  {
+   "label": "Least package",
+   "value": "0201",
+   "src": "mechanical-design-services-html",
+   "line": "ROW: Least package | 0201"
+  },
+  {
+   "label": "Connector Type",
+   "value": "Circular",
+   "src": "new-items-html",
+   "line": "ROW: Connector Type | Circular"
+  },
+  {
+   "label": "Thickness",
+   "value": "1 mm",
+   "src": "new-items-html",
+   "line": "ROW: Thickness | 1 mm"
+  },
+  {
+   "label": "Brand",
+   "value": "Electronics Manufacturing Services",
+   "src": "new-items-html",
+   "line": "ROW: Brand | Electronics Manufacturing Services"
+  },
+  {
+   "label": "Reflow",
+   "value": "8 Zone Reflow Oven",
+   "src": "new-items-html",
+   "line": "ROW: Reflow | 8 Zone Reflow Oven"
+  },
+  {
+   "label": "CPH",
+   "value": "3000 CPH",
+   "src": "new-items-html",
+   "line": "ROW: CPH | 3000 CPH"
+  },
+  {
+   "label": "SMT",
+   "value": "3 Fully Automated SMT Lines",
+   "src": "new-items-html",
+   "line": "ROW: SMT | 3 Fully Automated SMT Lines"
+  },
+  {
+   "label": "Lest Package",
+   "value": "0201",
+   "src": "new-items-html",
+   "line": "ROW: Lest Package | 0201"
+  },
+  {
+   "label": "Reflow",
+   "value": "SMT Reflow",
+   "src": "new-items-html",
+   "line": "ROW: Reflow | SMT Reflow"
+  },
+  {
+   "label": "Brand",
+   "value": "MS sheets and SS sheets",
+   "src": "new-items-html",
+   "line": "ROW: Brand | MS sheets and SS sheets"
+  },
+  {
+   "label": "Type",
+   "value": "Sheet Metal Assembly services",
+   "src": "new-items-html",
+   "line": "ROW: Type | Sheet Metal Assembly services"
+  },
+  {
+   "label": "Thickness",
+   "value": "0.5 to 5mm",
+   "src": "new-items-html",
+   "line": "ROW: Thickness | 0.5 to 5mm"
+  },
+  {
+   "label": "Finish",
+   "value": "Powder coating with Mat or Glass finish",
+   "src": "new-items-html",
+   "line": "ROW: Finish | Powder coating with Mat or Glass finish"
+  },
+  {
+   "label": "Size",
+   "value": "Customized Size",
+   "src": "new-items-html",
+   "line": "ROW: Size | Customized Size"
+  },
+  {
+   "label": "Capacity",
+   "value": "30000 CPH",
+   "src": "new-items-html",
+   "line": "ROW: Capacity | 30000 CPH"
+  },
+  {
+   "label": "Solar Array",
+   "value": "Dual Array",
+   "src": "new-items-html",
+   "line": "ROW: Solar Array | Dual Array"
+  },
+  {
+   "label": "Load Type",
+   "value": "AC",
+   "src": "new-items-html",
+   "line": "ROW: Load Type | AC"
+  },
+  {
+   "label": "Dimensions",
+   "value": "450x450mm",
+   "src": "new-items-html",
+   "line": "ROW: Dimensions | 450x450mm"
+  },
+  {
+   "label": "Mounting",
+   "value": "SMT components and TH components",
+   "src": "new-items-html",
+   "line": "ROW: Mounting | SMT components and TH components"
+  },
+  {
+   "label": "Battery Charge Current Maximum",
+   "value": "30A",
+   "src": "new-items-html",
+   "line": "ROW: Battery Charge Current Maximum | 30A"
+  },
+  {
+   "label": "Battery Deep Discharge Protection",
+   "value": "BMS Included",
+   "src": "new-items-html",
+   "line": "ROW: Battery Deep Discharge Protection | BMS Included"
+  },
+  {
+   "label": "Display Optional",
+   "value": "Avilable",
+   "src": "new-items-html",
+   "line": "ROW: Display Optional | Avilable"
+  },
+  {
+   "label": "Over Charge Protection",
+   "value": "Included",
+   "src": "new-items-html",
+   "line": "ROW: Over Charge Protection | Included"
+  },
+  {
+   "label": "Material",
+   "value": "MS Sheet and SS sheet",
+   "src": "new-items-html",
+   "line": "ROW: Material | MS Sheet and SS sheet"
+  },
+  {
+   "label": "Type",
+   "value": "Pipe and sheet",
+   "src": "new-items-html",
+   "line": "ROW: Type | Pipe and sheet"
+  },
+  {
+   "label": "Finish",
+   "value": "Powder coating",
+   "src": "new-items-html",
+   "line": "ROW: Finish | Powder coating"
+  },
+  {
+   "label": "Accuracay",
+   "value": "0.5mm accuracy",
+   "src": "new-items-html",
+   "line": "ROW: Accuracay | 0.5mm accuracy"
+  },
+  {
+   "label": "Quality",
+   "value": "As per industrial grade",
+   "src": "new-items-html",
+   "line": "ROW: Quality | As per industrial grade"
+  },
+  {
+   "label": "Delivery",
+   "value": "ontime",
+   "src": "new-items-html",
+   "line": "ROW: Delivery | ontime"
+  },
+  {
+   "label": "Brand",
+   "value": "ETS - PCBMATE",
+   "src": "pcb-prototyping-machine-html",
+   "line": "ROW: Brand | ETS - PCBMATE"
+  },
+  {
+   "label": "Working Area",
+   "value": "400x300x100 mm",
+   "src": "pcb-prototyping-machine-html",
+   "line": "ROW: Working Area | 400x300x100 mm"
+  },
+  {
+   "label": "Volume",
+   "value": "650x550x540 mm",
+   "src": "pcb-prototyping-machine-html",
+   "line": "ROW: Volume | 650x550x540 mm"
+  },
+  {
+   "label": "Main Axle Power Rate",
+   "value": "300 W",
+   "src": "pcb-prototyping-machine-html",
+   "line": "ROW: Main Axle Power Rate | 300 W"
+  },
+  {
+   "label": "Main Axle Rotating Speed",
+   "value": "30000rpm",
+   "src": "pcb-prototyping-machine-html",
+   "line": "ROW: Main Axle Rotating Speed | 30000rpm"
+  },
+  {
+   "label": "Working Drive",
+   "value": "0.02-0.05 mm",
+   "src": "pcb-prototyping-machine-html",
+   "line": "ROW: Working Drive | 0.02-0.05 mm"
+  },
+  {
+   "label": "Repositioning Accuracy",
+   "value": "0.01-0.02 mm",
+   "src": "pcb-prototyping-machine-html",
+   "line": "ROW: Repositioning Accuracy | 0.01-0.02 mm"
+  },
+  {
+   "label": "Modal",
+   "value": "ETS-PCBMATE",
+   "src": "pcb-prototyping-machine-html",
+   "line": "ROW: Modal | ETS-PCBMATE"
+  },
+  {
+   "label": "Max Working Speed",
+   "value": "3500mm/min",
+   "src": "pcb-prototyping-machine-html",
+   "line": "ROW: Max Working Speed | 3500mm/min"
+  },
+  {
+   "label": "Feeding Height",
+   "value": "120 mm",
+   "src": "pcb-prototyping-machine-html",
+   "line": "ROW: Feeding Height | 120 mm"
+  },
+  {
+   "label": "Power",
+   "value": "AC220V",
+   "src": "pcb-prototyping-machine-html",
+   "line": "ROW: Power | AC220V"
+  },
+  {
+   "label": "Power",
+   "value": "220 V AC",
+   "src": "pcb-prototyping-machine-html",
+   "line": "ROW: Power | 220 V AC"
+  },
+  {
+   "label": "Weight",
+   "value": "60 Kg",
+   "src": "pcb-prototyping-machine-html",
+   "line": "ROW: Weight | 60 Kg"
+  },
+  {
+   "label": "Repositioning Accuracy",
+   "value": "0.01-0.02mm",
+   "src": "pcb-prototyping-machine-html",
+   "line": "ROW: Repositioning Accuracy | 0.01-0.02mm"
+  },
+  {
+   "label": "Working Drive",
+   "value": "0.02-0.05mm",
+   "src": "pcb-prototyping-machine-html",
+   "line": "ROW: Working Drive | 0.02-0.05mm"
+  },
+  {
+   "label": "Feeding Height",
+   "value": "150 mm",
+   "src": "pcb-prototyping-machine-html",
+   "line": "ROW: Feeding Height | 150 mm"
+  },
+  {
+   "label": "Service Location",
+   "value": "Tamil Nadu",
+   "src": "pcb-prototyping-services-html",
+   "line": "ROW: Service Location | Tamil Nadu"
+  },
+  {
+   "label": "Service Duration",
+   "value": "10-15 Days",
+   "src": "pcb-prototyping-services-html",
+   "line": "ROW: Service Duration | 10-15 Days"
+  },
+  {
+   "label": "Service Mode",
+   "value": "Offline",
+   "src": "pcb-prototyping-services-html",
+   "line": "ROW: Service Mode | Offline"
+  },
+  {
+   "label": "Type of Technology",
+   "value": "CAD / CAM",
+   "src": "pcb-prototyping-services-html",
+   "line": "ROW: Type of Technology | CAD / CAM"
+  },
+  {
+   "label": "Type of Service Provider",
+   "value": "Any",
+   "src": "pcb-prototyping-services-html",
+   "line": "ROW: Type of Service Provider | Any"
+  },
+  {
+   "label": "Type of Service Contract",
+   "value": "Any",
+   "src": "pcb-prototyping-services-html",
+   "line": "ROW: Type of Service Contract | Any"
+  },
+  {
+   "label": "Type of Technology",
+   "value": "Any",
+   "src": "product-consultancy-html",
+   "line": "ROW: Type of Technology | Any"
+  },
+  {
+   "label": "SMT Assembly Services",
+   "value": "Soldering Assembly services",
+   "src": "product-groups-html",
+   "line": "ROW: SMT Assembly Services | Soldering Assembly services"
+  },
+  {
+   "label": "Pcb Assembly Service",
+   "value": "PCBA service assembly",
+   "src": "product-groups-html",
+   "line": "ROW: Pcb Assembly Service | PCBA service assembly"
+  },
+  {
+   "label": "PCB Assembly Machines",
+   "value": "PCB Printing Machine",
+   "src": "product-groups-html",
+   "line": "ROW: PCB Assembly Machines | PCB Printing Machine"
+  },
+  {
+   "label": "Solder Paste Mixer Machine",
+   "value": "AOI PCB Machine",
+   "src": "product-groups-html",
+   "line": "ROW: Solder Paste Mixer Machine | AOI PCB Machine"
+  },
+  {
+   "label": "led panel assembling",
+   "value": "Electronics Assembly Services",
+   "src": "product-groups-html",
+   "line": "ROW: led panel assembling | Electronics Assembly Services"
+  },
+  {
+   "label": "Electronics enclosure service",
+   "value": "electrical panel work",
+   "src": "product-groups-html",
+   "line": "ROW: Electronics enclosure service | electrical panel work"
+  },
+  {
+   "label": "Lora IoT Development Kit",
+   "value": "Raspberry Pi Kit",
+   "src": "product-groups-html",
+   "line": "ROW: Lora IoT Development Kit | Raspberry Pi Kit"
+  },
+  {
+   "label": "IoT Trainer Kit",
+   "value": "Microcontroller Trainer Kit",
+   "src": "product-groups-html",
+   "line": "ROW: IoT Trainer Kit | Microcontroller Trainer Kit"
+  },
+  {
+   "label": "Esp32 Development Board",
+   "value": "LoRa Shield for Arduino",
+   "src": "product-groups-html",
+   "line": "ROW: Esp32 Development Board | LoRa Shield for Arduino"
+  },
+  {
+   "label": "6 Axis Robotic Arm",
+   "value": "AI Drone BOT",
+   "src": "product-groups-html",
+   "line": "ROW: 6 Axis Robotic Arm | AI Drone BOT"
+  },
+  {
+   "label": "PCB Design Services",
+   "value": "PCB Prototype Making Services",
+   "src": "product-groups-html",
+   "line": "ROW: PCB Design Services | PCB Prototype Making Services"
+  },
+  {
+   "label": "PCB Machine",
+   "value": "PCB Prototyping Machine",
+   "src": "product-groups-html",
+   "line": "ROW: PCB Machine | PCB Prototyping Machine"
+  },
+  {
+   "label": "Wire Harness Assembly",
+   "value": "3d Printing Services",
+   "src": "product-groups-html",
+   "line": "ROW: Wire Harness Assembly | 3d Printing Services"
+  },
+  {
+   "label": "Sheet metal fabrication",
+   "value": "MPPT Charger Assembly",
+   "src": "product-groups-html",
+   "line": "ROW: Sheet metal fabrication | MPPT Charger Assembly"
+  },
+  {
+   "label": "Robot Type",
+   "value": "Research & Development Robots",
+   "src": "robotic-systems-html",
+   "line": "ROW: Robot Type | Research & Development Robots"
+  },
+  {
+   "label": "Model Name/Number",
+   "value": "AIarmBOT 27",
+   "src": "robotic-systems-html",
+   "line": "ROW: Model Name/Number | AIarmBOT 27"
+  },
+  {
+   "label": "Cameras",
+   "value": "In Built",
+   "src": "robotic-systems-html",
+   "line": "ROW: Cameras | In Built"
+  },
+  {
+   "label": "Country of Origin",
+   "value": "Made in India",
+   "src": "robotic-systems-html",
+   "line": "ROW: Country of Origin | Made in India"
+  },
+  {
+   "label": "Controller",
+   "value": "Raspberry Pi 4B",
+   "src": "robotic-systems-html",
+   "line": "ROW: Controller | Raspberry Pi 4B"
+  },
+  {
+   "label": "Battery",
+   "value": "30 Mins",
+   "src": "robotic-systems-html",
+   "line": "ROW: Battery | 30 Mins"
+  },
+  {
+   "label": "AI Controller",
+   "value": "Raspberry Pi",
+   "src": "robotic-systems-html",
+   "line": "ROW: AI Controller | Raspberry Pi"
+  },
+  {
+   "label": "Camera",
+   "value": "20 MP + 8 MP RPI Camera",
+   "src": "robotic-systems-html",
+   "line": "ROW: Camera | 20 MP + 8 MP RPI Camera"
+  },
+  {
+   "label": "Bluetooth Protocol",
+   "value": "Bluetooth 4.2",
+   "src": "robotic-systems-html",
+   "line": "ROW: Bluetooth Protocol | Bluetooth 4.2"
+  },
+  {
+   "label": "Wi-Fi Protocol",
+   "value": "802.11 a/b/g/n",
+   "src": "robotic-systems-html",
+   "line": "ROW: Wi-Fi Protocol | 802.11 a/b/g/n"
+  },
+  {
+   "label": "Equipment Use",
+   "value": "Smart Poultry Farm",
+   "src": "smart-poultry-solutions-html",
+   "line": "ROW: Equipment Use | Smart Poultry Farm"
+  },
+  {
+   "label": "Usage/Application",
+   "value": "Poultry Farm",
+   "src": "smart-poultry-solutions-html",
+   "line": "ROW: Usage/Application | Poultry Farm"
+  },
+  {
+   "label": "Model Name/Number",
+   "value": "Smart Poultry Solutions",
+   "src": "smart-poultry-solutions-html",
+   "line": "ROW: Model Name/Number | Smart Poultry Solutions"
+  },
+  {
+   "label": "Brand",
+   "value": "EnthuTech",
+   "src": "smart-poultry-solutions-html",
+   "line": "ROW: Brand | EnthuTech"
+  },
+  {
+   "label": "Voltage",
+   "value": "220V",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Voltage | 220V"
+  },
+  {
+   "label": "Accuracy",
+   "value": "High Accuracy",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Accuracy | High Accuracy"
+  },
+  {
+   "label": "Automation",
+   "value": "Fully Automatic",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Automation | Fully Automatic"
+  },
+  {
+   "label": "Type",
+   "value": "Pick and Place Machine",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Type | Pick and Place Machine"
+  },
+  {
+   "label": "Usage/Application",
+   "value": "SMT Pick and Place Machine",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Usage/Application | SMT Pick and Place Machine"
+  },
+  {
+   "label": "Brand",
+   "value": "SMTMATE",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Brand | SMTMATE"
+  },
+  {
+   "label": "Power Rating",
+   "value": "800W",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Power Rating | 800W"
+  },
+  {
+   "label": "Automation Grade",
+   "value": "Semi Automatic",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Automation Grade | Semi Automatic"
+  },
+  {
+   "label": "Object To Be Printed",
+   "value": "Apply the Solder Paste in the PCB or MCPCB Board",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Object To Be Printed | Apply the Solder Paste in the PCB or MCPCB Board"
+  },
+  {
+   "label": "Type",
+   "value": "Semi Automatic",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Type | Semi Automatic"
+  },
+  {
+   "label": "Model Type",
+   "value": "Standalone",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Model Type | Standalone"
+  },
+  {
+   "label": "Printing Method",
+   "value": "Semi Automatic by Machine",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Printing Method | Semi Automatic by Machine"
+  },
+  {
+   "label": "Brand/Make",
+   "value": "SMTMATE",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Brand/Make | SMTMATE"
+  },
+  {
+   "label": "Automation Grade",
+   "value": "Automatic",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Automation Grade | Automatic"
+  },
+  {
+   "label": "Power Consumption",
+   "value": "60W",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Power Consumption | 60W"
+  },
+  {
+   "label": "Input Voltage",
+   "value": "220V",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Input Voltage | 220V"
+  },
+  {
+   "label": "Weight",
+   "value": "40 Kg",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Weight | 40 Kg"
+  },
+  {
+   "label": "Automation",
+   "value": "Semi-Automatic",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Automation | Semi-Automatic"
+  },
+  {
+   "label": "Defect Detection",
+   "value": "Component Placement",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Defect Detection | Component Placement"
+  },
+  {
+   "label": "Inspection Type",
+   "value": "Automated Optical Inspection (AOI)",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Inspection Type | Automated Optical Inspection (AOI)"
+  },
+  {
+   "label": "Frequency",
+   "value": "50Hz/60Hz",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Frequency | 50Hz/60Hz"
+  },
+  {
+   "label": "Temperature Range",
+   "value": "0-280 mm",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Temperature Range | 0-280 mm"
+  },
+  {
+   "label": "Cycle Time",
+   "value": "18 min",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Cycle Time | 18 min"
+  },
+  {
+   "label": "Modal",
+   "value": "ETS-RFO-962A",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Modal | ETS-RFO-962A"
+  },
+  {
+   "label": "Supply Voltage",
+   "value": "AC110V/ AC220V",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Supply Voltage | AC110V/ AC220V"
+  },
+  {
+   "label": "Putout Power",
+   "value": "1500 W",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Putout Power | 1500 W"
+  },
+  {
+   "label": "Maximum Soldering Area",
+   "value": "300x320 mm",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Maximum Soldering Area | 300x320 mm"
+  },
+  {
+   "label": "Voltage",
+   "value": "380V/220V",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Voltage | 380V/220V"
+  },
+  {
+   "label": "Frequency",
+   "value": "50/60Hz",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Frequency | 50/60Hz"
+  },
+  {
+   "label": "Phase",
+   "value": "Three phase 5 line",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Phase | Three phase 5 line"
+  },
+  {
+   "label": "Model",
+   "value": "ETS - RFO-960",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Model | ETS - RFO-960"
+  },
+  {
+   "label": "Maximum Width Of PCB Board",
+   "value": "300 mm",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Maximum Width Of PCB Board | 300 mm"
+  },
+  {
+   "label": "Machine Weight",
+   "value": "90 KG",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Machine Weight | 90 KG"
+  },
+  {
+   "label": "Overall dimensions",
+   "value": "1450x630x470mm",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Overall dimensions | 1450x630x470mm"
+  },
+  {
+   "label": "Model",
+   "value": "ETS-RFO-961",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Model | ETS-RFO-961"
+  },
+  {
+   "label": "The Length Of The Heating Zone",
+   "value": "730 mm",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: The Length Of The Heating Zone | 730 mm"
+  },
+  {
+   "label": "Maximum Width Of PCB Board",
+   "value": "230 mm",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Maximum Width Of PCB Board | 230 mm"
+  },
+  {
+   "label": "The Power Supply",
+   "value": "220V 50/60Hz",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: The Power Supply | 220V 50/60Hz"
+  },
+  {
+   "label": "Peak Power",
+   "value": "3.5 KW",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Peak Power | 3.5 KW"
+  },
+  {
+   "label": "Machine Weight",
+   "value": "70 KG",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Machine Weight | 70 KG"
+  },
+  {
+   "label": "The Speed Of Conveyer Belt",
+   "value": "0-290 mm/min",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: The Speed Of Conveyer Belt | 0-290 mm/min"
+  },
+  {
+   "label": "Modal",
+   "value": "ETS-RFO-962C",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Modal | ETS-RFO-962C"
+  },
+  {
+   "label": "Supply Voltage",
+   "value": "AC110V-AC220V",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Supply Voltage | AC110V-AC220V"
+  },
+  {
+   "label": "Putout Power",
+   "value": "2500W",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Putout Power | 2500W"
+  },
+  {
+   "label": "Maximum Soldering Area",
+   "value": "600x400 mm",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Maximum Soldering Area | 600x400 mm"
+  },
+  {
+   "label": "Power Supply",
+   "value": "AC110V/ 50Hz AC220V /60Hz",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Power Supply | AC110V/ 50Hz AC220V /60Hz"
+  },
+  {
+   "label": "Model",
+   "value": "ETS - RFO-962",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Model | ETS - RFO-962"
+  },
+  {
+   "label": "Rated Power",
+   "value": "800 W",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Rated Power | 800 W"
+  },
+  {
+   "label": "Maximum Soldering Area",
+   "value": "180x235 mm",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Maximum Soldering Area | 180x235 mm"
+  },
+  {
+   "label": "Power Consumption",
+   "value": "600W, Single Phase",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Power Consumption | 600W, Single Phase"
+  },
+  {
+   "label": "Phase",
+   "value": "1 Phase",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Phase | 1 Phase"
+  },
+  {
+   "label": "Dimension",
+   "value": "900 x 900 x 1140 mm",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Dimension | 900 x 900 x 1140 mm"
+  },
+  {
+   "label": "Voltage",
+   "value": "220V AC",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Voltage | 220V AC"
+  },
+  {
+   "label": "Modal Number",
+   "value": "ETS-SMTMATE-44F",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Modal Number | ETS-SMTMATE-44F"
+  },
+  {
+   "label": "Placement Head Quantity",
+   "value": "4 Head",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Placement Head Quantity | 4 Head"
+  },
+  {
+   "label": "Camera",
+   "value": "6 Nos (Fast Camera - 4 Nos, HD Camera - 1 No & Mark Camera - 1 No)",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Camera | 6 Nos (Fast Camera - 4 Nos, HD Camera - 1 No & Mark Camera - 1 No)"
+  },
+  {
+   "label": "Power supply",
+   "value": "220V/110V 50Hz",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Power supply | 220V/110V 50Hz"
+  },
+  {
+   "label": "Version",
+   "value": "English",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Version | English"
+  },
+  {
+   "label": "Conveyor",
+   "value": "In-Line Conveyor System",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Conveyor | In-Line Conveyor System"
+  },
+  {
+   "label": "Weight",
+   "value": "210 KG",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Weight | 210 KG"
+  },
+  {
+   "label": "PC System",
+   "value": "Windows 10",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: PC System | Windows 10"
+  },
+  {
+   "label": "Mounting Capability",
+   "value": "0201, 0402, 0603, 0805, 1206, SOT. SOD, SOP, SSOP, QFN, VCQFN, BGA..etc",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Mounting Capability | 0201, 0402, 0603, 0805, 1206, SOT. SOD, SOP, SSOP, QFN, VCQFN, BGA..etc"
+  },
+  {
+   "label": "Visual Camera",
+   "value": "2 (1 for Parts Camera + 1 for PCB Camera",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Visual Camera | 2 (1 for Parts Camera + 1 for PCB Camera"
+  },
+  {
+   "label": "Model",
+   "value": "ETS-SMTMATE-330",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Model | ETS-SMTMATE-330"
+  },
+  {
+   "label": "Mounting Capability",
+   "value": "CPH: 3000. Components: 0402, 0603, 0805, 1206, SOT, SOP, QFN, BGA...etc",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Mounting Capability | CPH: 3000. Components: 0402, 0603, 0805, 1206, SOT, SOP, QFN, BGA...etc"
+  },
+  {
+   "label": "Mounting Accuracy",
+   "value": "0.05 mm",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Mounting Accuracy | 0.05 mm"
+  },
+  {
+   "label": "Machine Dimension",
+   "value": "L1190 x W850 x H560 mm",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Machine Dimension | L1190 x W850 x H560 mm"
+  },
+  {
+   "label": "Power Supply",
+   "value": "AC220V 50HZ",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Power Supply | AC220V 50HZ"
+  },
+  {
+   "label": "Power W",
+   "value": "150 W",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Power W | 150 W"
+  },
+  {
+   "label": "Weight",
+   "value": "Net Weight: 56 KG, Gross Weight: 99 KG",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Weight | Net Weight: 56 KG, Gross Weight: 99 KG"
+  },
+  {
+   "label": "Output Capacity",
+   "value": "50000 CPH",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Output Capacity | 50000 CPH"
+  },
+  {
+   "label": "Machine Type",
+   "value": "Automatic",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Machine Type | Automatic"
+  },
+  {
+   "label": "Power Consumption",
+   "value": "1500W",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Power Consumption | 1500W"
+  },
+  {
+   "label": "Model Name/Number",
+   "value": "ETS - SMTMATE - 800",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Model Name/Number | ETS - SMTMATE - 800"
+  },
+  {
+   "label": "Dimension",
+   "value": "1920 x 1510 x 1450 mm",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Dimension | 1920 x 1510 x 1450 mm"
+  },
+  {
+   "label": "Voltage",
+   "value": "220V 50HZ",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Voltage | 220V 50HZ"
+  },
+  {
+   "label": "Output Capacity",
+   "value": "20000 CPH",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Output Capacity | 20000 CPH"
+  },
+  {
+   "label": "Model Name/Number",
+   "value": "SMTMATE 800",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Model Name/Number | SMTMATE 800"
+  },
+  {
+   "label": "Dimension",
+   "value": "1740 x 1360 x 1440 mm",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Dimension | 1740 x 1360 x 1440 mm"
+  },
+  {
+   "label": "Compressed Air",
+   "value": "0.5-0.6Mpa",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Compressed Air | 0.5-0.6Mpa"
+  },
+  {
+   "label": "Modal",
+   "value": "ETS-SMTMATE-660",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Modal | ETS-SMTMATE-660"
+  },
+  {
+   "label": "Positioning precision",
+   "value": "0.01mm",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Positioning precision | 0.01mm"
+  },
+  {
+   "label": "Power Supply Average power",
+   "value": "220V,50/60Hz /500W",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Power Supply Average power | 220V,50/60Hz /500W"
+  },
+  {
+   "label": "Weight",
+   "value": "500KG",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Weight | 500KG"
+  },
+  {
+   "label": "Dimension",
+   "value": "1420X1370X1350mm",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Dimension | 1420X1370X1350mm"
+  },
+  {
+   "label": "Weight",
+   "value": "600 KG",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Weight | 600 KG"
+  },
+  {
+   "label": "Average Power",
+   "value": "1000W",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Average Power | 1000W"
+  },
+  {
+   "label": "Positioning Precision",
+   "value": "0.01mm",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Positioning Precision | 0.01mm"
+  },
+  {
+   "label": "Power Supply",
+   "value": "110V/220V,50/60Hz",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Power Supply | 110V/220V,50/60Hz"
+  },
+  {
+   "label": "Machine Material",
+   "value": "Mild Steel",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Machine Material | Mild Steel"
+  },
+  {
+   "label": "Power Consumption",
+   "value": "600W",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Power Consumption | 600W"
+  },
+  {
+   "label": "Model Name/Number",
+   "value": "SMTMATE 44F",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Model Name/Number | SMTMATE 44F"
+  },
+  {
+   "label": "Power Source",
+   "value": "600W",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Power Source | 600W"
+  },
+  {
+   "label": "Dimension",
+   "value": "900 x 1140 x 1130mm",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Dimension | 900 x 1140 x 1130mm"
+  },
+  {
+   "label": "Automation Grade",
+   "value": "Windows 10",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Automation Grade | Windows 10"
+  },
+  {
+   "label": "Phase",
+   "value": "Single Phase",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Phase | Single Phase"
+  },
+  {
+   "label": "Power Source",
+   "value": "220V AC 50HZ",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Power Source | 220V AC 50HZ"
+  },
+  {
+   "label": "Power Consumption",
+   "value": "800W",
+   "src": "smt-assembly-line-machinery-html",
+   "line": "ROW: Power Consumption | 800W"
+  },
+  {
+   "label": "Model/Type",
+   "value": "Semi Automatic Solder Paste Printer",
+   "src": "smt-pick-and-place-machine-html",
+   "line": "ROW: Model/Type | Semi Automatic Solder Paste Printer"
+  },
+  {
+   "label": "Brand/Make",
+   "value": "ETS-SP-550",
+   "src": "smt-pick-and-place-machine-html",
+   "line": "ROW: Brand/Make | ETS-SP-550"
+  },
+  {
+   "label": "Applicable PCB",
+   "value": "MCPCB, PCB",
+   "src": "smt-pick-and-place-machine-html",
+   "line": "ROW: Applicable PCB | MCPCB, PCB"
+  },
+  {
+   "label": "Application",
+   "value": "Apply Solder Paste",
+   "src": "smt-pick-and-place-machine-html",
+   "line": "ROW: Application | Apply Solder Paste"
+  },
+  {
+   "label": "Automatic Grade",
+   "value": "Semi Automatic",
+   "src": "smt-pick-and-place-machine-html",
+   "line": "ROW: Automatic Grade | Semi Automatic"
+  },
+  {
+   "label": "Dimension",
+   "value": "860x780x1650mm",
+   "src": "smt-pick-and-place-machine-html",
+   "line": "ROW: Dimension | 860x780x1650mm"
+  }
+ ],
+ "statements": [
+  {
+   "text": "2. PCBMATE-300W",
+   "src": "pcb-prototyping-machine-html"
+  },
+  {
+   "text": "3. PCBMATE-1500W",
+   "src": "pcb-prototyping-machine-html"
+  },
+  {
+   "text": "2. 8 Zone Reflow Oven",
+   "src": "product-groups-html"
+  },
+  {
+   "text": "Specifications:• DOF: 6• Working Range: 270 mm• Weight: 1Kg• Payload: 250g• Repeat Positioning: +- 0.5 mm• Power Input: 12V 5A• Controller: Raspberry Pi 4B• On/Off Button: Yes• Wireless Connection: Bluetooth• End IO: 5 DIO + 3 PIN",
+   "src": "robotic-systems-html"
+  },
+  {
+   "text": "Support Min 0201 Package to Max 40*40mm Size IC, BGA, QFN, LQFP etc",
+   "src": "smt-assembly-line-machinery-html"
+  },
+  {
+   "text": "Top 3 Zone & Bottom 2 Zone Reflow Oven - Table Top - Conveyor Model",
+   "src": "smt-assembly-line-machinery-html"
+  },
+  {
+   "text": "Top 3 Zone and Bottom 3 Zone - Table Top - Conveyor Model",
+   "src": "smt-assembly-line-machinery-html"
+  },
+  {
+   "text": "Support Min Package from 0201 to Max 40*40mm size IC, BGA, QFN, LQFP etc",
+   "src": "smt-assembly-line-machinery-html"
+  }
+ ],
+ "equipment": []
+}

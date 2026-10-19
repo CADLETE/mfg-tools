@@ -1,0 +1,1276 @@
+{
+ "rows": [
+  {
+   "label": "Working Hours",
+   "value": "9:30 a.m - 6:30 p.m",
+   "src": "about-us-certifications-2",
+   "line": "Working Hours: 9:30 a.m - 6:30 p.m"
+  },
+  {
+   "label": "Working Hours",
+   "value": "9:30 a.m - 5:30 p.m",
+   "src": "about-us-certifications-2",
+   "line": "Working Hours: 9:30 a.m - 5:30 p.m"
+  },
+  {
+   "label": "Thickness (micron)",
+   "value": "4-12",
+   "src": "capabilities-finishes",
+   "line": "ROW: Thickness (micron) | 4-12"
+  },
+  {
+   "label": "Surface Planarity",
+   "value": "– –",
+   "src": "capabilities-finishes",
+   "line": "ROW: Surface Planarity | – –"
+  },
+  {
+   "label": "Shelf Life",
+   "value": "+ +",
+   "src": "capabilities-finishes",
+   "line": "ROW: Shelf Life | + +"
+  },
+  {
+   "label": "Thermal Loading",
+   "value": "+",
+   "src": "capabilities-finishes",
+   "line": "ROW: Thermal Loading | +"
+  },
+  {
+   "label": "Multi Soldering 02",
+   "value": "+ +",
+   "src": "capabilities-finishes",
+   "line": "ROW: Multi Soldering 02 | + +"
+  },
+  {
+   "label": "Multi Soldering N2",
+   "value": "+ +",
+   "src": "capabilities-finishes",
+   "line": "ROW: Multi Soldering N2 | + +"
+  },
+  {
+   "label": "Bonding (Al/Au)",
+   "value": "– –",
+   "src": "capabilities-finishes",
+   "line": "ROW: Bonding (Al/Au) | – –"
+  },
+  {
+   "label": "Thermal Stress",
+   "value": "– –",
+   "src": "capabilities-finishes",
+   "line": "ROW: Thermal Stress | – –"
+  },
+  {
+   "label": "Soldermask Compatibility",
+   "value": "+ +",
+   "src": "capabilities-finishes",
+   "line": "ROW: Soldermask Compatibility | + +"
+  },
+  {
+   "label": "Spring / Contact Switching",
+   "value": "– –",
+   "src": "capabilities-finishes",
+   "line": "ROW: Spring / Contact Switching | – –"
+  },
+  {
+   "label": "Press Fit Technology",
+   "value": "+ –",
+   "src": "capabilities-finishes",
+   "line": "ROW: Press Fit Technology | + –"
+  },
+  {
+   "label": "Applications",
+   "value": "SMT(Double Sided) Computer, Computer Products",
+   "src": "capabilities-finishes",
+   "line": "ROW: Applications | SMT(Double Sided) Computer, Computer Products"
+  },
+  {
+   "label": "Thickness (micron)",
+   "value": "1",
+   "src": "capabilities-finishes",
+   "line": "ROW: Thickness (micron) | 1"
+  },
+  {
+   "label": "Surface Planarity",
+   "value": "+ +",
+   "src": "capabilities-finishes",
+   "line": "ROW: Surface Planarity | + +"
+  },
+  {
+   "label": "Shelf Life",
+   "value": "+",
+   "src": "capabilities-finishes",
+   "line": "ROW: Shelf Life | +"
+  },
+  {
+   "label": "Thermal Stress",
+   "value": "+ +",
+   "src": "capabilities-finishes",
+   "line": "ROW: Thermal Stress | + +"
+  },
+  {
+   "label": "Soldermask Compatibility",
+   "value": "+",
+   "src": "capabilities-finishes",
+   "line": "ROW: Soldermask Compatibility | +"
+  },
+  {
+   "label": "Press Fit Technology",
+   "value": "+ +",
+   "src": "capabilities-finishes",
+   "line": "ROW: Press Fit Technology | + +"
+  },
+  {
+   "label": "Applications",
+   "value": "SMT(Double Side) Computer, Computer Products, Communication",
+   "src": "capabilities-finishes",
+   "line": "ROW: Applications | SMT(Double Side) Computer, Computer Products, Communication"
+  },
+  {
+   "label": "Thickness (micron)",
+   "value": "0.1 – 0.2",
+   "src": "capabilities-finishes",
+   "line": "ROW: Thickness (micron) | 0.1 – 0.2"
+  },
+  {
+   "label": "Thermal Loading",
+   "value": "+ +",
+   "src": "capabilities-finishes",
+   "line": "ROW: Thermal Loading | + +"
+  },
+  {
+   "label": "Bonding (Al/Au)",
+   "value": "To Be Qualified",
+   "src": "capabilities-finishes",
+   "line": "ROW: Bonding (Al/Au) | To Be Qualified"
+  },
+  {
+   "label": "Spring / Contact Switching",
+   "value": "To Be Qualified",
+   "src": "capabilities-finishes",
+   "line": "ROW: Spring / Contact Switching | To Be Qualified"
+  },
+  {
+   "label": "Applications",
+   "value": "SMT (Double Side) Computer, Computer Products, Communication",
+   "src": "capabilities-finishes",
+   "line": "ROW: Applications | SMT (Double Side) Computer, Computer Products, Communication"
+  },
+  {
+   "label": "Thickness (micron)",
+   "value": "4 – 8 Ni 0.05 – 0.1m Au",
+   "src": "capabilities-finishes",
+   "line": "ROW: Thickness (micron) | 4 – 8 Ni 0.05 – 0.1m Au"
+  },
+  {
+   "label": "Bonding (Al/Au)",
+   "value": "+ +",
+   "src": "capabilities-finishes",
+   "line": "ROW: Bonding (Al/Au) | + +"
+  },
+  {
+   "label": "Thermal Stress",
+   "value": "+ –",
+   "src": "capabilities-finishes",
+   "line": "ROW: Thermal Stress | + –"
+  },
+  {
+   "label": "Spring / Contact Switching",
+   "value": "+",
+   "src": "capabilities-finishes",
+   "line": "ROW: Spring / Contact Switching | +"
+  },
+  {
+   "label": "Applications",
+   "value": "SMT Keypads, COB, Computer, Telecommunication",
+   "src": "capabilities-finishes",
+   "line": "ROW: Applications | SMT Keypads, COB, Computer, Telecommunication"
+  },
+  {
+   "label": "Thickness (micron)",
+   "value": "4 – 8 Ni 0.2 – 0.3 P 0.05 – 0.1m Au",
+   "src": "capabilities-finishes",
+   "line": "ROW: Thickness (micron) | 4 – 8 Ni 0.2 – 0.3 P 0.05 – 0.1m Au"
+  },
+  {
+   "label": "Applications",
+   "value": "BGA, MCM High Tech Interconnect, Packaging",
+   "src": "capabilities-finishes",
+   "line": "ROW: Applications | BGA, MCM High Tech Interconnect, Packaging"
+  },
+  {
+   "label": "Applications",
+   "value": "SMT (Double Sided) Computer, Computer Products",
+   "src": "capabilities-finishes",
+   "line": "ROW: Applications | SMT (Double Sided) Computer, Computer Products"
+  },
+  {
+   "label": "Thickness (micron)",
+   "value": "2-4",
+   "src": "capabilities-finishes",
+   "line": "ROW: Thickness (micron) | 2-4"
+  },
+  {
+   "label": "Soldermask Compatibility",
+   "value": "NA",
+   "src": "capabilities-finishes",
+   "line": "ROW: Soldermask Compatibility | NA"
+  },
+  {
+   "label": "Spring / Contact Switching",
+   "value": "+ +",
+   "src": "capabilities-finishes",
+   "line": "ROW: Spring / Contact Switching | + +"
+  },
+  {
+   "label": "Press Fit Technology",
+   "value": "NA",
+   "src": "capabilities-finishes",
+   "line": "ROW: Press Fit Technology | NA"
+  },
+  {
+   "label": "Applications",
+   "value": "Satellite Communication Systems",
+   "src": "capabilities-finishes",
+   "line": "ROW: Applications | Satellite Communication Systems"
+  },
+  {
+   "label": "Regulations",
+   "value": "There are no shares held in Suspense Account.",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2015-16-pdf",
+   "line": "Regulations - There are no shares held in Suspense Account."
+  },
+  {
+   "label": "the Company (URL",
+   "value": "www.finelineindia.com). There has been no change in the policies since the last fiscal year.",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2016-17-pdf",
+   "line": "the Company (URL: www.finelineindia.com). There has been no change in the policies since the last fiscal year."
+  },
+  {
+   "label": "Firm Registration No.",
+   "value": "117626W",
+   "src": "pdf-wp-content-uploads-2019-10-annual-report-2018-19-pdf",
+   "line": "Firm Registration No. : 117626W"
+  },
+  {
+   "label": "Place",
+   "value": "Ahmedabad | ACS No.: 45267 C. P. No.: 16535",
+   "src": "pdf-wp-content-uploads-2020-09-annual-report-2019-20-pdf",
+   "line": "Place : Ahmedabad | ACS No.: 45267 C. P. No.: 16535"
+  },
+  {
+   "label": "Open Account",
+   "value": "30 to 90 days",
+   "src": "pdf-wp-content-uploads-2021-04-fine-line-circuits-limited-dun-bradstreet-r",
+   "line": "Open Account : 30 to 90 days"
+  }
+ ],
+ "statements": [
+  {
+   "text": "- Testing with 12 mil SMD Pitch",
+   "src": "equipments-b-b-t-2"
+  },
+  {
+   "text": "- Test Parameters Comply to IPC9252A",
+   "src": "equipments-b-b-t-2"
+  },
+  {
+   "text": "Testing with 12 mil SMD Pitch",
+   "src": "equipments-b-b-t"
+  },
+  {
+   "text": "Test Parameters Comply to IPC9252A",
+   "src": "equipments-b-b-t"
+  },
+  {
+   "text": "- Max Thickness 5.5 mm",
+   "src": "equipments-bonding-2"
+  },
+  {
+   "text": "Max Thickness 5.5 mm",
+   "src": "equipments-bonding"
+  },
+  {
+   "text": "1 mil Thin Flex Inner Layer Etching",
+   "src": "equipments-etching"
+  },
+  {
+   "text": "2 mil / 2 mil Traces Etching",
+   "src": "equipments-etching"
+  },
+  {
+   "text": "3 mil / 3 mil Trace / Space Etching",
+   "src": "equipments-etching"
+  },
+  {
+   "text": "- HDI Compatible System upto 25um Line & Space",
+   "src": "equipments-imaging-2"
+  },
+  {
+   "text": "HDI Compatible System upto 25um Line & Space",
+   "src": "equipments-imaging"
+  },
+  {
+   "text": "3 mil Solder Dams between SMD Pads",
+   "src": "equipments-p-i-s-m"
+  },
+  {
+   "text": "3000w, kHz Generator",
+   "src": "equipments-plasma"
+  },
+  {
+   "text": "Surface Finish including Electrolytic Soft Gold (2-8 micron) Direct on Copper",
+   "src": "home"
+  },
+  {
+   "text": "Surface Finish include 1 to 4 um Gold of Copper, ENIG, Immersion Tin, Immersion Silver, Electro-Deposited Tin",
+   "src": "home"
+  },
+  {
+   "text": "Very Tight PHT Tolerance -/+ 2 mil for Press-Fit Connectors",
+   "src": "home"
+  },
+  {
+   "text": "Back Panels with Higher Thickness upto 5.5mm with HAL Finish",
+   "src": "home"
+  },
+  {
+   "text": "Multilayer PCBs upto 6 Oz Outer Layer Copper Finish 4 Oz Inner Layer Finish",
+   "src": "home"
+  },
+  {
+   "text": "PTH Copper Wall upto 45 microns",
+   "src": "home"
+  },
+  {
+   "text": "High Count Multilayer upto 24 Layers",
+   "src": "home"
+  },
+  {
+   "text": "Process Board from 0.5 mm to 5.50 mm",
+   "src": "home"
+  },
+  {
+   "text": "High Multilayer count and high complex boards upto 24 layers.",
+   "src": "home"
+  },
+  {
+   "text": "Cycle time of DS 4 days, 4L 7 days, 6L 6 days & continuously reducing.",
+   "src": "investors-relations-structure-guiding-principles"
+  },
+  {
+   "text": "Inventory level of 25 days",
+   "src": "investors-relations-structure-guiding-principles"
+  },
+  {
+   "text": "True board of directors’ participation with board package sent 7 days prior to quarterly board meetings.",
+   "src": "investors-relations-structure-guiding-principles"
+  },
+  {
+   "text": "Timely paying customers and receivables to be at 30 days.",
+   "src": "investors-relations-structure-guiding-principles"
+  },
+  {
+   "text": "Mumbai, (ICAI Registration No.126305W), be and are hereby re-appointed as the Statutory Auditors of the Company to",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2015-16-pdf"
+  },
+  {
+   "text": "| Company during office hours between 11.00 a.m. and 1.00 p.m. on all working days except Saturdays, Sundays and",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2015-16-pdf"
+  },
+  {
+   "text": "5. | The remote e-voting period commences on Wednesday, August 10, 2016 (10.00 a.m) and ends on Friday, August 12,",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2015-16-pdf"
+  },
+  {
+   "text": "|  | Production of 24 layer Multilayer PCBs",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2015-16-pdf"
+  },
+  {
+   "text": "|  | Minimum board thickness (0.30 mm)",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2015-16-pdf"
+  },
+  {
+   "text": "|  | Minimum finished hole size 0.20 mm",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2015-16-pdf"
+  },
+  {
+   "text": "|  | Production of >24 layer Multilayer PCBs",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2015-16-pdf"
+  },
+  {
+   "text": "|  | Processing of <12 mil BGAs",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2015-16-pdf"
+  },
+  {
+   "text": "| In developed countries average wage hike has been 2% to 4% and 4% to 6%in the developing countries. The increase",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2015-16-pdf"
+  },
+  {
+   "text": "( Firm Registration Number 126305W)",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2015-16-pdf"
+  },
+  {
+   "text": "(Firm Registration Number 126305W)",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2015-16-pdf"
+  },
+  {
+   "text": "Time | : | 10.30 a.m. | Bhagwandas T. Doshi (DIN - 00040596) Executive Chairman",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2016-17-pdf"
+  },
+  {
+   "text": "- 400096 on Saturday, September 23, 2017 at 10:30 a.m. to transact the following business:",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2016-17-pdf"
+  },
+  {
+   "text": "Mumbai (ICAI Registration No. 126305W), the retiring Statutory Auditors, to hold office for a term of five years from the",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2016-17-pdf"
+  },
+  {
+   "text": "| (i) The voting period begins on Wednesday, September 20, 2017 (09.00 a.m.) and ends on Friday, September 22,",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2016-17-pdf"
+  },
+  {
+   "text": "| 4. | The remote e-voting period commences on Wednesday, September 20, 2017 (09.00 a.m.) and ends on Friday,",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2016-17-pdf"
+  },
+  {
+   "text": "M/s. DKP & Associates, Chartered Accountants, Mumbai, (FRN No. 126305W) have been the Auditors of the Company since",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2016-17-pdf"
+  },
+  {
+   "text": "M/s. DKP & Associates (Firm Registration No. 126305W), Chartered Accountants, Mumbai as the Statutory Auditors of the",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2016-17-pdf"
+  },
+  {
+   "text": "|  | Production of >24 layer Multilayer PCBs",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2016-17-pdf"
+  },
+  {
+   "text": "|  | Processing of <12 mil BGAs",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2016-17-pdf"
+  },
+  {
+   "text": "|  | Thin care (3.0 mil) processing.",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2016-17-pdf"
+  },
+  {
+   "text": "| AGM : Date, Time and Venue | : | Saturday, September 23, 2017 at 10:30 a.m.at 2nd Floor, BFC Hall, Business",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2016-17-pdf"
+  },
+  {
+   "text": "Centre, Behind Seepz Adminitrative Building, Seepz, Andheri - (E), Mumbai - 400096 on Saturday the 23rd day of September, 2017 at 10:30 A.M.",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2016-17-pdf"
+  },
+  {
+   "text": "Saturday, 23rd day of September, 2017 at 10:30 a.m. at 2nd Floor, BFC Hall, Business Facilation Centre, Behind Seepz Adminitrative Building, Seepz,",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2016-17-pdf"
+  },
+  {
+   "text": "Time | : 10.30 a.m.",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2017-18-pdf"
+  },
+  {
+   "text": "Business Facilita on Centre, Behind Seepz Administra ve Building, Seepz, Andheri – (E), Mumbai - 400096 on Saturday, September 29, 2018 at 10:30 a.m. to",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2017-18-pdf"
+  },
+  {
+   "text": "Accountants (Membership No. 103325 / Firm Registra on No. 117626W), be and are hereby appointed as the Statutory Auditors of the Company, in place",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2017-18-pdf"
+  },
+  {
+   "text": "| (I) | The vo ng period begins on Wednesday, September 26, 2018 (09.00 a.m.) and ends on Friday, September 28, 2018",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2017-18-pdf"
+  },
+  {
+   "text": "3. | The remote e-vo ng period commences on Wednesday, September 26, 2018 (09.00 a.m.) and ends on Friday, September 28, 2018 (05.00 p.m.).",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2017-18-pdf"
+  },
+  {
+   "text": "| § | Thin core (3 mils in dimension) processing stabilized.",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2017-18-pdf"
+  },
+  {
+   "text": "| § | Processing of 12 mil BGAs",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2017-18-pdf"
+  },
+  {
+   "text": "| § | Produc on of 24 layer Mul layer PCBs",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2017-18-pdf"
+  },
+  {
+   "text": "| § | Minimum board thickness (0.30 mm)",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2017-18-pdf"
+  },
+  {
+   "text": "| § | Minimum ﬁnished hole size 0.20 mm",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2017-18-pdf"
+  },
+  {
+   "text": "| Ø | Thin care (3.0 mil) processing.",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2017-18-pdf"
+  },
+  {
+   "text": "27 th | 2016 - | 2 nd Floor, BFC Hall, | Saturday, | 10:30 a.m. | Yes",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2017-18-pdf"
+  },
+  {
+   "text": "| AGM : Date, Time and Venue | : | Saturday, September 29, 2018 at 10:30 a. m. at 2nd Floor, BFC Hall, Business Facilita on",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2017-18-pdf"
+  },
+  {
+   "text": "Firm Registra on No.128593W",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2017-18-pdf"
+  },
+  {
+   "text": "| ICAI Firm Registra on No. 128593W",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2017-18-pdf"
+  },
+  {
+   "text": "ICAI Firm Registra on No. 128593W",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2017-18-pdf"
+  },
+  {
+   "text": "| ICAI Firm Registra on No. 128593W | (Chairman)",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2017-18-pdf"
+  },
+  {
+   "text": "amounts that are past due by more than 30 days are still collectible in full, based on historical payment behavior and extensive analysis of customer credit risk. In view of",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2017-18-pdf"
+  },
+  {
+   "text": "SeepzAdministra ve Building, Seepz, Andheri –(E), Mumbai -400096on Saturdaythe 29thday of September , 2018at 10:30 A.M.",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2017-18-pdf"
+  },
+  {
+   "text": "| as my / our proxy to a end and vote (on a poll) for me / us and on my / our behalf at the 28 Annual General Mee ng of the Company, to be held on Saturday, 29 day of September, 2018 at 10:30 a.m. at 2 Floor, BFC",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2017-18-pdf"
+  },
+  {
+   "text": "| Note: This form of proxy in order to be eﬀec ve should be duly completed and deposited at the oﬃce of the Company, not less than 48 hours before the",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2017-18-pdf"
+  },
+  {
+   "text": "K | K | SRIVASTAV | NOT AVAILABLE | 599 A RATANLAL NA INDIA | UTTAR PRADESH | KANPUR | 000000 | K007541 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "MEENA | AGARWAL | NOT AVAILABLE | 104A/267 RAMBAGHINDIA | UTTAR PRADESH | KANPUR | 000000 | M007291 | Amount for unclaimed an | 100.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "NITA | SETH | NOT AVAILABLE | 111A/292 ASHOK NAINDIA | UTTAR PRADESH | KANPUR | 000000 | N007138 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "PUSHPALATA | AGARWAL | NOT AVAILABLE | 104A/267 RAMBAGHINDIA | UTTAR PRADESH | KANPUR | 000000 | P007245 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "R | JAYAKKUMAR NOT AVAILABLE | 3/1A CHINNA THAD INDIA | TAMIL NADU | COIMBATORE | 000000 | R007519 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "SHAKUNTAL | DEVI | NOT AVAILABLE | 3A/117 AZAD NAGARINDIA | UTTAR PRADESH | KANPUR | 000000 | S005444 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "SHARMA | NARESH | NOT AVAILABLE | 44A BHOMESHWAR INDIA | RAJASTHAN | RAJKOT | 000000 | S008094 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "S | SIKRI | NOT AVAILABLE | 8‐A/86 W E A PUSA RINDIA | Delhi | Central Delhi | 110005 | S006222 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "INDU | MEHRA | NOT AVAILABLE | 15A KAMLA NAGAR INDIA | Delhi | North Delhi | 110007 | I004048 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "JOGINDER | SINGH | DABAS | NOT AVAILABLE | 41A DDA FLATS GULAINDIA | Delhi | North Delhi | 110007 | J004049 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "ANIL | KUMAR | DHAWAN | NOT AVAILABLE | 22/29 A II FLOOR MOINDIA | Delhi | North Delhi | 110015 | A007457 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "ARCHNA | MATHUR | NOT AVAILABLE | G‐12A HANS KHAR NINDIA | Delhi | South Delhi | 110016 | A005305 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "JOGINDER | SINGH | NOT AVAILABLE | SII/225 A OLD MAHAINDIA | Delhi | North Delhi | 110018 | J004630 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "SANTOSH | DHAWAN | NOT AVAILABLE | II D 10A LAJPAT NAGINDIA | Delhi | South Delhi | 110024 | S007780 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "ANIL | SHARMA | NOT AVAILABLE | AC 120A SHALIAMR INDIA | Delhi | North Delhi | 110052 | A001027 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "SUDHINDRA NARASIMHA | MURTHY | NOT AVAILABLE | 2A/210 PKT 16 BARSINDIA | Delhi | West Delhi | 110058 | S004263 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "A | K | GANGADHARANNOT AVAILABLE | FLAT NO 32 A/6 SECTINDIA | Delhi | North Delhi | 110085 | A007749 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "R | P | SHARMA | NOT AVAILABLE | 76A POCKET J & K DI INDIA | Delhi | East Delhi | 110095 | R004190 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "SHASHI | KANTA | SHARMA | NOT AVAILABLE | 76A POCKET J & K DI INDIA | Delhi | East Delhi | 110095 | S004421 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "PARMOD | NOT AVAILABLE | 170A/41 KRISHNA COINDIA | Haryana | Bhiwani | 125021 | P004120 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "KANWARJIT | SINGH | NOT AVAILABLE | 1853 A ABADI L GOK INDIA | Punjab | Amritsar | 143001 | K001813 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "URMILA | GUPTA | NOT AVAILABLE | 21/50 A ETAWAH BAINDIA | Uttar Pradesh | Kanpur Nagar | 208001 | U001054 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "ANUP | SETH | NOT AVAILABLE | 111A/292 ASHOK NAINDIA | Uttar Pradesh | Kanpur Nagar | 208012 | A007176 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "PREM | LATA | NOT AVAILABLE | 104A/19 RAM BAGH INDIA | Uttar Pradesh | Kanpur Nagar | 208012 | P004618 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "SHAKRAH | BEGUM | NOT AVAILABLE | 705/538 A HASAN MINDIA | Uttar Pradesh | Allahabad | 211003 | S001436 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "SUDHA | AGRAWAL | NOT AVAILABLE | 26 A CHAK RAVZA ZEINDIA | Uttar Pradesh | Allahabad | 211003 | S004879 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "ANIL | AGRAWAL | NOT AVAILABLE | 69 A RAVINDRAPURI INDIA | Uttar Pradesh | Varanasi | 221005 | A004705 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "RANU | AGRAWAL | NOT AVAILABLE | 69 A RAVINDRAPURI INDIA | Uttar Pradesh | Varanasi | 221005 | R004787 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "SHASHI | JAISWAL | NOT AVAILABLE | B 30/2A 27A LANKA INDIA | Uttar Pradesh | Varanasi | 221005 | S005421 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "SHUBHRA | NOT AVAILABLE | C/O R D PAL 120 A D INDIA | Uttar Pradesh | Lucknow | 226001 | S007257 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "NARI | GUSTAD | JOGINA | NOT AVAILABLE | 50 A/5 TAJ ROAD AGINDIA | Uttar Pradesh | Agra | 282001 | N004225 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "VIRENDRA | KUMAR | SIIDDHI | NOT AVAILABLE | 39A G ROAD BHUPA INDIA | Rajasthan | Udaipur | 313001 | V001511 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "KAMLABEN V | PATEL | NOT AVAILABLE | 28X93 PPRAHLAD PL INDIA | Gujarat | Rajkot | 360001 | K004676 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "PARAVATIBEN | DARANIA | NOT AVAILABLE | 13 A GOPAL NAGAR INDIA | Gujarat | Rajkot | 360002 | P001152 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "MEHUL | VITHLANI | NOT AVAILABLE | 54 A PRIT DIP SANTOINDIA | Gujarat | Bhavnagar | 364001 | M001370 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "CHAMPABEN | LIMBANI | NOT AVAILABLE | PLOT NO 62 A AMARINDIA | Gujarat | Bhavnagar | 364003 | C004175 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "MANJULA | LABHUBHAI | PATEL | NOT AVAILABLE | 377 A VIJAY RAJNAG INDIA | Gujarat | Bhavnagar | 364003 | M007484 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "ASHOK | KALIDAS | SHAH | NOT AVAILABLE | 1A NIRBHAY NAGAR INDIA | Gujarat | Ahmedabad | 380028 | A004441 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "JAYENDRAKUMAR | RATHOD | NOT AVAILABLE | A 356 A/S/E ONGC C INDIA | Gujarat | Vadodara | 390009 | J004569 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "K | A | GOPALASWAMYNOT AVAILABLE | 21A NEW AKASHGANINDIA | Maharashtra | Mumbai City | 400026 | K000511 | Amount for unclaimed an | 150.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "RAMESH | SHETTY | NOT AVAILABLE | 17A/34 TAKSHILA M INDIA | Maharashtra | Mumbai Suburban | 400069 | R007619 | Amount for unclaimed an | 200.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "SHARDA | RASIKLAL | SHETH | NOT AVAILABLE | 2 A/8 PREM NAGAR INDIA | Maharashtra | Mumbai Suburban | 400092 | S008220 | Amount for unclaimed an | 100.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "BINA | KHANNA | NOT AVAILABLE | 14A/32 TAKSHILA M INDIA | Maharashtra | Mumbai Suburban | 400093 | B007335 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "SAROJ | PATHAK | NOT AVAILABLE | 202 A PANCHSHEEL AINDIA | Maharashtra | Mumbai Suburban | 400093 | S001649 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "ANITA | A | GUJARATHI | NOT AVAILABLE | 8A/NEELKANTH JYOTINDIA | Maharashtra | Thane | 421201 | A007560 | Amount for unclaimed an | 100.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "DAMAYANTI | SHAH | NOT AVAILABLE | 402 A TRIVANI PALA INDIA | Maharashtra | Thane | 421201 | D004597 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "SHANKARI | S | TEMBHEKAR NOT AVAILABLE | 105 A SHIVAJI NAGA INDIA | Maharashtra | Nagpur | 440010 | S007674 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "SHANKHESHWARMAL | LODHA | NOT AVAILABLE | 43/11 A B ROAD KISHINDIA | Madhya Pradesh | Indore | 453441 | S006587 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "KIRAN | SAHNI | NOT AVAILABLE | 10A/16 HOSPITAL SEINDIA | Chhattisgarh | Durg | 490006 | K004191 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "ABHAY | M | SHAH | NOT AVAILABLE | 45/45A/C RAMGOPAINDIA | Andhra Pradesh | Hyderabad | 500003 | A007376 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "RAJA | RAM | ASRANI | NOT AVAILABLE | 37 A P TEXT BOOK COINDIA | Andhra Pradesh | Hyderabad | 500003 | R007504 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "N | JANARDHANRAONOT AVAILABLE | PLOT NO 140 A SRIP INDIA | Andhra Pradesh | Hyderabad | 500036 | N007381 | Amount for unclaimed an | 100.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "K | V | L N MURTY | NOT AVAILABLE | M I G 11 A P I I C COLINDIA | Andhra Pradesh | Hyderabad | 500762 | K007261 | Amount for unclaimed an | 150.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "INUGURI | SESHA | GIRI RAO | NOT AVAILABLE | 12/1093‐5 V K K COMINDIA | Andhra Pradesh | Nellore | 524001 | I007086 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "B | SNEHLATHA | NOT AVAILABLE | 24/386 28 A C C S NAINDIA | Andhra Pradesh | Nellore | 524004 | B007049 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "A | NAGESWARA RAO | NOT AVAILABLE | NO 10 A C MARKET KINDIA | Andhra Pradesh | Nellore | 524201 | A007368 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "P | V | BREHMANANDANOT AVAILABLE | 15‐11‐22A PARK STRINDIA | Andhra Pradesh | Vishakhapatnam | 531002 | P007670 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "T | R | SETHI | NOT AVAILABLE | QTR NO B‐1/6 A P P INDIA | Andhra Pradesh | East Godavari | 533105 | T007002 | Amount for unclaimed an | 150.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "AJIT | KUMAR | J JAIN | NOT AVAILABLE | 1152 V BLOCK 18 C MINDIA | Karnataka | Bangalore Urban | 560010 | A001430 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "S | N | RAMAPRASAD NOT AVAILABLE | K H 184 A/11 MOOK INDIA | Karnataka | Dakshina Kannada | 574176 | S001714 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "JAYALAKSHMAMMA | NOT AVAILABLE | IDK 2A NEW COLONYINDIA | Karnataka | Shimoga | 577301 | J001301 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "S | H | MADHAN | NOT AVAILABLE | 3A SARANGAPANI STINDIA | Tamil Nadu | Chennai | 600017 | S007707 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "SASIREKA | MANJUNATH NOT AVAILABLE | NO12 A LAXMI I CROINDIA | Tamil Nadu | Chennai | 600059 | S005220 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "SARAVANAN V | N | NOT AVAILABLE | 34 V D C NAGAR IST INDIA | Tamil Nadu | Vellore | 606603 | S006057 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "V | SRINIVASAN | NOT AVAILABLE | 1‐282 A‐18 ISMAIL STINDIA | Tamil Nadu | Tiruchirapalli | 620019 | V007104 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "NIRMALA | SIVANATH | NOT AVAILABLE | 40 A SHANMUGAM SINDIA | Tamil Nadu | Madurai | 625006 | N007378 | Amount for unclaimed an | 100.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "B | RAMESH | BABU | NOT AVAILABLE | 24 A 6 GANDHI NAG INDIA | Tamil Nadu | Salem | 637002 | B007153 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "S | RAGUPATHI | NOT AVAILABLE | 346 A SALEM MAIN INDIA | Tamil Nadu | Madurai | 638183 | S008136 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "N | GVNASEKARAN NOT AVAILABLE | 3/124 A NEARK G SC INDIA | Tamil Nadu | Madurai | 638653 | N007179 | Amount for unclaimed an | 100.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "M | BALAMURUGANNOT AVAILABLE | 5A 2ND CROSS SLS NINDIA | Tamil Nadu | Coimbatore | 641402 | M005099 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "AMAL | CHOWDHURY NOT AVAILABLE | 6A NAYAN SUR LANEINDIA | West Bengal | Kolkata | 700005 | A004018 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "DULI | CHAND | DUJARI | NOT AVAILABLE | 4A GUPTA LANEJI 1S INDIA | West Bengal | Kolkata | 700006 | D004007 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "TARAKESWAR | DUTTA | NOT AVAILABLE | 170/2A & 2B A J C BOINDIA | West Bengal | Kolkata | 700014 | T004003 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "DIPALI | BASAK | NOT AVAILABLE | 45/3A LOWER RANGINDIA | West Bengal | Kolkata | 700019 | D007183 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "PAWAN | KUMAR | BAJORIA | NOT AVAILABLE | 4E JAY JAYANTI 2A MINDIA | West Bengal | Kolkata | 700019 | P007434 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "PRAMILA | BAVISHI | NOT AVAILABLE | 34/1A RUPCHAND MINDIA | West Bengal | Kolkata | 700025 | P004047 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "POONAM | BAVISHI | NOT AVAILABLE | 34/1A RUPCHAND MINDIA | West Bengal | Kolkata | 700025 | P004048 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "KAMINI | D | SHAH | NOT AVAILABLE | 27A CHANDRA MON INDIA | West Bengal | Kolkata | 700026 | K004035 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "SOURAV | BOSE | NOT AVAILABLE | 3A TIPU SULTAN ROAINDIA | West Bengal | Kolkata | 700026 | S004056 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "VIJAY | GURNANI | NOT AVAILABLE | 1A TARA ROAD CALCINDIA | West Bengal | Kolkata | 700026 | V004008 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "RAGHUBAR PRASAD | GUPTA | NOT AVAILABLE | 43 A LAKE PLACE 2N INDIA | West Bengal | Kolkata | 700029 | R001006 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "SHIV | NARAIN | GUPTA | NOT AVAILABLE | 29A/2 RAM KRISHANINDIA | West Bengal | Kolkata | 700054 | S004038 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "SHYAMALI | GHOSH | NOT AVAILABLE | 39A/1 TARAPUKUR LINDIA | West Bengal | Hooghly | 712203 | S007380 | Amount for unclaimed an | 100.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "DINESH | HIRALAL | KAMDAR | NOT AVAILABLE | B/27 V J FLATS 52/A INDIA | Tamil Nadu | Chennai | D001189 | Amount for unclaimed an | 50.00 30‐SEP‐2014",
+   "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf"
+  },
+  {
+   "text": "| Pradb Nirla, !{avdi Cfocs Larr, Ghatltopar 1W},",
+   "src": "pdf-wp-content-uploads-2019-05-resignation-rvg-pdf"
+  },
+  {
+   "text": "| Schedule IV to the Act and Regulation 17A of SEBI (Listing Obligations and Disclosure Requirements) Regulations,",
+   "src": "pdf-wp-content-uploads-2019-10-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "| RESOLVED FURTHER THAT pursuant to the provisions of Regulation 17(1A) of SEBI (Listing Obligations and Disclo-",
+   "src": "pdf-wp-content-uploads-2019-10-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "| Co, Chartered Accountants (Membership No. 103325 / Firm Registration No. 117626W) as Statutory Auditors of the",
+   "src": "pdf-wp-content-uploads-2019-10-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "| (i) The voting period begins on Wednesday, July 31, 2019 (09.00 a.m.) and ends on Friday, August 02, 2019 (05.00",
+   "src": "pdf-wp-content-uploads-2019-10-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "3. | The remote e-voting period commences on Wednesday, July 31, 2019 (09.00 a.m.) and ends on Friday, August",
+   "src": "pdf-wp-content-uploads-2019-10-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "| two witnesses not in the employment of the Company and make not later than 48 hours of conclusion of the",
+   "src": "pdf-wp-content-uploads-2019-10-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "Pursuant to the provisions of Regulation 17(1A) of SEBI (Listing Obligations and Disclosure Requirements) Regulations,",
+   "src": "pdf-wp-content-uploads-2019-10-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "Chartered Accountants (Membership No. 103325 / Firm Registration No. 117626W) as Statutory Auditors of the Company",
+   "src": "pdf-wp-content-uploads-2019-10-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "|  | Thin core (3 mils in dimension) processing stabilized.",
+   "src": "pdf-wp-content-uploads-2019-10-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "|  | Processing of 12 mil BGAs",
+   "src": "pdf-wp-content-uploads-2019-10-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "|  | Production of 24 layer Multilayer PCBs",
+   "src": "pdf-wp-content-uploads-2019-10-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "|  | Minimum board thickness (0.30 mm)",
+   "src": "pdf-wp-content-uploads-2019-10-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "|  | Minimum finished hole size 0.20 mm",
+   "src": "pdf-wp-content-uploads-2019-10-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "| (d) The number of permanent employees on the rolls of company 158 Nos.",
+   "src": "pdf-wp-content-uploads-2019-10-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "28 | 2017-18 | 2nd Floor, BFC Hall, | Saturday, | 10:30 a.m. | Yes",
+   "src": "pdf-wp-content-uploads-2019-10-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "27th | 2016-17 | 2nd Floor, BFC Hall, | Saturday, | 10:30 a.m. | Yes",
+   "src": "pdf-wp-content-uploads-2019-10-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "Firm Registration No. 117626W",
+   "src": "pdf-wp-content-uploads-2019-10-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "| continue. Further, management believes that the unimpaired amounts that are past due by more than 30 days",
+   "src": "pdf-wp-content-uploads-2019-10-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "Time | : | 11:00 a.m.",
+   "src": "pdf-wp-content-uploads-2020-09-annual-report-2019-20-pdf"
+  },
+  {
+   "text": "FURTHER RESOLVED THAT pursuant to the provisions of Regulation 17(1A) of The Securities and Exchange Board of India",
+   "src": "pdf-wp-content-uploads-2020-09-annual-report-2019-20-pdf"
+  },
+  {
+   "text": "17. | The remote e-voting period commences on Wednesday, 23rdSeptember, 2020 (9.00 a.m. IST) and ends on Friday,",
+   "src": "pdf-wp-content-uploads-2020-09-annual-report-2019-20-pdf"
+  },
+  {
+   "text": "| later than 48 hours of conclusion of the Meeting, a consolidated Scrutinizer’s report of the total votes cast in favour",
+   "src": "pdf-wp-content-uploads-2020-09-annual-report-2019-20-pdf"
+  },
+  {
+   "text": "| a speaker by sending their request in advance atleast 7 days prior to meeting mentioning their name, demat",
+   "src": "pdf-wp-content-uploads-2020-09-annual-report-2019-20-pdf"
+  },
+  {
+   "text": "| wish to speak during the AGM but have queries may send their queries in advance 7 days prior to meeting",
+   "src": "pdf-wp-content-uploads-2020-09-annual-report-2019-20-pdf"
+  },
+  {
+   "text": "(i) | The voting period begins on Wednesday, September 23, 2020 at 9.00 a.m. IST and ends on Friday, September 25,",
+   "src": "pdf-wp-content-uploads-2020-09-annual-report-2019-20-pdf"
+  },
+  {
+   "text": "Regulation 17(1A) of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations,",
+   "src": "pdf-wp-content-uploads-2020-09-annual-report-2019-20-pdf"
+  },
+  {
+   "text": "|  | Thin core (3 mils in dimension) processing stabilized.",
+   "src": "pdf-wp-content-uploads-2020-09-annual-report-2019-20-pdf"
+  },
+  {
+   "text": "|  | Processing of 12 mil BGAs",
+   "src": "pdf-wp-content-uploads-2020-09-annual-report-2019-20-pdf"
+  },
+  {
+   "text": "|  | Production of 24 layer Multilayer PCBs",
+   "src": "pdf-wp-content-uploads-2020-09-annual-report-2019-20-pdf"
+  },
+  {
+   "text": "|  | Minimum board thickness (0.30 mm)",
+   "src": "pdf-wp-content-uploads-2020-09-annual-report-2019-20-pdf"
+  },
+  {
+   "text": "|  | Minimum finished hole size 0.20 mm",
+   "src": "pdf-wp-content-uploads-2020-09-annual-report-2019-20-pdf"
+  },
+  {
+   "text": "| (d) | The number of permanent employees on the rolls of Company 162 Nos.",
+   "src": "pdf-wp-content-uploads-2020-09-annual-report-2019-20-pdf"
+  },
+  {
+   "text": "| AGM : Date, Time and Venue | : Saturday, September 26, 2020 at 11.00 a.m.through VC/OAVM",
+   "src": "pdf-wp-content-uploads-2020-09-annual-report-2019-20-pdf"
+  },
+  {
+   "text": "| Newcon Airdryer (2 Nos.)",
+   "src": "pdf-wp-content-uploads-2020-09-equipment-2020-pdf"
+  },
+  {
+   "text": "Accounts are audited by Ratanghayara & Co., Chartered Accountants (Firm Registration No. 117626W)",
+   "src": "pdf-wp-content-uploads-2021-04-fine-line-circuits-limited-dun-bradstreet-r"
+  },
+  {
+   "text": "D&B Indicative Risk Rating of 3A implies that the Company has a tangible net worth between INR 64.595,000",
+   "src": "pdf-wp-content-uploads-2021-04-fine-line-circuits-limited-dun-bradstreet-r"
+  },
+  {
+   "text": "| inventory days, and payable days of the Company hovered in the range of 54-63 days, 89-100 days, and",
+   "src": "pdf-wp-content-uploads-2021-04-fine-line-circuits-limited-dun-bradstreet-r"
+  },
+  {
+   "text": "| 89-112 days, respectively. The working capital requirements of the Company are met through supplier’s",
+   "src": "pdf-wp-content-uploads-2021-04-fine-line-circuits-limited-dun-bradstreet-r"
+  },
+  {
+   "text": "| Open Account : 30 days",
+   "src": "pdf-wp-content-uploads-2021-04-fine-line-circuits-limited-dun-bradstreet-r"
+  },
+  {
+   "text": "| Open Account : 45 days",
+   "src": "pdf-wp-content-uploads-2021-04-fine-line-circuits-limited-dun-bradstreet-r"
+  },
+  {
+   "text": "| & Co, Chartered Accountants (Membership No. 103325 / Firm Registration No. 117626W) as Statutory Auditors of",
+   "src": "pdf-wp-content-uploads-2021-08-annual-report-2020-21-pdf"
+  },
+  {
+   "text": "17. | The remote e-voting period before the AGM commences on Tuesday, 14thSeptember, 2021 (9.00 a.m. IST) and ends",
+   "src": "pdf-wp-content-uploads-2021-08-annual-report-2020-21-pdf"
+  },
+  {
+   "text": "(i) | The voting period begins on Tuesday, 14th September, 2021 (9.00 a.m. IST) and ends on Thursday, 16th September,",
+   "src": "pdf-wp-content-uploads-2021-08-annual-report-2020-21-pdf"
+  },
+  {
+   "text": "(d) | The number of permanent employees on the rolls of Company 141 Nos.",
+   "src": "pdf-wp-content-uploads-2021-08-annual-report-2020-21-pdf"
+  },
+  {
+   "text": "| AGM : Date, Time and Venue | : Friday, September 17, 2021 at 11:00 a.m. through VC/OAVM",
+   "src": "pdf-wp-content-uploads-2021-08-annual-report-2020-21-pdf"
+  },
+  {
+   "text": "11.00 a.m. (IST) to transact the following business:",
+   "src": "pdf-wp-content-uploads-2022-08-annual-report-2021-22-pdf"
+  },
+  {
+   "text": "17. | The remote e-voting period before the AGM commences on Monday,19th September, 2022 (9.00 a.m. IST) and ends",
+   "src": "pdf-wp-content-uploads-2022-08-annual-report-2021-22-pdf"
+  },
+  {
+   "text": "(i) | The voting period begins Monday,19th September, 2022 (9.00 a.m. IST) and ends on Wednesday, 21st September,",
+   "src": "pdf-wp-content-uploads-2022-08-annual-report-2021-22-pdf"
+  },
+  {
+   "text": "(d) | The number of permanent employees on the rolls of Company 143 Nos.",
+   "src": "pdf-wp-content-uploads-2022-08-annual-report-2021-22-pdf"
+  },
+  {
+   "text": "| AGM : Date, Time and Venue | : Thursday, September 22, 2022 at 11:00 a.m. through VC/OAVM",
+   "src": "pdf-wp-content-uploads-2022-08-annual-report-2021-22-pdf"
+  },
+  {
+   "text": "| Net Profit before taxes and ex(eptional items | 6.62 | 9a.71",
+   "src": "pdf-wp-content-uploads-2023-05-audited-financial-results-2022-23-pdf"
+  },
+  {
+   "text": "| Iflc.t of{rxcha.gc rai..hangc duc io rcvaluaiion | (8.1a) | (s.15)",
+   "src": "pdf-wp-content-uploads-2023-05-audited-financial-results-2022-23-pdf"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "To achieve true & sustainable AS9100C, TS16949, MIL Approval ISO 9001:2008.",
+   "src": "about-us-aspirations"
+  },
+  {
+   "text": "ISO 9001:2008",
+   "src": "about-us"
+  },
+  {
+   "text": "MEDICAL ISO 13485:2012 accredited",
+   "src": "about-us"
+  },
+  {
+   "text": "POSALUX DYNAMIC ULTRAS PEED DRILLER, SWITZERLAND",
+   "src": "equipments-cnc-equipments"
+  },
+  {
+   "text": "Atotech Electroless Process",
+   "src": "equipments-direct-metallisation"
+  },
+  {
+   "text": "To achieve true & sustainable MIL Approval & ISO 9001:2000.",
+   "src": "home"
+  },
+  {
+   "text": "PTFE Material including Rogers TMM, 5000 Series & 6000 Series",
+   "src": "home"
+  },
+  {
+   "text": "Materials includes those of Rogers (3K, 4K, 5K, 6K & TMM), Panasonic (Megtron), Taconic (TLY), Arlon (AD Series), ISOLA (Astra), X77, etc.",
+   "src": "home"
+  },
+  {
+   "text": "Continuously absorb and consolidate technology and offer new “Golden” products and new finishes & move up the PCB layer count to reach a 60% Gross Margin.",
+   "src": "investors-relations-structure-guiding-principles"
+  },
+  {
+   "text": "| (viii) Members holding shares in physical form will then reach directly the Company selection screen. However,",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2015-16-pdf"
+  },
+  {
+   "text": "| members holding shares in demat form will now reach ‘Password Creation’ menu wherein they are required",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2015-16-pdf"
+  },
+  {
+   "text": "| Your Company has a systematic in-house energy conservation program on the lines of ISO 50000. Several measures",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2015-16-pdf"
+  },
+  {
+   "text": "of the Company. Under his dynamic leadership the Company has excelled its performance in all the areas and has prospered",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2015-16-pdf"
+  },
+  {
+   "text": "10. The route map showing directions to reach the venue of the Twenty-Seventh Annual General Meeting is annexed.",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2016-17-pdf"
+  },
+  {
+   "text": "| (ix) | Members holding shares in physical form will then directly reach the Company selection screen. However, members",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2016-17-pdf"
+  },
+  {
+   "text": "| holding shares in demat form will now reach ‘Password Creation’ menu wherein they are required to mandatorily",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2016-17-pdf"
+  },
+  {
+   "text": "10. | The route map showing direc ons to reach the venue of the Twenty-Eighth Annual General Mee ng is annexed.",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2017-18-pdf"
+  },
+  {
+   "text": "(ix) | Members holding shares in physical form will then directly reach the Company selec on screen. However, members holding shares in demat form",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2017-18-pdf"
+  },
+  {
+   "text": "Details: | Company. Under his dynamic leadership the Company has excelled its performance in all the areas and has prospered in good",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2017-18-pdf"
+  },
+  {
+   "text": "| Your Company has a systema c in-house energy conserva on program on the lines of ISO 50000. Several measures have been",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2017-18-pdf"
+  },
+  {
+   "text": "Shri Bhagwandas T Doshi, is an Indian Na onal, on the board of the Company since 1991, B. Sc. is the Execu ve Chairman of the Company. Under his dynamic",
+   "src": "pdf-wp-content-uploads-2019-05-annual-report-2017-18-pdf"
+  },
+  {
+   "text": "10. The route map showing directions to reach the venue of the Twenty-Ninth Annual General Meeting is annexed.",
+   "src": "pdf-wp-content-uploads-2019-10-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "| (ix) Members holding shares in physical form will then directly reach the Company selection screen. However, mem-",
+   "src": "pdf-wp-content-uploads-2019-10-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "| bers holding shares in demat form will now reach 'Password Creation' menu wherein they are required to man-",
+   "src": "pdf-wp-content-uploads-2019-10-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "| 2) | Standards prescribed by IPC (Institute for Printed Circuits)",
+   "src": "pdf-wp-content-uploads-2019-10-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "Chairman of the Company. Under his dynamic leadership the Company has excelled its performance in all the areas and",
+   "src": "pdf-wp-content-uploads-2019-10-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "(x) | Shareholders holding shares in physical form will then directly reach the Company selection screen. However,",
+   "src": "pdf-wp-content-uploads-2020-09-annual-report-2019-20-pdf"
+  },
+  {
+   "text": "| shareholders holding shares in demat form will now reach ‘Password Creation’ menu wherein they are required to",
+   "src": "pdf-wp-content-uploads-2020-09-annual-report-2019-20-pdf"
+  },
+  {
+   "text": "| ISO QMS & ISO 13485",
+   "src": "pdf-wp-content-uploads-2020-09-equipment-2020-pdf"
+  },
+  {
+   "text": "| Orbotech Discovery 8200 Automatic Optical Inspection M/c.",
+   "src": "pdf-wp-content-uploads-2020-09-equipment-2020-pdf"
+  },
+  {
+   "text": "The Company has been accredited with ISO 9001:2015, EN ISO 13485:2016, AS9100C, TS16949 and ISO",
+   "src": "pdf-wp-content-uploads-2021-04-fine-line-circuits-limited-dun-bradstreet-r"
+  },
+  {
+   "text": "America | Isola Asia Pacific | Taiwan | 25 Years",
+   "src": "pdf-wp-content-uploads-2021-04-fine-line-circuits-limited-dun-bradstreet-r"
+  },
+  {
+   "text": "Germany | 0.54% | Rogers Corporation | USA | 5 Years",
+   "src": "pdf-wp-content-uploads-2021-04-fine-line-circuits-limited-dun-bradstreet-r"
+  },
+  {
+   "text": "ISO 9001:2015 | 101523/A/0001/UK/Eri | 25th June 2018 | 24th June 2021",
+   "src": "pdf-wp-content-uploads-2021-04-fine-line-circuits-limited-dun-bradstreet-r"
+  },
+  {
+   "text": "ISO 9001:2008 | - | - | - | -",
+   "src": "pdf-wp-content-uploads-2021-04-fine-line-circuits-limited-dun-bradstreet-r"
+  },
+  {
+   "text": "in order to reach a decision.",
+   "src": "pdf-wp-content-uploads-2021-04-fine-line-circuits-limited-dun-bradstreet-r"
+  },
+  {
+   "text": "| ICC Chambers, Saki Vihar Road, Powai",
+   "src": "pdf-wp-content-uploads-2021-04-fine-line-circuits-limited-dun-bradstreet-r"
+  },
+  {
+   "text": "Shareholders | password. Option will be made available to reach e-Voting page without any further authentication.",
+   "src": "pdf-wp-content-uploads-2021-08-annual-report-2020-21-pdf"
+  },
+  {
+   "text": "(vii) Shareholders holding shares in physical form will then directly reach the Company selection screen. However,",
+   "src": "pdf-wp-content-uploads-2021-08-annual-report-2020-21-pdf"
+  },
+  {
+   "text": "| Your Company has a systematic in-house energy conservation program on the lines of ISO 50000. Several",
+   "src": "pdf-wp-content-uploads-2021-08-annual-report-2020-21-pdf"
+  },
+  {
+   "text": "| (b) | Standards prescribed by IPC (Institute for Printed Circuits)",
+   "src": "pdf-wp-content-uploads-2022-08-annual-report-2021-22-pdf"
+  },
+  {
+   "text": "IPC 6102 & IPS 4101",
+   "src": "quality-standards"
+  },
+  {
+   "text": ". We use the finest raw materials: Chemistry by Atotech and Laminates by Isola & Nanya. Our engineering staff brings over",
+   "src": "quality"
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "rows": [
+  {
+   "label": "Quantity",
+   "value": "Unit Price | Ext. Price",
+   "src": "product-1",
+   "line": "ROW: Quantity | Unit Price | Ext. Price"
+  },
+  {
+   "label": "Property",
+   "value": "Prototype | Standard | Advanced Elite",
+   "src": "services-pcb-fabrication",
+   "line": "ROW: Property | Prototype | Standard | Advanced Elite"
+  },
+  {
+   "label": "Layer Count",
+   "value": "1-2 Layers | 1-8 Layers | Up to 32 Layers",
+   "src": "services-pcb-fabrication",
+   "line": "ROW: Layer Count | 1-2 Layers | 1-8 Layers | Up to 32 Layers"
+  },
+  {
+   "label": "Min Trace/Space",
+   "value": "6/6 mil | 4/4 mil | 2.5/2.5 mil",
+   "src": "services-pcb-fabrication",
+   "line": "ROW: Min Trace/Space | 6/6 mil | 4/4 mil | 2.5/2.5 mil"
+  },
+  {
+   "label": "Min Hole Size",
+   "value": "0.3mm | 0.2mm | 0.1mm (Laser)",
+   "src": "services-pcb-fabrication",
+   "line": "ROW: Min Hole Size | 0.3mm | 0.2mm | 0.1mm (Laser)"
+  },
+  {
+   "label": "Materials",
+   "value": "FR4 Standard | FR4, Aluminum | Rogers, Polyimide, PTFE",
+   "src": "services-pcb-fabrication",
+   "line": "ROW: Materials | FR4 Standard | FR4, Aluminum | Rogers, Polyimide, PTFE"
+  }
+ ],
+ "statements": [
+  {
+   "text": "manufacturing solutions offer flexible delivery options of 1 day, 3 days and 5 days, depending on",
+   "src": "about"
+  },
+  {
+   "text": "3 Days Delivery",
+   "src": "about"
+  },
+  {
+   "text": "5 Days Delivery",
+   "src": "about"
+  },
+  {
+   "text": "Cap Ceramic 0.1uF 50V X7R 20% SMD 0603 125C Paper T/R",
+   "src": "product-7"
+  },
+  {
+   "text": "1-2 Layers only",
+   "src": "services-pcb-fabrication"
+  },
+  {
+   "text": "Up to 32 Layers",
+   "src": "services-pcb-fabrication"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "Reach out to our PCB experts for personalised",
+   "src": "about"
+  },
+  {
+   "text": "IPC Class 2 & 3 Compliance",
+   "src": "contact"
+  },
+  {
+   "text": "Reach out to our PCB experts for personalised support and a custom quote.",
+   "src": "double-sided-prototype-pcb-manufacturing-gujrat"
+  },
+  {
+   "text": "Reach out to our PCB stencil experts for personalised support and a custom quote.",
+   "src": "faq"
+  },
+  {
+   "text": "Reach out to our multilayer PCB experts for personalised support and a custom quote.",
+   "src": "faq"
+  },
+  {
+   "text": "Reach out to our PCB assembly experts for personalised support and a custom quote.",
+   "src": "faq"
+  },
+  {
+   "text": "Reach out to our Flex PCB specialists for expert guidance and an instant custom quote.",
+   "src": "faq"
+  },
+  {
+   "text": "Reach out to our FR4 PCB specialists for expert guidance and an instant custom quote.",
+   "src": "faq"
+  },
+  {
+   "text": "Reach out to our FR4 PCB specialists for expert",
+   "src": "fr4-pcb-manufacturer-in-bangalore"
+  },
+  {
+   "text": "For precision assembly services and custom quotations, please reach out to our",
+   "src": "home"
+  },
+  {
+   "text": "Reach out to our PCB stencil experts for",
+   "src": "pcb-stencil-manufacturer-in-bangalore"
+  },
+  {
+   "text": "High-TG / Rogers / Polyimide",
+   "src": "services-pcb-fabrication"
+  },
+  {
+   "text": "For precision fabrication services and custom quotations for this level, please reach",
+   "src": "services-pcb-fabrication"
+  }
+ ]
+}

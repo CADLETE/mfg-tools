@@ -1,0 +1,178 @@
+{
+ "supplier": "shah-circuit-system",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 6 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "CO-004",
+   "value": 1986,
+   "evidence": [
+    {
+     "src": "aboutus-html",
+     "quote": "Our organization, with a collective experience since 1986 in the PCB manufacturing field can offer you a total PCB"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "ISO 9001",
+    "RoHS compliant process"
+   ],
+   "evidence": [
+    {
+     "src": "aboutus-html",
+     "quote": "We have been certified with ISO 9001"
+    },
+    {
+     "src": "aboutus-html",
+     "quote": "PISM, SMOBC, ROHs, ENIG GOLD, HAL & BBT(electrical testing)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "facilities-html",
+     "quote": "ROW: 2. | | TYPES OF PCB | 1TO 6 LAYERS"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-002",
+   "value": 6,
+   "evidence": [
+    {
+     "src": "facilities-html",
+     "quote": "ROW: 2. | | TYPES OF PCB | 1TO 6 LAYERS"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Aluminium metal core PCB (MCPCB)"
+   ],
+   "evidence": [
+    {
+     "src": "aboutus-html",
+     "quote": "on substrate of Glass Epoxy FR4 / CEM1 & MCPCB in thicknesses ranging from 0.2mm to 3.2mm."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-015",
+   "value": 0.2,
+   "evidence": [
+    {
+     "src": "aboutus-html",
+     "quote": "of Glass Epoxy FR4 / CEM1 & MCPCB in thicknesses ranging from 0.2mm to 3.2mm."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-016",
+   "value": 3.2,
+   "evidence": [
+    {
+     "src": "aboutus-html",
+     "quote": "of Glass Epoxy FR4 / CEM1 & MCPCB in thicknesses ranging from 0.2mm to 3.2mm."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-017",
+   "selected": [
+    "3.2 mm"
+   ],
+   "evidence": [
+    {
+     "src": "aboutus-html",
+     "quote": "Glass Epoxy FR4 / CEM1 & MCPCB in thicknesses ranging from 0.2mm to 3.2mm."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-034",
+   "value": 0.3,
+   "evidence": [
+    {
+     "src": "facilities-html",
+     "quote": "ROW: 10. | | MINIMUM HOLE SIZE | 0.3 MM"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "HASL / leaded",
+    "HASL / lead-free",
+    "ENIG (immersion gold)"
+   ],
+   "evidence": [
+    {
+     "src": "facilities-html",
+     "quote": "ROW: 13. | | SURFASE FINISHES | HASL, SMOBC, GOLD PLATING, NICKLE PLATING, CONDUCTIVE CARBON"
+    },
+    {
+     "src": "aboutus-html",
+     "quote": "PISM, SMOBC, ROHs, ENIG GOLD, HAL & BBT(electrical testing)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-090",
+   "selected": [
+    "100% electrical test (flying probe or fixture)",
+    "UL 94V-0 flame rating"
+   ],
+   "evidence": [
+    {
+     "src": "aboutus-html",
+     "quote": "PISM, SMOBC, ROHs, ENIG GOLD, HAL & BBT(electrical testing)"
+    },
+    {
+     "src": "facilities-html",
+     "quote": "ROW: 12. | | FLAMMABILITY | 94V-0"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-001",
+   "selected": [
+    "Fixture / bed-of-nails electrical test"
+   ],
+   "evidence": [
+    {
+     "src": "services-html",
+     "quote": "Test Fixture Design"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

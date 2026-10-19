@@ -1,0 +1,51 @@
+SOURCE: https://www.lioncircuits.com/pcb-manufacturing
+FETCHED: 2026-10-18
+
+PCB Manufacturing Process Explained - LionCircuits
+News: SuperRush now available for our Make in India service (Standard service). Your boards made and dispacthed in 2 days, starting at just ₹2000*
+Try SuperRush
+terms of use
+privacy policy
+design confidentiality
+payment information
+shipping information
+quality assurance
+author incentive program
+iso certificate
+business account
+pcb manufacturing
+The Steps involved PCB Manufacturing
+1. PCB CAM processing:
+The first step is CAM processing of PCB and Generating Gerber files because before the manufacturing starts it is very important to have a design. It acts as a blueprint in the manufacturing process. There are many PCB Designing Tools like EAGLE, KICAD, etc. All the guides on how to generate Gerber files from various Designing Tools is available in our User-Guides.
+2. PCB bare board preparation:
+Once the design is ready we will know the required board area. Bare boards are then cut according to that board area.
+3. Drilling the boards with excellon drill data:
+Holes are drilled on the bare board by locating their exact drill spots. This is done using the Gerber files. These holes are drilled to expose the surface and inner panels of the board.
+4. Plating through the hole:
+Since the holes are drilled in the board there is no way for the current to pass through all the layers, that's when Plating through the hole comes in the picture. Copper is deposited on the inner surfaces of the holes which helps the current to flow through all the layers.
+5. Applying negative circuit patterns on PCB:
+Then using the Gerber files as a blueprint, all the negative circuit patterns are applied on the Printed circuit board using ink.
+6. Copper deposition:
+Copper deposition is an electrochemical process by which Copper is deposited onto the surface of the circuit board to build-up the tracks.
+7. Tin-plating:
+Tin-plating is the process of coating copper traces with layers of tin, which will help in masking copper traces while the circuit board is being etched.
+8. Applying positive patterns on the PCB:
+Then using the Gerber files as a blueprint, all the positive circuit patterns are applied on the Printed circuit board using ink.
+9. Etching:
+PCB Etching is the process of removal of copper in the non-circuit areas and helps in tracing the circuit design on the copper plate. This process is carried out by the use of chemicals to remove unwanted copper.
+10. Tin-Striping:
+During the process of Tin-Stripping, the tin plated on the circuit patterns during the 7th step is removed using the chemicals, so that it does not damage the copper circuit tracks below the tin metal.
+11. Solder mask:
+Solder mask or solder resist is a thin layer of polymer that is applied to the copper traces of a printed circuit board for protection against oxidation. They can be in any color, most commonly used color is Green.
+12. HASL/ENIG:
+They are a type of finish used on printed circuit board. Lead-free plating is done around the holes and the SMD pads. HASL (hot air solder leveling) is the process of silver plating and ENIG (electroless nickel immersion gold) is the process of Gold plating.
+13. Testing:
+Flying probe testing is done on the printed circuit boards for their electrical inspection i.e., a test of analog components, signature analysis, and open circuits.
+14. Silkscreen:
+Silkscreen, also known as Legend printing, is the process of labeling the components, test points, PCB part numbers, warning Signals, etc. to identify the layers and components.
+15. CNC routing of PCB:
+CNC (computer numerical control) router is a computer-controlled cutting machine which helps to cut the several printed circuit boards from a single panel in the required shape.
+16. De-panelization of the boards and Packing:
+After the CNC routing, the boards are de-panelized from the panel and are packed for the shipping.
+17. Shipping preparation and dispatch:
+Then the PCB(s) are shipped and the shipping details are also provided to track the order. And finally, the package reaches its destination.

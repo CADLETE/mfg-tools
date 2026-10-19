@@ -1,0 +1,1204 @@
+{
+ "supplier": {
+  "id": "ark-circuitry-ventures",
+  "name": "ARK Circuitry Ventures",
+  "basis": "extracted",
+  "website": "https://arkcircuits.com",
+  "comment": null,
+  "sources": {
+   "2022-10-27": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e8c9818ff014a357875a45ab55a59f8ccf1c7233b0bc071c6e807f7cd87ae280",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://arkcircuits.com/2022/10/27/"
+   },
+   "2022-10": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f91f8b93197135450a8279db0e5ab05675e56d6fc607a6312d5eabeaefdadb3b",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://arkcircuits.com/2022/10/"
+   },
+   "2022-11-04": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "62ab541079d00b8342a7840252ebd7dcb8989ec3c6effe6ade30a333d6887506",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://arkcircuits.com/2022/11/04/"
+   },
+   "2022-11-12": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b807c275823d8e466de65c2e9a6cb70ed1ad2dcfc1814f705e04ad28edddd46a",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://arkcircuits.com/2022/11/12/"
+   },
+   "2022-11-24": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3b59f6382432ed33585c3ffad8103de54f713d56e7092e96d94c5d0c90da3830",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://arkcircuits.com/2022/11/24/"
+   },
+   "2022-11": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f8ce6af4702ddbaa6d61658ae5cce72542bb7159bb6569e4d9b3ae121fd1b61c",
+    "status": 200,
+    "textLines": 14,
+    "url": "https://arkcircuits.com/2022/11/"
+   },
+   "2022-12-10": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bf90cf2bed1cae4e1bc5a3b94c20b09b9cb5962326847533f73c1bcd7419b2b8",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://arkcircuits.com/2022/12/10/"
+   },
+   "2022-12-21": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ee46e116a63c39cd36791c7d007efca091b0763683e7750e35b53a46a8074726",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://arkcircuits.com/2022/12/21/"
+   },
+   "2022-12": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6ef8308790ba9f298b5ac1a4b583c9623e292b60a7161e058603be98b9515754",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://arkcircuits.com/2022/12/"
+   },
+   "2023-01-05": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1a623a78ffb8a77735b67d3c7cb05248f1463130eff7f3de0b34f9e47c8b670f",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://arkcircuits.com/2023/01/05/"
+   },
+   "2023-01": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "deace4d9477ea95ba448df33f62eeb8b891516dd74f1f3b387b384c618d64c90",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://arkcircuits.com/2023/01/"
+   },
+   "2023-02-02": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "40842b77502b261982d34f6cec0cd2f63fafc5bb9829d9bd228a30678a7f3760",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://arkcircuits.com/2023/02/02/"
+   },
+   "2023-02-09": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1e677f39ed66f7e99c7188ab4bdc4157ec7f679ebf76c19d5c5b336a2d744465",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://arkcircuits.com/2023/02/09/"
+   },
+   "2023-02-17": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c05f3eb1bc768d32b47d5a34e5c898b93c5eaee6f8fc479a7af51a62847ef882",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://arkcircuits.com/2023/02/17/"
+   },
+   "2023-02": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "35dbfaff9e6deef666b31796009c8c0c6bb74782e6c07292c6ac57cb5467d010",
+    "status": 200,
+    "textLines": 14,
+    "url": "https://arkcircuits.com/2023/02/"
+   },
+   "2023-05-15": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b86db62ea896e55fc46278e631a9efbb40988067fa84f609d9578c06aad23b9c",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://arkcircuits.com/2023/05/15/"
+   },
+   "2023-05-31": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "97bded2f07162ed4d5d09b8c3177a827eea9b3620c0fc2fa65ad736e6774bb24",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://arkcircuits.com/2023/05/31/"
+   },
+   "2023-05": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ae4b52d17055201b47e1d93ab18cb0457491196175eba46af38509150db2633d",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://arkcircuits.com/2023/05/"
+   },
+   "2023-06-18": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0a387b43d2a5cba5bc6e8b3f39dbbe4e238d6fa3011af477f7bc094b5d397ea1",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://arkcircuits.com/2023/06/18/"
+   },
+   "2023-06": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6ddaf922a4ec00982b558c72be5182c47ab6efe5df82b58abba0089965e5f637",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://arkcircuits.com/2023/06/"
+   },
+   "2024-01-12": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8a9188de32f56d86b5311074e88f517e789b81a7296f83e2e7dd26fd6d7ee8a6",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://arkcircuits.com/2024/01/12/"
+   },
+   "2024-01": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "233ddbb34306475910ca88296775c61978c5c01cc4e7eab371313525ec1843e5",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://arkcircuits.com/2024/01/"
+   },
+   "2024-02-13": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "213202c64ecd19d2c1629f7e3ca470b2ff908714f1c38161d6624bc74ac8f643",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://arkcircuits.com/2024/02/13/"
+   },
+   "2024-02-15": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "308f0a1bb18520f8cf41bf6409109ea9cf7faf8f23df2283ef259635a70599b3",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://arkcircuits.com/2024/02/15/"
+   },
+   "2024-02-20": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d407c18cadd27dbaafd71d25c25173fda45791dd9b20a0310d3fba9919bd081d",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://arkcircuits.com/2024/02/20/"
+   },
+   "2024-02": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "36ea785fbe450c2b4aaaeb781b4dec303f63b524dcb167e99fb91b948375924c",
+    "status": 200,
+    "textLines": 14,
+    "url": "https://arkcircuits.com/2024/02/"
+   },
+   "2024-03-09": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bdd42888b1b0d307f4416fda5087fcc88fa8cf18128d73235b381efd7cdc0b1c",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://arkcircuits.com/2024/03/09/"
+   },
+   "2024-03-21": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8b483800aa95f5ede7a8bf5ddaa98ec1ef171f284151bfe6d727c8dffa1f4934",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://arkcircuits.com/2024/03/21/"
+   },
+   "2024-03": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "050cb7c3ba2e1a3760f414ac650ca8cca374e484b8f58db9365549f301185f2b",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://arkcircuits.com/2024/03/"
+   },
+   "2024-04-16": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9a2eec5e19c7670e7fe0a5887577d378115b53feead1b65ce60061033dbac504",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://arkcircuits.com/2024/04/16/"
+   },
+   "2024-04-27": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "55ea331f59c4c0bf2ff7a816f30be11e944194465a9aa1523d84911e428bfb47",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://arkcircuits.com/2024/04/27/"
+   },
+   "2024-04": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c7fae7d2dffe9bfd2f0f30ce507e01ed9f0da10dece2b61f77fa9132d529d362",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://arkcircuits.com/2024/04/"
+   },
+   "2024-05-20": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "26b225e535e4a66c778f5f2765d2c454105f2d9031b13cd8b19cb01349faad24",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://arkcircuits.com/2024/05/20/"
+   },
+   "2024-05": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6fcc9415c2a1cec3f91d7893f037c2773ae09b3d4ce71f23f4be9a943b079a1a",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://arkcircuits.com/2024/05/"
+   },
+   "2024-06-07": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "da2948264965da2bb55acd0d4bffc64c64eedfc11e8b6b250ef3598993baad23",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://arkcircuits.com/2024/06/07/"
+   },
+   "2024-06": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ed66892f39abdcd35edc2d3a5fc9205fd360fe0e31a42f991a0d4a0e2b574cb3",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://arkcircuits.com/2024/06/"
+   },
+   "2024-07-01": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "040c1794e658885e2b68299bc766b51a18eaf70e475a03bea9ad9b645c86c959",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://arkcircuits.com/2024/07/01/"
+   },
+   "2024-07-05": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "727764ed7c001ad3530d29e4b64fb48a9a5ff943cec46cefb125d595b2512106",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://arkcircuits.com/2024/07/05/"
+   },
+   "2024-07-23": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e33ecd3e21b4aa77a535affad76ddd67ff59eb7f807fed232ca5bfc2f622e6ed",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://arkcircuits.com/2024/07/23/"
+   },
+   "2024-07": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "de9e112d1519100b322fb5567555f5298e2d3e8852ae381d6d65867dc9d828ee",
+    "status": 200,
+    "textLines": 14,
+    "url": "https://arkcircuits.com/2024/07/"
+   },
+   "2024-08-08": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b4eba4fa9cb207d6c44dfbb35b794d19f2727913739d322994394e40805f99dd",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://arkcircuits.com/2024/08/08/"
+   },
+   "2024-08-28": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "eb38d812505028831d120036a13766f826bcfd83a58a8a867ca7daa8eb710497",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://arkcircuits.com/2024/08/28/"
+   },
+   "2024-08": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f7d3a9cf0891ae88e6a8441c89e8c1b98376790b1992bef2ac8d4076e9df4639",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://arkcircuits.com/2024/08/"
+   },
+   "2024-09-03": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "917da58fdbe44d2bd9a92e0388b929584e8eedfff207a7c135b88e2280a8bfb6",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://arkcircuits.com/2024/09/03/"
+   },
+   "2024-09": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "dfc6b110ef95d9e1974bd0ae61ab34625b9deb22361f76f9ecd7f49cf74171bf",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://arkcircuits.com/2024/09/"
+   },
+   "2024-10-18": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3d9b1fb08f3fbe1e3fd1d12d5091ec5e7c5bbd5fa5c7f49e63006ae21cbba3e8",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://arkcircuits.com/2024/10/18/"
+   },
+   "2024-10": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a8f857122376fe756b78de0943c19a11def51fdbf3a7bfb82ec5fcc32565cd86",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://arkcircuits.com/2024/10/"
+   },
+   "2024-12-10": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fc769aefc9aa38a097b66cef07bacd9ba60148ce7223f9f8304a4c5b199f8512",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://arkcircuits.com/2024/12/10/"
+   },
+   "2024-12-19": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5ecda671cca518b5ed8804a73447f61085505f5764351986cfa8d3e47f07f3eb",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://arkcircuits.com/2024/12/19/"
+   },
+   "2024-12": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fbaf53dc45e28e47f72438ae1070a875b879a4e07d7c0d6004ca51ebc24de934",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://arkcircuits.com/2024/12/"
+   },
+   "2025-01-08": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c3d38107f7aeee9a43bf8efa5802533289431ba2773be55fc1f5747a98fcf93a",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://arkcircuits.com/2025/01/08/"
+   },
+   "2025-01-18": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "db93585615705e29537cb2cc7fcfdf125b57273b6baceb01176b9bba3efa408e",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://arkcircuits.com/2025/01/18/"
+   },
+   "2025-01": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d67da39caf8389e5154a8c09f959d8d2d1d1c7cdb2bfc40ed87c9822a3c26ec9",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://arkcircuits.com/2025/01/"
+   },
+   "about-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c84a7bd921d87f36b6666e5241a70a9fc2e3a6c227aec433c93916396a6b9387",
+    "status": 200,
+    "textLines": 42,
+    "url": "https://arkcircuits.com/about-us/"
+   },
+   "blog-boosting-pcb-reliability-the-critical-role-of-advanced-materials": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9ca10d7a8b36b66500e03f26673726fbf14b671ddbdfb396cb638ca6d7114f18",
+    "status": 200,
+    "textLines": 45,
+    "url": "https://arkcircuits.com/blog/boosting-pcb-reliability-the-critical-role-of-advanced-materials/"
+   },
+   "blog-component-analysis-electronics-reverse-engineering": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e2fa320fc9835292082e4a4c2f5e61f8a2a77f8038d6950fe90c328a7ac0b8c8",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://arkcircuits.com/blog/component-analysis-electronics-reverse-engineering/"
+   },
+   "blog-emerging-technologies-in-pcb-manufacturing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b99d09ce50636e806387b330dc50167211c0439e5474cbbb6a35d672dcc59c6d",
+    "status": 200,
+    "textLines": 41,
+    "url": "https://arkcircuits.com/blog/emerging-technologies-in-pcb-manufacturing/"
+   },
+   "blog-exploring-the-intricate-journey-of-pcb-production-from-design-to-": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c5dec93cd59fa0acc3ff5faa8b6e4595e45ef468191bc69d819ddcd8653596b6",
+    "status": 200,
+    "textLines": 36,
+    "url": "https://arkcircuits.com/blog/exploring-the-intricate-journey-of-pcb-production-from-design-to-testing/"
+   },
+   "blog-how-ems-drives-efficient-scaling-for-electronics-companies": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cb2975f1d120528f001b70e2f791dadaef8b5f3bfa11720829c867f188c93fea",
+    "status": 200,
+    "textLines": 57,
+    "url": "https://arkcircuits.com/blog/how-ems-drives-efficient-scaling-for-electronics-companies/"
+   },
+   "blog-how-to-choose-the-right-electronics-manufacturing-partner": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e6782e56d053b2782305fb8d738d7d78792c2a1e7677fa21b9201b50acf3db55",
+    "status": 200,
+    "textLines": 52,
+    "url": "https://arkcircuits.com/blog/how-to-choose-the-right-electronics-manufacturing-partner/"
+   },
+   "blog-how-turnkey-solutions-accelerate-product-time-to-market": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4bf2586ce7a09336a560a8bdac3b7ff85a5da09d7f30ef527f6c5840f4a2167e",
+    "status": 200,
+    "textLines": 41,
+    "url": "https://arkcircuits.com/blog/how-turnkey-solutions-accelerate-product-time-to-market/"
+   },
+   "blog-impact-of-smt-on-modern-pcb-design": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "aa87f8dc83ad80835304335c03e4ae966118d55ece24c47563f4b7f0b982e00c",
+    "status": 200,
+    "textLines": 42,
+    "url": "https://arkcircuits.com/blog/impact-of-smt-on-modern-pcb-design/"
+   },
+   "blog-industry-4-0-iot-adaptable-pcbs-power-innovation-in-emerging-mark": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ff9b4ebf23dd8e071005ff476cf8032bc68e3877d535520ab2d6704a3da28cd3",
+    "status": 200,
+    "textLines": 64,
+    "url": "https://arkcircuits.com/blog/industry-4-0-iot-adaptable-pcbs-power-innovation-in-emerging-markets/"
+   },
+   "blog-innovating-security-cutting-edge-pcb-solutions-for-advanced-secur": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8b90cf2cfb68d3526921346b83a4c55c31b0920d2998a77fd6e8e0a83a390922",
+    "status": 200,
+    "textLines": 36,
+    "url": "https://arkcircuits.com/blog/innovating-security-cutting-edge-pcb-solutions-for-advanced-security-systems/"
+   },
+   "blog-mastering-pcb-prototyping-building-next-gen-iot-devices": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e5e5590ad9f853dbea4ec8bc69171bdfc8b21cbf222bbf8cf8e582de1e25f5d5",
+    "status": 200,
+    "textLines": 36,
+    "url": "https://arkcircuits.com/blog/mastering-pcb-prototyping-building-next-gen-iot-devices/"
+   },
+   "blog-maximizing-pcb-quality-automated-optical-inspection-aoi-benefits-": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c8093bfcf59cfbb663d5809dbdf00bc3a7f122d04f9efb4709c045a4567bc19d",
+    "status": 200,
+    "textLines": 56,
+    "url": "https://arkcircuits.com/blog/maximizing-pcb-quality-automated-optical-inspection-aoi-benefits-challenges/"
+   },
+   "blog-medical-electronics-revolution-pcbs-driving-advances-in-healthcar": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "780532a157d00ff54265bd3e7a7c4c6c5b9216bd160a9d17e9c53da42c75376e",
+    "status": 200,
+    "textLines": 56,
+    "url": "https://arkcircuits.com/blog/medical-electronics-revolution-pcbs-driving-advances-in-healthcare/"
+   },
+   "blog-overcoming-challenges-in-high-frequency-pcb-manufacturing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2bf2905ce17332cafdd6e01a154a7914dc1e7e9a9ce895429ad1e8b2414dddb9",
+    "status": 200,
+    "textLines": 59,
+    "url": "https://arkcircuits.com/blog/overcoming-challenges-in-high-frequency-pcb-manufacturing/"
+   },
+   "blog-re-engineering-for-competitive-advantage": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "70760ad44717bd64a926861df87d055522373427f7b7eb16107e0a1afe497e49",
+    "status": 200,
+    "textLines": 58,
+    "url": "https://arkcircuits.com/blog/re-engineering-for-competitive-advantage/"
+   },
+   "blog-revolutionizing-electronics-reverse-engineering-ai-automation-and": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2b40f704654f113b28bf7915163a061098dc4152657bd24402c821f4e26ed7df",
+    "status": 200,
+    "textLines": 45,
+    "url": "https://arkcircuits.com/blog/revolutionizing-electronics-reverse-engineering-ai-automation-and-industry-4-0/"
+   },
+   "blog-the-benefits-of-high-quality-pcbs-in-medical-devices": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "eb16d7079c57407a74bd6009dc8683ad6a4f0e8e563dc4f00715566a99a136c5",
+    "status": 200,
+    "textLines": 38,
+    "url": "https://arkcircuits.com/blog/the-benefits-of-high-quality-pcbs-in-medical-devices/"
+   },
+   "blog-tiny-tech-big-impact-pcbs-in-medical-devices": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d35d19f51274fcfe5d233d4b97fe9a387381cbd610d1c334d16dc6c5a5f85176",
+    "status": 200,
+    "textLines": 37,
+    "url": "https://arkcircuits.com/blog/tiny-tech-big-impact-pcbs-in-medical-devices/"
+   },
+   "blog-unlocking-the-potential-of-high-density-interconnects-hdi-in-pcb-": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "dd654ad562245c02077c4b0c3c3c886a35115cbe45468efe221dd96fcaac05ad",
+    "status": 200,
+    "textLines": 53,
+    "url": "https://arkcircuits.com/blog/unlocking-the-potential-of-high-density-interconnects-hdi-in-pcb-design/"
+   },
+   "blog-why-smt-is-superior-to-through-hole": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9eade7971b37b0e7c9e1a367fc2ab9a5eebd7ad9c9588b983be09768c91b23c0",
+    "status": 200,
+    "textLines": 42,
+    "url": "https://arkcircuits.com/blog/why-smt-is-superior-to-through-hole/"
+   },
+   "blogs-15-challenges-in-the-electronics-manufacturing-process": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f2da5739e989bad39e26d399e2a2a010d3ff9c4e1c0553e6df8bc2d9cb518dd0",
+    "status": 200,
+    "textLines": 54,
+    "url": "https://arkcircuits.com/blogs/15-challenges-in-the-electronics-manufacturing-process/"
+   },
+   "blogs-build-prototypes-pcb-pcba-manual-soldering": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fe39b3bd9ed032d9b42e94bc873dabf22447c2ea599343715ff100943ea59c86",
+    "status": 200,
+    "textLines": 61,
+    "url": "https://arkcircuits.com/blogs/build-prototypes-pcb-pcba-manual-soldering/"
+   },
+   "blogs-how-do-you-choose-the-right-testing-method-for-you-printed-circu": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "15e47d258929b336097e08786d3ada35d90d5522139e897b81f558b5f2e34548",
+    "status": 200,
+    "textLines": 54,
+    "url": "https://arkcircuits.com/blogs/how-do-you-choose-the-right-testing-method-for-you-printed-circuit-board-pcb/"
+   },
+   "blogs-how-prototypes-identify-and-formulate-the-design-of-a-product": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "55f2a91fad3c0b0c8959e983db1cf8c04ee74469f6d06ec0027363cc438fa774",
+    "status": 200,
+    "textLines": 65,
+    "url": "https://arkcircuits.com/blogs/how-prototypes-identify-and-formulate-the-design-of-a-product/"
+   },
+   "blogs-how-to-effectively-run-a-functional-test-on-a-pcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7186a1968f6c3cc681a3175a032cad07e1e99649959a0ea0f2530c770a11f010",
+    "status": 200,
+    "textLines": 71,
+    "url": "https://arkcircuits.com/blogs/how-to-effectively-run-a-functional-test-on-a-pcb/"
+   },
+   "blogs-importance-of-the-cleaning-process-in-pcb-manufacturing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "63c05055e734a9ece6ad54ab1d524d3243a4cd29d1293ebaab134b15e169f505",
+    "status": 200,
+    "textLines": 60,
+    "url": "https://arkcircuits.com/blogs/importance-of-the-cleaning-process-in-pcb-manufacturing/"
+   },
+   "blogs-is-bom-identification-for-electronics-designers-important": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d698f56e7d0f5634c3f32723efcbbbeabfb342d3e74a1643b3f78b18ee1ee6b5",
+    "status": 200,
+    "textLines": 55,
+    "url": "https://arkcircuits.com/blogs/is-bom-identification-for-electronics-designers-important/"
+   },
+   "blogs-is-enig-coating-the-game-changer-for-pcb-boards-ef-bf-bc": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f499bfb8dcc6f77d8367510f4cd21c0fc1825b55f7f33add2c49114c7de7f052",
+    "status": 200,
+    "textLines": 50,
+    "url": "https://arkcircuits.com/blogs/is-enig-coating-the-game-changer-for-pcb-boards-%ef%bf%bc/"
+   },
+   "blogs-pcb-vias": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4ad0062d496782880496b00437e21687d637d33ef1d5aba5b4185cb240bda1db",
+    "status": 200,
+    "textLines": 50,
+    "url": "https://arkcircuits.com/blogs/pcb-vias/"
+   },
+   "blogs-reverse-engineering-13-ways-to-constructively-use-it-in-rd": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3b77cf38ba0d84e56c688411dd486bb92f3ee170fefae1c85c844fbbd05a10b1",
+    "status": 200,
+    "textLines": 66,
+    "url": "https://arkcircuits.com/blogs/reverse-engineering-13-ways-to-constructively-use-it-in-rd/"
+   },
+   "blogs-reverse-engineering-a-comprehensive-guide": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "902940c05f7651e3b9df2b538394b438a76f9e9784fcdb699706141597f7bb25",
+    "status": 200,
+    "textLines": 55,
+    "url": "https://arkcircuits.com/blogs/reverse-engineering-a-comprehensive-guide/"
+   },
+   "blogs-robust-supply-chain-in-ems-manufacturing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "76a537cfc0e933a6bfa6722f0b3cc23792b0b12cf5d41f580f6b52c76d7338a7",
+    "status": 200,
+    "textLines": 64,
+    "url": "https://arkcircuits.com/blogs/robust-supply-chain-in-ems-manufacturing/"
+   },
+   "blogs-the-process-of-a-small-run-smt-production": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c0f477431a97c7c45cdf58443666384058bb83ca03a3529dc490844803ea49f1",
+    "status": 200,
+    "textLines": 37,
+    "url": "https://arkcircuits.com/blogs/the-process-of-a-small-run-smt-production/"
+   },
+   "blogs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5305e63bb182a1f133b1c3dd8805e4ef90f5d6f35bfb835d14ef6c81945f6e44",
+    "status": 200,
+    "textLines": 257,
+    "url": "https://arkcircuits.com/blogs/"
+   },
+   "capabilities": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "38a43c6e8f001a4a74435ec64cf09cd3921924e4291ad317ac298c99a2bc8584",
+    "status": 200,
+    "textLines": 119,
+    "url": "https://arkcircuits.com/capabilities/"
+   },
+   "component-sourcing-and-procurement": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "63c28e23cef7f16090823ca4ebc750cdc8263b9172d3db0b74c19c5b49f2fca2",
+    "status": 200,
+    "textLines": 19,
+    "url": "https://arkcircuits.com/component-sourcing-and-procurement/"
+   },
+   "contact": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3489b2114c37f4ac4c789e4e2909948896002193c4788351bd6fde3f9c1a5f00",
+    "status": 200,
+    "textLines": 19,
+    "url": "https://arkcircuits.com/contact/"
+   },
+   "electro-mechanical-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "94918c06e0f7ca8b9f58bd4242edd1beabf932271ee449d774a4182d6c37f915",
+    "status": 200,
+    "textLines": 30,
+    "url": "https://arkcircuits.com/electro-mechanical-assembly/"
+   },
+   "electronic-contract-manufacturing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "839ecf8500747e43fe0e461d3d6ef68923039454ff8b479f9b470ea1a1db00c7",
+    "status": 200,
+    "textLines": 72,
+    "url": "https://arkcircuits.com/electronic-contract-manufacturing/"
+   },
+   "home-mailpoet-page-captcha": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "1cea675d9ed1d0b4f10601c90f64cfa202254443336ae4220c524fb5b24e3774",
+    "status": 200,
+    "textLines": 121,
+    "url": "https://arkcircuits.com/?mailpoet_page=captcha"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "950120dce9a6fea5625f502ad4ac758610ffa7e8045c40665bb14d6800d83e40",
+    "status": 200,
+    "textLines": 78,
+    "url": "https://arkcircuits.com/blogs/technological-revolution-and-its-impact-on-electronics-manufacturing-services"
+   },
+   "market-served-page": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "597ab27f8762e6448cb12f7abe6460a9c47600b6526b28681d0bd3f9d9f675ee",
+    "status": 200,
+    "textLines": 50,
+    "url": "https://arkcircuits.com/market-served-page/"
+   },
+   "newsletter": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "3173a8091b6f324e2f3465c13bb8cf07fa00d1a1fc689c582d49ce5df8691ffa",
+    "status": 200,
+    "textLines": 121,
+    "url": "https://arkcircuits.com/newsletter/"
+   },
+   "pcb-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bd012e5637a8a21589a4454b60be12c69c64d6334e8758bf03191a79588625e2",
+    "status": 200,
+    "textLines": 28,
+    "url": "https://arkcircuits.com/pcb-assembly/"
+   },
+   "prototyping": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "dbfe31371d15a25e998987e30f5c4b43a96888623d01c5e0ba654549ad26b660",
+    "status": 200,
+    "textLines": 29,
+    "url": "https://arkcircuits.com/prototyping/"
+   },
+   "smt-pcb-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "46d2272687796df38d639bef7fab61954c730142176ed0c069e89da7f6ae0595",
+    "status": 200,
+    "textLines": 26,
+    "url": "https://arkcircuits.com/smt-pcb-assembly/"
+   },
+   "through-hole-pcb-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "221dca31ead0a3040f24326fa7a333288962465d5edc8bcc21acaaff480e7aa3",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://arkcircuits.com/through-hole-pcb-assembly/"
+   },
+   "turnkey-manufacturing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3ff5446a0a831a79f1c1e5e44a2959cff50d49af0aefb34bde7cdc89923483db",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://arkcircuits.com/turnkey-manufacturing/"
+   },
+   "wp-login-php": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "69e24be248924391989538697dc08b0707d2efb4d8a012f4356e6ccaca134c61",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://arkcircuits.com/wp-login.php"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "SMT double-sided",
+   "Through-hole (THT) assembly",
+   "Mixed SMT + THT",
+   "Hand soldering / manual wire soldering",
+   "Flex PCB assembly"
+  ],
+  "ASM-015": "01005",
+  "ASM-016": [
+   "01005 package supported",
+   "QFN / DFN",
+   "QFP / TQFP / LQFP"
+  ],
+  "ASM-018": 0.3,
+  "ASM-031": [
+   "ESD-controlled production area"
+  ],
+  "ASM-032": [
+   "MCU programming / firmware flashing",
+   "Serial number / label marking",
+   "Box build / enclosure and cable harness integration"
+  ],
+  "ASM-035": [
+   "Cable and wire harness assembly"
+  ],
+  "CO-021": [
+   "RoHS compliant process",
+   "REACH compliant"
+  ],
+  "FAB-005": [
+   "Rogers / PTFE high-frequency laminates",
+   "Aluminium metal core PCB (MCPCB)",
+   "Polyimide flex PCB",
+   "Rigid-flex PCB"
+  ],
+  "FAB-015": 0.4,
+  "FAB-016": 1.6,
+  "FAB-017": [
+   "0.4 mm",
+   "1.6 mm"
+  ],
+  "FAB-024": [
+   "Controlled impedance"
+  ],
+  "FAB-050": [
+   "Blind vias",
+   "Laser microvias"
+  ],
+  "FAB-055": [
+   "ENIG (immersion gold)"
+  ],
+  "QA-001": [
+   "Impedance test (TDR)"
+  ],
+  "QA-002": [
+   "Automated optical inspection (AOI)",
+   "2D X-ray inspection",
+   "Functional test (FCT)",
+   "Burn-in / thermal cycling",
+   "Manual visual inspection under magnification"
+  ],
+  "QA-003": [
+   "Serial number traceability for every board"
+  ],
+  "SRC-001": [
+   "Turnkey (you buy all components)",
+   "Partial turnkey (you buy some / customer supplies some)"
+  ],
+  "SRC-007": [
+   "Digi-Key",
+   "Mouser"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "2022-10-27",
+     "quote": "Well, a printed circuit board assembly or PCBA is essential to an electronic device’s functioning."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "2022-10-27",
+     "quote": "The process of a small run SMT Production"
+    },
+    {
+     "src": "about-us",
+     "quote": "Whether it is SMT or through hole or mixed technology for single or double-sided boards, tailor-make boards to meet client requirements."
+    },
+    {
+     "src": "2022-11-12",
+     "quote": "through a volley of discussions, we decided to use a combination of through-hole and surface-mount components that were to be manually soldered on"
+    },
+    {
+     "src": "2023-02-09",
+     "quote": "Using both SMT and through-hole technology we manufactured the PCBs."
+    },
+    {
+     "src": "2022-10-27",
+     "quote": "Stencils eliminate any inconsistencies that may arise from a hand-soldering SMD (surface mount device)."
+    },
+    {
+     "src": "smt-pcb-assembly",
+     "quote": "density on a single board, Surface Mount Technology is the most flexible assembly process would be the best choice."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electro-mechanical-assembly",
+     "quote": "high-speed, precision machines, we can process components down to 01005 and fine pitch down to 0.3mm (BGA, QFN, QFP)."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electro-mechanical-assembly",
+     "quote": "high-speed, precision machines, we can process components down to 01005 and fine pitch down to 0.3mm (BGA, QFN, QFP)."
+    },
+    {
+     "src": "electro-mechanical-assembly",
+     "quote": "process components down to 01005 and fine pitch down to 0.3mm (BGA, QFN, QFP)."
+    },
+    {
+     "src": "electro-mechanical-assembly",
+     "quote": "components down to 01005 and fine pitch down to 0.3mm (BGA, QFN, QFP)."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-018": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electro-mechanical-assembly",
+     "quote": "precision machines, we can process components down to 01005 and fine pitch down to 0.3mm (BGA, QFN, QFP)."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-031": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "2022-10-27",
+     "quote": "of the boards.Finally, the PCBs are individually packed in ESD-safe packaging covers along with a small pack of desiccant to keep"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "2023-02-09",
+     "quote": "Moreover, prototypes can project costs, technical specifications and programming glitches."
+    },
+    {
+     "src": "2022-11-24",
+     "quote": "they can put out in the market, sell to a buyer(s) or as a white label product (a product sold under names of several buyers)."
+    },
+    {
+     "src": "2022-11-12",
+     "quote": "step-by-step guide to manufacturing small batches of box builds."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-035": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electro-mechanical-assembly",
+     "quote": "displacement, and other complex electrical systems and routing cable and wire harness assemblies into a single box build enclosure."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "2023-05-31",
+     "quote": "CE and ROHS certified or not?"
+    },
+    {
+     "src": "2024-02-15",
+     "quote": "Affordable, miniaturized diagnostic tools powered by PCBs can reach remote areas with limited medical infrastructure."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "2024-08-08",
+     "quote": "Overcoming Challenges in High-Frequency PCB Manufacturing"
+    },
+    {
+     "src": "2024-08-28",
+     "quote": "Materials such as FR-4 (flame-retardant) and metal-core PCBs provide the necessary mechanical strength to withstand these"
+    },
+    {
+     "src": "2024-08-28",
+     "quote": "Advanced materials like PTFE (Teflon) and polyimide are used in PCBs for their excellent moisture resistance, preventing"
+    },
+    {
+     "src": "2025-01-18",
+     "quote": "Flexible and Rigid-Flex PCBsFlexible and rigid-flex PCBs are transforming design"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "We manufacture PCBs ranging from 0.4mm to 1.6mm in thickness with custom size length and width."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "We manufacture PCBs ranging from 0.4mm to 1.6mm in thickness with custom size length and width."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-017": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "We manufacture PCBs ranging from 0.4mm to 1.6mm in thickness with custom size length and width."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "2024-08-08",
+     "quote": "Implement precise impedance control during the design phase and employ techniques like"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-050": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "2024-01-12",
+     "quote": "Understanding PCB Vias: Blind Vias vs."
+    },
+    {
+     "src": "2024-07-23",
+     "quote": "Unlocking the Potential of High-Density Interconnects (HDI) in PCB Design"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "2023-06-18",
+     "quote": "Is ENIG the Game-Changer for PCB Boards?"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "2024-08-08",
+     "quote": "testing protocols, including time-domain reflectometry (TDR), vector network analysis (VNA), and thermal imaging."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "2022-11-04",
+     "quote": "to check the functionality, durability and accuracy of the system : automated optical inspection, X-ray Inspection and burn-in test."
+    },
+    {
+     "src": "2022-10-27",
+     "quote": "Once the PCB is ready, it undergoes multiple inspections (microscope, X-ray and burn-in tests) to maintain the quality, durability and"
+    },
+    {
+     "src": "2023-02-17",
+     "quote": "How to Effectively run a Functional Test on a PCB?"
+    },
+    {
+     "src": "2022-10-27",
+     "quote": "is ready, it undergoes multiple inspections (microscope, X-ray and burn-in tests) to maintain the quality, durability and functionality of the"
+    },
+    {
+     "src": "2024-10-18",
+     "quote": "It combines high-speed, high-precision visual inspection to identify defects, ensuring that PCBs meet stringent quality"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-003": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "2025-01-08",
+     "quote": "Traceability in production."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "2024-12-19",
+     "quote": "How Turnkey Solutions Accelerate Product Time-to-Market"
+    },
+    {
+     "src": "turnkey-manufacturing",
+     "quote": "We are flexible in providing full or partial turnkey services."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-007": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "2023-05-31",
+     "quote": "raw materials or components from trusted sources like Mouser and DigiKey."
+    },
+    {
+     "src": "2023-05-31",
+     "quote": "we procure raw materials or components from trusted sources like Mouser and DigiKey."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

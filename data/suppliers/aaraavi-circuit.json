@@ -1,0 +1,219 @@
+{
+ "supplier": {
+  "id": "aaraavi-circuit",
+  "name": "Aaraavi Circuit",
+  "basis": "extracted",
+  "website": "https://www.aaraavicircuit.com",
+  "comment": null,
+  "sources": {
+   "aluminium-clad-pcb-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "771e6f769c7e93b919ec0b05d0994e85c859eec638b01af289938003c8f6e75c",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://www.aaraavicircuit.com/aluminium-clad-pcb.html"
+   },
+   "company-profile-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "51157fcc8493db752d2c5fac04c713c80e89f9ee1e1152a424ce615f2bfd13ba",
+    "status": 200,
+    "textLines": 21,
+    "url": "https://www.aaraavicircuit.com/company-profile.html"
+   },
+   "contact-php": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d1dfad309e876c2b040f915187bb194d616beaf92a73b37007900f97ca889369",
+    "status": 200,
+    "textLines": 15,
+    "url": "https://www.aaraavicircuit.com/contact.php"
+   },
+   "double-sided-pcb-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4f066d274652a974b18e1c6b280a2dfad9f66e64326718364381d3d772c89b42",
+    "status": 200,
+    "textLines": 7,
+    "url": "https://www.aaraavicircuit.com/double-sided-pcb.html"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cde67770a525fd4f302a35d68ec6135568a84853f530d9c693cbba3f9a600ece",
+    "status": 200,
+    "textLines": 46,
+    "url": "http://www.aaraavicircuit.com/pcb-capabilities.html"
+   },
+   "multi-layer-pcb-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "35cb051a65d3802b1817ce5a43e4d549f6a26f8a232505f5d394f769e9c32ec8",
+    "status": 200,
+    "textLines": 7,
+    "url": "https://www.aaraavicircuit.com/multi-layer-pcb.html"
+   },
+   "pcb-capabilities-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "424c040158ce3e545aaccc11f55915ccf0f045ec5f8b2ef8332ed26b37a4a040",
+    "status": 200,
+    "textLines": 31,
+    "url": "https://www.aaraavicircuit.com/pcb-capabilities.html"
+   },
+   "quality-assurance-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7302c03c436b081c1f2579a80089bb768e6ddf813f10c616dafc0cf083899a61",
+    "status": 200,
+    "textLines": 6,
+    "url": "https://www.aaraavicircuit.com/quality-assurance.html"
+   },
+   "single-sided-pcb-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f63e6c0c3df2d2c4a0fa2d3210defa423ca116419a92fe48d2cc00885c2d9d56",
+    "status": 200,
+    "textLines": 7,
+    "url": "https://www.aaraavicircuit.com/single-sided-pcb.html"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "CO-004": 2015,
+  "FAB-001": 1,
+  "FAB-005": [
+   "Aluminium metal core PCB (MCPCB)"
+  ],
+  "FAB-020": [
+   "1 oz",
+   "3 oz"
+  ],
+  "FAB-022": 3.0,
+  "FAB-024": [
+   "Carbon ink / carbon contacts"
+  ],
+  "FAB-034": 0.4,
+  "FAB-058": [
+   "green",
+   "black",
+   "blue",
+   "red",
+   "white"
+  ],
+  "FAB-082": [
+   "V-score (V-cut) offered"
+  ],
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)"
+  ]
+ },
+ "detail": {
+  "CO-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "company-profile-html",
+     "quote": "Established in the year 2015 at Gandhinagar, Gujarat from India, we “Aaraavi Circuit” is a"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "company-profile-html",
+     "quote": "of a wide range of Circuit Boards, Printed Circuit Boards (PCBs), Single Sided PCB, Double Sided PCB-PTH/NON PTH, Alluminium Clad PCB, Multi Layer"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "aluminium-clad-pcb-html",
+     "quote": "Aluminium Clad PCB Manufacturer and Supplier in Gandhinagar at Gujarat - Aaraavi"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-020": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-capabilities-html",
+     "quote": "ROW: Minimum copper thickness | 1 Oz (35 microns)"
+    },
+    {
+     "src": "pcb-capabilities-html",
+     "quote": "ROW: Maximum copper thickness | 3 Oz (105 microns)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-022": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-capabilities-html",
+     "quote": "ROW: Maximum copper thickness | 3 Oz (105 microns)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-capabilities-html",
+     "quote": "ROW: Special Requirement | Carbon Printing on Push Button , Selective Gold & Nickel plating on Connecting"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-034": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-capabilities-html",
+     "quote": "ROW: Minimum Plated hole size | 16 mils(0.4mm)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-058": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-capabilities-html",
+     "quote": "ROW: Solder Mask color | Green, White, Black, Blue ,Red"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-082": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-capabilities-html",
+     "quote": "ROW: PCB Cutting options | Routing , V groove , Punching"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-capabilities-html",
+     "quote": "ROW: Dedicated Electrical Testing (BBT) | Available"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

@@ -1,0 +1,328 @@
+{
+ "supplier": {
+  "id": "fineline-circuit-company",
+  "name": "Fineline Circuit Company",
+  "basis": "extracted",
+  "website": "https://fccindia.com",
+  "comment": null,
+  "sources": {
+   "404-error": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "81b3e9adb5d05379dd51d408dbca3cf627b4bf49af73ddc8afbf18047d8e2a3d",
+    "status": 200,
+    "textLines": 6,
+    "url": "https://fccindia.com/404-error/"
+   },
+   "about": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "82eafa9fec4e95495fbdec917aacd9a56df4fcd466063aaf921a95a532a8f28d",
+    "status": 200,
+    "textLines": 64,
+    "url": "https://fccindia.com/about"
+   },
+   "blogs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "81bde219b42f9c76552d751219eb98f3efb389ec5e404f3b30fa09f328f9f45b",
+    "status": 200,
+    "textLines": 20,
+    "url": "https://fccindia.com/blogs/"
+   },
+   "career": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "27ae398706d969a2beeca99b2474074a4e44a67acbd6de20942bc64c0b9a6795",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://fccindia.com/career/"
+   },
+   "contact": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "eb7509c3fe824e3270f29b43bfb7f9ac1a6c5da129804b7a718c19598bf5d56a",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://fccindia.com/contact"
+   },
+   "double-sided-board": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cf6a701c16de018f252d3bb696a2a67ae4cfd47af9765ad73638908fa2d16c36",
+    "status": 200,
+    "textLines": 20,
+    "url": "https://fccindia.com/double-sided-board/"
+   },
+   "equipment-infrastructure": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9b31ecf6b4dc80f4d11b6e30b76f8d7a6205a2d018b73170d5013b93266d0c4a",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://fccindia.com/equipment-infrastructure"
+   },
+   "events": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a4f1a071e4004ea14039760a0776889a9949bd6f5fe3ca9860329221b1d587f1",
+    "status": 200,
+    "textLines": 15,
+    "url": "https://fccindia.com/events/"
+   },
+   "hdi-pcb-manufacturer-india-powering-high-density-high-performance-elec": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "20cd5ff910c912dceaa72fa6fa9fe68ae6d4ae6eef66aa8bf600f6c778266f97",
+    "status": 200,
+    "textLines": 60,
+    "url": "https://fccindia.com/hdi-pcb-manufacturer-india-powering-high-density-high-performance-electronics/"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6a2b914c6960f2b6a7c115ab20d268f0ef2129633fdf45631f2d41a700bf877d",
+    "status": 200,
+    "textLines": 96,
+    "url": "https://fccindia.com/cost-effective-pcb-manufacturing-india-how-businesses-save-without-compromising-quality"
+   },
+   "metal-cladded-pcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "56638560d106b994c593cc8b9bd5d08a1a631ec5c53c8e940e2d6947c0a801a7",
+    "status": 200,
+    "textLines": 19,
+    "url": "https://fccindia.com/metal-cladded-pcb"
+   },
+   "multi-layered-pcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a504ee2a06a36a847d6a63748f8812e6f4968ce160b255d38b5ad441bee629a3",
+    "status": 200,
+    "textLines": 24,
+    "url": "https://fccindia.com/multi-layered-pcb"
+   },
+   "single-layer-board": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "85e22a25337a5b0445939d399df53c9335c3ba893faaf34a884183c8ff571940",
+    "status": 200,
+    "textLines": 20,
+    "url": "https://fccindia.com/single-layer-board/"
+   },
+   "teflon-pcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fcc0c68532032649afb043121be6eb4667fe19c796b6b1d70e8763c8db6e7637",
+    "status": 200,
+    "textLines": 20,
+    "url": "https://fccindia.com/teflon-pcb"
+   },
+   "ul-certified-pcb-manufacturer-ensuring-safety-quality-and-global-compl": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2f45c2a6023316234547d7469a05f9f6ae97f6058764ded2e1ee974e363a9435",
+    "status": 200,
+    "textLines": 45,
+    "url": "https://fccindia.com/ul-certified-pcb-manufacturer-ensuring-safety-quality-and-global-compliance/"
+   },
+   "where-to-outsource-pcb-manufacturing-in-india": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bd8270d0b2ab56cb2ef95223a50819c581b61aabec515811aa3709267789f5c6",
+    "status": 200,
+    "textLines": 57,
+    "url": "https://fccindia.com/where-to-outsource-pcb-manufacturing-in-india"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided"
+  ],
+  "CO-004": 2001,
+  "CO-021": [
+   "UL certified PCB (UL file number in Notes)"
+  ],
+  "FAB-001": 1,
+  "FAB-002": 6,
+  "FAB-005": [
+   "Rogers / PTFE high-frequency laminates",
+   "Aluminium metal core PCB (MCPCB)"
+  ],
+  "FAB-022": 6.0,
+  "FAB-024": [
+   "Controlled impedance",
+   "Carbon ink / carbon contacts"
+  ],
+  "FAB-049": [
+   "Via-in-pad"
+  ],
+  "FAB-050": [
+   "Blind vias",
+   "Buried vias",
+   "Laser microvias"
+  ],
+  "FAB-055": [
+   "ENIG (immersion gold)",
+   "Hard gold (edge connectors)"
+  ],
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "As a leading PCB manufacturer in India, we offer PCB prototyping and SMT assembly, continuously innovating to enhance the manufacturing process and"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "As a leading PCB manufacturer in India, we offer PCB prototyping and SMT assembly, continuously innovating to enhance the manufacturing"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "Fine Circuits and Components Private Limited, established in 2001, is a 100% Export Oriented Unit (EOU) specializing in high-quality"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "ul-certified-pcb-manufacturer-ensuring-safety-quality-and-global-compl",
+     "quote": "UL Certified PCB Manufacturer Ensuring Safety, Quality, and Global Compliance"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "single-layer-board",
+     "quote": "Single-Layer PCB Manufacturer in India | FCC India"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "up to 6 layers"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Teflon PCB"
+    },
+    {
+     "src": "about",
+     "quote": "Metal Cladded"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-022": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "6 OZ copper thickness boards"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "Controlled Impedance Boards"
+    },
+    {
+     "src": "about",
+     "quote": "Carbon printing"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-049": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "Via in Pad capabilities"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-050": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "Blind Vias"
+    },
+    {
+     "src": "about",
+     "quote": "buried vias"
+    },
+    {
+     "src": "hdi-pcb-manufacturer-india-powering-high-density-high-performance-elec",
+     "quote": "HDI PCB Manufacturer India Powering High-Density, High-Performance"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "ENIG"
+    },
+    {
+     "src": "about",
+     "quote": "Hard Gold Plating"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "hdi-pcb-manufacturer-india-powering-high-density-high-performance-elec",
+     "quote": "Reliable manufacturers follow strict quality standards, including electrical testing, impedance control, and thermal reliability checks."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

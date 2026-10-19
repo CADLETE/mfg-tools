@@ -1,0 +1,22 @@
+{
+ "supplier": {
+  "id": "queryl-electronics",
+  "name": "Queryl Electronics",
+  "basis": "extracted",
+  "website": "http://queryl.com",
+  "comment": null,
+  "sources": {
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f87c60f0e3cb49c55a223f8c6b76c46cc9dc2fee697a2895e2d8c10d7ab38ee8",
+    "status": 200,
+    "textLines": 27,
+    "url": "http://queryl.com"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {},
+ "detail": {}
+}

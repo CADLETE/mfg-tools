@@ -1,0 +1,50 @@
+{
+ "rows": [
+  {
+   "label": "SWD",
+   "value": "4MHz, JTAG: 40MHz",
+   "src": "sep",
+   "line": "SWD: 4MHz, JTAG: 40MHz"
+  }
+ ],
+ "statements": [
+  {
+   "text": "• Speaker Supported: | Up to 100W",
+   "src": "pdf-files-ugd-263e8a-1d419dd96eb54531916b313480fa4bdd-pdf"
+  },
+  {
+   "text": "• Operating Voltage: | 12V",
+   "src": "pdf-files-ugd-263e8a-1d419dd96eb54531916b313480fa4bdd-pdf"
+  },
+  {
+   "text": "| o Products can be returned within 7 days from the date of delivery. After 7 days, the return",
+   "src": "pdf-files-ugd-263e8a-1f49c30bcb62441b86c7ef14e55b1930-pdf"
+  },
+  {
+   "text": "| o Returns are accepted within 7 days of delivery, subject to our Return and Refund Policy. The",
+   "src": "pdf-files-ugd-263e8a-1f49c30bcb62441b86c7ef14e55b1930-pdf"
+  },
+  {
+   "text": "3,000 V DC Isolation Protection provided",
+   "src": "rs485-converter"
+  },
+  {
+   "text": "600W Surge Protection provided",
+   "src": "rs485-converter"
+  },
+  {
+   "text": "35mm DIN Rail mount provision",
+   "src": "rs485-converter"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "Dynamic Graphs, Gauges, Tables",
+   "src": "electronics"
+  },
+  {
+   "text": "Visualize data with the use of static and dynamic line graph, dot plot, area chart, histogram, bubble, pie chart & bar graph",
+   "src": "hmi"
+  }
+ ]
+}

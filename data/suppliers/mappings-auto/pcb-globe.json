@@ -1,0 +1,248 @@
+{
+ "supplier": "pcb-globe",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 23 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "to support your product development and electronics manufacturing needs."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "Through-hole (THT) assembly"
+   ],
+   "evidence": [
+    {
+     "src": "faq",
+     "quote": "Does PCB Globe provide SMT stencils in Bangalore?"
+    },
+    {
+     "src": "faq",
+     "quote": "We offer SMT, SMD, Surface Mount, Through Hole and THT PCB assembly, along with rapid, prototype and custom PCB"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "ISO 9001",
+    "REACH compliant"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "ISO 9001"
+    },
+    {
+     "src": "about",
+     "quote": "Reach out to our PCB experts for personalised"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "services-pcb-fabrication",
+     "quote": "ROW: Layer Count | 1-2 Layers | 1-8 Layers | Up to 32 Layers"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-002",
+   "value": 2,
+   "evidence": [
+    {
+     "src": "services-pcb-fabrication",
+     "quote": "ROW: Layer Count | 1-2 Layers | 1-8 Layers | Up to 32 Layers"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-004",
+   "selected": [
+    "FR4 high Tg (170 C or above)"
+   ],
+   "evidence": [
+    {
+     "src": "services-pcb-fabrication",
+     "quote": "High-TG / Rogers / Polyimide"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Rogers / PTFE high-frequency laminates",
+    "Aluminium metal core PCB (MCPCB)",
+    "Polyimide flex PCB"
+   ],
+   "evidence": [
+    {
+     "src": "services-pcb-fabrication",
+     "quote": "High-TG / Rogers / Polyimide"
+    },
+    {
+     "src": "home",
+     "quote": "Metal Core PCBs"
+    },
+    {
+     "src": "faq",
+     "quote": "Flex PCB Manufacturer"
+    },
+    {
+     "src": "services-pcb-fabrication",
+     "quote": "ROW: Materials | FR4 Standard | FR4, Aluminum | Rogers, Polyimide, PTFE"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-024",
+   "selected": [
+    "Controlled impedance"
+   ],
+   "evidence": [
+    {
+     "src": "services-pcb-fabrication",
+     "quote": "Controlled Impedance"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-026",
+   "value": 0.152,
+   "evidence": [
+    {
+     "src": "services-pcb-fabrication",
+     "quote": "ROW: Min Trace/Space | 6/6 mil | 4/4 mil | 2.5/2.5 mil"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-027",
+   "value": 0.152,
+   "evidence": [
+    {
+     "src": "services-pcb-fabrication",
+     "quote": "ROW: Min Trace/Space | 6/6 mil | 4/4 mil | 2.5/2.5 mil"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-034",
+   "value": 0.1,
+   "evidence": [
+    {
+     "src": "services-pcb-fabrication",
+     "quote": "ROW: Min Hole Size | 0.3mm | 0.2mm | 0.1mm (Laser)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-050",
+   "selected": [
+    "Blind vias",
+    "Buried vias"
+   ],
+   "evidence": [
+    {
+     "src": "services-pcb-fabrication",
+     "quote": "Blind & Buried Vias"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-082",
+   "selected": [
+    "V-score (V-cut) offered",
+    "Break-away rails offered"
+   ],
+   "evidence": [
+    {
+     "src": "quote",
+     "quote": "V-CUT / ROUT"
+    },
+    {
+     "src": "quote",
+     "quote": "Edge Rails"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-090",
+   "selected": [
+    "100% electrical test (flying probe or fixture)"
+   ],
+   "evidence": [
+    {
+     "src": "fr4-pcb-manufacturer-in-bangalore",
+     "quote": "End-to-end quality assurance and strict electrical testing"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "NRE-012",
+   "selected": [
+    "Laser-cut stainless steel stencil"
+   ],
+   "evidence": [
+    {
+     "src": "faq",
+     "quote": "Does PCB Globe offer laser cut PCB stencils?"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-001",
+   "selected": [
+    "Parts from our own in-stock library"
+   ],
+   "evidence": [
+    {
+     "src": "components",
+     "quote": "In Stock"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

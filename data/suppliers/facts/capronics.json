@@ -1,0 +1,30 @@
+{
+ "rows": [
+  {
+   "label": "Single Layer, Double Layer, Multilayer",
+   "value": "On FR4 grade, Glass epoxy 0.80mm, 1.20mm, 1.60mm, 2.40mm & 3.20mm thick laminates, MCPCB",
+   "src": "home",
+   "line": "Single Layer, Double Layer, Multilayer - On FR4 grade, Glass epoxy 0.80mm, 1.20mm, 1.60mm, 2.40mm & 3.20mm thick laminates, MCPCB"
+  }
+ ],
+ "statements": [
+  {
+   "text": "The Company Range of includes Minimum plated through hole 8 mil, Minimum trace width 5 mil, Minimum trace to trace distance 5 mil",
+   "src": "home"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "SMOBC with Hot Air Level, ROHS and Non-ROHS, Electroless Nickel & Immersion Gold Plating, Edge connectors plated with Nickel & Gold",
+   "src": "home"
+  },
+  {
+   "text": "ISO 9001-2000",
+   "src": "home"
+  },
+  {
+   "text": "ISO 9001:2000 guidelines in accordance with TUV CERT procedures, systematic approach towards quality standards.",
+   "src": "home"
+  }
+ ]
+}

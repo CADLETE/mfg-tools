@@ -1,0 +1,466 @@
+<title>Vendor Capability Explorer</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:wght@400;600;700&display=swap">
+<style>
+/* Layout: a vendor list on the left, the supplier form filled in for the chosen vendor on the right.
+   Colour: solder-mask green on cool paper; copper marks anything a rule read and nobody has reviewed. */
+:root {
+  --bg: #f1f4f2; --panel: #ffffff; --ink: #16211d; --muted: #5a6b65; --line: #d7dfdb; --soft: #e6efeb;
+  --accent: #1b6a55; --accent-ink: #ffffff; --accent-soft: #d9ece5;
+  --copper: #9a4d17; --copper-soft: #f8e9dc; --no: #9b3434; --no-soft: #f6e3e3; --focus: #1b6a55;
+  --font-body: "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f1614; --panel: #17201d; --ink: #e5eee9; --muted: #93a69e; --line: #2a3733; --soft: #1d2b26;
+    --accent: #5cc0a1; --accent-ink: #0b1411; --accent-soft: #1e3a31;
+    --copper: #e39a63; --copper-soft: #33241a; --no: #e08a8a; --no-soft: #3a2222; --focus: #5cc0a1; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0f1614; --panel: #17201d; --ink: #e5eee9; --muted: #93a69e; --line: #2a3733; --soft: #1d2b26;
+  --accent: #5cc0a1; --accent-ink: #0b1411; --accent-soft: #1e3a31;
+  --copper: #e39a63; --copper-soft: #33241a; --no: #e08a8a; --no-soft: #3a2222; --focus: #5cc0a1; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font: 14px/1.5 var(--font-body); padding-inline: 16px; padding-block: 12px 40px; }
+a { color: var(--accent); }
+button, select, input { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.mono { font-family: var(--font-mono); font-size: 12px; }
+.muted { color: var(--muted); }
+header.top { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline; justify-content: space-between; padding-block: 8px 12px; }
+header.top h1 { margin: 0; font-size: 20px; letter-spacing: -0.01em; text-wrap: balance; }
+header.top p { margin: 0; color: var(--muted); max-width: 70ch; }
+.tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--line); margin-bottom: 14px; }
+.tabs button { background: none; border: 0; border-bottom: 3px solid transparent; padding: 8px 14px; cursor: pointer; color: var(--muted); font-weight: 600; }
+.tabs button[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--accent); }
+.layout { display: grid; grid-template-columns: 330px minmax(0, 1fr); gap: 16px; align-items: start; }
+@media (max-width: 880px) { .layout { grid-template-columns: minmax(0, 1fr); } }
+.panel { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; min-width: 0; }
+.side { position: sticky; top: env(safe-area-inset-top, 0px); max-height: calc(100vh - 24px); display: flex; flex-direction: column; }
+@media (max-width: 880px) { .side { position: static; max-height: 60vh; } }
+.side .controls { display: grid; gap: 8px; padding: 10px; border-bottom: 1px solid var(--line); }
+.side .controls input, .side .controls select, .toolbar input, .toolbar select { width: 100%; padding: 7px 9px; border: 1px solid var(--line); border-radius: 4px; background: var(--bg); }
+.vlist { overflow-y: auto; margin: 0; padding: 0; list-style: none; }
+.vlist li { border-bottom: 1px solid var(--line); }
+.vlist button { width: 100%; text-align: left; background: none; border: 0; padding: 9px 12px; cursor: pointer; display: grid; gap: 2px; }
+.vlist button:hover { background: var(--soft); }
+.vlist button[aria-current="true"] { background: var(--accent-soft); box-shadow: inset 3px 0 0 var(--accent); }
+.vlist .nm { font-weight: 600; overflow-wrap: anywhere; }
+.vlist .sub { color: var(--muted); font-size: 12px; display: flex; flex-wrap: wrap; gap: 2px 10px; }
+.chip { display: inline-block; padding: 1px 7px; border-radius: 10px; font-size: 11.5px; line-height: 1.5; border: 1px solid var(--line); white-space: nowrap; }
+.chip.form { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.chip.owner { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.chip.reviewed { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+.chip.extracted { background: var(--copper-soft); color: var(--copper); border-color: var(--copper); }
+.main { padding: 14px 16px 20px; }
+.vhead h2 { margin: 0 0 2px; font-size: 22px; letter-spacing: -0.01em; overflow-wrap: anywhere; text-wrap: balance; }
+.vhead .meta { display: flex; flex-wrap: wrap; gap: 4px 16px; color: var(--muted); margin-bottom: 8px; }
+.facts { display: flex; flex-wrap: wrap; gap: 8px 28px; padding: 10px 0; border-block: 1px solid var(--line); margin-block: 10px; }
+.facts div { min-width: 0; } .facts b { display: block; font-size: 18px; font-variant-numeric: tabular-nums; } .facts span { color: var(--muted); font-size: 12px; }
+.notice { background: var(--copper-soft); color: var(--ink); border-left: 3px solid var(--copper); padding: 8px 12px; margin: 8px 0; border-radius: 0 4px 4px 0; }
+.toolbar { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; margin-block: 10px; }
+.toolbar label.chk { display: flex; gap: 6px; align-items: center; cursor: pointer; white-space: nowrap; }
+.toolbar input[type="checkbox"] { width: auto; }
+.toolbar input[type="search"] { width: min(280px, 100%); }
+.secnav { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 6px; }
+.secnav button { background: var(--soft); border: 1px solid var(--line); border-radius: 4px; padding: 3px 9px; cursor: pointer; font-size: 12.5px; }
+.secnav button .n { color: var(--muted); font-variant-numeric: tabular-nums; }
+h3.sheet { margin: 22px 0 4px; font-size: 16px; padding-bottom: 4px; border-bottom: 2px solid var(--accent); scroll-margin-top: 12px; }
+h4.section { margin: 14px 0 2px; font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+.q { display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 2px 12px; padding: 8px 0; border-bottom: 1px solid var(--line); }
+@media (max-width: 560px) { .q { grid-template-columns: minmax(0, 1fr); } }
+.q .id { color: var(--muted); padding-top: 2px; }
+.q .qt { font-weight: 600; } .q .qt .u { font-weight: 400; color: var(--muted); }
+.q.empty .qt { font-weight: 400; color: var(--muted); }
+.ans { grid-column: 2; min-width: 0; } @media (max-width: 560px) { .ans { grid-column: 1; } }
+.val { font-size: 15px; font-weight: 600; overflow-wrap: anywhere; }
+.opts { display: flex; flex-wrap: wrap; gap: 4px 6px; margin: 2px 0; }
+.opt { padding: 1px 8px; border-radius: 4px; border: 1px solid var(--line); color: var(--muted); font-size: 12.5px; }
+.opt.on { background: var(--accent-soft); color: var(--ink); border-color: var(--accent); font-weight: 600; }
+.opt.on::before { content: "✓ "; color: var(--accent); }
+.opt.on.x { background: var(--copper-soft); border-color: var(--copper); } .opt.on.x::before { color: var(--copper); }
+.opt.no { background: var(--no-soft); color: var(--no); border-color: var(--no); text-decoration: line-through; }
+.miss { color: var(--muted); font-style: italic; }
+.src { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: center; margin-top: 3px; font-size: 12.5px; color: var(--muted); }
+.src button { background: none; border: 0; color: var(--accent); cursor: pointer; padding: 0; text-decoration: underline; }
+.ev { margin: 4px 0 2px; padding: 6px 10px; background: var(--soft); border-radius: 4px; font-size: 12.5px; display: grid; gap: 6px; }
+.ev blockquote { margin: 0; overflow-wrap: anywhere; } .ev .from { color: var(--muted); }
+.note { color: var(--muted); font-size: 12.5px; }
+details.pages { margin-top: 18px; } details.pages summary { cursor: pointer; font-weight: 600; }
+details.pages ul { margin: 6px 0 0; padding-left: 18px; columns: 2 320px; font-size: 12.5px; overflow-wrap: anywhere; }
+.tablewrap { overflow-x: auto; }
+table.mx { border-collapse: collapse; width: 100%; font-size: 13px; }
+table.mx th, table.mx td { text-align: left; padding: 6px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+table.mx th { color: var(--muted); font-weight: 600; font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; position: sticky; top: 0; background: var(--panel); }
+table.mx button.link { background: none; border: 0; padding: 0; cursor: pointer; color: var(--accent); font-weight: 600; text-align: left; }
+.qpick { display: grid; gap: 8px; margin-bottom: 10px; }
+.optfilter { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
+.optfilter button { border: 1px solid var(--line); background: var(--panel); border-radius: 14px; padding: 3px 11px; cursor: pointer; }
+.optfilter button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.optfilter .n { opacity: 0.75; font-variant-numeric: tabular-nums; }
+.empty-state { padding: 30px 10px; color: var(--muted); text-align: center; }
+</style>
+
+<header class="top">
+  <div>
+    <h1>Vendor Capability Explorer</h1>
+    <p id="intro"></p>
+  </div>
+</header>
+
+<div class="tabs" role="tablist">
+  <button role="tab" id="tab-vendor" aria-selected="true">By vendor</button>
+  <button role="tab" id="tab-question" aria-selected="false">By question</button>
+  <button role="tab" id="tab-gaps" aria-selected="false">Not in our form</button>
+</div>
+
+<div id="view-vendor" class="layout">
+  <aside class="panel side" aria-label="Vendors">
+    <div class="controls">
+      <input id="vsearch" type="search" placeholder="Search vendor, city, speciality" aria-label="Search vendors">
+      <select id="vfilter" aria-label="Filter vendors">
+        <option value="all">All vendors</option>
+        <option value="data">With capability data</option>
+        <option value="reference">Reference suppliers (reviewed)</option>
+        <option value="crawled">Website crawled</option>
+        <option value="nodata">No data (not crawled or unreachable)</option>
+      </select>
+      <select id="vsort" aria-label="Sort vendors">
+        <option value="answers">Most answers first</option>
+        <option value="name">A to Z</option>
+        <option value="list">Vendor list order</option>
+      </select>
+      <div class="muted" id="vcount"></div>
+    </div>
+    <ul class="vlist" id="vlist"></ul>
+  </aside>
+  <section class="panel main" id="vmain" aria-live="polite"></section>
+</div>
+
+<div id="view-question" hidden>
+  <div class="panel main">
+    <div class="qpick">
+      <label for="qselect"><b>Form question</b></label>
+      <select id="qselect"></select>
+    </div>
+    <div id="qmain"></div>
+  </div>
+</div>
+
+<div id="view-gaps" hidden>
+  <div class="panel main">
+    <h2 style="margin:0 0 4px">What vendors publish that our form does not ask</h2>
+    <p class="muted">Worked out from the websites, not chosen by us. Spec labels are “label | value” rows many vendors show; phrases are wording many vendors use on capability pages. Click a row to see which vendors.</p>
+    <div class="toolbar"><input type="search" id="gapfilter" placeholder="Filter" aria-label="Filter labels and phrases"><label class="chk"><input type="checkbox" id="gaponly" checked>Only labels with no form question</label></div>
+    <h3 class="sheet">Spec labels</h3><div class="tablewrap" id="gaplabels"></div>
+    <h3 class="sheet">Capability phrases</h3><div class="tablewrap" id="gapphrases"></div>
+    <div id="gapvendors"></div>
+  </div>
+</div>
+
+<script id="data" type="application/json">/*DATA*/</script>
+<script>
+(function () {
+  "use strict";
+  var D = JSON.parse(document.getElementById("data").textContent);
+  var Q = D.questions, QBYID = {};
+  Q.forEach(function (q) { QBYID[q.id] = q; });
+  var V = D.vendors;
+  var state = { vid: null, answeredOnly: true, text: "", qid: null, opts: {}, onlyAnswered: true };
+
+  function h(tag, attrs) {
+    var el = document.createElement(tag);
+    if (attrs) Object.keys(attrs).forEach(function (k) {
+      if (k === "class") el.className = attrs[k]; else if (k === "text") el.textContent = attrs[k];
+      else if (k.slice(0, 2) === "on") el.addEventListener(k.slice(2), attrs[k]); else if (attrs[k] !== false && attrs[k] != null) el.setAttribute(k, attrs[k]);
+    });
+    for (var i = 2; i < arguments.length; i++) { var c = arguments[i]; if (c == null || c === false) continue; el.appendChild(typeof c === "string" ? document.createTextNode(c) : c); }
+    return el;
+  }
+  function clear(el) { while (el.firstChild) el.removeChild(el.firstChild); }
+  function safe(fn) { try { return fn(); } catch (e) { return null; } }
+  var BASIS = {
+    form: ["Supplier form", "form"], owner: ["Owner decision", "owner"], reviewed: ["Website, reviewed", "reviewed"], extracted: ["Website, auto-read", "extracted"]
+  };
+  function basisChip(b) { var x = BASIS[b] || [b, ""]; return h("span", { class: "chip " + x[1], text: x[0] }); }
+  function n(x) { return String(x).replace(/\B(?=(\d{3})+(?!\d))/g, ","); }
+  function pageUrl(v, key) { for (var i = 0; i < v.pages.length; i++) if (v.pages[i][0] === key) return v.pages[i][1]; return null; }
+
+  document.getElementById("intro").textContent =
+    "The supplier capability form, answered for " + n(D.stats.withData) + " of " + n(V.length) + " vendors from their own websites (and Lion Circuits' returned form). " +
+    "Same question IDs and tick-boxes as the form. " + D.generated + ".";
+
+  /* ---------- vendor list ---------- */
+  function vendorMatches(v, term, filter) {
+    if (filter === "data" && !v.answered) return false;
+    if (filter === "reference" && v.tier !== "reference") return false;
+    if (filter === "crawled" && !v.crawl.pages) return false;
+    if (filter === "nodata" && v.answered) return false;
+    if (!term) return true;
+    return (v.name + " " + v.city + " " + v.speciality + " " + v.website).toLowerCase().indexOf(term) >= 0;
+  }
+  function renderList() {
+    var term = document.getElementById("vsearch").value.trim().toLowerCase();
+    var filter = document.getElementById("vfilter").value, sort = document.getElementById("vsort").value;
+    var items = V.filter(function (v) { return vendorMatches(v, term, filter); });
+    items.sort(function (a, b) {
+      if (sort === "name") return a.name.localeCompare(b.name);
+      if (sort === "list") return (a.row || 9999) - (b.row || 9999);
+      return b.answered - a.answered || a.name.localeCompare(b.name);
+    });
+    document.getElementById("vcount").textContent = n(items.length) + " of " + n(V.length) + " vendors";
+    var ul = document.getElementById("vlist"); clear(ul);
+    items.forEach(function (v) {
+      var sub = h("span", { class: "sub" },
+        h("span", { text: v.city || "—" }),
+        h("span", { text: v.answered ? n(v.answered) + " / " + n(D.stats.questions) + " answered" : v.status }),
+        v.crawl.pages ? h("span", { text: n(v.crawl.pages) + " pages" }) : null);
+      var b = h("button", { type: "button", "aria-current": v.id === state.vid ? "true" : "false", onclick: function () { selectVendor(v.id); } },
+        h("span", { class: "nm", text: v.name }), sub);
+      ul.appendChild(h("li", null, b));
+    });
+  }
+  function selectVendor(id) {
+    state.vid = id; safe(function () { localStorage.setItem("vce.vendor", id); });
+    renderList(); renderVendor();
+    if (window.matchMedia("(max-width: 880px)").matches) document.getElementById("vmain").scrollIntoView();
+  }
+
+  /* ---------- one answer cell ---------- */
+  function evidenceBox(v, a) {
+    var box = h("div", { class: "ev" });
+    (a.e || []).forEach(function (e) {
+      var url = pageUrl(v, e[0]);
+      box.appendChild(h("div", null, h("blockquote", { text: "“" + e[1] + "”" }),
+        h("div", { class: "from" }, "from ", url ? h("a", { href: url, target: "_blank", rel: "noopener" }, e[0]) : e[0])));
+    });
+    if (a.fv != null) box.appendChild(h("div", { class: "from", text: "The returned form said: " + (Array.isArray(a.fv) ? a.fv.join(", ") : a.fv) }));
+    return box;
+  }
+  function answerCell(v, q, a, showAll) {
+    var cell = h("div", { class: "ans" });
+    if (q.kind === "select") {
+      var on = {}, no = {}, web = {};
+      (a && a.v || []).forEach(function (x) { on[x] = 1; });
+      (a && a.no || []).forEach(function (x) { no[x] = 1; });
+      (a && a.wo || []).forEach(function (x) { web[x] = 1; });
+      var list = q.options.filter(function (o) { return showAll || on[o] || no[o]; });
+      var extra = (a && a.other) ? [a.other] : [];
+      var box = h("div", { class: "opts" });
+      list.forEach(function (o) { box.appendChild(h("span", { class: "opt" + (on[o] ? " on" : "") + (no[o] ? " no" : "") + (on[o] && a.b === "extracted" ? " x" : ""), text: o })); });
+      extra.forEach(function (o) { box.appendChild(h("span", { class: "opt on", text: "Other: " + o })); });
+      if (!list.length && !extra.length) box.appendChild(h("span", { class: "miss", text: "No option ticked" }));
+      cell.appendChild(box);
+    } else if (a) {
+      cell.appendChild(h("div", { class: "val", text: String(a.v) + (q.unit && typeof a.v === "number" ? " " + q.unit : "") }));
+    }
+    if (a) {
+      var src = h("div", { class: "src" }, basisChip(a.b));
+      if (a.n) src.appendChild(h("span", { class: "note", text: a.n }));
+      if ((a.e && a.e.length) || a.fv != null) {
+        var ev = null;
+        var btn = h("button", { type: "button", onclick: function () { if (ev) { ev.remove(); ev = null; btn.textContent = "Show source"; } else { ev = evidenceBox(v, a); cell.appendChild(ev); btn.textContent = "Hide source"; } } }, "Show source");
+        src.appendChild(btn);
+      }
+      cell.insertBefore(src, null);
+    }
+    return cell;
+  }
+
+  /* ---------- vendor view ---------- */
+  function renderVendor() {
+    var main = document.getElementById("vmain"); clear(main);
+    var v = V.filter(function (x) { return x.id === state.vid; })[0];
+    if (!v) { main.appendChild(h("div", { class: "empty-state", text: "Choose a vendor on the left." })); return; }
+    var head = h("div", { class: "vhead" }, h("h2", { text: v.name }),
+      h("div", { class: "meta" },
+        v.city ? h("span", { text: v.city }) : null,
+        v.website ? h("a", { href: v.website, target: "_blank", rel: "noopener" }, v.website.replace(/^https?:\/\//, "")) : h("span", { text: "No website known" }),
+        v.row ? h("span", { text: "Vendor list row " + v.row }) : null,
+        h("span", { text: v.basisLabel })));
+    main.appendChild(head);
+    if (v.speciality) main.appendChild(h("p", { class: "muted", text: v.speciality }));
+    main.appendChild(h("div", { class: "facts" },
+      h("div", null, h("b", { text: n(v.answered) + " / " + n(D.stats.questions) }), h("span", { text: "form questions answered" })),
+      h("div", null, h("b", { text: n(v.crawl.pages) }), h("span", { text: "pages crawled" + (v.crawl.pdfs ? " (" + v.crawl.pdfs + " PDFs)" : "") })),
+      h("div", null, h("b", { text: v.crawl.fetched || "—" }), h("span", { text: "last fetched" })),
+      h("div", null, h("b", { text: v.status }), h("span", { text: "status" }))));
+    if (v.note) main.appendChild(h("div", { class: "notice", text: v.note }));
+
+    var tb = h("div", { class: "toolbar" },
+      h("label", { class: "chk" }, h("input", { type: "checkbox", id: "ansonly", checked: state.answeredOnly ? "checked" : null, onchange: function (e) { state.answeredOnly = e.target.checked; renderVendor(); } }), "Answered only"),
+      h("input", { type: "search", id: "qfilter", value: state.text, placeholder: "Filter questions and answers", "aria-label": "Filter questions", oninput: function (e) { state.text = e.target.value; renderRows(); } }));
+    main.appendChild(tb);
+    var nav = h("div", { class: "secnav" }); main.appendChild(nav);
+    var body = h("div", { id: "rows" }); main.appendChild(body);
+    renderRows();
+    function renderRows() {
+      clear(body); clear(nav);
+      var term = state.text.trim().toLowerCase(), any = false;
+      D.sheets.forEach(function (sh) {
+        var qs = Q.filter(function (q) { return q.sheet === sh.id; });
+        var shown = qs.filter(function (q) {
+          var a = v.answers[q.id];
+          if (state.answeredOnly && !a) return false;
+          if (term) {
+            var hay = (q.id + " " + q.text + " " + (a ? JSON.stringify(a.v) + " " + (a.n || "") : "")).toLowerCase();
+            if (hay.indexOf(term) < 0) return false;
+          }
+          return true;
+        });
+        var answered = qs.filter(function (q) { return v.answers[q.id]; }).length;
+        if (!shown.length) return;
+        any = true;
+        var anchor = h("h3", { class: "sheet", id: "sh-" + sh.id, text: sh.label });
+        nav.appendChild(h("button", { type: "button", onclick: function () { anchor.scrollIntoView(); } }, sh.label, " ", h("span", { class: "n", text: answered + "/" + qs.length })));
+        body.appendChild(anchor);
+        var lastSec = null;
+        shown.forEach(function (q) {
+          if (q.section !== lastSec) { lastSec = q.section; body.appendChild(h("h4", { class: "section", text: q.section || "" })); }
+          var a = v.answers[q.id];
+          var row = h("div", { class: "q" + (a ? "" : " empty") },
+            h("div", { class: "id mono", text: q.id }),
+            h("div", null, h("div", { class: "qt" }, q.text, q.unit && q.kind !== "select" ? h("span", { class: "u", text: " (" + q.unit + ")" }) : null),
+              a ? answerCell(v, q, a, !state.answeredOnly) : h("div", { class: "miss", text: sh.noData || "Not found on this vendor’s website" })));
+          row.firstChild.nextSibling.className = "";
+          body.appendChild(row);
+        });
+      });
+      if (!any) body.appendChild(h("div", { class: "empty-state", text: v.answered ? "Nothing matches the filter." : "No capability data for this vendor. " + v.status + "." }));
+    }
+    var ex = v.extra || { rows: [], stmts: [], equip: [] };
+    if (ex.rows.length || ex.stmts.length || ex.equip.length) {
+      var wrap = h("div"); main.appendChild(wrap);
+      var renderExtra = function () {
+        clear(wrap);
+        var term = state.text.trim().toLowerCase();
+        var f = function (s) { return !term || s.toLowerCase().indexOf(term) >= 0; };
+        var link = function (k) { var u = pageUrl(v, k); return u ? h("a", { href: u, target: "_blank", rel: "noopener" }, k) : k; };
+        wrap.appendChild(h("h3", { class: "sheet", text: "Also on this website, not in our form" }));
+        wrap.appendChild(h("p", { class: "muted", text: "Every other spec, statement and equipment mention found on the vendor’s pages. Nothing is dropped; these are the fields we do not ask yet." }));
+        var rows = ex.rows.filter(function (r) { return f(r[0] + " " + r[1]); });
+        if (rows.length) {
+          wrap.appendChild(h("h4", { class: "section", text: "Spec rows (" + rows.length + ")" }));
+          rows.forEach(function (r) { wrap.appendChild(h("div", { class: "q" }, h("div", { class: "id mono", text: "" }), h("div", null, h("div", { class: "qt", text: r[0] }), h("div", { class: "ans", style: "grid-column:auto" }, h("div", { class: "val", text: r[1] }), h("div", { class: "src" }, h("span", null, "from ", link(r[2]))))))); });
+        }
+        var st = ex.stmts.filter(function (r) { return f(r[0]); });
+        if (st.length) {
+          wrap.appendChild(h("h4", { class: "section", text: "Capability statements with figures (" + st.length + ")" }));
+          st.forEach(function (r) { wrap.appendChild(h("div", { class: "q" }, h("div", { class: "id mono", text: "" }), h("div", null, h("div", { text: r[0] }), h("div", { class: "src" }, h("span", null, "from ", link(r[1])))))); });
+        }
+        var eq = ex.equip.filter(function (r) { return f(r[0]); });
+        if (eq.length) {
+          wrap.appendChild(h("h4", { class: "section", text: "Equipment, materials and standards named (" + eq.length + ")" }));
+          eq.forEach(function (r) { wrap.appendChild(h("div", { class: "q" }, h("div", { class: "id mono", text: "" }), h("div", null, h("div", { text: r[0] }), h("div", { class: "src" }, h("span", null, "from ", link(r[1])))))); });
+        }
+      };
+      renderExtra();
+      document.getElementById("qfilter").addEventListener("input", renderExtra);
+    }
+    if (v.pages.length) {
+      var ul = h("ul");
+      v.pages.forEach(function (p) { ul.appendChild(h("li", null, h("a", { href: p[1], target: "_blank", rel: "noopener" }, p[1].replace(/^https?:\/\/(www\.)?/, "")))); });
+      main.appendChild(h("details", { class: "pages" }, h("summary", { text: "Crawled pages (" + n(v.pages.length) + ")" }), ul));
+    }
+  }
+
+  /* ---------- question view ---------- */
+  function renderQuestion() {
+    var q = QBYID[state.qid], out = document.getElementById("qmain"); clear(out);
+    if (!q) return;
+    var rows = V.filter(function (v) { return v.answers[q.id]; });
+    var chosen = Object.keys(state.opts).filter(function (k) { return state.opts[k]; });
+    out.appendChild(h("p", { class: "muted" }, q.id + " · " + q.sheetLabel + (q.section ? " · " + q.section : "") + (q.unit && q.kind !== "select" ? " · unit: " + q.unit : "")));
+    if (q.kind === "select") {
+      var counts = {};
+      rows.forEach(function (v) { (v.answers[q.id].v || []).forEach(function (o) { counts[o] = (counts[o] || 0) + 1; }); });
+      var f = h("div", { class: "optfilter", role: "group", "aria-label": "Show vendors that offer" });
+      q.options.forEach(function (o) {
+        f.appendChild(h("button", { type: "button", "aria-pressed": state.opts[o] ? "true" : "false", onclick: function () { state.opts[o] = !state.opts[o]; renderQuestion(); } },
+          o, " ", h("span", { class: "n", text: String(counts[o] || 0) })));
+      });
+      out.appendChild(f);
+      if (chosen.length) rows = rows.filter(function (v) { var on = v.answers[q.id].v || []; return chosen.every(function (o) { return on.indexOf(o) >= 0; }); });
+      out.appendChild(h("p", { class: "muted", text: n(rows.length) + " vendors" + (chosen.length ? " offer all of: " + chosen.join(", ") : " have an answer") + "." }));
+    } else {
+      out.appendChild(h("p", { class: "muted", text: n(rows.length) + " vendors have an answer." }));
+      rows.sort(function (a, b) { var x = a.answers[q.id].v, y = b.answers[q.id].v; return typeof x === "number" && typeof y === "number" ? x - y : String(x).localeCompare(String(y)); });
+    }
+    if (!rows.length) { out.appendChild(h("div", { class: "empty-state", text: "No vendor matches." })); return; }
+    var tbl = h("table", { class: "mx" }, h("thead", null, h("tr", null, h("th", { text: "Vendor" }), h("th", { text: "Answer" }), h("th", { text: "Basis" }), h("th", { text: "Evidence" }))));
+    var tb = h("tbody");
+    rows.forEach(function (v) {
+      var a = v.answers[q.id];
+      var ans = q.kind === "select" ? (a.v || []).join(", ") + (a.no && a.no.length ? "  (not offered: " + a.no.join(", ") + ")" : "") : String(a.v) + (q.unit && typeof a.v === "number" ? " " + q.unit : "");
+      var ev = a.e && a.e[0] ? h("span", null, "“" + a.e[0][1].slice(0, 160) + (a.e[0][1].length > 160 ? "…" : "") + "” ", pageUrl(v, a.e[0][0]) ? h("a", { href: pageUrl(v, a.e[0][0]), target: "_blank", rel: "noopener" }, "source") : null) : h("span", { class: "muted", text: a.fv != null ? "returned form" : "—" });
+      tb.appendChild(h("tr", null,
+        h("td", null, h("button", { class: "link", type: "button", onclick: function () { switchTab("vendor"); selectVendor(v.id); } }, v.name), h("div", { class: "muted", text: v.city })),
+        h("td", { text: ans }), h("td", null, basisChip(a.b)), h("td", null, ev)));
+    });
+    tbl.appendChild(tb);
+    out.appendChild(h("div", { class: "tablewrap" }, tbl));
+  }
+  function buildQuestionPicker() {
+    var sel = document.getElementById("qselect");
+    D.sheets.forEach(function (sh) {
+      var g = h("optgroup", { label: sh.label });
+      Q.filter(function (q) { return q.sheet === sh.id; }).forEach(function (q) { g.appendChild(h("option", { value: q.id, text: q.id + "  " + q.text })); });
+      sel.appendChild(g);
+    });
+    state.qid = "FAB-005"; sel.value = state.qid;
+    sel.addEventListener("change", function () { state.qid = sel.value; state.opts = {}; renderQuestion(); });
+  }
+
+  /* ---------- gaps view ---------- */
+  function renderGaps() {
+    var term = document.getElementById("gapfilter").value.trim().toLowerCase(), only = document.getElementById("gaponly").checked;
+    var A = D.agg || { labels: [], phrases: [] }, nm = {};
+    V.forEach(function (v) { nm[v.id] = v; });
+    var showVendors = function (title, ids) {
+      var box = document.getElementById("gapvendors"); clear(box);
+      box.appendChild(h("h3", { class: "sheet", text: title + " — " + ids.length + " vendors" }));
+      var ul = h("div", { class: "opts" });
+      ids.forEach(function (id) { if (nm[id]) ul.appendChild(h("button", { type: "button", class: "opt on", onclick: function () { switchTab("vendor"); selectVendor(id); } }, nm[id].name)); });
+      box.appendChild(ul); box.scrollIntoView();
+    };
+    var lt = h("table", { class: "mx" }, h("thead", null, h("tr", null, h("th", { text: "Vendors" }), h("th", { text: "Label" }), h("th", { text: "Example values" }), h("th", { text: "In our form" }))));
+    var lb = h("tbody");
+    A.labels.filter(function (r) { return (!only || !r.f.length) && (!term || (r.l + " " + r.x.join(" ")).toLowerCase().indexOf(term) >= 0); }).forEach(function (r) {
+      lb.appendChild(h("tr", null, h("td", { text: String(r.n) }), h("td", null, h("button", { class: "link", type: "button", onclick: function () { showVendors(r.l, r.v); } }, r.l)),
+        h("td", { text: r.x.join(" · ") }), h("td", { text: r.f.length ? r.f.join(", ") : "none" })));
+    });
+    lt.appendChild(lb);
+    var c = document.getElementById("gaplabels"); clear(c); c.appendChild(lt);
+    var pt = h("table", { class: "mx" }, h("thead", null, h("tr", null, h("th", { text: "Vendors" }), h("th", { text: "Phrase" }))));
+    var pb = h("tbody");
+    A.phrases.filter(function (r) { return !term || r.p.indexOf(term) >= 0; }).forEach(function (r) {
+      pb.appendChild(h("tr", null, h("td", { text: String(r.n) }), h("td", null, h("button", { class: "link", type: "button", onclick: function () { showVendors(r.p, r.v); } }, r.p))));
+    });
+    pt.appendChild(pb);
+    var c2 = document.getElementById("gapphrases"); clear(c2); c2.appendChild(pt);
+  }
+
+  /* ---------- tabs and boot ---------- */
+  function switchTab(which) {
+    document.getElementById("view-vendor").hidden = which !== "vendor";
+    document.getElementById("view-question").hidden = which !== "question";
+    document.getElementById("view-gaps").hidden = which !== "gaps";
+    ["vendor", "question", "gaps"].forEach(function (k) { document.getElementById("tab-" + k).setAttribute("aria-selected", which === k); });
+    if (which === "question") renderQuestion();
+    if (which === "gaps") renderGaps();
+  }
+  document.getElementById("tab-vendor").addEventListener("click", function () { switchTab("vendor"); });
+  document.getElementById("tab-question").addEventListener("click", function () { switchTab("question"); });
+  document.getElementById("tab-gaps").addEventListener("click", function () { switchTab("gaps"); });
+  document.getElementById("gapfilter").addEventListener("input", renderGaps);
+  document.getElementById("gaponly").addEventListener("change", renderGaps);
+  ["vsearch", "vfilter", "vsort"].forEach(function (id) { document.getElementById(id).addEventListener("input", renderList); });
+  buildQuestionPicker();
+  var last = safe(function () { return localStorage.getItem("vce.vendor"); });
+  var first = V.filter(function (v) { return v.id === last; })[0] || V.slice().sort(function (a, b) { return b.answered - a.answered; })[0];
+  state.vid = first && first.id;
+  renderList(); renderVendor();
+})();
+</script>

@@ -1,0 +1,278 @@
+{
+ "supplier": {
+  "id": "eps-pcb",
+  "name": "EPS PCB Technologies",
+  "basis": "extracted",
+  "website": "https://epspcbtechnologies.com",
+  "comment": null,
+  "sources": {
+   "2023-08-18-hello-world": {
+    "fetched": "2026-10-18",
+    "how": "http-noverify",
+    "rawSha256": "b4e4246fb2787636e150721e99576eb44ceaa8a76f1de6d0d9cc50b81e091971",
+    "status": 200,
+    "textLines": 33,
+    "tlsVerified": false,
+    "url": "https://epspcbtechnologies.com/2023/08/18/hello-world/"
+   },
+   "about-us": {
+    "fetched": "2026-10-18",
+    "how": "http-noverify",
+    "rawSha256": "9c215fbec60ef7e93f71ea73f375c597125aa1690b5e45c5a53048901416e196",
+    "status": 200,
+    "textLines": 17,
+    "tlsVerified": false,
+    "url": "https://epspcbtechnologies.com/about-us/"
+   },
+   "contact-us": {
+    "fetched": "2026-10-18",
+    "how": "http-noverify",
+    "rawSha256": "7f49c11cd45bb7487a6cfc058c1cb098bbd635e8fbd4040643e303f42c57c459",
+    "status": 200,
+    "textLines": 13,
+    "tlsVerified": false,
+    "url": "https://epspcbtechnologies.com/contact-us/"
+   },
+   "home-uicore-tb-footer": {
+    "fetched": "2026-10-18",
+    "how": "http-noverify",
+    "rawSha256": "8ad0d8c9105e73c17381df887b560a20b3fdbc36eab3e2284aab439b115d58a6",
+    "status": 200,
+    "textLines": 30,
+    "tlsVerified": false,
+    "url": "https://epspcbtechnologies.com/?uicore-tb=footer"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http-noverify",
+    "rawSha256": "9a2276174bd8ce5f3e19538b18e2cecb22d6e739be49c2e7d999131ecf1bbaa8",
+    "status": 200,
+    "textLines": 57,
+    "tlsVerified": false,
+    "url": "https://epspcbtechnologies.com/portfolio/pcb-clone-pcb-copy-pcb-reverse-engineering-service"
+   },
+   "our-facilities": {
+    "fetched": "2026-10-18",
+    "how": "http-noverify",
+    "rawSha256": "6145e80f34410376002667cf830896cc91468a519a9a4b2718176aeb1a80f33f",
+    "status": 200,
+    "textLines": 61,
+    "tlsVerified": false,
+    "url": "https://epspcbtechnologies.com/our-facilities/"
+   },
+   "our-products": {
+    "fetched": "2026-10-18",
+    "how": "http-noverify",
+    "rawSha256": "259c43ac628d81b72e880980a2997d99143dd649821664ef42758d465bbc061a",
+    "status": 200,
+    "textLines": 16,
+    "tlsVerified": false,
+    "url": "https://epspcbtechnologies.com/our-products/"
+   },
+   "portfolio-aluminium-pcb": {
+    "fetched": "2026-10-18",
+    "how": "http-noverify",
+    "rawSha256": "b62e611fdad0e8f4267b6c8b94ed1b7717eba1be36d14da23ba5b32805ff2d70",
+    "status": 200,
+    "textLines": 6,
+    "tlsVerified": false,
+    "url": "https://epspcbtechnologies.com/portfolio/aluminium-pcb/"
+   },
+   "portfolio-double-side-pcbs": {
+    "fetched": "2026-10-18",
+    "how": "http-noverify",
+    "rawSha256": "2efedd30f4ae1745b7d079e9c57b226813f17132dde5c4007d474d8033645b0a",
+    "status": 200,
+    "textLines": 5,
+    "tlsVerified": false,
+    "url": "https://epspcbtechnologies.com/portfolio/double-side-pcbs/"
+   },
+   "portfolio-pcb-design-and-layout-service": {
+    "fetched": "2026-10-18",
+    "how": "http-noverify",
+    "rawSha256": "a942fa6d76c5ddc951129d43225aadc10266438e9e488e630fa727c9cbb554a2",
+    "status": 200,
+    "textLines": 6,
+    "tlsVerified": false,
+    "url": "https://epspcbtechnologies.com/portfolio/pcb-design-and-layout-service/"
+   },
+   "portfolio-single-side-pcbs": {
+    "fetched": "2026-10-18",
+    "how": "http-noverify",
+    "rawSha256": "cb7e94a754b47ab4742db828246c446ac50810dfc2a6fd0882746fde8ea400ce",
+    "status": 200,
+    "textLines": 6,
+    "tlsVerified": false,
+    "url": "https://epspcbtechnologies.com/portfolio/single-side-pcbs/"
+   },
+   "portfolio": {
+    "fetched": "2026-10-18",
+    "how": "http-noverify",
+    "rawSha256": "f30006c3506d3679dee974d821b4b55e208667cbda321665e1f5ced6b1a76cfd",
+    "status": 200,
+    "textLines": 8,
+    "tlsVerified": false,
+    "url": "https://epspcbtechnologies.com/portfolio/"
+   },
+   "quality-assurance": {
+    "fetched": "2026-10-18",
+    "how": "http-noverify",
+    "rawSha256": "32fd7700679e9e27da8d50ac645407b8aa3b6497a6f728b6579c0efc7e93d733",
+    "status": 200,
+    "textLines": 12,
+    "tlsVerified": false,
+    "url": "https://epspcbtechnologies.com/quality-assurance/"
+   },
+   "services": {
+    "fetched": "2026-10-18",
+    "how": "http-noverify",
+    "rawSha256": "f68a9747693d898539212b34acfb03723f928fcf680012f66dd2b5f46ca14098",
+    "status": 200,
+    "textLines": 31,
+    "tlsVerified": false,
+    "url": "https://epspcbtechnologies.com/services/"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "CO-021": [
+   "ISO 9001",
+   "RoHS compliant process"
+  ],
+  "FAB-001": 1,
+  "FAB-002": 6,
+  "FAB-005": [
+   "Aluminium metal core PCB (MCPCB)"
+  ],
+  "FAB-015": 0.2,
+  "FAB-016": 3.2,
+  "FAB-017": [
+   "3.2 mm"
+  ],
+  "FAB-055": [
+   "HASL / leaded",
+   "HASL / lead-free",
+   "ENIG (immersion gold)"
+  ],
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)",
+   "UL 94V-0 flame rating"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Discover the future of electronics manufacturing with EPSCB Technologies!"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "We have been certified with ISO 9001:2015"
+    },
+    {
+     "src": "about-us",
+     "quote": "The facilities like PISM, SMOBC, ROHs, ENIG GOLD, HAL & BBT(electrical testing) on substrate of Glass"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "our-facilities",
+     "quote": "ROW: 2. | TYPES OF PCB | 1TO 6 LAYERS"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "our-facilities",
+     "quote": "ROW: 2. | TYPES OF PCB | 1TO 6 LAYERS"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "& BBT(electrical testing) on substrate of Glass Epoxy FR4 / CEM1 & MCPCB in thickness ranging from 0.2mm to 3.2mm."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "of Glass Epoxy FR4 / CEM1 & MCPCB in thickness ranging from 0.2mm to 3.2mm."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "of Glass Epoxy FR4 / CEM1 & MCPCB in thickness ranging from 0.2mm to 3.2mm."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-017": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "of Glass Epoxy FR4 / CEM1 & MCPCB in thickness ranging from 0.2mm to 3.2mm."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "our-facilities",
+     "quote": "ROW: 13. | SURFACE FINISHES | HASL, SMOBC, GOLD PLATING, NICKEL PLATING, CONDUCTIVE CARBON"
+    },
+    {
+     "src": "about-us",
+     "quote": "The facilities like PISM, SMOBC, ROHs, ENIG GOLD, HAL & BBT(electrical testing) on substrate of Glass Epoxy FR4"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "The facilities like PISM, SMOBC, ROHs, ENIG GOLD, HAL & BBT(electrical testing) on substrate of Glass Epoxy FR4 / CEM1 & MCPCB in thickness"
+    },
+    {
+     "src": "our-facilities",
+     "quote": "ROW: 12. | FLAMMABILITY | 94V-0"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

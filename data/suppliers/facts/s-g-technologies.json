@@ -1,0 +1,1486 @@
+{
+ "rows": [
+  {
+   "label": "Minimum Order Quantity",
+   "value": "1000 Piece",
+   "src": "color-tv-kit-html",
+   "line": "ROW: Minimum Order Quantity | 1000 Piece"
+  },
+  {
+   "label": "TV Type",
+   "value": "CRT",
+   "src": "color-tv-kit-html",
+   "line": "ROW: TV Type | CRT"
+  },
+  {
+   "label": "Screen Size Support",
+   "value": "21 Inch",
+   "src": "color-tv-kit-html",
+   "line": "ROW: Screen Size Support | 21 Inch"
+  },
+  {
+   "label": "Kit Function",
+   "value": "Main Board",
+   "src": "color-tv-kit-html",
+   "line": "ROW: Kit Function | Main Board"
+  },
+  {
+   "label": "Board Type",
+   "value": "Single layered",
+   "src": "color-tv-kit-html",
+   "line": "ROW: Board Type | Single layered"
+  },
+  {
+   "label": "Input Voltage",
+   "value": "110–240 V AC",
+   "src": "color-tv-kit-html",
+   "line": "ROW: Input Voltage | 110–240 V AC"
+  },
+  {
+   "label": "Supported Signal",
+   "value": "PAL",
+   "src": "color-tv-kit-html",
+   "line": "ROW: Supported Signal | PAL"
+  },
+  {
+   "label": "Audio Output",
+   "value": "5 W",
+   "src": "color-tv-kit-html",
+   "line": "ROW: Audio Output | 5 W"
+  },
+  {
+   "label": "TV Size",
+   "value": "14 inch",
+   "src": "color-tv-kit-html",
+   "line": "ROW: TV Size | 14 inch"
+  },
+  {
+   "label": "Comaptible TV Brand",
+   "value": "Tv slim kit",
+   "src": "color-tv-kit-html",
+   "line": "ROW: Comaptible TV Brand | Tv slim kit"
+  },
+  {
+   "label": "Wide Screen Support",
+   "value": "Yes",
+   "src": "color-tv-kit-html",
+   "line": "ROW: Wide Screen Support | Yes"
+  },
+  {
+   "label": "Usage/Application",
+   "value": "Tv slim kit",
+   "src": "color-tv-kit-html",
+   "line": "ROW: Usage/Application | Tv slim kit"
+  },
+  {
+   "label": "Minimum Order Quantity",
+   "value": "500 Piece",
+   "src": "color-tv-kit-html",
+   "line": "ROW: Minimum Order Quantity | 500 Piece"
+  },
+  {
+   "label": "TV Size",
+   "value": "20 inch",
+   "src": "color-tv-kit-html",
+   "line": "ROW: TV Size | 20 inch"
+  },
+  {
+   "label": "Comaptible TV Brand",
+   "value": "14 21 Inch Tv Kit",
+   "src": "color-tv-kit-html",
+   "line": "ROW: Comaptible TV Brand | 14 21 Inch Tv Kit"
+  },
+  {
+   "label": "Minimum Order Quantity",
+   "value": "5000 Piece",
+   "src": "electronic-components-html",
+   "line": "ROW: Minimum Order Quantity | 5000 Piece"
+  },
+  {
+   "label": "Assembly Type",
+   "value": "SMT Assembly",
+   "src": "electronic-components-html",
+   "line": "ROW: Assembly Type | SMT Assembly"
+  },
+  {
+   "label": "Output Capacity",
+   "value": "40000 CPH",
+   "src": "electronic-components-html",
+   "line": "ROW: Output Capacity | 40000 CPH"
+  },
+  {
+   "label": "Production Volume",
+   "value": "Mass Production",
+   "src": "electronic-components-html",
+   "line": "ROW: Production Volume | Mass Production"
+  },
+  {
+   "label": "Layer Count",
+   "value": "Double Layer",
+   "src": "electronic-components-html",
+   "line": "ROW: Layer Count | Double Layer"
+  },
+  {
+   "label": "Feeder Capacity",
+   "value": "80 feeders",
+   "src": "electronic-components-html",
+   "line": "ROW: Feeder Capacity | 80 feeders"
+  },
+  {
+   "label": "Component Sourcing",
+   "value": "Consignment",
+   "src": "electronic-components-html",
+   "line": "ROW: Component Sourcing | Consignment"
+  },
+  {
+   "label": "Assembly Standard",
+   "value": "IPC Class 2",
+   "src": "electronic-components-html",
+   "line": "ROW: Assembly Standard | IPC Class 2"
+  },
+  {
+   "label": "Testing Service",
+   "value": "Visual Test",
+   "src": "electronic-components-html",
+   "line": "ROW: Testing Service | Visual Test"
+  },
+  {
+   "label": "Number of Heads",
+   "value": "Twenty Four Head",
+   "src": "electronic-components-html",
+   "line": "ROW: Number of Heads | Twenty Four Head"
+  },
+  {
+   "label": "Country of Origin",
+   "value": "Made in India",
+   "src": "electronic-components-html",
+   "line": "ROW: Country of Origin | Made in India"
+  },
+  {
+   "label": "Wattage",
+   "value": "3W",
+   "src": "electronic-components-html",
+   "line": "ROW: Wattage | 3W"
+  },
+  {
+   "label": "Plate Shape",
+   "value": "Round",
+   "src": "electronic-components-html",
+   "line": "ROW: Plate Shape | Round"
+  },
+  {
+   "label": "LED Type",
+   "value": "SMD",
+   "src": "electronic-components-html",
+   "line": "ROW: LED Type | SMD"
+  },
+  {
+   "label": "Shape",
+   "value": "Round",
+   "src": "electronic-components-html",
+   "line": "ROW: Shape | Round"
+  },
+  {
+   "label": "Light Color",
+   "value": "Multicolor",
+   "src": "electronic-components-html",
+   "line": "ROW: Light Color | Multicolor"
+  },
+  {
+   "label": "Input Voltage",
+   "value": "220 V",
+   "src": "electronic-components-html",
+   "line": "ROW: Input Voltage | 220 V"
+  },
+  {
+   "label": "Board Material",
+   "value": "MCPCB",
+   "src": "electronic-components-html",
+   "line": "ROW: Board Material | MCPCB"
+  },
+  {
+   "label": "Color Temperature",
+   "value": "2700K",
+   "src": "electronic-components-html",
+   "line": "ROW: Color Temperature | 2700K"
+  },
+  {
+   "label": "Driver Type",
+   "value": "Isolated",
+   "src": "electronic-components-html",
+   "line": "ROW: Driver Type | Isolated"
+  },
+  {
+   "label": "Wattage",
+   "value": "15 W",
+   "src": "led-light-html",
+   "line": "ROW: Wattage | 15 W"
+  },
+  {
+   "label": "Color Temperature",
+   "value": "3000 K",
+   "src": "led-light-html",
+   "line": "ROW: Color Temperature | 3000 K"
+  },
+  {
+   "label": "Light Source Type",
+   "value": "LED",
+   "src": "led-light-html",
+   "line": "ROW: Light Source Type | LED"
+  },
+  {
+   "label": "Cutout Size",
+   "value": "75 mm",
+   "src": "led-light-html",
+   "line": "ROW: Cutout Size | 75 mm"
+  },
+  {
+   "label": "Body Material",
+   "value": "Aluminium",
+   "src": "led-light-html",
+   "line": "ROW: Body Material | Aluminium"
+  },
+  {
+   "label": "Mounting Type",
+   "value": "Surface",
+   "src": "led-light-html",
+   "line": "ROW: Mounting Type | Surface"
+  },
+  {
+   "label": "Wire Material",
+   "value": "Aluminium",
+   "src": "led-light-html",
+   "line": "ROW: Wire Material | Aluminium"
+  },
+  {
+   "label": "Application",
+   "value": "PCB",
+   "src": "led-light-html",
+   "line": "ROW: Application | PCB"
+  },
+  {
+   "label": "Soldering Technology",
+   "value": "SMT",
+   "src": "led-light-html",
+   "line": "ROW: Soldering Technology | SMT"
+  },
+  {
+   "label": "Service Location",
+   "value": "Pan India",
+   "src": "led-light-html",
+   "line": "ROW: Service Location | Pan India"
+  },
+  {
+   "label": "Board Type",
+   "value": "Rigid PCB, Metal Core PCB",
+   "src": "led-light-html",
+   "line": "ROW: Board Type | Rigid PCB, Metal Core PCB"
+  },
+  {
+   "label": "Solder Type",
+   "value": "Leaded",
+   "src": "led-light-html",
+   "line": "ROW: Solder Type | Leaded"
+  },
+  {
+   "label": "Component Type Handled",
+   "value": "Fine Pitch",
+   "src": "led-light-html",
+   "line": "ROW: Component Type Handled | Fine Pitch"
+  },
+  {
+   "label": "Service Type",
+   "value": "Soldering Services All Types",
+   "src": "led-light-html",
+   "line": "ROW: Service Type | Soldering Services All Types"
+  },
+  {
+   "label": "Payment Mode",
+   "value": "Online and Offline",
+   "src": "led-light-html",
+   "line": "ROW: Payment Mode | Online and Offline"
+  },
+  {
+   "label": "Service Mode",
+   "value": "Online and Offline",
+   "src": "led-light-html",
+   "line": "ROW: Service Mode | Online and Offline"
+  },
+  {
+   "label": "Material",
+   "value": "Aluminium",
+   "src": "led-light-html",
+   "line": "ROW: Material | Aluminium"
+  },
+  {
+   "label": "Output Power",
+   "value": "15 W",
+   "src": "led-light-html",
+   "line": "ROW: Output Power | 15 W"
+  },
+  {
+   "label": "Wattage",
+   "value": "5W",
+   "src": "led-light-html",
+   "line": "ROW: Wattage | 5W"
+  },
+  {
+   "label": "Input Voltage Range",
+   "value": "90 to 270 V AC",
+   "src": "led-light-html",
+   "line": "ROW: Input Voltage Range | 90 to 270 V AC"
+  },
+  {
+   "label": "Output Type",
+   "value": "Constant Current",
+   "src": "led-light-html",
+   "line": "ROW: Output Type | Constant Current"
+  },
+  {
+   "label": "Tube Base Type",
+   "value": "T5",
+   "src": "led-light-html",
+   "line": "ROW: Tube Base Type | T5"
+  },
+  {
+   "label": "Tube Light Length",
+   "value": "1 Feet",
+   "src": "led-light-html",
+   "line": "ROW: Tube Light Length | 1 Feet"
+  },
+  {
+   "label": "Surge Protection",
+   "value": "2 kV",
+   "src": "led-light-html",
+   "line": "ROW: Surge Protection | 2 kV"
+  },
+  {
+   "label": "IP Rating",
+   "value": "IP20",
+   "src": "led-light-html",
+   "line": "ROW: IP Rating | IP20"
+  },
+  {
+   "label": "Output Current",
+   "value": "Led Street Light Driver",
+   "src": "led-light-html",
+   "line": "ROW: Output Current | Led Street Light Driver"
+  },
+  {
+   "label": "Power Factor",
+   "value": "Led Street Light Driver",
+   "src": "led-light-html",
+   "line": "ROW: Power Factor | Led Street Light Driver"
+  },
+  {
+   "label": "Minimum Order Quantity",
+   "value": "100000 Piece",
+   "src": "led-module-html",
+   "line": "ROW: Minimum Order Quantity | 100000 Piece"
+  },
+  {
+   "label": "LED Size",
+   "value": "2835",
+   "src": "led-module-html",
+   "line": "ROW: LED Size | 2835"
+  },
+  {
+   "label": "Color",
+   "value": "multicolour",
+   "src": "led-module-html",
+   "line": "ROW: Color | multicolour"
+  },
+  {
+   "label": "Viewing Angle",
+   "value": "90 Deg",
+   "src": "led-module-html",
+   "line": "ROW: Viewing Angle | 90 Deg"
+  },
+  {
+   "label": "Type",
+   "value": "Outdoor Type",
+   "src": "led-module-html",
+   "line": "ROW: Type | Outdoor Type"
+  },
+  {
+   "label": "Forward Voltage",
+   "value": "3 V",
+   "src": "led-module-html",
+   "line": "ROW: Forward Voltage | 3 V"
+  },
+  {
+   "label": "Forward Current",
+   "value": "60 mA",
+   "src": "led-module-html",
+   "line": "ROW: Forward Current | 60 mA"
+  },
+  {
+   "label": "LED Power",
+   "value": "0.2 W",
+   "src": "led-module-html",
+   "line": "ROW: LED Power | 0.2 W"
+  },
+  {
+   "label": "Shape",
+   "value": "Rectangle",
+   "src": "led-module-html",
+   "line": "ROW: Shape | Rectangle"
+  },
+  {
+   "label": "Size",
+   "value": "Approximate",
+   "src": "led-module-html",
+   "line": "ROW: Size | Approximate"
+  },
+  {
+   "label": "Minimum Order Quantity",
+   "value": "15000 Piece",
+   "src": "led-module-html",
+   "line": "ROW: Minimum Order Quantity | 15000 Piece"
+  },
+  {
+   "label": "Current Type",
+   "value": "AC",
+   "src": "led-module-html",
+   "line": "ROW: Current Type | AC"
+  },
+  {
+   "label": "Client Type",
+   "value": "Automation",
+   "src": "led-module-html",
+   "line": "ROW: Client Type | Automation"
+  },
+  {
+   "label": "Thickness",
+   "value": "0.3 mm",
+   "src": "led-module-html",
+   "line": "ROW: Thickness | 0.3 mm"
+  },
+  {
+   "label": "Usage/Application",
+   "value": "Smd Led Mounting Job Work",
+   "src": "led-module-html",
+   "line": "ROW: Usage/Application | Smd Led Mounting Job Work"
+  },
+  {
+   "label": "Material",
+   "value": "Aluminum",
+   "src": "led-module-html",
+   "line": "ROW: Material | Aluminum"
+  },
+  {
+   "label": "Output Voltage",
+   "value": "12 V DC",
+   "src": "led-module-html",
+   "line": "ROW: Output Voltage | 12 V DC"
+  },
+  {
+   "label": "Output Current",
+   "value": "2 A",
+   "src": "led-module-html",
+   "line": "ROW: Output Current | 2 A"
+  },
+  {
+   "label": "Power Supply Type",
+   "value": "SMPS",
+   "src": "led-module-html",
+   "line": "ROW: Power Supply Type | SMPS"
+  },
+  {
+   "label": "Supply Voltage",
+   "value": "90–264 V AC",
+   "src": "led-module-html",
+   "line": "ROW: Supply Voltage | 90–264 V AC"
+  },
+  {
+   "label": "Output Channel",
+   "value": "Single Output",
+   "src": "led-module-html",
+   "line": "ROW: Output Channel | Single Output"
+  },
+  {
+   "label": "Application",
+   "value": "LED Lighting",
+   "src": "led-module-html",
+   "line": "ROW: Application | LED Lighting"
+  },
+  {
+   "label": "Power",
+   "value": "5 W",
+   "src": "led-module-html",
+   "line": "ROW: Power | 5 W"
+  },
+  {
+   "label": "Copper Thickness",
+   "value": "1 mm",
+   "src": "led-module-html",
+   "line": "ROW: Copper Thickness | 1 mm"
+  },
+  {
+   "label": "Product Type",
+   "value": "Smd Led Mounting Job Work",
+   "src": "led-module-html",
+   "line": "ROW: Product Type | Smd Led Mounting Job Work"
+  },
+  {
+   "label": "Function",
+   "value": "Professional use",
+   "src": "led-module-html",
+   "line": "ROW: Function | Professional use"
+  },
+  {
+   "label": "Consumption",
+   "value": "from 10 to 12 Watt",
+   "src": "led-module-html",
+   "line": "ROW: Consumption | from 10 to 12 Watt"
+  },
+  {
+   "label": "Format",
+   "value": "17 inches in 4/3",
+   "src": "led-module-html",
+   "line": "ROW: Format | 17 inches in 4/3"
+  },
+  {
+   "label": "Resolution",
+   "value": "1280 x 1024",
+   "src": "led-module-html",
+   "line": "ROW: Resolution | 1280 x 1024"
+  },
+  {
+   "label": "Viewing angle",
+   "value": "H/V: 170°/160°",
+   "src": "led-module-html",
+   "line": "ROW: Viewing angle | H/V: 170°/160°"
+  },
+  {
+   "label": "Minimum Order Quantity",
+   "value": "20000 Piece",
+   "src": "led-motherboard-html",
+   "line": "ROW: Minimum Order Quantity | 20000 Piece"
+  },
+  {
+   "label": "Assembly Type",
+   "value": "Automatic",
+   "src": "led-motherboard-html",
+   "line": "ROW: Assembly Type | Automatic"
+  },
+  {
+   "label": "Production Volume",
+   "value": "High Volume",
+   "src": "led-motherboard-html",
+   "line": "ROW: Production Volume | High Volume"
+  },
+  {
+   "label": "Service Scope",
+   "value": "Assembly Only",
+   "src": "led-motherboard-html",
+   "line": "ROW: Service Scope | Assembly Only"
+  },
+  {
+   "label": "Material Sourcing",
+   "value": "Both",
+   "src": "led-motherboard-html",
+   "line": "ROW: Material Sourcing | Both"
+  },
+  {
+   "label": "Industry Served",
+   "value": "Industrial, Automotive",
+   "src": "led-motherboard-html",
+   "line": "ROW: Industry Served | Industrial, Automotive"
+  },
+  {
+   "label": "Minimum Order Quantity",
+   "value": "5000 Pack",
+   "src": "led-motherboard-html",
+   "line": "ROW: Minimum Order Quantity | 5000 Pack"
+  },
+  {
+   "label": "Service Type",
+   "value": "Design and Install",
+   "src": "led-motherboard-html",
+   "line": "ROW: Service Type | Design and Install"
+  },
+  {
+   "label": "Application Area",
+   "value": "Industrial, Street, Office",
+   "src": "led-motherboard-html",
+   "line": "ROW: Application Area | Industrial, Street, Office"
+  },
+  {
+   "label": "Usage Segment",
+   "value": "Commercial",
+   "src": "led-motherboard-html",
+   "line": "ROW: Usage Segment | Commercial"
+  },
+  {
+   "label": "Lighting Type",
+   "value": "LED",
+   "src": "led-motherboard-html",
+   "line": "ROW: Lighting Type | LED"
+  },
+  {
+   "label": "Project Size",
+   "value": "Large",
+   "src": "led-motherboard-html",
+   "line": "ROW: Project Size | Large"
+  },
+  {
+   "label": "Control System",
+   "value": "Manual",
+   "src": "led-motherboard-html",
+   "line": "ROW: Control System | Manual"
+  },
+  {
+   "label": "IP Rating",
+   "value": "IP33",
+   "src": "led-motherboard-html",
+   "line": "ROW: IP Rating | IP33"
+  },
+  {
+   "label": "Type",
+   "value": "Street Light",
+   "src": "led-motherboard-html",
+   "line": "ROW: Type | Street Light"
+  },
+  {
+   "label": "Input Voltage",
+   "value": "10 V",
+   "src": "led-motherboard-html",
+   "line": "ROW: Input Voltage | 10 V"
+  },
+  {
+   "label": "Size/Dimension",
+   "value": "16cmX8cm (LXW)",
+   "src": "led-motherboard-html",
+   "line": "ROW: Size/Dimension | 16cmX8cm (LXW)"
+  },
+  {
+   "label": "Body Material",
+   "value": "Copper",
+   "src": "led-motherboard-html",
+   "line": "ROW: Body Material | Copper"
+  },
+  {
+   "label": "Wattage",
+   "value": "50W",
+   "src": "led-motherboard-html",
+   "line": "ROW: Wattage | 50W"
+  },
+  {
+   "label": "Voltage",
+   "value": "12V",
+   "src": "led-motherboard-html",
+   "line": "ROW: Voltage | 12V"
+  },
+  {
+   "label": "Minimum Order Quantity",
+   "value": "10000 Piece",
+   "src": "led-mount-html",
+   "line": "ROW: Minimum Order Quantity | 10000 Piece"
+  },
+  {
+   "label": "Wattage",
+   "value": "9 W",
+   "src": "led-mount-html",
+   "line": "ROW: Wattage | 9 W"
+  },
+  {
+   "label": "Board Type",
+   "value": "Metal Core",
+   "src": "led-mount-html",
+   "line": "ROW: Board Type | Metal Core"
+  },
+  {
+   "label": "Application",
+   "value": "Residential, Commercial, Automotive, Street Lighting",
+   "src": "led-mount-html",
+   "line": "ROW: Application | Residential, Commercial, Automotive, Street Lighting"
+  },
+  {
+   "label": "Supply Type",
+   "value": "DC",
+   "src": "led-mount-html",
+   "line": "ROW: Supply Type | DC"
+  },
+  {
+   "label": "Number of LED in PCB",
+   "value": "Smd Led Mounting Job Work",
+   "src": "led-mount-html",
+   "line": "ROW: Number of LED in PCB | Smd Led Mounting Job Work"
+  },
+  {
+   "label": "Layer Count",
+   "value": "Single Layer",
+   "src": "new-items-html",
+   "line": "ROW: Layer Count | Single Layer"
+  },
+  {
+   "label": "Testing Service",
+   "value": "Visual Test, In Circuit Test",
+   "src": "new-items-html",
+   "line": "ROW: Testing Service | Visual Test, In Circuit Test"
+  },
+  {
+   "label": "Supported Package",
+   "value": "SMD",
+   "src": "new-items-html",
+   "line": "ROW: Supported Package | SMD"
+  },
+  {
+   "label": "Lead Free",
+   "value": "RoHS",
+   "src": "new-items-html",
+   "line": "ROW: Lead Free | RoHS"
+  },
+  {
+   "label": "Board Size",
+   "value": "Up to 100×100 mm",
+   "src": "new-items-html",
+   "line": "ROW: Board Size | Up to 100×100 mm"
+  },
+  {
+   "label": "Production Service Type",
+   "value": "Through Hole, SMT Soldering",
+   "src": "pcb-board-html",
+   "line": "ROW: Production Service Type | Through Hole, SMT Soldering"
+  },
+  {
+   "label": "Production Volume",
+   "value": "Medium Batch",
+   "src": "pcb-board-html",
+   "line": "ROW: Production Volume | Medium Batch"
+  },
+  {
+   "label": "Soldering Technology",
+   "value": "Wave, Reflow, Hand",
+   "src": "pcb-board-html",
+   "line": "ROW: Soldering Technology | Wave, Reflow, Hand"
+  },
+  {
+   "label": "Max Board Size",
+   "value": "Up to 150 mm",
+   "src": "pcb-board-html",
+   "line": "ROW: Max Board Size | Up to 150 mm"
+  },
+  {
+   "label": "Solder Type",
+   "value": "Yes",
+   "src": "pcb-board-html",
+   "line": "ROW: Solder Type | Yes"
+  },
+  {
+   "label": "Industry Served",
+   "value": "Industrial, Consumer Electronics, Automotive",
+   "src": "pcb-board-html",
+   "line": "ROW: Industry Served | Industrial, Consumer Electronics, Automotive"
+  },
+  {
+   "label": "Location",
+   "value": "North India",
+   "src": "pcb-board-html",
+   "line": "ROW: Location | North India"
+  },
+  {
+   "label": "Testing Service",
+   "value": "Visual Inspection, In Circuit Test",
+   "src": "pcb-board-html",
+   "line": "ROW: Testing Service | Visual Inspection, In Circuit Test"
+  },
+  {
+   "label": "Usage/Application",
+   "value": "Electronics",
+   "src": "pcb-board-html",
+   "line": "ROW: Usage/Application | Electronics"
+  },
+  {
+   "label": "PCB Type",
+   "value": "Single-Sided PCB",
+   "src": "pcb-circuit-html",
+   "line": "ROW: PCB Type | Single-Sided PCB"
+  },
+  {
+   "label": "Number of Layers",
+   "value": "2",
+   "src": "pcb-circuit-html",
+   "line": "ROW: Number of Layers | 2"
+  },
+  {
+   "label": "Material",
+   "value": "FRP",
+   "src": "pcb-circuit-html",
+   "line": "ROW: Material | FRP"
+  },
+  {
+   "label": "Copper Thickness",
+   "value": "1 oz",
+   "src": "pcb-circuit-html",
+   "line": "ROW: Copper Thickness | 1 oz"
+  },
+  {
+   "label": "Board Thickness",
+   "value": "0.3 mm",
+   "src": "pcb-circuit-html",
+   "line": "ROW: Board Thickness | 0.3 mm"
+  },
+  {
+   "label": "Board Type",
+   "value": "Single Sided",
+   "src": "pcb-circuit-html",
+   "line": "ROW: Board Type | Single Sided"
+  },
+  {
+   "label": "Sub Category",
+   "value": "Power Supplies",
+   "src": "pcb-circuit-html",
+   "line": "ROW: Sub Category | Power Supplies"
+  },
+  {
+   "label": "PCB Component Type",
+   "value": "Diode, Processor, IC, Microcontroller, Capacitor",
+   "src": "pcb-circuit-html",
+   "line": "ROW: PCB Component Type | Diode, Processor, IC, Microcontroller, Capacitor"
+  },
+  {
+   "label": "Base Material",
+   "value": "FR4",
+   "src": "pcb-circuit-html",
+   "line": "ROW: Base Material | FR4"
+  },
+  {
+   "label": "Material",
+   "value": "Copper",
+   "src": "pcb-circuit-html",
+   "line": "ROW: Material | Copper"
+  },
+  {
+   "label": "Surface Finish",
+   "value": "Immersion Tin",
+   "src": "pcb-circuit-html",
+   "line": "ROW: Surface Finish | Immersion Tin"
+  },
+  {
+   "label": "Thickness",
+   "value": "2.5 mm",
+   "src": "pcb-circuit-html",
+   "line": "ROW: Thickness | 2.5 mm"
+  },
+  {
+   "label": "Dimension",
+   "value": "17X6 cm (LXW)",
+   "src": "pcb-circuit-html",
+   "line": "ROW: Dimension | 17X6 cm (LXW)"
+  },
+  {
+   "label": "Board Type",
+   "value": "Double Sided",
+   "src": "pcb-circuit-html",
+   "line": "ROW: Board Type | Double Sided"
+  },
+  {
+   "label": "Dimension",
+   "value": "2 x 8 cm",
+   "src": "pcb-circuit-html",
+   "line": "ROW: Dimension | 2 x 8 cm"
+  },
+  {
+   "label": "PCB Component Type",
+   "value": "Resistor, Microcontroller, Transistor, Capacitor",
+   "src": "pcb-circuit-html",
+   "line": "ROW: PCB Component Type | Resistor, Microcontroller, Transistor, Capacitor"
+  },
+  {
+   "label": "Color",
+   "value": "Green",
+   "src": "pcb-circuit-html",
+   "line": "ROW: Color | Green"
+  },
+  {
+   "label": "SMD Board",
+   "value": "Yes",
+   "src": "pcb-circuit-html",
+   "line": "ROW: SMD Board | Yes"
+  },
+  {
+   "label": "Output Power",
+   "value": "5 W",
+   "src": "pcb-circuit-html",
+   "line": "ROW: Output Power | 5 W"
+  },
+  {
+   "label": "Dimming Type",
+   "value": "Non Dimmable",
+   "src": "pcb-circuit-html",
+   "line": "ROW: Dimming Type | Non Dimmable"
+  },
+  {
+   "label": "Usage/Applications",
+   "value": "For LED Bulb",
+   "src": "pcb-circuit-html",
+   "line": "ROW: Usage/Applications | For LED Bulb"
+  },
+  {
+   "label": "Input Voltage Range",
+   "value": "90–270 V AC",
+   "src": "pcb-circuit-html",
+   "line": "ROW: Input Voltage Range | 90–270 V AC"
+  },
+  {
+   "label": "Input Voltage",
+   "value": "240 V",
+   "src": "pcb-circuit-html",
+   "line": "ROW: Input Voltage | 240 V"
+  },
+  {
+   "label": "Output Voltage",
+   "value": "5 V DC",
+   "src": "pcb-circuit-html",
+   "line": "ROW: Output Voltage | 5 V DC"
+  },
+  {
+   "label": "Power Factor",
+   "value": "≥0.95",
+   "src": "pcb-circuit-html",
+   "line": "ROW: Power Factor | ≥0.95"
+  },
+  {
+   "label": "Material",
+   "value": "Plastic",
+   "src": "pcb-circuit-html",
+   "line": "ROW: Material | Plastic"
+  },
+  {
+   "label": "Output Current",
+   "value": "100mA",
+   "src": "pcb-circuit-html",
+   "line": "ROW: Output Current | 100mA"
+  },
+  {
+   "label": "Power Supply Board",
+   "value": "24v Switching Power Supply Board Ro Water Manufacturer from New Delhi",
+   "src": "power-supply-board-html",
+   "line": "Power Supply Board - 24v Switching Power Supply Board Ro Water Manufacturer from New Delhi"
+  },
+  {
+   "label": "Output Voltage",
+   "value": "24 V DC",
+   "src": "power-supply-board-html",
+   "line": "ROW: Output Voltage | 24 V DC"
+  },
+  {
+   "label": "Output Current",
+   "value": "2A",
+   "src": "power-supply-board-html",
+   "line": "ROW: Output Current | 2A"
+  },
+  {
+   "label": "Application",
+   "value": "RO SMPS",
+   "src": "power-supply-board-html",
+   "line": "ROW: Application | RO SMPS"
+  },
+  {
+   "label": "Output Voltage (DC)",
+   "value": "5V",
+   "src": "power-supply-board-html",
+   "line": "ROW: Output Voltage (DC) | 5V"
+  },
+  {
+   "label": "Input Voltage (AC)",
+   "value": "220V",
+   "src": "power-supply-board-html",
+   "line": "ROW: Input Voltage (AC) | 220V"
+  },
+  {
+   "label": "Brand",
+   "value": "SG Technology",
+   "src": "power-supply-board-html",
+   "line": "ROW: Brand | SG Technology"
+  },
+  {
+   "label": "Assembly Type",
+   "value": "SMT",
+   "src": "power-supply-html",
+   "line": "ROW: Assembly Type | SMT"
+  },
+  {
+   "label": "Application",
+   "value": "Power Electronics, Consumer Electronics, Automotive, Telecommunication",
+   "src": "power-supply-html",
+   "line": "ROW: Application | Power Electronics, Consumer Electronics, Automotive, Telecommunication"
+  },
+  {
+   "label": "Service Location",
+   "value": "All India",
+   "src": "power-supply-html",
+   "line": "ROW: Service Location | All India"
+  },
+  {
+   "label": "Industry Served",
+   "value": "Industrial, Consumer, Automotive, Telecom",
+   "src": "power-supply-html",
+   "line": "ROW: Industry Served | Industrial, Consumer, Automotive, Telecom"
+  },
+  {
+   "label": "Solder Type",
+   "value": "Lead Based",
+   "src": "power-supply-html",
+   "line": "ROW: Solder Type | Lead Based"
+  },
+  {
+   "label": "Soldering Method",
+   "value": "Reflow Soldering",
+   "src": "power-supply-html",
+   "line": "ROW: Soldering Method | Reflow Soldering"
+  },
+  {
+   "label": "Service Type",
+   "value": "Pcb Assembly Job Work",
+   "src": "power-supply-html",
+   "line": "ROW: Service Type | Pcb Assembly Job Work"
+  },
+  {
+   "label": "Board Type",
+   "value": "Multi Layered",
+   "src": "power-supply-html",
+   "line": "ROW: Board Type | Multi Layered"
+  },
+  {
+   "label": "Minimum Order Quantity",
+   "value": "2000 Piece",
+   "src": "power-supply-html",
+   "line": "ROW: Minimum Order Quantity | 2000 Piece"
+  },
+  {
+   "label": "Output Current",
+   "value": "1A",
+   "src": "power-supply-html",
+   "line": "ROW: Output Current | 1A"
+  },
+  {
+   "label": "Board Type",
+   "value": "Double layered",
+   "src": "power-supply-html",
+   "line": "ROW: Board Type | Double layered"
+  },
+  {
+   "label": "Input Voltage (AC)",
+   "value": "100V",
+   "src": "power-supply-html",
+   "line": "ROW: Input Voltage (AC) | 100V"
+  },
+  {
+   "label": "Usage/Application",
+   "value": "LED TV Power Supply",
+   "src": "power-supply-html",
+   "line": "ROW: Usage/Application | LED TV Power Supply"
+  },
+  {
+   "label": "Dimensions",
+   "value": "3x12 (LxW)",
+   "src": "power-supply-html",
+   "line": "ROW: Dimensions | 3x12 (LxW)"
+  },
+  {
+   "label": "Layer Count",
+   "value": "Single",
+   "src": "power-supply-html",
+   "line": "ROW: Layer Count | Single"
+  },
+  {
+   "label": "Material",
+   "value": "FR4",
+   "src": "power-supply-html",
+   "line": "ROW: Material | FR4"
+  },
+  {
+   "label": "Usage",
+   "value": "Automotive",
+   "src": "power-supply-html",
+   "line": "ROW: Usage | Automotive"
+  },
+  {
+   "label": "Thickness",
+   "value": "0.6 mm",
+   "src": "power-supply-html",
+   "line": "ROW: Thickness | 0.6 mm"
+  },
+  {
+   "label": "Brand",
+   "value": "na",
+   "src": "power-supply-html",
+   "line": "ROW: Brand | na"
+  },
+  {
+   "label": "Output Current",
+   "value": "1 A",
+   "src": "power-supply-html",
+   "line": "ROW: Output Current | 1 A"
+  },
+  {
+   "label": "Usage/Application",
+   "value": "Industrial Automation",
+   "src": "power-supply-html",
+   "line": "ROW: Usage/Application | Industrial Automation"
+  },
+  {
+   "label": "Mounting Type",
+   "value": "Panel Mount",
+   "src": "power-supply-html",
+   "line": "ROW: Mounting Type | Panel Mount"
+  },
+  {
+   "label": "Input Voltage",
+   "value": "5v",
+   "src": "power-supply-html",
+   "line": "ROW: Input Voltage | 5v"
+  },
+  {
+   "label": "Design",
+   "value": "Smps",
+   "src": "power-supply-html",
+   "line": "ROW: Design | Smps"
+  },
+  {
+   "label": "Display Type",
+   "value": "Digital",
+   "src": "power-supply-html",
+   "line": "ROW: Display Type | Digital"
+  },
+  {
+   "label": "Output Voltage",
+   "value": "3 V",
+   "src": "power-supply-html",
+   "line": "ROW: Output Voltage | 3 V"
+  },
+  {
+   "label": "Output Current",
+   "value": "2A, 1 A",
+   "src": "power-supply-html",
+   "line": "ROW: Output Current | 2A, 1 A"
+  },
+  {
+   "label": "Power Output",
+   "value": "10 W",
+   "src": "power-supply-html",
+   "line": "ROW: Power Output | 10 W"
+  },
+  {
+   "label": "Power",
+   "value": "60 Watt",
+   "src": "power-supply-html",
+   "line": "ROW: Power | 60 Watt"
+  },
+  {
+   "label": "Adapter Type",
+   "value": "SMPS",
+   "src": "power-supply-html",
+   "line": "ROW: Adapter Type | SMPS"
+  },
+  {
+   "label": "Port Type",
+   "value": "Type C",
+   "src": "power-supply-html",
+   "line": "ROW: Port Type | Type C"
+  },
+  {
+   "label": "Input Voltage",
+   "value": "100-240 V AC",
+   "src": "power-supply-html",
+   "line": "ROW: Input Voltage | 100-240 V AC"
+  },
+  {
+   "label": "Connector Type",
+   "value": "DC jack",
+   "src": "power-supply-html",
+   "line": "ROW: Connector Type | DC jack"
+  },
+  {
+   "label": "Color",
+   "value": "Black",
+   "src": "power-supply-html",
+   "line": "ROW: Color | Black"
+  },
+  {
+   "label": "Nature of Business",
+   "value": "Manufacturer",
+   "src": "profile-html",
+   "line": "ROW: Nature of Business | Manufacturer"
+  },
+  {
+   "label": "Additional Business",
+   "value": "Factory / Manufacturing Wholesale Business",
+   "src": "profile-html",
+   "line": "ROW: Additional Business | Factory / Manufacturing Wholesale Business"
+  },
+  {
+   "label": "Company CEO",
+   "value": "Gaurav Garg",
+   "src": "profile-html",
+   "line": "ROW: Company CEO | Gaurav Garg"
+  },
+  {
+   "label": "Registered Address",
+   "value": "Plot No. 13, First Floor, Dlf Industrial Area,, moti nagar, New Delhi,, New Delhi- 110015, Delhi, India",
+   "src": "profile-html",
+   "line": "ROW: Registered Address | Plot No. 13, First Floor, Dlf Industrial Area,, moti nagar, New Delhi,, New Delhi- 110015, Delhi, India"
+  },
+  {
+   "label": "Total Number of Employees",
+   "value": "Upto 10 People",
+   "src": "profile-html",
+   "line": "ROW: Total Number of Employees | Upto 10 People"
+  },
+  {
+   "label": "Legal Status of Firm",
+   "value": "Proprietorship",
+   "src": "profile-html",
+   "line": "ROW: Legal Status of Firm | Proprietorship"
+  },
+  {
+   "label": "Annual Turnover",
+   "value": "0 - 40 L",
+   "src": "profile-html",
+   "line": "ROW: Annual Turnover | 0 - 40 L"
+  },
+  {
+   "label": "GST Partner Name",
+   "value": "Gaurav Garg",
+   "src": "profile-html",
+   "line": "ROW: GST Partner Name | Gaurav Garg"
+  },
+  {
+   "label": "Banker",
+   "value": "HDFC BANK LTD IDFC First Bank Ltd",
+   "src": "profile-html",
+   "line": "ROW: Banker | HDFC BANK LTD IDFC First Bank Ltd"
+  },
+  {
+   "label": "GST No.",
+   "value": "07AGSPG8062E1Z7",
+   "src": "profile-html",
+   "line": "ROW: GST No. | 07AGSPG8062E1Z7"
+  },
+  {
+   "label": "Payment Mode",
+   "value": "Cash Cheque Online",
+   "src": "profile-html",
+   "line": "ROW: Payment Mode | Cash Cheque Online"
+  },
+  {
+   "label": "Shipment Mode",
+   "value": "By Road",
+   "src": "profile-html",
+   "line": "ROW: Shipment Mode | By Road"
+  },
+  {
+   "label": "Minimum Order Quantity",
+   "value": "100 Piece",
+   "src": "ro-smps-html",
+   "line": "ROW: Minimum Order Quantity | 100 Piece"
+  },
+  {
+   "label": "Current",
+   "value": "3 A",
+   "src": "ro-smps-html",
+   "line": "ROW: Current | 3 A"
+  },
+  {
+   "label": "SMPS Type",
+   "value": "Closed",
+   "src": "ro-smps-html",
+   "line": "ROW: SMPS Type | Closed"
+  },
+  {
+   "label": "Material",
+   "value": "ABS Plastic",
+   "src": "ro-smps-html",
+   "line": "ROW: Material | ABS Plastic"
+  },
+  {
+   "label": "Input Voltage",
+   "value": "180-265 V AC",
+   "src": "ro-smps-html",
+   "line": "ROW: Input Voltage | 180-265 V AC"
+  },
+  {
+   "label": "Port Type",
+   "value": "Type D",
+   "src": "ro-smps-html",
+   "line": "ROW: Port Type | Type D"
+  },
+  {
+   "label": "Power",
+   "value": "40 W",
+   "src": "ro-smps-html",
+   "line": "ROW: Power | 40 W"
+  },
+  {
+   "label": "Power Rating",
+   "value": "24 W",
+   "src": "ro-smps-html",
+   "line": "ROW: Power Rating | 24 W"
+  },
+  {
+   "label": "Usage",
+   "value": "Domestic RO",
+   "src": "ro-smps-html",
+   "line": "ROW: Usage | Domestic RO"
+  },
+  {
+   "label": "Type",
+   "value": "Desktop",
+   "src": "ro-smps-html",
+   "line": "ROW: Type | Desktop"
+  },
+  {
+   "label": "Frequency",
+   "value": "50 Hz",
+   "src": "ro-smps-html",
+   "line": "ROW: Frequency | 50 Hz"
+  },
+  {
+   "label": "Usage/Application",
+   "value": "RO",
+   "src": "ro-smps-html",
+   "line": "ROW: Usage/Application | RO"
+  },
+  {
+   "label": "Base Material",
+   "value": "FR1",
+   "src": "single-sided-pcb-html",
+   "line": "ROW: Base Material | FR1"
+  },
+  {
+   "label": "Board Thickness",
+   "value": "1.0 mm",
+   "src": "single-sided-pcb-html",
+   "line": "ROW: Board Thickness | 1.0 mm"
+  },
+  {
+   "label": "Surface Finish",
+   "value": "HASL Leaded",
+   "src": "single-sided-pcb-html",
+   "line": "ROW: Surface Finish | HASL Leaded"
+  },
+  {
+   "label": "Solder Mask",
+   "value": "Green",
+   "src": "single-sided-pcb-html",
+   "line": "ROW: Solder Mask | Green"
+  },
+  {
+   "label": "Panel Size",
+   "value": "200 x 300 mm",
+   "src": "single-sided-pcb-html",
+   "line": "ROW: Panel Size | 200 x 300 mm"
+  },
+  {
+   "label": "Application",
+   "value": "Power Supply, Consumer Electronics",
+   "src": "single-sided-pcb-html",
+   "line": "ROW: Application | Power Supply, Consumer Electronics"
+  },
+  {
+   "label": "Minimum Order Quantity",
+   "value": "1000 Person",
+   "src": "smt-pcb-assembly-html",
+   "line": "ROW: Minimum Order Quantity | 1000 Person"
+  },
+  {
+   "label": "Assembly Side",
+   "value": "Single Side",
+   "src": "smt-pcb-assembly-html",
+   "line": "ROW: Assembly Side | Single Side"
+  },
+  {
+   "label": "Service Type",
+   "value": "PCB Assembly",
+   "src": "smt-pcb-assembly-html",
+   "line": "ROW: Service Type | PCB Assembly"
+  },
+  {
+   "label": "Min Component Size",
+   "value": "0402",
+   "src": "smt-pcb-assembly-html",
+   "line": "ROW: Min Component Size | 0402"
+  },
+  {
+   "label": "Max PCB Size",
+   "value": "201–400 mm",
+   "src": "smt-pcb-assembly-html",
+   "line": "ROW: Max PCB Size | 201–400 mm"
+  },
+  {
+   "label": "Stencil Type",
+   "value": "Laser Cut",
+   "src": "smt-pcb-assembly-html",
+   "line": "ROW: Stencil Type | Laser Cut"
+  },
+  {
+   "label": "Application",
+   "value": "Automotive, Industrial Control, Telecommunication, Power Electronics, Consumer Electronics, Lighting, IoT Devices",
+   "src": "solar-inverter-html",
+   "line": "ROW: Application | Automotive, Industrial Control, Telecommunication, Power Electronics, Consumer Electronics, Lighting, IoT Devices"
+  },
+  {
+   "label": "Service Type",
+   "value": "Consignment",
+   "src": "solar-inverter-html",
+   "line": "ROW: Service Type | Consignment"
+  },
+  {
+   "label": "Industry Served",
+   "value": "Industrial, Consumer, Telecom, Automotive",
+   "src": "solar-inverter-html",
+   "line": "ROW: Industry Served | Industrial, Consumer, Telecom, Automotive"
+  },
+  {
+   "label": "PCB Layer Count",
+   "value": "Double Layer",
+   "src": "solar-inverter-html",
+   "line": "ROW: PCB Layer Count | Double Layer"
+  },
+  {
+   "label": "Testing Offered",
+   "value": "Visual Inspection",
+   "src": "solar-inverter-html",
+   "line": "ROW: Testing Offered | Visual Inspection"
+  }
+ ],
+ "statements": [
+  {
+   "text": "Offering you a complete choice of products which include tv slim kit and 14 21 inch tv kit.",
+   "src": "color-tv-kit-html"
+  },
+  {
+   "text": "14 21 Inch Tv Kit",
+   "src": "color-tv-kit-html"
+  },
+  {
+   "text": "Led Tv 17 Inch Power supply",
+   "src": "color-tv-kit-html"
+  },
+  {
+   "text": "Offering you a complete choice of products which include smd led mounting job work, wave soldering services and led tv 17 inch power supply.",
+   "src": "led-module-html"
+  },
+  {
+   "text": "5v Switch Mode Power Supply",
+   "src": "led-motherboard-html"
+  },
+  {
+   "text": "24v Switching Power Supply Board Ro Water",
+   "src": "photos-html"
+  },
+  {
+   "text": "Our range of products include 24v switching power supply board ro water.",
+   "src": "power-supply-board-html"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "ISO 9001-2015 certification ...",
+   "src": "profile-html"
+  }
+ ]
+}

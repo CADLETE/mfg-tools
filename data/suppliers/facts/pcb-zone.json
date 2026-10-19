@@ -1,0 +1,72 @@
+{
+ "rows": [
+  {
+   "label": "Client",
+   "value": "WordPress",
+   "src": "portfolio-potenti-parturient-parturie",
+   "line": "ROW: Client | WordPress"
+  },
+  {
+   "label": "Designer",
+   "value": "John Doe",
+   "src": "portfolio-potenti-parturient-parturie",
+   "line": "ROW: Designer | John Doe"
+  },
+  {
+   "label": "Materials",
+   "value": "Wood, Paper",
+   "src": "portfolio-potenti-parturient-parturie",
+   "line": "ROW: Materials | Wood, Paper"
+  },
+  {
+   "label": "Website",
+   "value": "xtemos.com/wood",
+   "src": "portfolio-potenti-parturient-parturie",
+   "line": "ROW: Website | xtemos.com/wood"
+  }
+ ],
+ "statements": [
+  {
+   "text": "OSP Finished for good solder bonding and long life, Material 1.6mm 35um thikness.",
+   "src": "home"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "Navigating the PCB Landscape: Unraveling the Differences Between Rogers PCB and FR4 PCB",
+   "src": "2024-01-23-mastering-art-of-designing-circuit-boards"
+  },
+  {
+   "text": "Navigating the PCB Landscape: Unraveling the Differences Between Rogers PCB and FR4 PCB – Welcome to PCB Zone",
+   "src": "2024-01-31-pcb-landscape"
+  },
+  {
+   "text": "Understanding Rogers PCB:",
+   "src": "2024-01-31-pcb-landscape"
+  },
+  {
+   "text": "Key Differences Between Rogers PCB and FR4 PCB:",
+   "src": "2024-01-31-pcb-landscape"
+  },
+  {
+   "text": "Rogers PCBs are designed for high-frequency applications, offering superior signal integrity and minimal loss tangent compared to FR4 PCBs, which are suitable for low to medium-frequency circuits.",
+   "src": "2024-01-31-pcb-landscape"
+  },
+  {
+   "text": "Rogers PCBs exhibit a stable and precise dielectric constant, ensuring consistent impedance control and signal propagation, whereas FR4 PCBs may experience variations in dielectric constant, impacting signal integrity in high-frequency applications.",
+   "src": "2024-01-31-pcb-landscape"
+  },
+  {
+   "text": "Rogers PCBs typically command a higher price point compared to FR4 PCBs, reflecting the specialized materials and manufacturing processes involved in their production.",
+   "src": "2024-01-31-pcb-landscape"
+  },
+  {
+   "text": "Rogers PCBs are tailored for high-performance RF and microwave circuits, while FR4 PCBs find widespread use in general-purpose electronics, where cost-effectiveness and versatility are paramount.",
+   "src": "2024-01-31-pcb-landscape"
+  },
+  {
+   "text": "High grade 1030 heat transfer material, sharp finished holes, UL Certified Material.",
+   "src": "home"
+  }
+ ]
+}

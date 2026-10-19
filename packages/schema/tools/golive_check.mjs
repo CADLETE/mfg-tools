@@ -21,7 +21,11 @@ const pkg = join(dirname(fileURLToPath(import.meta.url)), '..');
 const repo = join(pkg, '..', '..');
 const catalogue = JSON.parse(readFileSync(join(pkg, 'catalogue.json'), 'utf8'));
 const coverageFile = join(pkg, 'supplier-coverage.json');
-const suppliers = existsSync(coverageFile) ? (JSON.parse(readFileSync(coverageFile, 'utf8')).suppliers ?? []) : [];
+const all = existsSync(coverageFile) ? (JSON.parse(readFileSync(coverageFile, 'utf8')).suppliers ?? []) : [];
+// `basis: "website"` (hand-mapped) and `basis: "extracted"` (rules) answers were read from a supplier's public pages (build_suppliers.py). They show where we are likely
+// covered, but they are NOT the confirmation the gate asks for. Only suppliers who answered the form count.
+const suppliers = all.filter((s) => s.basis === 'supplier-form');
+const assumed = all.filter((s) => s.basis === 'website' || s.basis === 'extracted'); // reviewed website mappings and unreviewed auto-extraction: "website says", never confirmation
 const write = process.argv.includes('--write');
 
 const parseXl = (xl) => {
@@ -29,16 +33,16 @@ const parseXl = (xl) => {
   return m ? { qid: m[1], label: m[2] } : null;
 };
 
-function offeredBy(qid, label) {
-  return suppliers.filter((s) => {
+function offeredBy(qid, label, list = suppliers) {
+  return list.filter((s) => {
     const a = s.answers?.[qid];
     if (Array.isArray(a)) return a.includes(label);
     return a !== undefined && a !== null && a !== '';
   }).map((s) => s.name);
 }
 
-function rangeCoveredBy(ids) {
-  return suppliers.filter((s) => ids.some((id) => s.answers?.[id] !== undefined && s.answers?.[id] !== '')).map((s) => s.name);
+function rangeCoveredBy(ids, list = suppliers) {
+  return list.filter((s) => ids.some((id) => s.answers?.[id] !== undefined && s.answers?.[id] !== '')).map((s) => s.name);
 }
 
 const rows = [];
@@ -49,10 +53,10 @@ for (const f of catalogue.fields) {
       const label = o.label?.en ?? String(o.value);
       if (o.logical) { rows.push({ group, field: f.label.en, option: label, xl: 'flow only (not a capability)', by: null, askUs: Boolean(o.askUs) }); continue; }
       const x = parseXl(o.xl ?? '');
-      rows.push({ group, field: f.label.en, option: label, xl: o.xl ?? 'NO FORM LINK', by: x ? offeredBy(x.qid, x.label) : [], askUs: Boolean(o.askUs), missingLink: !x, provisional: Boolean(f.provisionalOptions && f.optionsBy) });
+      rows.push({ group, field: f.label.en, option: label, xl: o.xl ?? 'NO FORM LINK', by: x ? offeredBy(x.qid, x.label) : [], web: x ? offeredBy(x.qid, x.label, assumed) : [], askUs: Boolean(o.askUs), missingLink: !x, provisional: Boolean(f.provisionalOptions && f.optionsBy) });
     }
   } else if (f.kind === 'number') {
-    rows.push({ group, field: f.label.en, option: `${f.min ?? ''}${f.max !== undefined ? '–' + f.max : ''} ${f.unit ?? ''}`.trim() || 'number', xl: f.supplierIds.join(', '), by: rangeCoveredBy(f.supplierIds), askUs: false });
+    rows.push({ group, field: f.label.en, option: `${f.min ?? ''}${f.max !== undefined ? '–' + f.max : ''} ${f.unit ?? ''}`.trim() || 'number', xl: f.supplierIds.join(', '), by: rangeCoveredBy(f.supplierIds), web: rangeCoveredBy(f.supplierIds, assumed), askUs: false });
   }
 }
 
@@ -61,6 +65,7 @@ const uncovered = rows.filter((r) => r.by !== null && !r.missingLink && r.by.len
 const askUs = rows.filter((r) => r.askUs);
 const logical = rows.filter((r) => r.by === null);
 const covered = rows.filter((r) => r.by !== null && r.by.length > 0);
+const webOnly = uncovered.filter((r) => r.web?.length > 0);
 
 const lines = [];
 lines.push('# Capability cross-check', '');
@@ -72,11 +77,12 @@ lines.push('');
 lines.push('**The tool cannot go live until suppliers have confirmed it.** A link only proves we asked. Before launch, at least one supplier must have answered "we offer this" for every option below,');
 lines.push('and every option marked *provisional* must be confirmed per material. Run `npm run golive:check`: it exits 1 while anything is unconfirmed.', '');
 lines.push('## Status', '');
-lines.push(`- Suppliers who returned the form (in \`supplier-coverage.json\`): **${suppliers.length}**`);
+lines.push(`- Suppliers who returned the form (in \`supplier-coverage.json\`): **${suppliers.length}** (${suppliers.map((a) => a.name).join(', ') || 'none'}); website-only suppliers: ${assumed.length}`);
 lines.push(`- Selectable options linked to the form: **${rows.length - logical.length - problems.length}**; flow-only options (No, None, Standard): ${logical.length}`);
 lines.push(`- Options with no form link: **${problems.length}**${problems.length ? ' (BUG: fix before anything else)' : ''}`);
 lines.push(`- Options covered by at least one supplier: **${covered.length}**`);
-lines.push(`- Options NOT yet covered by any supplier: **${uncovered.length}**${uncovered.length ? ' (blocks go-live)' : ''}`);
+lines.push(`- Options NOT yet confirmed by any supplier: **${uncovered.length}**${uncovered.length ? ' (blocks go-live)' : ''}`);
+lines.push(`- ...of which a supplier's public website says it is offered (${assumed.map((a) => a.name).join(', ') || 'none loaded'}): **${webOnly.length}**; truly unknown: **${uncovered.length - webOnly.length}**`);
 lines.push(`- Options shown as "Ask us" (not orderable, no supplier yet): ${askUs.length}`, '');
 lines.push('## What other portals show that our form does not ask', '');
 lines.push('These are **not offered to customers**. To bring one back: add the question to the next version of the supplier form, get supplier answers, then add the option.', '');
@@ -87,9 +93,10 @@ let lastGroup = '';
 let lastField = '';
 for (const r of rows) {
   if (r.group !== lastGroup) { lines.push('', `### ${r.group}`, ''); lastGroup = r.group; lastField = ''; }
-  if (r.field !== lastField) { lines.push('', `**${r.field}**`, '', '| Option | Supplier form | Suppliers offering it |', '|---|---|---|'); lastField = r.field; }
+  if (r.field !== lastField) { lines.push('', `**${r.field}**`, '', '| Option | Supplier form | Confirmed by | Website says (assumed) |', '|---|---|---|---|'); lastField = r.field; }
   const by = r.by === null ? 'n/a' : r.by.length ? r.by.join(', ') : '**none yet**';
-  lines.push(`| ${r.option}${r.askUs ? ' (Ask us)' : ''}${r.provisional ? ' (provisional)' : ''} | ${r.xl} | ${by} |`);
+  const web = r.web?.length ? r.web.join(', ') : '';
+  lines.push(`| ${r.option}${r.askUs ? ' (Ask us)' : ''}${r.provisional ? ' (provisional)' : ''} | ${r.xl} | ${by} | ${web} |`);
 }
 lines.push('');
 
@@ -101,9 +108,9 @@ if (write) {
 console.log(`${rows.length} options checked against the supplier form.`);
 console.log(`  linked to the form:        ${rows.length - logical.length - problems.length}`);
 console.log(`  flow-only:                 ${logical.length}`);
-console.log(`  suppliers who answered:    ${suppliers.length}`);
-console.log(`  covered by a supplier:     ${covered.length}`);
-console.log(`  NOT covered (blocks live): ${uncovered.length}`);
+console.log(`  suppliers who answered:    ${suppliers.length}   (website-only: ${assumed.length})`);
+console.log(`  confirmed by a supplier:   ${covered.length}`);
+console.log(`  NOT confirmed (blocks live): ${uncovered.length}  (${webOnly.length} of them offered per a supplier website)`);
 if (problems.length) console.error(`\n${problems.length} options have no supplier-form link:`, problems.map((p) => `${p.field}: ${p.option}`).join('; '));
 if (problems.length || uncovered.length) {
   console.error('\nNOT READY TO GO LIVE: customer options still need confirmation from suppliers. See docs/CAPABILITY_CROSSCHECK.md.');

@@ -1,0 +1,14 @@
+{
+ "rows": [],
+ "statements": [],
+ "equipment": [
+  {
+   "text": ": We comply with RoHS standards, offering both lead-free and traditional soldering options.",
+   "src": "smt"
+  },
+  {
+   "text": ": We use lead-free soldering processes to meet RoHS compliance.",
+   "src": "wave-soldering"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "supplier": "sfo-nest-group",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 2 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "CO-021",
+   "selected": [
+    "REACH compliant"
+   ],
+   "evidence": [
+    {
+     "src": "r-cp-1792356347334-access-mode-open-resume-true-command-quota-exceed-lan",
+     "quote": "reach their target groups."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

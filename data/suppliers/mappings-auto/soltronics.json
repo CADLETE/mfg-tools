@@ -1,0 +1,156 @@
+{
+ "supplier": "soltronics",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 7 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "A flat hierarchy, expert knowledge in the electronics PCB assembly business, state-of-the-art technologies and traditional values such"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "Through-hole (THT) assembly",
+    "Mixed SMT + THT",
+    "Wave soldering",
+    "BGA assembly"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "we provide development and prototyping, SMT & THT assembly, cable & device assembly, materials management, and"
+    },
+    {
+     "src": "list-of-machinery-html",
+     "quote": "ROW: 3 | Dual Wave Soldering Machine ( Non-ROHS) WSM-300 | 1 |"
+    },
+    {
+     "src": "services-html",
+     "quote": "includes the latest component spectrum from 01005 to QFP,QFN,BGA, BGA, µBGA, CSP and flip-chip and many more."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-015",
+   "value": "01005",
+   "evidence": [
+    {
+     "src": "services-html",
+     "quote": "SMT placement includes the latest component spectrum from 01005 to QFP,QFN,BGA, BGA, µBGA, CSP and flip-chip and many more."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-016",
+   "selected": [
+    "01005 package supported",
+    "QFN / DFN",
+    "QFP / TQFP / LQFP",
+    "PoP (package on package) / CSP / WLCSP"
+   ],
+   "evidence": [
+    {
+     "src": "services-html",
+     "quote": "SMT placement includes the latest component spectrum from 01005 to QFP,QFN,BGA, BGA, µBGA, CSP and flip-chip and many more."
+    },
+    {
+     "src": "services-html",
+     "quote": "placement includes the latest component spectrum from 01005 to QFP,QFN,BGA, BGA, µBGA, CSP and flip-chip and many more."
+    },
+    {
+     "src": "services-html",
+     "quote": "the latest component spectrum from 01005 to QFP,QFN,BGA, BGA, µBGA, CSP and flip-chip and many more."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-029",
+   "selected": [
+    "Lead-free process (SAC305 or similar)"
+   ],
+   "evidence": [
+    {
+     "src": "list-of-machinery-html",
+     "quote": "ROW: 4 | Lead Free Dual waveSoldering Machine (ROHS) WSM - 300 | 1 |"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-031",
+   "selected": [
+    "ESD-controlled production area"
+   ],
+   "evidence": [
+    {
+     "src": "profile-html",
+     "quote": "ESD compliant machining."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "Glue / adhesive dispensing"
+   ],
+   "evidence": [
+    {
+     "src": "list-of-machinery-html",
+     "quote": "ROW: 10 | SMT Glue Dispenser | 2 |"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "ISO 9001",
+    "RoHS compliant process"
+   ],
+   "evidence": [
+    {
+     "src": "profile-html",
+     "quote": "The quality management systems ISO 9001 support us in our daily endeavour to improve processes and"
+    },
+    {
+     "src": "list-of-machinery-html",
+     "quote": "ROW: 3 | Dual Wave Soldering Machine ( Non-ROHS) WSM-300 | 1 |"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Automated optical inspection (AOI)"
+   ],
+   "evidence": [
+    {
+     "src": "quality-html",
+     "quote": "At your request, we can also perform AOI tests, BGA inspections, high-voltage and function tests by"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

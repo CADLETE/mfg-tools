@@ -1,0 +1,183 @@
+SOURCE: https://www.pcbway.com/hdi-pcb.html
+FETCHED: 2026-10-18
+
+HDI PCB Service
+HDI PCBs for Compact, Fast, and Highly Reliable Products. PCBWay manufactures and assembles HDI PCBs
+designed with blind, buried, and micro-via technologies.
+Learn more
+What is HDI PCB?
+HDI PCB stands for High-Density Interconnect board. According to IPC-2226, HDI is defined as a printed
+circuit board with a wiring density per unit area higher than that of traditional printed circuit boards
+(PCBs). It is manufactured using micro-blind-buried via technology, resulting in high circuit distribution
+density. Therefore, HDI circuit boards are also referred to as buried blind via boards or blind and buried
+via circuit boards.
+What are the benefits of flexible PCBs?
+The Advantage of HDI PCB
+Improved Reliability
+Microvias, with their smaller aspect ratio, provide enhanced reliability compared to typical
+vias. They are more robust and utilize superior materials and components, resulting in excellent
+performance in HDI (High-Density Interconnect) technology.
+Enhanced Signal Integrity
+HDI technology employs via-in-pad, blind-via, and buried-via techniques, which bring components
+closer together, thereby reducing signal path lengths. By eliminating via stubs, HDI technology
+decreases signal reflection and improves signal quality, significantly enhancing overall signal
+integrity.
+Cost-effectiveness
+With proper planning, HDI technology can lower overall costs compared to standard PCBs. This is
+achieved through fewer layers, smaller dimensions, and a reduced number of required PCBs.
+Compact Design
+The use of blind and buried vias minimizes the space requirements of the circuit board.
+Quote now
+HDI PCB Manufacturing Capabilities
+ROW: Feature | Capability
+ROW: Via Types | Blind via, buried via, through-hole via
+ROW: Number of layers | Up to 60 layers (evaluation required above 30 layers)
+ROW: HDI builds | 1+N+1, 2+N+2 , ... , 6+N+6（≥6 orders require evaluation）
+ROW: Copper weights( finished） | 18um-70um
+ROW: Min trace/spacing | 0.065mm/0.065mm
+ROW: PCB thickness | 0.1-8.0mm (evaluation required for less than 0.2mm or greater than 6.5mm)
+ROW: Max. PCB dimension(finished) | 2-20 layers, 21*33 inches; length ≤ 1000mm; evaluate if short side > 21 inches
+ROW: Feature | Capability
+ROW: Min. mechanical drilling | 0.15mm
+ROW: Min. laser drilling | Standard 4 mil, 3 mil require evaluation (corresponding to single 106PP).
+ROW: Max. laser drilling | 8 mil (corresponding dielectric thickness cannot exceed 0.15mm)
+ROW: Min. controlled depth drilling | PTH: 0.15mm; NPTH: 0.25mm
+ROW: Aspect ratio | Max 14:1; evaluate if greater.
+ROW: Min. solder mask bridge | 4mil(green, ≤1OZ） 5mil(other colors, ≤1OZ）
+ROW: Diameter range of resin-filled vias | 0.254-6.5mm
+Common HDI PCB Stack-ups
+Stack-up structures
+Understanding different HDI PCB stack-up structures provides designers with greater flexibility
+in layer allocation, component placement, and routing options, enabling efficient utilization of
+available space and optimization of the PCB layout. The common HDI PCB stack-up structures are shown in the left diagram.
+Get instant quote
+Featured Product Solutions
+After years of relentless R&D and technological advancement, PCBWay has become a benchmark in the rapid
+manufacturing of small to medium batch HDI PCBs. Evolving from the initial 1+N+1, 2+N+2 to 3+N+3, and now to
+5+N+5/6+N+6/7+N+7, PCBWay has successfully transitioned from rapid prototyping to stable mass production,
+shaping a well-respected brand with a commitment to absolute quality assurance.
+View More
+Automotive communication 2nd-order HDI board
+ROW: Applications： | Car communication
+ROW: Features： | 2 times laser drilling, 3 times pressing, 2nd order HDI board
+ROW: Material： | /
+ROW: Layers: | 14 Layers
+ROW: Thickness： | 1.6±0.16mm
+ROW: Min Hole Size： | Laser hole 0.10mm; mechanical hole 0.20mm
+ROW: Min Track/Spacingh： | 75/75um
+ROW: Minimum board thickness and hole ratio： | 8:1
+ROW: Surface Finish： | OSP
+Semiconductor test 4th-order HDI board
+ROW: Applications： | Semiconductor test
+ROW: Features： | /
+ROW: Material： | S1000-2M
+ROW: Layers： | 8 Layers
+ROW: Thickness： | 4.4±0.4mm
+ROW: Min Hole Size： | Laser hole 0.1mm; mechanical hole 0.3mm
+ROW: Min Track/Spacingh： | 127/85um
+ROW: Minimum board thickness and hole ratio： | 15:1
+ROW: Surface Finish： | Immersion gold(ENIG) 0.05um
+3rd-order HDI board
+ROW: Applications： | /
+ROW: Features： | /
+ROW: Material： | A1000-2M
+ROW: Layers： | 8 Layers
+ROW: Thickness： | 2.5±0.25mm
+ROW: Min Hole Size： | Laser blind hole 0.1mm; mechanical hole 0.25mm
+ROW: Min Track/Spacingh： | 127/127um
+ROW: Minimum board thickness and hole ratio： | 10:1
+ROW: Surface Finish： | Immersion gold(ENIG) 0.05um
+3rd-order 5G IoT HDI PCB
+ROW: Applications： | 5G Internet of Things
+ROW: Features： | /
+ROW: Material： | S1000-2M
+ROW: Layers： | 8 Layers
+ROW: Thickness： | 1.0±0.1mm
+ROW: Min Hole Size： | Laser hole 0.1mm; mechanical hole 0.20mm
+ROW: Min Track/Spacingh： | 55/55um
+ROW: Minimum board thickness and hole ratio： | 8:1
+ROW: Surface Finish： | Immersion gold(ENIG)+OSP
+10-layer 2nd-order HDI board
+ROW: Applications： | Test
+ROW: Features： | Ladder board + ENEPIG + bonding
+ROW: Material： | S1000-2M
+ROW: Layers： | 10 Layers
+ROW: Thickness： | 1.3±0.13mm
+ROW: Min Hole Size： | Laser hole 0.1mm
+ROW: Min Track/Spacingh： | 65/65um
+ROW: Minimum board thickness and hole ratio： | 12: 1
+ROW: Surface Finish： | Immersion gold(ENIG) 50u"
+6th-order arbitrary interconnection HDI buried/blind via circuit board
+ROW: Applications： | Digital products and automotive electronics
+ROW: Features： | /
+ROW: Material： | S1000-2M
+ROW: Layers： | 14 Layers
+ROW: Thickness： | 1.6±0.1mm
+ROW: Min Hole Size： | Laser hole 0.15mm; mechanical hole 0.20mm
+ROW: Min Track/Spacingh： | 75/75um
+ROW: Minimum board thickness and hole ratio： | 8:1
+ROW: Surface Finish： | Immersion gold(ENIG) 0.05um
+4-layer high TG thick copper immersion silver board
+ROW: Laser frequency： | 1 time
+ROW: Lamination frequency： | 1 time
+ROW: Layers： | 4
+ROW: Finished Copper： | 2oz
+ROW: Solder Mask： | None
+ROW: Base material： | SYTECH
+ROW: Thickness： | 1.6mm
+ROW: Min Hole Size： | 0.2mm (Laser hole)
+12-layer high TG thick copper immersion gold board
+ROW: Laser frequency： | 2 times
+ROW: Lamination frequency： | 3 times
+ROW: Layers： | 12
+ROW: Finished Copper： | 2oz
+ROW: Solder Mask： | Matte black
+ROW: Base material： | SYTECH
+ROW: Thickness： | 2.0mm
+ROW: Min Hole Size： | 0.2mm (Laser hole)
+HDI second-order 6-layer laser drilling immersion gold
+ROW: Layers： | 6 layers
+4-layer high TG thick copper immersion gold board-Purple
+ROW: Laser frequency： | 1 time
+ROW: Lamination frequency： | 1 time
+ROW: Layers： | 4
+ROW: Finished Copper： | 3oz
+ROW: Solder Mask： | Purple
+ROW: Base material： | SYTECH
+ROW: Thickness： | 1.4mm
+ROW: Min Hole Size： | 0.2mm (Laser hole)
+Manufacturing Production Capacity
+Upgrading of copper deposition line
+Improve the process capability of PTH sunk copper (especially blind holes) to
+provide customers with high reliability products.
+VCP copper plating line
+Enhance copper plating capacity, improve copper plating uniformity, and have
+HDI hole filling capability.
+4-wire flying probe tester
+Better discriminate the product micro open circuit, micro short circuit,
+provide high precision resistance test requirements, make the product more
+reliable.
+LDI laser direct imaging exposure machine
+Achieves higher resolution while balancing the need for high alignment accuracy
+and high throughput.
+Vacuum press
+Enhance the effect of laminating rigid-flex PCBs and multilayer PCBs.
+Laser equipment
+Improve sample response speed as well as cover film,contour processing
+accuracy, with HDI laser drilling capability.
+PCBWay's Advantages
+PCBWay offers a wide range of PCB services, including flex, rigid-flex, and rigid PCB fabrication,
+ensuring that we can cater to diverse project requirements. We use top-grade materials and
+state-of-the-art equipment to guarantee optimal performance and reliability of their PCBs. PCBWay's
+commitment to quality, affordability, and customer satisfaction makes us a top choice for businesses
+and individuals seeking high-quality, customized, and reliable PCB fabrication services.
+5
++N
+Factories
+70
++
+Specialists
+2800
++
+Passionate Employees
+Learn more

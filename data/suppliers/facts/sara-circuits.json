@@ -1,0 +1,222 @@
+{
+ "rows": [
+  {
+   "label": "Material",
+   "value": "Core | Typical products | Cost",
+   "src": "cem1-vs-fr4",
+   "line": "ROW: Material | Core | Typical products | Cost"
+  },
+  {
+   "label": "FR1",
+   "value": "Paper phenolic | Remotes, toys, simple adapters | Lowest",
+   "src": "cem1-vs-fr4",
+   "line": "ROW: FR1 | Paper phenolic | Remotes, toys, simple adapters | Lowest"
+  },
+  {
+   "label": "CEM1",
+   "value": "Paper core, glass-epoxy surface | Chargers, LED drivers, SMPS, appliances | Low",
+   "src": "cem1-vs-fr4",
+   "line": "ROW: CEM1 | Paper core, glass-epoxy surface | Chargers, LED drivers, SMPS, appliances | Low"
+  },
+  {
+   "label": "CEM3",
+   "value": "Non-woven glass | LED lighting, warmer power supplies | Medium",
+   "src": "cem1-vs-fr4",
+   "line": "ROW: CEM3 | Non-woven glass | LED lighting, warmer power supplies | Medium"
+  },
+  {
+   "label": "FR4",
+   "value": "Woven glass epoxy | Battery chargers, automotive, industrial, telecom | Higher",
+   "src": "cem1-vs-fr4",
+   "line": "ROW: FR4 | Woven glass epoxy | Battery chargers, automotive, industrial, telecom | Higher"
+  },
+  {
+   "label": "MCPCB",
+   "value": "Aluminium base | LED bulbs, panels, DOB, street lights | Higher",
+   "src": "cem1-vs-fr4",
+   "line": "ROW: MCPCB | Aluminium base | LED bulbs, panels, DOB, street lights | Higher"
+  },
+  {
+   "label": "Material",
+   "value": "Use it for | Why",
+   "src": "power",
+   "line": "ROW: Material | Use it for | Why"
+  },
+  {
+   "label": "FR1",
+   "value": "Low-power adapters and simple chargers away from heat | Lowest cost and easy to punch. Keep it away from hot components.",
+   "src": "power",
+   "line": "ROW: FR1 | Low-power adapters and simple chargers away from heat | Lowest cost and easy to punch. Keep it away from hot components."
+  },
+  {
+   "label": "CEM1",
+   "value": "Most mobile chargers, adapters, LED drivers and SMPS | The standard for punched power boards. Stronger than FR1, still cost-effective at volume.",
+   "src": "power",
+   "line": "ROW: CEM1 | Most mobile chargers, adapters, LED drivers and SMPS | The standard for punched power boards. Stronger than FR1, still cost-effective at volume."
+  },
+  {
+   "label": "CEM3",
+   "value": "Hotter SMPS and drivers in closed housings | Glass core handles heat and tracking better than CEM1, at a lower cost than FR4.",
+   "src": "power",
+   "line": "ROW: CEM3 | Hotter SMPS and drivers in closed housings | Glass core handles heat and tracking better than CEM1, at a lower cost than FR4."
+  },
+  {
+   "label": "FR4",
+   "value": "Battery chargers, industrial and higher-power supplies | Best strength, heat and moisture resistance. Pair with 70 µm copper for high current.",
+   "src": "power",
+   "line": "ROW: FR4 | Battery chargers, industrial and higher-power supplies | Best strength, heat and moisture resistance. Pair with 70 µm copper for high current."
+  }
+ ],
+ "statements": [
+  {
+   "text": "Long boards carry current end to end. Wider tracks or 70 µm copper keep voltage drop and heating down.",
+   "src": "automotive"
+  },
+  {
+   "text": "All five are available single-sided, 0.8 mm to 1.6 mm, with 35 µm or 70 µm copper. We confirm the material after reviewing your design.",
+   "src": "cem1-vs-fr4"
+  },
+  {
+   "text": "82 mm, 112 mm, 132 mm and more",
+   "src": "dob-pcb"
+  },
+  {
+   "text": "35 µm (1 oz), 70 µm (2 oz) available",
+   "src": "dob-pcb"
+  },
+  {
+   "text": "Designing to 82, 112 or 132 mm lets you use a die that already exists: no tooling cost, no tool lead time.",
+   "src": "dob-pcb"
+  },
+  {
+   "text": "Ready dies include 82, 112 and 132 mm DOB, plus other round sizes. We hold 21 ready dies in total for bulb, emergency bulb and DOB boards.",
+   "src": "dob-pcb"
+  },
+  {
+   "text": "40/46 mm, 60/66 mm, 62 mm",
+   "src": "emergency-bulb-pcb"
+  },
+  {
+   "text": "Round aluminium board for the LEDs, punched on ready dies in 40/46, 60/66 and 62 mm.",
+   "src": "emergency-bulb-pcb"
+  },
+  {
+   "text": "Tools for 40/46, 60/66 and 62 mm are in regular production.",
+   "src": "emergency-bulb-pcb"
+  },
+  {
+   "text": "40/46 mm, 60/66 mm and 62 mm are ready and in regular production. Send your outline for other sizes.",
+   "src": "emergency-bulb-pcb"
+  },
+  {
+   "text": "132 mm round LED panel PCB. Tooling ready.",
+   "src": "home"
+  },
+  {
+   "text": "(≈ 430 sq ft of board, about 16,000 pcs of a 50 × 50 mm board, or 4,000 pcs of 100 × 100 mm).",
+   "src": "home"
+  },
+  {
+   "text": "Driver and LEDs on a single board. Round tools ready in 82, 112 and 132 mm, so most DOB orders skip tooling entirely.",
+   "src": "home"
+  },
+  {
+   "text": "5 V USB charger PCB, CEM1. Illustration, not a customer design.",
+   "src": "home"
+  },
+  {
+   "text": "Bulb and emergency bulb boards. Tools for 40/46, 60/66 and 62 mm are ready and in regular production.",
+   "src": "home"
+  },
+  {
+   "text": "0.8 mm to 1.6 mm",
+   "src": "home"
+  },
+  {
+   "text": "70 µm (2 oz) available",
+   "src": "home"
+  },
+  {
+   "text": "Very likely. We hold a large library of blanking tools for round bulb, emergency bulb and DOB boards, including 40/46, 60/66, 62, 82, 112 and 132 mm. Send your outline and we will check for a match before quoting.",
+   "src": "home"
+  },
+  {
+   "text": "Quantity per design (minimum 40 m² ≈ 16,000 pcs of 50 × 50 mm) and delivery date",
+   "src": "home"
+  },
+  {
+   "text": "132 mm round DOB PCB. Illustration.",
+   "src": "lighting"
+  },
+  {
+   "text": "From a 9 W bulb to a street light.",
+   "src": "lighting"
+  },
+  {
+   "text": "Driver and LEDs on one board. Ready dies for 82, 112 and 132 mm and many more.",
+   "src": "lighting"
+  },
+  {
+   "text": "Rechargeable and inverter bulb boards in 40/46, 60/66 and 62 mm, with tools on the shelf.",
+   "src": "lighting"
+  },
+  {
+   "text": "Driver and LEDs on one aluminium board. Ready dies for 82, 112 and 132 mm.",
+   "src": "mcpcb"
+  },
+  {
+   "text": "LED boards for rechargeable bulbs in 40/46, 60/66 and 62 mm.",
+   "src": "mcpcb"
+  },
+  {
+   "text": "Ready dies for 82, 112 and 132 mm.",
+   "src": "pcb-manufacturer-chandigarh"
+  },
+  {
+   "text": "40/46, 60/66 and 62 mm on the shelf.",
+   "src": "pcb-manufacturer-chandigarh"
+  },
+  {
+   "text": "Isolation slots, 35 and 70 µm copper.",
+   "src": "pcb-manufacturer-chandigarh"
+  },
+  {
+   "text": "FR4 · CEM1 · 70 µm",
+   "src": "power"
+  },
+  {
+   "text": "35 µm suits most chargers and drivers. Battery chargers and high-current outputs usually need 70 µm or wider tracks.",
+   "src": "power"
+  },
+  {
+   "text": "35 µm (1 oz) is standard for chargers, adapters and LED drivers. Choose 70 µm (2 oz) for battery chargers and outputs above a few amps, or use our trace width calculator to check.",
+   "src": "power"
+  },
+  {
+   "text": "5 V USB mobile charger",
+   "src": "projects"
+  },
+  {
+   "text": "12 V open-frame SMPS",
+   "src": "projects"
+  },
+  {
+   "text": "112 mm round DOB",
+   "src": "projects"
+  },
+  {
+   "text": "Emergency bulb board, 62 mm",
+   "src": "projects"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "How wide should a track be for the current it carries? Based on the IPC-2221 formula for outer-layer copper.",
+   "src": "tools"
+  },
+  {
+   "text": "Minimum gap between two tracks for a given voltage, from the IPC-2221 table for outer layers.",
+   "src": "tools"
+  }
+ ]
+}

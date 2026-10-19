@@ -1,0 +1,20 @@
+{
+ "supplier": "rangsons-electronics",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 2 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "CO-021",
+   "selected": [
+    "REACH compliant"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "learning to speak a foreign language is now within everyone’s reach."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

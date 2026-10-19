@@ -1,0 +1,333 @@
+{
+ "supplier": "confluence-circuits",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 43 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "electronic-appliances-circuit-boards-html",
+     "quote": "include pcb circuit board, electronic circuit boards, through hole pcb assembly and pcb assembly."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "Through-hole (THT) assembly",
+    "BGA assembly"
+   ],
+   "evidence": [
+    {
+     "src": "development-boards-html",
+     "quote": "ROW: Mounting Type | Surface Mount"
+    },
+    {
+     "src": "electronic-appliances-circuit-boards-html",
+     "quote": "products which include pcb circuit board, electronic circuit boards, through hole pcb assembly and pcb assembly."
+    },
+    {
+     "src": "bga-rework-station-html",
+     "quote": "Bga Rework Station - PCB Printing and Manufacturing Exporter & Service"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-016",
+   "selected": [
+    "QFP / TQFP / LQFP"
+   ],
+   "evidence": [
+    {
+     "src": "ic-chip-html",
+     "quote": "ROW: Package Type | Lqfp 48"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-029",
+   "selected": [
+    "Vapour-phase reflow"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-designing-service-html",
+     "quote": "ROW: Soldering Technology | Vapour Phase, Wave"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-031",
+   "selected": [
+    "ESD-controlled production area"
+   ],
+   "evidence": [
+    {
+     "src": "integrated-circuits-html",
+     "quote": "$\\pm40\\text{ kV}$ ESD and"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "MCU programming / firmware flashing",
+    "BGA rework and reballing",
+    "Serial number / label marking"
+   ],
+   "evidence": [
+    {
+     "src": "microchip-microcontroller-html",
+     "quote": "Its versatile peripherals, reliable performance, and easy programming make it a practical choice for a wide range of embedded-system"
+    },
+    {
+     "src": "bga-rework-station-html",
+     "quote": "Bga Rework Station - PCB Printing and Manufacturing Exporter & Service Provider"
+    },
+    {
+     "src": "gsm-gprs-module-html",
+     "quote": "metallic texture, better heat dissipation capability and durable label information, which makes it ideally suited for automation"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-033",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "new-items-html",
+     "quote": "adjustable pot, bourns 3590s-2-201l and smd crystal oscillator (no moq)."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "ISO 9001",
+    "RoHS compliant process"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-designing-service-html",
+     "quote": "ROW: Certifications | ISO 9001, RoHS Compliant"
+    },
+    {
+     "src": "integrated-circuits-html",
+     "quote": "ROW: RoHS Status | RoHS Compliant"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "bga-rework-station-html",
+     "quote": "ROW: Type of PCB | Single Sided PCB"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-002",
+   "value": 2,
+   "evidence": [
+    {
+     "src": "metal-core-pcb-html",
+     "quote": "ROW: No. of Layers | 2"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Aluminium metal core PCB (MCPCB)",
+    "Rigid-flex PCB"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Metal Core Pcb"
+    },
+    {
+     "src": "pcb-designing-service-html",
+     "quote": "ROW: PCB Type | Rigid Flex, Single Layer, Double Layer, Multilayer"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-009",
+   "value": 10.3,
+   "evidence": [
+    {
+     "src": "capacitor-html",
+     "quote": "ROW: Dimensions | 0.406\" L x 0.406\" W (10.30mm x 10.30mm)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-010",
+   "value": 10.3,
+   "evidence": [
+    {
+     "src": "capacitor-html",
+     "quote": "ROW: Dimensions | 0.406\" L x 0.406\" W (10.30mm x 10.30mm)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-017",
+   "selected": [
+    "0.8 mm",
+    "1.2 mm",
+    "1.6 mm",
+    "2.0 mm"
+   ],
+   "evidence": [
+    {
+     "src": "metal-core-pcb-html",
+     "quote": "ROW: Thickness | 0.8mm"
+    },
+    {
+     "src": "circuit-board-html",
+     "quote": "ROW: Thickness | 1.2 mm"
+    },
+    {
+     "src": "circuit-board-html",
+     "quote": "ROW: Copper Thickness | 1.6 mm"
+    },
+    {
+     "src": "havells-led-tube-light-html",
+     "quote": "ROW: Board Thickness | 2.0mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-020",
+   "selected": [
+    "1 oz"
+   ],
+   "evidence": [
+    {
+     "src": "havells-led-tube-light-html",
+     "quote": "ROW: Copper Thickness | 1 oz"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-022",
+   "value": 1.0,
+   "evidence": [
+    {
+     "src": "havells-led-tube-light-html",
+     "quote": "ROW: Copper Thickness | 1 oz"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-024",
+   "selected": [
+    "Controlled impedance"
+   ],
+   "evidence": [
+    {
+     "src": "power-amplifier-html",
+     "quote": "ROW: Impedance | 4 ohm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-034",
+   "value": 0.1,
+   "evidence": [
+    {
+     "src": "havells-led-tube-light-html",
+     "quote": "ROW: Min Hole Size | 0.1mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-058",
+   "selected": [
+    "green"
+   ],
+   "evidence": [
+    {
+     "src": "havells-led-tube-light-html",
+     "quote": "ROW: Solder Mask | Green"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-091",
+   "value": 50,
+   "evidence": [
+    {
+     "src": "capacitor-html",
+     "quote": "ROW: Minimum Order Quantity | 50 Piece"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Solder paste inspection (SPI)",
+    "2D X-ray inspection",
+    "Manual visual inspection under magnification"
+   ],
+   "evidence": [
+    {
+     "src": "ic-chip-html",
+     "quote": "ROW: Interface | SPI"
+    },
+    {
+     "src": "pcb-designing-service-html",
+     "quote": "ROW: Testing Service | X-Ray, Visual Inspection"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

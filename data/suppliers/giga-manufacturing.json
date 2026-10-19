@@ -1,0 +1,544 @@
+{
+ "supplier": {
+  "id": "giga-manufacturing",
+  "name": "Giga Manufacturing Pvt Ltd",
+  "basis": "extracted",
+  "website": "https://www.gigamanufacturing.in",
+  "comment": null,
+  "sources": {
+   "about-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a90f1eee26b8707aa490988aaa530c19d39db656121de3583f67b25f15707681",
+    "status": 200,
+    "textLines": 32,
+    "url": "https://www.gigamanufacturing.in/about-us"
+   },
+   "box-build-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9c3922fa2953eaf5b36a78dc46f7281bcfea6fb06e0a65f901ff1ea3bfbc6c00",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://www.gigamanufacturing.in/box-build-assembly"
+   },
+   "component-sourcing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f9a6d324c6a3f024244998464b2b8cf80dece18445ca0581c8b6ad432350d280",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://www.gigamanufacturing.in/component-sourcing"
+   },
+   "contact": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "504c89d38588d9f8997f9b0bc0f03a5296e0c4ec31e52b229403e5c8be93653a",
+    "status": 200,
+    "textLines": 77,
+    "url": "https://www.gigamanufacturing.in/contact"
+   },
+   "electronic-manufacturing-services-india": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4d040cab34fde06b147f4f3a1280d3cd1c9235faff74b7b0598858a9106e4554",
+    "status": 200,
+    "textLines": 45,
+    "url": "https://www.gigamanufacturing.in/electronic-manufacturing-services/india"
+   },
+   "electronic-manufacturing-services-mumbai": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e40a32726c7bdfd4efde4dcc4bb4dfb80e0f7d4c0dcb0d8264dcef8f8d493604",
+    "status": 200,
+    "textLines": 45,
+    "url": "https://www.gigamanufacturing.in/electronic-manufacturing-services/mumbai"
+   },
+   "electronic-manufacturing-services-navi-mumbai": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f6188d41e332538324398a8caeda68df9eb46795652e8aa2b7c1b8bc80f5ec13",
+    "status": 200,
+    "textLines": 45,
+    "url": "https://www.gigamanufacturing.in/electronic-manufacturing-services/navi-mumbai"
+   },
+   "electronic-manufacturing-services-thane": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bfb37bdb0d62610a67d9309b8714794a45aafafaada63d0a1bab7a6f3325543a",
+    "status": 200,
+    "textLines": 45,
+    "url": "https://www.gigamanufacturing.in/electronic-manufacturing-services/thane"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a30cfb958797bedb5353685ef4b4b165febfc235b9c090fb8044702f276f6c29",
+    "status": 200,
+    "textLines": 76,
+    "url": "https://www.gigamanufacturing.in/electronic-manufacturing-services"
+   },
+   "pcb-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "333699e8e2fe773c61e64933c5e3317b4dd1bae8bb45385f28d6c24f4715b342",
+    "status": 200,
+    "textLines": 62,
+    "url": "https://www.gigamanufacturing.in/pcb-assembly"
+   },
+   "pcb-fabrication": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fd9ec61777c7896f896a2b7f8e8028e8fa9d00746b15be3b8ffe52259e98efc2",
+    "status": 200,
+    "textLines": 66,
+    "url": "https://www.gigamanufacturing.in/pcb-fabrication"
+   },
+   "pcb-stencil": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "dd4bc0054bf7decdefadbd2cf364cb40f42a2f0b3383e0c09d2bad5791de1974",
+    "status": 200,
+    "textLines": 47,
+    "url": "https://www.gigamanufacturing.in/pcb-stencil"
+   },
+   "pdf-files-ugd-263e8a-8d84c2792f4449cf9b9c9871b8720fd5-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "abd872312c85b81d66de952abbb9bf878363ac6f83ba216513b4a859ea3a6f1e",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://www.gigamanufacturing.in/_files/ugd/263e8a_8d84c2792f4449cf9b9c9871b8720fd5.pdf"
+   },
+   "quote": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6c46b24f665503c17a81fd5966855e0aa264f7b97bdf2ff95ebc204c2fa413f9",
+    "status": 200,
+    "textLines": 67,
+    "url": "https://www.gigamanufacturing.in/quote"
+   },
+   "turnkey-manufacturing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0cbd04881f71178631f6e0e9594f9dd0eeaf43127efa7d673fab9b4145de76e4",
+    "status": 200,
+    "textLines": 38,
+    "url": "https://www.gigamanufacturing.in/turnkey-manufacturing"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "SMT double-sided",
+   "Through-hole (THT) assembly",
+   "Mixed SMT + THT",
+   "Wave soldering",
+   "Hand soldering / manual wire soldering",
+   "Flex PCB assembly"
+  ],
+  "ASM-015": "0201",
+  "ASM-016": [
+   "0201 package supported",
+   "QFN / DFN",
+   "QFP / TQFP / LQFP"
+  ],
+  "ASM-031": [
+   "ESD-controlled production area"
+  ],
+  "ASM-032": [
+   "Conformal coating",
+   "MCU programming / firmware flashing",
+   "Serial number / label marking",
+   "Box build / enclosure and cable harness integration"
+  ],
+  "ASM-033": 1,
+  "ASM-035": [
+   "Cable and wire harness assembly",
+   "Custom / branded packaging"
+  ],
+  "CO-021": [
+   "RoHS compliant process",
+   "REACH compliant"
+  ],
+  "FAB-001": 1,
+  "FAB-002": 20,
+  "FAB-004": [
+   "FR4 standard Tg (130 to 140 C)",
+   "FR4 mid Tg (150 to 170 C)",
+   "FR4 high Tg (170 C or above)"
+  ],
+  "FAB-005": [
+   "Rogers / PTFE high-frequency laminates",
+   "Aluminium metal core PCB (MCPCB)",
+   "Copper core PCB",
+   "Polyimide flex PCB"
+  ],
+  "FAB-015": 0.4,
+  "FAB-016": 2.5,
+  "FAB-017": [
+   "0.4 mm",
+   "1.0 mm"
+  ],
+  "FAB-024": [
+   "Castellated holes (plated half-holes)",
+   "Plated edges"
+  ],
+  "FAB-050": [
+   "Blind vias"
+  ],
+  "FAB-055": [
+   "HASL / leaded",
+   "HASL / lead-free",
+   "ENIG (immersion gold)",
+   "OSP"
+  ],
+  "FAB-082": [
+   "Break-away rails offered"
+  ],
+  "NRE-012": [
+   "Laser-cut stainless steel stencil",
+   "Framed stencil",
+   "Frameless stencil"
+  ],
+  "QA-002": [
+   "Functional test (FCT)",
+   "Burn-in / thermal cycling",
+   "Manual visual inspection under magnification"
+  ],
+  "QA-003": [
+   "Serial number traceability for every board",
+   "Test report supplied with shipment"
+  ],
+  "SRC-001": [
+   "Turnkey (you buy all components)",
+   "Parts from our own in-stock library",
+   "Global distributor sourcing"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "box-build-assembly",
+     "quote": "Giga Manufacturing offers comprehensive Electronic Box Build Assembly services, covering every aspect of assembly from simple enclosures to complex"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronic-manufacturing-services-india",
+     "quote": "Our advanced assembly techniques, including surface mount technology (SMT) and through-hole soldering, are performed by"
+    },
+    {
+     "src": "pcb-assembly",
+     "quote": "Single or Double-sided Placement"
+    },
+    {
+     "src": "electronic-manufacturing-services-india",
+     "quote": "assembly techniques, including surface mount technology (SMT) and through-hole soldering, are performed by skilled technicians using"
+    },
+    {
+     "src": "pcb-assembly",
+     "quote": "Surface Mount (SMT), Through-Hole (THT), Mixed Technology (SMT / Through-Hole)"
+    },
+    {
+     "src": "electronic-manufacturing-services-india",
+     "quote": "Wave Soldering for THT Components"
+    },
+    {
+     "src": "pcb-assembly",
+     "quote": "Manual Assembly: 30000 Solder Points/Day,"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "Small Chip Packages: 0201, Max Size: 50x50x10mm​"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "Small Chip Packages: 0201, Max Size: 50x50x10mm​"
+    },
+    {
+     "src": "electronic-manufacturing-services-india",
+     "quote": "BGA, QFN & QFP"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-031": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "ESD Protected Assembly, Clean Rooms,"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "box-build-assembly",
+     "quote": "Conformal Coating Protection"
+    },
+    {
+     "src": "electronic-manufacturing-services-india",
+     "quote": "and assembly to cable harnesses, panel wiring, sub-assemblies, programming and system integration."
+    },
+    {
+     "src": "electronic-manufacturing-services-india",
+     "quote": "team ensures each product is meticulously assembled, protected, labelled, packaged and rigorously tested to meet the highest quality of"
+    },
+    {
+     "src": "box-build-assembly",
+     "quote": "Box Build Assembly | Giga Manufacturing | Thane"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-033": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "No MOQ, Minimum Lead Time of 24hrs,"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-035": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "box-build-assembly",
+     "quote": "Our turnkey solutions include the integration of PCBs, cable and wire harness assembly, and custom packaging."
+    },
+    {
+     "src": "box-build-assembly",
+     "quote": "the integration of PCBs, cable and wire harness assembly, and custom packaging."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "component-sourcing",
+     "quote": "Compliance with RoHS and REACH standards"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "1 - 20 Layers"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "1 - 20 Layers"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "FR-4: Tg135 / Tg140 / Tg155 / Tg170"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronic-manufacturing-services-india",
+     "quote": "Material: FR4, Metal Core, Flex, Rogers, PTFE Teflon"
+    },
+    {
+     "src": "pcb-fabrication",
+     "quote": "Aluminum (1W/m.K), Copper Core (380W/m.K)"
+    },
+    {
+     "src": "pcb-assembly",
+     "quote": "Flex PCB Assembly"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "Acceptable Board Thickness: 0.4mm - 2mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "Board Thickness: 0.4-2.5mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-017": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "Acceptable Board Thickness: 0.4mm - 2mm"
+    },
+    {
+     "src": "pcb-fabrication",
+     "quote": "Thickness Tolerance: ±10% (Thickness ≥1.0mm), ±0.1mm (Thickness<1.0mm)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "Castellated Holes, Edge Plating, 4-Wire Kelvin Test, Paper between PCBs,"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-050": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "Blind Vias, Peelable Solder Mask"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronic-manufacturing-services-india",
+     "quote": "HASL, Lead-free, ENIG Surface Finish"
+    },
+    {
+     "src": "pcb-fabrication",
+     "quote": "ENIG, OSP"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-082": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "Breakaway Tab Minimum Width: 4mm, Edge Rails Minimum Width: 3mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "NRE-012": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronic-manufacturing-services-india",
+     "quote": "Our stencils are crafted with precision using state-of-the-art laser cutting technology, ensuring accurate and consistent solder paste"
+    },
+    {
+     "src": "pcb-stencil",
+     "quote": "Framed / Frameless SMT Stencil"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronic-manufacturing-services-india",
+     "quote": "Functional Testing"
+    },
+    {
+     "src": "electronic-manufacturing-services-india",
+     "quote": "Burn-In Chamber"
+    },
+    {
+     "src": "pcb-assembly",
+     "quote": "Visual Inspection, Microscope Assisted Inspection,"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-003": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "Clean Rooms, 100% Traceability, 7-Day Repair Warranty"
+    },
+    {
+     "src": "electronic-manufacturing-services-india",
+     "quote": "Regular Test Reports Shared with Client"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "box-build-assembly",
+     "quote": "Our turnkey solutions include the integration of PCBs, cable and wire harness"
+    },
+    {
+     "src": "component-sourcing",
+     "quote": "Thousands of Components Readily In-stock"
+    },
+    {
+     "src": "component-sourcing",
+     "quote": "Verified and Tested Network of Global Distributors"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

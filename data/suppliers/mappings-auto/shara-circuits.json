@@ -1,0 +1,158 @@
+{
+ "supplier": "shara-circuits",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 4 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "PCB Assembly"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "Through-hole (THT) assembly",
+    "Mixed SMT + THT"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "SMT, through-hole and mixed assembly on modern pick-and-place lines,"
+    },
+    {
+     "src": "home",
+     "quote": "SMT, through-hole and mixed assembly on modern pick-and-place lines, with AOI and"
+    },
+    {
+     "src": "home",
+     "quote": "SMT, through-hole and mixed assembly on modern pick-and-place lines, with AOI and rigorous quality"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "and metal-core PCBs — both standard and fully custom designs, single layer to multilayer."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Aluminium metal core PCB (MCPCB)",
+    "Rigid-flex PCB"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Rigid, flexible, rigid-flex and metal-core boards — single layer to multilayer, prototype to production volumes."
+    },
+    {
+     "src": "home",
+     "quote": "Rigid, flexible, rigid-flex and metal-core boards — single layer to multilayer, prototype to"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "HASL / leaded",
+    "HASL / lead-free"
+   ],
+   "evidence": [
+    {
+     "src": "blog-gerber-file-checklist",
+     "quote": "layer count, board thickness, copper weight, surface finish (HASL/ENIG), mask and silk colours, and any special instructions."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-090",
+   "selected": [
+    "100% electrical test (flying probe or fixture)"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Electrical testing and inspection on every board before dispatch — zero untested"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Automated optical inspection (AOI)"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "through-hole and mixed assembly on modern pick-and-place lines, with AOI and rigorous quality control."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-003",
+   "selected": [
+    "Serial number traceability for every board"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Genuine, traceable components sourced at fair prices — no grey-market surprises."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-001",
+   "selected": [
+    "Turnkey (you buy all components)"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Turnkey orders save 20–40%"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-007",
+   "selected": [
+    "Buys only from authorised distributors or manufacturers"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Genuine parts from authorised channels, BOM optimisation, and alternatives for hard-to-find or end-of-life"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

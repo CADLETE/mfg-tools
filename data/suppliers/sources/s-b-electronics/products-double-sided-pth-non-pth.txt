@@ -1,0 +1,132 @@
+SOURCE: https://www.sbelectronics.co.in/products/double-sided-pth-non-pth/
+FETCHED: 2026-10-18
+
+Double Sided PTH & NON-PTH PCB Manufacturer India – S.B. Electronics | Gandhinagar
+ISO 9001:2015 Certified · Gandhinagar, Gujarat
+Double Sided PCB
+PTH & NON-PTH in India
+Copper traces on both sides with or without plated through-holes. FR-4 Tg 150 °C / 170 °C.
+The workhorse board type for industrial controls, SMPS, communication, and mid-density designs.
+PTH & NON-PTH Variants
+FR-4 Tg 150 / 170 °C
+HASL · ENIG · OSP Finishes
+Min. Trace/Space 6/6 mil
+No Minimum Order
+100% E-Test Every Board
+Talk to Engineering
+Copper layers
+2 (both sides)
+Min. trace/space
+6 / 6 mil
+Min. PTH drill
+0.3 mm
+25+
+Years manufacturing DSPCBs
+PTH
+Plated through-hole capability
+6
+Solder mask colours
+ISO
+9001:2015 certified quality
+Understanding the Difference
+PTH vs NON-PTH: Which do you need?
+Both variants have copper traces on the top and bottom sides of the board. The difference is whether the drilled holes are electroplated with copper to electrically connect both layers.
+Most Common
+Double Sided PTH
+Plated Through-Hole boards have holes drilled and electroplated with copper, creating an electrical connection between the top and bottom copper layers. Components with through-hole leads are soldered into these plated holes, and vias route signals between layers.
+Supports through-hole and SMD components
+Vias connect top and bottom layers electrically
+Higher component density than single sided
+Standard for industrial controls, SMPS, comms
+SMT Only Designs
+Double Sided NON-PTH
+Non-Plated Through-Hole boards have copper on both sides but the drilled holes are not electroplated. The two copper layers are not electrically connected through the board. Used when both sides carry only surface-mount components with no need for inter-layer connections through holes.
+Lower cost than PTH (no plating process)
+Both sides carry SMD components independently
+No electrical connection between layers via holes
+Ideal for specific SMT-only applications
+Not sure which variant your design needs?
+Contact our engineering team
+— we'll review your schematic and recommend the right option.
+About the Service
+The Workhorse of Industrial
+PCB Manufacturing
+Double sided PCBs are the most widely used board type in industrial electronics. With copper traces on both sides of the substrate, they offer significantly higher component density than single sided boards while keeping manufacturing costs well below multilayer alternatives.
+We manufacture double sided boards on
+high-grade FR-4 with Tg 150 °C and Tg 170 °C
+options — the thermal performance choices that matter when your board operates near heat sources or in high-ambient environments.
+PTH (Plated Through-Hole)
+NON-PTH
+FR-4 Tg 150°C
+FR-4 Tg 170°C
+ISO 9001:2015 Certified
+No minimum order quantity
+Free DFM review on every order
+Key Specifications
+2
+Copper Layers
+6/6
+Min. Trace/Space (mil)
+0.3 mm
+Min. PTH Drill Diameter
+Tg 170°C
+Max. Glass Transition
+0.4–3.2 mm
+Board Thickness Range
+±0.15 mm
+Outline Tolerance
+Surface Finishes
+HASL
+Lead-Free HASL
+ENIG
+OSP
+Solder Mask Colours
+6 colours
+Get Your Quote
+Share your Gerber files and requirements — we'll return a detailed PTH or NON-PTH quote quickly.
+Gerber / ODB++ / EDA files accepted
+Free DFM check before production
+PTH or NON-PTH guidance included
+1 piece to mass production
+Pan-India delivery & export shipping
+Prefer to talk? Contact engineering team
+Applications
+Where Double Sided PCBs Excel
+Double sided PCBs hit the sweet spot between cost, density, and capability — the default choice for most industrial and commercial electronics.
+Industrial Control Systems
+PLCs, motor drives, HMI panels, relay control boards — applications requiring reliable through-hole and SMD component density beyond single sided capability.
+SMPS & Power Electronics
+Switch-mode power supplies, UPS inverters, battery management systems, and solar charge controllers benefit from two-sided routing with dedicated power and return planes.
+Communication Modules
+GSM/GPRS modems, Ethernet switches, RS-485 converters, and IoT gateway boards where moderate signal density requires two-sided routing.
+Instrumentation
+Measurement devices, data loggers, oscilloscope front ends, and medical monitoring equipment with mixed through-hole and SMD components.
+LED Drivers & Lighting Controls
+Dimmer controllers, DALI/0-10V interface boards, and high-current LED driver circuits where power routing requires both sides.
+Automotive Electronics
+ECU sub-boards, body control modules, sensor interfaces, and in-vehicle infotainment support boards manufactured on Tg 170°C FR-4 for high-temperature under-hood environments.
+Technical Capabilities
+Double Sided PCB Manufacturing Specifications
+Applies to both PTH and NON-PTH variants. Contact us for tighter tolerances or special requirements.
+ROW: Parameter | PTH | NON-PTH
+ROW: Base Material | FR-4 (Tg 150°C / Tg 170°C), CEM-3
+ROW: Copper Layers | 2 (top + bottom)
+ROW: Hole Plating | Yes — copper electroplated | No — bare hole wall
+ROW: Inter-layer Connection | Yes — vias & through-hole pads | No
+ROW: Min. Drill Diameter | 0.3 mm | 0.6 mm
+ROW: Board Thickness | 0.4 mm to 3.2 mm; 1.6 mm most common
+ROW: Copper Weight | 1 oz (35 µm) standard; 2 oz (70 µm) available
+ROW: Min. Trace Width / Space | 6 mil / 6 mil (0.15 mm / 0.15 mm)
+ROW: Surface Finishes | HASL, Lead-Free HASL, ENIG, OSP
+ROW: Solder Mask | LPI both sides; Green, Red, Blue, Black, White, Yellow
+ROW: Electrical Testing | 100% continuity and isolation E-test on every board
+Other PCB Types
+Need a different board type?
+S.B. Electronics manufactures the full PCB range from the same facility — from single sided to high-layer-count multilayer boards.
+Single Sided PCB
+Multilayer PCB
+Flexible Circuits
+All PCB Types
+Ready to order double sided PCBs?
+Use our instant quote calculator or contact our engineering team for PTH / NON-PTH guidance.
+Contact Us

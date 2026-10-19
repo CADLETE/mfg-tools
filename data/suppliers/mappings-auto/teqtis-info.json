@@ -1,0 +1,549 @@
+{
+ "supplier": "teqtis-info",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 14 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "blog-html",
+     "quote": "Teqtis PCB Design, PCB Manufacturing, PCB Assembly, Electronic Components, PCB Enclosure and Software Development"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "Through-hole (THT) assembly",
+    "Mixed SMT + THT",
+    "Wave soldering",
+    "Selective soldering",
+    "BGA assembly"
+   ],
+   "evidence": [
+    {
+     "src": "faq-html",
+     "quote": "ROW: Do you provide stencil manufacturing for SMT assembly? | Yes, both plastic and stainless steel stencils."
+    },
+    {
+     "src": "faq-html",
+     "quote": "device, mounted directly onto PCB surface. Usually smaller than through-hole components."
+    },
+    {
+     "src": "pcb-assembly-html",
+     "quote": "Mixed Technology"
+    },
+    {
+     "src": "pcb-assembly-html",
+     "quote": "Optimized production flow combining reflow soldering, wave soldering, and selective soldering"
+    },
+    {
+     "src": "pcb-assembly-html",
+     "quote": "Wave and selective soldering processes"
+    },
+    {
+     "src": "faq-html",
+     "quote": "ROW: What is a BGA Package? | Ball-Grid Array, a surface-mount packaging system for ICs"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-015",
+   "value": "0201",
+   "evidence": [
+    {
+     "src": "pcb-assembly-html",
+     "quote": "Capable of handling 0201, 0402, and micro-BGA/QFN packages"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-016",
+   "selected": [
+    "0201 package supported",
+    "QFN / DFN",
+    "QFP / TQFP / LQFP"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-assembly-html",
+     "quote": "Capable of handling 0201, 0402, and micro-BGA/QFN packages"
+    },
+    {
+     "src": "faq-html",
+     "quote": "ROW: What is a TQFP Package? | Thin Quad Flat Package, a standardized package with"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-029",
+   "selected": [
+    "Nitrogen reflow available",
+    "Lead-free process (SAC305 or similar)"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-assembly-html",
+     "quote": "Controlled reflow ovens with nitrogen atmosphere"
+    },
+    {
+     "src": "pcb-assembly-html",
+     "quote": "Lead-free (RoHS) and lead-based solder process compatibility"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "Conformal coating",
+    "MCU programming / firmware flashing",
+    "Box build / enclosure and cable harness integration"
+   ],
+   "evidence": [
+    {
+     "src": "faq-html",
+     "quote": "ROW: What is conformal coating? | Polymeric film applied to boards for protection against"
+    },
+    {
+     "src": "pcb-board-design-html",
+     "quote": "RTOS and bare-metal programming"
+    },
+    {
+     "src": "about-us-html",
+     "quote": "electronic product development — from concept and prototyping to box build — enabling clients to bring products to market efficiently and"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-004",
+   "value": 2013,
+   "evidence": [
+    {
+     "src": "about-us-html",
+     "quote": "is also the founder of Aptis Group, a New York-based investment firm established in 2013, focused on technology sectors including AI, blockchain, and fintech."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "ISO 9001",
+    "RoHS compliant process",
+    "REACH compliant"
+   ],
+   "evidence": [
+    {
+     "src": "faq-html",
+     "quote": "ROW: Do you have any certifications or licenses? | ISO 9001:2015, MSME, Startup India."
+    },
+    {
+     "src": "electronic-components-html",
+     "quote": "RoHS and regulatory compliance"
+    },
+    {
+     "src": "pcb-board-design-html",
+     "quote": "Regulatory and environmental compliance (RoHS, REACH)"
+    },
+    {
+     "src": "faq-html",
+     "quote": "ROW: Certifications? | ISO 9001:2015, UL, and RoHS standards."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "blog-html",
+     "quote": "The manufacturing line supports single-sided, double-sided, and multilayer PCBs, depending on how complex the"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-002",
+   "value": 16,
+   "evidence": [
+    {
+     "src": "faq-html",
+     "quote": "ROW: How do I decide how many layers my design needs? | Single-Layer PCB: Basic circuits. Double-Layer PCB: Moderate designs. Multilayer PCB (up to 16 layers): Advanced/high-speed/compact designs. Other factors: signal integrity, space, power management, budget."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-004",
+   "selected": [
+    "FR4 high Tg (170 C or above)"
+   ],
+   "evidence": [
+    {
+     "src": "faq-html",
+     "quote": "ROW: Materials & Surface Finishes | FR4 (Std, Medium & High TG), 370HR, Iteq 180A, Rogers, etc."
+    },
+    {
+     "src": "faq-html",
+     "quote": "ROW: High-frequency or high-Tg materials? | Yes. FR4 High TG > 170°C, Rogers for RF."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Rogers / PTFE high-frequency laminates",
+    "Aluminium metal core PCB (MCPCB)",
+    "Polyimide flex PCB",
+    "Rigid-flex PCB"
+   ],
+   "evidence": [
+    {
+     "src": "faq-html",
+     "quote": "& Surface Finishes | FR4 (Std, Medium & High TG), 370HR, Iteq 180A, Rogers, etc."
+    },
+    {
+     "src": "faq-html",
+     "quote": "ROW: Can you handle HDI, rigid-flex, or aluminium-core PCBs? | Yes."
+    },
+    {
+     "src": "pcb-cam-tool-html",
+     "quote": "RIGID / RIGID-FLEX / FPC"
+    },
+    {
+     "src": "faq-html",
+     "quote": "ROW: High-frequency or high-Tg materials? | Yes. FR4 High TG > 170°C, Rogers for RF."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-015",
+   "value": 0.8,
+   "evidence": [
+    {
+     "src": "pcb-fabrication-html",
+     "quote": "Board Thickness: 0.8 to 3.2 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-016",
+   "value": 3.2,
+   "evidence": [
+    {
+     "src": "pcb-fabrication-html",
+     "quote": "Board Thickness: 0.8 to 3.2 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-017",
+   "selected": [
+    "3.2 mm"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-fabrication-html",
+     "quote": "Board Thickness: 0.8 to 3.2 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-023",
+   "value": 4.0,
+   "evidence": [
+    {
+     "src": "faq-html",
+     "quote": "ROW: Max copper thickness inner/outer layers? | Max 4oz."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-024",
+   "selected": [
+    "Controlled impedance",
+    "Castellated holes (plated half-holes)",
+    "Plated edges"
+   ],
+   "evidence": [
+    {
+     "src": "faq-html",
+     "quote": "ROW: Controlled impedance? Tolerance? | Yes, tolerance ±10% (critical ±5%)."
+    },
+    {
+     "src": "pcb-cam-tool-html",
+     "quote": "- Special Process - (HDI, Edge Plating, Edge Castellation, Milling)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-026",
+   "value": 0.1,
+   "evidence": [
+    {
+     "src": "faq-html",
+     "quote": "ROW: Minimum trace width and spacing? | Standard: 0.10 / 0.10 mm (critical: 0.05 / 0.05 mm)."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-027",
+   "value": 0.1,
+   "evidence": [
+    {
+     "src": "faq-html",
+     "quote": "ROW: Minimum trace width and spacing? | Standard: 0.10 / 0.10 mm (critical: 0.05 / 0.05 mm)."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-034",
+   "value": 0.1,
+   "evidence": [
+    {
+     "src": "faq-html",
+     "quote": "ROW: Minimum mechanical and laser drill sizes? | Standard: 0.15–0.25mm (critical: 0.1mm)."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-037",
+   "value": 0.1,
+   "evidence": [
+    {
+     "src": "pcb-fabrication-html",
+     "quote": "Min Annular Ring : 0.1 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-039",
+   "value": 12.0,
+   "evidence": [
+    {
+     "src": "faq-html",
+     "quote": "ROW: Max aspect ratio for plated through holes? | Aspect ratio 12:01 (critical: 16:01)."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-049",
+   "selected": [
+    "Via-in-pad"
+   ],
+   "evidence": [
+    {
+     "src": "faq-html",
+     "quote": "ROW: Support blind, buried, via-in-pad? | Yes, 1 + N + 1; internal layers connectivity leaving top & bottom"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-050",
+   "selected": [
+    "Blind vias",
+    "Buried vias",
+    "Laser microvias",
+    "Back-drilling"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-fabrication-html",
+     "quote": "Microvia and blind/buried via technology"
+    },
+    {
+     "src": "faq-html",
+     "quote": "ROW: Can you handle HDI, rigid-flex, or aluminium-core PCBs? | Yes."
+    },
+    {
+     "src": "pcb-cam-tool-html",
+     "quote": "- Sub Back Drills"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "ENIG (immersion gold)",
+    "OSP"
+   ],
+   "evidence": [
+    {
+     "src": "faq-html",
+     "quote": "ROW: Available surface finishes? | HAL, Leadfree HAL, ENIG, OSP."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-058",
+   "selected": [
+    "green",
+    "black",
+    "blue",
+    "red",
+    "white"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-fabrication-html",
+     "quote": "Solder Mask Colour : Green, Blue, Red, Black, White"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-067",
+   "value": 10.0,
+   "evidence": [
+    {
+     "src": "faq-html",
+     "quote": "ROW: Controlled impedance? Tolerance? | Yes, tolerance ±10% (critical ±5%)."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-082",
+   "selected": [
+    "V-score (V-cut) offered",
+    "Tab-route with mouse bites offered"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-cam-tool-html",
+     "quote": "- Customer Panel (tab rout / Vscore)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-090",
+   "selected": [
+    "100% electrical test (flying probe or fixture)"
+   ],
+   "evidence": [
+    {
+     "src": "faq-html",
+     "quote": "ROW: Testing provided? | Electrical testing, AOI, and functional testing."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Solder paste inspection (SPI)",
+    "Automated optical inspection (AOI)",
+    "2D X-ray inspection",
+    "Functional test (FCT)"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-assembly-html",
+     "quote": "Stencil solder paste printing with SPI inspection"
+    },
+    {
+     "src": "faq-html",
+     "quote": "ROW: Testing provided? | Electrical testing, AOI, and functional testing."
+    },
+    {
+     "src": "pcb-assembly-html",
+     "quote": "and X-ray inspection."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-001",
+   "selected": [
+    "Turnkey (you buy all components)",
+    "Consigned / kitted (customer supplies all parts)"
+   ],
+   "evidence": [
+    {
+     "src": "faq-html",
+     "quote": "ROW: Do you offer turnkey, consigned, or kitted assembly? | Yes, we support fabrication,"
+    },
+    {
+     "src": "faq-html",
+     "quote": "ROW: Do you offer turnkey, consigned, or kitted assembly? | Yes, we support fabrication, component"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-007",
+   "selected": [
+    "Digi-Key",
+    "Mouser"
+   ],
+   "evidence": [
+    {
+     "src": "faq-html",
+     "quote": "components? | Industry-known suppliers like Mouser, Element-14, Digi-Key, and others."
+    },
+    {
+     "src": "faq-html",
+     "quote": "ROW: Where do you source components? | Industry-known suppliers like Mouser, Element-14, Digi-Key, and others."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

@@ -1,0 +1,958 @@
+{
+ "supplier": {
+  "id": "info-power",
+  "name": "Info Power Technologies Pvt Ltd",
+  "basis": "extracted",
+  "website": "https://www.iptl.in",
+  "comment": null,
+  "sources": {
+   "about-us-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2488c7e54a42b492ad2c50b4620ba981134405a30c4bcc3f36b0717bebf7e15c",
+    "status": 200,
+    "textLines": 15,
+    "url": "https://www.iptl.in/about_us.html"
+   },
+   "annual-return-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5f4e359c81c3301defe699dea0831729790fb41df6dc0fa647344be8b158c514",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://www.iptl.in/annual-return.html"
+   },
+   "awards-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "96f6f7cbcdbe71acdd2e17a657abc04f234c3dc61dad630566768e320d4c80cb",
+    "status": 200,
+    "textLines": 18,
+    "url": "https://www.iptl.in/awards.html"
+   },
+   "box-pc-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "829b562ac05f0baf59a6c84de6978cf57916ecdb5cb909c9b82fa791405593f8",
+    "status": 200,
+    "textLines": 79,
+    "url": "https://www.iptl.in/box-pc.html"
+   },
+   "career-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "48115def4bea50eb5084249172da2aba542463fc7203f639c2e0c7f2b166c291",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://www.iptl.in/career.html"
+   },
+   "certifications-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "47c27bc9c7d0c99d9106ba012b56b6c07d22e5aec0a90d88612f19a5eb1a9fa1",
+    "status": 200,
+    "textLines": 18,
+    "url": "https://www.iptl.in/certifications.html"
+   },
+   "contact-us-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "97d3878d3111f63d77b1af720dc8822dd5fc20c1f863968df0e1a5a616121334",
+    "status": 200,
+    "textLines": 24,
+    "url": "https://www.iptl.in/contact_us.html"
+   },
+   "dashboard-cameras-html": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "26f2d3c7c3c175d9f0de1762f48e139d267dfbb2a45685cea68857b61378150f",
+    "status": 200,
+    "textLines": 153,
+    "url": "https://www.iptl.in/dashboard-cameras.html"
+   },
+   "ehs-policy-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e9d08177797863d5b55df73d3942a18320e72a72784aabc7b8393f984dd62007",
+    "status": 200,
+    "textLines": 24,
+    "url": "https://www.iptl.in/ehs_policy.html"
+   },
+   "ems-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9d6d07dbc5c058ace92e0d8d483d385a4e7e1ac8b5a1a6c8e1090b542ecb2f21",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://www.iptl.in/ems.html"
+   },
+   "facilities-capabilities-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "eab43a1e8c95441a7c589d5fed5662c05f6d794763350f1e68d9bf2bb4562fff",
+    "status": 200,
+    "textLines": 77,
+    "url": "https://www.iptl.in/facilities_capabilities.html"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7000d92650a2b271d7ed105a05102ebf347c54ed3cb0f1de36edeef657c5e2a2",
+    "status": 200,
+    "textLines": 18,
+    "url": "https://www.iptl.in"
+   },
+   "industrial-embedded-board-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a170595b30007d4c1852aefa6ce92d045ecf1a2f0cab53f096e22d1e3bc9e3cc",
+    "status": 200,
+    "textLines": 50,
+    "url": "https://www.iptl.in/industrial-embedded-board.html"
+   },
+   "industrial-tablet-html": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "6e79f926d70e7e800d5b377b49768564e7f1e1f7016f6827e81309d42b8d4813",
+    "status": 200,
+    "textLines": 153,
+    "url": "https://www.iptl.in/industrial-tablet.html"
+   },
+   "market-segments-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4f16b8cac69eb418284a90e950de0b7524e151e5eb5b77b9ba611835c7156b27",
+    "status": 200,
+    "textLines": 49,
+    "url": "https://www.iptl.in/market_segments.html"
+   },
+   "panel-pc-d150-b-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7e0eee2fc202e04dd89be13bd00fdf5a59fc54679c847e7542b5cde29d3c2b72",
+    "status": 200,
+    "textLines": 88,
+    "url": "https://www.iptl.in/panel-pc/D150-B.html"
+   },
+   "panel-pc-d150-l-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3eb14562e5508d48e2040a6e46a32c3c2ad44b5ebef2951282bfd8b338db3d52",
+    "status": 200,
+    "textLines": 88,
+    "url": "https://www.iptl.in/panel-pc/D150-L.html"
+   },
+   "panel-pc-d150-s-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "92d07399aeb6cc93dc507c346ae77ef1caf64e3c5748eb5bc6b30c144e309d84",
+    "status": 200,
+    "textLines": 96,
+    "url": "https://www.iptl.in/panel-pc/D150-S.html"
+   },
+   "panel-pc-d151-11ks-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a6f0a2858ba0c41b8c1e185ed6fe7fb2d5dc4590acdb307a3660a216efad47af",
+    "status": 200,
+    "textLines": 148,
+    "url": "https://www.iptl.in/panel-pc/D151-11KS.html"
+   },
+   "panel-pc-d210-10ri-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3bfa6bf0be9bf5586f92ac38153c2badaf18ba16adb001fad0a316f47021375c",
+    "status": 200,
+    "textLines": 181,
+    "url": "https://www.iptl.in/panel-pc/D210-10RI.html"
+   },
+   "panel-pc-d210-11ks-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d8cf173138b16e9e3489f5f9829e3998effa9b71e6d4ed0c1eb25940360a2f68",
+    "status": 200,
+    "textLines": 184,
+    "url": "https://www.iptl.in/panel-pc/D210-11KS.html"
+   },
+   "panel-pc-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c8788d5bb0db0bd9108c191875acde2f50c7aa1854f17f39cb993b0a440d13a1",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://www.iptl.in/panel-pc.html"
+   },
+   "panel-pc-maestro1070-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c4f9fda64611a6ab4e95822988628c6540f01bbc6ba0d44bc62079107aab4ef5",
+    "status": 200,
+    "textLines": 82,
+    "url": "https://www.iptl.in/panel-pc/Maestro1070.html"
+   },
+   "panel-pc-maestro1080-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4948815c4f685e8ea6731adb576e8b15e7db4dccc116c40f75f92a9e7d801081",
+    "status": 200,
+    "textLines": 82,
+    "url": "https://www.iptl.in/panel-pc/Maestro1080.html"
+   },
+   "panel-pc-maestro200-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b5f6b62e8d88bf739d1638cd56c323b3ecd67820a7030b35c89ca2e410c68159",
+    "status": 200,
+    "textLines": 82,
+    "url": "https://www.iptl.in/panel-pc/Maestro200.html"
+   },
+   "panel-pc-maestro3070-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f0fd75982b7f1c6a9fd4ed2f3f41b5166a051101c194b7b0d186ddf19fd1b3f1",
+    "status": 200,
+    "textLines": 86,
+    "url": "https://www.iptl.in/panel-pc/Maestro3070.html"
+   },
+   "panel-pc-maestro3080-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4f107a7a108da076a5b1e003af8add9c5a066c0eca85ab21b93cd3c356f85857",
+    "status": 200,
+    "textLines": 86,
+    "url": "https://www.iptl.in/panel-pc/Maestro3080.html"
+   },
+   "panel-pc-maestro830-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a6b5a3b891ae424bffd0ffeb5193f7a510eb08ba5793de5fff503f22921c9907",
+    "status": 200,
+    "textLines": 89,
+    "url": "https://www.iptl.in/panel-pc/Maestro830.html"
+   },
+   "panel-pc-maestro840-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "739b9583081e1363e4c1b09627b80c66b38967215f4ab520f472fecd7b9236ab",
+    "status": 200,
+    "textLines": 89,
+    "url": "https://www.iptl.in/panel-pc/Maestro840.html"
+   },
+   "panel-pc-p100-10as-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d92183f15083e006b21f135bd72de77dd30a6f768a904a032bd7b8ff7e0772db",
+    "status": 200,
+    "textLines": 93,
+    "url": "https://www.iptl.in/panel-pc/P100-10AS.html"
+   },
+   "pcb-manufacturing-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f3b279ceb7a15073466ed11cb10f0a6d10e66263e9594204eb46483bc4f5f8a3",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://www.iptl.in/pcb_manufacturing.html"
+   },
+   "pdf-attachment-annual-20return-20-f-y-202020-21-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cc03883ea0c7f597dfc0a17055feb213dcb8410c18ceecb6020ce52e280ac2ab",
+    "status": 200,
+    "textLines": 867,
+    "url": "https://www.iptl.in/attachment/Annual%20Return%20(F.Y.%202020-21).pdf"
+   },
+   "pdf-attachment-annual-20return-20-f-y-202021-22-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f77b0ea8c4ad5613acaa5143bcf61a19b527e16dd8100742df1e9810defc9d94",
+    "status": 200,
+    "textLines": 898,
+    "url": "https://www.iptl.in/attachment/Annual%20Return%20(F.Y.%202021-22).pdf"
+   },
+   "pdf-attachment-annual-20return-20-f-y-202022-23-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4065d6e915000fb56be500e6d591bc97a81d56aff1486495b6c945c2015d9d99",
+    "status": 200,
+    "textLines": 857,
+    "url": "https://www.iptl.in/attachment/Annual%20Return%20(F.Y.%202022-23).pdf"
+   },
+   "pdf-attachment-datasheet-d150-b-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7de8c538f18b5dfd1894a2005d4c0733d84ad56c99447c0aa51b7c2de44d1080",
+    "status": 200,
+    "textLines": 91,
+    "url": "https://www.iptl.in/attachment/datasheet/D150-B.pdf"
+   },
+   "pdf-attachment-datasheet-d150-l-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d2df6c0d5f80880aee73bfe7dc5ab025c635a5e9d7575bed6961b43dbe98c048",
+    "status": 200,
+    "textLines": 91,
+    "url": "https://www.iptl.in/attachment/datasheet/D150-L.pdf"
+   },
+   "pdf-attachment-datasheet-d150-s-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b6375a4df9fc0931542d7c1be27301fd20dfc3b72da0c233aa49ffcb710ef618",
+    "status": 200,
+    "textLines": 89,
+    "url": "https://www.iptl.in/attachment/datasheet/D150-S.pdf"
+   },
+   "pdf-attachment-datasheet-d151-11ks-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "949155ac6ff30fc151bbd6d10eddcac329c82420b898426ba9db40ef9406392d",
+    "status": 200,
+    "textLines": 88,
+    "url": "https://www.iptl.in/attachment/datasheet/D151-11KS.pdf"
+   },
+   "pdf-attachment-datasheet-d210-10ri-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6dcde87b886ea0303659262b66bd1a16a2b38df0e16bb7a32ac3c7a56b89ae0e",
+    "status": 200,
+    "textLines": 84,
+    "url": "https://www.iptl.in/attachment/datasheet/D210-10RI.pdf"
+   },
+   "pdf-attachment-datasheet-d210-11ks-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "46ca833de46b59658a6ef72a1bd35a51c6d642a7109d45ba10a2c114f5aa4b07",
+    "status": 200,
+    "textLines": 88,
+    "url": "https://www.iptl.in/attachment/datasheet/D210-11KS.pdf"
+   },
+   "pdf-attachment-datasheet-m1070-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9fdd6aa1cf516c33b39a9cab7aa74deb50f0a55e90d8dcc98c88a5b2c9b55528",
+    "status": 200,
+    "textLines": 95,
+    "url": "https://www.iptl.in/attachment/datasheet/M1070.pdf"
+   },
+   "pdf-attachment-datasheet-m1080-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2427314683f83971ae53532609575f59aec116726a7c5e6a08aabb707af16faa",
+    "status": 200,
+    "textLines": 97,
+    "url": "https://www.iptl.in/attachment/datasheet/M1080.pdf"
+   },
+   "pdf-attachment-datasheet-m200-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e47e16c8ca8ab882f61679fcda9b301e32acbf061df0a54721696f1736b2bb1f",
+    "status": 200,
+    "textLines": 89,
+    "url": "https://www.iptl.in/attachment/datasheet/M200.pdf"
+   },
+   "pdf-attachment-datasheet-m3070-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "927f9284c0823b68be93bc0dca2a68f139d9d97d42121e706afa78dab879f0c4",
+    "status": 200,
+    "textLines": 93,
+    "url": "https://www.iptl.in/attachment/datasheet/M3070.pdf"
+   },
+   "pdf-attachment-datasheet-m3080-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3545d295e0c30ecaffd28776fc49c752f2392e71bd7d7b5593821f67d80b8f57",
+    "status": 200,
+    "textLines": 97,
+    "url": "https://www.iptl.in/attachment/datasheet/M3080.pdf"
+   },
+   "pdf-attachment-datasheet-m830-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b35e86253744ca92d2fe50cdf9a3bceda9bed75e3b4cd19421d75c13187c2b9b",
+    "status": 200,
+    "textLines": 96,
+    "url": "https://www.iptl.in/attachment/datasheet/M830.pdf"
+   },
+   "pdf-attachment-datasheet-m840-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a38784612eddfa2e0a4c79e36f85a124cd05af9c92bc5ceaa887cfb81d63112d",
+    "status": 200,
+    "textLines": 95,
+    "url": "https://www.iptl.in/attachment/datasheet/M840.pdf"
+   },
+   "pdf-attachment-datasheet-p100-10as-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "59ac26a5db6f4d7be4d69dca411d122170f4713273859d49d9179e367b6459ea",
+    "status": 200,
+    "textLines": 90,
+    "url": "https://www.iptl.in/attachment/datasheet/P100-10AS.pdf"
+   },
+   "pdf-attachment-form-mgt-7-infopower-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5a53ab66ed52fb9a241e6dcc1d7dbf20ff351b2d1b6dce6b4c89444accea7f9c",
+    "status": 200,
+    "textLines": 462,
+    "url": "https://www.iptl.in/attachment/Form_MGT_7_INFOPOWER.pdf"
+   },
+   "pdf-attachment-tyan-2018-nvidia-catalog-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2a385b08c74dae309768060bfde4237591d62c5608e045ad00f6c2d36fc19e91",
+    "status": 200,
+    "textLines": 241,
+    "url": "https://www.iptl.in/attachment/TYAN_2018_NVIDIA_catalog.pdf"
+   },
+   "pdf-images-complete-20flow-20chart-revb-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "559e23dbbbaaf6f03310a9ab74e7cfbfdf5f2f6ee2791c362ba429e57c9f08dd",
+    "status": 200,
+    "textLines": 159,
+    "url": "https://www.iptl.in/images/Complete%20Flow%20Chart_RevB.pdf"
+   },
+   "pdf-images-process-flow-chart-pcb-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1730df45fcbf677fd6ecb826bff3a0c23dc13e91e9cc12a344a24aafa2cd52cc",
+    "status": 200,
+    "textLines": 46,
+    "url": "https://www.iptl.in/images/PROCESS_Flow_CHART-pcb.pdf"
+   },
+   "pdf-layout-infopower-20sustainability-20report-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "dba41f507fdaf3c6052ce4ef407c87d5295a07921dd65d193e21948f9418a7a6",
+    "status": 200,
+    "textLines": 236,
+    "url": "https://www.iptl.in/layout/Infopower%20Sustainability%20report.pdf"
+   },
+   "quality-policy-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a712de5cb1f33dd32a03e8c8817bdcc645c41203ed7f19e88235554f00eb14be",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://www.iptl.in/quality_policy.html"
+   },
+   "quality-systems-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8d4fd273fee19f4efff5bbcd4eb351988e9fb35d41cdff00b096ab11fe7a88e4",
+    "status": 200,
+    "textLines": 47,
+    "url": "https://www.iptl.in/quality_systems.html"
+   },
+   "sitemap-html": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "d01fea8aacd2e8bfd6613afc6fd52da225800ac50830857629231373326c4f29",
+    "status": 200,
+    "textLines": 201,
+    "url": "https://www.iptl.in/sitemap.html"
+   },
+   "sustainibility-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "32dba0dfe240fbc9eb434b6e979e930e0ec59fbadbc4647852ceeb131ef7374f",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://www.iptl.in/sustainibility.html"
+   },
+   "testing-programming-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3d97f89e42e35d3e754b1b7cc0e168673db17354d866d86b88a0e83412e34162",
+    "status": 200,
+    "textLines": 26,
+    "url": "https://www.iptl.in/testing_programming.html"
+   },
+   "tyan-server-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7e74d836d1c79d00f83f9dec35a677a5ce8c67856fc21e5c0ba4fa81ca946212",
+    "status": 200,
+    "textLines": 39,
+    "url": "https://www.iptl.in/tyan-server.html"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "Through-hole (THT) assembly",
+   "Mixed SMT + THT",
+   "Wave soldering",
+   "BGA assembly"
+  ],
+  "ASM-015": "01005",
+  "ASM-016": [
+   "01005 package supported",
+   "QFN / DFN",
+   "QFP / TQFP / LQFP",
+   "PoP (package on package) / CSP / WLCSP"
+  ],
+  "ASM-026": "juki smt lines with capability to assemble b",
+  "ASM-029": [
+   "Lead-free process (SAC305 or similar)"
+  ],
+  "ASM-031": [
+   "MSD handling and baking oven",
+   "ESD-controlled production area",
+   "Board cleaning (ultrasonic / aqueous)"
+  ],
+  "ASM-032": [
+   "Conformal coating",
+   "Potting / encapsulation",
+   "Glue / adhesive dispensing",
+   "MCU programming / firmware flashing",
+   "Serial number / label marking",
+   "Box build / enclosure and cable harness integration"
+  ],
+  "ASM-035": [
+   "Cable and wire harness assembly"
+  ],
+  "CO-004": 2000,
+  "CO-021": [
+   "ISO 9001",
+   "IATF 16949 (automotive)",
+   "UL certified PCB (UL file number in Notes)",
+   "RoHS compliant process",
+   "REACH compliant"
+  ],
+  "FAB-005": [
+   "Aluminium metal core PCB (MCPCB)"
+  ],
+  "FAB-024": [
+   "Gold fingers"
+  ],
+  "FAB-055": [
+   "HASL / leaded",
+   "HASL / lead-free",
+   "ENIG (immersion gold)",
+   "OSP",
+   "Hard gold (edge connectors)"
+  ],
+  "FAB-058": [
+   "green",
+   "black",
+   "blue",
+   "red",
+   "white"
+  ],
+  "FAB-082": [
+   "V-score (V-cut) offered"
+  ],
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)",
+   "Microsection report on request"
+  ],
+  "FAB-096": [
+   "IATF 16949"
+  ],
+  "QA-001": [
+   "Flying probe electrical test",
+   "Microsection analysis"
+  ],
+  "QA-002": [
+   "Solder paste inspection (SPI)",
+   "Automated optical inspection (AOI)",
+   "In-circuit test (ICT)",
+   "Functional test (FCT)",
+   "Burn-in / thermal cycling",
+   "High-pot / safety test",
+   "Manual visual inspection under magnification"
+  ],
+  "QA-003": [
+   "First article inspection (FAI) report",
+   "Serial number traceability for every board",
+   "Statistical process control used",
+   "8D / corrective action report on every defect"
+  ],
+  "SRC-001": [
+   "Turnkey (you buy all components)",
+   "Partial turnkey (you buy some / customer supplies some)",
+   "Customer-supplied parts accepted"
+  ],
+  "SRC-007": [
+   "Buys only from authorised distributors or manufacturers"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us-html",
+     "quote": "in India which has been growing rapidly since the year 2000 when the electronics manufacturing market started to open in India."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us-html",
+     "quote": "Infopower has 2 state-of-the-art fully automated JUKI SMT lines with capability to assemble boards with BGA’s, uBGA’s, CSP,"
+    },
+    {
+     "src": "pdf-images-complete-20flow-20chart-revb-pdf",
+     "quote": "| Off-Line Codes Programming | Surface Mount Production | Through Hole Preparation & Mounting"
+    },
+    {
+     "src": "facilities-capabilities-html",
+     "quote": "extremely dense and miniature packages for a range of high mix and mixed technology PCBA’s."
+    },
+    {
+     "src": "facilities-capabilities-html",
+     "quote": "Lead Free Wave Soldering Machine"
+    },
+    {
+     "src": "about-us-html",
+     "quote": "automated JUKI SMT lines with capability to assemble boards with BGA’s, uBGA’s, CSP, QFP’s, POP’s and all other critical and dense pitch"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us-html",
+     "quote": "critical and dense pitch devices besides handling chip components of 01005 size."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us-html",
+     "quote": "critical and dense pitch devices besides handling chip components of 01005 size."
+    },
+    {
+     "src": "facilities-capabilities-html",
+     "quote": "with glue dispensing and can handle various IC packages such as QFP, QFN, DFN, TSSOP, MSOP, TQFP, Package on Package, PBGA’s, etc."
+    },
+    {
+     "src": "about-us-html",
+     "quote": "lines with capability to assemble boards with BGA’s, uBGA’s, CSP, QFP’s, POP’s and all other critical and dense pitch devices besides"
+    },
+    {
+     "src": "about-us-html",
+     "quote": "SMT lines with capability to assemble boards with BGA’s, uBGA’s, CSP, QFP’s, POP’s and all other critical and dense pitch devices besides"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-026": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us-html",
+     "quote": "Infopower has 2 state-of-the-art fully automated JUKI SMT lines with capability to assemble boards with BGA’s, uBGA’s, CSP, QFP’s, POP’s and all other critical"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-029": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "facilities-capabilities-html",
+     "quote": "Lead Free Wave Soldering Machine"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-031": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pdf-images-complete-20flow-20chart-revb-pdf",
+     "quote": "| Contract Review | New Product | Moisture Sensitive | Off-Line codes | 8.5 Improvement"
+    },
+    {
+     "src": "pdf-images-complete-20flow-20chart-revb-pdf",
+     "quote": "| ESD Procedure | Measurement"
+    },
+    {
+     "src": "facilities-capabilities-html",
+     "quote": "Ultrasonic Cleaning Machines"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "facilities-capabilities-html",
+     "quote": "Semi Automatic Conformal Coating"
+    },
+    {
+     "src": "pdf-images-complete-20flow-20chart-revb-pdf",
+     "quote": "| In-Circuit Testing | Functional Testing | Conformal Coating/Epoxy Potting | Shipping"
+    },
+    {
+     "src": "facilities-capabilities-html",
+     "quote": "with 01005 chip packages, BGA’s, uBGA’s, Double Side SMT with glue dispensing and can handle various IC packages such as QFP, QFN, DFN,"
+    },
+    {
+     "src": "dashboard-cameras-html",
+     "quote": "- Testing & Programming"
+    },
+    {
+     "src": "facilities-capabilities-html",
+     "quote": "MRP Labeling Machine"
+    },
+    {
+     "src": "box-pc-html",
+     "quote": "Sealed enclosure"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-035": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "facilities-capabilities-html",
+     "quote": "complete box build solutions and system assemblies with all types of wire harnesses, sheet metal parts, plastic injection moulded and precision parts."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us-html",
+     "quote": "the domestic market demand in India which has been growing rapidly since the year 2000 when the electronics manufacturing market started to open in India."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us-html",
+     "quote": "Infopower has 2 PCB Fabrication facilities, both ISO 9001:2015 & IATF 16949:2016 certified which help in meeting captive"
+    },
+    {
+     "src": "about-us-html",
+     "quote": "Infopower has 2 PCB Fabrication facilities, both ISO 9001:2015 & IATF 16949:2016 certified which help in meeting captive demand for the"
+    },
+    {
+     "src": "about-us-html",
+     "quote": "Infopower was the first PCB fabrication company in India to offer UL approved Metal Core PCB’s to its customers for LED Lighting applications"
+    },
+    {
+     "src": "about-us-html",
+     "quote": "The boards are fabricated to IPC standards and meet RoHS and REACH regulations."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us-html",
+     "quote": "state of the art equipment for manufacturing PCB's right from S/S & MCPCB's up to 10L boards."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "facilities-capabilities-html",
+     "quote": "with all types of board finishes such as Immersion Gold, Tab Gold/Gold Fingers, Lead Free HASL, Tin Lead HASL and OSP."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "facilities-capabilities-html",
+     "quote": "such as Immersion Gold, Tab Gold/Gold Fingers, Lead Free HASL, Tin Lead HASL and OSP."
+    },
+    {
+     "src": "facilities-capabilities-html",
+     "quote": "of board finishes such as Immersion Gold, Tab Gold/Gold Fingers, Lead Free HASL, Tin Lead HASL and OSP."
+    },
+    {
+     "src": "facilities-capabilities-html",
+     "quote": "4L, 6L, 8L and 10L PCB’s with all types of board finishes such as Immersion Gold, Tab Gold/Gold Fingers, Lead Free HASL, Tin Lead HASL and OSP."
+    },
+    {
+     "src": "facilities-capabilities-html",
+     "quote": "Gold, Tab Gold/Gold Fingers, Lead Free HASL, Tin Lead HASL and OSP."
+    },
+    {
+     "src": "facilities-capabilities-html",
+     "quote": "with all types of board finishes such as Immersion Gold, Tab Gold/Gold Fingers, Lead Free HASL, Tin Lead HASL and OSP."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-058": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "facilities-capabilities-html",
+     "quote": "of Solder Mask colors such as Blue, Red, Black, White and standard Green Mask."
+    },
+    {
+     "src": "facilities-capabilities-html",
+     "quote": "we use all types of Solder Mask colors such as Blue, Red, Black, White and standard Green Mask."
+    },
+    {
+     "src": "facilities-capabilities-html",
+     "quote": "requirements we use all types of Solder Mask colors such as Blue, Red, Black, White and standard Green Mask."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-082": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "facilities-capabilities-html",
+     "quote": "CNC Jump V-Scoring Machine"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "testing-programming-html",
+     "quote": "testing of bare PCB’s via our dedicated bare board testers and/or flying probe testers during the bare board manufacturing process."
+    },
+    {
+     "src": "testing-programming-html",
+     "quote": "We also make test coupons (micro-sections) for bare PCB’s and provide to customers on request to check"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-096": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us-html",
+     "quote": "Infopower has 2 PCB Fabrication facilities, both ISO 9001:2015 & IATF 16949:2016 certified which help in meeting captive demand for the"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "testing-programming-html",
+     "quote": "testing of bare PCB’s via our dedicated bare board testers and/or flying probe testers during the bare board manufacturing process."
+    },
+    {
+     "src": "testing-programming-html",
+     "quote": "We also make test coupons (micro-sections) for bare PCB’s and provide to customers on request to check"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "quality-systems-html",
+     "quote": "3D Solder Paste Inspection Machine"
+    },
+    {
+     "src": "facilities-capabilities-html",
+     "quote": "AOI Machine"
+    },
+    {
+     "src": "facilities-capabilities-html",
+     "quote": "In-Circuit Testers"
+    },
+    {
+     "src": "pdf-images-complete-20flow-20chart-revb-pdf",
+     "quote": "| In-Circuit Testing | Functional Testing | Conformal Coating/Epoxy Potting | Shipping"
+    },
+    {
+     "src": "testing-programming-html",
+     "quote": "tests, vibration tests, endurance testing in environmental chambers, burn-in tests and any other specialized testing necessary for production"
+    },
+    {
+     "src": "testing-programming-html",
+     "quote": "Hi-Pot Tester"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-003": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pdf-images-complete-20flow-20chart-revb-pdf",
+     "quote": "| RepeatProducts | Quoting | First Article Run | Piece/Validation"
+    },
+    {
+     "src": "pdf-images-complete-20flow-20chart-revb-pdf",
+     "quote": "| Accepts | Traceabilty | Board Masking"
+    },
+    {
+     "src": "quality-systems-html",
+     "quote": "Application of SPC methodology and data collection forms the basis of the quality"
+    },
+    {
+     "src": "quality-systems-html",
+     "quote": "issues, in-process quality concerns, customer quality incidents, 8D reports and managements set quality KPI’s."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "ems-html",
+     "quote": "Infopower carries out the EMS business on turnkey basis producing the bare PCB’s in-house and procuring all the"
+    },
+    {
+     "src": "panel-pc-d151-11ks-html",
+     "quote": "ROW: Audio Jack | 1 x combo jack w/mic-in and line-out"
+    },
+    {
+     "src": "testing-programming-html",
+     "quote": "per customer requirements with jigs and fixtures built in house or customer supplied."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-007": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pdf-attachment-tyan-2018-nvidia-catalog-pdf",
+     "quote": "Please contact your sales representative or TYAN authorized distributors."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

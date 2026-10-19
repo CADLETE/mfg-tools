@@ -1,0 +1,44 @@
+{
+ "supplier": "unique-pcb-solution",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 21 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "domain-search-cfm-domain-name-pcb",
+     "quote": "PcbPcba.com$2,595.00"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-004",
+   "value": 2005,
+   "evidence": [
+    {
+     "src": "about-cfm",
+     "quote": "We've been online since 2005 and in that time have helped thousands of customers find their"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Polyimide flex PCB"
+   ],
+   "evidence": [
+    {
+     "src": "domain-profile-cfm-d-fpcdoctor-com",
+     "quote": "Fpc"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

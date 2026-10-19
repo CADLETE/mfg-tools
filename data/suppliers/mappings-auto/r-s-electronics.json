@@ -1,0 +1,162 @@
+{
+ "supplier": "r-s-electronics",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 5 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "about-us-php",
+     "quote": "zero-defect PCB assembly using both through-hole (THT) and surface-mount technology (SMT)."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "Through-hole (THT) assembly",
+    "Mixed SMT + THT",
+    "Wave soldering",
+    "Hand soldering / manual wire soldering",
+    "BGA assembly"
+   ],
+   "evidence": [
+    {
+     "src": "about-us-php",
+     "quote": "zero-defect PCB assembly using both through-hole (THT) and surface-mount technology (SMT)."
+    },
+    {
+     "src": "about-us-php",
+     "quote": "Full SMT & THT line with AQL inspection and multi-stage testing."
+    },
+    {
+     "src": "facility-php",
+     "quote": "Wave Soldering"
+    },
+    {
+     "src": "about-us-php",
+     "quote": "High manual soldering reliability for prototypes and small production runs."
+    },
+    {
+     "src": "facility-php",
+     "quote": "BGA ball replacement & pad repair"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-029",
+   "selected": [
+    "Lead-free process (SAC305 or similar)"
+   ],
+   "evidence": [
+    {
+     "src": "facility-php",
+     "quote": "Lead-free soldering support"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-031",
+   "selected": [
+    "ESD-controlled production area"
+   ],
+   "evidence": [
+    {
+     "src": "facility-php",
+     "quote": "Weller & Hakko soldering stations (ESD safe)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "Box build / enclosure and cable harness integration"
+   ],
+   "evidence": [
+    {
+     "src": "about-us-php",
+     "quote": "Wiring, enclosures, testing & full product assembly solutions."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "RoHS compliant process"
+   ],
+   "evidence": [
+    {
+     "src": "facility-php",
+     "quote": "EPS SWSM300D – 12″ RoHS compliant wave soldering"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-024",
+   "selected": [
+    "Press-fit holes"
+   ],
+   "evidence": [
+    {
+     "src": "facility-php",
+     "quote": "Manual Assembly & Press-Fit"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Automated optical inspection (AOI)",
+    "2D X-ray inspection",
+    "Functional test (FCT)",
+    "Manual visual inspection under magnification"
+   ],
+   "evidence": [
+    {
+     "src": "facility-php",
+     "quote": "Multi-stage inspection: AOI → X-Ray → Functional Test"
+    },
+    {
+     "src": "facility-php",
+     "quote": "RTX-113 X-Ray inspection system"
+    },
+    {
+     "src": "facility-php",
+     "quote": "Automated visual inspection with Scan-to-Inspect software"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-003",
+   "selected": [
+    "Serial number traceability for every board"
+   ],
+   "evidence": [
+    {
+     "src": "facility-php",
+     "quote": "Complete traceability through internal software tracking"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

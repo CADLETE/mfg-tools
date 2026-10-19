@@ -1,0 +1,478 @@
+{
+ "supplier": "fine-trak",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 30 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "footer-footer-main",
+     "quote": "PCB Assembly Service in Ahmedabad"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "SMT double-sided",
+    "Through-hole (THT) assembly",
+    "Mixed SMT + THT",
+    "Hand soldering / manual wire soldering",
+    "BGA assembly"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-assembly-service-in-gandhinagar",
+     "quote": "assembly machines, ensuring high-speed, precise assembly for both surface mount technology (SMT) and through-hole technology (THT)."
+    },
+    {
+     "src": "pcb-stencil-technical-capabilities",
+     "quote": "Single or double-sided placement"
+    },
+    {
+     "src": "pcb-assembly-service-in-gandhinagar",
+     "quote": "precise assembly for both surface mount technology (SMT) and through-hole technology (THT)."
+    },
+    {
+     "src": "pcb-stencil-technical-capabilities",
+     "quote": "Mixed Technology (SMT / Through hole)"
+    },
+    {
+     "src": "service-stencil-fabrication-service-in-ahmedabad",
+     "quote": "Lasered through is for hand solder or semi-automated stencil machines"
+    },
+    {
+     "src": "service-pcb-assembly-service",
+     "quote": "We are also skilled in assembling BGA, Micro-BGA, QFN, and other leadless package parts"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-016",
+   "selected": [
+    "QFN / DFN"
+   ],
+   "evidence": [
+    {
+     "src": "service-pcb-assembly-service",
+     "quote": "We are also skilled in assembling BGA, Micro-BGA, QFN, and other leadless package parts"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-029",
+   "selected": [
+    "Lead-free process (SAC305 or similar)",
+    "Leaded process (Sn63/Pb37)"
+   ],
+   "evidence": [
+    {
+     "src": "service-pcb-assembly-service",
+     "quote": "Leaded Assembly, Lead-free or RoHS Compliant Assembly and No-clean Process Assembly"
+    },
+    {
+     "src": "service-pcb-assembly-service",
+     "quote": "Leaded Assembly, Lead-free or RoHS Compliant Assembly and No-clean Process"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "Box build / enclosure and cable harness integration"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Comprehensive Component Sourcing Service | Box Build Assembly | Quick turn PCB"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-004",
+   "value": 1985,
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "Incorporated in the year 1985, Fine Trak System started its journey with a small unit of 5000"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "ISO 9001",
+    "UL certified PCB (UL file number in Notes)",
+    "RoHS compliant process",
+    "REACH compliant"
+   ],
+   "evidence": [
+    {
+     "src": "pdf-wp-content-uploads-2021-12-iso-certificate-pdf",
+     "quote": "| ISO 9001:2008"
+    },
+    {
+     "src": "service-pcb-fabrication-service",
+     "quote": "like FR-1, FR-2, FR-4, CEM-1, CEM-3, ALCCL , Polyamide (all UL94V-0-rated)"
+    },
+    {
+     "src": "pcb-technical-capabilities",
+     "quote": "ROW: RoHS Compliances finishes | Non-RoHS Finish"
+    },
+    {
+     "src": "quality",
+     "quote": "plan, all these guarantee that semi-products and final products, all reach the requirements of customers' spec."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "infrastructure",
+     "quote": "Our offerings are not only limited to these single sided and double sided PCBS."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-002",
+   "value": 24,
+   "evidence": [
+    {
+     "src": "pcb-technical-capabilities",
+     "quote": "ROW: Max. no. of Layers | 24"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Rogers / PTFE high-frequency laminates",
+    "Aluminium metal core PCB (MCPCB)",
+    "Polyimide flex PCB"
+   ],
+   "evidence": [
+    {
+     "src": "service-pcb-fabrication-service-in-ahmedabad",
+     "quote": "Specials Materials for RF & Defense applications like Rogers, Arlon, Tectonic, and Polyimide Pyralux"
+    },
+    {
+     "src": "service-pcb-fabrication-service",
+     "quote": "METAL CORE"
+    },
+    {
+     "src": "service-pcb-fabrication-service-in-ahmedabad",
+     "quote": "for RF & Defense applications like Rogers, Arlon, Tectonic, and Polyimide Pyralux"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-009",
+   "value": 585.0,
+   "evidence": [
+    {
+     "src": "pcb-technical-capabilities",
+     "quote": "ROW: Max. Board Size (L x W) | 430 x 585 (For SS & DS) 415 x 565 (For Multi layers)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-010",
+   "value": 430.0,
+   "evidence": [
+    {
+     "src": "pcb-technical-capabilities",
+     "quote": "ROW: Max. Board Size (L x W) | 430 x 585 (For SS & DS) 415 x 565 (For Multi layers)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-017",
+   "selected": [
+    "0.8 mm",
+    "1.0 mm"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-technical-capabilities",
+     "quote": "ROW: +/- 0.20 mm | +/- 20% (Up to 0.8 mm thickness) | +/- 0.20 % | >= 0.0002 | +/- 1%"
+    },
+    {
+     "src": "pcb-technical-capabilities",
+     "quote": "ROW: | +/- 10% (Above 1.0 mm thickness) | | |"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-020",
+   "selected": [
+    "0.5 oz",
+    "1 oz",
+    "2 oz"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-technical-capabilities",
+     "quote": "ROW: For Start Copper Thickness of 0.5 Oz. |"
+    },
+    {
+     "src": "pcb-technical-capabilities",
+     "quote": "ROW: For Start Copper Thickness of 1.0 Oz. |"
+    },
+    {
+     "src": "pcb-technical-capabilities",
+     "quote": "ROW: For Start Copper Thickness of 2.0 Oz. |"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-022",
+   "value": 2.0,
+   "evidence": [
+    {
+     "src": "pcb-technical-capabilities",
+     "quote": "ROW: For Start Copper Thickness of 2.0 Oz. |"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-024",
+   "selected": [
+    "Controlled impedance",
+    "Carbon ink / carbon contacts"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-technical-capabilities",
+     "quote": "Layer construction Impedance Design (All values are in mm)"
+    },
+    {
+     "src": "pcb-technical-capabilities",
+     "quote": "ROW: Carbon Printing | Yes"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-050",
+   "selected": [
+    "Blind vias",
+    "Buried vias"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-technical-capabilities",
+     "quote": "ROW: Blind & Buried vias Manufacturable | Yes"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "HASL / lead-free",
+    "ENIG (immersion gold)",
+    "Immersion tin",
+    "Hard gold (edge connectors)"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-technical-capabilities",
+     "quote": "ROW: HASL (Lead free & PB/Sn both) | Yes"
+    },
+    {
+     "src": "pcb-technical-capabilities",
+     "quote": "ROW: Electroless Nickel Immerssion Gold (0.075-0.1 um AU + 3-5 um Ni) | -"
+    },
+    {
+     "src": "pcb-technical-capabilities",
+     "quote": "ROW: Immersion Tin | Yes"
+    },
+    {
+     "src": "pcb-technical-capabilities",
+     "quote": "ROW: Electrolytic Gold | Yes"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-082",
+   "selected": [
+    "V-score (V-cut) offered"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-technical-capabilities",
+     "quote": "ROW: Angle For v-cut | 30 degree"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-090",
+   "selected": [
+    "UL 94V-0 flame rating"
+   ],
+   "evidence": [
+    {
+     "src": "service-pcb-fabrication-service",
+     "quote": "like FR-1, FR-2, FR-4, CEM-1, CEM-3, ALCCL , Polyamide (all UL94V-0-rated)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "NRE-012",
+   "selected": [
+    "Laser-cut stainless steel stencil",
+    "Framed stencil",
+    "Frameless stencil"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "We are equipped with all modern technologies like Laser-cut stencils & chemically etched stencils."
+    },
+    {
+     "src": "pcb-stencil-technical-capabilities",
+     "quote": "Framed Stencil"
+    },
+    {
+     "src": "pcb-stencil-technical-capabilities",
+     "quote": "Frameless Stencil"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-001",
+   "selected": [
+    "Bow and twist measurement"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-technical-capabilities",
+     "quote": "Thickness | Trace Width / Spacing | Copper Thickness Inside Hole | Bow & twist tolerance"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Solder paste inspection (SPI)",
+    "Automated optical inspection (AOI)",
+    "2D X-ray inspection",
+    "In-circuit test (ICT)",
+    "Functional test (FCT)",
+    "Manual visual inspection under magnification"
+   ],
+   "evidence": [
+    {
+     "src": "quality",
+     "quote": "advanced test equipments including AOI Testing, 3D AOI Testing, 3D SPI Testing, X-ray inspection and In-Circuit Testing for finished PCB"
+    },
+    {
+     "src": "quality",
+     "quote": "Various precise inspection equipments including the AOI inspection system as well as perfect WIP inspection instructions and"
+    },
+    {
+     "src": "quality",
+     "quote": "equipments including AOI Testing, 3D AOI Testing, 3D SPI Testing, X-ray inspection and In-Circuit Testing for finished PCB assembly."
+    },
+    {
+     "src": "quality",
+     "quote": "AOI Testing, 3D AOI Testing, 3D SPI Testing, X-ray inspection and In-Circuit Testing for finished PCB assembly."
+    },
+    {
+     "src": "service-pcb-assembly-service",
+     "quote": "Functional Testing"
+    },
+    {
+     "src": "service-pcb-assembly-service",
+     "quote": "Visual inspection after SMD"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-003",
+   "selected": [
+    "Test report supplied with shipment"
+   ],
+   "evidence": [
+    {
+     "src": "pdf-wp-content-uploads-2021-12-tuv-certificate-pdf",
+     "quote": "| Test Report"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-001",
+   "selected": [
+    "Turnkey (you buy all components)",
+    "Partial turnkey (you buy some / customer supplies some)",
+    "Consigned / kitted (customer supplies all parts)"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "We are provide turnkey PCB assembling service for prototype quantities."
+    },
+    {
+     "src": "service-pcb-assembly-service",
+     "quote": "SMT Assembly, Thru-hole Assembly, and Combo of SMT and Thru-hole Assembly"
+    },
+    {
+     "src": "service-pcb-assembly-service",
+     "quote": "Consigned PCB Assembly, Partial consigned PCB Assembly and Full turnkey PCB"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

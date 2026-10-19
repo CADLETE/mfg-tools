@@ -1,0 +1,4979 @@
+{
+ "_readme": "Supplier registry. Curated suppliers list their pages; vendors imported from the vendor list use `discover` (the crawler finds their capability pages). See docs/SUPPLIER_CAPABILITY_PROCESS.md.",
+ "suppliers": [
+  {
+   "id": "jlcpcb",
+   "name": "JLCPCB",
+   "website": "https://jlcpcb.com",
+   "basis": "website",
+   "comment": "China, own factories + marketplace",
+   "pages": [
+    {
+     "key": "rigid",
+     "url": "https://jlcpcb.com/capabilities/pcb-capabilities",
+     "mode": "html"
+    },
+    {
+     "key": "assembly",
+     "url": "https://jlcpcb.com/capabilities/pcb-assembly-capabilities",
+     "mode": "html"
+    },
+    {
+     "key": "flex",
+     "url": "https://jlcpcb.com/capabilities/flex-pcb-capabilities",
+     "mode": "html"
+    },
+    {
+     "key": "stencil",
+     "url": "https://jlcpcb.com/pcb-stencil",
+     "mode": "html"
+    },
+    {
+     "key": "hdi",
+     "url": "https://jlcpcb.com/help/article/hdi-pcb-capabilities-faq",
+     "mode": "html"
+    },
+    {
+     "key": "base-materials",
+     "url": "https://jlcpcb.com/help/article/jlcpcb-base-material",
+     "mode": "html-body"
+    },
+    {
+     "key": "metal-core",
+     "url": "https://jlcpcb.com/pcb-fabrication/metal-core-pcb",
+     "mode": "html-body"
+    },
+    {
+     "key": "aluminum-news",
+     "url": "https://jlcpcb.com/news/new-arrival-aluminum-pcb-boards",
+     "mode": "html-body"
+    },
+    {
+     "key": "copper-core-news",
+     "url": "https://jlcpcb.com/news/direct-heatsink-copper-core-pcbs-available",
+     "mode": "html-body"
+    },
+    {
+     "key": "stackup-2layer",
+     "url": "https://jlcpcb.com/resources/custom-pcb",
+     "mode": "html-body"
+    },
+    {
+     "key": "assembly-faqs",
+     "url": "https://jlcpcb.com/help/article/pcb-assembly-faqs",
+     "mode": "html-body"
+    },
+    {
+     "key": "assembly-parts-sourcing",
+     "url": "https://jlcpcb.com/help/article/pcba-parts-sourcing-instruction",
+     "mode": "html-body"
+    },
+    {
+     "key": "assembly-consignment",
+     "url": "https://jlcpcb.com/help/article/consignment-part-terms-conditions",
+     "mode": "html-body"
+    },
+    {
+     "key": "assembly-own-parts",
+     "url": "https://jlcpcb.com/help/article/how-to-use-my-own-parts-for-pcb-assembly-order",
+     "mode": "html-body"
+    },
+    {
+     "key": "assembly-global-sourcing",
+     "url": "https://jlcpcb.com/help/article/global-sourcing-parts-order-terms-conditions",
+     "mode": "html-body"
+    },
+    {
+     "key": "assembly-pre-order",
+     "url": "https://jlcpcb.com/help/article/pre-ordering-parts-terms-conditions",
+     "mode": "html-body"
+    },
+    {
+     "key": "assembly-service",
+     "url": "https://jlcpcb.com/pcb-assembly",
+     "mode": "html-body"
+    },
+    {
+     "key": "flex-service",
+     "url": "https://jlcpcb.com/pcb-fabrication/flexible-pcb",
+     "mode": "html-body"
+    }
+   ]
+  },
+  {
+   "id": "pcbway",
+   "name": "PCBWay",
+   "website": "https://www.pcbway.com",
+   "basis": "website",
+   "comment": "China, own factories + marketplace",
+   "pages": [
+    {
+     "key": "rigid",
+     "url": "https://www.pcbway.com/capabilities.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "rigid-advanced",
+     "url": "https://www.pcbway.com/advanced-pcb-capabilities.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "assembly",
+     "url": "https://www.pcbway.com/pcb_prototype/PCB_assembly_Capabilities.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "assembly-overview",
+     "url": "https://www.pcbway.com/assembly-capabilities.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "assembly-smt",
+     "url": "https://www.pcbway.com/pcb_prototype/SMT_Assembly_Capabilities.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "assembly-bga",
+     "url": "https://www.pcbway.com/pcb_prototype/BGA_Assembly_Capabilities.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "assembly-tht",
+     "url": "https://www.pcbway.com/pcb_prototype/Through_Hole_Assembly.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "assembly-panel",
+     "url": "https://www.pcbway.com/pcb_prototype/Panel_Requirements_for_Assembly.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "assembly-testing",
+     "url": "https://www.pcbway.com/pcb-assembly/pcb-assembly-testing.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "assembly-reminders",
+     "url": "https://www.pcbway.com/assembly-special-remind.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "stencil",
+     "url": "https://www.pcbway.com/pcb_prototype/SMT_stencil_and_Laser_Stencil.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "flex",
+     "url": "https://www.pcbway.com/fpc-rigid-flex-pcb/flex-pcb.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "rigid-flex",
+     "url": "https://www.pcbway.com/fpc-rigid-flex-pcb/rigid-flex-pcb.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "aluminum-pcb",
+     "url": "https://www.pcbway.com/aluminum-pcb.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "hdi",
+     "url": "https://www.pcbway.com/hdi-pcb.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "flex-overview",
+     "url": "https://www.pcbway.com/fpc-rigid-flex-pcb.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "multilayer-structure",
+     "url": "https://www.pcbway.com/multi-layer-laminated-structure.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "quickturn",
+     "url": "https://www.pcbway.com/quickturn-pcb-fabrication.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "prototyping",
+     "url": "https://www.pcbway.com/pcb-prototyping.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "low-volume",
+     "url": "https://www.pcbway.com/low-volume-production.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "assembly-file-requirements",
+     "url": "https://www.pcbway.com/assembly-file-requirements.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "assembly-products",
+     "url": "https://www.pcbway.com/assembly-products.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "assembly-smt-ordering-guide",
+     "url": "https://www.pcbway.com/smt_ordering_guide.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "equipment",
+     "url": "https://www.pcbway.com/pcb-service.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "annular-rings",
+     "url": "https://www.pcbway.com/pcb_prototype/Annular_rings.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "xray",
+     "url": "https://www.pcbway.com/pcb_prototype/Automated_X_Ray_Inspection.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "aoi",
+     "url": "https://www.pcbway.com/pcb_prototype/Automated_optical_inspection__AOI_.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "blind-buried-vias",
+     "url": "https://www.pcbway.com/pcb_prototype/Blind_vias_and_Buried_Vias.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "surface-finish",
+     "url": "https://www.pcbway.com/pcb_prototype/Comparison_of_several_PCB_surface_finish_types.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "prepreg-cores-foils",
+     "url": "https://www.pcbway.com/pcb_prototype/Cost_cores_Foil___Prepreg_for_PCBs.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "components-sourcing",
+     "url": "https://www.pcbway.com/pcb_prototype/Electronic_Components.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "e-test",
+     "url": "https://www.pcbway.com/pcb_prototype/Electronic_test___probe_test.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "aluminum-intro",
+     "url": "https://www.pcbway.com/pcb_prototype/General_introduction_of_Aluminum_PCB.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "high-tg",
+     "url": "https://www.pcbway.com/pcb_prototype/High_TG_PCBs_High_Temperature_PCB_fr4_Material.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "impedance-control",
+     "url": "https://www.pcbway.com/pcb_prototype/Impedance_Control.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "led-pcb",
+     "url": "https://www.pcbway.com/pcb_prototype/LED_PCB.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "metal-core",
+     "url": "https://www.pcbway.com/pcb_prototype/Metal_core_PCBs.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "backdrill",
+     "url": "https://www.pcbway.com/pcb_prototype/PCB_Backdrill.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "gold-fingers",
+     "url": "https://www.pcbway.com/pcb_prototype/PCB_Gold_fingers.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "tolerances",
+     "url": "https://www.pcbway.com/pcb_prototype/PCB_Manufacturing_tolerances.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "milling",
+     "url": "https://www.pcbway.com/pcb_prototype/PCB_Milling.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "panel-creation",
+     "url": "https://www.pcbway.com/pcb_prototype/PCB_Panel_Creation.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "shelf-life",
+     "url": "https://www.pcbway.com/pcb_prototype/PCB_Shelf_Life.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "sideplating",
+     "url": "https://www.pcbway.com/pcb_prototype/PCB_Sideplating.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "silkscreen",
+     "url": "https://www.pcbway.com/pcb_prototype/PCB_Silkscreen.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "solder-mask",
+     "url": "https://www.pcbway.com/pcb_prototype/PCB_Solder_mask.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "v-scoring",
+     "url": "https://www.pcbway.com/pcb_prototype/PCB_V_Scoring.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "via-covering",
+     "url": "https://www.pcbway.com/pcb_prototype/PCB_Via_Covering.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "via-in-pad",
+     "url": "https://www.pcbway.com/pcb_prototype/PCB_Via_in_Pad.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "material-classification",
+     "url": "https://www.pcbway.com/pcb_prototype/PCB_material_classification.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "plated-slots",
+     "url": "https://www.pcbway.com/pcb_prototype/Plated_through_slots.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "rohs",
+     "url": "https://www.pcbway.com/pcb_prototype/RoHs_Lead_Free.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "flex-stackup",
+     "url": "https://www.pcbway.com/pcb_prototype/Stack_up_for_FPC.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "thick-copper",
+     "url": "https://www.pcbway.com/pcb_prototype/Thick_Copper_PCBs.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "castellated-holes",
+     "url": "https://www.pcbway.com/pcb_prototype/What_are_Plated_Half_Holes_Castellated_Holes_.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "high-frequency",
+     "url": "https://www.pcbway.com/pcb_prototype/What_is_High_Frequency__HF__PCB_.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "layer-stackup",
+     "url": "https://www.pcbway.com/pcb_prototype/What_is_layer_stack_up.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "prototype-stackup",
+     "url": "https://www.pcbway.com/pcb_prototype/_Stack_up_for_Prototypes.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "prototype-pcb",
+     "url": "https://www.pcbway.com/pcb_prototype/Pinted_Circuit_Board_Prototype.html",
+     "mode": "html-body"
+    },
+    {
+     "key": "mixed-assembly",
+     "url": "https://www.pcbway.com/pcb_prototype/Mixed_Assembly_Advantages.html",
+     "mode": "html-body"
+    }
+   ]
+  },
+  {
+   "id": "microplacer",
+   "name": "Microplacer",
+   "website": "https://microplacer.com",
+   "basis": "website",
+   "comment": "India; capability tables appear to be a copy of an older JLCPCB page",
+   "pages": [
+    {
+     "key": "rigid",
+     "url": "https://microplacer.com/pcb-capabilities",
+     "mode": "nextjs"
+    },
+    {
+     "key": "assembly",
+     "url": "https://microplacer.com/pcb-assembly-capabilities",
+     "mode": "nextjs"
+    },
+    {
+     "key": "flex",
+     "url": "https://microplacer.com/flex-pcb-capabilities",
+     "mode": "nextjs"
+    },
+    {
+     "key": "home",
+     "url": "https://microplacer.com/",
+     "mode": "html"
+    },
+    {
+     "key": "component-sourcing",
+     "url": "https://microplacer.com/technology/component-sourcing",
+     "mode": "html"
+    },
+    {
+     "key": "global-component-sourcing",
+     "url": "https://microplacer.com/technology/global-component-sourcing",
+     "mode": "html"
+    },
+    {
+     "key": "shipping",
+     "url": "https://microplacer.com/shipping-delivery",
+     "mode": "html"
+    },
+    {
+     "key": "about",
+     "url": "https://microplacer.com/about-us",
+     "mode": "html"
+    }
+   ],
+   "location": "Himatnagar (Sabarkantha), Gujarat",
+   "speciality": "Turnkey PCB assembly, layout & design (RF, analog, mixed-signal, EMI/EMC), testing, rework, prototyping, box build, laser-cut stencils.",
+   "vendorList": {
+    "row": 13,
+    "sourceOfRecord": "Provided by Cadlete (original sample list)",
+    "confidence": "Given by Cadlete; Original sample entry"
+   }
+  },
+  {
+   "id": "lion-circuits",
+   "name": "Lion Circuits",
+   "website": "https://www.lioncircuits.com",
+   "basis": "website",
+   "comment": "India (Bengaluru). Also returned the form; the website scrape is treated as final where the two differ (owner decision 2026-10-18).",
+   "pages": [
+    {
+     "key": "capabilities",
+     "url": "https://www.lioncircuits.com/pcb-manufacturing-capabilities",
+     "mode": "html"
+    },
+    {
+     "key": "rigid",
+     "url": "https://www.lioncircuits.com/pcb-manufacturing-capabilities/rigid-pcb",
+     "mode": "html"
+    },
+    {
+     "key": "functional-testing",
+     "url": "https://www.lioncircuits.com/pcb-manufacturing-capabilities/pcba-functional-testing",
+     "mode": "html"
+    },
+    {
+     "key": "fabrication",
+     "url": "https://www.lioncircuits.com/pcb-fabrication",
+     "mode": "html"
+    },
+    {
+     "key": "assembly",
+     "url": "https://www.lioncircuits.com/pcb-assembly",
+     "mode": "html"
+    },
+    {
+     "key": "manufacturing",
+     "url": "https://www.lioncircuits.com/pcb-manufacturing",
+     "mode": "html"
+    },
+    {
+     "key": "quality-assurance",
+     "url": "https://www.lioncircuits.com/lion-pcb-quality-assurance",
+     "mode": "html"
+    },
+    {
+     "key": "shipping",
+     "url": "https://www.lioncircuits.com/lion-pcb-shipping",
+     "mode": "html"
+    },
+    {
+     "key": "confidentiality",
+     "url": "https://www.lioncircuits.com/pcb-design-confidentiality",
+     "mode": "html"
+    },
+    {
+     "key": "user-guides",
+     "url": "https://www.lioncircuits.com/pcb-user-guides",
+     "mode": "html"
+    },
+    {
+     "key": "faq-order-related-i-want-the-test-report-of-my-pcb-where-can-i-get-it",
+     "url": "https://www.lioncircuits.com/faq/order-related/I-want-the-test-report-of-my-PCB-Where-can-I-get-it",
+     "mode": "html"
+    },
+    {
+     "key": "faq-order-related-what-are-the-types-of-functional-testing-that-can-be-support",
+     "url": "https://www.lioncircuits.com/faq/order-related/what-are-the-types-of-functional-testing-that-can-be-supported",
+     "mode": "html"
+    },
+    {
+     "key": "faq-general-what-is-custom-service",
+     "url": "https://www.lioncircuits.com/faq/general/what-is-custom-service",
+     "mode": "html"
+    },
+    {
+     "key": "faq-pcb-fab-what-is-dfm-review",
+     "url": "https://www.lioncircuits.com/faq/pcb-fab/what-is-DFM-Review",
+     "mode": "html"
+    },
+    {
+     "key": "faq-general-how-many-layer-pcbs-can-lion-manufacture",
+     "url": "https://www.lioncircuits.com/faq/general/how-many-layer-pcbs-can-lion-manufacture",
+     "mode": "html"
+    },
+    {
+     "key": "faq-general-can-i-place-order-for-flexible-pcbs",
+     "url": "https://www.lioncircuits.com/faq/general/can-i-place-order-for-flexible-pcbs",
+     "mode": "html"
+    },
+    {
+     "key": "faq-general-what-is-the-pcb-colour-used-in-standard-service",
+     "url": "https://www.lioncircuits.com/faq/general/what-is-the-pcb-colour-used-in-standard-service",
+     "mode": "html"
+    },
+    {
+     "key": "faq-general-do-we-provide-quotation-without-the-gerber-file",
+     "url": "https://www.lioncircuits.com/faq/general/do-we-provide-quotation-without-the-gerber-file",
+     "mode": "html"
+    },
+    {
+     "key": "faq-general-what-happens-if-the-board-are-is-not-successfully-generated",
+     "url": "https://www.lioncircuits.com/faq/general/what-happens-if-the-board-are-is-not-successfully-generated",
+     "mode": "html"
+    },
+    {
+     "key": "faq-general-what-is-the-expected-lead-time",
+     "url": "https://www.lioncircuits.com/faq/general/what-is-the-expected-lead-time",
+     "mode": "html"
+    },
+    {
+     "key": "faq-general-what-is-standard-service",
+     "url": "https://www.lioncircuits.com/faq/general/what-is-standard-service",
+     "mode": "html"
+    },
+    {
+     "key": "faq-general-what-is-the-timeline-for-standard-service",
+     "url": "https://www.lioncircuits.com/faq/general/what-is-the-timeline-for-standard-service",
+     "mode": "html"
+    },
+    {
+     "key": "faq-general-can-we-order-more-than-100-units-using-standard-service",
+     "url": "https://www.lioncircuits.com/faq/general/can-we-order-more-than-100-units-using-standard-service",
+     "mode": "html"
+    },
+    {
+     "key": "faq-general-what-is-rush-service",
+     "url": "https://www.lioncircuits.com/faq/general/what-is-rush-service",
+     "mode": "html"
+    },
+    {
+     "key": "faq-general-do-you-support-assembly",
+     "url": "https://www.lioncircuits.com/faq/general/do-you-support-assembly",
+     "mode": "html"
+    },
+    {
+     "key": "faq-general-can-you-help-us-in-sourcing-electronic-components",
+     "url": "https://www.lioncircuits.com/faq/general/can-you-help-us-in-sourcing-electronic-components",
+     "mode": "html"
+    },
+    {
+     "key": "faq-general-do-you-support-in-designing-a-pcb",
+     "url": "https://www.lioncircuits.com/faq/general/do-you-support-in-designing-a-PCB",
+     "mode": "html"
+    },
+    {
+     "key": "faq-general-what-is-mii-service",
+     "url": "https://www.lioncircuits.com/faq/general/what-is-Mii-Service",
+     "mode": "html"
+    },
+    {
+     "key": "faq-pcb-fab-can-you-help-panalize-the-pcb-for-bulk-orders",
+     "url": "https://www.lioncircuits.com/faq/pcb-fab/can-you-help-panalize-the-pcb-for-bulk-orders",
+     "mode": "html"
+    },
+    {
+     "key": "faq-pcb-fab-why-should-the-minimum-annular-ring-size-be-025-mm-for-throu",
+     "url": "https://www.lioncircuits.com/faq/pcb-fab/why-should-the-minimum-annular-ring-size-be-025-mm-for-through-holes",
+     "mode": "html"
+    },
+    {
+     "key": "faq-pcb-fab-why-should-the-annular-ring-be-0-15-for-via-holes-and-the-vi",
+     "url": "https://www.lioncircuits.com/faq/pcb-fab/why-should-the-annular-ring-be-0_15-for-via-holes-and-the-via-holes-be-a-minimum-of-0_4-mm",
+     "mode": "html"
+    },
+    {
+     "key": "faq-pcb-fab-what-is-v-groove-v-cut-or-scoring",
+     "url": "https://www.lioncircuits.com/faq/pcb-fab/what-is-v-groove(v-cut-or-scoring)",
+     "mode": "html"
+    },
+    {
+     "key": "faq-pcb-assembly-what-type-pcbs-do-you-assemble",
+     "url": "https://www.lioncircuits.com/faq/pcb-assembly/what-type-pcbs-do-you-assemble",
+     "mode": "html"
+    },
+    {
+     "key": "faq-pcb-assembly-what-is-manual-assembly",
+     "url": "https://www.lioncircuits.com/faq/pcb-assembly/what-is-manual-assembly",
+     "mode": "html"
+    },
+    {
+     "key": "faq-pcb-assembly-what-is-automatic-assembly",
+     "url": "https://www.lioncircuits.com/faq/pcb-assembly/what-is-automatic-assembly",
+     "mode": "html"
+    },
+    {
+     "key": "faq-pcb-assembly-do-you-offer-rohs-compliant-assemblies",
+     "url": "https://www.lioncircuits.com/faq/pcb-assembly/do-you-offer-rohs-compliant-assemblies",
+     "mode": "html"
+    },
+    {
+     "key": "faq-pcb-assembly-how-long-do-you-take-for-assembly",
+     "url": "https://www.lioncircuits.com/faq/pcb-assembly/how-long-do-you-take-for-assembly",
+     "mode": "html"
+    },
+    {
+     "key": "faq-pcb-assembly-do-you-accept-the-components-supplied-by-customer-themselves",
+     "url": "https://www.lioncircuits.com/faq/pcb-assembly/do-you-accept-the-components-supplied-by-customer-themselves",
+     "mode": "html"
+    },
+    {
+     "key": "faq-pcb-assembly-do-you-support-bga-component-assembly",
+     "url": "https://www.lioncircuits.com/faq/pcb-assembly/do-you-support-bga-component-assembly",
+     "mode": "html"
+    },
+    {
+     "key": "faq-pcb-assembly-can-you-produce-and-provide-smt-stencil",
+     "url": "https://www.lioncircuits.com/faq/pcb-assembly/can-you-produce-and-provide-smt-stencil",
+     "mode": "html"
+    },
+    {
+     "key": "faq-pcb-assembly-what-are-the-different-assembly-inspection-services-provided",
+     "url": "https://www.lioncircuits.com/faq/pcb-assembly/what-are-the-different-assembly-inspection-services-provided-by-lion-circuits",
+     "mode": "html"
+    },
+    {
+     "key": "faq-pcb-assembly-what-are-the-different-testing-services-provided-by-you",
+     "url": "https://www.lioncircuits.com/faq/pcb-assembly/what-are-the-different-testing-services-provided-by-you",
+     "mode": "html"
+    },
+    {
+     "key": "faq-pcb-assembly-will-every-pcba-be-tested-before-shipping",
+     "url": "https://www.lioncircuits.com/faq/pcb-assembly/will-every-pcba-be-tested-before-shipping",
+     "mode": "html"
+    },
+    {
+     "key": "faq-pcb-assembly-what-is-a-smt-stencil-and-why-is-it-needed-for-assembly",
+     "url": "https://www.lioncircuits.com/faq/pcb-assembly/what-is-a-smt-stencil-and-why-is-it-needed-for-assembly",
+     "mode": "html"
+    },
+    {
+     "key": "faq-pcb-assembly-can-we-reuse-framed-stencil-for-future-orders",
+     "url": "https://www.lioncircuits.com/faq/pcb-assembly/can-we-reuse-framed-stencil-for-future-orders",
+     "mode": "html"
+    },
+    {
+     "key": "faq-pcb-assembly-can-i-place-an-order-for-a-stencil-only",
+     "url": "https://www.lioncircuits.com/faq/pcb-assembly/can-I-place-an-order-for-a-stencil-only",
+     "mode": "html"
+    },
+    {
+     "key": "faq-pcb-assembly-why-should-i-panelise-my-pcbs-for-assembly",
+     "url": "https://www.lioncircuits.com/faq/pcb-assembly/why-should-I-panelise-my-PCBs-for-assembly",
+     "mode": "html"
+    },
+    {
+     "key": "faq-pcb-assembly-what-files-do-i-need-to-provide-for-an-assembly-order",
+     "url": "https://www.lioncircuits.com/faq/pcb-assembly/what-files-do-I-need-to-provide-for-an-assembly-order",
+     "mode": "html"
+    },
+    {
+     "key": "faq-component-sourcing-can-you-help-me-source-electronic-components",
+     "url": "https://www.lioncircuits.com/faq/component-sourcing/can-you-help-me-source-electronic-components",
+     "mode": "html"
+    },
+    {
+     "key": "faq-component-sourcing-how-to-get-a-quote-for-components-sourcing",
+     "url": "https://www.lioncircuits.com/faq/component-sourcing/how-to-get-a-quote-for-components-sourcing",
+     "mode": "html"
+    },
+    {
+     "key": "faq-component-sourcing-how-do-you-source-components",
+     "url": "https://www.lioncircuits.com/faq/component-sourcing/how-do-you-source-components",
+     "mode": "html"
+    },
+    {
+     "key": "faq-component-sourcing-where-do-your-source-your-components-from",
+     "url": "https://www.lioncircuits.com/faq/component-sourcing/where-do-your-source-your-components-from",
+     "mode": "html"
+    },
+    {
+     "key": "faq-component-sourcing-how-long-will-it-take-for-you-to-procure-the-components-and",
+     "url": "https://www.lioncircuits.com/faq/component-sourcing/how-long-will-it-take-for-you-to-procure-the-components-and-begin-the-assembly",
+     "mode": "html"
+    },
+    {
+     "key": "faq-component-sourcing-should-i-supply-the-components-in-reel-tray-or-cut-tapes",
+     "url": "https://www.lioncircuits.com/faq/component-sourcing/should-i-supply-the-components-in-reel-tray-or-cut-tapes",
+     "mode": "html"
+    },
+    {
+     "key": "faq-component-sourcing-will-you-ship-the-unused-components-to-us",
+     "url": "https://www.lioncircuits.com/faq/component-sourcing/will-you-ship-the-unused-components-to-us",
+     "mode": "html"
+    },
+    {
+     "key": "faq-component-sourcing-how-do-you-ensure-the-delivery-is-done-sooner-and-the-durabi",
+     "url": "https://www.lioncircuits.com/faq/component-sourcing/how-do-you-ensure-the-delivery-is-done-sooner-and-the-durability-of-components-procured",
+     "mode": "html"
+    },
+    {
+     "key": "faq-component-sourcing-what-is-bom-scrub",
+     "url": "https://www.lioncircuits.com/faq/component-sourcing/what-is-BOM-Scrub",
+     "mode": "html"
+    },
+    {
+     "key": "faq-component-sourcing-how-will-bom-scrub-help-me",
+     "url": "https://www.lioncircuits.com/faq/component-sourcing/how-will-BOM-Scrub-help-me",
+     "mode": "html"
+    },
+    {
+     "key": "faq-component-sourcing-can-i-ship-the-components-directly-to-you-from-the-vendor",
+     "url": "https://www.lioncircuits.com/faq/component-sourcing/can-I-ship-the-components-directly-to-you-from-the-vendor",
+     "mode": "html"
+    }
+   ],
+   "location": "Bengaluru, Karnataka",
+   "speciality": "Online PCB fab & assembly: rigid 2–12 layer PCBs, SMT/THT/BGA assembly, component sourcing, turnkey PCBA. ISO 9001:2015. 5 boards from ₹799 (5–6 days).",
+   "vendorList": {
+    "row": 15,
+    "sourceOfRecord": "Provided by Cadlete (original sample list)",
+    "confidence": "Given by Cadlete; Original sample entry"
+   }
+  },
+  {
+   "id": "as-r-circuits",
+   "name": "AS&R Circuits India Pvt. Ltd.",
+   "website": "https://ascrpcb.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Ahmedabad, Gujarat",
+   "speciality": "Joint venture of American Standard Circuits Inc. (ASC, USA, est. 1988) and Ronak Circuits Pvt. Ltd. (RCPL). Core strengths: RF / Microwave, Flex, Rigid-Flex and Metal-backed PCBs.",
+   "vendorList": {
+    "row": 1,
+    "sourceOfRecord": "Provided by Cadlete (original sample list)",
+    "confidence": "Given by Cadlete; Original sample entry"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": []
+  },
+  {
+   "id": "megabytes-circuit",
+   "name": "Megabytes Circuit Systems",
+   "website": "https://megabytecircuit.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Gujarat",
+   "speciality": "Prototype to full-scale production at their Gujarat facility. Single-sided, double-sided and multilayer PCBs.",
+   "vendorList": {
+    "row": 2,
+    "sourceOfRecord": "Provided by Cadlete (original sample list)",
+    "confidence": "Given by Cadlete; Original sample entry"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": []
+  },
+  {
+   "id": "acme-circuits",
+   "name": "Acme Circuits",
+   "website": "https://acmecircuit.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Ahmedabad, Gujarat",
+   "speciality": "Design, engineering & ECMS. PCB layout, fabrication (single/double/multilayer, metal-clad, flex), turnkey assembly, box build, stencils.",
+   "vendorList": {
+    "row": 3,
+    "sourceOfRecord": "Provided by Cadlete (original sample list) + IM profile + sample",
+    "confidence": "Given by Cadlete; Original sample entry; est.2005; Sneh Pandya"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": []
+  },
+  {
+   "id": "pcb-power",
+   "name": "PCB Power",
+   "website": "https://pcbpower.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Ahmedabad, Gujarat",
+   "speciality": "Rigid & flex fabrication, assembly + component sourcing; established shop with impedance-controlled builds.",
+   "vendorList": {
+    "row": 4,
+    "sourceOfRecord": "Provided by Cadlete (original sample list) + pcbpower.com/contact-us (phone); EFY 2010 / 2012 lists (email)",
+    "confidence": "Given by Cadlete; Original sample entry; Phone current from site; emails from 2010-12 trade lists - verify"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": []
+  },
+  {
+   "id": "vinrox",
+   "name": "Vinrox Technologies LLP",
+   "website": "https://vinrox.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Vadodara (Makarpura GIDC), Gujarat",
+   "speciality": "EMS: rigid, multilayer & rigid-flex PCBs; SMT / through-hole / turnkey assembly; box build, conformal coating, wire harnessing.",
+   "vendorList": {
+    "row": 5,
+    "sourceOfRecord": "Provided by Cadlete (original sample list)",
+    "confidence": "Given by Cadlete; Original sample entry"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": []
+  },
+  {
+   "id": "aaraavi-circuit",
+   "name": "Aaraavi Circuit",
+   "website": "https://www.aaraavicircuit.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Gandhinagar, Gujarat",
+   "speciality": "Single, double & multilayer PCBs, aluminium-clad / metal-core LED PCBs; PCB design, assembly & testing.",
+   "vendorList": {
+    "row": 6,
+    "sourceOfRecord": "Provided by Cadlete (original sample list) + IM profile + sample",
+    "confidence": "Given by Cadlete; Original sample entry; Mukesh Patel; est.2016; trader on IM"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "circuitwala",
+   "name": "Circuitwala",
+   "website": "https://circuitwala.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Gandhinagar (Electronics GIDC), Gujarat",
+   "speciality": "PCB manufacturer focused on prototypes and quick-turnaround orders; expanding multilayer capability.",
+   "vendorList": {
+    "row": 7,
+    "sourceOfRecord": "Provided by Cadlete (original sample list)",
+    "confidence": "Given by Cadlete; Original sample entry"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": []
+  },
+  {
+   "id": "metro-electronics",
+   "name": "Metro Electronics",
+   "website": "https://bestpcbonline.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Gandhinagar, Gujarat",
+   "speciality": "FR4 single/double-sided, metal-core PCBs, bare PCBs, PCB assembly from Gerber.",
+   "vendorList": {
+    "row": 8,
+    "sourceOfRecord": "Provided by Cadlete (original sample list) + IM profile + sample",
+    "confidence": "Given by Cadlete; Original sample entry; Pradip Chikorde; est.2014"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": []
+  },
+  {
+   "id": "pcb-zone",
+   "name": "PCB Zone",
+   "website": "https://pcbzone.in",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "",
+   "speciality": "",
+   "vendorList": {
+    "row": 9,
+    "sourceOfRecord": "Provided by Cadlete (original sample list)",
+    "confidence": "Given by Cadlete; Original sample entry"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "quantum-pcb-tech",
+   "name": "Quantum PCB Tech",
+   "website": "https://quantumpcbtech.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "",
+   "speciality": "",
+   "vendorList": {
+    "row": 10,
+    "sourceOfRecord": "Provided by Cadlete (original sample list)",
+    "confidence": "Given by Cadlete; Original sample entry"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "alica",
+   "name": "Alica Technologies",
+   "website": "https://alicatechnologies.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "",
+   "speciality": "",
+   "vendorList": {
+    "row": 11,
+    "sourceOfRecord": "Provided by Cadlete (original sample list)",
+    "confidence": "Given by Cadlete; Original sample entry"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "smtech-electronics",
+   "name": "SMTech Electronics",
+   "website": null,
+   "basis": "website",
+   "siteKind": "none",
+   "location": "",
+   "speciality": "",
+   "vendorList": {
+    "row": 12,
+    "sourceOfRecord": "Provided by Cadlete (original sample list)",
+    "confidence": "Given by Cadlete; Original sample entry"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "touchlink-pcb",
+   "name": "Touchlink PCB Pvt. Ltd.",
+   "website": "https://touchlinkpcb.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Gandhinagar, Gujarat",
+   "speciality": "Single/double-sided, prototype, metal-core & aluminium LED PCBs; PCB design, fabrication, assembly, CAM and stencils (est. 2015).",
+   "vendorList": {
+    "row": 14,
+    "sourceOfRecord": "Provided by Cadlete (original sample list) + IM profile + sample",
+    "confidence": "Given by Cadlete; Original sample entry; est.2015"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "prime-circuits",
+   "name": "Prime Circuits",
+   "website": "https://indiamart.com/prime-circuits",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Navi Mumbai, Maharashtra",
+   "speciality": "Single, double-sided, multilayer & LED PCBs.",
+   "vendorList": {
+    "row": 16,
+    "sourceOfRecord": "Provided by Cadlete (original sample list) + IM profile + sample",
+    "confidence": "Given by Cadlete; Original sample entry; est.2016; Abhijeet Deshmukh"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "amara-raja-electronics",
+   "name": "Amara Raja Electronics Ltd",
+   "website": "https://www.amararajaelectronics.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Tirupati, Andhra Pradesh",
+   "speciality": "Contract manufacturing/EMS: HUPS, inverters, defence, automotive, power electronics. (EMS)",
+   "vendorList": {
+    "row": 17,
+    "sourceOfRecord": "EFY Top-10 EMS list",
+    "confidence": "Low-Medium: verify before outreach; Contact from trade list - verify"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "ascirt-electronics",
+   "name": "Ascirt Electronics",
+   "website": "https://indiamart.com/ascirtelectronics",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "New Delhi, Delhi",
+   "speciality": "PCB design, embedded/firmware, reverse engineering, prototyping, PCB assembly, IoT. (Design + assembly)",
+   "vendorList": {
+    "row": 18,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2024"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "bcc-fuba",
+   "name": "BCC Fuba India Ltd",
+   "website": "https://bccfuba.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "New Delhi, Delhi",
+   "speciality": "HDI/microvia multilayer, single & double-sided PCBs; plant at Nalagarh, Himachal Pradesh. (Manufacturer)",
+   "vendorList": {
+    "row": 19,
+    "sourceOfRecord": "EFY 2010 list",
+    "confidence": "Low-Medium: verify before outreach; 2010 data (vsnl.com email likely stale) - verify"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": []
+  },
+  {
+   "id": "c-l-electronics",
+   "name": "C.L. Electronics",
+   "website": "https://indiamart.com/srelelectronics",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "New Delhi, Delhi",
+   "speciality": "Single-side, LED aluminium & driver PCBs, BMS boards.",
+   "vendorList": {
+    "row": 20,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2017; est.2002; V Loganathan"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "disha-elektronics",
+   "name": "Disha Elektronics",
+   "website": "https://dishaelektronics.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "New Delhi, Delhi",
+   "speciality": "Trader: single/double-sided, metal-core & multilayer bare PCBs.",
+   "vendorList": {
+    "row": 21,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.1997; Praamod Oberoi"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "elin-electronics",
+   "name": "Elin Electronics Ltd",
+   "website": "https://elinindia.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "New Delhi, Delhi",
+   "speciality": "EMS: audio, small appliances, plastics/rubber parts, LED lighting. (EMS)",
+   "vendorList": {
+    "row": 22,
+    "sourceOfRecord": "EFY Top-10 EMS list",
+    "confidence": "Low-Medium: verify before outreach; Contact from trade list - verify"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": []
+  },
+  {
+   "id": "pg-electroplast-pg-group",
+   "name": "PG Electroplast (PG Group)",
+   "website": "https://pgel.in",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "New Delhi, Delhi",
+   "speciality": "EMS, plastic moulding, tool room; consumer electronics, automotive, lighting. (EMS)",
+   "vendorList": {
+    "row": 23,
+    "sourceOfRecord": "EFY Top-10 EMS list",
+    "confidence": "Low-Medium: verify before outreach; Contact from trade list - verify"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": []
+  },
+  {
+   "id": "ru-technologies",
+   "name": "RU Technologies",
+   "website": "https://rutechnologies.in",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "New Delhi, Delhi",
+   "speciality": "PCB assembly, laptop/AC adapters, DC power supplies, laser marking. (Mfr/EMS)",
+   "vendorList": {
+    "row": 24,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2010; Ujjwal Thapar"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": []
+  },
+  {
+   "id": "s-g-technologies",
+   "name": "S G Technologies",
+   "website": "https://sgtechnologiesindia.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "New Delhi, Delhi",
+   "speciality": "PCB assembly, double-sided PCB, wave soldering, SMD LED TV power supplies, LED drivers.",
+   "vendorList": {
+    "row": 25,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2000; Gaurav Garg"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": []
+  },
+  {
+   "id": "supreme-circuits",
+   "name": "Supreme Circuits",
+   "website": "https://www.supremecircuits.in",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Okhla Phase-I, New Delhi, Delhi",
+   "speciality": "Single/double-sided, multilayer & metal-core PCBs; CNC drilling, CAD/CAM, bare-board testing; ISO 9001.",
+   "vendorList": {
+    "row": 26,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; K V Sood"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "aster-electronics",
+   "name": "Aster Electronics",
+   "website": "https://asterelectronics.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Ahmedabad, Gujarat",
+   "speciality": "Single-sided FR1/FR4 & double-sided PCBs, metal-core PCBs, PCB reverse engineering, Gerber services.",
+   "vendorList": {
+    "row": 27,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.1997"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "eljos",
+   "name": "Eljos",
+   "website": "https://www.eljoselectronics.org",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Ahmedabad, Gujarat",
+   "speciality": "Embedded product development, PCB design & development, OEM manufacturing.",
+   "vendorList": {
+    "row": 28,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Devesh Ramani; T Laheri"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "epsilon-electronics",
+   "name": "Epsilon Electronics",
+   "website": "https://www.epsilonelectronics.in",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Ahmedabad, Gujarat",
+   "speciality": "Multilayer PCB assembly, PCB design, electronics contract manufacturing, turnkey, box build.",
+   "vendorList": {
+    "row": 29,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Hardik Patel; est.2012"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "mefron",
+   "name": "Mefron Technologies (India) Pvt Ltd",
+   "website": "https://www.mefron.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Ahmedabad, Gujarat",
+   "speciality": "Contract manufacturing/EMS: PCB assembly, plastic injection moulding, wire harness, sheet metal.",
+   "vendorList": {
+    "row": 30,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Gaurav Gorse"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "montronics-electronics",
+   "name": "Montronics Electronics",
+   "website": "https://indiamart.com/montronicselectronics",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Ahmedabad, Gujarat",
+   "speciality": "Membrane/flexible PCBs, membrane keypads, PCB design services.",
+   "vendorList": {
+    "row": 31,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Maulin Nanavati"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "om-circuit-system",
+   "name": "Om Circuit System",
+   "website": "https://indiamart.com/omcircuitsystem",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Ahmedabad, Gujarat",
+   "speciality": "Aluminium, LED, double-sided, metal-core & flexible LED PCBs.",
+   "vendorList": {
+    "row": 32,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2014; Vikas Savaliya"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "quantum",
+   "name": "Quantum Technologies",
+   "website": "https://quantumpcbtech.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Ahmedabad, Gujarat",
+   "speciality": "EMS: SMT, PCB assembly, layout design, wave soldering, testing.",
+   "vendorList": {
+    "row": 33,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Milan Patel"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "vikin-electronics",
+   "name": "Vikin Electronics Pvt Ltd",
+   "website": "https://vikinelectronics.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Ahmedabad, Gujarat",
+   "speciality": "PCB assembly services: through-hole & SMT.",
+   "vendorList": {
+    "row": 34,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Nipun Agrawal"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "ozonio",
+   "name": "Ozonio Technologies",
+   "website": "https://indiamart.com/eltech-systems",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Chhatral (Gandhinagar), Gujarat",
+   "speciality": "Single-sided & multilayer PCBs; PCB design & assembly; wire harness.",
+   "vendorList": {
+    "row": 35,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Ketan Thakor; est.2014"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "apselon",
+   "name": "Apselon Technology Pvt Ltd",
+   "website": "https://www.apselon.in",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Dehgam (Gandhinagar), Gujarat",
+   "speciality": "Single/double-sided FR4, MCPCB, SMPS/LED-driver PCBs; prototype to bulk; electrical testing.",
+   "vendorList": {
+    "row": 36,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Hitesh Patel; est.2021"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "genus-electrotech",
+   "name": "Genus Electrotech Ltd",
+   "website": "https://genuselectrotech.co.in",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Gandhidham, Gujarat",
+   "speciality": "Single/double-sided PCBs, metal-core, total EMS. (Manufacturer)",
+   "vendorList": {
+    "row": 37,
+    "sourceOfRecord": "EFY 2010 list",
+    "confidence": "Low-Medium: verify before outreach; 2010 data - verify"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": []
+  },
+  {
+   "id": "a-d-technology",
+   "name": "A & D Technology",
+   "website": "https://indiamart.com/aanddtechnology",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Gandhinagar, Gujarat",
+   "speciality": "Aluminium-base LED PCB, metal-core PCB, FR4 PCB.",
+   "vendorList": {
+    "row": 38,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2013; Akash Patel"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "a-d-circuit",
+   "name": "A D Circuit",
+   "website": "https://indiamart.com/adcircuit",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Gandhinagar, Gujarat",
+   "speciality": "LED flood-light, zatka, display & tube-light PCBs.",
+   "vendorList": {
+    "row": 39,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Dasharathji Thakor; est.2018"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "a7-circuit",
+   "name": "A7 Circuit",
+   "website": "https://a7circuit.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Gandhinagar, Gujarat",
+   "speciality": "Single/double-sided, multilayer, FR4, CEM1, aluminium MCPCB; design, assembly; quick-turn (8-24 hr).",
+   "vendorList": {
+    "row": 40,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; contact N Chavda"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": []
+  },
+  {
+   "id": "ace-circuits",
+   "name": "Ace Circuits Pvt Ltd",
+   "website": null,
+   "basis": "website",
+   "siteKind": "none",
+   "location": "Gandhinagar, Gujarat",
+   "speciality": "Double-sided, flexible, single-sided & rigid PCBs; telecom, medical, industrial. (Manufacturer)",
+   "vendorList": {
+    "row": 41,
+    "sourceOfRecord": "EFY 2012 list",
+    "confidence": "Low-Medium: verify before outreach; City inferred from phone exchange; 2012 data"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "blg-electronics",
+   "name": "BLG Electronics Ltd",
+   "website": "https://blgpcb.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Gandhinagar, Gujarat",
+   "speciality": "Single/double-sided & multilayer RoHS PCBs; telecom, consumer. (Manufacturer)",
+   "vendorList": {
+    "row": 42,
+    "sourceOfRecord": "EFY 2010 / 2012 lists",
+    "confidence": "Low-Medium: verify before outreach; Phone in source incomplete - omitted"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": []
+  },
+  {
+   "id": "chain-electronics",
+   "name": "Chain Electronics Private Limited",
+   "website": "https://indiamart.com/chainelectronics",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Gandhinagar, Gujarat",
+   "speciality": "Flexible & rigid PCBs, membrane switches.",
+   "vendorList": {
+    "row": 43,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.1985; Ramesh Savla"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "dhanraj-electronics",
+   "name": "Dhanraj Electronics",
+   "website": "https://indiamart.com/dhanrajelectronics",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Gandhinagar, Gujarat",
+   "speciality": "Single-sided & metal PCBs, LED bar PCBs.",
+   "vendorList": {
+    "row": 44,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Mehboob Gori"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "fine-trak",
+   "name": "Fine Trak Systems",
+   "website": "https://www.finetraksystems.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Gandhinagar, Gujarat",
+   "speciality": "Double-side, flexible, metal-core, LED-driver PCBs; EMS; in-house design support.",
+   "vendorList": {
+    "row": 45,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.1988; Vishesh Gandhi"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "jagat-rf",
+   "name": "Jagat RF Solutions India Private Limited",
+   "website": "https://jagatrfs.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Gandhinagar, Gujarat",
+   "speciality": "RF/microwave PCBs (Taconic), Hi-Flex boards, rigid boards, RF antennas.",
+   "vendorList": {
+    "row": 46,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Ketan Patel"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "jainam-electronics",
+   "name": "Jainam Electronics",
+   "website": "https://indiamart.com/jainam-electronicsgandhinagar",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Gandhinagar, Gujarat",
+   "speciality": "Aluminium, double-sided, multilayer & flexible PCBs; PCB job work.",
+   "vendorList": {
+    "row": 47,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Ajay Kumar Rambhia"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "jayant-circuits",
+   "name": "Jayant Circuits",
+   "website": "https://indiamart.com/jayant-circuits",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Gandhinagar, Gujarat",
+   "speciality": "Double-sided, non-PTH, metal-core & rigid-flex PCBs.",
+   "vendorList": {
+    "row": 48,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Kaushik Patel"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "layer-tech-trader",
+   "name": "Layer Tech Trader",
+   "website": "https://www.layertechno.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Gandhinagar, Gujarat",
+   "speciality": "PCB assembly (SMT, THT), MCPCB/IMS PCBs, rapid prototyping, PCB design.",
+   "vendorList": {
+    "row": 49,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Vatsal Jethva"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "lunar-electronics",
+   "name": "Lunar Electronics",
+   "website": "https://www.lunarelectronics.in",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Gandhinagar, Gujarat",
+   "speciality": "PCB & SMT assembly, relays, SMPS, prototype jigs.",
+   "vendorList": {
+    "row": 50,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.1997; Nitesh Patel"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "master-electronics",
+   "name": "Master Electronics",
+   "website": "https://indiamart.com/masterelectronics-gandhinagar",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Gandhinagar, Gujarat",
+   "speciality": "Double-side PCB soldering, LED driver assembly, solar charge-controller PCBs.",
+   "vendorList": {
+    "row": 51,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Jitu Patel; est.2018"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "ocean-electro-assemble-service",
+   "name": "Ocean Electro Assemble Service",
+   "website": "https://oceanelectroassemble.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Gandhinagar, Gujarat",
+   "speciality": "SMT PCB assembly, reflow, pick-and-place, stencils, prototyping, turnkey box-build.",
+   "vendorList": {
+    "row": 52,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Kiran Singh"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "pcb-globe",
+   "name": "PCB Globe (India) Pvt Ltd",
+   "website": "https://pcbglobe.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Gandhinagar, Gujarat",
+   "speciality": "Single/double-sided, metal-core, LED, ceramic PCBs; design, fabrication, assembly, stencils, prototypes.",
+   "vendorList": {
+    "row": 53,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2015; Dhaval Sheth"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "print-well-pcb",
+   "name": "Print Well PCB",
+   "website": "https://www.printwellpcb.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Gandhinagar, Gujarat",
+   "speciality": "Single/double-sided PTH & non-PTH PCBs, LED PCBs, PCB design & fabrication.",
+   "vendorList": {
+    "row": 54,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Bharat Patel; est.2010"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "r-n-d-circuits",
+   "name": "R.N.D Circuits",
+   "website": "https://indiamart.com/rnd-circuits",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Gandhinagar, Gujarat",
+   "speciality": "Single/double-side PCBs, raw PCB sheet.",
+   "vendorList": {
+    "row": 55,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Himanshu Maheriya"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "reeyaa-circuit-and-electronics-opc",
+   "name": "Reeyaa Circuit And Electronics (OPC) Pvt Ltd",
+   "website": "https://app.reeyaacircuit.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Gandhinagar, Gujarat",
+   "speciality": "Single/double-sided & multilayer PCB fabrication, design, reverse engineering, SMT/THT assembly.",
+   "vendorList": {
+    "row": 56,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; J Namera"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": []
+  },
+  {
+   "id": "ronak-circuits",
+   "name": "Ronak Circuits Private Limited",
+   "website": "https://ronakcircuits.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Gandhinagar, Gujarat",
+   "speciality": "Metal-core PCB, flexible PCB, metal LED core PCB, cable assembly, PCB CAD services.",
+   "vendorList": {
+    "row": 57,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2012; Mahesh Rawal"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "rutav-engitronic",
+   "name": "Rutav Engitronic Systems",
+   "website": "https://www.rutav.in",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Gandhinagar, Gujarat",
+   "speciality": "LED lights & drivers; PCB assembly services.",
+   "vendorList": {
+    "row": 58,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.1998"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "s-b-electronics",
+   "name": "S B Electronics",
+   "website": "https://www.sbelectronics.co.in",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Gandhinagar, Gujarat",
+   "speciality": "Single/double-sided, flexible & aluminium PCBs; PCB artwork, assembly & testing.",
+   "vendorList": {
+    "row": 59,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Santosh Muley"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "sun-circuit",
+   "name": "Sun Circuit",
+   "website": "http://suncircuit.co.in",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Gandhinagar, Gujarat",
+   "speciality": "Single-side FR4 & metal-core PCBs, PCB assembly, PCB design & CAM, prototypes.",
+   "vendorList": {
+    "row": 60,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2019; Parth Patel"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "techno-advance",
+   "name": "Techno Advance Systems",
+   "website": "https://www.technoadvance.co.in",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Gandhinagar, Gujarat",
+   "speciality": "PCB assembly, SMT/SMD reflow, wave soldering, 4/6-layer assembly, box building.",
+   "vendorList": {
+    "row": 61,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2012"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "tithi-electronics",
+   "name": "Tithi Electronics",
+   "website": "https://indiamart.com/tithielectronics",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Gandhinagar, Gujarat",
+   "speciality": "Single/double-sided FR4, metal-core & prototype PCBs, PCB assembly.",
+   "vendorList": {
+    "row": 62,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2025; Rohit Patel"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "vishva-tech",
+   "name": "Vishva Tech",
+   "website": "https://vishvapcb.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Gandhinagar, Gujarat",
+   "speciality": "PCBs: aluminium MCPCB, LED, single/double-sided; PCB assembling.",
+   "vendorList": {
+    "row": 63,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Bhargav Patel"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": []
+  },
+  {
+   "id": "zenitic-pcb",
+   "name": "Zenitic PCB",
+   "website": "https://www.zeniticpcb.in",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Gandhinagar, Gujarat",
+   "speciality": "PCB manufacturing (single/double-sided, metal core, aluminium); SMT/THT assembly.",
+   "vendorList": {
+    "row": 64,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; IM line; Vandana Raut proprietor"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "saica-electronics",
+   "name": "Saica Electronics",
+   "website": "https://www.saicaelectronics.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Makarpura, Vadodara, Gujarat",
+   "speciality": "PCB; through-hole & SMT PCB assembly; EMS; multilayer PCB assembly.",
+   "vendorList": {
+    "row": 65,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Ketan Varma"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "uma-circuit",
+   "name": "Uma Circuit",
+   "website": "https://indiamart.com/uma-pcb",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Morbi, Gujarat",
+   "speciality": "Single-sided & copper PCBs.",
+   "vendorList": {
+    "row": 66,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; owner Sagar"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "circuit-node",
+   "name": "Circuit Node Technologies",
+   "website": "https://www.circuitnode.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Rajkot, Gujarat",
+   "speciality": "Aluminium, single-sided & double-sided PCBs.",
+   "vendorList": {
+    "row": 67,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Keval Bhut; est.2017"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "rapid-circuit",
+   "name": "Rapid Circuit",
+   "website": "https://www.rapidcircuit.in",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Rajkot, Gujarat",
+   "speciality": "Single/double-sided PCB manufacturing (CEM-1, CEM-3), PCB design, cloning/reverse engineering.",
+   "vendorList": {
+    "row": 68,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; IM line; est.2017; Ankur Gajipara"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "unique-pcb-solution",
+   "name": "Unique PCB Solution",
+   "website": "https://uniquepcb.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Rajkot, Gujarat",
+   "speciality": "PCB design, CAD/CAM, multilayer/double-sided/flexible boards, prototyping.",
+   "vendorList": {
+    "row": 69,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; A Devaliya"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "meena-circuits",
+   "name": "Meena Circuits Pvt Ltd",
+   "website": "https://meenacircuits.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Savli (Vadodara), Gujarat",
+   "speciality": "Single/double-sided & multilayer PCBs (FR4, Rogers, Teflon); automotive, defence, aerospace, medical. (Manufacturer)",
+   "vendorList": {
+    "row": 70,
+    "sourceOfRecord": "EFY 2010 / 2012 lists; indiamart.com/meenacircuits-savli",
+    "confidence": "Low-Medium: verify before outreach; 2010-12 data - verify"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": []
+  },
+  {
+   "id": "advance-circuit",
+   "name": "Advance Circuit",
+   "website": "https://indiamart.com/advancecircuit",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Surat, Gujarat",
+   "speciality": "Single/double-sided & aluminium PCBs, LED PCBs, membrane keypads, PCB assembly.",
+   "vendorList": {
+    "row": 71,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Subhash Patel; est.2018"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "aptel-circuit",
+   "name": "Aptel Circuit",
+   "website": "https://www.aptelcircuit.in",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Surat, Gujarat",
+   "speciality": "Aluminium/MCPCB, LED flood-light PCBs, PCB assembly, PCB design.",
+   "vendorList": {
+    "row": 72,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Mayur Kamani; est.2017"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "efficacious-circuits",
+   "name": "Efficacious Circuits LLP",
+   "website": "https://indiamart.com/company/223415836",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Surat, Gujarat",
+   "speciality": "PCB manufacturing, PCB assembly, contract manufacturing, aluminium & multilayer PCB design.",
+   "vendorList": {
+    "row": 73,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Sarin Desai"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "hi-tech-printed-circuits",
+   "name": "Hi-Tech Printed Circuits",
+   "website": "https://indiamart.com/hitechprintedcircuits",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Surat, Gujarat",
+   "speciality": "LED, metal-core, copper-core, single/double-sided PCBs.",
+   "vendorList": {
+    "row": 74,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Mehul Kalathiya; est.2001"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "smart-track-circuit-manufacturing",
+   "name": "Smart Track Circuit Manufacturing",
+   "website": "https://indiamart.com/smart-trackcircuit-manufacturing",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Surat, Gujarat",
+   "speciality": "Multilayer, double & single-sided PCBs.",
+   "vendorList": {
+    "row": 75,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Raju Limbasiya; est.2016"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "allnyx",
+   "name": "Allnyx Technologies LLP",
+   "website": "https://allnyx.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Vadodara, Gujarat",
+   "speciality": "PCBs, cable assemblies, box build turnkey, PCB design, prototyping, sheet metal, injection mould.",
+   "vendorList": {
+    "row": 76,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "analog",
+   "name": "Analog Technologies",
+   "website": "https://analog-technologies.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Vadodara, Gujarat",
+   "speciality": "Single, double & multilayer PCBs, aluminium MCPCB, LED lights.",
+   "vendorList": {
+    "row": 77,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Jaimin Kothari"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "caelum-electronics",
+   "name": "Caelum Electronics",
+   "website": "https://www.caelumelectronics.co.in",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Vadodara, Gujarat",
+   "speciality": "Single/double-sided, multilayer, metal-clad, ENIG, Teflon PCBs; PCB design.",
+   "vendorList": {
+    "row": 78,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Heena Gelot; trader/distributor"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "fine-circuits-and-components",
+   "name": "Fine Circuits And Components",
+   "website": "https://indiamart.com/finelinecircuit-co",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Vadodara, Gujarat",
+   "speciality": "100% EOU PCB exporter: double-sided, metal-clad, multilayer (up to 6/8 layers).",
+   "vendorList": {
+    "row": 79,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Kushal Patel MD"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "fineline-circuit-company",
+   "name": "Fineline Circuit Company",
+   "website": "https://fccindia.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Vadodara, Gujarat",
+   "speciality": "Quick-turn multilayer, flex & flex-rigid PCBs; export-oriented. (Manufacturer)",
+   "vendorList": {
+    "row": 80,
+    "sourceOfRecord": "EFY 2010 list",
+    "confidence": "Low-Medium: verify before outreach; Phone ambiguous in source - omitted; 2010 data"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": []
+  },
+  {
+   "id": "umiya-assembly",
+   "name": "Umiya Assembly Technologies",
+   "website": "https://www.umiyaassembly.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Vadodara, Gujarat",
+   "speciality": "LED lights/drivers; PCB assembly, electronics design, ECMS.",
+   "vendorList": {
+    "row": 81,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Kishan Patel; est.2018"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "shah-circuit-system",
+   "name": "Shah Circuit System",
+   "website": "https://shahpcb.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Vadsar, Vadodara, Gujarat",
+   "speciality": "PTH double-sided PCBs, aluminium metal-clad boards, customised PCBs.",
+   "vendorList": {
+    "row": 82,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.1986; Hemendra Shah"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "sara-circuits",
+   "name": "Sara Circuits",
+   "website": "https://www.saracircuits.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Barwala (Panchkula), Haryana",
+   "speciality": "Single-side, CEM1, metal-core, multilayer double-side & LED PCBs.",
+   "vendorList": {
+    "row": 83,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2019; Sarvesh Jagga"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "circuitronix",
+   "name": "Circuitronix",
+   "website": "https://www.circuitronix.in",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Gurugram, Haryana",
+   "speciality": "Single/double-sided, multilayer (up to 22L), rigid, flex, rigid-flex & metal-clad PCBs.",
+   "vendorList": {
+    "row": 84,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Bhuwan Kochhar"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "jumps-tronic",
+   "name": "Jumps Tronic Private Limited",
+   "website": "https://jumpstronic.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Gurugram, Haryana",
+   "speciality": "PCB assembly, electronic products, EV mechatronics, connectors. (Assembly/EMS)",
+   "vendorList": {
+    "row": 85,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2021"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "pcb-scientist",
+   "name": "PCB Scientist",
+   "website": "https://www.pcbscientist.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Gurugram, Haryana",
+   "speciality": "Multilayer PCB design, PCB fabrication & assembly, embedded systems, reverse engineering, prototyping. (Service provider)",
+   "vendorList": {
+    "row": 86,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Pradeep Kumar"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "precision-pcb-traders",
+   "name": "Precision PCB Traders",
+   "website": "https://indiamart.com/precision-p-c-b-traders",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Gurugram, Haryana",
+   "speciality": "Single/double-sided, multilayer, rigid, flex, rigid-flex, aluminium/MCPCB, HDI PCBs & PCB assembly. (Trader/supplier)",
+   "vendorList": {
+    "row": 87,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; trader"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "syrma-sgs",
+   "name": "Syrma SGS Technology Ltd",
+   "website": "https://syrmasgs.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Gurugram, Haryana",
+   "speciality": "EMS, product design, PCBA/box build; automotive, LED, medical. (EMS)",
+   "vendorList": {
+    "row": 88,
+    "sourceOfRecord": "EFY Top-10 EMS list",
+    "confidence": "Low-Medium: verify before outreach; Listed HQ per trade list; verify current HQ/contact"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": []
+  },
+  {
+   "id": "garg-electronics",
+   "name": "Garg Electronics",
+   "website": "https://gargelectronics.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Panchkula, Haryana",
+   "speciality": "Single/double-sided PCBs; telecom, TV, lighting, UPS, automotive. (Manufacturer)",
+   "vendorList": {
+    "row": 89,
+    "sourceOfRecord": "EFY 2010 list",
+    "confidence": "Low-Medium: verify before outreach; 2010 data - verify"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": []
+  },
+  {
+   "id": "a1-circuits",
+   "name": "A1 Circuits",
+   "website": "https://indiamart.com/a1circuits",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Bengaluru, Karnataka",
+   "speciality": "FR4 single-sided circuit boards, metal PC boards, LCD boards.",
+   "vendorList": {
+    "row": 90,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2019; Arun Kumar Rangaiah"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "abisastha",
+   "name": "Abisastha Technologies",
+   "website": "https://indiamart.com/abisastha-electronics-bengaluru",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Bengaluru, Karnataka",
+   "speciality": "Custom PCB design, LED-driver/power-supply PCB assembly, PCB fabrication.",
+   "vendorList": {
+    "row": 91,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2014; M Gurunathan"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "anand-electronics",
+   "name": "Anand Electronics",
+   "website": "https://indiamart.com/anand-electronics-bengaluru",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Bengaluru, Karnataka",
+   "speciality": "Multilayer PCBs up to 24 layers, impedance-controlled boards; PCB process machinery.",
+   "vendorList": {
+    "row": 92,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; IM page notes Hosur TN base; verify"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "apeksha",
+   "name": "Apeksha Technologies",
+   "website": "https://indiamart.com/apeksha-technologies",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Bengaluru, Karnataka",
+   "speciality": "Impedance-controlled, flex & rigid-flex PCBs; EDA design; assembly; prototype to volume.",
+   "vendorList": {
+    "row": 93,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; T B Uday Kumar"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "aryan-circuits",
+   "name": "Aryan Circuits",
+   "website": "https://indiamart.com/aryan-circui-bengaluru",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Bengaluru, Karnataka",
+   "speciality": "Double-sided, metal-core, 2-layer & gold PCBs.",
+   "vendorList": {
+    "row": 94,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2015"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "capronics",
+   "name": "Capronics Pvt Ltd",
+   "website": "https://www.capronics.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Bengaluru, Karnataka",
+   "speciality": "Multilayer, double/single-layer & metal-core PCBs for aerospace, defence, medical, railways.",
+   "vendorList": {
+    "row": 95,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.1977"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "centum-electronics",
+   "name": "Centum Electronics Ltd",
+   "website": "https://centumindia.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Bengaluru, Karnataka",
+   "speciality": "Custom design, EMS, turnkey; defence, aerospace, communications. (EMS)",
+   "vendorList": {
+    "row": 96,
+    "sourceOfRecord": "EFY Top-10 EMS list",
+    "confidence": "Low-Medium: verify before outreach; Contact from trade list - verify"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": []
+  },
+  {
+   "id": "circuit-bengaluru",
+   "name": "Circuit Systems (Bengaluru)",
+   "website": "https://indiamart.com/circuitsystems-bengaluru",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Bengaluru, Karnataka",
+   "speciality": "Printed circuit boards, PCB assembly, PCB design, UPS boards.",
+   "vendorList": {
+    "row": 97,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; N Manchaiah"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "confluence-circuits",
+   "name": "Confluence Circuits Pvt Ltd",
+   "website": "https://confluencecircuits.in",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Bengaluru, Karnataka",
+   "speciality": "PCB design & assembly services, metal-core PCBs, BGA rework.",
+   "vendorList": {
+    "row": 98,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.~2024"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": []
+  },
+  {
+   "id": "east",
+   "name": "East India Technologies Pvt Ltd",
+   "website": "https://eitplems.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Bengaluru, Karnataka",
+   "speciality": "EMS: PCB assembly, SMT, turnkey PCBA, box build, X-ray/ICT, conformal coating.",
+   "vendorList": {
+    "row": 99,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; no phone shown; Sheetal Rana (purchase)"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "hi-q-electronics",
+   "name": "Hi-Q Electronics Pvt Ltd",
+   "website": "https://hiqelectronics.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Bengaluru, Karnataka",
+   "speciality": "Quick-turn prototype, multilayer, rigid-flex, HDI & high-reliability (defence/aerospace) PCBs.",
+   "vendorList": {
+    "row": 100,
+    "sourceOfRecord": "IM profile + sample file",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; ECMS-approved multilayer PCB co.; website from user lab sheet; email not yet verified"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": []
+  },
+  {
+   "id": "hltronics",
+   "name": "Hltronics India Pvt Ltd",
+   "website": "https://hltronics.in",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Bengaluru, Karnataka",
+   "speciality": "Multilayer PCB design, PCB assembly, box build, testing, conformal coating.",
+   "vendorList": {
+    "row": 101,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2023"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "incap-contract-manufacturing-services",
+   "name": "Incap Contract Manufacturing Services Pvt Ltd",
+   "website": "https://incapcorp.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Bengaluru, Karnataka",
+   "speciality": "EMS: PCB assembly, box build, magnetics, test development, prototyping.",
+   "vendorList": {
+    "row": 102,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2007"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "integrated",
+   "name": "Integrated Systems Technologies Pvt Ltd",
+   "website": "https://www.istblr.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Bengaluru, Karnataka",
+   "speciality": "PCB assembly, contract manufacturing, design, wire harness, cable assemblies.",
+   "vendorList": {
+    "row": 103,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2001; Manu Anjanappa"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "interconnection",
+   "name": "Interconnection Systems",
+   "website": "https://indiamart.com/interconnection-systems",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Bengaluru, Karnataka",
+   "speciality": "Single & double-sided PCBs, metal-core PCBs.",
+   "vendorList": {
+    "row": 104,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.1994; G Satish"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "jaysam-electronics",
+   "name": "Jaysam Electronics",
+   "website": "https://jaysamelectronics.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Bengaluru, Karnataka",
+   "speciality": "PCB assembly, box build, PCB fabrication & design, rework.",
+   "vendorList": {
+    "row": 105,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2016"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "jyothi",
+   "name": "Jyothi Technologies",
+   "website": "https://indiamart.com/jyothitechnologies-bengaluru",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Bengaluru, Karnataka",
+   "speciality": "Double-sided PCBs, PCB assembly, screen printing screens.",
+   "vendorList": {
+    "row": 106,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.1996"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "karni-tech",
+   "name": "Karni Tech Solutions Pvt Ltd",
+   "website": "https://www.karnitech.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Bengaluru, Karnataka",
+   "speciality": "PCB layout, design, fabrication & assembly; product development; component procurement.",
+   "vendorList": {
+    "row": 107,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2010; Madhusudan Kulkarni"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "legend-tronics",
+   "name": "Legend Tronics",
+   "website": "https://indiamart.com/legend-tronics-bengaluru",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Bengaluru, Karnataka",
+   "speciality": "Metal-core, aluminium, double/single-sided & Teflon PCBs.",
+   "vendorList": {
+    "row": 108,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2022; trader"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "micropack",
+   "name": "Micropack Ltd",
+   "website": "https://micro-pack.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Bengaluru, Karnataka",
+   "speciality": "Up to 24-layer multilayer, metal-core, flexi-rigid, RF PCBs; defence, space, avionics. (Manufacturer)",
+   "vendorList": {
+    "row": 109,
+    "sourceOfRecord": "EFY 2010 / 2012 lists",
+    "confidence": "Low-Medium: verify before outreach; 2010-12 data - verify"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": []
+  },
+  {
+   "id": "nigama-circuits",
+   "name": "Nigama Circuits",
+   "website": "https://nigamacircuits.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Bengaluru, Karnataka",
+   "speciality": "Metal-clad, single-layer, FR4 4-layer, CEM1 & LED PCBs.",
+   "vendorList": {
+    "row": 110,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2006"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "nimishambha-electronics",
+   "name": "Nimishambha Electronics",
+   "website": "https://indiamart.com/nimishambha-electronics",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Bengaluru, Karnataka",
+   "speciality": "Single-sided, metal-core & FR4 PCBs.",
+   "vendorList": {
+    "row": 111,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; K Narasidevaru"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "nomika-circuits",
+   "name": "Nomika Circuits",
+   "website": "https://indiamart.com/nomika-circuits",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Bengaluru, Karnataka",
+   "speciality": "LED aluminium-core PCBs, PCB fabrication & assembly.",
+   "vendorList": {
+    "row": 112,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "nsm-circuits",
+   "name": "NSM Circuits & Technologies",
+   "website": "https://nsmcircuits.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Bengaluru, Karnataka",
+   "speciality": "Single-sided, FR4/glass-epoxy & multilayer PCBs.",
+   "vendorList": {
+    "row": 113,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2017; G Sunitha"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "nsp-electronics",
+   "name": "NSP Electronics Ltd",
+   "website": "https://indiamart.com/nsp-electronics-ltd",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Bengaluru, Karnataka",
+   "speciality": "Double-sided, rigid, rigid-flex, multilayer & flex PCBs.",
+   "vendorList": {
+    "row": 114,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; public ltd; no phone shown"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "nxtgenpcb",
+   "name": "Nxtgenpcb",
+   "website": "https://indiamart.com/nxtgenpcb",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Bengaluru, Karnataka",
+   "speciality": "Single-sided, metal-core, double-sided & multilayer PCBs.",
+   "vendorList": {
+    "row": 115,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2021; Kiran Kumar DC"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "p-c-process",
+   "name": "P C Process Pvt Ltd",
+   "website": "https://www.pcprocess.in",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Bengaluru, Karnataka",
+   "speciality": "Printed circuit boards, flex & rigid-flex PCBs.",
+   "vendorList": {
+    "row": 116,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.1983; R Sinnachami"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "precision-circuits",
+   "name": "Precision Circuits",
+   "website": "https://indiamart.com/precision-circuits",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Bengaluru, Karnataka",
+   "speciality": "PCBs, flexible printed circuits, LED boards.",
+   "vendorList": {
+    "row": 117,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Venkatnarayan"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "qdos-flexcircuits",
+   "name": "Qdos Flexcircuits (India) Pvt Ltd",
+   "website": "https://indiamart.com/qdos-flex-circuits",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Bengaluru, Karnataka",
+   "speciality": "Single-sided flex, rigid-flex, multilayer flex & split flex PCBs.",
+   "vendorList": {
+    "row": 118,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; no phone shown"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "r-v-circuits",
+   "name": "R V Circuits",
+   "website": "https://rvcircuits.in",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Bengaluru, Karnataka",
+   "speciality": "FR4 lead-free PCBs, double-sided SMD PCBs, PCB layout, MS LED PCBs.",
+   "vendorList": {
+    "row": 119,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.1985"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "ragha-sai",
+   "name": "Ragha Sai Technologies",
+   "website": "https://indiamart.com/raghasaitechnologies",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Bengaluru, Karnataka",
+   "speciality": "Trader/exporter: single-sided, metal-core, double-sided PCBs; PCB assembly; reverse engineering.",
+   "vendorList": {
+    "row": 120,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.1987; Shashi Kumar"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "sai-pcb",
+   "name": "Sai PCB Solutions",
+   "website": "https://indiamart.com/sai-pcb-solutions",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Bengaluru, Karnataka",
+   "speciality": "All PCB types incl. flexible PCBs, PCB assembly.",
+   "vendorList": {
+    "row": 121,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; contact Raju"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "schashikala-electronics",
+   "name": "Schashikala Electronics",
+   "website": "https://indiamart.com/schashikala-electronics",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Bengaluru, Karnataka",
+   "speciality": "Single-sided/FR2 PCBs, MC PCBs, LED PCB assembly.",
+   "vendorList": {
+    "row": 122,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "shara-circuits",
+   "name": "Shara Circuits Pvt Ltd",
+   "website": "https://sharacircuits.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Bengaluru, Karnataka",
+   "speciality": "Multilayer, double/single-sided, impedance-controlled & rigid-flex PCBs.",
+   "vendorList": {
+    "row": 123,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Giridhar Murari Gali MD"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "sharp-line",
+   "name": "Sharp Line",
+   "website": "https://indiamart.com/sharp-line-bengaluru",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Bengaluru, Karnataka",
+   "speciality": "Single-side FR4 & metal-core PCBs.",
+   "vendorList": {
+    "row": 124,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "simple",
+   "name": "Simple Technologies",
+   "website": "https://indiamart.com/simpletechnologies",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Bengaluru, Karnataka",
+   "speciality": "Single/double-sided, multilayer, metal-core, aluminium LED & inverter PCBs.",
+   "vendorList": {
+    "row": 125,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2015; Harish"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "slv-electronics",
+   "name": "SLV Electronics",
+   "website": "https://indiamart.com/slvelectronics-karnataka",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Bengaluru, Karnataka",
+   "speciality": "LED PCB assembly, ignitors, harnesses.",
+   "vendorList": {
+    "row": 126,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; B Raghavendra"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "srivari-circuits",
+   "name": "Srivari Circuits",
+   "website": "https://indiamart.com/srivari-circuits",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Bengaluru, Karnataka",
+   "speciality": "Aluminium/metal-core, single/double-sided PCBs.",
+   "vendorList": {
+    "row": 127,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2015"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "thinkcircuit",
+   "name": "Thinkcircuit Technologies Pvt Ltd",
+   "website": "https://www.thinkcircuit.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Bengaluru, Karnataka",
+   "speciality": "PCB design & fabrication services; RFID readers.",
+   "vendorList": {
+    "row": 128,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2010"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "um-electronics-circuits",
+   "name": "UM Electronics Circuits",
+   "website": "https://indiamart.com/umelectronicscircuits",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Bengaluru, Karnataka",
+   "speciality": "Glass epoxy, FR4, double/single-sided, metal-core & LED PCBs.",
+   "vendorList": {
+    "row": 129,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2021; est.2018; Ralph Stephenson"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "cipsa-ric-cipsa-tec",
+   "name": "CIPSA-RIC India Pvt Ltd (CIPSA-TEC)",
+   "website": "https://www.cipsatec.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Doddaballapur, Karnataka",
+   "speciality": "Double-sided to 8-layer PCBs; automotive, energy, automation. (Manufacturer)",
+   "vendorList": {
+    "row": 130,
+    "sourceOfRecord": "EFY 2010 list",
+    "confidence": "Low-Medium: verify before outreach; 2010 data - verify; generic email not found"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "nano-circuits",
+   "name": "Nano Circuits",
+   "website": "https://indiamart.com/nano-circuits",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Jigani, Bengaluru, Karnataka",
+   "speciality": "Metal-core double-sided PCBs, printed circuit boards.",
+   "vendorList": {
+    "row": 131,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2014; Ganesh D R"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "r-s-electronics",
+   "name": "R & S Electronics",
+   "website": "https://rselectronics.online",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Mahadevapura, Bengaluru, Karnataka",
+   "speciality": "LED PCB assembly, contract manufacturing, SMT, BGA rework, prototyping.",
+   "vendorList": {
+    "row": 132,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Srinivas M"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "dms-technologies-pvt-ltd",
+   "name": "DMS Technologies Pvt Ltd",
+   "website": "https://dmstech.in",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Mysuru, Karnataka",
+   "speciality": "Multilayer, flex & flex-rigid PCBs; quick-turn prototypes. (Manufacturer)",
+   "vendorList": {
+    "row": 133,
+    "sourceOfRecord": "EFY 2010 list",
+    "confidence": "Low-Medium: verify before outreach; 2010 data - verify"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": []
+  },
+  {
+   "id": "kaynes",
+   "name": "Kaynes Technology India Ltd",
+   "website": "https://kaynestechnology.net",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Mysuru, Karnataka",
+   "speciality": "Full EMS, design, turnkey manufacturing; IT, industrial, telecom, defence. (EMS)",
+   "vendorList": {
+    "row": 134,
+    "sourceOfRecord": "EFY Top-10 EMS list",
+    "confidence": "Low-Medium: verify before outreach; Contact from trade list - verify"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": []
+  },
+  {
+   "id": "rangsons-electronics",
+   "name": "Rangsons Electronics Pvt Ltd",
+   "website": "https://rangsons.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Mysuru, Karnataka",
+   "speciality": "ESDM & PCB assembly; medical, defence, aerospace, automotive. (EMS)",
+   "vendorList": {
+    "row": 135,
+    "sourceOfRecord": "EFY Top-10 EMS list",
+    "confidence": "Low-Medium: verify before outreach; Contact from trade list - verify"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": []
+  },
+  {
+   "id": "at-s",
+   "name": "AT&S India Pvt Ltd",
+   "website": "https://ats.net",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Nanjangud, Karnataka",
+   "speciality": "HDI/microvia, double-sided PTH & multilayer, flex/rigid-flex PCBs; automotive, industrial. (Manufacturer)",
+   "vendorList": {
+    "row": 136,
+    "sourceOfRecord": "EFY 2012 list",
+    "confidence": "Low-Medium: verify before outreach; Contact from 2012 list - verify"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": []
+  },
+  {
+   "id": "sfo-nest-group",
+   "name": "SFO Technologies Pvt Ltd (NeST Group)",
+   "website": "https://nestgroup.net",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Kochi, Kerala",
+   "speciality": "Design, software, EMS & PCB assembly; healthcare, defence, aerospace. (EMS)",
+   "vendorList": {
+    "row": 137,
+    "sourceOfRecord": "EFY Top-10 EMS list",
+    "confidence": "Low-Medium: verify before outreach; Contact from trade list - verify"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": []
+  },
+  {
+   "id": "epitome-components",
+   "name": "Epitome Components Ltd",
+   "website": "https://epitomeindia.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Ahmednagar, Maharashtra",
+   "speciality": "Single/double-sided, multilayer & RF PCBs; consumer, telecom, automotive, defence. (Manufacturer)",
+   "vendorList": {
+    "row": 138,
+    "sourceOfRecord": "EFY 2010 / 2012 lists; plantautomation-technology.com",
+    "confidence": "Low-Medium: verify before outreach; 2010-12 data - verify"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": []
+  },
+  {
+   "id": "aadarsh",
+   "name": "Aadarsh Technology Solutions",
+   "website": "https://indiamart.com/aadarshtechnologysolutions",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Dharavi, Mumbai, Maharashtra",
+   "speciality": "THD PCB assembly, product development, GSM/GPRS modules.",
+   "vendorList": {
+    "row": 139,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2018"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "siddh-tech-electronics",
+   "name": "Siddh-Tech Electronics",
+   "website": "https://indiamart.com/siddhtechelectronics",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Goregaon East, Mumbai, Maharashtra",
+   "speciality": "Pick-and-place SMT reflow, PCB assembly, wave/manual soldering, PCB design.",
+   "vendorList": {
+    "row": 140,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2000; Sharad Sawant"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "sunil-electronic-center",
+   "name": "Sunil Electronic Center",
+   "website": "https://indiamart.com/sunil-electronic-center",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Kalyan, Maharashtra",
+   "speciality": "PCB soldering/assembly, single-side PCBs, LED driver boards.",
+   "vendorList": {
+    "row": 141,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Sangram Khopade"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "vajra-electro-circuits",
+   "name": "Vajra Electro Circuits",
+   "website": "https://indiamart.com/vajra-electro-circuits",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Lonavla (Pune), Maharashtra",
+   "speciality": "FR4 inverter PCBs, metal-core/aluminium PCBs, PCB assembly, multilayer design.",
+   "vendorList": {
+    "row": 142,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2015; Prakash Mishra; est.2010"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "astech-enterprises",
+   "name": "Astech Enterprises",
+   "website": "https://astechenterprises.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Millennium Business Park, Navi Mumbai, Maharashtra",
+   "speciality": "EMS: multilayer PCB assembly, controller cards, PCB soldering, PCB design.",
+   "vendorList": {
+    "row": 143,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2003; Janardan Sharma"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": []
+  },
+  {
+   "id": "circuit-fusion",
+   "name": "Circuit Fusion",
+   "website": "https://indiamart.com/circuitfusion",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Mohamadwadi, Pune, Maharashtra",
+   "speciality": "Multilayer, aluminium-clad, LED & metal-core PCBs; PCB design.",
+   "vendorList": {
+    "row": 144,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Dhanashree Nale"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "cadman",
+   "name": "Cadman",
+   "website": "https://indiamart.com/cad-man",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Mumbai, Maharashtra",
+   "speciality": "Single, double-sided, multilayer & prototype PCBs; PCB design.",
+   "vendorList": {
+    "row": 145,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Joseph; phone truncated on page"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "fine-line-circuits",
+   "name": "Fine-Line Circuits Ltd",
+   "website": "https://finelineindia.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Mumbai, Maharashtra",
+   "speciality": "1-16 layer rigid, flex, controlled-impedance, high-copper PCBs; SEEPZ export unit. (Manufacturer)",
+   "vendorList": {
+    "row": 146,
+    "sourceOfRecord": "EFY 2010 / 2012 lists",
+    "confidence": "Low-Medium: verify before outreach; 2010-12 data (vsnl.com email likely stale) - verify"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": []
+  },
+  {
+   "id": "jmd-enterprises",
+   "name": "JMD Enterprises",
+   "website": "https://indiamart.com/jmdenterprisesmumbai",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Mumbai, Maharashtra",
+   "speciality": "Metal-core PCBs, SMPS, PCB design, microcontroller boards.",
+   "vendorList": {
+    "row": 147,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.1991; Pramod Pandey; trader/agent"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "mangal-camtronics",
+   "name": "Mangal Camtronics",
+   "website": "https://indiamart.com/mangalcamtronics",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Mumbai, Maharashtra",
+   "speciality": "PCB assembly, SMT soldering, LED strips, enclosure fabrication.",
+   "vendorList": {
+    "row": 148,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.1986; V Parmar"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "prism-circuitronix",
+   "name": "Prism Circuitronix Pvt Ltd",
+   "website": "http://prismindia.in",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Mumbai, Maharashtra",
+   "speciality": "Multilayer prototype PCBs, SMT stencils, aerospace & defence services.",
+   "vendorList": {
+    "row": 149,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.1995; Prakash Patel"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "uk-electro-mech",
+   "name": "UK Electro Mech Systems",
+   "website": "https://indiamart.com/ukelectromechsystems",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Mumbai, Maharashtra",
+   "speciality": "Embedded systems, PCB assembly/soldering, PCB design, circuit boards.",
+   "vendorList": {
+    "row": 150,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2014; Gaurav Kothari"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "wintech",
+   "name": "Wintech",
+   "website": "https://indiamart.com/wintech-mumbai",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Mumbai, Maharashtra",
+   "speciality": "Single/double-sided, 4/6/8-layer, HDI, immersion gold, lead-free PCBs.",
+   "vendorList": {
+    "row": 151,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Laxmikant Vast"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "yashna-circuits-listed-as-yashna-naturals",
+   "name": "Yashna Circuits (listed as Yashna Naturals Pvt Ltd)",
+   "website": "http://www.yashnacircuits.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Mumbai, Maharashtra",
+   "speciality": "Single/double-sided PTH, aluminium MC, multilayer & blind-buried PCBs; laser photoplotting.",
+   "vendorList": {
+    "row": 152,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.1996; Navin Shetty / Rajesh Thakur"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "eepac",
+   "name": "Eepac Solutions",
+   "website": "https://eepacsolutions.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Nashik, Maharashtra",
+   "speciality": "PCB assembly, PCB repair, panel wiring, wiring harness.",
+   "vendorList": {
+    "row": 153,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2021; Dipaksingh Bhandari"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "nextwave",
+   "name": "Nextwave Technologies",
+   "website": "https://nextwavetechnologies.in",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Nashik, Maharashtra",
+   "speciality": "Trader: customised PCB fabrication single-sided to 22-layer; electronic components.",
+   "vendorList": {
+    "row": 154,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; trader/agent"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "akasaka-electronics",
+   "name": "Akasaka Electronics Ltd",
+   "website": "https://akasakapcb.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Navi Mumbai, Maharashtra",
+   "speciality": "Single-sided PCBs; telecom, automobiles, computers. (Manufacturer)",
+   "vendorList": {
+    "row": 155,
+    "sourceOfRecord": "EFY 2012 list",
+    "confidence": "Low-Medium: verify before outreach; 2012 data - verify"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": []
+  },
+  {
+   "id": "eps-pcb",
+   "name": "EPS PCB Technologies",
+   "website": "https://epspcbtechnologies.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Navi Mumbai, Maharashtra",
+   "speciality": "Trader/agent: MCPCB, aluminium LED, double-sided PTH PCBs; PCB assembly; prototype & small-batch.",
+   "vendorList": {
+    "row": 156,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; trader on IM; Dayanand Yadav"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "mitatronics",
+   "name": "Mitatronics",
+   "website": "https://mitatronics.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Navi Mumbai, Maharashtra",
+   "speciality": "Rigid, aluminium, prototype, multilayer & rigid-flex PCBs; placement services.",
+   "vendorList": {
+    "row": 157,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "vision-electronics",
+   "name": "Vision Electronics",
+   "website": "https://indiamart.com/vision-electronics-navi",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Navi Mumbai, Maharashtra",
+   "speciality": "PTH wave-solder, LED-driver & SMD PCB assembly, prototyping.",
+   "vendorList": {
+    "row": 158,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2017; Suresh Bhosale"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "sai-circuits",
+   "name": "Sai Circuits",
+   "website": "https://indiamart.com/saicircuits",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Palghar, Maharashtra",
+   "speciality": "Prototype, LED & multilayer PCBs.",
+   "vendorList": {
+    "row": 159,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2010; Dilip Joshi"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "jabil-circuit",
+   "name": "Jabil Circuit India Pvt Ltd",
+   "website": "https://jabil.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Pune (Ranjangaon), Maharashtra",
+   "speciality": "Global EMS: connected home, networking/telecom, industrial. (EMS)",
+   "vendorList": {
+    "row": 160,
+    "sourceOfRecord": "EFY Top-10 EMS list",
+    "confidence": "Low-Medium: verify before outreach; Contact from trade list - verify"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": []
+  },
+  {
+   "id": "atek-engineering",
+   "name": "Atek Engineering Solutions LLP",
+   "website": "https://indiamart.com/atekengineeringsolutions-pune",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Pune, Maharashtra",
+   "speciality": "Rigid PCB fabrication, stencils, PCB assembly, reverse engineering, repair, ICT machines.",
+   "vendorList": {
+    "row": 161,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Sandeep Singh"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "platinum-electronics",
+   "name": "Platinum Electronics",
+   "website": "https://platinumelectronics.github.io/Platinum-Electronics",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Pune, Maharashtra",
+   "speciality": "Single/double-sided PTH, LED, aluminium, gold-plated & multilayer PCBs; PCB design.",
+   "vendorList": {
+    "row": 162,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2015; S Deshmukh"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": []
+  },
+  {
+   "id": "royal-electronics",
+   "name": "Royal Electronics",
+   "website": "https://indiamart.com/royalelectronicspune",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Pune, Maharashtra",
+   "speciality": "Multilayer & single-sided bare PCBs, LED, aluminium & flexible PCBs; PCB assembly.",
+   "vendorList": {
+    "row": 163,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2018; Prashant Langhi"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "savvytech-electronics",
+   "name": "Savvytech Electronics",
+   "website": "https://www.savvytechpcbs.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Pune, Maharashtra",
+   "speciality": "Multilayer FR4, double-layer PTH, single-sided PCBs; double-sided PCB assembly.",
+   "vendorList": {
+    "row": 164,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Kehul Patni"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "shogini-technoarts",
+   "name": "Shogini Technoarts Pvt Ltd",
+   "website": "https://shogini.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Pune, Maharashtra",
+   "speciality": "Single-sided to multilayer PCBs (leaded/lead-free finishes); telecom, automotive, power electronics, LED. (Manufacturer)",
+   "vendorList": {
+    "row": 165,
+    "sourceOfRecord": "EFY 2010 / 2012 lists + IM profile + press",
+    "confidence": "Low-Medium: verify before outreach; 2010-12 data - verify; est.1979; email from 2010 press list (re-verify)"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": []
+  },
+  {
+   "id": "techno-circuit",
+   "name": "Techno Circuit Systems",
+   "website": "https://www.technocircuitsystems.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Pune, Maharashtra",
+   "speciality": "Single/double-sided & multilayer PCBs; selective nickel plating, HAL, solder mask.",
+   "vendorList": {
+    "row": 166,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Amar Darwade"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "zeal-electromech",
+   "name": "Zeal Electromech Pvt Ltd",
+   "website": "https://zealelectromech.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Pune, Maharashtra",
+   "speciality": "SMD mounting job work, PCB assembly, wave soldering, prototyping.",
+   "vendorList": {
+    "row": 167,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2018; Shubham Jadhav"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "r-d-electrocircuits",
+   "name": "R D Electrocircuits Pvt Ltd",
+   "website": "https://indiamart.com/rdelectronics-ltd-pune",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Tathawade, Pune, Maharashtra",
+   "speciality": "Single/double-sided, multilayer & aluminium-clad PCBs; PCB assembly.",
+   "vendorList": {
+    "row": 168,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.1986"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "giga-manufacturing",
+   "name": "Giga Manufacturing Pvt Ltd",
+   "website": "https://www.gigamanufacturing.in",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Thane (Mumbra), Maharashtra",
+   "speciality": "EMS: single-sided & FR4/multilayer PCB fab, SMT/THT assembly, PCB design, SMT stencils, component sourcing.",
+   "vendorList": {
+    "row": 169,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2021"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "pcb-link-system",
+   "name": "PCB Link System",
+   "website": "https://indiamart.com/pcb-link-system",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Thane, Maharashtra",
+   "speciality": "PCB layout/design, CAD-CAM, PCB assembly, SMT job work, reverse engineering, prototyping.",
+   "vendorList": {
+    "row": 170,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; B Rahate"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "voidron-co",
+   "name": "Voidron Co.",
+   "website": "https://www.voidron.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Thane, Maharashtra",
+   "speciality": "SMD/SMT & through-hole assembly, PCB reverse engineering.",
+   "vendorList": {
+    "row": 171,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2017; Sultan Mulani"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "tissconn-technocrafts",
+   "name": "Tissconn Technocrafts Pvt Ltd",
+   "website": "http://tissconn.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Mohali, Punjab",
+   "speciality": "Trader: multilayer PCBs up to 24L, 6-layer, prototype & double-sided PCBs.",
+   "vendorList": {
+    "row": 172,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "alpha-g-tech-circuits",
+   "name": "Alpha G Tech Circuits",
+   "website": "http://www.alphagtechcircuits.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Chennai, Tamil Nadu",
+   "speciality": "Double-sided PCBs, PCB assembling & design, BMS boards.",
+   "vendorList": {
+    "row": 173,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "directory listing (unverified)"
+  },
+  {
+   "id": "auckam",
+   "name": "Auckam Technologies Pvt Ltd",
+   "website": "https://auckam.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Chennai, Tamil Nadu",
+   "speciality": "Single-sided & SMT PCB assembly, ESC drone components.",
+   "vendorList": {
+    "row": 174,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2015; S Parikshith"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "bigcat-electronics",
+   "name": "Bigcat Electronics Pvt Ltd",
+   "website": "https://bigcatin.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Chennai, Tamil Nadu",
+   "speciality": "Single-sided PCBs, PCB assembly, EMS, PCB design, PCB routing machines.",
+   "vendorList": {
+    "row": 175,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2022; Srinivasan"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "classic-tracks",
+   "name": "Classic Tracks",
+   "website": "https://www.classictracks.in",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Chennai, Tamil Nadu",
+   "speciality": "Single/double-sided PTH & LED PCBs; multilayer design; CNC drilling machines.",
+   "vendorList": {
+    "row": 176,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.1995; M Raja"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "d-venkatesan-electro-cadd",
+   "name": "D. Venkatesan Electro Cadd",
+   "website": "https://indiamart.com/electro-cadd",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Chennai, Tamil Nadu",
+   "speciality": "PCB soldering services; single, double-sided & multilayer PCBs.",
+   "vendorList": {
+    "row": 177,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Venkat"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "deccan-tracks",
+   "name": "Deccan Tracks",
+   "website": "https://indiamart.com/deccan-tracks",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Chennai, Tamil Nadu",
+   "speciality": "Analog, digital, RF & high-density PCBs, PLC boards; custom designs.",
+   "vendorList": {
+    "row": 178,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2000; N Sadhasivam"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "glonix-electronics",
+   "name": "Glonix Electronics Pvt Ltd",
+   "website": "https://www.glonix.in",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Chennai, Tamil Nadu",
+   "speciality": "THT assembly, PCB design, fabrication, assembly, firmware, component procurement.",
+   "vendorList": {
+    "row": 179,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Anish N"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "jp-voltronics",
+   "name": "Jp-Voltronics",
+   "website": "https://indiamart.com/jpvoltronics",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Chennai, Tamil Nadu",
+   "speciality": "PCB assembly services; electrical control panels.",
+   "vendorList": {
+    "row": 180,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Jeeva S"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "k-r-circuits-design",
+   "name": "K.R. Circuits & Design",
+   "website": "https://indiamart.com/krcircuits",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Chennai, Tamil Nadu",
+   "speciality": "Metal, FR4 double/single-sided, flexible, PTFE & multilayer PCBs; design; assembly; prototype to medium volume.",
+   "vendorList": {
+    "row": 181,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2012; B Baskaran"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "micro-track",
+   "name": "Micro Track Industries",
+   "website": "https://indiamart.com/microtrack-industries",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Chennai, Tamil Nadu",
+   "speciality": "PCB fabrication: 1/2-layer PCBs, rapid prototypes, SMD assembly, PCB design.",
+   "vendorList": {
+    "row": 182,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.1990; K Muthusamy"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "mika",
+   "name": "Mika Technologies",
+   "website": "https://indiamart.com/mika-technologies",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Chennai, Tamil Nadu",
+   "speciality": "Single/double-layer, aluminium & metal-core PCBs.",
+   "vendorList": {
+    "row": 183,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "mnt-electronics",
+   "name": "MNT Electronics",
+   "website": "https://indiamart.com/mnt-electronics-chennai",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Chennai, Tamil Nadu",
+   "speciality": "PCB design, assembly, prototyping, component sourcing, BGA/QFN rework.",
+   "vendorList": {
+    "row": 184,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2015; Saravanan"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "sakthi-cadd",
+   "name": "Sakthi Cadd",
+   "website": "https://sakthicadd.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Chennai, Tamil Nadu",
+   "speciality": "Double-sided & multilayer PCBs, switches.",
+   "vendorList": {
+    "row": 185,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2003; Durairaj R"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "domain check 2026-10-18 (name + PCB terms on home page; India geography verified after crawl)"
+  },
+  {
+   "id": "soltronics",
+   "name": "Soltronics",
+   "website": "https://www.soltronicsindia.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Chennai, Tamil Nadu",
+   "speciality": "Multilayer PCBs, PCB assembly & repair.",
+   "vendorList": {
+    "row": 186,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2005; M Livingston"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "sts-circuits-sudharshan-thangavel",
+   "name": "STS Circuits (Sudharshan Thangavel)",
+   "website": "https://indiamart.com/sts-circuits",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Chennai, Tamil Nadu",
+   "speciality": "Single-layer, CEM, metal-core, multilayer, double-sided, FR2 PCBs; assembly.",
+   "vendorList": {
+    "row": 187,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2014"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "suntronic-circuits",
+   "name": "Suntronic Circuits",
+   "website": "https://indiamart.com/suntronic-circuits",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Chennai, Tamil Nadu",
+   "speciality": "PCB design, assemblies, gold plating, rigid-flex, double-sided, multilayer.",
+   "vendorList": {
+    "row": 188,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Palani Gunasekaran"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "tanisi-electronics-and-electricals",
+   "name": "Tanisi Electronics And Electricals",
+   "website": "https://indiamart.com/tanisi-electronics-and-electricals",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Chennai, Tamil Nadu",
+   "speciality": "SMT/THT PCB assembly, wave soldering, multilayer PCB design, prototyping.",
+   "vendorList": {
+    "row": 189,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Rajah Mohan"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "tekpa-designs",
+   "name": "Tekpa Designs",
+   "website": "https://tekpadesigns.in",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Chennai, Tamil Nadu",
+   "speciality": "PCB design, PCB assembly, EV/BLDC motor controllers, double-sided PCBs.",
+   "vendorList": {
+    "row": 190,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; P Munusami"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "domain check 2026-10-18 (name + PCB terms on home page; India geography verified after crawl)"
+  },
+  {
+   "id": "deivanai-electronics",
+   "name": "Deivanai Electronics",
+   "website": "https://indiamart.com/deivanaielectronics",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Coimbatore, Tamil Nadu",
+   "speciality": "PCB layout design, double-sided PCBs, embedded PCB systems, relay modules, PLC panels.",
+   "vendorList": {
+    "row": 191,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "enthu",
+   "name": "Enthu Technology Solutions India Pvt Ltd",
+   "website": "https://enthutech.co.in",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Coimbatore, Tamil Nadu",
+   "speciality": "SMT assembly services, PCB assembly machines, LED panel assembly, IoT dev kits. (EMS + SMT machines)",
+   "vendorList": {
+    "row": 192,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2007"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": []
+  },
+  {
+   "id": "excel-circuits",
+   "name": "Excel Circuits",
+   "website": "https://indiamart.com/excel-circuits",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Coimbatore, Tamil Nadu",
+   "speciality": "Multilayer, HAL, double/single-sided, aluminium-base MCPCBs.",
+   "vendorList": {
+    "row": 193,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; S Thiyagarajan MD"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "global-electrotechz",
+   "name": "Global Electrotechz",
+   "website": "https://indiamart.com/global-electrotechz",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Coimbatore, Tamil Nadu",
+   "speciality": "PCB assembly, PCB boards, soldering services, PCB design.",
+   "vendorList": {
+    "row": 194,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2016"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "hi-tech-circuit",
+   "name": "Hi Tech Circuit",
+   "website": "https://indiamart.com/hi-tech-circuit",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Coimbatore, Tamil Nadu",
+   "speciality": "Copper multilayer PCBs, microprocessor boards.",
+   "vendorList": {
+    "row": 195,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; R Sathish Kumar"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "inno-mektronic",
+   "name": "Inno Mektronic",
+   "website": "https://innomektronic.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Coimbatore, Tamil Nadu",
+   "speciality": "SMT & THT PCB assembly, EMS, box build, job work.",
+   "vendorList": {
+    "row": 196,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2017"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "domain check 2026-10-18 (name + PCB terms on home page; India geography verified after crawl)"
+  },
+  {
+   "id": "kmr-tech",
+   "name": "KMR Tech",
+   "website": "https://indiamart.com/kmrtech-coimbatore",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Coimbatore, Tamil Nadu",
+   "speciality": "PCB assembly, PCB design & fabrication; digital tyre inflators, timers.",
+   "vendorList": {
+    "row": 197,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; R Karthikeyan"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "lumens",
+   "name": "Lumens Systems",
+   "website": "https://lumenssystems.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Coimbatore, Tamil Nadu",
+   "speciality": "PCB assembly & soldering, SMD/through-hole assembly, PCB design, wiring harness. (Service provider)",
+   "vendorList": {
+    "row": 198,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "domain check 2026-10-18 (name + PCB terms on home page; India geography verified after crawl)"
+  },
+  {
+   "id": "macral-tech",
+   "name": "Macral Tech",
+   "website": "https://indiamart.com/macral-tech",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Coimbatore, Tamil Nadu",
+   "speciality": "PCB design & layout, PCB boards, PCB assembly, embedded development, prototyping.",
+   "vendorList": {
+    "row": 199,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "microkit-electronics",
+   "name": "Microkit Electronics",
+   "website": "https://microkit.in",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Coimbatore, Tamil Nadu",
+   "speciality": "PCB design and assembly; audio/power-amp kits.",
+   "vendorList": {
+    "row": 200,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2015"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "domain check 2026-10-18 (name + PCB terms on home page; India geography verified after crawl)"
+  },
+  {
+   "id": "nano-track",
+   "name": "Nano Track",
+   "website": "https://nanotrackpcb.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Coimbatore, Tamil Nadu",
+   "speciality": "Double-side, multilayer & metal-core PCBs, PCB assembly, PCB design, power supply boards.",
+   "vendorList": {
+    "row": 201,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; ML Suresh Kumar"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "patternpcb",
+   "name": "Patternpcb",
+   "website": "https://patternpcb.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Coimbatore, Tamil Nadu",
+   "speciality": "Multilayer PCBs, turnkey PCB assembly, burn-in boards, ICT/ATE boards, box build.",
+   "vendorList": {
+    "row": 202,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2022; Praveen Amaravathi"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "queryl-electronics",
+   "name": "Queryl Electronics",
+   "website": "http://queryl.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Coimbatore, Tamil Nadu",
+   "speciality": "Single, double, multilayer & metal-core PCB fabrication; PCB design & assembly.",
+   "vendorList": {
+    "row": 203,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; GST reg. 2018; IM slug unverified"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "reliance-elektronik-circuits",
+   "name": "Reliance Elektronik Circuits",
+   "website": "https://indiamart.com/relianceelektronikcircuits",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Coimbatore, Tamil Nadu",
+   "speciality": "Metal-core PCBs, double-side PCB assembly, SMT & LED PCB assembly, PCB design.",
+   "vendorList": {
+    "row": 204,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.1995; K Sathianarayanan"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "success",
+   "name": "Success Solutions",
+   "website": "https://indiamart.com/success-solutions",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Coimbatore, Tamil Nadu",
+   "speciality": "PCB assembly and PCB job work, panel boards. (Service provider)",
+   "vendorList": {
+    "row": 205,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; IM slug unverified"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "universal-circuits",
+   "name": "Universal Circuits",
+   "website": "https://universalcircuits.in",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Coimbatore, Tamil Nadu",
+   "speciality": "PCB assembly, single/double-sided & metal-clad PCBs; express 24-74 hr.",
+   "vendorList": {
+    "row": 206,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Gunasekaran MD"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "domain check 2026-10-18 (name + PCB terms on home page; India geography verified after crawl)"
+  },
+  {
+   "id": "blackfox-embedded",
+   "name": "Blackfox Embedded Solutions",
+   "website": "https://indiamart.com/blackfox-embedded-solutions",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Erode, Tamil Nadu",
+   "speciality": "PCB design, SMT assembly, firmware, single-sided PCBs, prototyping.",
+   "vendorList": {
+    "row": 207,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; N Yogananthan"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "pioneer-cirrcuits",
+   "name": "Pioneer Cirrcuits",
+   "website": "https://pioneercirrcuits.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Ganapathy, Coimbatore, Tamil Nadu",
+   "speciality": "CEM1 single-sided PCBs, double-sided PCB assembly, paper phenolic PCBs.",
+   "vendorList": {
+    "row": 208,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2011"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "domain check 2026-10-18 (name + PCB terms on home page; India geography verified after crawl)"
+  },
+  {
+   "id": "visai",
+   "name": "Visai Technologies",
+   "website": "https://visaitechnologies.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Ganapathy, Coimbatore, Tamil Nadu",
+   "speciality": "PCB design & fabrication; relay cards; pump control panels.",
+   "vendorList": {
+    "row": 209,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2015"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": []
+  },
+  {
+   "id": "ascent-circuits",
+   "name": "Ascent Circuits Pvt Ltd",
+   "website": "https://ascentcircuits.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Hosur, Tamil Nadu",
+   "speciality": "Single-sided, double-sided & multilayer PCBs; telecom, military, RF/microwave. (Manufacturer; Amber Group majority stake 2024)",
+   "vendorList": {
+    "row": 210,
+    "sourceOfRecord": "EFY 2010 / 2012 lists; plantautomation-technology.com",
+    "confidence": "Low-Medium: verify before outreach; Contact from 2010-12 lists - verify"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": []
+  },
+  {
+   "id": "caddline",
+   "name": "Caddline Systems Pvt Ltd",
+   "website": "https://caddline.in",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Jafferkhanpet, Chennai, Tamil Nadu",
+   "speciality": "Double-sided, metal-core, multilayer, single-sided PCBs; design; assembly; photoplotting.",
+   "vendorList": {
+    "row": 211,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.1997; M Sunddar"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "domain check 2026-10-18 (name + PCB terms on home page; India geography verified after crawl)"
+  },
+  {
+   "id": "orion-electrotek",
+   "name": "Orion Electrotek Pvt Ltd",
+   "website": "https://orionelectrotek.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Pallikaranai, Chennai, Tamil Nadu",
+   "speciality": "SMT/THT PCB assembly, turnkey PCBA, wave soldering, wire harness.",
+   "vendorList": {
+    "row": 212,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Rajesh Gajendran MD"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "domain check 2026-10-18 (name + PCB terms on home page; India geography verified after crawl)"
+  },
+  {
+   "id": "ark-circuitry-ventures",
+   "name": "ARK Circuitry Ventures",
+   "website": "https://arkcircuits.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Velachery, Chennai, Tamil Nadu",
+   "speciality": "Two-layer/double-sided & single-layer PCB design/fab, ENIG, LED PCBs, prototyping.",
+   "vendorList": {
+    "row": 213,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2022; Francis Regan"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "teqtis-info",
+   "name": "Teqtis Info Pvt Ltd",
+   "website": "https://teqtisinfo.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Villivakkam, Chennai, Tamil Nadu",
+   "speciality": "PCB fabrication & assembly, MCPCB, gold plating, multilayer PCB design, reverse engineering.",
+   "vendorList": {
+    "row": 214,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2020"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "domain check 2026-10-18 (name + PCB terms on home page; India geography verified after crawl)"
+  },
+  {
+   "id": "theri-embedded-circuits",
+   "name": "Theri Embedded Circuits",
+   "website": "https://indiamart.com/theri-embedded-circuits",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Virudhunagar, Tamil Nadu",
+   "speciality": "LED driver & LED PCB manufacturing; PCB assembly.",
+   "vendorList": {
+    "row": 215,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2020"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "anuvega",
+   "name": "Anuvega Technologies Pvt Ltd",
+   "website": "https://anuvega.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Hyderabad, Telangana",
+   "speciality": "PCB design & assembly, electronic cards, cable harness.",
+   "vendorList": {
+    "row": 216,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2013"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "domain check 2026-10-18 (name + PCB terms on home page; India geography verified after crawl)"
+  },
+  {
+   "id": "argus-embedded",
+   "name": "Argus Embedded Systems Pvt Ltd",
+   "website": "https://emsysargus.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Hyderabad, Telangana",
+   "speciality": "EMS, PCB design, embedded dev boards, product engineering.",
+   "vendorList": {
+    "row": 217,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2011"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": []
+  },
+  {
+   "id": "meba-circuits",
+   "name": "Meba Circuits",
+   "website": "https://indiamart.com/meba-circuits",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Hyderabad, Telangana",
+   "speciality": "Single-sided PCBs, metal-core PCBs, PCB assembly, dev boards.",
+   "vendorList": {
+    "row": 218,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Krishna Reddy"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "roshini-microsystems",
+   "name": "Roshini Microsystems Pvt Ltd",
+   "website": "http://roshinimicro.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Hyderabad, Telangana",
+   "speciality": "Multilayer & flexible multilayer PCBs; PCB assembly; product engineering.",
+   "vendorList": {
+    "row": 219,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; no phone shown"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "s-b-circuits",
+   "name": "S B Circuits",
+   "website": "https://sbcircuits.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Hyderabad, Telangana",
+   "speciality": "Metal-core, multilayer, aluminium, double/single-sided PCBs.",
+   "vendorList": {
+    "row": 220,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2007"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "domain check 2026-10-18 (name + PCB terms on home page; India geography verified after crawl)"
+  },
+  {
+   "id": "s-v-r-circuits",
+   "name": "S V R Circuits",
+   "website": "https://indiamart.com/svr-circuits",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Hyderabad, Telangana",
+   "speciality": "Double-sided PCBs, stabilizer boards, control cards.",
+   "vendorList": {
+    "row": 221,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; M S N Raju"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "sravanthi-electronics",
+   "name": "Sravanthi Electronics Pvt Ltd",
+   "website": "https://www.sravanthielectronics.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Hyderabad, Telangana",
+   "speciality": "Single, double-sided & multilayer PCBs; membrane keypads.",
+   "vendorList": {
+    "row": 222,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.1991"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "sree-vennela-circuits",
+   "name": "Sree Vennela Circuits Pvt Ltd",
+   "website": "https://sreecircuits.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Hyderabad, Telangana",
+   "speciality": "Single, double-sided, proto, ultrasonic & multilayer PCBs.",
+   "vendorList": {
+    "row": 223,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2015; no phone shown"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "sulakshana-circuits",
+   "name": "Sulakshana Circuits Ltd",
+   "website": "https://sclpcb.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Hyderabad, Telangana",
+   "speciality": "Double-sided & multilayer PCBs; LED, rigid-flex; automotive, railways, telecom, defence. (Manufacturer)",
+   "vendorList": {
+    "row": 224,
+    "sourceOfRecord": "EFY 2012 list + IM profile + sample file",
+    "confidence": "Low-Medium: verify before outreach; 2012 data - verify; est.1987; ECMS/lab sheet data"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": []
+  },
+  {
+   "id": "y-m-s",
+   "name": "Y.M.S. Industries & Technologies",
+   "website": "https://indiamart.com/yms-industries-tech",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Hyderabad/Medak, Telangana",
+   "speciality": "Single-layer PCBs, PCB connector assembly, PCB assembling & testing.",
+   "vendorList": {
+    "row": 225,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2015; Sai Kumar"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "durga-enterprises-pyamird-circuits",
+   "name": "Durga Enterprises (Pyamird Circuits)",
+   "website": "https://indiamart.com/pyamird-circuits",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Kukatpally, Hyderabad, Telangana",
+   "speciality": "Single, double-sided & multilayer PCBs.",
+   "vendorList": {
+    "row": 226,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Laxman Rao"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "veratroniks",
+   "name": "Veratroniks",
+   "website": "https://veratroniks.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Kushaiguda, Hyderabad, Telangana",
+   "speciality": "PCB assembly, wave/THT soldering, PCBs, electronic design, reverse engineering.",
+   "vendorList": {
+    "row": 227,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.1987"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "domain check 2026-10-18 (name + PCB terms on home page; India geography verified after crawl)"
+  },
+  {
+   "id": "aditya-circuit",
+   "name": "Aditya Circuit Systems",
+   "website": "http://www.pcbucs.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Ghaziabad, Uttar Pradesh",
+   "speciality": "Single-side PCB assembly, PCB design, metal-core & multilayer PCBs, LED/aluminium PCBs.",
+   "vendorList": {
+    "row": 228,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Devender Kumar"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "incircuit-innovations-opc",
+   "name": "Incircuit Innovations (OPC) Pvt Ltd",
+   "website": "https://incircuit.in",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Ghaziabad, Uttar Pradesh",
+   "speciality": "Metal-core & multilayer PCBs, LED PCBs, PCB design/fabrication, reverse engineering.",
+   "vendorList": {
+    "row": 229,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; trader on IM; est.2017; Azad Singh"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "om-electronic",
+   "name": "Om Electronic Industries",
+   "website": "https://indiamart.com/om-electronics-delhi",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Ghaziabad, Uttar Pradesh",
+   "speciality": "CEM-1, FR4 & LED PCBs; charger PCBs.",
+   "vendorList": {
+    "row": 230,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.1994; Shailesh Kumar Sharma"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "vision-tech-design-solution",
+   "name": "Vision Tech Design Solution",
+   "website": "https://visiontechdesignsolution.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Ghaziabad, Uttar Pradesh",
+   "speciality": "PCB design, fabrication, stencils, assembly; firmware/IoT.",
+   "vendorList": {
+    "row": 231,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; trader on IM; est.2021"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "domain check 2026-10-18 (name + PCB terms on home page; India geography verified after crawl)"
+  },
+  {
+   "id": "easy-ems",
+   "name": "Easy EMS India",
+   "website": "https://easyemsindia.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Greater Noida, Uttar Pradesh",
+   "speciality": "SMD/SMT PCB assembly, box build, functional testing, rework.",
+   "vendorList": {
+    "row": 232,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2014"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": []
+  },
+  {
+   "id": "hmpcb",
+   "name": "HMPCB Solutions",
+   "website": "https://hmpcb.in",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Greater Noida, Uttar Pradesh",
+   "speciality": "MCPCB, single-sided FR4 PCBs, PCB & SMT assembly, prototyping.",
+   "vendorList": {
+    "row": 233,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2020"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "domain check 2026-10-18 (name + PCB terms on home page; India geography verified after crawl)"
+  },
+  {
+   "id": "laxtech-electronics",
+   "name": "Laxtech Electronics India Pvt Ltd",
+   "website": "https://www.laxtechindia.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Noida Sec-65, Uttar Pradesh",
+   "speciality": "Double-sided PCB assembly, SMT soldering, box build, component sourcing.",
+   "vendorList": {
+    "row": 234,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2016"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "dixon",
+   "name": "Dixon Technologies (India) Ltd",
+   "website": "https://dixoninfo.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Noida, Uttar Pradesh",
+   "speciality": "EMS: consumer electronics, lighting, set-top boxes, energy meters, appliances. (EMS)",
+   "vendorList": {
+    "row": 235,
+    "sourceOfRecord": "EFY Top-10 EMS list",
+    "confidence": "Low-Medium: verify before outreach; Contact from trade list - verify"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": []
+  },
+  {
+   "id": "frog-innovations",
+   "name": "Frog Innovations Limited",
+   "website": "https://indiamart.com/frog-innovations",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Noida, Uttar Pradesh",
+   "speciality": "Contract EMS, box-build assembly, double-sided PCB, SMT & THT assembly, OEM/ODM; power adapters, LED drivers, SMPS. (EMS)",
+   "vendorList": {
+    "row": 236,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2004; Umesh Singh"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "info-power",
+   "name": "Info Power Technologies Pvt Ltd",
+   "website": "https://www.iptl.in",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Noida, Uttar Pradesh",
+   "speciality": "Single/double/multilayer PCBs; solar lighting systems.",
+   "vendorList": {
+    "row": 237,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "web search 2026-10-18"
+  },
+  {
+   "id": "rajpoot-electronic",
+   "name": "Rajpoot Electronic",
+   "website": "https://indiamart.com/rajpoot-electronic",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Noida, Uttar Pradesh",
+   "speciality": "PC board assembly; single-side, metal-core & multilayer PCBs.",
+   "vendorList": {
+    "row": 238,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; Shyam Singh"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "visionary-products-circuits",
+   "name": "Visionary Products & Circuits Pvt Ltd",
+   "website": "https://indiamart.com/visionaryproductscircuits",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Noida, Uttar Pradesh",
+   "speciality": "Single-side, aluminium, CEM1, metal-core, multilayer & prototype PCBs.",
+   "vendorList": {
+    "row": 239,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2017"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "wintech-pcb",
+   "name": "Wintech PCB Solutions",
+   "website": "https://wintechpcb.com",
+   "basis": "website",
+   "siteKind": "own",
+   "location": "Noida, Uttar Pradesh",
+   "speciality": "PCBs, metal-core PCBs, membrane keypads, PCB assembly, reverse engineering, PCB testing.",
+   "vendorList": {
+    "row": 240,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.1997; Vijay Kaushik"
+   },
+   "discover": true,
+   "scrape": true,
+   "pages": [],
+   "websiteSource": "domain check 2026-10-18 (name + PCB terms on home page; India geography verified after crawl)"
+  },
+  {
+   "id": "goodwin-electronics",
+   "name": "Goodwin Electronics Pvt Ltd",
+   "website": "https://indiamart.com/goodwinelectronics",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Kolkata, West Bengal",
+   "speciality": "Box build, cable/PCB assemblies, coil winding, turnkey manufacturing.",
+   "vendorList": {
+    "row": 241,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.1994"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "k-d-p-micro-point",
+   "name": "K.D.P. Micro Point Pvt Ltd",
+   "website": "https://indiamart.com/kdp-micro-point",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Kolkata, West Bengal",
+   "speciality": "PCB assembly, single/double-sided PCB fabrication, rail signalling equipment.",
+   "vendorList": {
+    "row": 242,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.1993"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  },
+  {
+   "id": "linc-sm",
+   "name": "Linc SM Technology",
+   "website": "https://indiamart.com/lincsmtechnology",
+   "basis": "website",
+   "siteKind": "marketplace",
+   "location": "Kolkata, West Bengal",
+   "speciality": "SMT boards, double-side PTH & aluminium-base PCBs, antennas.",
+   "vendorList": {
+    "row": 243,
+    "sourceOfRecord": "IM profile",
+    "confidence": "Medium: listing verified on IndiaMART profile; email not published; est.2017"
+   },
+   "discover": false,
+   "scrape": false,
+   "pages": []
+  }
+ ]
+}

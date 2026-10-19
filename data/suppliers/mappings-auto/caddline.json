@@ -1,0 +1,250 @@
+{
+ "supplier": "caddline",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 6 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "general-3",
+     "quote": "Our PCB Assembly Capabilities"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "SMT double-sided",
+    "Through-hole (THT) assembly",
+    "Mixed SMT + THT",
+    "Wave soldering",
+    "BGA assembly"
+   ],
+   "evidence": [
+    {
+     "src": "general-3",
+     "quote": "Surface Mount Technology (SMT) Assembly"
+    },
+    {
+     "src": "general-3",
+     "quote": "Single and double-sided SMT assembly."
+    },
+    {
+     "src": "general-3",
+     "quote": "Through-Hole (THT) Assembly"
+    },
+    {
+     "src": "general-3",
+     "quote": "Mixed Technology Assembly"
+    },
+    {
+     "src": "general-3",
+     "quote": "Manual or wave soldering options for through-hole components."
+    },
+    {
+     "src": "general-3",
+     "quote": "X-ray inspection for BGA and hidden joints."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-015",
+   "value": "0402",
+   "evidence": [
+    {
+     "src": "general-3",
+     "quote": "High-speed pick-and-place machines for SMD components (as small as 0402)."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-029",
+   "selected": [
+    "Leaded process (Sn63/Pb37)"
+   ],
+   "evidence": [
+    {
+     "src": "general-3",
+     "quote": "Separate processes for leaded or RoHS-compliant assemblies."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-031",
+   "selected": [
+    "Board cleaning (ultrasonic / aqueous)"
+   ],
+   "evidence": [
+    {
+     "src": "general-3",
+     "quote": "Ultrasonic cleaning and anti-static packaging to ensure safe delivery."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "Potting / encapsulation"
+   ],
+   "evidence": [
+    {
+     "src": "general-8",
+     "quote": "Photo Potting"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-035",
+   "selected": [
+    "ESD packaging"
+   ],
+   "evidence": [
+    {
+     "src": "general-3",
+     "quote": "Ultrasonic cleaning and anti-static packaging to ensure safe delivery."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "RoHS compliant process",
+    "REACH compliant"
+   ],
+   "evidence": [
+    {
+     "src": "general-3",
+     "quote": "Separate processes for leaded or RoHS-compliant assemblies."
+    },
+    {
+     "src": "contact-us",
+     "quote": "##### Reach Us:"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Single Sided Pcb Manufacturing"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-002",
+   "value": 12,
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Multilayer Upto 12 Layers"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Aluminium metal core PCB (MCPCB)",
+    "Polyimide flex PCB",
+    "Rigid-flex PCB"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Metal Core PCBs"
+    },
+    {
+     "src": "general-3",
+     "quote": "Rigid, Flexible, and Rigid-Flex PCBs"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-015",
+   "value": 0.102,
+   "evidence": [
+    {
+     "src": "general-8",
+     "quote": "Film Thickness: 4 mil / 5 mil"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-016",
+   "value": 0.127,
+   "evidence": [
+    {
+     "src": "general-8",
+     "quote": "Film Thickness: 4 mil / 5 mil"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Automated optical inspection (AOI)",
+    "2D X-ray inspection",
+    "Functional test (FCT)"
+   ],
+   "evidence": [
+    {
+     "src": "general-3",
+     "quote": "AOI (Automated Optical Inspection) for every board."
+    },
+    {
+     "src": "general-3",
+     "quote": "X-ray inspection for BGA and hidden joints."
+    },
+    {
+     "src": "general-3",
+     "quote": "Functional testing as per client specifications."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-001",
+   "selected": [
+    "Turnkey (you buy all components)"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "The ability to handle turn-key projects(PCBA) at any given time with professional and technical"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

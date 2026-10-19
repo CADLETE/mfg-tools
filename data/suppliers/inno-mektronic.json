@@ -1,0 +1,128 @@
+{
+ "supplier": {
+  "id": "inno-mektronic",
+  "name": "Inno Mektronic",
+  "basis": "extracted",
+  "website": "https://innomektronic.com",
+  "comment": null,
+  "sources": {
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "729da380c72ae5d0e4d40af769831468723834d965937fc9c8cd0261c18489a4",
+    "status": 200,
+    "textLines": 126,
+    "url": "https://innomektronic.com"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "Through-hole (THT) assembly",
+   "Mixed SMT + THT"
+  ],
+  "ASM-015": "01005",
+  "ASM-016": [
+   "01005 package supported",
+   "QFN / DFN",
+   "QFP / TQFP / LQFP",
+   "PoP (package on package) / CSP / WLCSP"
+  ],
+  "ASM-029": [
+   "Lead-free process (SAC305 or similar)"
+  ],
+  "ASM-032": [
+   "Glue / adhesive dispensing"
+  ],
+  "QA-003": [
+   "Statistical process control used"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "PCB Assembling | PCB Assembly Job Work | S.M.D."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Surface Mount Technology Solutions"
+    },
+    {
+     "src": "home",
+     "quote": "THT Assembly"
+    },
+    {
+     "src": "home",
+     "quote": "We offer you customer specific solutions for electronics SMT & THT pcb assembly, realised with nationof-the-art production and"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "the latest component spectrum from 01005 to QFP,QFN,BGA, BGA,"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "the latest component spectrum from 01005 to QFP,QFN,BGA, BGA,"
+    },
+    {
+     "src": "home",
+     "quote": "µBGA, CSP and flip-chip and many more."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-029": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "100% forced air Convection Stainless Steel Conveyor Pb Free Reflow"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Stencil Printer For Glue & Solder Paste"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-003": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "also features SPC fault monitoring & reporting."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

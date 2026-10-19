@@ -1,0 +1,262 @@
+{
+ "supplier": {
+  "id": "aptel-circuit",
+  "name": "Aptel Circuit",
+  "basis": "extracted",
+  "website": "https://www.aptelcircuit.in",
+  "comment": null,
+  "sources": {
+   "24-v-2-5a-ro-smps-10561584-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ffe3bf541dccbbfa3fa0867bdec32af4d5890fe8fd3a3852864069a919eab868",
+    "status": 200,
+    "textLines": 32,
+    "url": "https://www.aptelcircuit.in/24-v-2-5a-ro-smps-10561584.html"
+   },
+   "amplifier-pcb-circuit-10561537-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "834406e3f882e67defacf71001776d13fe7ac933f90bd42f45adeb852486ec5b",
+    "status": 200,
+    "textLines": 44,
+    "url": "https://www.aptelcircuit.in/amplifier-pcb-circuit-10561537.html"
+   },
+   "cam-1-pcb-circuit-10561539-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3edffe007ca724ca9b5e93f01a98ec5536c7df8cf91bc6e909c4d92a00c5e5b5",
+    "status": 200,
+    "textLines": 34,
+    "url": "https://www.aptelcircuit.in/cam-1-pcb-circuit-10561539.html"
+   },
+   "company-profile-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f1dfb11287bb4d4d02244671b8f20ac81bd1f01f41124c7a857220c7abc65940",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://www.aptelcircuit.in/company-profile.html"
+   },
+   "contact-us-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3922471eb107ea21de6d341c9fffa93a0fec3c4733625078b0989ae78f572131",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://www.aptelcircuit.in/contact-us.html"
+   },
+   "disinfection-box-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6b7eb11571ea6d815b68961cf45e1da67d8670055311297ac650ab4a15fbe67b",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://www.aptelcircuit.in/disinfection-box.html"
+   },
+   "electric-pcb-circuit-10561541-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "99eea9bebaf146357456429b2d92aebd9483028d806e66b04ca410eaf45bf93f",
+    "status": 200,
+    "textLines": 26,
+    "url": "https://www.aptelcircuit.in/electric-pcb-circuit-10561541.html"
+   },
+   "electronic-pcb-assembly-10561563-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "121ded4934ac9e65488fc6b1989878db15e7f3ae6c7d3a9a9e49b0efc414c391",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://www.aptelcircuit.in/electronic-pcb-assembly-10561563.html"
+   },
+   "electronic-pcb-circuit-10561535-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "005e7802ba11f66b5c4f6d7a6a791f5ef1638538389bbbfaccad992177f947ec",
+    "status": 200,
+    "textLines": 37,
+    "url": "https://www.aptelcircuit.in/electronic-pcb-circuit-10561535.html"
+   },
+   "high-bay-light-pcb-10561552-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "978c78685b62561021a5bb7258a2d5e5cfb00f2d2dac7b5901a405f9d172d1e4",
+    "status": 200,
+    "textLines": 35,
+    "url": "https://www.aptelcircuit.in/high-bay-light-pcb-10561552.html"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4e6e5908b3aba93deff9031085d0af7c23c428bd99782c0b27e297d6b02f2579",
+    "status": 200,
+    "textLines": 136,
+    "url": "https://www.aptelcircuit.in/aluminium-pcb-circuit-10561534.html"
+   },
+   "industrial-jarkan-chavno-machine-10561560-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4166f2f1544f79edd5fbb26a51939afaf222ee644503755237e20f4d80832d75",
+    "status": 200,
+    "textLines": 39,
+    "url": "https://www.aptelcircuit.in/industrial-jarkan-chavno-machine-10561560.html"
+   },
+   "led-drive-pcb-10561554-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6cc5431dad4b75b34b7c86e7a5cf2aa550b367c975554399ba8b73eb1527e607",
+    "status": 200,
+    "textLines": 31,
+    "url": "https://www.aptelcircuit.in/led-drive-pcb-10561554.html"
+   },
+   "led-floodlight-pcb-10561547-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9657890b83f90a078bdd2af0208dbe1ffaa463b7b494ef8f7dbaf5791d7fd119",
+    "status": 200,
+    "textLines": 35,
+    "url": "https://www.aptelcircuit.in/led-floodlight-pcb-10561547.html"
+   },
+   "led-pcb-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d0b3e47dc269fcf1a140f6ada5511c483964aa456cfc1e1a47d9a0c48f88c021",
+    "status": 200,
+    "textLines": 5,
+    "url": "https://www.aptelcircuit.in/led-pcb.html"
+   },
+   "metal-core-printed-circuit-board-10561553-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4b549709e2092a9d94b8d9719e7f90430e5e56221d3d32b6e8985cf08d3830b0",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://www.aptelcircuit.in/metal-core-printed-circuit-board-10561553.html"
+   },
+   "mobile-charger-pcb-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a667b4d899ea4d63c11e90cc47b1b03c503f8a99cd5389dbc62aa3df610d67d1",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://www.aptelcircuit.in/mobile-charger-pcb.html"
+   },
+   "pcb-circuit-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "acc31d32a04ccf4cf1dbfb58b650237d7710019b40a4b1a4f88d9e0334dfac28",
+    "status": 200,
+    "textLines": 5,
+    "url": "https://www.aptelcircuit.in/pcb-circuit.html"
+   },
+   "products-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e9ad1e856c842e4c18e505202bd3c4654c6a711cee88733f0a5065bfecffe160",
+    "status": 200,
+    "textLines": 17,
+    "url": "https://www.aptelcircuit.in/products.html"
+   },
+   "round-led-pcb-10561550-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c43e9b2a368a703bdffd85245d949b22a26bc7be07cd50ece10ebd536235b379",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://www.aptelcircuit.in/round-led-pcb-10561550.html"
+   },
+   "single-side-pcb-circuit-10561536-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3288b534b93ccfb7e6d2912582316d43dac6bdd42ca959f67bb4c3dbd8a1acdd",
+    "status": 200,
+    "textLines": 41,
+    "url": "https://www.aptelcircuit.in/single-side-pcb-circuit-10561536.html"
+   },
+   "sitemap-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b7bd6f8c900450fbde8cffaf3a858486a31133e214eb6f25d47503b4e47c2fab",
+    "status": 200,
+    "textLines": 5,
+    "url": "https://www.aptelcircuit.in/sitemap.html"
+   },
+   "smps-pcb-circuits-10561540-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "354d2c6c2fd4c7340e7cc7a54b71dcf6e614fac0d77864f227cc926bff315e75",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://www.aptelcircuit.in/smps-pcb-circuits-10561540.html"
+   },
+   "tubelight-chowk-pcb-10561551-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d85e01522c8c48dd74d884bfc20543be313f2b6ae8154fc7668842fef8b6a7f9",
+    "status": 200,
+    "textLines": 31,
+    "url": "https://www.aptelcircuit.in/tubelight-chowk-pcb-10561551.html"
+   },
+   "uv-led-light-10561583-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7113da9e10ea9ecdfbece639c02add53c04abcb74700b58c298359e5ce47b06f",
+    "status": 200,
+    "textLines": 31,
+    "url": "https://www.aptelcircuit.in/uv-led-light-10561583.html"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "FAB-005": [
+   "Aluminium metal core PCB (MCPCB)"
+  ],
+  "FAB-015": 1.0,
+  "FAB-016": 3.0
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronic-pcb-assembly-10561563-html",
+     "quote": "Electronic PCB Assembly - Electronic PCB Assembly Manufacturer & Supplier, Surat, India"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "amplifier-pcb-circuit-10561537-html",
+     "quote": "circuit board with 3 layers, customized panel size, and a durable aluminum base material."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "single-side-pcb-circuit-10561536-html",
+     "quote": "Affordable Price Single Side PCB Circuit, High-Quality Board with 1-3mm Thickness"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "single-side-pcb-circuit-10561536-html",
+     "quote": "Affordable Price Single Side PCB Circuit, High-Quality Board with 1-3mm Thickness"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

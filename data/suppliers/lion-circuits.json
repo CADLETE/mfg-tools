@@ -1,0 +1,2058 @@
+{
+ "supplier": {
+  "id": "lion-circuits",
+  "name": "Lion Circuits",
+  "basis": "supplier-form+website",
+  "website": "https://www.lioncircuits.com",
+  "comment": "India (Bengaluru). Also returned the form; the website scrape is treated as final where the two differ (owner decision 2026-10-18).",
+  "sources": {
+   "assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "472c62b46b9928b2630e00e5b86cf8b970abcac82e33bc76b38eb98be04683b3",
+    "status": 200,
+    "textLines": 77,
+    "url": "https://www.lioncircuits.com/pcb-assembly"
+   },
+   "capabilities": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5ab1b232ac79eda9f5db6a5a1f98c6e877acd2926b4c0c7883c80beb84dfcb41",
+    "status": 200,
+    "textLines": 363,
+    "url": "https://www.lioncircuits.com/pcb-manufacturing-capabilities"
+   },
+   "confidentiality": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "56ea4f156312ae2a3914a31f5a9b226ead5c3cc4185c266558813fb6d06a3a67",
+    "status": 200,
+    "textLines": 17,
+    "url": "https://www.lioncircuits.com/pcb-design-confidentiality"
+   },
+   "fabrication": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "df8e3444ae43a6d035176c95d60f8c97733492e2b1f2bde5600882d8c55260fe",
+    "status": 200,
+    "textLines": 174,
+    "url": "https://www.lioncircuits.com/pcb-fabrication"
+   },
+   "faq-component-sourcing-can-i-ship-the-components-directly-to-you-from-the-vendor": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "12b9fcf775621e1ef919df4facebf76e7f2ba6c26279343fa71ea6b439f9e6e8",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://www.lioncircuits.com/faq/component-sourcing/can-I-ship-the-components-directly-to-you-from-the-vendor"
+   },
+   "faq-component-sourcing-can-you-help-me-source-electronic-components": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a5b1d41746a1c75ba2d21b0dda8965aeb72db574419fe933a4427638f16e31b8",
+    "status": 200,
+    "textLines": 24,
+    "url": "https://www.lioncircuits.com/faq/component-sourcing/can-you-help-me-source-electronic-components"
+   },
+   "faq-component-sourcing-how-do-you-ensure-the-delivery-is-done-sooner-and-the-durabi": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fdad183d87fc246dbfac89331315e2d68e46532c1c7642f909b2b77cddcb07e7",
+    "status": 200,
+    "textLines": 22,
+    "url": "https://www.lioncircuits.com/faq/component-sourcing/how-do-you-ensure-the-delivery-is-done-sooner-and-the-durability-of-components-procured"
+   },
+   "faq-component-sourcing-how-do-you-source-components": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d6316d069bef3a5d47187d809367326ce0829db9cb91f87cb2376ad64d07b71b",
+    "status": 200,
+    "textLines": 34,
+    "url": "https://www.lioncircuits.com/faq/component-sourcing/how-do-you-source-components"
+   },
+   "faq-component-sourcing-how-long-will-it-take-for-you-to-procure-the-components-and": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "917853a96361a07b7eee5c16bf86a164ef2a79fa7cfd08eb9b6e8b7ab77ce91b",
+    "status": 200,
+    "textLines": 20,
+    "url": "https://www.lioncircuits.com/faq/component-sourcing/how-long-will-it-take-for-you-to-procure-the-components-and-begin-the-assembly"
+   },
+   "faq-component-sourcing-how-to-get-a-quote-for-components-sourcing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "82d4c4d771e3129318d6308eda4d979c2e33436458569ed4b5556cbba7d6ba2b",
+    "status": 200,
+    "textLines": 31,
+    "url": "https://www.lioncircuits.com/faq/component-sourcing/how-to-get-a-quote-for-components-sourcing"
+   },
+   "faq-component-sourcing-how-will-bom-scrub-help-me": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3e29b8c314de34a580e43503aabfa62fc9bb1c31c922c71e507804d3b78a8ff8",
+    "status": 200,
+    "textLines": 23,
+    "url": "https://www.lioncircuits.com/faq/component-sourcing/how-will-BOM-Scrub-help-me"
+   },
+   "faq-component-sourcing-should-i-supply-the-components-in-reel-tray-or-cut-tapes": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1fb89b11c30fcfbcb617dfec6ca7cc221ecb9bac9566469a2b94ffb0f7c8c1b9",
+    "status": 200,
+    "textLines": 18,
+    "url": "https://www.lioncircuits.com/faq/component-sourcing/should-i-supply-the-components-in-reel-tray-or-cut-tapes"
+   },
+   "faq-component-sourcing-what-is-bom-scrub": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3a208c996e22d93904cf10bfaad9d8e4b2af0c1ce880aa334d411f8230fca87e",
+    "status": 200,
+    "textLines": 22,
+    "url": "https://www.lioncircuits.com/faq/component-sourcing/what-is-BOM-Scrub"
+   },
+   "faq-component-sourcing-where-do-your-source-your-components-from": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7ce8ad6979fa7c67816ad467125acf826584fd3e066beac6a78ad7d5dc9bad9f",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://www.lioncircuits.com/faq/component-sourcing/where-do-your-source-your-components-from"
+   },
+   "faq-component-sourcing-will-you-ship-the-unused-components-to-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1a8e55b69b6d0f1a371856a57816032060064fd4b5c6d90a935148724eeff77f",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://www.lioncircuits.com/faq/component-sourcing/will-you-ship-the-unused-components-to-us"
+   },
+   "faq-general-can-i-place-order-for-flexible-pcbs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e4b4ce00031cf02152f3235548db36f29097fb95f9b7fdab787e35ccdee956e2",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://www.lioncircuits.com/faq/general/can-i-place-order-for-flexible-pcbs"
+   },
+   "faq-general-can-we-order-more-than-100-units-using-standard-service": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c4211e9040105d2930b64cef4ae0ea844ce3c0984978cbd19eecbb4ad106c456",
+    "status": 200,
+    "textLines": 36,
+    "url": "https://www.lioncircuits.com/faq/general/can-we-order-more-than-100-units-using-standard-service"
+   },
+   "faq-general-can-you-help-us-in-sourcing-electronic-components": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "890bc57e3de3545e0b2855bd1e875f510bf2156aa4a629f9c0c69636a7ea3445",
+    "status": 200,
+    "textLines": 31,
+    "url": "https://www.lioncircuits.com/faq/general/can-you-help-us-in-sourcing-electronic-components"
+   },
+   "faq-general-do-we-provide-quotation-without-the-gerber-file": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5a9ad34c4b978d8a075861ca9dcf2263366fd99b18f1e57abfba5c4ecf110255",
+    "status": 200,
+    "textLines": 17,
+    "url": "https://www.lioncircuits.com/faq/general/do-we-provide-quotation-without-the-gerber-file"
+   },
+   "faq-general-do-you-support-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c9275b6ccf61cc7d52789502bafafd7680ab453f5f8e0606034d8a40297346f5",
+    "status": 200,
+    "textLines": 30,
+    "url": "https://www.lioncircuits.com/faq/general/do-you-support-assembly"
+   },
+   "faq-general-do-you-support-in-designing-a-pcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "34aca3bc0904a91710556b0b8217452cc11357a57d111ca5c32b78e5bc8d1f80",
+    "status": 200,
+    "textLines": 21,
+    "url": "https://www.lioncircuits.com/faq/general/do-you-support-in-designing-a-PCB"
+   },
+   "faq-general-how-many-layer-pcbs-can-lion-manufacture": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1737ddecf19771bd3d3b971f01e8b7af3683b3ae6073a482ae367f449c9a39b3",
+    "status": 200,
+    "textLines": 21,
+    "url": "https://www.lioncircuits.com/faq/general/how-many-layer-pcbs-can-lion-manufacture"
+   },
+   "faq-general-what-happens-if-the-board-are-is-not-successfully-generated": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "50d75b2a8563f33965db9d9cec5053deb2aac85b36416aca54ab4f2517077903",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://www.lioncircuits.com/faq/general/what-happens-if-the-board-are-is-not-successfully-generated"
+   },
+   "faq-general-what-is-custom-service": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7c517d2a2ebe51559ff7c5cf3b9fd6e9abe073f014569f178d6fd2f8fb52dc3d",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://www.lioncircuits.com/faq/general/what-is-custom-service"
+   },
+   "faq-general-what-is-mii-service": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "78b0e1cd03112026d40ca7e6d892597a5ee1e580722e638b3aec6ba5483bd1f8",
+    "status": 200,
+    "textLines": 29,
+    "url": "https://www.lioncircuits.com/faq/general/what-is-Mii-Service"
+   },
+   "faq-general-what-is-rush-service": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7c247b573fe68f09a313f70fc4398c09e4bcd68ecb421ed427fa8e59492ae28c",
+    "status": 200,
+    "textLines": 41,
+    "url": "https://www.lioncircuits.com/faq/general/what-is-rush-service"
+   },
+   "faq-general-what-is-standard-service": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8928dfb500943eeef3e4f1f8665b046845e313170eaf17e12418287bfac22ece",
+    "status": 200,
+    "textLines": 24,
+    "url": "https://www.lioncircuits.com/faq/general/what-is-standard-service"
+   },
+   "faq-general-what-is-the-expected-lead-time": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f9f708d4f270595c1365e690cb8bba94fc45d36b0844c07b6843b3c79192ec29",
+    "status": 200,
+    "textLines": 32,
+    "url": "https://www.lioncircuits.com/faq/general/what-is-the-expected-lead-time"
+   },
+   "faq-general-what-is-the-pcb-colour-used-in-standard-service": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bfef7dc936f4cdddb0f99fe985f89ad095cfb170fcc8762febdc3050c6342485",
+    "status": 200,
+    "textLines": 19,
+    "url": "https://www.lioncircuits.com/faq/general/what-is-the-pcb-colour-used-in-standard-service"
+   },
+   "faq-general-what-is-the-timeline-for-standard-service": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b843c0abfcfaace552e037d6ec21fb4f4f23419ca32798b5a71b49557fee5fed",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://www.lioncircuits.com/faq/general/what-is-the-timeline-for-standard-service"
+   },
+   "faq-order-related-i-want-the-test-report-of-my-pcb-where-can-i-get-it": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "41feeebdc620f508082028fb5d02ba3d3322ecc117e471d505964d17af3191cd",
+    "status": 200,
+    "textLines": 18,
+    "url": "https://www.lioncircuits.com/faq/order-related/I-want-the-test-report-of-my-PCB-Where-can-I-get-it"
+   },
+   "faq-order-related-what-are-the-types-of-functional-testing-that-can-be-support": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c295850cd87766983877823e19557a35d67ad86db11ae9b663fe6a40784f80a5",
+    "status": 200,
+    "textLines": 24,
+    "url": "https://www.lioncircuits.com/faq/order-related/what-are-the-types-of-functional-testing-that-can-be-supported"
+   },
+   "faq-pcb-assembly-can-i-place-an-order-for-a-stencil-only": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5fb943134ceab8d93786452bba4d08464c6d02c2fb8bc4bd8f79b1b5771717a8",
+    "status": 200,
+    "textLines": 19,
+    "url": "https://www.lioncircuits.com/faq/pcb-assembly/can-I-place-an-order-for-a-stencil-only"
+   },
+   "faq-pcb-assembly-can-we-reuse-framed-stencil-for-future-orders": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b3c862e9da64060d0347a2ec105f232d4a8d5f76debcb6030a4b6612eb51a922",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://www.lioncircuits.com/faq/pcb-assembly/can-we-reuse-framed-stencil-for-future-orders"
+   },
+   "faq-pcb-assembly-can-you-produce-and-provide-smt-stencil": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "60d21007f9601ebc1d42ffa40edf9035b2394496b2e162c79b87bad27cf34e5d",
+    "status": 200,
+    "textLines": 24,
+    "url": "https://www.lioncircuits.com/faq/pcb-assembly/can-you-produce-and-provide-smt-stencil"
+   },
+   "faq-pcb-assembly-do-you-accept-the-components-supplied-by-customer-themselves": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "831d708552b6ad22d80d4d69eb7592d5a400556273516d8b6e749c19a6d33eb7",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://www.lioncircuits.com/faq/pcb-assembly/do-you-accept-the-components-supplied-by-customer-themselves"
+   },
+   "faq-pcb-assembly-do-you-offer-rohs-compliant-assemblies": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6d9a4f117130cb551179eef9f08db0839a7b03b0392d662ebdb78c9e052ed237",
+    "status": 200,
+    "textLines": 17,
+    "url": "https://www.lioncircuits.com/faq/pcb-assembly/do-you-offer-rohs-compliant-assemblies"
+   },
+   "faq-pcb-assembly-do-you-support-bga-component-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8a88900bf0be82d14d94589f8ce512341126c3ec9e19c7697066cfe8cf92a75a",
+    "status": 200,
+    "textLines": 22,
+    "url": "https://www.lioncircuits.com/faq/pcb-assembly/do-you-support-bga-component-assembly"
+   },
+   "faq-pcb-assembly-how-long-do-you-take-for-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b8399dc99c7c7db44d096a18223779d0beccd26d37fabd80059e9d689b361c93",
+    "status": 200,
+    "textLines": 28,
+    "url": "https://www.lioncircuits.com/faq/pcb-assembly/how-long-do-you-take-for-assembly"
+   },
+   "faq-pcb-assembly-what-are-the-different-assembly-inspection-services-provided": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "66941bca3df520f87ea2dd525bd093fff437044e5421ceacc3db899b3635d820",
+    "status": 200,
+    "textLines": 18,
+    "url": "https://www.lioncircuits.com/faq/pcb-assembly/what-are-the-different-assembly-inspection-services-provided-by-lion-circuits"
+   },
+   "faq-pcb-assembly-what-are-the-different-testing-services-provided-by-you": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "dae7559679a1b977b268ba809cfc677f212bb489f2cd39521f1d8376f8275ddd",
+    "status": 200,
+    "textLines": 26,
+    "url": "https://www.lioncircuits.com/faq/pcb-assembly/what-are-the-different-testing-services-provided-by-you"
+   },
+   "faq-pcb-assembly-what-files-do-i-need-to-provide-for-an-assembly-order": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8d905f99d857b9a6fe7bc088a1a2eae7286064ae359070f5fcfcb2e08f305793",
+    "status": 200,
+    "textLines": 58,
+    "url": "https://www.lioncircuits.com/faq/pcb-assembly/what-files-do-I-need-to-provide-for-an-assembly-order"
+   },
+   "faq-pcb-assembly-what-is-a-smt-stencil-and-why-is-it-needed-for-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "307f9548987363f1d1dd16c3dd37cfb53483d60ffcb8eb88c931bdc41df33a67",
+    "status": 200,
+    "textLines": 24,
+    "url": "https://www.lioncircuits.com/faq/pcb-assembly/what-is-a-smt-stencil-and-why-is-it-needed-for-assembly"
+   },
+   "faq-pcb-assembly-what-is-automatic-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "117e9d429c20e22acb077c470bc4bc8e1a5da3492d6eb60ac4706809afebae0b",
+    "status": 200,
+    "textLines": 28,
+    "url": "https://www.lioncircuits.com/faq/pcb-assembly/what-is-automatic-assembly"
+   },
+   "faq-pcb-assembly-what-is-manual-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "85aaeb22a95f61980540d421bf4f86b59cc455d0a749b6710a311bf032d229a5",
+    "status": 200,
+    "textLines": 28,
+    "url": "https://www.lioncircuits.com/faq/pcb-assembly/what-is-manual-assembly"
+   },
+   "faq-pcb-assembly-what-type-pcbs-do-you-assemble": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e4d38e730047ea617c944b3f1b5cd3d38354ddaea1f9fe3d8b46036091e0a36d",
+    "status": 200,
+    "textLines": 24,
+    "url": "https://www.lioncircuits.com/faq/pcb-assembly/what-type-pcbs-do-you-assemble"
+   },
+   "faq-pcb-assembly-why-should-i-panelise-my-pcbs-for-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "22d6c250454f344a91e665315388efe1c408423149e5db4953e2e90c9f157b0c",
+    "status": 200,
+    "textLines": 22,
+    "url": "https://www.lioncircuits.com/faq/pcb-assembly/why-should-I-panelise-my-PCBs-for-assembly"
+   },
+   "faq-pcb-assembly-will-every-pcba-be-tested-before-shipping": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "15e5dc1c5c507e756f3eaee154d4910c3f22eef18d991125141ab1c514f2a7cf",
+    "status": 200,
+    "textLines": 18,
+    "url": "https://www.lioncircuits.com/faq/pcb-assembly/will-every-pcba-be-tested-before-shipping"
+   },
+   "faq-pcb-fab-can-you-help-panalize-the-pcb-for-bulk-orders": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "871e326896da704dc05fe919a31734a7d7a074a0ccf26dbe9962e078f5a7032a",
+    "status": 200,
+    "textLines": 34,
+    "url": "https://www.lioncircuits.com/faq/pcb-fab/can-you-help-panalize-the-pcb-for-bulk-orders"
+   },
+   "faq-pcb-fab-what-is-dfm-review": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4fa99e431efb43cc81b632ee63ce51a45b0919610815adf00dea056c715dba6e",
+    "status": 200,
+    "textLines": 26,
+    "url": "https://www.lioncircuits.com/faq/pcb-fab/what-is-DFM-Review"
+   },
+   "faq-pcb-fab-what-is-v-groove-v-cut-or-scoring": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c3c3b7ce050b1c21cf497103456aef964db78595da611cd9fc6fb9e83003b9ed",
+    "status": 200,
+    "textLines": 17,
+    "url": "https://www.lioncircuits.com/faq/pcb-fab/what-is-v-groove(v-cut-or-scoring)"
+   },
+   "faq-pcb-fab-why-should-the-annular-ring-be-0-15-for-via-holes-and-the-vi": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4aad383cf95234dfb0e093df0e734398ec1f8f24af90a492a613199863b52440",
+    "status": 200,
+    "textLines": 19,
+    "url": "https://www.lioncircuits.com/faq/pcb-fab/why-should-the-annular-ring-be-0_15-for-via-holes-and-the-via-holes-be-a-minimum-of-0_4-mm"
+   },
+   "faq-pcb-fab-why-should-the-minimum-annular-ring-size-be-025-mm-for-throu": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "330f7027bffede3e44e055ffa83506cc4721bb195f9dd494544b187ea0a8cefd",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://www.lioncircuits.com/faq/pcb-fab/why-should-the-minimum-annular-ring-size-be-025-mm-for-through-holes"
+   },
+   "functional-testing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c3aab5cc2be7b6513db87cea35520f28912609d75406c2c8c4f415070cf2a7c6",
+    "status": 200,
+    "textLines": 360,
+    "url": "https://www.lioncircuits.com/pcb-manufacturing-capabilities/pcba-functional-testing"
+   },
+   "manufacturing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c71fd09b3eeaf1760a8042b94e194c9c869e449eb2330415d96143804695ffa7",
+    "status": 200,
+    "textLines": 48,
+    "url": "https://www.lioncircuits.com/pcb-manufacturing"
+   },
+   "quality-assurance": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9b1315c7a944c98ee188716eac286740f739b9dac2eadcbdcbb84d8b9080e493",
+    "status": 200,
+    "textLines": 23,
+    "url": "https://www.lioncircuits.com/lion-pcb-quality-assurance"
+   },
+   "rigid": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "45aa83b3fe6025349e4a81d136692becf627fd9015ae6955ebd26fc72b88fbe2",
+    "status": 200,
+    "textLines": 360,
+    "url": "https://www.lioncircuits.com/pcb-manufacturing-capabilities/rigid-pcb"
+   },
+   "shipping": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6528fe9a19d28761c3f970f8bf87ecbd7c787c85f2241ba2ed7bc4ad1de4511c",
+    "status": 200,
+    "textLines": 34,
+    "url": "https://www.lioncircuits.com/lion-pcb-shipping"
+   },
+   "user-guides": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3393c9977a7fb9eec382208beb585f6b6e7b0b71baa79b88a50bed1fe8279dd2",
+    "status": 200,
+    "textLines": 71,
+    "url": "https://www.lioncircuits.com/pcb-user-guides"
+   }
+  },
+  "note": "Returned the form AND has a scraped website. Website values win where they differ (owner decision 2026-10-18); `detail[qid].source` says where each answer came from.",
+  "received": "2026-10-17",
+  "sourceFile": "CADLETE_PCB_Supplier_Capability_Form .xlsx",
+  "sourceSha256": "21169de729185479ffbb20bbbc6ec604da415239f140058deb18234545e07d6b",
+  "sheetsFinished": {
+   "1_Company_Profile": false,
+   "2_Quote_Process": false,
+   "3_NRE_Stencil": false,
+   "4_PCB_Fabrication": false,
+   "5_PCB_Assembly": false,
+   "6_Sourcing_BOM": false,
+   "7_Firmware_Testing": false,
+   "8_Testing_QA": false
+  }
+ },
+ "answers": {
+  "CO-001": "Lion Circuits",
+  "CO-002": "Etapro Technologies Private Limited",
+  "CO-003": "29AAECE4585F1ZE",
+  "CO-004": 2016,
+  "CO-005": "Banglore,karantaka,India",
+  "CO-006": ": 21-D1, 11/1, 1st Main Road, NTTF Road, Opposite Prerana Motors, 2nd Phase, Peenya Industrial Area, Shivapura, Bengaluru, Karnataka 560058, India",
+  "CO-007": "WWW.LIONCIRCUITS.COM",
+  "CO-008": "Kushal Narendra",
+  "CO-009": "sales@lioncircuits.com",
+  "CO-010": "080 4711 2351",
+  "CO-011": "In-house factory",
+  "CO-012": "In-house factory",
+  "CO-013": "51 to 200",
+  "CO-014": 2000,
+  "CO-018": 10,
+  "CO-019": [
+   "India (domestic)"
+  ],
+  "CO-021": [
+   "ISO 9001",
+   "ISO 14001 (environment)"
+  ],
+  "CO-035": [
+   "100% advance"
+  ],
+  "CO-036": 5,
+  "CO-037": [
+   "Bank transfer (NEFT / RTGS)",
+   "UPI"
+  ],
+  "QP-001": [
+   "Gerber RS-274X",
+   "Pick and place (centroid) file"
+  ],
+  "QP-002": 1,
+  "QP-003": 1,
+  "QP-004": 2,
+  "QP-005": [
+   "Free DFM / DFA review before order",
+   "Instant online quote tool available"
+  ],
+  "QP-006": 2,
+  "QP-007": 2,
+  "QP-008": 6,
+  "QP-009": [
+   "Drill file (Excellon)",
+   "Test procedure"
+  ],
+  "QP-010": [
+   "Online instant quote",
+   "Email",
+   "Customer portal login",
+   "WhatsApp",
+   "Phone call"
+  ],
+  "QP-011": "40 40",
+  "QP-012": [
+   "You panelise customer boards free of charge",
+   "Customer-supplied panels accepted",
+   "Customs / export documents handled by you",
+   "Order tracking provided"
+  ],
+  "QP-013": [
+   "Custom branded packing"
+  ],
+  "QP-015": [
+   "DHL",
+   "Aramex",
+   "Blue Dart"
+  ],
+  "QP-016": [
+   "Certificate of conformance",
+   "Test report"
+  ],
+  "QP-017": [
+   "Standalone component sourcing offered (without assembly)"
+  ],
+  "QP-018": [
+   "7"
+  ],
+  "QP-019": [
+   "75 or fewer",
+   "76 to 150",
+   "151 to 250",
+   "More than 250"
+  ],
+  "NRE-001": 2200,
+  "NRE-002": 3000,
+  "NRE-009": [
+   "Flying probe test: included in price",
+   "Setup fee waived on repeat orders"
+  ],
+  "NRE-012": [
+   "Stencil supplied by you",
+   "Laser-cut stainless steel stencil",
+   "Framed stencil",
+   "Frameless stencil"
+  ],
+  "NRE-017": 2,
+  "NRE-018": 1,
+  "NRE-019": [
+   "2"
+  ],
+  "NRE-021": 2000,
+  "NRE-027": 1000,
+  "NRE-029": [
+   "Top and bottom on one stencil",
+   "Top and bottom on separate stencils"
+  ],
+  "NRE-032": [
+   "20 x 20 inch"
+  ],
+  "FAB-001": 2,
+  "FAB-002": 32,
+  "FAB-003": [
+   "2",
+   "4",
+   "6",
+   "8",
+   "10",
+   "12",
+   "14",
+   "16",
+   "18",
+   "20",
+   "22",
+   "24",
+   "26 to 32"
+  ],
+  "FAB-004": [
+   "FR4 standard Tg (130 to 140 C)",
+   "FR4 high Tg (170 C or above)"
+  ],
+  "FAB-005": [
+   "Copper core PCB",
+   "Polyimide flex PCB"
+  ],
+  "FAB-006": [
+   "Isola 185HR",
+   "Isola 370HR",
+   "Nan Ya NP-140F / NP-155F / NP-175F"
+  ],
+  "FAB-008": 3,
+  "FAB-012": 350,
+  "FAB-017": [
+   "0.4 mm",
+   "0.8 mm",
+   "1.2 mm",
+   "1.6 mm",
+   "2.0 mm"
+  ],
+  "FAB-020": [
+   "1 oz",
+   "2 oz",
+   "3 oz"
+  ],
+  "FAB-021": [
+   "0.5 oz",
+   "1 oz",
+   "2 oz"
+  ],
+  "FAB-022": 3,
+  "FAB-023": 2,
+  "FAB-024": [
+   "Controlled impedance",
+   "Castellated holes (plated half-holes)",
+   "Plated edges",
+   "Press-fit holes",
+   "Customer-defined custom stack-up accepted",
+   "Depth routing (non-plated)",
+   "Depth routing (plated through hole)",
+   "Countersink (plated hole)",
+   "Countersink (non-plated hole)"
+  ],
+  "FAB-026": 0.152,
+  "FAB-027": 0.152,
+  "FAB-028": 0.1,
+  "FAB-029": 0.1,
+  "FAB-030": 0.254,
+  "FAB-031": 0.305,
+  "FAB-032": 0.1,
+  "FAB-033": [
+   "3 / 3",
+   "6 / 6",
+   "8 / 8",
+   "Above 8 / 8"
+  ],
+  "FAB-034": 0.25,
+  "FAB-035": 6.3,
+  "FAB-045": 0.8,
+  "FAB-048": [
+   "0.10 mm"
+  ],
+  "FAB-049": [
+   "Tented vias (covered by solder mask)",
+   "Plugged vias (mask or epoxy plug)",
+   "Copper-filled vias",
+   "Via-in-pad"
+  ],
+  "FAB-055": [
+   "HASL / leaded",
+   "HASL / lead-free",
+   "ENIG (immersion gold)",
+   "Immersion tin"
+  ],
+  "FAB-056": "2oze",
+  "FAB-058": [
+   "green",
+   "black",
+   "blue",
+   "red",
+   "white"
+  ],
+  "FAB-063": [
+   "Solder mask on top",
+   "Solder mask on bottom",
+   "Silkscreen on top",
+   "Silkscreen on bottom"
+  ],
+  "FAB-064": [
+   "White"
+  ],
+  "FAB-068": [
+   "Single-ended",
+   "Differential pair",
+   "Coplanar waveguide",
+   "Stack-up defined by us",
+   "Stack-up supplied by the customer"
+  ],
+  "FAB-073": [
+   "FR4",
+   "Black FR4"
+  ],
+  "FAB-082": [
+   "V-score (V-cut) offered",
+   "Tab-route with mouse bites offered",
+   "Break-away rails offered",
+   "X-out (rejected boards in a panel) accepted",
+   "Break-route (CNC routing) separation",
+   "V-score and break-route combined"
+  ],
+  "FAB-083": [
+   "5 mm"
+  ],
+  "FAB-084": [
+   "2 mm"
+  ],
+  "FAB-085": [
+   "Single pieces",
+   "Panel by customer",
+   "Panel by supplier"
+  ],
+  "FAB-088": 2.0,
+  "FAB-089": 400,
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)",
+   "Electrical test: random sample option (instead of 100%)",
+   "Ionic contamination (cleanliness) testing",
+   "Solderability testing"
+  ],
+  "FAB-091": 1,
+  "FAB-093": [
+   "4 to 5"
+  ],
+  "FAB-094": [
+   "1 to 10 (prototype)",
+   "11 to 100",
+   "101 to 1,000"
+  ],
+  "FAB-096": [
+   "IPC-A-600 Class 2"
+  ],
+  "FAB-097": 5,
+  "FAB-098": 5,
+  "ASM-002": [
+   "SMT single-sided",
+   "SMT double-sided",
+   "Through-hole (THT) assembly",
+   "Mixed SMT + THT",
+   "Wave soldering",
+   "Hand soldering / manual wire soldering",
+   "Press-fit connector insertion",
+   "BGA assembly"
+  ],
+  "ASM-003": "Fully automatic SMT line with wave soldering (8-zone reflow oven)",
+  "ASM-004": [
+   "Rectangular",
+   "Circular",
+   "Irregular outline",
+   "Panelised boards",
+   "Single pieces"
+  ],
+  "ASM-005": [
+   "2 to 3"
+  ],
+  "ASM-006": [
+   "Prototype / quick-turn",
+   "Standard production",
+   "Volume production"
+  ],
+  "ASM-007": "50 x 100",
+  "ASM-008": "510 x 460",
+  "ASM-009": 390,
+  "SRC-001": [
+   "Turnkey (you buy all components)",
+   "Partial turnkey (you buy some / customer supplies some)",
+   "Customer-supplied parts accepted"
+  ],
+  "SRC-002": 3,
+  "SRC-003": [
+   "7 to 10"
+  ],
+  "SRC-004": [
+   "BOM cost shown line by line",
+   "Alternate part suggestions offered",
+   "Real-time stock and price visibility to customer"
+  ],
+  "SRC-007": [
+   "Buys only from authorised distributors or manufacturers",
+   "Digi-Key",
+   "Mouser",
+   "Arrow / Avnet",
+   "LCSC",
+   "Element14 / Farnell / RS"
+  ],
+  "SRC-014": 7.0,
+  "FW-006": [
+   "ISO 9001 (quality management)"
+  ],
+  "ASM-013": 5,
+  "ASM-033": 1,
+  "ASM-035": [
+   "ESD packaging",
+   "Prototype / single-board assembly with no minimum order"
+  ],
+  "ASM-015": "0201",
+  "ASM-011": "0.4 to 2.0",
+  "ASM-016": [
+   "0201 package supported",
+   "QFN / DFN",
+   "PoP (package on package) / CSP / WLCSP"
+  ],
+  "FAB-018": 10,
+  "ASM-032": [
+   "Conformal coating",
+   "MCU programming / firmware flashing"
+  ],
+  "FAB-095": [
+   "Prototype quantity of 1 board accepted"
+  ],
+  "FAB-037": 0.152,
+  "ASM-025": [
+   "Tape and reel handling",
+   "Cut tape handling",
+   "Tray / tube / loose part handling"
+  ],
+  "FAB-066": 0.5842,
+  "ASM-001": "Yes",
+  "ASM-028": 8,
+  "FAB-107": 0.254,
+  "QA-001": [
+   "Flying probe electrical test"
+  ],
+  "ASM-037": "up to 102 (length)",
+  "QA-003": [
+   "Test report supplied with shipment"
+  ],
+  "ASM-029": [
+   "Lead-free process (SAC305 or similar)",
+   "Leaded process (Sn63/Pb37)"
+  ],
+  "FAB-108": 0.3,
+  "QA-002": [
+   "Automated optical inspection (AOI)",
+   "2D X-ray inspection",
+   "In-circuit test (ICT)",
+   "Functional test (FCT)",
+   "Customer-provided test jig / procedure accepted"
+  ],
+  "FAB-059": 0.152,
+  "FAB-065": 0.152
+ },
+ "detail": {
+  "CO-019": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form"
+  },
+  "CO-021": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form"
+  },
+  "CO-035": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form"
+  },
+  "CO-037": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form"
+  },
+  "QP-001": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form"
+  },
+  "QP-005": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form"
+  },
+  "QP-009": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form"
+  },
+  "QP-010": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form"
+  },
+  "QP-012": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form"
+  },
+  "QP-013": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form"
+  },
+  "QP-015": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form"
+  },
+  "QP-016": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form"
+  },
+  "QP-017": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form"
+  },
+  "QP-018": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form"
+  },
+  "QP-019": {
+   "extraCharge": [],
+   "other": null,
+   "allOfTheAbove": true,
+   "source": "form"
+  },
+  "QP-020": {
+   "extraCharge": [],
+   "other": "(ticked, not described)",
+   "source": "form"
+  },
+  "NRE-009": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form"
+  },
+  "NRE-012": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form+website",
+   "basis": "derived",
+   "evidence": [
+    {
+     "src": "faq-pcb-assembly-can-you-produce-and-provide-smt-stencil",
+     "quote": "Framed stencils are laser cut solder paste stencils"
+    },
+    {
+     "src": "faq-pcb-assembly-can-you-produce-and-provide-smt-stencil",
+     "quote": "We offer both"
+    },
+    {
+     "src": "assembly",
+     "quote": "stainless steel metal stencils"
+    }
+   ],
+   "note": "Metal stencils only. Frameless for under 25 units, framed for production. Stencil-only orders by email.",
+   "webOnly": [
+    "Laser-cut stainless steel stencil"
+   ]
+  },
+  "NRE-013": {
+   "extraCharge": [],
+   "other": "(ticked, not described)",
+   "source": "form"
+  },
+  "NRE-019": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form"
+  },
+  "NRE-020": {
+   "extraCharge": [],
+   "other": "(ticked, not described)",
+   "source": "form"
+  },
+  "NRE-029": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form"
+  },
+  "NRE-032": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form"
+  },
+  "FAB-003": {
+   "extraCharge": [],
+   "other": null,
+   "source": "owner",
+   "basis": "owner",
+   "evidence": [],
+   "owner": true,
+   "note": "Owner decision 2026-10-18: Lion's returned form is correct, minimum 2 layers and maximum 32. The website is narrower (rigid 2 to 22 layers per its FAQ, 8 to 12 layers prototype-only, multilayer quoted by email) and also lists 1-layer under Custom; the owner's ruling overrides both.",
+   "formValue": [
+    "26 to 32"
+   ]
+  },
+  "FAB-004": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form+website",
+   "basis": "derived",
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "Core material: NP-140, NP-170, 185HR and 370HR grade"
+    }
+   ],
+   "note": "NP-140 is standard Tg; NP-170, 185HR and 370HR are high-Tg grades. Other cores on request.",
+   "webOnly": [
+    "FR4 high Tg (170 C or above)"
+   ]
+  },
+  "FAB-005": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form+website",
+   "basis": "derived",
+   "evidence": [
+    {
+     "src": "faq-general-can-i-place-order-for-flexible-pcbs",
+     "quote": "We currently have limited support for flexible PCBs"
+    }
+   ],
+   "note": "Limited: send the details to confirm per job. Rigid-flex, aluminium and ceramic are not mentioned.",
+   "webOnly": [
+    "Polyimide flex PCB"
+   ]
+  },
+  "FAB-006": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form+website",
+   "basis": "derived",
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "Core material: NP-140, NP-170, 185HR and 370HR grade"
+    },
+    {
+     "src": "fabrication",
+     "quote": "NP-140 2. NP-180 3. HR-370 4. HR-180"
+    }
+   ],
+   "note": "Prepregs 7628, 2116, 2113, 1080, 106; other prepreg on request. NP-140 / NP-170 are Nan Ya grades; matched to the form's NP-140F..175F label by family.",
+   "webOnly": [
+    "Isola 185HR",
+    "Isola 370HR"
+   ]
+  },
+  "FAB-017": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form+website",
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "faq-general-what-is-custom-service",
+     "quote": "PCB Thickness - 0.4mm, 0.8mm, 1.2mm, 1.6mm, 2.0mm"
+    }
+   ],
+   "note": "Custom tier. MII is 1.6 mm only. Rush has the same list as Custom.",
+   "webOnly": [
+    "0.8 mm",
+    "1.2 mm",
+    "2.0 mm"
+   ]
+  },
+  "FAB-020": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form+website",
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "1oz(35um), 2oz(70um), 3oz(105um) 1oz(35um),2oz(70um)"
+    }
+   ],
+   "note": "Custom: 1, 2, 3 oz. Rush: 1, 2 oz. MII: 1 oz.",
+   "webOnly": []
+  },
+  "FAB-021": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form+website",
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "Inner/Outer layer copper finish can be 1oz or 2 oz."
+    }
+   ],
+   "note": "Multilayer boards.",
+   "webOnly": []
+  },
+  "FAB-024": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form+website",
+   "basis": "derived",
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "support multilayer printed circuit boards upto 12 layers including impedance control"
+    },
+    {
+     "src": "capabilities",
+     "quote": "Edge Castellation No Yes No"
+    }
+   ],
+   "note": "Castellation: Custom tier only (not MII or Rush).",
+   "webOnly": []
+  },
+  "FAB-033": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form+website",
+   "basis": "derived",
+   "evidence": [
+    {
+     "src": "fabrication",
+     "quote": "minimum trace width/space 6mil/6mil 3mil/3mil"
+    },
+    {
+     "src": "capabilities",
+     "quote": "For 1oz: 6/6 mil For 2oz: 10/10 mil For 3oz: 12/12 mil"
+    }
+   ],
+   "note": "3/3 mil is the High Precision column (4 to 22 layers, on request); 6/6 mil standard; 8/8 mil Rush; 10 and 12 mil for 2 and 3 oz.",
+   "webOnly": [
+    "6 / 6",
+    "8 / 8",
+    "Above 8 / 8"
+   ]
+  },
+  "FAB-048": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form"
+  },
+  "FAB-049": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form"
+  },
+  "FAB-055": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form+website",
+   "basis": "derived",
+   "evidence": [
+    {
+     "src": "faq-general-what-is-custom-service",
+     "quote": "PCB Finish - HASL, Lead-free HASL, Gold Plating"
+    },
+    {
+     "src": "faq-general-what-is-rush-service",
+     "quote": "PCB Finish - HASL, Lead-free HASL"
+    }
+   ],
+   "note": "Gold plating read as ENIG (the manufacturing page names HASL/ENIG). Custom tier; Rush HASL only; MII HASL only.",
+   "webOnly": []
+  },
+  "FAB-058": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form+website",
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "faq-general-what-is-custom-service",
+     "quote": "PCB Color - Green, Blue, Black, White, Red"
+    }
+   ],
+   "note": "Custom and Rush. MII is green only.",
+   "webOnly": [
+    "green",
+    "blue",
+    "black",
+    "red"
+   ]
+  },
+  "FAB-063": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form"
+  },
+  "FAB-064": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form"
+  },
+  "FAB-068": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form"
+  },
+  "FAB-073": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form"
+  },
+  "FAB-082": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form+website",
+   "basis": "derived",
+   "evidence": [
+    {
+     "src": "faq-pcb-fab-can-you-help-panalize-the-pcb-for-bulk-orders",
+     "quote": "1. V-Groove Scoring"
+    },
+    {
+     "src": "faq-pcb-fab-can-you-help-panalize-the-pcb-for-bulk-orders",
+     "quote": "2. Routing"
+    }
+   ],
+   "note": "Panelisation only in Custom and Rush; MII does not support V-groove panels. Lion panelises bulk orders for the customer (extra INR 350 / 500 per additional design).",
+   "webOnly": []
+  },
+  "FAB-083": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form"
+  },
+  "FAB-084": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form"
+  },
+  "FAB-085": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form"
+  },
+  "FAB-088": {
+   "note": "Cell is date-formatted in the form; read back as the number typed.",
+   "source": "form"
+  },
+  "FAB-090": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form+website",
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "faq-order-related-i-want-the-test-report-of-my-pcb-where-can-i-get-it",
+     "quote": "We perform FPT(flying probe test) on all the bare boards"
+    }
+   ],
+   "webOnly": []
+  },
+  "FAB-093": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form"
+  },
+  "FAB-094": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form"
+  },
+  "FAB-096": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form"
+  },
+  "ASM-002": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form+website",
+   "basis": "derived",
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "Surface mount and through hole assembly on one or both sides of the PCB."
+    },
+    {
+     "src": "assembly",
+     "quote": "We support through hole component assembly using wave soldering. Combination of SMT and TH components is possible."
+    },
+    {
+     "src": "faq-pcb-assembly-what-is-manual-assembly",
+     "quote": "The components will be hand soldered"
+    },
+    {
+     "src": "faq-pcb-assembly-do-you-support-bga-component-assembly",
+     "quote": "BGA assembling capabilities with real-time X-ray inspection"
+    }
+   ],
+   "webOnly": [
+    "Wave soldering"
+   ]
+  },
+  "ASM-004": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form+website",
+   "basis": "derived",
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "Non-rectangular boards must be panelized with side rails (5mm) on the longer edge for machine assembly."
+    }
+   ],
+   "webOnly": [
+    "Irregular outline"
+   ]
+  },
+  "ASM-005": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form"
+  },
+  "ASM-006": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form"
+  },
+  "SRC-001": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form+website",
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "Turn-Key Assembly (Full Turn-Key and Partial Turn-Key Support)"
+    },
+    {
+     "src": "faq-pcb-assembly-do-you-accept-the-components-supplied-by-customer-themselves",
+     "quote": "LionCircuits policy currently accepts the components supplied by our customers"
+    }
+   ],
+   "webOnly": [
+    "Partial turnkey (you buy some / customer supplies some)",
+    "Customer-supplied parts accepted"
+   ]
+  },
+  "SRC-003": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form+website",
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "faq-component-sourcing-how-long-will-it-take-for-you-to-procure-the-components-and",
+     "quote": "it takes 7 to 10 days for procuring components"
+    }
+   ],
+   "webOnly": []
+  },
+  "SRC-004": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form+website",
+   "basis": "derived",
+   "evidence": [
+    {
+     "src": "faq-component-sourcing-where-do-your-source-your-components-from",
+     "quote": "Component Procurement Tool"
+    },
+    {
+     "src": "faq-component-sourcing-how-will-bom-scrub-help-me",
+     "quote": "compare prices and stock availability in real-time from various global suppliers"
+    }
+   ],
+   "webOnly": [
+    "Alternate part suggestions offered",
+    "Real-time stock and price visibility to customer"
+   ]
+  },
+  "SRC-007": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form+website",
+   "basis": "derived",
+   "evidence": [
+    {
+     "src": "faq-component-sourcing-how-do-you-source-components",
+     "quote": "We only procure from leading authorized distributor"
+    },
+    {
+     "src": "faq-component-sourcing-where-do-your-source-your-components-from",
+     "quote": "Digi-Key, Mouser Electronics, Element14, Arrow Electronics, Avnet, RS Components"
+    }
+   ],
+   "note": "Also considers vendors the customer recommends.",
+   "webOnly": [
+    "Buys only from authorised distributors or manufacturers",
+    "Digi-Key"
+   ]
+  },
+  "SRC-014": {
+   "note": "Cell is date-formatted in the form; read back as the number typed.",
+   "source": "form"
+  },
+  "FW-006": {
+   "extraCharge": [],
+   "other": null,
+   "source": "form"
+  },
+  "CO-001": {
+   "source": "form"
+  },
+  "CO-002": {
+   "source": "form"
+  },
+  "CO-003": {
+   "source": "form"
+  },
+  "CO-004": {
+   "source": "form"
+  },
+  "CO-005": {
+   "source": "form"
+  },
+  "CO-006": {
+   "source": "form"
+  },
+  "CO-007": {
+   "source": "form"
+  },
+  "CO-008": {
+   "source": "form"
+  },
+  "CO-009": {
+   "source": "form"
+  },
+  "CO-010": {
+   "source": "form"
+  },
+  "CO-011": {
+   "source": "form"
+  },
+  "CO-012": {
+   "source": "form"
+  },
+  "CO-013": {
+   "source": "form"
+  },
+  "CO-014": {
+   "source": "form"
+  },
+  "CO-018": {
+   "source": "form"
+  },
+  "CO-036": {
+   "source": "form"
+  },
+  "QP-002": {
+   "source": "form"
+  },
+  "QP-003": {
+   "source": "form"
+  },
+  "QP-004": {
+   "source": "form"
+  },
+  "QP-006": {
+   "source": "form"
+  },
+  "QP-007": {
+   "source": "form"
+  },
+  "QP-008": {
+   "source": "form"
+  },
+  "QP-011": {
+   "source": "form"
+  },
+  "NRE-001": {
+   "source": "form"
+  },
+  "NRE-002": {
+   "source": "form"
+  },
+  "NRE-017": {
+   "source": "form"
+  },
+  "NRE-018": {
+   "source": "form"
+  },
+  "NRE-021": {
+   "source": "form"
+  },
+  "NRE-027": {
+   "source": "form"
+  },
+  "FAB-001": {
+   "source": "owner",
+   "basis": "owner",
+   "evidence": [],
+   "owner": true,
+   "note": "Owner decision 2026-10-18: Lion's returned form is correct, minimum 2 layers and maximum 32. The website is narrower (rigid 2 to 22 layers per its FAQ, 8 to 12 layers prototype-only, multilayer quoted by email) and also lists 1-layer under Custom; the owner's ruling overrides both."
+  },
+  "FAB-002": {
+   "source": "owner",
+   "basis": "owner",
+   "evidence": [],
+   "owner": true,
+   "note": "Owner decision 2026-10-18: Lion's returned form is correct, minimum 2 layers and maximum 32. The website is narrower (rigid 2 to 22 layers per its FAQ, 8 to 12 layers prototype-only, multilayer quoted by email) and also lists 1-layer under Custom; the owner's ruling overrides both."
+  },
+  "FAB-008": {
+   "source": "form+website",
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "Minimum Board Dimension 3mm * 3mm 3mm * 3mm 3mm * 3mm"
+    }
+   ],
+   "note": "All three tiers."
+  },
+  "FAB-012": {
+   "source": "form"
+  },
+  "FAB-022": {
+   "source": "form+website",
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "1oz(35um), 2oz(70um), 3oz(105um)"
+    }
+   ]
+  },
+  "FAB-023": {
+   "source": "form+website",
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "Inner/Outer layer copper finish can be 1oz or 2 oz."
+    }
+   ],
+   "note": "The returned form said 3 oz; the multilayer page says 2 oz.",
+   "formValue": 3
+  },
+  "FAB-026": {
+   "source": "form+website",
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "For 1oz: 6/6 mil For 2oz: 10/10 mil For 3oz: 12/12 mil"
+    }
+   ],
+   "note": "Custom, 1 oz: 6/6 mil. MII 6/6 mil; Rush 8/8 mil. 'High Precision' column on the fabrication page: 3/3 mil (0.076 mm). The returned form said 0.1 mm.",
+   "formValue": 0.1
+  },
+  "FAB-027": {
+   "source": "form+website",
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "For 1oz: 6/6 mil For 2oz: 10/10 mil For 3oz: 12/12 mil"
+    }
+   ],
+   "note": "As FAB-026.",
+   "formValue": 0.1
+  },
+  "FAB-028": {
+   "source": "form"
+  },
+  "FAB-029": {
+   "source": "form"
+  },
+  "FAB-030": {
+   "source": "form+website",
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "For 1oz: 6/6 mil For 2oz: 10/10 mil For 3oz: 12/12 mil"
+    }
+   ],
+   "note": "2 oz: 10/10 mil, Custom and Rush.",
+   "formValue": 0.25
+  },
+  "FAB-031": {
+   "source": "form+website",
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "For 1oz: 6/6 mil For 2oz: 10/10 mil For 3oz: 12/12 mil"
+    }
+   ],
+   "note": "3 oz: 12/12 mil, Custom only.",
+   "formValue": 0.25
+  },
+  "FAB-032": {
+   "source": "form"
+  },
+  "FAB-034": {
+   "source": "form+website",
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "Drill Hole Diameter(Mechanical) 0.35 - 6.3mm 0.25 - 6.3mm 0.4 - 6.3mm"
+    }
+   ],
+   "note": "Custom. MII 0.35, Rush 0.4; High Precision 0.15 (fabrication page). The returned form said 0.35.",
+   "formValue": 0.35
+  },
+  "FAB-035": {
+   "source": "form+website",
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "Drill Hole Diameter(Mechanical) 0.35 - 6.3mm 0.25 - 6.3mm 0.4 - 6.3mm"
+    }
+   ],
+   "formValue": 0.3
+  },
+  "FAB-045": {
+   "source": "form+website",
+   "basis": "derived",
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "Minimum diameter for slots 0.8mm 0.8mm 0.8mm"
+    }
+   ],
+   "note": "Page says 'slots' without plated or non-plated."
+  },
+  "FAB-056": {
+   "source": "form"
+  },
+  "FAB-089": {
+   "source": "form"
+  },
+  "FAB-091": {
+   "source": "form+website",
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "faq-general-what-is-rush-service",
+     "quote": "You can order a minimum of 1 unit"
+    }
+   ],
+   "note": "Rush. MII: 5 to 50 boards in multiples of 10; Custom has no stated minimum.",
+   "formValue": 5
+  },
+  "FAB-097": {
+   "source": "form"
+  },
+  "FAB-098": {
+   "source": "form+website",
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "faq-pcb-assembly-why-should-i-panelise-my-pcbs-for-assembly",
+     "quote": "additional 5mm ribs"
+    }
+   ],
+   "note": "5 mm ribs; side rails 5 mm on the long edges for machine assembly.",
+   "formValue": 4
+  },
+  "ASM-003": {
+   "source": "form+website",
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "Fully Automated SMT line and Wave Soldering for Through hole component assembly."
+    }
+   ],
+   "formValue": "Fully automatic SMT line"
+  },
+  "ASM-007": {
+   "source": "form+website",
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "50mm x 100mm for machine assembly, smaller boards need to be panelized."
+    }
+   ],
+   "note": "Machine assembly. Production minimum 50 x 50; prototyping 'limitless'. The returned form said 3.",
+   "formValue": 3
+  },
+  "ASM-008": {
+   "source": "form+website",
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "Maximum Size: 510mm x 460mm"
+    }
+   ],
+   "note": "The returned form said 420.",
+   "formValue": 420
+  },
+  "ASM-009": {
+   "source": "form"
+  },
+  "SRC-002": {
+   "source": "form"
+  },
+  "ASM-013": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "side rails (5mm) on the longer edge"
+    }
+   ],
+   "source": "website"
+  },
+  "ASM-033": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "order flexibility No MOQ"
+    }
+   ],
+   "note": "No minimum order for assembly.",
+   "source": "website"
+  },
+  "ASM-035": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "Packed and shipped in ESD secure covers"
+    },
+    {
+     "src": "assembly",
+     "quote": "No MOQ"
+    }
+   ],
+   "webOnly": [
+    "ESD packaging",
+    "Prototype / single-board assembly with no minimum order"
+   ],
+   "source": "website"
+  },
+  "ASM-015": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "SMT Component size 0201 to 102mm"
+    }
+   ],
+   "source": "website"
+  },
+  "ASM-011": {
+   "basis": "derived",
+   "evidence": [
+    {
+     "src": "faq-general-what-is-custom-service",
+     "quote": "PCB Thickness - 0.4mm, 0.8mm, 1.2mm, 1.6mm, 2.0mm"
+    }
+   ],
+   "note": "Board thicknesses Lion fabricates (Custom tier); assembly-specific range not stated.",
+   "source": "website"
+  },
+  "ASM-016": {
+   "basis": "derived",
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "Micro SMT: Micro BGA, Large BGA, CSP, Fine Pitch"
+    },
+    {
+     "src": "capabilities",
+     "quote": "BGA/QFN assemblies undergo rigorous inspection using an X-ray inspection system"
+    }
+   ],
+   "webOnly": [
+    "0201 package supported",
+    "QFN / DFN",
+    "PoP (package on package) / CSP / WLCSP"
+   ],
+   "source": "website"
+  },
+  "FAB-018": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "Board Thickness Tolerance ± 10% ± 10% ± 10%"
+    }
+   ],
+   "source": "website"
+  },
+  "ASM-032": {
+   "basis": "derived",
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "Acrylic Conformal Coating Parylene Coating"
+    },
+    {
+     "src": "capabilities",
+     "quote": "We support Device Firmware Upgrades and Test Firmware using standard Jigs for boards with microcontrollers."
+    }
+   ],
+   "note": "Acrylic and parylene coating. DFU / test firmware via standard jigs.",
+   "webOnly": [
+    "Conformal coating",
+    "MCU programming / firmware flashing"
+   ],
+   "source": "website"
+  },
+  "FAB-095": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "faq-general-what-is-rush-service",
+     "quote": "You can order a minimum of 1 unit"
+    }
+   ],
+   "webOnly": [
+    "Prototype quantity of 1 board accepted"
+   ],
+   "source": "website"
+  },
+  "FAB-050": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "fabrication",
+     "quote": "blind and buried vias not supported sequential build up supported"
+    }
+   ],
+   "note": "'Not supported' in the Standard column; the High Precision column says 'sequential build up supported' (so blind/buried may be possible on request).",
+   "notOffered": [
+    "Blind vias",
+    "Buried vias"
+   ],
+   "webOnly": [],
+   "source": "website"
+  },
+  "FAB-037": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "Annular Rings 0.152mm/6mil 0.152mm/6mil 0.152mm/6mil"
+    }
+   ],
+   "source": "website"
+  },
+  "ASM-025": {
+   "basis": "derived",
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "Components in Reel, Cut-tapes, and Tray formats supported."
+    }
+   ],
+   "note": "Automated assembly: reel or cut tape at least 10 cm long.",
+   "webOnly": [
+    "Tape and reel handling",
+    "Cut tape handling",
+    "Tray / tube / loose part handling"
+   ],
+   "source": "website"
+  },
+  "FAB-066": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "height = 0.5842mm /23mil trace width = 0.152mm /6mil"
+    }
+   ],
+   "note": "23 mil.",
+   "source": "website"
+  },
+  "ASM-001": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "PCB Assembly Services in India"
+    }
+   ],
+   "source": "website"
+  },
+  "ASM-028": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "8 Zone Reflow Oven"
+    }
+   ],
+   "source": "website"
+  },
+  "FAB-107": {
+   "basis": "derived",
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "Minimum distance between Vias (plated holes) = 12mil = 10mil = 14mil"
+    }
+   ],
+   "note": "Via to via: Custom 10 mil, MII 12 mil, Rush 14 mil.",
+   "source": "website"
+  },
+  "QA-001": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "faq-order-related-i-want-the-test-report-of-my-pcb-where-can-i-get-it",
+     "quote": "We perform FPT(flying probe test) on all the bare boards"
+    }
+   ],
+   "webOnly": [
+    "Flying probe electrical test"
+   ],
+   "source": "website"
+  },
+  "ASM-037": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "SMT Component size 0201 to 102mm"
+    }
+   ],
+   "note": "Only the largest dimension is stated.",
+   "source": "website"
+  },
+  "QA-003": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "faq-order-related-i-want-the-test-report-of-my-pcb-where-can-i-get-it",
+     "quote": "The Quality Analysis Report performed on your manufactured boards will be sent to you via email"
+    }
+   ],
+   "webOnly": [
+    "Test report supplied with shipment"
+   ],
+   "source": "website"
+  },
+  "ASM-029": {
+   "basis": "derived",
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "Both leaded and lead-free (RoHS) assembly options available."
+    }
+   ],
+   "webOnly": [
+    "Lead-free process (SAC305 or similar)",
+    "Leaded process (Sn63/Pb37)"
+   ],
+   "source": "website"
+  },
+  "FAB-108": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "Circuit to edge = 0.3mm /12mil = 0.3mm /12mil = 0.3mm /12mil"
+    }
+   ],
+   "source": "website"
+  },
+  "QA-002": {
+   "basis": "derived",
+   "evidence": [
+    {
+     "src": "faq-pcb-assembly-what-are-the-different-assembly-inspection-services-provided",
+     "quote": "high-resolution AOI Cameras"
+    },
+    {
+     "src": "capabilities",
+     "quote": "BGA/QFN assemblies undergo rigorous inspection using an X-ray inspection system"
+    },
+    {
+     "src": "faq-pcb-assembly-what-are-the-different-testing-services-provided-by-you",
+     "quote": "In-Circuit Testing (ICT)"
+    },
+    {
+     "src": "faq-pcb-assembly-what-are-the-different-testing-services-provided-by-you",
+     "quote": "Functional Testing (FCT)"
+    },
+    {
+     "src": "faq-pcb-assembly-what-are-the-different-testing-services-provided-by-you",
+     "quote": "The Testing Document has to be provided by the customer"
+    }
+   ],
+   "note": "ICT is by flying probe. A custom test procedure is recommended for batches of 50 or more.",
+   "webOnly": [
+    "Automated optical inspection (AOI)",
+    "2D X-ray inspection",
+    "In-circuit test (ICT)",
+    "Functional test (FCT)",
+    "Customer-provided test jig / procedure accepted"
+   ],
+   "source": "website"
+  },
+  "FAB-059": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "Width of Solder Mask Dam =0.152mm/6mil =0.152mm/6mil =0.25mm/10mil"
+    }
+   ],
+   "note": "MII and Custom; Rush 0.25 mm.",
+   "source": "website"
+  },
+  "FAB-065": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "height = 0.5842mm /23mil trace width = 0.152mm /6mil"
+    }
+   ],
+   "source": "website"
+  }
+ }
+}

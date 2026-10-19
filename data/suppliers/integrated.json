@@ -1,0 +1,182 @@
+{
+ "supplier": {
+  "id": "integrated",
+  "name": "Integrated Systems Technologies Pvt Ltd",
+  "basis": "extracted",
+  "website": "https://www.istblr.com",
+  "comment": null,
+  "sources": {
+   "gallery": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f3d5ffff2f9d25217b58bf80ec871676b36fbbe088f728aa7397f7fef28b6380",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://www.istblr.com/gallery"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fb19fd0c47066a3eb418ecf710ab110997f62340408a904040a6a437d48c4bd2",
+    "status": 200,
+    "textLines": 54,
+    "url": "https://www.istblr.com/about"
+   },
+   "services": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7878d13ce9b3fb1d548328e186466eca99ea34590353d59d015d5d5e411c77dc",
+    "status": 200,
+    "textLines": 52,
+    "url": "https://www.istblr.com/services"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "Through-hole (THT) assembly",
+   "Mixed SMT + THT",
+   "Wave soldering"
+  ],
+  "ASM-032": [
+   "Conformal coating",
+   "Potting / encapsulation",
+   "Box build / enclosure and cable harness integration"
+  ],
+  "ASM-035": [
+   "Cable and wire harness assembly"
+  ],
+  "CO-021": [
+   "ISO 9001"
+  ],
+  "QA-001": [
+   "Fixture / bed-of-nails electrical test"
+  ],
+  "QA-002": [
+   "Automated optical inspection (AOI)",
+   "In-circuit test (ICT)",
+   "Functional test (FCT)"
+  ],
+  "SRC-001": [
+   "Turnkey (you buy all components)",
+   "Global distributor sourcing"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "gallery",
+     "quote": "PCBA"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services",
+     "quote": "(SMT AND INSERTION)"
+    },
+    {
+     "src": "services",
+     "quote": "We produce Dual-Sided SMT and Through-Hole Insertion with >200 unique components, with Conformal Coating using"
+    },
+    {
+     "src": "services",
+     "quote": "We produce Dual-Sided SMT and Through-Hole Insertion with >200 unique components, with Conformal Coating"
+    },
+    {
+     "src": "services",
+     "quote": "Wave Solder"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services",
+     "quote": "SMT and Through-Hole Insertion with >200 unique components, with Conformal Coating using the following:"
+    },
+    {
+     "src": "services",
+     "quote": "Magnetics Manufacturing of Winding, Assembly, and Encapsulation using the following:"
+    },
+    {
+     "src": "gallery",
+     "quote": "Wire Harness"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-035": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "gallery",
+     "quote": "Wire Harness"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "ISO 9001:2015 CERTIFIED"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "gallery",
+     "quote": "(AUTOMATION OF CALIBRATION, AUTOMATED PCBA FUNCTION TEST FIXTURES, AUTOMATED END OF LINE TESTING MACHINES, ETC..)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services",
+     "quote": "Automated Optical Inspection (AOI)"
+    },
+    {
+     "src": "services",
+     "quote": "In-Circuit Tester (ICT)"
+    },
+    {
+     "src": "services",
+     "quote": "Customized Functional Test Fixtures"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services",
+     "quote": "ODM & Turnkey Solutions:"
+    },
+    {
+     "src": "services",
+     "quote": "made to satisfy Q-D-C to meet customer requirement by leveraging our global sourcing and manufacturing footprint."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

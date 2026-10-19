@@ -1,0 +1,510 @@
+{
+ "supplier": "alica",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 35 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "About Alica Technologies | EMS company Ahmedabad"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "SMT double-sided",
+    "Through-hole (THT) assembly",
+    "Mixed SMT + THT",
+    "Wave soldering",
+    "Selective soldering",
+    "Hand soldering / manual wire soldering",
+    "BGA assembly"
+   ],
+   "evidence": [
+    {
+     "src": "bms-manufacturer-india-selection-guide",
+     "quote": "A BMS board rarely stays purely SMT."
+    },
+    {
+     "src": "pcb-assembly-services-cctv-camera-manufacturers",
+     "quote": "of your boards: component packages, fine-pitch SMT, BGAs, double-sided assembly, through-hole components, selective soldering, and"
+    },
+    {
+     "src": "bms-manufacturer-india-selection-guide",
+     "quote": "parts, while terminals, fuses, and high-current connectors are often through-hole."
+    },
+    {
+     "src": "bms-manufacturer-india-selection-guide",
+     "quote": "Can they handle mixed technology on one board?"
+    },
+    {
+     "src": "pcb-assembly-in-ahmedabad",
+     "quote": "holes in the PCB and soldered on the opposite side, either via wave soldering or selective soldering."
+    },
+    {
+     "src": "choose-a-pcb-assembly-partner",
+     "quote": "with selective soldering."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-015",
+   "value": "01005",
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "01005 package components"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-016",
+   "selected": [
+    "01005 package supported",
+    "0201 package supported",
+    "QFN / DFN",
+    "LGA",
+    "QFP / TQFP / LQFP",
+    "PoP (package on package) / CSP / WLCSP",
+    "Odd-form components (large connectors / relays / transformers)"
+   ],
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "01005 package components"
+    },
+    {
+     "src": "pcb-assembly-in-ahmedabad",
+     "quote": "SMT supports the smallest component packages: 0201, 01005, QFN, BGA, and LGA and is the dominant process for modern"
+    },
+    {
+     "src": "bms-manufacturer-india-selection-guide",
+     "quote": "Is X-Ray available for hidden joints on BGA and QFN packages?"
+    },
+    {
+     "src": "pcb-assembly-in-ahmedabad",
+     "quote": "supports the smallest component packages: 0201, 01005, QFN, BGA, and LGA and is the dominant process for modern high-density boards."
+    },
+    {
+     "src": "smt-vs-tht-pcb-assembly",
+     "quote": "SOIC, QFP, QFN, BGA, LGA, WLCSP"
+    },
+    {
+     "src": "capabilities",
+     "quote": "BGA, QFN, CSP and fine-pitch ICs"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-017",
+   "value": 0.3,
+   "evidence": [
+    {
+     "src": "smt-vs-tht-pcb-assembly",
+     "quote": "can place components as small as 01005 (0.4mm × 0.2mm) and fine-pitch ICs down to 0.3mm pitch."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-029",
+   "selected": [
+    "Lead-free process (SAC305 or similar)",
+    "Leaded process (Sn63/Pb37)"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "and flexible PCB assemblies using both leaded and RoHS-compliant lead-free processes."
+    },
+    {
+     "src": "home",
+     "quote": "double-sided, rigid, and flexible PCB assemblies using both leaded and RoHS-compliant lead-free processes."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-031",
+   "selected": [
+    "MSD handling and baking oven",
+    "ESD-controlled production area"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-assembly-in-ahmedabad",
+     "quote": "Moisture Sensitive Device (MSD) handling per IPC/JEDEC J-STD-033"
+    },
+    {
+     "src": "box-build-assembly-explained",
+     "quote": "ESD control"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "Conformal coating",
+    "MCU programming / firmware flashing",
+    "BGA rework and reballing",
+    "Serial number / label marking",
+    "Box build / enclosure and cable harness integration"
+   ],
+   "evidence": [
+    {
+     "src": "contract-manufacturer-ip-camera-pcb-assembly",
+     "quote": "Proper handling of the image sensor, conformal coating for outdoor units, thermal management for IR arrays, the"
+    },
+    {
+     "src": "bms-manufacturer-india-selection-guide",
+     "quote": "Test procedure and any firmware loading steps"
+    },
+    {
+     "src": "contract-manufacturer-ip-camera-pcb-assembly",
+     "quote": "You want someone who’s dealt with BGA rework, high-speed signal considerations, and PoE circuitry before, not"
+    },
+    {
+     "src": "box-build-assembly-explained",
+     "quote": "mechanical assembly, hardware installation, firmware loading, labeling, and final functional testing."
+    },
+    {
+     "src": "bms-manufacturer-india-selection-guide",
+     "quote": "with box build and burn-in can hand you a unit that has already been exercised."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-035",
+   "selected": [
+    "Cable and wire harness assembly",
+    "ESD packaging"
+   ],
+   "evidence": [
+    {
+     "src": "box-build-assembly-explained",
+     "quote": ", enclosure fabrication, cable and wire harness installation, mechanical assembly, hardware installation, firmware"
+    },
+    {
+     "src": "turnkey-electronics-manufacturing-beyond-pcb-assembly",
+     "quote": "the shelf or the next stage of distribution, not a bare board in an anti-static bag"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "ISO 9001",
+    "IATF 16949 (automotive)",
+    "ISO 13485 (medical)",
+    "RoHS compliant process",
+    "REACH compliant",
+    "IPC trained / certified inspectors (CIS/CIT) on staff"
+   ],
+   "evidence": [
+    {
+     "src": "contract-manufacturing-vs-ems-partner-difference",
+     "quote": "(ISO 9001, IATF 16949, ISO 13485)"
+    },
+    {
+     "src": "applications-pcb-electronics",
+     "quote": "of these boards work under quality standards such as ISO 13485 and, in many markets, under additional regulatory approval."
+    },
+    {
+     "src": "home",
+     "quote": "rigid, and flexible PCB assemblies using both leaded and RoHS-compliant lead-free processes."
+    },
+    {
+     "src": "bms-manufacturer-india-selection-guide",
+     "quote": "voltage wrongly or fails to disconnect on a fault, the consequences reach well beyond a warranty claim."
+    },
+    {
+     "src": "ems",
+     "quote": "invested significantly in SMT equipment, quality infrastructure, and IPC-trained workforces"
+    },
+    {
+     "src": "pcb-assembly-services-cctv-camera-manufacturers",
+     "quote": "ROW: Compliance | RoHS and other market requirements determined"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "We handle single-sided, double-sided, rigid, and flexible PCB assemblies using both leaded"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Rogers / PTFE high-frequency laminates",
+    "Aluminium metal core PCB (MCPCB)",
+    "Polyimide flex PCB",
+    "Ceramic PCB"
+   ],
+   "evidence": [
+    {
+     "src": "applications-pcb-electronics",
+     "quote": "ROW: High frequency materials | Required for 5G and radar applications"
+    },
+    {
+     "src": "applications-pcb-electronics",
+     "quote": "Many of these boards use an aluminium base rather than fiberglass, because metal draws heat away from the LEDs"
+    },
+    {
+     "src": "applications-pcb-electronics",
+     "quote": "ROW: Flexible boards | Allow curved and folded assemblies in wearables and phones"
+    },
+    {
+     "src": "applications-pcb-electronics",
+     "quote": "ROW: Metal core and ceramic boards | Handle higher temperatures and power levels"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-024",
+   "selected": [
+    "Controlled impedance"
+   ],
+   "evidence": [
+    {
+     "src": "applications-pcb-electronics",
+     "quote": "geometry directly affects performance, so the boards use controlled impedance design and specialised materials that limit signal loss."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-050",
+   "selected": [
+    "Laser microvias"
+   ],
+   "evidence": [
+    {
+     "src": "applications-pcb-electronics",
+     "quote": "What is an HDI board?"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-090",
+   "selected": [
+    "100% electrical test (flying probe or fixture)",
+    "Microsection report on request"
+   ],
+   "evidence": [
+    {
+     "src": "box-build-assembly-explained",
+     "quote": "A PCBA can pass its own electrical test and the completed product can still have a problem caused by wiring,"
+    },
+    {
+     "src": "pcb-assembly-in-ahmedabad",
+     "quote": "2D X-ray is the minimum; 3D CT X-ray provides cross-sectional views and is required for complex BGA void analysis and rework"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-096",
+   "selected": [
+    "IATF 16949",
+    "ISO 13485"
+   ],
+   "evidence": [
+    {
+     "src": "contract-manufacturing-vs-ems-partner-difference",
+     "quote": "(ISO 9001, IATF 16949, ISO 13485)"
+    },
+    {
+     "src": "applications-pcb-electronics",
+     "quote": "of these boards work under quality standards such as ISO 13485 and, in many markets, under additional regulatory approval."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-001",
+   "selected": [
+    "Flying probe electrical test",
+    "Fixture / bed-of-nails electrical test"
+   ],
+   "evidence": [
+    {
+     "src": "ems",
+     "quote": "Flying Probe Testing:"
+    },
+    {
+     "src": "ems",
+     "quote": "Bed-of-nails fixture testing verifying individual component values and placement"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Solder paste inspection (SPI)",
+    "Automated optical inspection (AOI)",
+    "2D X-ray inspection",
+    "In-circuit test (ICT)",
+    "Functional test (FCT)",
+    "Boundary scan / JTAG test",
+    "Burn-in / thermal cycling",
+    "Manual visual inspection under magnification"
+   ],
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "From solder paste inspection to final testing, our processes are designed to detect defects"
+    },
+    {
+     "src": "bms-manufacturer-india-selection-guide",
+     "quote": "Is solder paste inspection (SPI) run before placement, or only AOI after reflow?"
+    },
+    {
+     "src": "bms-manufacturer-india-selection-guide",
+     "quote": "Is X-Ray available for hidden joints on BGA and QFN packages?"
+    },
+    {
+     "src": "box-build-assembly-explained",
+     "quote": "In-circuit testing"
+    },
+    {
+     "src": "bms-manufacturer-india-selection-guide",
+     "quote": "Functional testing against your procedure, and burn-in under representative"
+    },
+    {
+     "src": "where-order-pcb-assembly",
+     "quote": "options are available: in-circuit testing, functional testing, or boundary scan?"
+    },
+    {
+     "src": "bms-manufacturer-india-selection-guide",
+     "quote": "ROW: Inspection | SPI, AOI and X-Ray with clear coverage | “We do visual checks”"
+    },
+    {
+     "src": "bms-manufacturer-india-selection-guide",
+     "quote": "ROW: Testing | Functional and burn-in options | Power-on check only"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-003",
+   "selected": [
+    "First article inspection (FAI) report",
+    "Serial number traceability for every board",
+    "Statistical process control used",
+    "Test report supplied with shipment"
+   ],
+   "evidence": [
+    {
+     "src": "bms-pcb-design-for-manufacturability",
+     "quote": "with your assembly partner and check the result with X-Ray on first articles."
+    },
+    {
+     "src": "bms-manufacturer-india-selection-guide",
+     "quote": "Is traceability built into the process?"
+    },
+    {
+     "src": "pcb-assembly-in-ahmedabad",
+     "quote": "Statistical Process Control (SPC) data for key process parameters"
+    },
+    {
+     "src": "choose-a-pcb-assembly-partner",
+     "quote": "Reluctance to share inspection reports or first-article data"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-001",
+   "selected": [
+    "Turnkey (you buy all components)",
+    "Partial turnkey (you buy some / customer supplies some)",
+    "Consigned / kitted (customer supplies all parts)",
+    "Customer-supplied parts accepted",
+    "Parts from our own in-stock library",
+    "Global distributor sourcing"
+   ],
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "(EMS) company specializing in PCB assembly, testing, inspection, and turnkey project delivery."
+    },
+    {
+     "src": "ems",
+     "quote": "partial turnkey"
+    },
+    {
+     "src": "bms-manufacturer-india-selection-guide",
+     "quote": "Consigned suits teams with strong supplier relationships or strict"
+    },
+    {
+     "src": "pcb-assembly-in-ahmedabad",
+     "quote": "Willingness to work with customer-supplied components"
+    },
+    {
+     "src": "bms-manufacturer-india-selection-guide",
+     "quote": "Ask what the turnaround assumes: parts in stock, files complete, and no open DFM queries."
+    },
+    {
+     "src": "turnkey-project-delivery",
+     "quote": "Yes, our procurement team sources components from certified global distributors with complete BOM traceability."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-007",
+   "selected": [
+    "Buys only from authorised distributors or manufacturers"
+   ],
+   "evidence": [
+    {
+     "src": "ems",
+     "quote": "procurement as part of their service, sourcing components from authorised distributors, managing lead times, handling certificates of conformance, and"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

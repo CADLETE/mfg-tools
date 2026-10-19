@@ -1,0 +1,204 @@
+{
+ "supplier": {
+  "id": "bigcat-electronics",
+  "name": "Bigcat Electronics Pvt Ltd",
+  "basis": "extracted",
+  "website": "https://bigcatin.com",
+  "comment": null,
+  "sources": {
+   "blog": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "8b5ef1863a320ad993901f8046b8a7e3cf161003dc84f2dd641fff534aee16dd",
+    "status": 200,
+    "textLines": 49,
+    "url": "https://bigcatin.com/blog/"
+   },
+   "careers": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "55c44fdef3e0fe4e3495f2b55ee63b9e1cc4de52e8cee100ee6c43b17a8432ac",
+    "status": 200,
+    "textLines": 22,
+    "url": "https://bigcatin.com/careers/"
+   },
+   "contact-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ce53a5b90ca489e48362f3bad2c2a3c740faa162061704ab0bdaae79a4cf3bf8",
+    "status": 200,
+    "textLines": 21,
+    "url": "https://bigcatin.com/contact-us/"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "48f2d7eea32504ab203fdc254807b35c37badd1875f8ce38cf8284b06cbc8cfd",
+    "status": 200,
+    "textLines": 38,
+    "url": "https://bigcatin.com/about-us"
+   },
+   "pdf-wp-content-uploads-2024-11-esd-compliance-certificate-bigcat-electroni": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6e314f37f5e701a89b0a5888408e511513528b6b67c2099b9cc0365903b8ecec",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://bigcatin.com/wp-content/uploads/2024/11/ESD-Compliance-Certificate.-Bigcat-Electronics.pdf"
+   },
+   "services": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e8f747792bf6bd60f2648a035bbe435ead65f0b79ae499ff70b59661f2f1418b",
+    "status": 200,
+    "textLines": 37,
+    "url": "https://bigcatin.com/services/"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "Through-hole (THT) assembly",
+   "Mixed SMT + THT",
+   "Selective soldering",
+   "BGA assembly"
+  ],
+  "ASM-031": [
+   "ESD-controlled production area"
+  ],
+  "ASM-032": [
+   "BGA rework and reballing"
+  ],
+  "CO-004": 2022,
+  "QA-002": [
+   "Automated optical inspection (AOI)",
+   "2D X-ray inspection",
+   "Functional test (FCT)"
+  ],
+  "QA-003": [
+   "Serial number traceability for every board",
+   "Test report supplied with shipment"
+  ],
+  "SRC-001": [
+   "Turnkey (you buy all components)"
+  ],
+  "SRC-007": [
+   "Buys only from authorised distributors or manufacturers"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "contact-us",
+     "quote": "Global PCB Assembly Specialists: Delivering Superior Assembly Solutions and"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "SMT and Through-Hole PCB Assembly"
+    },
+    {
+     "src": "home",
+     "quote": "are inserted either manually or automatically, with wave or selective soldering techniques employed."
+    },
+    {
+     "src": "home",
+     "quote": "BGA IC’s can be replaced by BGA rework station."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-031": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pdf-wp-content-uploads-2024-11-esd-compliance-certificate-bigcat-electroni",
+     "quote": "| Certificate of ESD Compliance"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "BGA IC’s can be replaced by BGA rework station."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "BIGCAT Electronics Private Limited, established in 2022, boasts a team of experienced professionals specializing in"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "use advanced methodologies like Automated 3D Optical Inspection (AOI) & 3D X-RAY Machine, and Functional Circuit Testing (FCT) to verify"
+    },
+    {
+     "src": "home",
+     "quote": "methodologies like Automated 3D Optical Inspection (AOI) & 3D X-RAY Machine, and Functional Circuit Testing (FCT) to verify the"
+    },
+    {
+     "src": "services",
+     "quote": "methodologies such as Automated Optical Inspection (AOI), and Functional Testing, we thoroughly evaluate each board to detect any issues."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-003": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Our inventory features warrantied and traceable components offered at competitive prices."
+    },
+    {
+     "src": "home",
+     "quote": "from overseas markets through authorized channels, providing lab test reports to ensure their reliability."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services",
+     "quote": "Turnkey Solution"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-007": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "We excel in sourcing reliable products from overseas markets through authorized channels, providing lab test reports to ensure their reliability."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

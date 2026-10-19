@@ -1,0 +1,2561 @@
+{
+ "supplier": {
+  "id": "jabil-circuit",
+  "name": "Jabil Circuit India Pvt Ltd",
+  "basis": "extracted",
+  "website": "https://jabil.com",
+  "comment": null,
+  "sources": {
+   "404-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b5c83d9bee11bbc9fa6d67323b2e7f24b6f0c950ddd4564eee6d2fcf4652728d",
+    "status": 200,
+    "textLines": 7,
+    "url": "https://www.jabil.com/404.html"
+   },
+   "about-us-culture-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a99c364c3610e286486ed9dd7c73d334fc74c44f69b0455c90173cd22da071f8",
+    "status": 200,
+    "textLines": 38,
+    "url": "https://www.jabil.com/about-us/culture.html"
+   },
+   "about-us-global-locations-americas-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e5b902de22ac6b7f73a3cb889be20a28679112fd282930ce7bd7c13d4805ebcb",
+    "status": 200,
+    "textLines": 246,
+    "url": "https://www.jabil.com/about-us/global-locations/americas.html"
+   },
+   "about-us-global-locations-asia-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "74663cc83616f0591029ecb20862a4bb802c8c20e974735366b889162b2bbd9b",
+    "status": 200,
+    "textLines": 218,
+    "url": "https://www.jabil.com/about-us/global-locations/asia.html"
+   },
+   "about-us-global-locations-bray-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "58b2e3c5312391a082541793b7c7165966a75214620c40ca30a58d952768c62e",
+    "status": 200,
+    "textLines": 7,
+    "url": "https://www.jabil.com/about-us/global-locations/bray.html"
+   },
+   "about-us-global-locations-europe-and-middle-east-html": {
+    "fetched": "2026-10-18",
+    "how": "curl",
+    "rawSha256": "7208a4dfe3b8bcd5747db73229e9f17959a8d61f287f8ad4d54228f314c8b1c0",
+    "status": 200,
+    "textLines": 240,
+    "url": "https://www.jabil.com/about-us/global-locations/europe-and-middle-east.html"
+   },
+   "about-us-global-locations-europe-and-middle-east-ireland-gender-pay-ga-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "536967b44b31bf90cd375abde6b14f281c63c0dd6859a53456596b1275494a19",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://jabil.com/about-us/global-locations/europe-and-middle-east/ireland-gender-pay-gap-reports.html"
+   },
+   "about-us-global-locations-europe-and-middle-east-ireland-gender-pay-ga": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "4094e06a6ebca5c1076394a08ab1a9575774098568b19a90062f46d63f7c381b",
+    "status": 200,
+    "textLines": 15,
+    "url": "https://www.jabil.com/about-us/global-locations/europe-and-middle-east/ireland-gender-pay-gap-reports.html"
+   },
+   "about-us-global-locations-europe-and-middle-east-kwidzyn-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d218bc7665aa4ca0d0d4d5f756020492b8cd484c77bdb9fe472f1970b89049ab",
+    "status": 200,
+    "textLines": 19,
+    "url": "https://www.jabil.com/about-us/global-locations/europe-and-middle-east/kwidzyn.html"
+   },
+   "about-us-global-locations-europe-and-middle-east-livingston-html-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f96caf06930f6538ded9e43790671aea1dfc119f16c809abd4900c08bc23e3c7",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://jabil.com/about-us/global-locations/europe-and-middle-east/livingston.html"
+   },
+   "about-us-global-locations-europe-and-middle-east-livingston-html": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "eb9be3af97011df01aa9cec088313417bdd76d7caa9fa69b34ae795783de6fed",
+    "status": 200,
+    "textLines": 14,
+    "url": "https://www.jabil.com/about-us/global-locations/europe-and-middle-east/livingston.html"
+   },
+   "about-us-global-locations-europe-and-middle-east-marcianise-html-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9e5367977c28621cbe34097ce54a00db439fa1462f05cbd8f1b6f16e334e2c98",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://jabil.com/about-us/global-locations/europe-and-middle-east/marcianise.html"
+   },
+   "about-us-global-locations-europe-and-middle-east-marcianise-html": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "99a70fa67c8fa658714ad8f8e4ffbdb4294000cd5ade19a71a1fa94b811aa3c9",
+    "status": 200,
+    "textLines": 14,
+    "url": "https://www.jabil.com/about-us/global-locations/europe-and-middle-east/marcianise.html"
+   },
+   "about-us-global-locations-europe-and-middle-east-tortosa-html-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8880696872cf6fedb87b1407e2f58cbdc82c86410dbb3a66fc0b57cdad9bb9cc",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://jabil.com/about-us/global-locations/europe-and-middle-east/tortosa.html"
+   },
+   "about-us-global-locations-europe-and-middle-east-tortosa-html": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "aeddcfd6880c45f562afae451330ec12ed7d33a62a4ef7b1c4f39d9dc1d26c0f",
+    "status": 200,
+    "textLines": 15,
+    "url": "https://www.jabil.com/about-us/global-locations/europe-and-middle-east/tortosa.html"
+   },
+   "about-us-global-locations-europe-and-middle-east-uzhhorod-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "326c58fd4f8f997b3c87cd0b7b34fba241df36eb83b921c7ea4ffc69aea129c4",
+    "status": 200,
+    "textLines": 21,
+    "url": "https://www.jabil.com/about-us/global-locations/europe-and-middle-east/uzhhorod.html"
+   },
+   "about-us-global-locations-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "522a519ca6c67a2c3e33da17af37fabdf919036c2848f02472798a7ef924a560",
+    "status": 200,
+    "textLines": 49,
+    "url": "https://www.jabil.com/about-us/global-locations.html"
+   },
+   "about-us-global-locations-jena-donations-application-html-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7c7057809fae09abc22915230d9b5e65badfd416a36b6d6438dfdcd75d6c95fd",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://jabil.com/about-us/global-locations/jena-donations/application.html"
+   },
+   "about-us-global-locations-jena-donations-application-html": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "d7dcd4d498195cba12afeced7ffb321d23c4f015b3f04538a632cdbce4b4f6ff",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://www.jabil.com/about-us/global-locations/jena-donations/application.html"
+   },
+   "about-us-global-locations-jena-donations-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "243983190ace6771e1da3d93d174eabbb216273dbce19e2a0778a7b7feab7522",
+    "status": 200,
+    "textLines": 43,
+    "url": "https://www.jabil.com/about-us/global-locations/jena-donations.html"
+   },
+   "about-us-global-locations-list-of-global-entities-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "615822f53395078b527489d8018dffbf02b0fec3f5361efe53d2bdc950868f11",
+    "status": 200,
+    "textLines": 444,
+    "url": "https://www.jabil.com/about-us/global-locations/list-of-global-entities.html"
+   },
+   "about-us-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1da0bcb3f7446d548f6cf9576c27cc62e1738951fe80d2106b48827f84894e41",
+    "status": 200,
+    "textLines": 60,
+    "url": "https://jabil.com/about-us.html"
+   },
+   "about-us-in-the-community-donate-html": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "ca6fcdfded0b6986e0818ac961df6d4ab8bc929c52b53143998aeaf8142664fc",
+    "status": 200,
+    "textLines": 898,
+    "url": "https://www.jabil.com/about-us/in-the-community/donate.html"
+   },
+   "about-us-in-the-community-donate-poker-tournament-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "44f231086a7cc206471579518ccdf45b80a10755220c74c80854e42aaf8f84d8",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://www.jabil.com/about-us/in-the-community/donate/poker-tournament.html"
+   },
+   "about-us-in-the-community-donate-school-supply-drive-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "80886fb4c322c364d799931ab35909d1aa13bd244a1178b556a79a12d503c6a2",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://www.jabil.com/about-us/in-the-community/donate/school-supply-drive.html"
+   },
+   "about-us-in-the-community-donate-toy-drive-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1a9f661d98b0eaf368b5432d81e8dc2989349c02919d26c451dc50a906d70966",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://www.jabil.com/about-us/in-the-community/donate/toy-drive.html"
+   },
+   "about-us-in-the-community-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bd445690eb180522dd0f54cff473602387f93b0b6ea0f9b8bbe51acfd6ba302c",
+    "status": 200,
+    "textLines": 34,
+    "url": "https://www.jabil.com/about-us/in-the-community.html"
+   },
+   "about-us-in-the-community-jabil-cares-foundation-foundation-applicatio-2": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "b5a77d3ce90a8d756724adaae870c5a1d93cfd88a5e4ccab90ee5cdc9d47b2ab",
+    "status": 200,
+    "textLines": 902,
+    "url": "https://www.jabil.com/about-us/in-the-community/jabil-cares-foundation/foundation-application/thank-you.html"
+   },
+   "about-us-in-the-community-jabil-cares-foundation-foundation-applicatio-3": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1032def2cd66e23d635919e632e88696f5cf6a074690bca2b2c6306f340aa898",
+    "status": 200,
+    "textLines": 7,
+    "url": "https://jabil.com/about-us/in-the-community/jabil-cares-foundation/foundation-application.html"
+   },
+   "about-us-in-the-community-jabil-cares-foundation-foundation-applicatio-4": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4b827d18145f2097bda4bc611045fddc78cd71da32ea440dbd0e1b89ea553057",
+    "status": 200,
+    "textLines": 6,
+    "url": "https://jabil.com/about-us/in-the-community/jabil-cares-foundation/foundation-application/thank-you.html"
+   },
+   "about-us-in-the-community-jabil-cares-foundation-foundation-applicatio": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "00f0046749a9d35c1c206aeca1dc595065287722c36916ceab60ec6dde93aa2f",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://www.jabil.com/about-us/in-the-community/jabil-cares-foundation/foundation-application.html"
+   },
+   "about-us-in-the-community-jabil-cares-foundation-foundation-donation-f": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "06442741042a2318d54feb03c70d22534b0300fdf70380decc0be68986625c57",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://www.jabil.com/about-us/in-the-community/jabil-cares-foundation/foundation-donation-form.html"
+   },
+   "about-us-in-the-community-jabil-cares-foundation-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8e59ec6609e27a410af80bba75f224480d14347a221110c875c2446d4b61e866",
+    "status": 200,
+    "textLines": 30,
+    "url": "https://www.jabil.com/about-us/in-the-community/jabil-cares-foundation.html"
+   },
+   "about-us-in-the-community-jabil-cares-foundation-hurricane-helene-disa": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "af0d4c099d2201bf92c5760962443023a7a04d72f3e5c69c5a4b3e7161b3b14a",
+    "status": 200,
+    "textLines": 68,
+    "url": "https://www.jabil.com/about-us/in-the-community/jabil-cares-foundation/hurricane-helene-disaster-aid.html"
+   },
+   "about-us-in-the-community-personal-volunteer-time-form-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "da59bad239e94e566538df3005b49a62462b24ee3c3015da4cf31c614e068f41",
+    "status": 200,
+    "textLines": 15,
+    "url": "https://www.jabil.com/about-us/in-the-community/personal-volunteer-time-form.html"
+   },
+   "about-us-jabil-history-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c498d7db381cee91530154b58bc60c37c284e08e8bf6831d633eee395032fee5",
+    "status": 200,
+    "textLines": 144,
+    "url": "https://www.jabil.com/about-us/jabil-history.html"
+   },
+   "about-us-news-recognitions-policies-awards-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5cf4e0e5a2982f2ccdf2e8448910a4853ed3b7ddfd92cbbc0b79d281ef931a43",
+    "status": 200,
+    "textLines": 134,
+    "url": "https://www.jabil.com/about-us/news-recognitions-policies/awards.html"
+   },
+   "about-us-news-recognitions-policies-code-of-conduct-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a83cb77e5b552c62cbe7109d428bbb7f371c862846eef94cd839e7d1bce39145",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://www.jabil.com/about-us/news-recognitions-policies/code-of-conduct.html"
+   },
+   "about-us-news-recognitions-policies-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fd784e0bc87dd691dfd63b0b68b0bb00b2d53296cdbef0cd2df3ae80b5cc3e1c",
+    "status": 200,
+    "textLines": 17,
+    "url": "https://www.jabil.com/about-us/news-recognitions-policies.html"
+   },
+   "about-us-news-recognitions-policies-jabil-policies-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4111e4414c0b03a0a9a23c78ab438dcea045dd373597fda134d9555ccb26860f",
+    "status": 200,
+    "textLines": 31,
+    "url": "https://www.jabil.com/about-us/news-recognitions-policies/jabil-policies.html"
+   },
+   "about-us-news-recognitions-policies-newsroom-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ccfa92fb5b02ca43469f1584ccce442cd9b9175462da11f319934f59c0b58e69",
+    "status": 200,
+    "textLines": 565,
+    "url": "https://www.jabil.com/about-us/news-recognitions-policies/newsroom.html"
+   },
+   "about-us-news-recognitions-policies-newsroom-jabil-ceo-meets-prime-min": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "020fc575eaea2dafb90f1184202fe7402d5f586333ec5f8ce8c34ccdcb58a9c5",
+    "status": 200,
+    "textLines": 17,
+    "url": "https://www.jabil.com/about-us/news-recognitions-policies/newsroom/jabil-ceo-meets-prime-minister-narendra-modi.html"
+   },
+   "about-us-payment-form-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ef745fb66681351716395f860b11101f4182a25fa22e9f688f5e4c5c53d47ab2",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.jabil.com/about-us/payment-form.html"
+   },
+   "about-us-senior-leadership-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fb255ed67d7c1d608bccbf0e36ae6402c979d55aa860817182906f9f82d69712",
+    "status": 200,
+    "textLines": 132,
+    "url": "https://www.jabil.com/about-us/senior-leadership.html"
+   },
+   "about-us-sustainability-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5ec5be092df86a214e6a59e40fe50b837b7fcfedb0f97660b1c042c1177b4138",
+    "status": 200,
+    "textLines": 90,
+    "url": "https://www.jabil.com/about-us/sustainability.html"
+   },
+   "about-us-sustainability-our-innovative-solutions-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5295c5782731bb135d64a8b206bd5aa880dc6cf171fb04c86fb47c66ca97db6a",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://jabil.com/about-us/sustainability/our-innovative-solutions.html"
+   },
+   "about-us-sustainability-our-operations-and-resources-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b6c5f0e99e980836259d28b683175c5b31955caf348592e3394ce93c488a43e2",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://jabil.com/about-us/sustainability/our-operations-and-resources.html"
+   },
+   "about-us-sustainability-our-people-and-communities-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2f01264d228a334aa6ec5b56eabbc99730d3127ec88bc87c82ed4a17d5187707",
+    "status": 200,
+    "textLines": 28,
+    "url": "https://jabil.com/about-us/sustainability/our-people-and-communities.html"
+   },
+   "blog-2024-healthcare-survey-report-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1f5553a89f4298693e53838241f60c298a8976284c271020869ff5076e170ced",
+    "status": 200,
+    "textLines": 42,
+    "url": "https://www.jabil.com/blog/2024-healthcare-survey-report.html"
+   },
+   "blog-accelerating-grid-modernization-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9ff904ec55fa5b36fb6138421c8fdf63cb08d7e7fc4c24a0b45196467e8caa27",
+    "status": 200,
+    "textLines": 98,
+    "url": "https://www.jabil.com/blog/accelerating-grid-modernization.html"
+   },
+   "blog-advanced-driver-assistance-systems-adas-the-bridge-to-autonomous-": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b19898f9f1ccb10aaa6c6a56de4991d9243b7804b85fea35391fc796b246aaa9",
+    "status": 200,
+    "textLines": 72,
+    "url": "https://www.jabil.com/blog/advanced-driver-assistance-systems-adas-the-bridge-to-autonomous-vehicles.html"
+   },
+   "blog-ai-automotive-manufacturing-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "acb68f0d25b0f54fa7d3487b96de4f89a107fa26fbbabbf11c455055a1f44a30",
+    "status": 200,
+    "textLines": 66,
+    "url": "https://www.jabil.com/blog/ai-automotive-manufacturing.html"
+   },
+   "blog-artificial-intelligence-in-manufacturing-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "33868f4b9a36c66bf66fff2daa7a11e65b60a12cdff8a24d77e7201ba55c858e",
+    "status": 200,
+    "textLines": 51,
+    "url": "https://www.jabil.com/blog/artificial-intelligence-in-manufacturing.html"
+   },
+   "blog-automotive-connectivity-trends-fueling-the-future-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d51a7234c76730dc9196f0e40edc243bdf9f3cf6a065f24bd9ae046b28c148fb",
+    "status": 200,
+    "textLines": 111,
+    "url": "https://www.jabil.com/blog/automotive-connectivity-trends-fueling-the-future.html"
+   },
+   "blog-autonomous-retail-robots-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bb9f6412a66fc47ffc032101fa7a32fffa2dd2a4d5eed85c7101c18814a63cfe",
+    "status": 200,
+    "textLines": 85,
+    "url": "https://www.jabil.com/blog/autonomous-retail-robots.html"
+   },
+   "blog-circular-economy-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a1ba64f4c02ca3bacf7fd1a98a1eb658c40d7b53ee2309de71ba3afcac7a91b2",
+    "status": 200,
+    "textLines": 119,
+    "url": "https://www.jabil.com/blog/circular-economy.html"
+   },
+   "blog-companion-diagnostics-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "05a5dc9341b3ad4972c1850a38c8d9443f4d1c21cb54878c8ec6bb2e28f5274c",
+    "status": 200,
+    "textLines": 90,
+    "url": "https://www.jabil.com/blog/companion-diagnostics.html"
+   },
+   "blog-convergence-design-manufacturing-automotive-optics-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9cab05ee47cf781f68fe6daa7a273e1dd0ee119441df92ed269fa84add46c3b3",
+    "status": 200,
+    "textLines": 70,
+    "url": "https://www.jabil.com/blog/convergence-design-manufacturing-automotive-optics.html"
+   },
+   "blog-electric-vehicle-supply-chain-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cb96485aabf8957acf7d702fb0ff6043202a0923aec253b192d8c8a48b20b457",
+    "status": 200,
+    "textLines": 38,
+    "url": "https://www.jabil.com/blog/electric-vehicle-supply-chain.html"
+   },
+   "blog-electronic-waste-management-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7681f22f4f11d1fe43b1a594e4837eb50e9cd790d39199061d61ec9a45f71e69",
+    "status": 200,
+    "textLines": 36,
+    "url": "https://www.jabil.com/blog/electronic-waste-management.html"
+   },
+   "blog-energy-storage-systems-growth-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "32ce7fb939747db0b3846e0f4cb08161ae67ae32110ba7cc7046899b956b172d",
+    "status": 200,
+    "textLines": 95,
+    "url": "https://www.jabil.com/blog/energy-storage-systems-growth.html"
+   },
+   "blog-engineering-low-latency-jabil-intel-stac-n1-results-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ec7c8f60de7f89353d3589b0d6bc7c8893b26abaa7372333a3b8247c93e7115d",
+    "status": 200,
+    "textLines": 144,
+    "url": "https://www.jabil.com/blog/engineering-low-latency-jabil-intel-stac-n1-results.html"
+   },
+   "blog-ev-charging-industry-future-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bbcd319e6cbd292ce915a6f31f3d80993db83ecdc3bdadad3546d2961e011b65",
+    "status": 200,
+    "textLines": 167,
+    "url": "https://www.jabil.com/blog/ev-charging-industry-future.html"
+   },
+   "blog-flexible-electronics-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "06dbd9d7eb8c6f489ee0347c02100e6300209f90052b0fb29dc4df4ee201be25",
+    "status": 200,
+    "textLines": 54,
+    "url": "https://www.jabil.com/blog/flexible-electronics.html"
+   },
+   "blog-future-of-commerce-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "eb3ce55f84c89d5b8c9b553e16e561ff9c149a43094bc23cef33af9bec501ee3",
+    "status": 200,
+    "textLines": 44,
+    "url": "https://www.jabil.com/blog/future-of-commerce.html"
+   },
+   "blog-future-of-smart-appliances-interoperability-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2383626dbc2afddce680b135e6279e2b6ab77d9611c0b6b3541e0f9e2a55c7e5",
+    "status": 200,
+    "textLines": 44,
+    "url": "https://www.jabil.com/blog/future-of-smart-appliances-interoperability.html"
+   },
+   "blog-future-of-supply-chain-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "53b94917c39979502dd8171b60d8f02a430341978ae4b5c8dee631530f2b44e8",
+    "status": 200,
+    "textLines": 108,
+    "url": "https://www.jabil.com/blog/future-of-supply-chain.html"
+   },
+   "blog-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "262816f376614793e95640851f0ed7f9f7c8f876fb39e2d815f3d4454c717f4b",
+    "status": 200,
+    "textLines": 142,
+    "url": "https://jabil.com/blog.html"
+   },
+   "blog-humanoid-robots-mass-adoption-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b835ba846f7f2ae289fb184996bbd9025bfaf3757578e6f57429b0ff2b3d7d32",
+    "status": 200,
+    "textLines": 85,
+    "url": "https://www.jabil.com/blog/humanoid-robots-mass-adoption.html"
+   },
+   "blog-industrial-decarbonization-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d3f6ffbd2f68ef1b242380aa78cb60dce27a473a8f22ac5d61d7e5ad579e5944",
+    "status": 200,
+    "textLines": 98,
+    "url": "https://www.jabil.com/blog/industrial-decarbonization.html"
+   },
+   "blog-jabil-60-years-manufacturing-solutions-partner-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "42b5db84a3947c8c656e4ce585dbdfed78bb81381894607d423b8abdfe1d64c1",
+    "status": 200,
+    "textLines": 136,
+    "url": "https://www.jabil.com/blog/jabil-60-years-manufacturing-solutions-partner.html"
+   },
+   "blog-liquid-biopsy-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c8aec79c52dc268688cc075390e5829bc8ca33a09ff0944d19a07966659a91c8",
+    "status": 200,
+    "textLines": 76,
+    "url": "https://www.jabil.com/blog/liquid-biopsy.html"
+   },
+   "blog-liquid-cooling-higher-density-racks-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c890d89cb3bb379c19333b75bd9c6bb20daa351bb1aebffe80aa731f713e2803",
+    "status": 200,
+    "textLines": 97,
+    "url": "https://www.jabil.com/blog/liquid-cooling-higher-density-racks.html"
+   },
+   "blog-manufacturing-transfer-checklist-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "286c9fbfe22f3c5bf0f4ed81e0ff3a22cc99ec21631fe446ec7bf78599074f99",
+    "status": 200,
+    "textLines": 48,
+    "url": "https://www.jabil.com/blog/manufacturing-transfer-checklist.html"
+   },
+   "blog-manufacturing-wind-turbines-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "45afa2a3f2d265d0e85c886702f484f6910616845f3b52096fad536a83307f0e",
+    "status": 200,
+    "textLines": 54,
+    "url": "https://www.jabil.com/blog/manufacturing-wind-turbines.html"
+   },
+   "blog-medical-device-industry-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2e4430301711ad55719ef265b01ee15924637a94964815adc170548243ee553a",
+    "status": 200,
+    "textLines": 70,
+    "url": "https://www.jabil.com/blog/medical-device-industry.html"
+   },
+   "blog-medical-device-sterilization-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8fa3964702035bb45a5c59bd53637df535725aea1add7ad1eeeb894ea154ab43",
+    "status": 200,
+    "textLines": 106,
+    "url": "https://www.jabil.com/blog/medical-device-sterilization.html"
+   },
+   "blog-miniaturization-key-to-fabricating-the-future-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d5dfa007c0415fa64a903e7a2cdf641cedc880ffadcfa8397ce83851c93bae71",
+    "status": 200,
+    "textLines": 62,
+    "url": "https://www.jabil.com/blog/miniaturization-key-to-fabricating-the-future.html"
+   },
+   "blog-precision-medicine-solution-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "79a07b948c6a4545f0b7214812f7a90f4ed96a70e12f2414e69545ea064e5019",
+    "status": 200,
+    "textLines": 79,
+    "url": "https://www.jabil.com/blog/precision-medicine-solution.html"
+   },
+   "blog-scaling-robotics-physical-ai-north-america-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "269b7bcca24a50011e3c2141a5dd05dd60e6609fcef51b222e580536d1d5ddc9",
+    "status": 200,
+    "textLines": 83,
+    "url": "https://www.jabil.com/blog/scaling-robotics-physical-ai-north-america.html"
+   },
+   "blog-scope-1-scope-2-emissions-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "246c9f815a214096d9949b5d12a429194f984396a4bd702bd595d2dbe76b78a7",
+    "status": 200,
+    "textLines": 83,
+    "url": "https://www.jabil.com/blog/scope-1-scope-2-emissions.html"
+   },
+   "blog-scope-3-emissions-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d9392b70ac7f851646e343c3d8e9bfaca8cb237fd2e12f43bb3088e7bb0d72f7",
+    "status": 200,
+    "textLines": 101,
+    "url": "https://www.jabil.com/blog/scope-3-emissions.html"
+   },
+   "blog-smart-building-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b51ca4f4975dca86bf31cfba1c0ebde3236d2a3c8b53ee6dd2b42492df5bdc50",
+    "status": 200,
+    "textLines": 75,
+    "url": "https://www.jabil.com/blog/smart-building.html"
+   },
+   "blog-smart-home-sustainability-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "87bd730a5502cf617faded31006615db1b983791b3f96225c68eb856bb4b8450",
+    "status": 200,
+    "textLines": 113,
+    "url": "https://www.jabil.com/blog/smart-home-sustainability.html"
+   },
+   "blog-software-defined-architectures-commercial-vehicles-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "123a90ec9f6f228f6b6ebfe9ce601d171c67c8d1d837feefdae35a50bb0d929e",
+    "status": 200,
+    "textLines": 111,
+    "url": "https://www.jabil.com/blog/software-defined-architectures-commercial-vehicles.html"
+   },
+   "blog-software-defined-vehicle-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "54cd334aabe155b9dc9eb255776a1e9df270bd7d89fe610a82c4710bcc6b9e3f",
+    "status": 200,
+    "textLines": 118,
+    "url": "https://www.jabil.com/blog/software-defined-vehicle.html"
+   },
+   "blog-successful-supply-chain-resilience-strategy-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "30bba83b2903041ffd51fadb7c2294b1c872ab3303b932ed659f47bd63156ed3",
+    "status": 200,
+    "textLines": 129,
+    "url": "https://www.jabil.com/blog/successful-supply-chain-resilience-strategy.html"
+   },
+   "blog-supplier-relationship-management-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1d48579aea26db9e5123c54ad6e283f4de71056ce948d588fb37f1711ae5c236",
+    "status": 200,
+    "textLines": 72,
+    "url": "https://www.jabil.com/blog/supplier-relationship-management.html"
+   },
+   "blog-supplier-relationship-management-lessons-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6c9b25508cbf23b631601f3990b0e758b7a53c1e4553a6c30e98d3a0d332866a",
+    "status": 200,
+    "textLines": 77,
+    "url": "https://www.jabil.com/blog/supplier-relationship-management-lessons.html"
+   },
+   "blog-supply-chain-network-optimization-to-cognitive-analytics-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6b06e98e39fef916a5060242488537bc206dfd8cfdbbeb3fd1137d5df215772e",
+    "status": 200,
+    "textLines": 99,
+    "url": "https://www.jabil.com/blog/supply-chain-network-optimization-to-cognitive-analytics.html"
+   },
+   "blog-supply-chain-technology-stack-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6be2d354333d4a75472908df781015b2af144dacf4fe4cc9d841093b0877b06f",
+    "status": 200,
+    "textLines": 86,
+    "url": "https://www.jabil.com/blog/supply-chain-technology-stack.html"
+   },
+   "blog-sustainability-goals-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b3b1bf72970c2aed6e248f11cbf6ffd132581489ef7fe1137ef18ab11a290d82",
+    "status": 200,
+    "textLines": 89,
+    "url": "https://www.jabil.com/blog/sustainability-goals.html"
+   },
+   "blog-sustainable-design-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "36f73b1a46151d0da77ff866e808edc9e98b43849f81917cd8ba1a908fdf8527",
+    "status": 200,
+    "textLines": 78,
+    "url": "https://www.jabil.com/blog/sustainable-design.html"
+   },
+   "blog-swir-camera-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cde83d3b0af87115020b5d7f3b0a2ffae35ecd22a3d5d1802cc411df2f76e5dc",
+    "status": 200,
+    "textLines": 91,
+    "url": "https://www.jabil.com/blog/swir-camera.html"
+   },
+   "blog-waste-diversion-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3af064c187df0bcc407e04acd8d9a6146ffa0920a569f4b22afc6bb2c79e5610",
+    "status": 200,
+    "textLines": 98,
+    "url": "https://www.jabil.com/blog/waste-diversion.html"
+   },
+   "blog-what-it-means-to-be-lean-six-sigma-infographic-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "36952d8fff22d7a8890e030b7bde8d4774b61c84ffd227dff65fb49beaa21d95",
+    "status": 200,
+    "textLines": 61,
+    "url": "https://www.jabil.com/blog/what-it-means-to-be-lean-six-sigma-infographic.html"
+   },
+   "capability-automation-automation-software-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5c6f8bf1b01e07ea30ddac586981fe794560d6a54387cb76bbfda4d8382c8971",
+    "status": 200,
+    "textLines": 28,
+    "url": "https://www.jabil.com/capability/automation/automation-software.html"
+   },
+   "capability-automation-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "495c386a1795ac4d28fdac47bb5447d5fb17c612100cf48b75c75124abd91f85",
+    "status": 200,
+    "textLines": 60,
+    "url": "https://www.jabil.com/capability/automation.html"
+   },
+   "capability-automation-inspection-test-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d93831724d8787323a17d160fc612b3d03f11d612bb212f9a3f0b52d0e954522",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://www.jabil.com/capability/automation/inspection-test.html"
+   },
+   "capability-automation-motion-control-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "875336e0753fe2503a7c4f5425b5018a7700d5783a84dcefaab4233119f3bf77",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://www.jabil.com/capability/automation/motion-control.html"
+   },
+   "capability-automation-precision-alignment-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e96f1af399d16c4a5fa45a0ef02e2d1ea24c4f82b87826fa6da008159ae6d332",
+    "status": 200,
+    "textLines": 38,
+    "url": "https://www.jabil.com/capability/automation/precision-alignment.html"
+   },
+   "capability-automation-robotic-systems-integration-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "92cb4d5f969393075589f84f63a3d14aa8a9d9d029fb117bf6a6452f5088ad6a",
+    "status": 200,
+    "textLines": 109,
+    "url": "https://www.jabil.com/capability/automation/robotic-systems-integration.html"
+   },
+   "capability-electronics-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2ac37503e0ee99180caa66e2364692e7042c7a4b43fd86ac2c2cf9c7178c2008",
+    "status": 200,
+    "textLines": 109,
+    "url": "https://www.jabil.com/capability/electronics.html"
+   },
+   "capability-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d7b9b38c86658d08790e636cbf225343dc3bc673e2286c4ac39d83fb20db7e90",
+    "status": 200,
+    "textLines": 44,
+    "url": "https://www.jabil.com/capability.html"
+   },
+   "capability-large-form-factor-assembly-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8efc8e340e6ea28efeec46580907897c8162091f0eefc7ead15308ac25d23104",
+    "status": 200,
+    "textLines": 64,
+    "url": "https://jabil.com/capability/large-form-factor-assembly.html"
+   },
+   "capability-metals-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b2aed0cb5e2a1a2d767de71959ca5d2089f8a1a1840730a1dbcf5e980659d497",
+    "status": 200,
+    "textLines": 95,
+    "url": "https://www.jabil.com/capability/metals.html"
+   },
+   "capability-molding-institute-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4040ca2c5ef1367a50016db554e22a49b3723cc28fd784d2045ef35316914a08",
+    "status": 200,
+    "textLines": 213,
+    "url": "https://www.jabil.com/capability/molding-institute.html"
+   },
+   "capability-optics-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a499082b603842c1d1da911cc4fbe9671507c737aed1d8cc4a9fa2ef637b2118",
+    "status": 200,
+    "textLines": 113,
+    "url": "https://www.jabil.com/capability/optics.html"
+   },
+   "capability-plastics-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "dfc35071ba9f23672f1df00509bf73607cbe942988d17733b023dfe7121948f4",
+    "status": 200,
+    "textLines": 65,
+    "url": "https://www.jabil.com/capability/plastics.html"
+   },
+   "case-studies-axis-communications-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f438422283e898fb965c4f7e866e8c86d0b2dd0079ce935a33a3763ed19dab94",
+    "status": 200,
+    "textLines": 44,
+    "url": "https://www.jabil.com/case-studies/axis-communications.html"
+   },
+   "case-studies-candela-medical-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6add4ad1908ea666ae8009ca8e051cc43708f0904b6c3e01019d6deaf4e0097e",
+    "status": 200,
+    "textLines": 48,
+    "url": "https://www.jabil.com/case-studies/candela-medical.html"
+   },
+   "case-studies-cardo-systems-case-study-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7d8e3437a4074c7e4824d50fbf7a4a12602d4c941621f5ae9ef4ac97fcbe007d",
+    "status": 200,
+    "textLines": 43,
+    "url": "https://jabil.com/case-studies/cardo-systems-case-study.html"
+   },
+   "case-studies-chiaro-elvie-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "738b28e8064b82f73891d5f0622fbeafc46d5ec9cd2d6f6767716f9336ccdb78",
+    "status": 200,
+    "textLines": 69,
+    "url": "https://www.jabil.com/case-studies/chiaro-elvie.html"
+   },
+   "case-studies-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5e4c479dbaebe1415dc7cf1516100fdb96df629a84eefc633826b789e297cde1",
+    "status": 200,
+    "textLines": 38,
+    "url": "https://jabil.com/case-studies.html"
+   },
+   "case-studies-smart-wires-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5597f338ab306333a2300551e188458b6cfcb5f124418dfdbd26069b64ee172d",
+    "status": 200,
+    "textLines": 49,
+    "url": "https://www.jabil.com/case-studies/smart-wires.html"
+   },
+   "case-studies-solar-edge-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "66305bb7a32f4cbe3bdb7c42d054c9042def9db3dc437acba08730c0a6ce0dcc",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://www.jabil.com/case-studies/solar-edge.html"
+   },
+   "case-studies-velux-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "941a471a76ea545ab8c41cae372dd346fa65afd47bb893c0174b076f0df270d1",
+    "status": 200,
+    "textLines": 38,
+    "url": "https://www.jabil.com/case-studies/velux.html"
+   },
+   "contact-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "da8e61835a4549e302baa4a2203c3a1934bafeb51eb9481811c9ce789761c3e6",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://www.jabil.com/contact.html"
+   },
+   "contact-thanks-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f6670568e3c16d954a1f403673d0fa1c2551b61ec5cc57ce352cf1670b028573",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.jabil.com/contact/thanks.html"
+   },
+   "global-entities-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6e9f9ef59b604616a114fc92e86390288c9851ffb713258d84fec7099e77c798",
+    "status": 200,
+    "textLines": 465,
+    "url": "https://www.jabil.com/global-entities.html"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "43e9a139b43ab5ae2e245ad28a587ed2e45463d6cff0a903aabb58bf5fd502a8",
+    "status": 200,
+    "textLines": 178,
+    "url": "http://www.jabil.com/capability/large-form-factor-assembly.html"
+   },
+   "industries-automotive-and-transportation-automotive-electronics-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1ce7884a13dcb7b573d4625ce9ae06f6861c9fdecc68d31e7d08b2aab3f4b10f",
+    "status": 200,
+    "textLines": 64,
+    "url": "https://www.jabil.com/industries/automotive-and-transportation/automotive-electronics.html"
+   },
+   "industries-automotive-and-transportation-ces-2026-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7798475bac44d3447c35e4e5d86a9bca166180914ed46783d22b73c14c57b14f",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://www.jabil.com/industries/automotive-and-transportation/ces-2026.html"
+   },
+   "industries-automotive-and-transportation-ces-2027-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5906b56982072aea134e0c0c84f3157a3c1d5042500f2de13aa6d38b5f501e98",
+    "status": 200,
+    "textLines": 19,
+    "url": "https://www.jabil.com/industries/automotive-and-transportation/ces-2027.html"
+   },
+   "industries-automotive-and-transportation-commercial-truck-and-bus-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "adb966bc793bbbc1d0e9214bb2d8593d6d7d9d559ec415c894beb40990890bef",
+    "status": 200,
+    "textLines": 46,
+    "url": "https://www.jabil.com/industries/automotive-and-transportation/commercial-truck-and-bus.html"
+   },
+   "industries-automotive-and-transportation-construction-mining-agricultu": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a170c72f01e67a279b30ca88a9544d918fa841d1a0963b378b9f0de64b65d59a",
+    "status": 200,
+    "textLines": 39,
+    "url": "https://www.jabil.com/industries/automotive-and-transportation/construction-mining-agriculture.html"
+   },
+   "industries-automotive-and-transportation-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "66fda157bc0f4cc8bc30b6061bb317a4d4f18a0f6d91e3d01ede586f1762296c",
+    "status": 200,
+    "textLines": 73,
+    "url": "https://www.jabil.com/industries/automotive-and-transportation.html"
+   },
+   "industries-automotive-and-transportation-jabil-avl-collaboration-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "68b91839aaeb96efc689c708a88ae82ea442aa77ab96fbe36eb6412fe3028389",
+    "status": 200,
+    "textLines": 32,
+    "url": "https://www.jabil.com/industries/automotive-and-transportation/jabil-avl-collaboration.html"
+   },
+   "industries-automotive-and-transportation-rail-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a87b57adf482d164f3d9a048a655519192aff149e646aaa06ab569d15c8a2888",
+    "status": 200,
+    "textLines": 47,
+    "url": "https://www.jabil.com/industries/automotive-and-transportation/rail.html"
+   },
+   "industries-building-infrastructure-building-automation-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a4ec68caf7d392ab4f6f49b6aaf4ee30abf09fe5d4860d0743ec2d5df1fbc80a",
+    "status": 200,
+    "textLines": 31,
+    "url": "https://www.jabil.com/industries/building-infrastructure/building-automation.html"
+   },
+   "industries-building-infrastructure-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a404a5cc868be63909a214357abfa77a6d689734acb5c184493e65705c0f7ae4",
+    "status": 200,
+    "textLines": 61,
+    "url": "https://www.jabil.com/industries/building-infrastructure.html"
+   },
+   "industries-building-infrastructure-industrial-controls-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "37cbb4bd622798f3b27856c18c3c4241420b87a168d9470776871f7a194e1d96",
+    "status": 200,
+    "textLines": 32,
+    "url": "https://www.jabil.com/industries/building-infrastructure/industrial-controls.html"
+   },
+   "industries-building-infrastructure-isc-west-2026-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "99d46fc68a064a3a92f2b248dd73bb38851cac22da17073d83973aa36ed38c92",
+    "status": 200,
+    "textLines": 36,
+    "url": "https://www.jabil.com/industries/building-infrastructure/isc-west-2026.html"
+   },
+   "industries-building-infrastructure-safety-security-and-access-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c9113ffd81fcafeff1b652d923c416cb72341afdf35c9b1d200b883e2c3f9dd8",
+    "status": 200,
+    "textLines": 38,
+    "url": "https://www.jabil.com/industries/building-infrastructure/safety-security-and-access.html"
+   },
+   "industries-building-infrastructure-thermal-management-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c08bba33fbc51ce93e7059b9c093e3de04efcae5d582f0d832478e153c5a608f",
+    "status": 200,
+    "textLines": 34,
+    "url": "https://www.jabil.com/industries/building-infrastructure/thermal-management.html"
+   },
+   "industries-consumer-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bef221e61007ec0709e551f2568ccab4b0bb79cf751dbe9b21f06b9ddd7ee121",
+    "status": 200,
+    "textLines": 42,
+    "url": "https://www.jabil.com/industries/consumer.html"
+   },
+   "industries-consumer-packaging-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b5ee63913ce1501bf6a717041b5969f94608f11c0e04a524a35bee7474fb798b",
+    "status": 200,
+    "textLines": 47,
+    "url": "https://www.jabil.com/industries/consumer/packaging.html"
+   },
+   "industries-consumer-packaging-packaging-capabilities-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4b2be0f59a66128f51d568c80a4a53cd7e017ecad878c578ccc116a83858cb0f",
+    "status": 200,
+    "textLines": 75,
+    "url": "https://www.jabil.com/industries/consumer/packaging/packaging-capabilities.html"
+   },
+   "industries-consumer-packaging-packaging-solutions-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7140d5c22ad5af9f673ec9f138df21f6e7e871987018dfe616be20426315eb4a",
+    "status": 200,
+    "textLines": 69,
+    "url": "https://www.jabil.com/industries/consumer/packaging/packaging-solutions.html"
+   },
+   "industries-consumer-packaging-products-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "472716f6c78cab18d818585052633785bb5103f1a8aa9f721f4562d203807b20",
+    "status": 200,
+    "textLines": 33,
+    "url": "https://www.jabil.com/industries/consumer/packaging/products.html"
+   },
+   "industries-consumer-packaging-products-request-samples-html-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d6ea9c41ef52ecab5204899593078731a859133388ad5b78ef2ebfbd3edb5e45",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://jabil.com/industries/consumer/packaging/products/request-samples.html"
+   },
+   "industries-consumer-packaging-products-request-samples-html": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "ea11dc729a234167d863f3e4f06970f7e9368e7c5b83611b6f0bea73f0ab5094",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.jabil.com/industries/consumer/packaging/products/request-samples.html"
+   },
+   "industries-consumer-packaging-products-request-samples-thank-you-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3003c7e1fad2bb2c7dca0291e2824fa622f4b241fc660075916dece14d43be30",
+    "status": 200,
+    "textLines": 7,
+    "url": "https://www.jabil.com/industries/consumer/packaging/products/request-samples/thank-you.html"
+   },
+   "industries-consumer-smart-home-appliance-connected-solutions-for-appli": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "14c08df557dd4167f00416d62ca3c84d09f4be1a7debbfdf64dd959bb794673e",
+    "status": 200,
+    "textLines": 59,
+    "url": "https://www.jabil.com/industries/consumer/smart-home-appliance/connected-solutions-for-appliances.html"
+   },
+   "industries-consumer-smart-home-appliance-cordless-kitchen-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "593c2bcc1c315ced24e5f33f4fc66a1fa1631ff632d3573e940b126db6953ca3",
+    "status": 200,
+    "textLines": 57,
+    "url": "https://www.jabil.com/industries/consumer/smart-home-appliance/cordless-kitchen.html"
+   },
+   "industries-consumer-smart-home-appliance-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "06670dcbda28c0cbf8297d04be0556e7bc9e806e051dbd55ce97dd4dba9c7ab1",
+    "status": 200,
+    "textLines": 72,
+    "url": "https://www.jabil.com/industries/consumer/smart-home-appliance.html"
+   },
+   "industries-consumer-smart-home-appliance-human-machine-interface-for-a": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "aee2650e3f51ddf682f3a3f9ee0bc6f85747e3054adfc0f4c0a8ca4c363e0f81",
+    "status": 200,
+    "textLines": 39,
+    "url": "https://www.jabil.com/industries/consumer/smart-home-appliance/human-machine-interface-for-appliances.html"
+   },
+   "industries-data-center-cloud-and-enterprise-financial-services-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6bcc57cc3440a622d05b0a6c5cf2a2a24ef5b5a0a2039d509324e601ec5fc65f",
+    "status": 200,
+    "textLines": 72,
+    "url": "https://www.jabil.com/industries/data-center/cloud-and-enterprise/financial-services.html"
+   },
+   "industries-data-center-cloud-and-enterprise-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "494f975473423f838541a6cfe9876cb2920f3ebbfb1d5928cd3148af17991a34",
+    "status": 200,
+    "textLines": 208,
+    "url": "https://www.jabil.com/industries/data-center/cloud-and-enterprise.html"
+   },
+   "industries-data-center-data-center-infrastructure-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c77bf0179c88837f20a5e23c58b9997458861b433231cb8a13b6763bddd4ca55",
+    "status": 200,
+    "textLines": 100,
+    "url": "https://www.jabil.com/industries/data-center/data-center-infrastructure.html"
+   },
+   "industries-data-center-events-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "266865f3eeb7d76fffa7d4e5adc3af078cf00a7bc3d3a15c7f320ca19ed1c0a3",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://www.jabil.com/industries/data-center/events.html"
+   },
+   "industries-data-center-events-ocp-2026-ap-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4da92d21c27434a07556e394de2a1351588e352e1f1c47f8a374b52e51026032",
+    "status": 200,
+    "textLines": 17,
+    "url": "https://www.jabil.com/industries/data-center/events/ocp-2026-ap.html"
+   },
+   "industries-data-center-events-stac-2026-ap-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7276ec2305832f0edbffcefcbd54be501cf0de9100b26237478d41c12c56ce23",
+    "status": 200,
+    "textLines": 21,
+    "url": "https://www.jabil.com/industries/data-center/events/stac-2026-ap.html"
+   },
+   "industries-data-center-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8503e56e1b07b6e75fd689061eb9a98370cf16c8d5b6f2e16d6be20487e36062",
+    "status": 200,
+    "textLines": 50,
+    "url": "https://www.jabil.com/industries/data-center.html"
+   },
+   "industries-defense-and-aerospace-commercial-air-commercial-aviation-ev": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "846a816be962bed6397c31f80bb9be14aa808427cd61bd838b1839fcfd358998",
+    "status": 200,
+    "textLines": 35,
+    "url": "https://www.jabil.com/industries/defense-and-aerospace/commercial-air/commercial-aviation-evtol-fact-sheets.html"
+   },
+   "industries-defense-and-aerospace-commercial-air-evtol-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e71f13d31b115acd8335818bf2cf8843d573e43fcaebc4ff9fe70b7fe2a90630",
+    "status": 200,
+    "textLines": 60,
+    "url": "https://www.jabil.com/industries/defense-and-aerospace/commercial-air/evtol.html"
+   },
+   "industries-defense-and-aerospace-commercial-air-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0bad185721b067e8951125eac7c4bdab13f569cd98cae9f1988e1dfe14b4110b",
+    "status": 200,
+    "textLines": 86,
+    "url": "https://www.jabil.com/industries/defense-and-aerospace/commercial-air.html"
+   },
+   "industries-defense-and-aerospace-contact-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "500385ebd4de02c8dc0aff6115646abb08a5defc7a9dd149671549092f0b8fc2",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://www.jabil.com/industries/defense-and-aerospace/contact.html"
+   },
+   "industries-defense-and-aerospace-defense-drones-and-uavs-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a48a4b4a325974255b1ea4ee36e7a1b46f18185a44e0b5a8ac4fcca2d74e48c9",
+    "status": 200,
+    "textLines": 60,
+    "url": "https://www.jabil.com/industries/defense-and-aerospace/defense/drones-and-uavs.html"
+   },
+   "industries-defense-and-aerospace-defense-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9908e171055359228aacf6e073e3ae2aef550734b46d14ee47a0eb0fd9f10b6e",
+    "status": 200,
+    "textLines": 66,
+    "url": "https://www.jabil.com/industries/defense-and-aerospace/defense.html"
+   },
+   "industries-defense-and-aerospace-events-defensemanufacturingconference": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "39ce8febdd8cefe581013fc9d6b7abb74fe8b4c7edc28744e1e300dd7b8667b8",
+    "status": 200,
+    "textLines": 49,
+    "url": "https://www.jabil.com/industries/defense-and-aerospace/events/defensemanufacturingconference.html"
+   },
+   "industries-defense-and-aerospace-events-fia2026-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b5e72c1c799b495cff4630a63018b3b74bbc620fdfe6bea4f59ffe60bc2905a1",
+    "status": 200,
+    "textLines": 71,
+    "url": "https://www.jabil.com/industries/defense-and-aerospace/events/fia2026.html"
+   },
+   "industries-defense-and-aerospace-events-speakersessiontomhall-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "07029ef40e903d0992e5b38d16c33bff0ebc228a94b0a1f0d931e48c822a926b",
+    "status": 200,
+    "textLines": 76,
+    "url": "https://www.jabil.com/industries/defense-and-aerospace/events/speakersessiontomhall.html"
+   },
+   "industries-defense-and-aerospace-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1e16d4dbd5f409a036385f980fa93ea20b1c5b2504911fa8f3a1bd5dd29bdebb",
+    "status": 200,
+    "textLines": 70,
+    "url": "https://www.jabil.com/industries/defense-and-aerospace.html"
+   },
+   "industries-defense-and-aerospace-resources-defense-aerospace-overview-": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0651c48096f98164d4b0a35a711c9aed610637ddd7637a6897dd18ae3b7a2696",
+    "status": 200,
+    "textLines": 34,
+    "url": "https://www.jabil.com/industries/defense-and-aerospace/resources/defense-aerospace-overview-fact-sheets.html"
+   },
+   "industries-defense-and-aerospace-resources-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "60eea20bbabd3c4e4bcb792ce7c77109ad8e93972ad5c4d74d2dfa682e82678d",
+    "status": 200,
+    "textLines": 17,
+    "url": "https://www.jabil.com/industries/defense-and-aerospace/resources.html"
+   },
+   "industries-defense-and-aerospace-space-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f76fec3748404241c1f6559b066e7af76b47bedabe8cc35990f7c887738baa29",
+    "status": 200,
+    "textLines": 60,
+    "url": "https://www.jabil.com/industries/defense-and-aerospace/space.html"
+   },
+   "industries-defense-and-aerospace-supplier-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4dbace824c3942cb4f63bf1efa0271dda22b30a2b21cfdfc8e44ef0b22c6b13c",
+    "status": 200,
+    "textLines": 61,
+    "url": "https://jabil.com/industries/defense-and-aerospace/supplier.html"
+   },
+   "industries-defense-and-aerospace-supplier-jdas-supplier-standards-of-b": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f2dd68bb96c7fdd20522b26f0feaa6e864529b2bf707425b1944118fbfa45599",
+    "status": 200,
+    "textLines": 116,
+    "url": "https://www.jabil.com/industries/defense-and-aerospace/supplier/jdas-supplier-standards-of-business-conduct.html"
+   },
+   "industries-digital-commerce-robotics-digital-print-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "15693d044e035d06db12ab591f6b2d1828b3cb1e87fba9b41d99aba188cd0b42",
+    "status": 200,
+    "textLines": 48,
+    "url": "https://www.jabil.com/industries/digital-commerce-robotics/digital-print.html"
+   },
+   "industries-digital-commerce-robotics-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6f36d7ee2eadafe5f13c5ec2b63e49284d8ee2a3a8a6bb216bde5c7c90491110",
+    "status": 200,
+    "textLines": 109,
+    "url": "https://www.jabil.com/industries/digital-commerce-robotics.html"
+   },
+   "industries-digital-commerce-robotics-last-mile-whitepaper-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "39ed959d020499db163c21c398ee268e57fab7c7d02b2952647dcc96600da902",
+    "status": 200,
+    "textLines": 28,
+    "url": "https://www.jabil.com/industries/digital-commerce-robotics/last-mile-whitepaper.html"
+   },
+   "industries-digital-commerce-robotics-last-mile-whitepaper-thanks-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "04f6cf0773c1ac2a815618c0d6660d7f4c65bb4521bfb1c7945d2daf17fa62c4",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://www.jabil.com/industries/digital-commerce-robotics/last-mile-whitepaper/thanks.html"
+   },
+   "industries-digital-commerce-robotics-payments-and-fintech-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ec3dd861daa65bfcba0e8a6b78d8ff4695605cd54d798def9f7cbfc6bf731b6f",
+    "status": 200,
+    "textLines": 75,
+    "url": "https://www.jabil.com/industries/digital-commerce-robotics/payments-and-fintech.html"
+   },
+   "industries-digital-commerce-robotics-retail-automation-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "95bf820e8dba478e79f096eab31dae46e8bc2bf488b50153dd9c01b65b19509e",
+    "status": 200,
+    "textLines": 60,
+    "url": "https://www.jabil.com/industries/digital-commerce-robotics/retail-automation.html"
+   },
+   "industries-digital-commerce-robotics-robotics-physical-ai-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "47803fde354cf9012eff16df2275921029d7bcffef38ae690e1a6c314ba37fde",
+    "status": 200,
+    "textLines": 55,
+    "url": "https://www.jabil.com/industries/digital-commerce-robotics/robotics-physical-ai.html"
+   },
+   "industries-digital-commerce-robotics-warehouse-automation-e-commerce-h": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7528a1b36050e099de5d4c970e311cb413c8d620abebd3aa34d549f62be40eed",
+    "status": 200,
+    "textLines": 91,
+    "url": "https://www.jabil.com/industries/digital-commerce-robotics/warehouse-automation-e-commerce.html"
+   },
+   "industries-energy-battery-energy-storage-systems-energy-storage-trends-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bf81bb4bfbc1051e6c7f3ff9aba762ad11399c61eb60d458ef6239b07f4a21e5",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://www.jabil.com/industries/energy/battery-energy-storage-systems/energy-storage-trends-survey/thanks.html"
+   },
+   "industries-energy-battery-energy-storage-systems-energy-storage-trends": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "44f6e70d12e5829ec591df9675ce5eb439e0bfd5ba3263701e92c5d4159180a9",
+    "status": 200,
+    "textLines": 21,
+    "url": "https://www.jabil.com/industries/energy/battery-energy-storage-systems/energy-storage-trends-survey.html"
+   },
+   "industries-energy-battery-energy-storage-systems-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f1e25f05741d987e648a7ef4e795bb85c53eb64445b13fead502b97517aa82f5",
+    "status": 200,
+    "textLines": 38,
+    "url": "https://www.jabil.com/industries/energy/battery-energy-storage-systems.html"
+   },
+   "industries-energy-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8f42f645a272a12a22fe1e9d76a457a37cbacaa7b71f866920985a055793cbf8",
+    "status": 200,
+    "textLines": 76,
+    "url": "https://www.jabil.com/industries/energy.html"
+   },
+   "industries-energy-power-consumption-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "545c3db9fc8804b6314cca007ca4eaa16b38f03ed5c25a7a27a03c9c35a12791",
+    "status": 200,
+    "textLines": 39,
+    "url": "https://www.jabil.com/industries/energy/power-consumption.html"
+   },
+   "industries-energy-power-generation-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "721806f476ff9dab99033fae335f53e7e16409c23447655cd5a76ae13be76287",
+    "status": 200,
+    "textLines": 35,
+    "url": "https://www.jabil.com/industries/energy/power-generation.html"
+   },
+   "industries-energy-smart-grid-and-power-distribution-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "61753831d84d068937d0f49be2f5fb976af24910a85338544c282b696a48e3c9",
+    "status": 200,
+    "textLines": 78,
+    "url": "https://www.jabil.com/industries/energy/smart-grid-and-power-distribution.html"
+   },
+   "industries-healthcare-diagnostics-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "13310325705d9470397b5454b4b3b017b6b4a04e8bfce4d4feb44b3dd73f206e",
+    "status": 200,
+    "textLines": 97,
+    "url": "https://www.jabil.com/industries/healthcare/diagnostics.html"
+   },
+   "industries-healthcare-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9cba8f083f1380255d35ead1fd563c8f2323e8dc9ec7fbb006a2fabb135eb134",
+    "status": 200,
+    "textLines": 211,
+    "url": "https://www.jabil.com/industries/healthcare.html"
+   },
+   "industries-healthcare-medical-devices-cath-lab-form-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8b72cb992575b2c6ce48258f0fa9302a1976a45aac584da89f3d3d811d5cc5a8",
+    "status": 200,
+    "textLines": 14,
+    "url": "https://www.jabil.com/industries/healthcare/medical-devices/cath-lab-form.html"
+   },
+   "industries-healthcare-medical-devices-catheter-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e5d210496796f884772386a6e03e8eced8991380105096ac2b12dfee4b74f92a",
+    "status": 200,
+    "textLines": 114,
+    "url": "https://www.jabil.com/industries/healthcare/medical-devices/catheter.html"
+   },
+   "industries-healthcare-medical-devices-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7373f1f4077ee59bd1261154f4a868f4cb41902c0b929ba2eba6328bc4cde842",
+    "status": 200,
+    "textLines": 155,
+    "url": "https://www.jabil.com/industries/healthcare/medical-devices.html"
+   },
+   "industries-healthcare-medical-devices-sterilization-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "96034d16b9f5a0de90dfdbc56a2866cf6e17e4dae69b3e69931dc27d000d1711",
+    "status": 200,
+    "textLines": 65,
+    "url": "https://www.jabil.com/industries/healthcare/medical-devices/sterilization.html"
+   },
+   "industries-healthcare-nypro-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "89a52e138d17e419835ba1c6889a46c0fbe2b45c8a9ee7ffb2cbbc5db3400d24",
+    "status": 200,
+    "textLines": 7,
+    "url": "https://www.jabil.com/industries/healthcare/nypro.html"
+   },
+   "industries-healthcare-orthopedics-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9bf0a8a45f8f37cad655d56770ec5bcd5ee943e22490c73f9ac1cdbef943ecd3",
+    "status": 200,
+    "textLines": 67,
+    "url": "https://www.jabil.com/industries/healthcare/orthopedics.html"
+   },
+   "industries-healthcare-pharmaceutical-solutions-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "59a7a06d53522a906822d7a33eeb0b1aac901572783695bcf88e4831bb9bc826",
+    "status": 200,
+    "textLines": 142,
+    "url": "https://www.jabil.com/industries/healthcare/pharmaceutical-solutions.html"
+   },
+   "industries-healthcare-pharmaceutical-solutions-pharmapack2026-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b1122727eb7eed05414121b368ba77b9dca2e418c21c712a8aeb99d1bbd2026a",
+    "status": 200,
+    "textLines": 17,
+    "url": "https://www.jabil.com/industries/healthcare/pharmaceutical-solutions/pharmapack2026.html"
+   },
+   "industries-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ed3afeb550ac28e89e7b0eaa5e662625030b8991a3f01fcc33fcd7be5bde4f7c",
+    "status": 200,
+    "textLines": 35,
+    "url": "https://jabil.com/industries.html"
+   },
+   "industries-networking-922-livestream-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "27049e2c08e90f4ef93fea77e7bcd323eeb222f6ba4da445c253f78ba4f01073",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://www.jabil.com/industries/networking/922-livestream.html"
+   },
+   "industries-networking-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e5cc982f439267219d1955ec0ca94bf3457c10dc3d801e95c559404a15675393",
+    "status": 200,
+    "textLines": 65,
+    "url": "https://www.jabil.com/industries/networking.html"
+   },
+   "industries-photonics-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "986f591525494c2daf44d27983067e9c180021e041e5d980ce54664a8f101058",
+    "status": 200,
+    "textLines": 72,
+    "url": "https://www.jabil.com/industries/photonics.html"
+   },
+   "industries-public-safety-surveillance-commercial-drone-whitepaper-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "923dee7d64f20853ffadb8d9a2fe929d9e4651ceb7baaf751fcb9fa6ac91c43a",
+    "status": 200,
+    "textLines": 29,
+    "url": "https://www.jabil.com/industries/public-safety-surveillance/commercial-drone-whitepaper.html"
+   },
+   "industries-public-safety-surveillance-commercial-drone-whitepaper-than": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e00ea38294366b924ede76b4e243ba87fc6770ea4e7c5d10ed6aae2cdbb3848b",
+    "status": 200,
+    "textLines": 15,
+    "url": "https://www.jabil.com/industries/public-safety-surveillance/commercial-drone-whitepaper/thanks.html"
+   },
+   "industries-public-safety-surveillance-commercial-drones-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "61be304d7887c98986ab1649c0cdecabe6a7715950f2d05cc08af27cb10c1ea7",
+    "status": 200,
+    "textLines": 72,
+    "url": "https://www.jabil.com/industries/public-safety-surveillance/commercial-drones.html"
+   },
+   "industries-public-safety-surveillance-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7efc3379dcf9d478a45a3aee868aaba9d831544aceaca86143120304b52b6849",
+    "status": 200,
+    "textLines": 56,
+    "url": "https://www.jabil.com/industries/public-safety-surveillance.html"
+   },
+   "industries-public-safety-surveillance-public-safety-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d8dbb9acfbc0676d74c72825519e7ad685d339edf41fec7b1f6b792f1c54a707",
+    "status": 200,
+    "textLines": 47,
+    "url": "https://www.jabil.com/industries/public-safety-surveillance/public-safety.html"
+   },
+   "industries-public-safety-surveillance-screening-identity-management-ht": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f55e88d01177aafe387a738a2ee2fbbf635986e6a63c9a97dddac0334dafba46",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://www.jabil.com/industries/public-safety-surveillance/screening-identity-management.html"
+   },
+   "industries-retail-solutions-at-checkout-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5dc37714c287e5af70dd80cfd37c2dca59d015d6520299f528fcecb59de1f9e5",
+    "status": 200,
+    "textLines": 44,
+    "url": "https://jabil.com/industries/retail-solutions/at-checkout.html"
+   },
+   "industries-retail-solutions-capabilities-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ed784906a640a3333826bfba00e94e3294264e1ede87846000c8fbcea9f60b46",
+    "status": 200,
+    "textLines": 43,
+    "url": "https://jabil.com/industries/retail-solutions/capabilities.html"
+   },
+   "industries-retail-solutions-design-to-payments-whitepaper-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bc5757ba03265462d80e3c721f39ba20c9dd7571b7f39e17ce933f16ce54a667",
+    "status": 200,
+    "textLines": 19,
+    "url": "https://www.jabil.com/industries/retail-solutions/design-to-payments-whitepaper.html"
+   },
+   "industries-retail-solutions-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2c835a1739bc90b0ff498b70d3d1ffaa8a7cd0529ff97b237ab505b262b94bc1",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://jabil.com/industries/retail-solutions.html"
+   },
+   "industries-retail-solutions-in-aisle-badger-technologies-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "15579f072b762510ceb55b21998cbbdcb1f1b66778692473754224ef1fa30fa5",
+    "status": 200,
+    "textLines": 55,
+    "url": "https://jabil.com/industries/retail-solutions/in-aisle/badger-technologies.html"
+   },
+   "industries-retail-solutions-in-aisle-electronic-shelf-labels-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5dfc12e50017c8d3b1e4c8e00205d2c7419ee5da3f8faf70b85e1866106fe3aa",
+    "status": 200,
+    "textLines": 37,
+    "url": "https://www.jabil.com/industries/retail-solutions/in-aisle/electronic-shelf-labels.html"
+   },
+   "industries-retail-solutions-in-aisle-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c9b2e0917c7f02b1ae03d39c66f0add431cbd6d631ea70c29252b247517a2453",
+    "status": 200,
+    "textLines": 46,
+    "url": "https://jabil.com/industries/retail-solutions/in-aisle.html"
+   },
+   "industries-retail-solutions-in-warehouse-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5de86fdc5866630c465b4a2c4eb6bc29b987a387a3dbeb44d45752f7bca42971",
+    "status": 200,
+    "textLines": 44,
+    "url": "https://jabil.com/industries/retail-solutions/in-warehouse.html"
+   },
+   "industries-retail-solutions-jabil-and-ncr-case-study-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1ba4af134ad8b28634e388ae53b9327e4df2093b610b56e197d44777cd7af617",
+    "status": 200,
+    "textLines": 7,
+    "url": "https://www.jabil.com/industries/retail-solutions/jabil-and-ncr-case-study.html"
+   },
+   "industries-retail-solutions-on-the-go-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "007fce7f98c814ca42a26d4c5a2c8d46a98f69c8d066e35128f2d4470569929a",
+    "status": 200,
+    "textLines": 42,
+    "url": "https://jabil.com/industries/retail-solutions/on-the-go.html"
+   },
+   "industries-retail-solutions-stiq-humanoid-report-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1d8a30aecb1a486020913da40998a7ab0aa669293ec1704b43c9b804a84446d4",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://jabil.com/industries/retail-solutions/stiq-humanoid-report.html"
+   },
+   "industries-retail-solutions-stiq-humanoid-report-thanks-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "92041a6691ea8c1d67751ea982faded9fc3ab41ae583e160f2a97148faa49888",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://www.jabil.com/industries/retail-solutions/stiq-humanoid-report/thanks.html"
+   },
+   "industries-semiconductor-equipment-advanced-test-equipment-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "455846085623228920847e10cb5e7a209369f611b8c4f6b6b630cf8fb09c9b9d",
+    "status": 200,
+    "textLines": 29,
+    "url": "https://www.jabil.com/industries/semiconductor-equipment/advanced-test-equipment.html"
+   },
+   "industries-semiconductor-equipment-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e6da834bc494b0f25ef29d00e9a468c43bdfe2f2bcc073bbad3bdbbf77cf6365",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://www.jabil.com/industries/semiconductor-equipment.html"
+   },
+   "industries-semiconductor-equipment-wafer-fabrication-equipment-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "43043f5f17c82496e9b855ea1f1675932e3afb07752b14f3b2b4431e11ca8ed1",
+    "status": 200,
+    "textLines": 26,
+    "url": "https://www.jabil.com/industries/semiconductor-equipment/wafer-fabrication-equipment.html"
+   },
+   "industries-telecommunications-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e5c5d1e5f3335c70f0c1887d913a03d1353a4cb64baf06ab7400a6c81db2d23d",
+    "status": 200,
+    "textLines": 43,
+    "url": "https://www.jabil.com/industries/telecommunications.html"
+   },
+   "industries-telecommunications-switching-and-routing-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cd84eb99c5cd2031e85c7f4605469d077ebd320c85768ed3e994fc2f78117b06",
+    "status": 200,
+    "textLines": 74,
+    "url": "https://www.jabil.com/industries/telecommunications/switching-and-routing.html"
+   },
+   "industries-telecommunications-wireless-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ee2650ae3853e5e67c0c106a5d9a9680f95f81297d72a4ddb184b9e1291551d2",
+    "status": 200,
+    "textLines": 66,
+    "url": "https://www.jabil.com/industries/telecommunications/wireless.html"
+   },
+   "jabil-model-release-form-for-us-sites-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bd74b91bb0e348f18815c70aeba552b4527f018879b077a1025fe70c59a238f5",
+    "status": 200,
+    "textLines": 34,
+    "url": "https://www.jabil.com/jabil-model-release-form-for-us-sites.html"
+   },
+   "mosaic-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ae0d8ea63eb23a1852c91e781a1a9b9090b16a597665895b635f84ee5587f6e2",
+    "status": 200,
+    "textLines": 20,
+    "url": "https://www.jabil.com/mosaic.html"
+   },
+   "news-news-details-2024-jabil-acquires-mikros-technologies-to-support-d": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "837eca4892f07f4141209250277c98cc373a202d10aa803a7c2733f4b7d68295",
+    "status": 200,
+    "textLines": 285,
+    "url": "https://investors.jabil.com/news/news-details/2024/Jabil-Acquires-Mikros-Technologies-to-Support-Demand-for-Liquid-Cooling-in-AI-Data-Centers/default.aspx"
+   },
+   "news-news-details-2024-jabil-expands-silicon-photonics-capabilities-to": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "cf90bba783bca1e1df84ad4c3d844c98c8186fde7eeee9042537b622075ed434",
+    "status": 200,
+    "textLines": 269,
+    "url": "https://investors.jabil.com/news/news-details/2024/Jabil-Expands-Silicon-Photonics-Capabilities-to-Enable-Next-Generation-AI-and-Data-Center-Technologies/default.aspx"
+   },
+   "news-news-details-2025-apptronik-and-jabil-collaborate-to-scale-produc": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "36af74259a4c7e939ec1d48c5a87ea261a140a788c80e94bcf2af854c1197678",
+    "status": 200,
+    "textLines": 403,
+    "url": "https://investors.jabil.com/news/news-details/2025/Apptronik-and-Jabil-Collaborate-to-Scale-Production-of-Apollo-Humanoid-Robots-and-Deploy-in-Manufacturing-Operations/default.aspx"
+   },
+   "news-news-details-2025-jabil-and-avl-collaborate-on-design-and-manufac": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "ab24470cd8447d2cade6db3a31af26bedfd963e2fdeb0d6e5c1cca1436216ef2",
+    "status": 200,
+    "textLines": 314,
+    "url": "https://investors.jabil.com/news/news-details/2025/Jabil-and-AVL-Collaborate-on-Design-and-Manufacturing-Solutions-for-Automotive-and-Transportation-Customers/default.aspx"
+   },
+   "news-news-details-2025-jabil-announces-planned-multi-year-500-million-": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "0f583c48cf6becc005ffc8bfc6a0f439e6e2cd6666558795cf00f5d2cc72b7d9",
+    "status": 200,
+    "textLines": 346,
+    "url": "https://investors.jabil.com/news/news-details/2025/Jabil-Announces-Planned-Multi-Year-500-Million-Investment-in-U-S--Manufacturing-for-Cloud-and-AI-Data-Center-Infrastructure/default.aspx"
+   },
+   "news-news-details-2026-jabil-invests-in-eht-semi-to-accelerate-advance": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "142cbb2412ad91bab6b0d6e3f002aedbc25739b70b5e53a97938e02f3406aa7e",
+    "status": 200,
+    "textLines": 306,
+    "url": "https://investors.jabil.com/news/news-details/2026/Jabil-Invests-in-EHT-Semi-to-Accelerate-Advanced-RF-and-Pulsed-Power-Solutions-for-Next-Generation-Semiconductor-Manufacturing/default.aspx"
+   },
+   "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "399f737f12be6849756dd68db6dc732cbdac2b45afda4f6ff86a95cea7f50c96",
+    "status": 200,
+    "textLines": 801,
+    "url": "https://www.jabil.com/dam/jcr:0b8a4427-ab72-4617-9327-6e579f00df1c/RO-RG60-00003_L%20Printed%20Circuit%20Board%20Fabrication%20Specifications%20-%2012-26-2023.pdf"
+   },
+   "pdf-dam-jcr-779daf05-fab8-4cf5-84de-0d2989c6df99-commercial-20drone-20manu": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8547b54ffb1701f855767bbfcb6f976708d6540a46ac0582aaff8dbb4e34dc2c",
+    "status": 200,
+    "textLines": 83,
+    "url": "https://www.jabil.com/dam/jcr:779daf05-fab8-4cf5-84de-0d2989c6df99/Commercial%20Drone%20Manufacturing%20Fact%20Sheet_LTR_07.pdf"
+   },
+   "pdf-dam-jcr-d35ea788-ba20-498f-8337-1777786038ca-jabil-green-point-lidar-t": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c99f2bca4ff4e263d0b0d6745306c4b60ee1d03cace34dac9105eaed7e3e9956",
+    "status": 200,
+    "textLines": 45,
+    "url": "https://www.jabil.com/dam/jcr:d35ea788-ba20-498f-8337-1777786038ca/jabil-green-point-lidar-technologies.pdf"
+   },
+   "search-page-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "65de08c6f17cebe6077a23829827c5cfb1470a30883c4b359b6f7538bdad3c8a",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.jabil.com/search-page.html"
+   },
+   "sitemap-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "37560c4d956e1d2a134f3857b92b40389b07b0f03714ec7be3061b11dc3dd203",
+    "status": 200,
+    "textLines": 157,
+    "url": "https://www.jabil.com/sitemap.html"
+   },
+   "solutions-engineering-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e8e0bbfdaca3cbbb52e3e705c22d3ef3817d475a66e31d8df86c5d1f5846b1cc",
+    "status": 200,
+    "textLines": 46,
+    "url": "https://www.jabil.com/solutions/engineering.html"
+   },
+   "solutions-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fa1678d20a0e0e7632a75a53c0a7d96baa073447a76b86cfae9fec65085fb30e",
+    "status": 200,
+    "textLines": 69,
+    "url": "https://www.jabil.com/solutions.html"
+   },
+   "solutions-manufacturing-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f51906a6cb92607fce006b173937dd55553916551ce68b619409e422d27978ff",
+    "status": 200,
+    "textLines": 64,
+    "url": "https://www.jabil.com/solutions/manufacturing.html"
+   },
+   "solutions-post-production-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d3810e49ba773bb7ce55e13af809e749ecc929e6cf78c95eca9272b5b881b739",
+    "status": 200,
+    "textLines": 57,
+    "url": "https://www.jabil.com/solutions/post-production.html"
+   },
+   "solutions-supply-chain-management-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2abd42630ef45bf8a28f624d48bb08f18b960af59293463710884a998df15e61",
+    "status": 200,
+    "textLines": 97,
+    "url": "https://www.jabil.com/solutions/supply-chain-management.html"
+   },
+   "supplier-bars-mandate-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2aa80160a7937a712616cf4f2717702f6389a377ab068fd3aabe410819a2818c",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.jabil.com/supplier/bars-mandate.html"
+   },
+   "supplier-bars-requirement-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "58d27c2761576c0c6bdd37aa8cc65fd0a1d4163a792210b81ce3dae86b2c24aa",
+    "status": 200,
+    "textLines": 77,
+    "url": "https://www.jabil.com/supplier/bars-requirement.html"
+   },
+   "supplier-global-logistics-orchestration-chinese-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "995bd07bf2612902380ea9174ed8f4d3de7dbce24c7df3f90bf8f09a247d8753",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://www.jabil.com/supplier/global-logistics-orchestration-chinese.html"
+   },
+   "supplier-global-logistics-orchestration-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1d88723a4c4cfa910ff04b39ac4f56f3931937c378b45ed3165b16d524fe337c",
+    "status": 200,
+    "textLines": 19,
+    "url": "https://www.jabil.com/supplier/global-logistics-orchestration.html"
+   },
+   "supplier-global-logistics-orchestration-spanish-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "05c4c8cba78408a2da59f573df98c5d49007d18b4c9cdec3a3e94cd2d7542a9e",
+    "status": 200,
+    "textLines": 19,
+    "url": "https://www.jabil.com/supplier/global-logistics-orchestration-spanish.html"
+   },
+   "supplier-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "779a983e1b9bcb3053936ae847c6dffc9a9843fdcf4a1e22a64802024acaa122",
+    "status": 200,
+    "textLines": 108,
+    "url": "https://www.jabil.com/supplier.html"
+   },
+   "supplier-indirect-supplier-enablement-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "290ee5b79370699c8246682f15ff0e15782bd461efd64ef2f224ad0f4b776cc4",
+    "status": 200,
+    "textLines": 35,
+    "url": "https://www.jabil.com/supplier/indirect-supplier-enablement.html"
+   },
+   "supplier-order-forecast-collaboration-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2b8873820dd4211361db5141121e6ce4e080ec1369fcc2eb004ad9c64c774d57",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://www.jabil.com/supplier/order-forecast-collaboration.html"
+   },
+   "supplier-partner-portal-supplier-quick-reference-guides-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7e4f9900b1ebb6f14a35849ca3c1ee627cc5992db9aa1122478a8d71b79c46a5",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://www.jabil.com/supplier/partner-portal-supplier-quick-reference-guides.html"
+   },
+   "supplier-responsible-sourcing-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "93e4575fc03be7e4f84c32594a96e0fb615b0dd9bdd44495b2ec0071e689ecba",
+    "status": 200,
+    "textLines": 19,
+    "url": "https://www.jabil.com/supplier/responsible-sourcing.html"
+   },
+   "supplier-supplier-collaboration-chinese-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "14130deeae53568ed0de652ecd92e1ad5118925fa27bee8092b880e4c48c8a23",
+    "status": 200,
+    "textLines": 26,
+    "url": "https://www.jabil.com/supplier/supplier-collaboration-chinese.html"
+   },
+   "supplier-supplier-collaboration-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "405736f3886878dfeae7cd126b9fc5bdf7803b2cd6844a3494800b764880e42e",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.jabil.com/supplier/supplier-collaboration.html"
+   },
+   "supplier-supplier-collaboration-other-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8b35de980fae686b14a719fc8d86200a95a8e3bd26f93a7813252716422072ba",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://www.jabil.com/supplier/supplier-collaboration-other.html"
+   },
+   "supplier-supplier-collaboration-spanish-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "693c738c71e7ecb9065bf5f77b17044b5d83094b160a858661baf8eeadb9c267",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://www.jabil.com/supplier/supplier-collaboration-spanish.html"
+   },
+   "supplier-survey-faq-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a8722d47430fc5ae349ea2dbd2874e473bf2c1c5293a3f8e73cef7916a0076d3",
+    "status": 200,
+    "textLines": 149,
+    "url": "https://www.jabil.com/supplier/survey-faq.html"
+   },
+   "supplier-transparency-in-supply-chains-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2670f07f58739178d4c7165182def4a210d2ec76583ad24192dededf13fee5b5",
+    "status": 200,
+    "textLines": 18,
+    "url": "https://www.jabil.com/supplier/transparency-in-supply-chains.html"
+   },
+   "thank-you-jabil-model-release-form-for-us-sites-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d05f4a1001aca18bb8e2494ee2716fca9cc3769b2470e5aabc8ccb4131344aa0",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://www.jabil.com/thank-you-jabil-model-release-form-for-us-sites.html"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "Through-hole (THT) assembly",
+   "Hand soldering / manual wire soldering"
+  ],
+  "ASM-016": [
+   "PoP (package on package) / CSP / WLCSP"
+  ],
+  "ASM-025": [
+   "Tray / tube / loose part handling"
+  ],
+  "ASM-029": [
+   "Lead-free process (SAC305 or similar)"
+  ],
+  "ASM-031": [
+   "ESD-controlled production area"
+  ],
+  "ASM-032": [
+   "Conformal coating",
+   "Potting / encapsulation",
+   "Glue / adhesive dispensing",
+   "BGA rework and reballing",
+   "Serial number / label marking",
+   "Box build / enclosure and cable harness integration"
+  ],
+  "ASM-035": [
+   "Cable and wire harness assembly"
+  ],
+  "CO-004": 2021,
+  "CO-021": [
+   "ISO 9001",
+   "IATF 16949 (automotive)",
+   "ISO 13485 (medical)",
+   "AS9100 (aerospace)",
+   "UL certified PCB (UL file number in Notes)",
+   "ISO 14001 (environment)",
+   "RoHS compliant process",
+   "REACH compliant"
+  ],
+  "FAB-005": [
+   "Rogers / PTFE high-frequency laminates",
+   "Aluminium metal core PCB (MCPCB)",
+   "Rigid-flex PCB"
+  ],
+  "FAB-024": [
+   "Controlled impedance",
+   "Gold fingers",
+   "Gold finger bevelling",
+   "Press-fit holes"
+  ],
+  "FAB-055": [
+   "HASL / lead-free",
+   "ENIG (immersion gold)",
+   "OSP",
+   "Immersion silver",
+   "Hard gold (edge connectors)"
+  ],
+  "FAB-082": [
+   "V-score (V-cut) offered",
+   "Break-away rails offered"
+  ],
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)",
+   "Microsection report on request",
+   "Ionic contamination (cleanliness) testing",
+   "Solderability testing",
+   "UL 94V-0 flame rating"
+  ],
+  "FAB-096": [
+   "IPC-6012 Class 2",
+   "IPC-A-600 Class 2",
+   "IATF 16949",
+   "ISO 13485"
+  ],
+  "QA-001": [
+   "Flying probe electrical test",
+   "Fixture / bed-of-nails electrical test",
+   "Microsection analysis",
+   "Ionic contamination test"
+  ],
+  "QA-002": [
+   "Solder paste inspection (SPI)",
+   "Automated optical inspection (AOI)",
+   "2D X-ray inspection",
+   "In-circuit test (ICT)",
+   "Functional test (FCT)",
+   "Boundary scan / JTAG test",
+   "Burn-in / thermal cycling",
+   "High-pot / safety test",
+   "Manual visual inspection under magnification"
+  ],
+  "QA-003": [
+   "First article inspection (FAI) report",
+   "Serial number traceability for every board",
+   "Statistical process control used",
+   "Test report supplied with shipment"
+  ],
+  "SRC-001": [
+   "Turnkey (you buy all components)",
+   "Consigned / kitted (customer supplies all parts)",
+   "Customer-supplied parts accepted",
+   "Parts from our own in-stock library"
+  ],
+  "SRC-007": [
+   "Arrow / Avnet"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us-global-locations-asia-html",
+     "quote": "Wuxi (EMS)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us-jabil-history-html",
+     "quote": "After investing in newly developed surface-mount technology (SMT), Jabil begins highly automated"
+    },
+    {
+     "src": "capability-electronics-html",
+     "quote": "Through-hole technology using automated axial and radial insertion equipment"
+    },
+    {
+     "src": "industries-consumer-packaging-packaging-capabilities-html",
+     "quote": "encompassing continuous motion systems, linear index systems, and manual assembly where applicable."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "supplier-indirect-supplier-enablement-html",
+     "quote": "Jabil is excited to offer the Coupa Supplier Portal (CSP) as a free tool for suppliers to easily do business with Jabil."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-025": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "capability-automation-robotic-systems-integration-html",
+     "quote": "Example: Tray loader & unloader for automotive component"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-029": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "capability-electronics-html",
+     "quote": "Traditional tin/lead solder or lead-free solder, with strict controls preventing cross-contamination"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-031": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "capability-electronics-html",
+     "quote": "Electrostatic Discharge (ESD) Test"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "capability-electronics-html",
+     "quote": "Conformal coatings, including UV cure, acrylic, urethane, and parylene"
+    },
+    {
+     "src": "industries-healthcare-diagnostics-html",
+     "quote": "Explore Reagent Spotting 〉"
+    },
+    {
+     "src": "capability-automation-inspection-test-html",
+     "quote": "to 10µm, to 1µm, and nano positioning, and maintain position during adhesive dispensing and UV cure; all at a rate of 60 uph."
+    },
+    {
+     "src": "industries-defense-and-aerospace-defense-html",
+     "quote": "Our in-house reballing and refinishing capabilities provide full supply chain control,"
+    },
+    {
+     "src": "capability-automation-robotic-systems-integration-html",
+     "quote": "Label Placement"
+    },
+    {
+     "src": "capability-electronics-html",
+     "quote": "Box Build Assembly and System Integration"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-035": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "industries-defense-and-aerospace-commercial-air-html",
+     "quote": "High-quality manufacturing, including complex PCBA, cable assemblies, and conformal coatings."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us-senior-leadership-html",
+     "quote": "of XOS, Inc., a manufacturer of electric commercial vehicles, since 2021."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "industries-defense-and-aerospace-commercial-air-evtol-html",
+     "quote": "ISO 9001:2015 Certified (TUV)"
+    },
+    {
+     "src": "industries-automotive-and-transportation-automotive-electronics-html",
+     "quote": "optimization, and automated, high-volume assembly in IATF and VDA-certified facilities."
+    },
+    {
+     "src": "industries-healthcare-html",
+     "quote": "ISO 13485"
+    },
+    {
+     "src": "industries-defense-and-aerospace-commercial-air-evtol-html",
+     "quote": "capabilities, AS9100 certified sites, and aerospace expertise, we enable companies to get"
+    },
+    {
+     "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed",
+     "quote": "| 6.11.1.2 Manufacturer’s UL registered marking, as specified in the UL Recognized Component"
+    },
+    {
+     "src": "industries-healthcare-orthopedics-html",
+     "quote": "ISO 14001"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "industries-healthcare-medical-devices-catheter-html",
+     "quote": "Automated PTFE Liner Stretcher"
+    },
+    {
+     "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed",
+     "quote": "| IPC-4204 Flexible Metal-clad Dielectrics for Use in Fabrication of Flexible Printed Circuitry"
+    },
+    {
+     "src": "capability-electronics-html",
+     "quote": "substrates, including high-current, ultra-thin, flexible, rigid and rigid-flex, printed electronics, cavity placement, and high-density PCBAs of"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "capability-electronics-html",
+     "quote": "Impedance Test"
+    },
+    {
+     "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed",
+     "quote": "| 6.8.5.2 OSP-coated PCBs with gold finger connectors shall have all OSP residues removed"
+    },
+    {
+     "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed",
+     "quote": "The bevel"
+    },
+    {
+     "src": "capability-electronics-html",
+     "quote": "Press-fit components using manual and pneumatic presses"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed",
+     "quote": "| 6.8.2.4 Lead free HASL shall meet the requirements RoHS if specified."
+    },
+    {
+     "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed",
+     "quote": "| specifications, contact fingers and immersion gold plating shall be gold plated per IPC-6012."
+    },
+    {
+     "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed",
+     "quote": "| 6.8.5 | Organic Solderability Preservative (OSP)"
+    },
+    {
+     "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed",
+     "quote": "| sulfur-bearing compounds and therefore forbidden for use on immersion silver boards."
+    },
+    {
+     "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed",
+     "quote": "| 6.8.5.2 OSP-coated PCBs with gold finger connectors shall have all OSP residues removed"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-082": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed",
+     "quote": "| 6.12.3.3 Unless specified in fabrication drawing, the V-scoring angle and tolerance shall be 30"
+    },
+    {
+     "src": "industries-consumer-packaging-packaging-solutions-html",
+     "quote": "Jabil simplifies tamper-proofing with an external tamper-evidence break-away band."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "capability-electronics-html",
+     "quote": "Flying Probe Test"
+    },
+    {
+     "src": "industries-semiconductor-equipment-wafer-fabrication-equipment-html",
+     "quote": "forward may be complex, but you can rely on Jabil’s proven cross section of capabilities to design and realize products operating at the"
+    },
+    {
+     "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed",
+     "quote": "| 6.18.2 PCBs shall have a maximum ionic contamination of 6.0 micro grams NaCl equivalent per square"
+    },
+    {
+     "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed",
+     "quote": "| J-STD-003 Solderability Tests for Printed Boards"
+    },
+    {
+     "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed",
+     "quote": "Boards – The base material for single sided printed circuit with UL- 94V-0 flame"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-096": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed",
+     "quote": "| and follow the latest revision of IPC-6012 & IPC A- 600 specifications, Class II unless otherwise"
+    },
+    {
+     "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed",
+     "quote": "| contacts shall be fabricated in accordance with IPC-A-600, Class 2, Section 2.7.1."
+    },
+    {
+     "src": "industries-automotive-and-transportation-automotive-electronics-html",
+     "quote": "optimization, and automated, high-volume assembly in IATF and VDA-certified facilities."
+    },
+    {
+     "src": "industries-healthcare-html",
+     "quote": "ISO 13485"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "capability-electronics-html",
+     "quote": "Flying Probe Test"
+    },
+    {
+     "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed",
+     "quote": "| 6.10.7.5 The electrical test program and test fixture shall be generated from either the supplied"
+    },
+    {
+     "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed",
+     "quote": "| IPC-MS-810 Guidelines for High Volume Micro-section"
+    },
+    {
+     "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed",
+     "quote": "| 6.18.2 PCBs shall have a maximum ionic contamination of 6.0 micro grams NaCl equivalent per square"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "industries-consumer-smart-home-appliance-connected-solutions-for-appli",
+     "quote": "a supporting carrier board with standard IO that includes I2S, I2C, SPI, GPIO, USB, UART and Audio Out."
+    },
+    {
+     "src": "capability-electronics-html",
+     "quote": "Automated optical inspection (AOI)"
+    },
+    {
+     "src": "capability-electronics-html",
+     "quote": "Automated X-ray inspection for leadless devices/hidden joints"
+    },
+    {
+     "src": "capability-electronics-html",
+     "quote": "In Circuit Test (ICT)"
+    },
+    {
+     "src": "capability-automation-motion-control-html",
+     "quote": "active alignment, dispense and cure as well as bezel assembly and functional test"
+    },
+    {
+     "src": "capability-electronics-html",
+     "quote": "Boundary Scan"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-003": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed",
+     "quote": "| LOT CERTIFICATION/FIRST ARTICLE"
+    },
+    {
+     "src": "capability-automation-html",
+     "quote": "seamlessly with your existing tools and technologies, enhancing traceability, data control, and overall performance."
+    },
+    {
+     "src": "industries-defense-and-aerospace-supplier-html",
+     "quote": "Basic Statistical Process Control (SPC) Training"
+    },
+    {
+     "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed",
+     "quote": "| Certificate of Conformance to the final inspection document with each shipment."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "capability-electronics-html",
+     "quote": "We provide full-turnkey software engineering for electronics-based products and systems,"
+    },
+    {
+     "src": "supplier-order-forecast-collaboration-html",
+     "quote": "Consignment Report"
+    },
+    {
+     "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed",
+     "quote": "| Surface Mount Technology & Through Hole process, with exception for customer supplied boards and"
+    },
+    {
+     "src": "about-us-global-locations-europe-and-middle-east-html",
+     "quote": "Jobs in Stockholm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-007": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "supplier-survey-faq-html",
+     "quote": "and select the down arrow on the right to expand the information."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

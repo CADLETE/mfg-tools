@@ -1,0 +1,1184 @@
+{
+ "rows": [
+  {
+   "label": "Get Monthly SMT Coupons",
+   "value": "$6 / $9 / $10 — No Setup Fee",
+   "src": "assembly-service",
+   "line": "Get Monthly SMT Coupons: $6 / $9 / $10 — No Setup Fee"
+  },
+  {
+   "label": "SMT, THT & Mixed PCB Assembly",
+   "value": "Supports Surface Mount Technology (SMT), Through-Hole Technology (THT), and mixed-technology PCB assembly.",
+   "src": "assembly-service",
+   "line": "ROW: SMT, THT & Mixed PCB Assembly | Supports Surface Mount Technology (SMT), Through-Hole Technology (THT), and mixed-technology PCB assembly."
+  },
+  {
+   "label": "Single-Sided and Double-Sided Assembly",
+   "value": "Supports SMT and THT component assembly on both single-sided and double-sided PCBs.",
+   "src": "assembly-service",
+   "line": "ROW: Single-Sided and Double-Sided Assembly | Supports SMT and THT component assembly on both single-sided and double-sided PCBs."
+  },
+  {
+   "label": "Precision Handling for Fine-Pitch Components",
+   "value": "Reliable assembly of ultra-small components (01005, 0201) and complex packages, including QFN, QFP, BGA, and LGA.",
+   "src": "assembly-service",
+   "line": "ROW: Precision Handling for Fine-Pitch Components | Reliable assembly of ultra-small components (01005, 0201) and complex packages, including QFN, QFP, BGA, and LGA."
+  },
+  {
+   "label": "Advanced Soldering",
+   "value": "Nitrogen Reflow Soldering – reduces oxidation and improves joint reliability Wave & Selective Soldering – efficient solutions for through-hole components Precision Hand Soldering – ideal for complex or sensitive PCB assemblies",
+   "src": "assembly-service",
+   "line": "ROW: Advanced Soldering | Nitrogen Reflow Soldering – reduces oxidation and improves joint reliability Wave & Selective Soldering – efficient solutions for through-hole components Precision Hand Soldering – ideal for complex or sensitive PCB assemblies"
+  },
+  {
+   "label": "Prototype to Production Flexibility",
+   "value": "Start from just 2 boards, supporting rapid prototyping , NPI validation, and low-to-mid volume production.",
+   "src": "assembly-service",
+   "line": "ROW: Prototype to Production Flexibility | Start from just 2 boards, supporting rapid prototyping , NPI validation, and low-to-mid volume production."
+  },
+  {
+   "label": "Custom Stencil Solutions",
+   "value": "Step Stencil Stencil Apertures for Unassembled Pads Nano-Coated Stencil Customer-Provided Stencil Files",
+   "src": "assembly-service",
+   "line": "ROW: Custom Stencil Solutions | Step Stencil Stencil Apertures for Unassembled Pads Nano-Coated Stencil Customer-Provided Stencil Files"
+  },
+  {
+   "label": "Component Baking",
+   "value": "Strict moisture control process to prevent component cracking and soldering defects during reflow.",
+   "src": "assembly-service",
+   "line": "ROW: Component Baking | Strict moisture control process to prevent component cracking and soldering defects during reflow."
+  },
+  {
+   "label": "Conformal Coating",
+   "value": "Acrylic-based coating protects PCBs from moisture, dust, chemicals, and extreme temperatures.",
+   "src": "assembly-service",
+   "line": "ROW: Conformal Coating | Acrylic-based coating protects PCBs from moisture, dust, chemicals, and extreme temperatures."
+  },
+  {
+   "label": "Thermal-Safe Soldering Options",
+   "value": "Low- and mid-temperature solder pastes protect heat-sensitive components and improve reliability in specialized applications.",
+   "src": "assembly-service",
+   "line": "ROW: Thermal-Safe Soldering Options | Low- and mid-temperature solder pastes protect heat-sensitive components and improve reliability in specialized applications."
+  },
+  {
+   "label": "ESD Packaging",
+   "value": "Comprehensive anti-static packaging ensures safe handling and delivery throughout the process.",
+   "src": "assembly-service",
+   "line": "ROW: ESD Packaging | Comprehensive anti-static packaging ensures safe handling and delivery throughout the process."
+  },
+  {
+   "label": "Parts Selection Support",
+   "value": "Assists with component matching based on uploaded files, resolving mismatches, availability issues, and suggesting alternatives.",
+   "src": "assembly-service",
+   "line": "ROW: Parts Selection Support | Assists with component matching based on uploaded files, resolving mismatches, availability issues, and suggesting alternatives."
+  },
+  {
+   "label": "SPI (Solder Paste Inspection)",
+   "value": "Uses 2D/3D SPI to detect solder paste volume, height, offset, and bridging—addressing up to 80% of SMT defects at the printing stage.",
+   "src": "assembly-service",
+   "line": "ROW: SPI (Solder Paste Inspection) | Uses 2D/3D SPI to detect solder paste volume, height, offset, and bridging—addressing up to 80% of SMT defects at the printing stage."
+  },
+  {
+   "label": "AOI (Automated Optical Inspection)",
+   "value": "Applies 2D/3D AOI to identify component misalignment, polarity errors, missing parts, and visible solder defects.",
+   "src": "assembly-service",
+   "line": "ROW: AOI (Automated Optical Inspection) | Applies 2D/3D AOI to identify component misalignment, polarity errors, missing parts, and visible solder defects."
+  },
+  {
+   "label": "X-Ray Inspection",
+   "value": "Performs X-ray inspection for hidden joints in BGA, QFN, and LGA packages, analyzing voids, bridging, and internal defects.",
+   "src": "assembly-service",
+   "line": "ROW: X-Ray Inspection | Performs X-ray inspection for hidden joints in BGA, QFN, and LGA packages, analyzing voids, bridging, and internal defects."
+  },
+  {
+   "label": "Flying Probe Test",
+   "value": "Verifies PCBA connectivity and electrical integrity via probing, enabling open/short detection without dedicated fixtures—ideal for prototypes and low-volume runs.",
+   "src": "assembly-service",
+   "line": "ROW: Flying Probe Test | Verifies PCBA connectivity and electrical integrity via probing, enabling open/short detection without dedicated fixtures—ideal for prototypes and low-volume runs."
+  },
+  {
+   "label": "Functional Testing",
+   "value": "Conducts power-on and functional testing based on customer requirements to ensure proper operation before shipment.",
+   "src": "assembly-service",
+   "line": "ROW: Functional Testing | Conducts power-on and functional testing based on customer requirements to ensure proper operation before shipment."
+  },
+  {
+   "label": "Manual Visual Inspection",
+   "value": "Uses manual visual inspection with high magnification to check solder joint quality, component orientation, and workmanship details.",
+   "src": "assembly-service",
+   "line": "ROW: Manual Visual Inspection | Uses manual visual inspection with high magnification to check solder joint quality, component orientation, and workmanship details."
+  },
+  {
+   "label": "IC Programming",
+   "value": "Flash firmware to microcontrollers and memory devices using customer-specified tools, methods, and interfaces.",
+   "src": "assembly-service",
+   "line": "ROW: IC Programming | Flash firmware to microcontrollers and memory devices using customer-specified tools, methods, and interfaces."
+  },
+  {
+   "label": "Global sourcing via trusted distributors (lead time",
+   "value": "9–15 days)",
+   "src": "assembly-service",
+   "line": "Global sourcing via trusted distributors (lead time: 9–15 days)"
+  },
+  {
+   "label": "Assembly Types",
+   "value": "Single sided placement (SMT/Thru-hole) | Single & double sided placement (SMT/Thru-hole)",
+   "src": "assembly",
+   "line": "ROW: Assembly Types | Single sided placement (SMT/Thru-hole) | Single & double sided placement (SMT/Thru-hole)"
+  },
+  {
+   "label": "PCB Layer",
+   "value": "2,4,6-layers | 1 - 32 layers",
+   "src": "assembly",
+   "line": "ROW: PCB Layer | 2,4,6-layers | 1 - 32 layers"
+  },
+  {
+   "label": "Thickness",
+   "value": "0.8mm - 1.6mm | No limit",
+   "src": "assembly",
+   "line": "ROW: Thickness | 0.8mm - 1.6mm | No limit"
+  },
+  {
+   "label": "Dimension",
+   "value": "Single PCB Size: 10x10mm - 470x500mm PCB Panel Size: 10x10mm - 250x250mm | Single PCB Size: 70x70mm - 460x500mm PCB Panel Size: 70x70mm - 250x250mm",
+   "src": "assembly",
+   "line": "ROW: Dimension | Single PCB Size: 10x10mm - 470x500mm PCB Panel Size: 10x10mm - 250x250mm | Single PCB Size: 70x70mm - 460x500mm PCB Panel Size: 70x70mm - 250x250mm"
+  },
+  {
+   "label": "Order Volume",
+   "value": "2 - 50 pcs | 2 - 80000 pcs",
+   "src": "assembly",
+   "line": "ROW: Order Volume | 2 - 50 pcs | 2 - 80000 pcs"
+  },
+  {
+   "label": "Surface Finish",
+   "value": "Limited by specific options (Refer to the options for Economic PCBA in the table below) | No limit",
+   "src": "assembly",
+   "line": "ROW: Surface Finish | Limited by specific options (Refer to the options for Economic PCBA in the table below) | No limit"
+  },
+  {
+   "label": "PCB Color",
+   "value": "Limited by specific options (Refer to the options for Economic PCBA in the table below) | No limit",
+   "src": "assembly",
+   "line": "ROW: PCB Color | Limited by specific options (Refer to the options for Economic PCBA in the table below) | No limit"
+  },
+  {
+   "label": "Delivery Format",
+   "value": "Single PCB, Panel with mouse bites | Single PCB, Panel with mouse bites, Panel with V-cut",
+   "src": "assembly",
+   "line": "ROW: Delivery Format | Single PCB, Panel with mouse bites | Single PCB, Panel with mouse bites, Panel with V-cut"
+  },
+  {
+   "label": "Layer Stackup",
+   "value": "Standard stack-up only, special stack-up is not supported | All stack-up",
+   "src": "assembly",
+   "line": "ROW: Layer Stackup | Standard stack-up only, special stack-up is not supported | All stack-up"
+  },
+  {
+   "label": "Gold Fingers/Castellated Holes/Edge Plating",
+   "value": "Not Support | Support",
+   "src": "assembly",
+   "line": "ROW: Gold Fingers/Castellated Holes/Edge Plating | Not Support | Support"
+  },
+  {
+   "label": "Edge Rails",
+   "value": "Not necessary | Necessary",
+   "src": "assembly",
+   "line": "ROW: Edge Rails | Not necessary | Necessary"
+  },
+  {
+   "label": "Fiducials",
+   "value": "Not necessary | Necessary",
+   "src": "assembly",
+   "line": "ROW: Fiducials | Not necessary | Necessary"
+  },
+  {
+   "label": "Minimum Package",
+   "value": "0402 | 01005",
+   "src": "assembly",
+   "line": "ROW: Minimum Package | 0402 | 01005"
+  },
+  {
+   "label": "Minimum IC Pin Spacing",
+   "value": "0.4mm | 0.35mm",
+   "src": "assembly",
+   "line": "ROW: Minimum IC Pin Spacing | 0.4mm | 0.35mm"
+  },
+  {
+   "label": "Minimum BGA Spacing",
+   "value": "0.5mm(center to center) | 0.3mm(center to center)",
+   "src": "assembly",
+   "line": "ROW: Minimum BGA Spacing | 0.5mm(center to center) | 0.3mm(center to center)"
+  },
+  {
+   "label": "Reflow temperature",
+   "value": "255+/-5 °C （not adjustable) | 240+/-5 °C",
+   "src": "assembly",
+   "line": "ROW: Reflow temperature | 255+/-5 °C （not adjustable) | 240+/-5 °C"
+  },
+  {
+   "label": "SPI",
+   "value": "No | Yes",
+   "src": "assembly",
+   "line": "ROW: SPI | No | Yes"
+  },
+  {
+   "label": "AOI",
+   "value": "Yes | Yes",
+   "src": "assembly",
+   "line": "ROW: AOI | Yes | Yes"
+  },
+  {
+   "label": "Visual Inspection",
+   "value": "Yes | Yes",
+   "src": "assembly",
+   "line": "ROW: Visual Inspection | Yes | Yes"
+  },
+  {
+   "label": "X-ray Inspection",
+   "value": "Yes (only for certain parts, such as BGA) | Yes (only for certain parts, such as BGA)",
+   "src": "assembly",
+   "line": "ROW: X-ray Inspection | Yes (only for certain parts, such as BGA) | Yes (only for certain parts, such as BGA)"
+  },
+  {
+   "label": "Build time",
+   "value": "1 - 3 days | ≥ 4 days",
+   "src": "assembly",
+   "line": "ROW: Build time | 1 - 3 days | ≥ 4 days"
+  },
+  {
+   "label": "Layer",
+   "value": "Thickness(mm) | Color | Surface Finish | Qty(pcs)",
+   "src": "assembly",
+   "line": "ROW: Layer | Thickness(mm) | Color | Surface Finish | Qty(pcs)"
+  },
+  {
+   "label": "Standard PCBA",
+   "value": "70 × 70 mm to 460 × 500 mm",
+   "src": "assembly",
+   "line": "Standard PCBA: 70 × 70 mm to 460 × 500 mm"
+  },
+  {
+   "label": "Economic PCBA",
+   "value": "10 × 10 mm to 470 × 500 mm",
+   "src": "assembly",
+   "line": "Economic PCBA: 10 × 10 mm to 470 × 500 mm"
+  },
+  {
+   "label": "Standard PCBA",
+   "value": "70 × 70 mm to 250 × 250 mm",
+   "src": "assembly",
+   "line": "Standard PCBA: 70 × 70 mm to 250 × 250 mm"
+  },
+  {
+   "label": "Economic PCBA",
+   "value": "10 × 10 mm to 250 × 250 mm",
+   "src": "assembly",
+   "line": "Economic PCBA: 10 × 10 mm to 250 × 250 mm"
+  },
+  {
+   "label": "Category",
+   "value": "Features | Capability | Description",
+   "src": "flex",
+   "line": "ROW: Category | Features | Capability | Description"
+  },
+  {
+   "label": "Layer Count",
+   "value": "1-layer,2-layers,4-layers | The number of copper layers in the FPC | Rigid-flex PCBs are not yet supported.",
+   "src": "flex",
+   "line": "ROW: Layer Count | 1-layer,2-layers,4-layers | The number of copper layers in the FPC | Rigid-flex PCBs are not yet supported."
+  },
+  {
+   "label": "FPC Stack-Up",
+   "value": "1-Layer (25µm dielectric thickness) | FPC with copper and coverlay on the same one side only. Inner PI thickness: 25 μm",
+   "src": "flex",
+   "line": "ROW: FPC Stack-Up | 1-Layer (25µm dielectric thickness) | FPC with copper and coverlay on the same one side only. Inner PI thickness: 25 μm |"
+  },
+  {
+   "label": "2-Layer (25µm dielectric thickness)",
+   "value": "FPC with copper on both sides. Inner PI thickness: 25 μm",
+   "src": "flex",
+   "line": "ROW: 2-Layer (25µm dielectric thickness) | FPC with copper on both sides. Inner PI thickness: 25 μm |"
+  },
+  {
+   "label": "1-Layer (50µm dielectric thickness)",
+   "value": "Tear-resistant.",
+   "src": "flex",
+   "line": "ROW: 1-Layer (50µm dielectric thickness) | Tear-resistant. |"
+  },
+  {
+   "label": "2-Layer (50µm dielectric thickness)",
+   "value": "Tear-resistant. Suitable for impedance-controlled boards.",
+   "src": "flex",
+   "line": "ROW: 2-Layer (50µm dielectric thickness) | Tear-resistant. Suitable for impedance-controlled boards. |"
+  },
+  {
+   "label": "1-Layer (Transparent)",
+   "value": "PET Thickness: 36um",
+   "src": "flex",
+   "line": "ROW: 1-Layer (Transparent) | PET Thickness: 36um |"
+  },
+  {
+   "label": "2-Layer (Transparent)",
+   "value": "PET Thickness: 36um",
+   "src": "flex",
+   "line": "ROW: 2-Layer (Transparent) | PET Thickness: 36um |"
+  },
+  {
+   "label": "4-Layer",
+   "value": "Inner/outer layer copper weight: 1/3oz, 0.5oz, and 1oz. Lamination structures: with coverlay or without coverlay. For inner layers with 1oz copper weight, coverlay is applied by default to prevent delamination and blistering during lamination.",
+   "src": "flex",
+   "line": "ROW: 4-Layer | Inner/outer layer copper weight: 1/3oz, 0.5oz, and 1oz. Lamination structures: with coverlay or without coverlay. For inner layers with 1oz copper weight, coverlay is applied by default to prevent delamination and blistering during lamination. |"
+  },
+  {
+   "label": "Dimensions",
+   "value": "Maximum Dimensions | Regular: 234 × 490 mm | Absolute limit of 250 × 600 mm allowed with edge rails – confirm with customer support before ordering.",
+   "src": "flex",
+   "line": "ROW: Dimensions | Maximum Dimensions | Regular: 234 × 490 mm | Absolute limit of 250 × 600 mm allowed with edge rails – confirm with customer support before ordering."
+  },
+  {
+   "label": "Minimum Dimensions",
+   "value": "No limit, but FPCs whose dimension is smaller than 20 × 20 mm are best panelised | See Flex PCB panel design guidelines",
+   "src": "flex",
+   "line": "ROW: Minimum Dimensions | No limit, but FPCs whose dimension is smaller than 20 × 20 mm are best panelised | See Flex PCB panel design guidelines"
+  },
+  {
+   "label": "Outer Layer Copper Weight",
+   "value": "Single-sided: 18 μm (0.5 oz), 35 μm (1 oz) Double-sided & four-layer: 12 μm (0.33 oz), 18 μm (0.5 oz), 35 μm (1 oz) | The thickness of copper on the FPC",
+   "src": "flex",
+   "line": "ROW: Outer Layer Copper Weight | Single-sided: 18 μm (0.5 oz), 35 μm (1 oz) Double-sided & four-layer: 12 μm (0.33 oz), 18 μm (0.5 oz), 35 μm (1 oz) | The thickness of copper on the FPC"
+  },
+  {
+   "label": "Type of Process",
+   "value": "Dry film process with LDI (laser direct image) exposure technology | LDI provides higher accuracy than traditional LED exposure. The machines also support automatic alignment based on board size to eliminate pad offset issues.",
+   "src": "flex",
+   "line": "ROW: Type of Process | Dry film process with LDI (laser direct image) exposure technology | LDI provides higher accuracy than traditional LED exposure. The machines also support automatic alignment based on board size to eliminate pad offset issues."
+  },
+  {
+   "label": "Surface Finish",
+   "value": "ENIG. Thickness: 1u\" / 2u\" | ENIG deposits a nickel-gold coating on exposed pads to prevent oxidation.",
+   "src": "flex",
+   "line": "ROW: Surface Finish | ENIG. Thickness: 1u\" / 2u\" | ENIG deposits a nickel-gold coating on exposed pads to prevent oxidation."
+  },
+  {
+   "label": "Thickness with Stiffener",
+   "value": "Thickness with Stiffener = FPC Thickness + Stiffener Thickness | See the PI Stiffener Thickness Calculator",
+   "src": "flex",
+   "line": "ROW: Thickness with Stiffener | Thickness with Stiffener = FPC Thickness + Stiffener Thickness | See the PI Stiffener Thickness Calculator"
+  },
+  {
+   "label": "FPC Thickness Tolerance",
+   "value": "1. Area with stiffener thickness ≤ 0.3 mm: ±0.05 mm 2. Area with stiffener thickness between 0.3-1.0 mm(including 1.0 mm): ±0.1 mm 3. Area with stiffener thickness above 1.0 mm: ±10% 4. Gold finger area: ±0.03 mm | Additional tolerance exists for stiffeners. Thicker stiffeners have larger tolerances",
+   "src": "flex",
+   "line": "ROW: FPC Thickness Tolerance | 1. Area with stiffener thickness ≤ 0.3 mm: ±0.05 mm 2. Area with stiffener thickness between 0.3-1.0 mm(including 1.0 mm): ±0.1 mm 3. Area with stiffener thickness above 1.0 mm: ±10% 4. Gold finger area: ±0.03 mm | Additional tolerance exists for stiffeners. Thicker stiffeners have larger tolerances."
+  },
+  {
+   "label": "Holes",
+   "value": "Hole Diameter | 0.1-6.5 mm | The recommended maximum diameter for PTHs is 5 mm, if bigger may cause risks to production",
+   "src": "flex",
+   "line": "ROW: Holes | Hole Diameter | 0.1-6.5 mm | The recommended maximum diameter for PTHs is 5 mm, if bigger may cause risks to production"
+  },
+  {
+   "label": "Diameter Tolerance",
+   "value": "±0.08 mm | Example: A 1.00 mm designed diameter is allowed to yield any physical diameter between 0.92-1.08 mm.",
+   "src": "flex",
+   "line": "ROW: Diameter Tolerance | ±0.08 mm | Example: A 1.00 mm designed diameter is allowed to yield any physical diameter between 0.92-1.08 mm."
+  },
+  {
+   "label": "Minimum Plated Slot",
+   "value": "0.50 mm",
+   "src": "flex",
+   "line": "ROW: Minimum Plated Slot | 0.50 mm |"
+  },
+  {
+   "label": "Minimum Non-Plated Slot",
+   "value": "Not limited | At least 0.2 mm copper clearance is required around non-plated slots.",
+   "src": "flex",
+   "line": "ROW: Minimum Non-Plated Slot | Not limited | At least 0.2 mm copper clearance is required around non-plated slots."
+  },
+  {
+   "label": "Castellated Holes",
+   "value": "Castellated holes are plated half-holes on the edge of an FPC. Most often used for press-soldered connectors. ① Castellated hole diameter: ≥ 0.3 mm ② Castellated hole to board edge: ≥ 0.5 mm ③ Castellated hole to hole: ≥ 0.4 mm",
+   "src": "flex",
+   "line": "ROW: Castellated Holes | Castellated holes are plated half-holes on the edge of an FPC. Most often used for press-soldered connectors. ① Castellated hole diameter: ≥ 0.3 mm ② Castellated hole to board edge: ≥ 0.5 mm ③ Castellated hole to hole: ≥ 0.4 mm |"
+  },
+  {
+   "label": "Min. Via hole size/diameter",
+   "value": "①Regular: 0.3mm/0.55mm ②Extreme for 2-layer: 0.10mm/0.3mm (extra cost required) ③Extreme for 4-layer: 0.15mm/0.35mm (extra cost required) ④Via diameter must be at least 0.2mm larger than via hole size, 0.25mm or above is better.",
+   "src": "flex",
+   "line": "ROW: Min. Via hole size/diameter | ①Regular: 0.3mm/0.55mm ②Extreme for 2-layer: 0.10mm/0.3mm (extra cost required) ③Extreme for 4-layer: 0.15mm/0.35mm (extra cost required) ④Via diameter must be at least 0.2mm larger than via hole size, 0.25mm or above is better. |"
+  },
+  {
+   "label": "Traces",
+   "value": "Annular Ring for PTH | ≥ 0.25 mm recommended, absolute limit: 0.18 mm",
+   "src": "flex",
+   "line": "ROW: Traces | Annular Ring for PTH | ≥ 0.25 mm recommended, absolute limit: 0.18 mm |"
+  },
+  {
+   "label": "Minimum Trace Width/Spacing (1 oz)",
+   "value": "① 12 μm (0.33 oz) copper: 3/3 mil (absolute limit 2/2 mil – avoid if possible) ② 18 μm (0.5 oz) copper: 3.5/3.5 mil ③ 35 μm (1 oz) copper: 4/4 mil These are regular capabilities. Contact customer support for custom capability requirements.",
+   "src": "flex",
+   "line": "ROW: Minimum Trace Width/Spacing (1 oz) | ① 12 μm (0.33 oz) copper: 3/3 mil (absolute limit 2/2 mil – avoid if possible) ② 18 μm (0.5 oz) copper: 3.5/3.5 mil ③ 35 μm (1 oz) copper: 4/4 mil These are regular capabilities. Contact customer support for custom capability requirements. |"
+  },
+  {
+   "label": "Trace Width Tolerance",
+   "value": "±20% | Example: A 0.10 mm designed trace width is allowed to yield any physical width between 0.08-0.12 mm.",
+   "src": "flex",
+   "line": "ROW: Trace Width Tolerance | ±20% | Example: A 0.10 mm designed trace width is allowed to yield any physical width between 0.08-0.12 mm."
+  },
+  {
+   "label": "Pad-to-Trace Clearance",
+   "value": "① Via ring to trace: ≥ 0.1 mm (more whenever possible) ② Exposed pad to trace：≥ 0.15 mm (more whenever possible)",
+   "src": "flex",
+   "line": "ROW: Pad-to-Trace Clearance | ① Via ring to trace: ≥ 0.1 mm (more whenever possible) ② Exposed pad to trace：≥ 0.15 mm (more whenever possible) |"
+  },
+  {
+   "label": "NPTH to Copper Clearance",
+   "value": "≥ 0.20 mm | The clearance from an NPTH to traces, pads, and copper pours",
+   "src": "flex",
+   "line": "ROW: NPTH to Copper Clearance | ≥ 0.20 mm | The clearance from an NPTH to traces, pads, and copper pours"
+  },
+  {
+   "label": "BGA",
+   "value": "① BGA pad diameter: ≥ 0.25 mm ② BGA pad to trace clearance: ≥ 0.2 mm",
+   "src": "flex",
+   "line": "ROW: BGA | ① BGA pad diameter: ≥ 0.25 mm ② BGA pad to trace clearance: ≥ 0.2 mm |"
+  },
+  {
+   "label": "Coverlay/ Soldermask",
+   "value": "Coverlay Color | Yellow / Black / White / Transparent | Yellow is recommended",
+   "src": "flex",
+   "line": "ROW: Coverlay/ Soldermask | Coverlay Color | Yellow / Black / White / Transparent | Yellow is recommended"
+  },
+  {
+   "label": "Coverlay Opening",
+   "value": "Coverlay expansion (one-sided): 0.1 mm Coverlay opening to trace clearance: ≥ 0.15 mm (more whenever possible)",
+   "src": "flex",
+   "line": "ROW: Coverlay Opening | Coverlay expansion (one-sided): 0.1 mm Coverlay opening to trace clearance: ≥ 0.15 mm (more whenever possible) |"
+  },
+  {
+   "label": "Via covering",
+   "value": "Recommended to keep coverlay over vias",
+   "src": "flex",
+   "line": "ROW: Via covering | Recommended to keep coverlay over vias |"
+  },
+  {
+   "label": "Coverlay Thickness",
+   "value": "25µm dielectric thickness FPC: ① PI: 12.5μm, Adhesive: 15μm (on 1/3oz or 0.5oz copper） ② PI: 25μm, Adhesive: 25μm (on 1oz copper） 50µm dielectric thickness FPC: PI: 25μm, Adhesive: 25μm Transparent FPC: PET: 25μm, Adhesive: 25μm Note: white coverlay is usually 13-18μm thicker per side than yellow or",
+   "src": "flex",
+   "line": "ROW: Coverlay Thickness | 25µm dielectric thickness FPC: ① PI: 12.5μm, Adhesive: 15μm (on 1/3oz or 0.5oz copper） ② PI: 25μm, Adhesive: 25μm (on 1oz copper） 50µm dielectric thickness FPC: PI: 25μm, Adhesive: 25μm Transparent FPC: PET: 25μm, Adhesive: 25μm Note: white coverlay is usually 13-18μm thicker per side than yellow or black coverlay. |"
+  },
+  {
+   "label": "Minimum solder bridge width",
+   "value": "0.5 mm minimum, i.e. solder bridge narrower than 0.5 mm will be removed. Contact customer support for any non-standard requirements.",
+   "src": "flex",
+   "line": "ROW: Minimum solder bridge width | 0.5 mm minimum, i.e. solder bridge narrower than 0.5 mm will be removed. Contact customer support for any non-standard requirements. |"
+  },
+  {
+   "label": "Silkscreen",
+   "value": "Character Height | ≥ 1mm (More in case of complex patterns or knock-out text)",
+   "src": "flex",
+   "line": "ROW: Silkscreen | Character Height | ≥ 1mm (More in case of complex patterns or knock-out text) |"
+  },
+  {
+   "label": "Character Line Width",
+   "value": "≥ 0.15mm (Narrower lines do not print well)",
+   "src": "flex",
+   "line": "ROW: Character Line Width | ≥ 0.15mm (Narrower lines do not print well)"
+  },
+  {
+   "label": "Character to Pad Clearance",
+   "value": "≥ 0.15mm (Any silkscreen closer to a pad than this will be clipped)",
+   "src": "flex",
+   "line": "ROW: Character to Pad Clearance | ≥ 0.15mm (Any silkscreen closer to a pad than this will be clipped)"
+  },
+  {
+   "label": "FPC Outline",
+   "value": "Laser Outline | ① Copper to board edge ≥ 0.3mm ② Copper to slots ≥ 0.3mm ③ Outline tolerance: ±0.1 mm (±0.05 mm upon request)",
+   "src": "flex",
+   "line": "ROW: FPC Outline | Laser Outline | ① Copper to board edge ≥ 0.3mm ② Copper to slots ≥ 0.3mm ③ Outline tolerance: ±0.1 mm (±0.05 mm upon request) |"
+  },
+  {
+   "label": "Gold Finger Pad to Board Edge Clearance",
+   "value": "0.2 mm. Gold fingers will be cut back if exceeding this clearance to avoid damage during laser cutting the outline. Castellated pads are exempt from this clearance.",
+   "src": "flex",
+   "line": "ROW: Gold Finger Pad to Board Edge Clearance | 0.2 mm. Gold fingers will be cut back if exceeding this clearance to avoid damage during laser cutting the outline. Castellated pads are exempt from this clearance. |"
+  },
+  {
+   "label": "Stiffeners (Detailed Introduction)",
+   "value": "PI Stiffener | Thickness options: 0.1 mm, 0.15 mm, 0.20 mm, 0.225 mm, 0.25 mm | PI stiffeners are most often used with gold finger connectors. For example if the connector needs to be 0.3 mm thick on a 0.11 mm FPC, a 0.225 mm stiffener thickness is most suitable.",
+   "src": "flex",
+   "line": "ROW: Stiffeners (Detailed Introduction) | PI Stiffener | Thickness options: 0.1 mm, 0.15 mm, 0.20 mm, 0.225 mm, 0.25 mm | PI stiffeners are most often used with gold finger connectors. For example if the connector needs to be 0.3 mm thick on a 0.11 mm FPC, a 0.225 mm stiffener thickness is most suitable."
+  },
+  {
+   "label": "FR4 Stiffener",
+   "value": "Thickness options: 0.1 mm, 0.2 mm, 0.4mm, 0.6mm, 0.8mm, 1.0mm, 1.2mm, 1.6mm (bonding with adhesive under high temperature and pressure) | FR4 is usually only used on low-end products because it is prone to chipping. Avoid if possible.",
+   "src": "flex",
+   "line": "ROW: FR4 Stiffener | Thickness options: 0.1 mm, 0.2 mm, 0.4mm, 0.6mm, 0.8mm, 1.0mm, 1.2mm, 1.6mm (bonding with adhesive under high temperature and pressure) | FR4 is usually only used on low-end products because it is prone to chipping. Avoid if possible."
+  },
+  {
+   "label": "Stainless Steel Stiffener",
+   "value": "Thickness options: 0.1 mm, 0.2 mm, 0.3 mm | Steel stiffeners cost more but have excellent flatness and do not easily deform. This makes them good as support under SMD components. Note that since steel is slightly magnetic it should not be used with hall effect sensors or similar components.",
+   "src": "flex",
+   "line": "ROW: Stainless Steel Stiffener | Thickness options: 0.1 mm, 0.2 mm, 0.3 mm | Steel stiffeners cost more but have excellent flatness and do not easily deform. This makes them good as support under SMD components. Note that since steel is slightly magnetic it should not be used with hall effect sensors or similar components."
+  },
+  {
+   "label": "3M Tape",
+   "value": "3M9077 (0.05 mm thick; heat-resistant) 3M468 (0.13 mm thick; not heat-resistant) tesa8854 （0.1mm thick; heat-resistant, good adhesion, recommended） | Usually used to secure FPCs after assembly",
+   "src": "flex",
+   "line": "ROW: 3M Tape | 3M9077 (0.05 mm thick; heat-resistant) 3M468 (0.13 mm thick; not heat-resistant) tesa8854 （0.1mm thick; heat-resistant, good adhesion, recommended） | Usually used to secure FPCs after assembly"
+  },
+  {
+   "label": "EM Shielding Film",
+   "value": "18 μm thick, black. Helps lower EMC. The recommended practice is to add soldermask openings to electrically connect ground plane with the shield films.",
+   "src": "flex",
+   "line": "ROW: EM Shielding Film | 18 μm thick, black. Helps lower EMC. The recommended practice is to add soldermask openings to electrically connect ground plane with the shield films. |"
+  },
+  {
+   "label": "Bend Radius",
+   "value": "Recommended Minimum Bend Radius | Single layer: ≥ 6× total thickness Multi-layer: ≥ 10× total thickness | Dynamic bending applications strongly recommend 1-2 layers with adhesive-less PI substrate.",
+   "src": "flex",
+   "line": "ROW: Bend Radius | Recommended Minimum Bend Radius | Single layer: ≥ 6× total thickness Multi-layer: ≥ 10× total thickness | Dynamic bending applications strongly recommend 1-2 layers with adhesive-less PI substrate."
+  },
+  {
+   "label": "Design Considerations",
+   "value": "Impedance Calculation | Core polyimide εr: 3.3 Coverlay εr: 2.9 Core polyimide thickness: 25 μm / 50 μm | Impedance measurement and control are not yet supported. Traces are only controlled for width and the customer is responsible for choosing trace widths to achieve their impedance requirements. J",
+   "src": "flex",
+   "line": "ROW: Design Considerations | Impedance Calculation | Core polyimide εr: 3.3 Coverlay εr: 2.9 Core polyimide thickness: 25 μm / 50 μm | Impedance measurement and control are not yet supported. Traces are only controlled for width and the customer is responsible for choosing trace widths to achieve their impedance requirements. JLCPCB provides impedance reference line widths; see details ."
+  },
+  {
+   "label": "EasyEDA (Highly Recommended)",
+   "value": "EasyEDA supports a dedicated stiffener layer. The shape and thickness of stiffeners are set and embedded in the design document so they don’t need to be entered manually when ordering. See how to design FPC at EasyEDA",
+   "src": "flex",
+   "line": "ROW: EasyEDA (Highly Recommended) | EasyEDA supports a dedicated stiffener layer. The shape and thickness of stiffeners are set and embedded in the design document so they don’t need to be entered manually when ordering. See how to design FPC at EasyEDA |"
+  },
+  {
+   "label": "Other EDA Software",
+   "value": "Put annotations on its own layer. Include the outlines of the stiffeners and indicate material and thickness. This information is not automatically parsed so stiffener options need to be set manually when ordering. Make sure that annotation text does not overlap the board area.",
+   "src": "flex",
+   "line": "ROW: Other EDA Software | Put annotations on its own layer. Include the outlines of the stiffeners and indicate material and thickness. This information is not automatically parsed so stiffener options need to be set manually when ordering. Make sure that annotation text does not overlap the board area. |"
+  },
+  {
+   "label": "Other Design Constraints",
+   "value": "Same requirements as rigid PCBs in terms of holes, traces, soldermask, and silkscreen.",
+   "src": "flex",
+   "line": "ROW: Other Design Constraints | Same requirements as rigid PCBs in terms of holes, traces, soldermask, and silkscreen. |"
+  },
+  {
+   "label": "Material",
+   "value": "CTE (X, Y) | CTE (Z) | Stability vs Copper",
+   "src": "metal-core",
+   "line": "ROW: Material | CTE (X, Y) | CTE (Z) | Stability vs Copper"
+  },
+  {
+   "label": "FR4",
+   "value": "14-17ppm/°C | 60-70ppm/°C | Moderate (higher Z mismatch)",
+   "src": "metal-core",
+   "line": "ROW: FR4 | 14-17ppm/°C | 60-70ppm/°C | Moderate (higher Z mismatch)"
+  },
+  {
+   "label": "Rogers RO4000",
+   "value": "11-14ppm/°C | 46-50ppm/°C | Better than FR4",
+   "src": "metal-core",
+   "line": "ROW: Rogers RO4000 | 11-14ppm/°C | 46-50ppm/°C | Better than FR4"
+  },
+  {
+   "label": "Rogers RO3000",
+   "value": "13-17ppm/°C | 24-28ppm/°C | Excellent (close to copper)",
+   "src": "metal-core",
+   "line": "ROW: Rogers RO3000 | 13-17ppm/°C | 24-28ppm/°C | Excellent (close to copper)"
+  },
+  {
+   "label": "PTFE (pure)",
+   "value": "100-200ppm/°C | 100-200ppm/°C | Poor (needs fillers)",
+   "src": "metal-core",
+   "line": "ROW: PTFE (pure) | 100-200ppm/°C | 100-200ppm/°C | Poor (needs fillers)"
+  },
+  {
+   "label": "Minimum Drill",
+   "value": "0.65mm(Aluminum Core) 1.0mm(Copper Core)",
+   "src": "metal-core",
+   "line": "ROW: Minimum Drill | 0.65mm(Aluminum Core) 1.0mm(Copper Core)"
+  },
+  {
+   "label": "Minimnum Track Width and Spacing",
+   "value": "0.10 / 0.10 mm (4 / 4 mil)",
+   "src": "metal-core",
+   "line": "ROW: Minimnum Track Width and Spacing | 0.10 / 0.10 mm (4 / 4 mil)"
+  },
+  {
+   "label": "Minimum Dimensions",
+   "value": "5 × 5mm",
+   "src": "metal-core",
+   "line": "ROW: Minimum Dimensions | 5 × 5mm"
+  },
+  {
+   "label": "Maximum Dimensions",
+   "value": "602 × 506mm(Aluminum Core) 480 × 286mm(Copper Core)",
+   "src": "metal-core",
+   "line": "ROW: Maximum Dimensions | 602 × 506mm(Aluminum Core) 480 × 286mm(Copper Core)"
+  },
+  {
+   "label": "Layer",
+   "value": "1-layer",
+   "src": "metal-core",
+   "line": "ROW: Layer | 1-layer"
+  },
+  {
+   "label": "Thickness",
+   "value": "0.8mm(Aluminum Only)，1.0mm，1.2mm，1.6mm",
+   "src": "metal-core",
+   "line": "ROW: Thickness | 0.8mm(Aluminum Only)，1.0mm，1.2mm，1.6mm"
+  },
+  {
+   "label": "Soldermask Color",
+   "value": "White, Black",
+   "src": "metal-core",
+   "line": "ROW: Soldermask Color | White, Black"
+  },
+  {
+   "label": "Surface finish",
+   "value": "HASL(Aluminum Core), OSP(Copper Core)",
+   "src": "metal-core",
+   "line": "ROW: Surface finish | HASL(Aluminum Core), OSP(Copper Core)"
+  },
+  {
+   "label": "Copper Weight",
+   "value": "1oz",
+   "src": "metal-core",
+   "line": "ROW: Copper Weight | 1oz"
+  },
+  {
+   "label": "NPTH",
+   "value": "All holes and cutouts are Non-plated",
+   "src": "metal-core",
+   "line": "ROW: NPTH | All holes and cutouts are Non-plated"
+  },
+  {
+   "label": "Countersink Hole",
+   "value": "① Primary Hole Diameter ≥ 0.3mm ② Major Hole Diameter: 0.5-6.4mm ③ Countersink angle: 90°/135° ④ Thickness of board ≥ 0.6mm",
+   "src": "metal-core",
+   "line": "ROW: Countersink Hole | ① Primary Hole Diameter ≥ 0.3mm ② Major Hole Diameter: 0.5-6.4mm ③ Countersink angle: 90°/135° ④ Thickness of board ≥ 0.6mm"
+  },
+  {
+   "label": "UL Certification",
+   "value": "JLC-8(Aluminum Only) UL Certification",
+   "src": "metal-core",
+   "line": "ROW: UL Certification | JLC-8(Aluminum Only) UL Certification"
+  },
+  {
+   "label": "Layer count",
+   "value": "1-32 Layers | The number of copper layers in the PCB",
+   "src": "rigid",
+   "line": "ROW: Layer count | 1-32 Layers | The number of copper layers in the PCB"
+  },
+  {
+   "label": "Controlled Impedance",
+   "value": "4/6/8/10/12/14/16/18/20/.../32 layers | User Guide to the JLCPCB Impedance Calculator JLCPCB Impedance Calculator",
+   "src": "rigid",
+   "line": "ROW: Controlled Impedance | 4/6/8/10/12/14/16/18/20/.../32 layers | User Guide to the JLCPCB Impedance Calculator JLCPCB Impedance Calculator"
+  },
+  {
+   "label": "Impedance Tolerance",
+   "value": "±10%",
+   "src": "rigid",
+   "line": "ROW: Impedance Tolerance | ±10% |"
+  },
+  {
+   "label": "Material",
+   "value": "FR-4 | Grade A laminates from suppliers including Nan Ya, KB, Shengyi and etc.",
+   "src": "rigid",
+   "line": "ROW: Material | FR-4 | Grade A laminates from suppliers including Nan Ya, KB, Shengyi and etc."
+  },
+  {
+   "label": "Aluminum-Core",
+   "value": "1-layer Aluminum-core PCBs",
+   "src": "rigid",
+   "line": "ROW: Aluminum-Core | 1-layer Aluminum-core PCBs"
+  },
+  {
+   "label": "Copper-Core",
+   "value": "1-layer copper-core PCBs with direct heatsink contacts to core (≥ 1 × 1 mm)",
+   "src": "rigid",
+   "line": "ROW: Copper-Core | 1-layer copper-core PCBs with direct heatsink contacts to core (≥ 1 × 1 mm)"
+  },
+  {
+   "label": "RF PCB",
+   "value": "1 oz copper, 2-layer RF PCBs with Rogers and PTFE cores",
+   "src": "rigid",
+   "line": "ROW: RF PCB | 1 oz copper, 2-layer RF PCBs with Rogers and PTFE cores"
+  },
+  {
+   "label": "FR-4 Dielectric Constants",
+   "value": "4.5 (2-Layer PCB) | 7628 Prepreg 4.4 3313 Perpreg 4.1 2116 Perpreg 4.16",
+   "src": "rigid",
+   "line": "ROW: FR-4 Dielectric Constants | 4.5 (2-Layer PCB) | 7628 Prepreg 4.4 3313 Perpreg 4.1 2116 Perpreg 4.16"
+  },
+  {
+   "label": "Minimum Dimensions",
+   "value": "FR4/Rogers/PTFE: 3 × 3 mm Castellated / Plated Edges: 10 × 10 mm Aluminum/Copper PCB: 5 × 5 mm | These limits apply to PCBs with thickness ≥ 0.6 mm. Manual review required for thinner PCBs. Panelization is recommended for small-sized boards.",
+   "src": "rigid",
+   "line": "ROW: Minimum Dimensions | FR4/Rogers/PTFE: 3 × 3 mm Castellated / Plated Edges: 10 × 10 mm Aluminum/Copper PCB: 5 × 5 mm | These limits apply to PCBs with thickness ≥ 0.6 mm. Manual review required for thinner PCBs. Panelization is recommended for small-sized boards."
+  },
+  {
+   "label": "Dimension Tolerance",
+   "value": "±0.1mm | ±0.1mm(Precision) and ±0.2mm(Regular) for CNC routing, and ±0.4mm for V-scoring",
+   "src": "rigid",
+   "line": "ROW: Dimension Tolerance | ±0.1mm | ±0.1mm(Precision) and ±0.2mm(Regular) for CNC routing, and ±0.4mm for V-scoring"
+  },
+  {
+   "label": "Thickness",
+   "value": "0.4 – 4.5 mm | Thickness for FR4 are: 0.4/0.6/0.8/1.0/1.2/1.6/2.0 mm (2.5 mm and above are for 12+ layer PCBs only)",
+   "src": "rigid",
+   "line": "ROW: Thickness | 0.4 – 4.5 mm | Thickness for FR4 are: 0.4/0.6/0.8/1.0/1.2/1.6/2.0 mm (2.5 mm and above are for 12+ layer PCBs only)"
+  },
+  {
+   "label": "Thickness Tolerance (Thickness≥1.0mm)",
+   "value": "± 10% | e.g. For the 1.6mm board thickness, the finished board thickness ranges from 1.44mm(T-1.6×10%) to 1.76mm(T+1.6×10%)",
+   "src": "rigid",
+   "line": "ROW: Thickness Tolerance (Thickness≥1.0mm) | ± 10% | e.g. For the 1.6mm board thickness, the finished board thickness ranges from 1.44mm(T-1.6×10%) to 1.76mm(T+1.6×10%)"
+  },
+  {
+   "label": "Thickness Tolerance (Thickness<1.0mm)",
+   "value": "± 0.1mm | e.g. For the 0.8mm board thickness, the finished board thickness ranges from 0.7mm(T-0.1) to 0.9mm(T+0.1).",
+   "src": "rigid",
+   "line": "ROW: Thickness Tolerance (Thickness<1.0mm) | ± 0.1mm | e.g. For the 0.8mm board thickness, the finished board thickness ranges from 0.7mm(T-0.1) to 0.9mm(T+0.1)."
+  },
+  {
+   "label": "Finished Outer Layer Copper",
+   "value": "2-layer: 1 oz / 2 oz / 2.5 oz / 3.5 oz / 4.5oz Multi-layer: 1 oz / 2 oz",
+   "src": "rigid",
+   "line": "ROW: Finished Outer Layer Copper | 2-layer: 1 oz / 2 oz / 2.5 oz / 3.5 oz / 4.5oz Multi-layer: 1 oz / 2 oz |"
+  },
+  {
+   "label": "Finished Inner Layer Copper",
+   "value": "0.5 oz / 1 oz / 2 oz | Finished copper weight of inner layer is 0.5oz by default.",
+   "src": "rigid",
+   "line": "ROW: Finished Inner Layer Copper | 0.5 oz / 1 oz / 2 oz | Finished copper weight of inner layer is 0.5oz by default."
+  },
+  {
+   "label": "Soldermask",
+   "value": "Green, Purple, Red, Yellow, Blue, White, and Black. | We use LPI (Liquid Photo Imageable) solder mask. This is the most common type of mask used today. Heat-cured ink soldermask is usually found on low-cost, single-sided PCBs.",
+   "src": "rigid",
+   "line": "ROW: Soldermask | Green, Purple, Red, Yellow, Blue, White, and Black. | We use LPI (Liquid Photo Imageable) solder mask. This is the most common type of mask used today. Heat-cured ink soldermask is usually found on low-cost, single-sided PCBs."
+  },
+  {
+   "label": "Surface Finish",
+   "value": "HASL (leaded / lead-free), ENlG, OSP (Single-sided FR-4, FPC, and aluminum PCBs are currently not supported for OSP) | Aluminum PCBs: HASL only; FR-4/HDI boards with 6 or more layers, boards with a thickness ≤ 0.4 mm, high-frequency boards, copper-based PCBs, and FPCs do not support HASL.",
+   "src": "rigid",
+   "line": "ROW: Surface Finish | HASL (leaded / lead-free), ENlG, OSP (Single-sided FR-4, FPC, and aluminum PCBs are currently not supported for OSP) | Aluminum PCBs: HASL only; FR-4/HDI boards with 6 or more layers, boards with a thickness ≤ 0.4 mm, high-frequency boards, copper-based PCBs, and FPCs do not support HASL."
+  },
+  {
+   "label": "Hole size Tolerance",
+   "value": "Through-holes: +0.13 / -0.08 mm Press-fit holes：±0.05 mm (Finished hole size: 0.55-2.0mm. Multilayer ENIG boards and circular holes only. Mention the specific holes in PCB Remark) | e.g. for the 0.6mm hole size, the finished hole size between 0.52mm to 0.73mm is acceptable. To avoid soldermask or ti",
+   "src": "rigid",
+   "line": "ROW: Hole size Tolerance | Through-holes: +0.13 / -0.08 mm Press-fit holes：±0.05 mm (Finished hole size: 0.55-2.0mm. Multilayer ENIG boards and circular holes only. Mention the specific holes in PCB Remark) | e.g. for the 0.6mm hole size, the finished hole size between 0.52mm to 0.73mm is acceptable. To avoid soldermask or tin stuck in the hole, recommended PTH size≥0.5mm."
+  },
+  {
+   "label": "Average Hole Plating Thickness",
+   "value": "18μm",
+   "src": "rigid",
+   "line": "ROW: Average Hole Plating Thickness | 18μm |"
+  },
+  {
+   "label": "Hole Position Tolerance",
+   "value": "±0.075 mm",
+   "src": "rigid",
+   "line": "ROW: Hole Position Tolerance | ±0.075 mm |"
+  },
+  {
+   "label": "Min. Non-plated holes",
+   "value": "0.50mm | Please draw NPTHs in the mechanical layer or keep out layer.",
+   "src": "rigid",
+   "line": "ROW: Min. Non-plated holes | 0.50mm | Please draw NPTHs in the mechanical layer or keep out layer."
+  },
+  {
+   "label": "Min. Plated Slots Width",
+   "value": "2-layer: 0.5mm Multi-layer: 0.35mm | The minimum plated slot width is 0.5mm, which is drawn with a pad. The length of the slot should be at least 2 times of the width.",
+   "src": "rigid",
+   "line": "ROW: Min. Plated Slots Width | 2-layer: 0.5mm Multi-layer: 0.35mm | The minimum plated slot width is 0.5mm, which is drawn with a pad. The length of the slot should be at least 2 times of the width."
+  },
+  {
+   "label": "Min. Non-Plated Slots",
+   "value": "1.0mm | The minimum Non-Plated Slot Width is 1.0mm, please draw the slot outline in the mechanical layer(GM1 or GKO)",
+   "src": "rigid",
+   "line": "ROW: Min. Non-Plated Slots | 1.0mm | The minimum Non-Plated Slot Width is 1.0mm, please draw the slot outline in the mechanical layer(GM1 or GKO)"
+  },
+  {
+   "label": "Slot Hole size Tolerance",
+   "value": "Plated: +0.13 / -0.08 mm Non-plated: ±0.2mm | Plated slot is made by drill tools. Non-plated slot is made by CNC.",
+   "src": "rigid",
+   "line": "ROW: Slot Hole size Tolerance | Plated: +0.13 / -0.08 mm Non-plated: ±0.2mm | Plated slot is made by drill tools. Non-plated slot is made by CNC."
+  },
+  {
+   "label": "Via Hole-to-Hole Spacing",
+   "value": "0.2mm",
+   "src": "rigid",
+   "line": "ROW: Via Hole-to-Hole Spacing | 0.2mm |"
+  },
+  {
+   "label": "Pad Hole-to-Hole Spacing",
+   "value": "0.45mm",
+   "src": "rigid",
+   "line": "ROW: Pad Hole-to-Hole Spacing | 0.45mm |"
+  },
+  {
+   "label": "Min. Castellated Holes",
+   "value": "0.5mm | Castellated holes are metalized half-holes on PCB edges, commonly used on daughter boards to be soldered onto carrier PCBs. ① Hole diameter (Φ): ≥ 0.5 mm ② Hole to board edge (L): ≥ 1 mm ③ Hole to hole (D): ≥ 0.5 mm ④ Min. PCB size：10 × 10 mm ⑤ Min. PCB thickness: 0.6 mm",
+   "src": "rigid",
+   "line": "ROW: Min. Castellated Holes | 0.5mm | Castellated holes are metalized half-holes on PCB edges, commonly used on daughter boards to be soldered onto carrier PCBs. ① Hole diameter (Φ): ≥ 0.5 mm ② Hole to board edge (L): ≥ 1 mm ③ Hole to hole (D): ≥ 0.5 mm ④ Min. PCB size：10 × 10 mm ⑤ Min. PCB thickness: 0.6 mm"
+  },
+  {
+   "label": "Plated Edges",
+   "value": "10 x 10mm | Plated edges are copper-plated and ENIG treated. HASL is not supported. ① Min. PCB size: 10 × 10 mm ② Min. PCB thickness: 0.6 mm ③ At least 3 breaks (more for larger PCBs) in the edge plating are required for support tab connections",
+   "src": "rigid",
+   "line": "ROW: Plated Edges | 10 x 10mm | Plated edges are copper-plated and ENIG treated. HASL is not supported. ① Min. PCB size: 10 × 10 mm ② Min. PCB thickness: 0.6 mm ③ At least 3 breaks (more for larger PCBs) in the edge plating are required for support tab connections"
+  },
+  {
+   "label": "Rectangular Holes / Slots",
+   "value": "Not supported | Rectangular holes and slots without rounded corners are not supported.",
+   "src": "rigid",
+   "line": "ROW: Rectangular Holes / Slots | Not supported | Rectangular holes and slots without rounded corners are not supported."
+  },
+  {
+   "label": "Min. track width and spacing (1 oz)",
+   "value": "0.10 / 0.10 mm (4 / 4 mil) | 1- and 2-layer: 0.10 / 0.10 mm (4 / 4 mil) Multilayer: 0.09 / 0.09 mm (3.5 / 3.5 mil). 3 mil is acceptable in BGA fan-outs.",
+   "src": "rigid",
+   "line": "ROW: Min. track width and spacing (1 oz) | 0.10 / 0.10 mm (4 / 4 mil) | 1- and 2-layer: 0.10 / 0.10 mm (4 / 4 mil) Multilayer: 0.09 / 0.09 mm (3.5 / 3.5 mil). 3 mil is acceptable in BGA fan-outs."
+  },
+  {
+   "label": "Min. track width and spacing (2 oz)",
+   "value": "0.16 / 0.16 mm (6.5 / 6.5 mil) | 2-layer: 0.16 / 0.16 mm (6.5 / 6.5 mil) Multilayer: 0.15 / 0.15 mm (6 / 6 mil)",
+   "src": "rigid",
+   "line": "ROW: Min. track width and spacing (2 oz) | 0.16 / 0.16 mm (6.5 / 6.5 mil) | 2-layer: 0.16 / 0.16 mm (6.5 / 6.5 mil) Multilayer: 0.15 / 0.15 mm (6 / 6 mil)"
+  },
+  {
+   "label": "Min. track width and spacing (2.5 oz)",
+   "value": "2 layer: 0.2/0.2mm(8mil/8mil)",
+   "src": "rigid",
+   "line": "ROW: Min. track width and spacing (2.5 oz) | 2 layer: 0.2/0.2mm(8mil/8mil) |"
+  },
+  {
+   "label": "Min. track width and spacing (3.5 oz)",
+   "value": "2 layer: 0.25/0.25mm(10mil/10mil)",
+   "src": "rigid",
+   "line": "ROW: Min. track width and spacing (3.5 oz) | 2 layer: 0.25/0.25mm(10mil/10mil) |"
+  },
+  {
+   "label": "Min. track width and spacing (4.5 oz)",
+   "value": "2 layer: 0.3/0.3mm(12mil/12mil)",
+   "src": "rigid",
+   "line": "ROW: Min. track width and spacing (4.5 oz) | 2 layer: 0.3/0.3mm(12mil/12mil) |"
+  },
+  {
+   "label": "Track width tolerance",
+   "value": "±20% | e.g. For a 0.1 mm track, the finished track width ranges from 0.08 and 0.12 mm.",
+   "src": "rigid",
+   "line": "ROW: Track width tolerance | ±20% | e.g. For a 0.1 mm track, the finished track width ranges from 0.08 and 0.12 mm."
+  },
+  {
+   "label": "PTH annular ring",
+   "value": "≧0.20mm | 2-layer: 1 oz: Recommended 0.25 mm or above; absolute minimum 0.18 mm 2 oz: 0.254 mm or above Multilayer: 1 oz: Recommended 0.20 mm or above; absolute minimum 0.15 mm 2 oz: 0.254 mm or above",
+   "src": "rigid",
+   "line": "ROW: PTH annular ring | ≧0.20mm | 2-layer: 1 oz: Recommended 0.25 mm or above; absolute minimum 0.18 mm 2 oz: 0.254 mm or above Multilayer: 1 oz: Recommended 0.20 mm or above; absolute minimum 0.15 mm 2 oz: 0.254 mm or above"
+  },
+  {
+   "label": "NPTH pad annular ring",
+   "value": "≧0.45mm | Recommended 0.45 mm or more. This is to allow a 0.2 mm ring of copper to be removed around the hole for the sealing film to attach. Pad sizes smaller than the recommended value can result in the annular ring being very thin or completely missing.",
+   "src": "rigid",
+   "line": "ROW: NPTH pad annular ring | ≧0.45mm | Recommended 0.45 mm or more. This is to allow a 0.2 mm ring of copper to be removed around the hole for the sealing film to attach. Pad sizes smaller than the recommended value can result in the annular ring being very thin or completely missing."
+  },
+  {
+   "label": "BGA",
+   "value": "0.2mm | ① 0.2mm-0.25mm BGA pad diameter requires ENIG ② BGA pad to trace clearance ≥ 0.1 mm (min. 0.09 mm for multilayer boards) ③ Vias can be placed within BGA pads using filled and plated-over vias",
+   "src": "rigid",
+   "line": "ROW: BGA | 0.2mm | ① 0.2mm-0.25mm BGA pad diameter requires ENIG ② BGA pad to trace clearance ≥ 0.1 mm (min. 0.09 mm for multilayer boards) ③ Vias can be placed within BGA pads using filled and plated-over vias"
+  },
+  {
+   "label": "Trace coils",
+   "value": "0.15/0.15mm | Minimum trace width/clearance: 0.15/0.15mm, when traces are covered by solder mask (1oz). Minimum trace width/clearance: 0.25/0.25mm, when traces are NOT covered by solder mask (1oz). ENIG only(high risk of short circuit with HASL)",
+   "src": "rigid",
+   "line": "ROW: Trace coils | 0.15/0.15mm | Minimum trace width/clearance: 0.15/0.15mm, when traces are covered by solder mask (1oz). Minimum trace width/clearance: 0.25/0.25mm, when traces are NOT covered by solder mask (1oz). ENIG only(high risk of short circuit with HASL)"
+  },
+  {
+   "label": "Hatched grid width and spacing",
+   "value": "0.25 mm",
+   "src": "rigid",
+   "line": "ROW: Hatched grid width and spacing | 0.25 mm |"
+  },
+  {
+   "label": "Same-net track spacing",
+   "value": "0.25mm",
+   "src": "rigid",
+   "line": "ROW: Same-net track spacing | 0.25mm |"
+  },
+  {
+   "label": "Inner layer via hole to copper clearance",
+   "value": "0.2mm",
+   "src": "rigid",
+   "line": "ROW: Inner layer via hole to copper clearance | 0.2mm |"
+  },
+  {
+   "label": "Inner layer PTH pad hole to copper clearance",
+   "value": "0.3mm",
+   "src": "rigid",
+   "line": "ROW: Inner layer PTH pad hole to copper clearance | 0.3mm |"
+  },
+  {
+   "label": "Pad to track clearance (1oz)",
+   "value": "0.1mm | Min. 0.1 mm (stay well above if possible). Min. 0.09 mm locally for BGA pads",
+   "src": "rigid",
+   "line": "ROW: Pad to track clearance (1oz) | 0.1mm | Min. 0.1 mm (stay well above if possible). Min. 0.09 mm locally for BGA pads"
+  },
+  {
+   "label": "SMD pad to pad clearance (different nets)",
+   "value": "0.15mm | More details of SMD pad spacing: SMD Components Minimum Spacing Minimum SMD pad: 0.25mm × 0.25mm",
+   "src": "rigid",
+   "line": "ROW: SMD pad to pad clearance (different nets) | 0.15mm | More details of SMD pad spacing: SMD Components Minimum Spacing Minimum SMD pad: 0.25mm × 0.25mm"
+  },
+  {
+   "label": "Via hole to Track",
+   "value": "0.2mm",
+   "src": "rigid",
+   "line": "ROW: Via hole to Track | 0.2mm |"
+  },
+  {
+   "label": "PTH to Track",
+   "value": "0.28mm | 0.35mm is recommended, minimum 0.28mm",
+   "src": "rigid",
+   "line": "ROW: PTH to Track | 0.28mm | 0.35mm is recommended, minimum 0.28mm"
+  },
+  {
+   "label": "NPTH to Track",
+   "value": "0.2mm",
+   "src": "rigid",
+   "line": "ROW: NPTH to Track | 0.2mm |"
+  },
+  {
+   "label": "Soldermask Expansion",
+   "value": "1:1 | LDI equipment upgraded in June 2025. Pad size:soldermask opening can be 1:1(Previous production file will be followed in Reorder). Keep at least 0.09 mm clearance between soldermask openings and neighboring traces.",
+   "src": "rigid",
+   "line": "ROW: Soldermask Expansion | 1:1 | LDI equipment upgraded in June 2025. Pad size:soldermask opening can be 1:1(Previous production file will be followed in Reorder). Keep at least 0.09 mm clearance between soldermask openings and neighboring traces."
+  },
+  {
+   "label": "Soldermask bridge",
+   "value": "0.10mm | 1oz: Min. pad spacing: 0.10 mm (green, red, yellow, blue, purple) Min. pad spacing: 0.13 mm (black, white) 2oz: Min. pad spacing: 0.20 mm (any color)",
+   "src": "rigid",
+   "line": "ROW: Soldermask bridge | 0.10mm | 1oz: Min. pad spacing: 0.10 mm (green, red, yellow, blue, purple) Min. pad spacing: 0.13 mm (black, white) 2oz: Min. pad spacing: 0.20 mm (any color)"
+  },
+  {
+   "label": "Plugged vias",
+   "value": "Filled with soldermask | Vias are filled with soldermask for an opaque finish. Click for detailed explanation ① Filled vias must not have soldermask openings on either side ② Filled vias should have ≥ 0.35 mm clearance from other soldermask openings (e.g. pads) ③ Filled vias must be no wider than 0.",
+   "src": "rigid",
+   "line": "ROW: Plugged vias | Filled with soldermask | Vias are filled with soldermask for an opaque finish. Click for detailed explanation ① Filled vias must not have soldermask openings on either side ② Filled vias should have ≥ 0.35 mm clearance from other soldermask openings (e.g. pads) ③ Filled vias must be no wider than 0.5 mm diameter"
+  },
+  {
+   "label": "Solder mask dielectric constant",
+   "value": "3.8",
+   "src": "rigid",
+   "line": "ROW: Solder mask dielectric constant | 3.8 |"
+  },
+  {
+   "label": "Solder mask ink thickness",
+   "value": "≥ 10μm",
+   "src": "rigid",
+   "line": "ROW: Solder mask ink thickness | ≥ 10μm |"
+  },
+  {
+   "label": "Minimum Line Width",
+   "value": "≥0.15mm | Characters width less than 0.15mm will be unidentifiable.",
+   "src": "rigid",
+   "line": "ROW: Minimum Line Width | ≥0.15mm | Characters width less than 0.15mm will be unidentifiable."
+  },
+  {
+   "label": "Minimum text height",
+   "value": "40 mil (1.0mm) | Characters height less than 40 mil(1.0mm) will be unidentifiable.",
+   "src": "rigid",
+   "line": "ROW: Minimum text height | 40 mil (1.0mm) | Characters height less than 40 mil(1.0mm) will be unidentifiable."
+  },
+  {
+   "label": "Character width to height ratio",
+   "value": "1:6 | The preferred ratio of width to height is 1:6.",
+   "src": "rigid",
+   "line": "ROW: Character width to height ratio | 1:6 | The preferred ratio of width to height is 1:6."
+  },
+  {
+   "label": "Hollow-carved Character width to height ratio",
+   "value": "1:6 | The preferred ratio of width to height is 1:6",
+   "src": "rigid",
+   "line": "ROW: Hollow-carved Character width to height ratio | 1:6 | The preferred ratio of width to height is 1:6"
+  },
+  {
+   "label": "Pad To Silkscreen",
+   "value": "0.15mm | The Minimum Distance Between Pad and Silkscreen is 0.15mm.",
+   "src": "rigid",
+   "line": "ROW: Pad To Silkscreen | 0.15mm | The Minimum Distance Between Pad and Silkscreen is 0.15mm."
+  },
+  {
+   "label": "Panelization with space",
+   "value": "2mm | The spacing between boards should be ≥ 2 mm, as narrow spacing results in difficulties for routing and V-cut.",
+   "src": "rigid",
+   "line": "ROW: Panelization with space | 2mm | The spacing between boards should be ≥ 2 mm, as narrow spacing results in difficulties for routing and V-cut."
+  },
+  {
+   "label": "Stencil Types",
+   "value": "Framework & Non-Framework",
+   "src": "stencil",
+   "line": "ROW: Stencil Types | Framework & Non-Framework"
+  },
+  {
+   "label": "Stencil Material",
+   "value": "304 HTA stainless steel",
+   "src": "stencil",
+   "line": "ROW: Stencil Material | 304 HTA stainless steel"
+  },
+  {
+   "label": "Minimum Aperture Size",
+   "value": ">0.08mm",
+   "src": "stencil",
+   "line": "ROW: Minimum Aperture Size | >0.08mm"
+  },
+  {
+   "label": "Cutting Tolerance",
+   "value": "±0.003mm",
+   "src": "stencil",
+   "line": "ROW: Cutting Tolerance | ±0.003mm"
+  },
+  {
+   "label": "Cutting Technology",
+   "value": "Precision Laser Cutting",
+   "src": "stencil",
+   "line": "ROW: Cutting Technology | Precision Laser Cutting"
+  },
+  {
+   "label": "Manufacturing Capabilities",
+   "value": "Over 30 laser cutting machines in operation",
+   "src": "stencil",
+   "line": "ROW: Manufacturing Capabilities | Over 30 laser cutting machines in operation"
+  },
+  {
+   "label": "Stencil File Formats",
+   "value": "Gerber files (with solder paste layers), DXF",
+   "src": "stencil",
+   "line": "ROW: Stencil File Formats | Gerber files (with solder paste layers), DXF"
+  },
+  {
+   "label": "Nano-Coating",
+   "value": "Available for all types of stencils",
+   "src": "stencil",
+   "line": "ROW: Nano-Coating | Available for all types of stencils"
+  },
+  {
+   "label": "Step Stencil",
+   "value": "Only available for stencils with framework",
+   "src": "stencil",
+   "line": "ROW: Step Stencil | Only available for stencils with framework"
+  },
+  {
+   "label": "Ultrasonic-Resistant Adhesive",
+   "value": "Only available for stencils with framework",
+   "src": "stencil",
+   "line": "ROW: Ultrasonic-Resistant Adhesive | Only available for stencils with framework"
+  },
+  {
+   "label": "Build Time",
+   "value": "Fastest build time: 12 hours Note: The final build time may vary based on the selected stencil specifications and order confirmation time.",
+   "src": "stencil",
+   "line": "ROW: Build Time | Fastest build time: 12 hours Note: The final build time may vary based on the selected stencil specifications and order confirmation time."
+  },
+  {
+   "label": "Stencil Delivery",
+   "value": "If you order a stencil together with PCBs, stencil size within 280mm × 280mm can be shipped together with the PCBs. However, if you choose express shipping (e.g., DHL, FedEx), stencil size exceeding 280mm × 280mm will be shipped separately.",
+   "src": "stencil",
+   "line": "ROW: Stencil Delivery | If you order a stencil together with PCBs, stencil size within 280mm × 280mm can be shipped together with the PCBs. However, if you choose express shipping (e.g., DHL, FedEx), stencil size exceeding 280mm × 280mm will be shipped separately."
+  }
+ ],
+ "statements": [
+  {
+   "text": "Supports BGA & fine-pitch components (≥0.35 mm)",
+   "src": "assembly-service"
+  },
+  {
+   "text": "For better efficiency and pricing, panelization is strongly recommended for quantities over 50 pcs.",
+   "src": "assembly-service"
+  },
+  {
+   "text": "About 90% of PCB assembly orders are completed within 24 hours, and most within 48 hours at most.",
+   "src": "assembly-service"
+  },
+  {
+   "text": "in Just 24 Hours",
+   "src": "assembly-service"
+  },
+  {
+   "text": "For panelized PCBs, larger panels are more susceptible to bending and deformation during SMT processing. Therefore, we recommend keeping panel dimensions within 250 × 250 mm whenever possible.",
+   "src": "assembly"
+  },
+  {
+   "text": "Can you solder wires to a PCB for a power connection, like this? The wire is 22 AWG, 300 V rated, and 150 mm long. Can I create a part number for this wire?",
+   "src": "assembly"
+  },
+  {
+   "text": "High-reliability FPC featuring 85% light transmittance, 200°C heat resistance, and full SMT assembly compatibility.",
+   "src": "flex"
+  },
+  {
+   "text": "Does JLCPCB support 4-layer Flex PCBs? What are the limitations compared to 1-2 layers?",
+   "src": "flex"
+  },
+  {
+   "text": "JLCPCB offers rapid prototyping with lead times as short as 48 hours. Full production times vary depending on board complexity, material choice, and order quantity.",
+   "src": "metal-core"
+  },
+  {
+   "text": "Aluminum, 1 layer, White, HASL(with lead), PCB Prototype",
+   "src": "metal-core"
+  },
+  {
+   "text": "Service is fast and easy; sometimes they aren't on duty, but there is always follow-up via email within a maximum of 24 hours.",
+   "src": "metal-core"
+  },
+  {
+   "text": "Aluminum, 1 layer, White, LeadFree HASL, PCB Prototype",
+   "src": "metal-core"
+  },
+  {
+   "text": "JLCPCB offers 1-32 layer rigid PCB manufacturing and assembly services with various substrate thicknesses, surface finishes, and impedance control.",
+   "src": "rigid"
+  },
+  {
+   "text": "• 304 HTA stainless steel, ±0.003mm laser precision",
+   "src": "stencil"
+  },
+  {
+   "text": "Fully automated laser cutting ensures production in as fast as 12 hours. Most stencil orders are shipped within 24 hours of confirmation.",
+   "src": "stencil"
+  },
+  {
+   "text": "Yes. If you’re a new user and order an SMT stencil (size≤ 380 × 280 mm), your new-user stencil coupon will fully cover the stencil cost. You’ll only need to pay the shipping cost and a $1 customs-required charge.",
+   "src": "stencil"
+  },
+  {
+   "text": "Stencil size ≤280 × 280mm: Can be shipped together with your PCBs.",
+   "src": "stencil"
+  },
+  {
+   "text": "Stencil size >280 × 280mm (with express shipping such as DHL/FedEx): Will be shipped separately.",
+   "src": "stencil"
+  },
+  {
+   "text": "Yes, for non-framework (frameless) stencils, you can customize any dimensions within 650 × 580mm.",
+   "src": "stencil"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "What Is BGA Void? Causes, IPC Limits, and Solutions",
+   "src": "assembly-service"
+  },
+  {
+   "text": "MCPCBs are widely used in LED lighting, automotive electronics, aerospace systems, power converters, RF devices, and industrial control equipment, and can reach 6-8 layers or more when combined with rigid-flex technology.",
+   "src": "metal-core"
+  }
+ ]
+}

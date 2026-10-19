@@ -1,0 +1,1038 @@
+{
+ "supplier": {
+  "id": "microplacer",
+  "name": "Microplacer",
+  "basis": "website",
+  "website": "https://microplacer.com",
+  "comment": "India; capability tables appear to be a copy of an older JLCPCB page",
+  "sources": {
+   "about": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "17f081f2998d223a86194e7862ef4264c2c2f60ee017d360392816ee49073654",
+    "status": 200,
+    "textLines": 30,
+    "url": "https://microplacer.com/about-us"
+   },
+   "assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6311501347552a842e14d6d32c785d54e4da3b2b8a91816454d7473fa0c32294",
+    "status": 200,
+    "textLines": 35,
+    "url": "https://microplacer.com/pcb-assembly-capabilities"
+   },
+   "component-sourcing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4aa471bedfff16ea691c36586fd063514530de2eea80d68e0b56f566a3f1a83e",
+    "status": 200,
+    "textLines": 29,
+    "url": "https://microplacer.com/technology/component-sourcing"
+   },
+   "flex": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cd43df2624f93caf99a0dc02442ad5ea4b09bfae5f42484c2950c456a6501aa4",
+    "status": 200,
+    "textLines": 1,
+    "url": "https://microplacer.com/flex-pcb-capabilities"
+   },
+   "global-component-sourcing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0e59cc74ae93da9c6993bcfd0aa110e7672dcd8fe9f4fd2d53c016592c1c373d",
+    "status": 200,
+    "textLines": 6,
+    "url": "https://microplacer.com/technology/global-component-sourcing"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "13490981b5661c37fe26282504fe2da99bdc724258f7927788dc4b329aeee94b",
+    "status": 200,
+    "textLines": 61,
+    "url": "https://microplacer.com/"
+   },
+   "rigid": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8d3539c7f9ad49ae3030538094b83cba61bb0f3cf8a32704086e53f5c7137bd2",
+    "status": 200,
+    "textLines": 71,
+    "url": "https://microplacer.com/pcb-capabilities"
+   },
+   "shipping": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "18f2d59deb5f25c4a524d3534a77e43ef4ba6621c9249d77983aea5188c8fbb1",
+    "status": 200,
+    "textLines": 34,
+    "url": "https://microplacer.com/shipping-delivery"
+   }
+  },
+  "note": "Assumed from the supplier's public website, not confirmed by the supplier. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "FAB-001": 1,
+  "FAB-002": 32,
+  "FAB-003": [
+   "1",
+   "2",
+   "4",
+   "6",
+   "8",
+   "10",
+   "12",
+   "14",
+   "16",
+   "18",
+   "20",
+   "22",
+   "24",
+   "26 to 32"
+  ],
+  "FAB-005": [
+   "Rogers / PTFE high-frequency laminates",
+   "Aluminium metal core PCB (MCPCB)",
+   "Copper core PCB"
+  ],
+  "FAB-008": 3,
+  "FAB-009": 670,
+  "FAB-010": 600,
+  "FAB-011": 670,
+  "FAB-012": 600,
+  "FAB-013": 0.2,
+  "FAB-125": 0.1,
+  "FAB-015": 0.4,
+  "FAB-016": 4.5,
+  "FAB-017": [
+   "0.4 mm",
+   "0.6 mm",
+   "0.8 mm",
+   "1.0 mm",
+   "1.2 mm",
+   "1.6 mm",
+   "2.0 mm"
+  ],
+  "FAB-018": 10,
+  "FAB-019": 0.1,
+  "FAB-020": [
+   "1 oz",
+   "2 oz"
+  ],
+  "FAB-021": [
+   "0.5 oz",
+   "1 oz",
+   "2 oz"
+  ],
+  "FAB-022": 2,
+  "FAB-023": 2,
+  "FAB-024": [
+   "Controlled impedance",
+   "Castellated holes (plated half-holes)",
+   "Plated edges",
+   "Press-fit holes",
+   "Gold fingers"
+  ],
+  "FAB-026": 0.09,
+  "FAB-027": 0.09,
+  "FAB-030": 0.16,
+  "FAB-032": 20,
+  "FAB-033": [
+   "3.5 / 3.5",
+   "4 / 4",
+   "5 / 5",
+   "6 / 6",
+   "8 / 8",
+   "Above 8 / 8"
+  ],
+  "FAB-034": 0.15,
+  "FAB-035": 6.3,
+  "FAB-036": 0.25,
+  "FAB-037": 0.2,
+  "FAB-038": 0.45,
+  "FAB-040": 0.13,
+  "FAB-041": 0.08,
+  "FAB-042": 0.2,
+  "FAB-044": 0.05,
+  "FAB-045": 0.5,
+  "FAB-046": 1.0,
+  "FAB-047": 0.5,
+  "FAB-048": [
+   "0.15 mm",
+   "0.20 mm",
+   "0.25 mm",
+   "0.30 mm",
+   "Above 0.30 mm"
+  ],
+  "FAB-049": [
+   "Plugged vias (mask or epoxy plug)",
+   "Resin-filled and capped vias (VIPPO)",
+   "Copper paste filled and capped vias",
+   "Via-in-pad",
+   "Non-conductive via fill (solder mask plug)"
+  ],
+  "FAB-055": [
+   "HASL / leaded",
+   "HASL / lead-free",
+   "ENIG (immersion gold)",
+   "OSP"
+  ],
+  "FAB-058": [
+   "green",
+   "purple",
+   "red",
+   "yellow",
+   "blue",
+   "white",
+   "black"
+  ],
+  "FAB-059": 0.1,
+  "FAB-065": 0.153,
+  "FAB-066": 1.0,
+  "FAB-069": 0.6,
+  "FAB-070": [
+   "Metal core thermal substrate",
+   "Copper core with direct heatsink structure"
+  ],
+  "FAB-082": [
+   "V-score (V-cut) offered",
+   "Tab-route with mouse bites offered",
+   "Break-route (CNC routing) separation"
+  ],
+  "FAB-086": 0.4,
+  "FAB-088": 1.6,
+  "FAB-101": 18,
+  "FAB-107": 0.2,
+  "FAB-108": 0.2,
+  "FAB-109": "590 x 438",
+  "FAB-110": "602 x 506",
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "SMT double-sided",
+   "Through-hole (THT) assembly",
+   "Mixed SMT + THT"
+  ],
+  "ASM-004": [
+   "Panelised boards",
+   "Single pieces"
+  ],
+  "ASM-005": [
+   "1",
+   "2 to 3"
+  ],
+  "ASM-006": [
+   "Economic tier (restricted parts and boards)",
+   "Standard production",
+   "Volume production"
+  ],
+  "ASM-007": "10 x 10",
+  "ASM-008": "470 x 500",
+  "ASM-009": "10 x 10",
+  "ASM-010": "250 x 250",
+  "ASM-011": "0.8 to 1.6 (Economic); 0.4 to 2.0 (Standard)",
+  "ASM-014": "Required (Standard PCBA); not required (Economic)",
+  "ASM-015": "0201",
+  "ASM-017": 0.35,
+  "ASM-018": 0.35,
+  "ASM-033": 2,
+  "ASM-034": 80000,
+  "QA-002": [
+   "Solder paste inspection (SPI)",
+   "Automated optical inspection (AOI)",
+   "2D X-ray inspection"
+  ],
+  "SRC-001": [
+   "Turnkey (you buy all components)",
+   "Consigned / kitted (customer supplies all parts)",
+   "Customer-supplied parts accepted"
+  ],
+  "SRC-007": [
+   "Buys only from authorised distributors or manufacturers"
+  ],
+  "CO-021": [
+   "ISO 9001",
+   "ISO 14001 (environment)"
+  ],
+  "SRC-004": [
+   "Substitution only with written customer approval"
+  ]
+ },
+ "detail": {
+  "FAB-001": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Layer count | 1-32 Layers"
+    }
+   ]
+  },
+  "FAB-002": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Layer count | 1-32 Layers"
+    }
+   ]
+  },
+  "FAB-003": {
+   "basis": "derived",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Layer count | 1-32 Layers"
+    }
+   ],
+   "note": "1 to 32 layers stated; the form's step list is filled from that range."
+  },
+  "FAB-005": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "RF PCB | 1 oz copper, 2-layer RF PCBs with Rogers and PTFE cores"
+    },
+    {
+     "src": "rigid",
+     "quote": "Aluminum-Core | 1-layer Aluminum-core PCBs"
+    },
+    {
+     "src": "rigid",
+     "quote": "Copper-Core | 1-layer copper-core PCBs"
+    }
+   ],
+   "note": "All 1 to 2 layers only. The flex page has no content, so flex is unknown."
+  },
+  "FAB-008": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Regular: 3 × 3 mm"
+    }
+   ],
+   "note": "Castellated or plated edges 10 x 10 mm."
+  },
+  "FAB-009": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "FR4 PCB: 670 × 600 mm"
+    }
+   ],
+   "note": "Thickness 0.8 mm or more; thinner FR4 500 x 600; 2-layer up to 1020 x 600."
+  },
+  "FAB-010": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "FR4 PCB: 670 × 600 mm"
+    }
+   ]
+  },
+  "FAB-011": {
+   "basis": "derived",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "FR4 PCB: 670 × 600 mm"
+    }
+   ],
+   "note": "The page gives one FR4 limit for all layer counts."
+  },
+  "FAB-012": {
+   "basis": "derived",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "FR4 PCB: 670 × 600 mm"
+    }
+   ]
+  },
+  "FAB-013": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "±0.1mm(Precision) and ±0.2mm(Regular) for CNC routing"
+    }
+   ]
+  },
+  "FAB-125": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "±0.1mm(Precision) and ±0.2mm(Regular) for CNC routing"
+    }
+   ]
+  },
+  "FAB-015": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Thickness | 0.4 - 4.5 mm"
+    }
+   ]
+  },
+  "FAB-016": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Thickness | 0.4 - 4.5 mm"
+    }
+   ],
+   "note": "2.5 mm and above only for 12+ layer boards."
+  },
+  "FAB-017": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Thickness for FR4 are: 0.4/0.6/0.8/1.0/1.2/1.6/2.0 mm"
+    }
+   ]
+  },
+  "FAB-018": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Thickness Tolerance (Thickness≥1.0mm) | ± 10%"
+    }
+   ]
+  },
+  "FAB-019": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Thickness Tolerance (Thickness<1.0mm) | ± 0.1mm"
+    }
+   ]
+  },
+  "FAB-020": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Finished Outer Layer Copper | 1 oz / 2 oz (35um / 70um)"
+    }
+   ]
+  },
+  "FAB-021": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Finished Inner Layer Copper | 0.5 oz / 1 oz / 2 oz (17.5um / 35um / 70um)"
+    }
+   ]
+  },
+  "FAB-022": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Finished Outer Layer Copper | 1 oz / 2 oz (35um / 70um)"
+    }
+   ]
+  },
+  "FAB-023": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Finished Inner Layer Copper | 0.5 oz / 1 oz / 2 oz (17.5um / 35um / 70um)"
+    }
+   ]
+  },
+  "FAB-024": {
+   "basis": "derived",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Controlled Impedance | 4/6/8/10/12/14/16/18/20/.../32 layers"
+    },
+    {
+     "src": "rigid",
+     "quote": "Min. Castellated Holes | 0.60mm"
+    },
+    {
+     "src": "rigid",
+     "quote": "Plated Edges | 10 x 10mm"
+    },
+    {
+     "src": "rigid",
+     "quote": "Press-fit holes：±0.05 mm"
+    },
+    {
+     "src": "assembly",
+     "quote": "Gold Fingers/Castellated Holes/Edge Plating | Not Support | Support"
+    }
+   ]
+  },
+  "FAB-026": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Multilayer: 0.09 / 0.09 mm (3.5 / 3.5 mil)"
+    }
+   ],
+   "note": "1 oz. 1 and 2 layer 0.10 / 0.10 mm (4/4 mil)."
+  },
+  "FAB-027": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Multilayer: 0.09 / 0.09 mm (3.5 / 3.5 mil)"
+    }
+   ]
+  },
+  "FAB-030": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "2-layer: 0.16 / 0.16 mm (6.5 / 6.5 mil)"
+    }
+   ],
+   "note": "2 oz, 2-layer. Multilayer 0.16 / 0.20 mm."
+  },
+  "FAB-032": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Track width tolerance | ±20%"
+    }
+   ]
+  },
+  "FAB-033": {
+   "basis": "derived",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Multilayer: 0.09 / 0.09 mm (3.5 / 3.5 mil)"
+    }
+   ]
+  },
+  "FAB-034": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Min. drill diameter for 2- or more-layer PCBs is 0.15 mm (more costly!)"
+    }
+   ]
+  },
+  "FAB-035": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Multilayer: 0.15 – 6.3 mm"
+    }
+   ]
+  },
+  "FAB-036": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Min. Via hole size/diameter | 0.15mm / 0.25mm"
+    }
+   ]
+  },
+  "FAB-037": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "PTH annular ring | ≧0.20mm"
+    }
+   ],
+   "note": "Absolute minimum 0.15 mm multilayer 1 oz."
+  },
+  "FAB-038": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "NPTH pad annular ring | ≧0.45mm"
+    }
+   ]
+  },
+  "FAB-040": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Through-holes: +0.13 / -0.08 mm"
+    }
+   ]
+  },
+  "FAB-041": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Through-holes: +0.13 / -0.08 mm"
+    }
+   ]
+  },
+  "FAB-042": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Hole size Tolerance (Non-Plated) | ±0.2mm"
+    }
+   ]
+  },
+  "FAB-044": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Press-fit holes：±0.05 mm"
+    }
+   ]
+  },
+  "FAB-045": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Min. Plated Slots | 0.5mm"
+    }
+   ]
+  },
+  "FAB-046": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Min. Non-Plated Slots | 1.0mm"
+    }
+   ]
+  },
+  "FAB-047": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Min. Non-plated holes | 0.50mm"
+    }
+   ]
+  },
+  "FAB-048": {
+   "basis": "derived",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Min. Via hole size/diameter | 0.15mm / 0.25mm"
+    }
+   ]
+  },
+  "FAB-049": {
+   "basis": "derived",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Plugged vias | Filled with soldermask"
+    },
+    {
+     "src": "rigid",
+     "quote": "JLCPCB Via-in-Pad Process | Epoxy Filled & Capped Copper paste Filled&Capped"
+    }
+   ]
+  },
+  "FAB-050": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Blind/Buried Vias | Not supported | Currently we don't support Blind/Buried Vias"
+    }
+   ],
+   "notOffered": [
+    "Blind vias",
+    "Buried vias"
+   ]
+  },
+  "FAB-055": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "HASL (leaded / lead-free), ENIG, OSP (copper core boards only)"
+    }
+   ],
+   "note": "6+ layer and RF boards: ENIG only. Aluminium core: HASL only. Copper core: OSP only."
+  },
+  "FAB-058": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Soldermask | Green, Purple, Red, Yellow, Blue, White, and Black."
+    }
+   ]
+  },
+  "FAB-059": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Soldermask bridge | 0.10mm"
+    }
+   ],
+   "note": "Multilayer 1 oz; 2-layer 0.20 mm; black and white 0.13 / 0.23 mm."
+  },
+  "FAB-065": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Minimum Line Width | 6 mil (0.153mm)"
+    }
+   ]
+  },
+  "FAB-066": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Minimum text height | 40 mil (1.0mm)"
+    }
+   ]
+  },
+  "FAB-069": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Min. Castellated Holes | 0.60mm"
+    }
+   ]
+  },
+  "FAB-070": {
+   "basis": "derived",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Aluminum-Core | 1-layer Aluminum-core PCBs"
+    },
+    {
+     "src": "rigid",
+     "quote": "Copper-Core | 1-layer copper-core PCBs with direct heatsink contacts"
+    }
+   ]
+  },
+  "FAB-082": {
+   "basis": "derived",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "V-Cut | 0.4mm"
+    },
+    {
+     "src": "rigid",
+     "quote": "Mouse bites Panel | 0.2mm"
+    },
+    {
+     "src": "rigid",
+     "quote": "Routed | 0.2mm"
+    }
+   ]
+  },
+  "FAB-086": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Dimension tolerance for V-cut board edges: ±0.4 mm"
+    }
+   ]
+  },
+  "FAB-088": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Panel board spacing: 1.6 or 2 mm"
+    }
+   ]
+  },
+  "FAB-101": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Average Hole Plating Thickness | 18μm"
+    }
+   ],
+   "note": "Average."
+  },
+  "FAB-107": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Via Hole-to-Hole Spacing | 0.2mm"
+    }
+   ]
+  },
+  "FAB-108": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Copper clearance from routed board edges: ≧0.2 mm"
+    }
+   ]
+  },
+  "FAB-109": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Rogers / PTFE Teflon PCB: 590 × 438 mm"
+    }
+   ]
+  },
+  "FAB-110": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "rigid",
+     "quote": "Aluminum PCB: 602 × 506 mm"
+    }
+   ]
+  },
+  "ASM-001": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "Assembly Types | Single sided placement (SMT/Thru-hole) | Single & double sided placement (SMT/Thru-hole)"
+    }
+   ]
+  },
+  "ASM-002": {
+   "basis": "derived",
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "Single & double sided placement (SMT/Thru-hole)"
+    }
+   ],
+   "note": "Economic PCBA: single-sided only."
+  },
+  "ASM-004": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "Delivery Format | Single PCB, Panel with mouse bites | Single PCB, Panel with mouse bites, Panel with V-cut"
+    }
+   ]
+  },
+  "ASM-005": {
+   "basis": "derived",
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "Build time | 1 - 3 days | ≥ 4 days"
+    }
+   ],
+   "note": "Economic 1 to 3 days; Standard 4 days or more."
+  },
+  "ASM-006": {
+   "basis": "derived",
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "Features | Economic PCBA | Standard PCBA"
+    },
+    {
+     "src": "assembly",
+     "quote": "Order Volume | 2 - 50 pcs | 2 - 80000 pcs"
+    }
+   ]
+  },
+  "ASM-007": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "Single PCB Size: 10x10mm - 470x500mm"
+    }
+   ],
+   "note": "Economic. Standard 70 x 70 mm."
+  },
+  "ASM-008": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "Single PCB Size: 10x10mm - 470x500mm"
+    }
+   ],
+   "note": "Economic. Standard 460 x 500 mm."
+  },
+  "ASM-009": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "PCB Panel Size: 10x10mm - 250x250mm"
+    }
+   ],
+   "note": "Economic. Standard 70 x 70 mm."
+  },
+  "ASM-010": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "PCB Panel Size: 10x10mm - 250x250mm"
+    }
+   ]
+  },
+  "ASM-011": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "Thickness | 0.8mm - 1.6mm | 0.4mm - 2.0mm"
+    }
+   ]
+  },
+  "ASM-014": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "Fiducials | Not necessary | Necessary"
+    }
+   ]
+  },
+  "ASM-015": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "Minimum Package | 0402 | 0201"
+    }
+   ],
+   "note": "Economic: 0402. JLCPCB's current page says 01005 for Standard."
+  },
+  "ASM-017": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "Minimum IC Pin Spacing | 0.4mm | 0.35mm"
+    }
+   ],
+   "note": "Standard. Economic 0.4 mm."
+  },
+  "ASM-018": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "Minimum BGA Spacing | 0.5mm(center to center) | 0.35mm(center to center)"
+    }
+   ],
+   "note": "Standard. Economic 0.5 mm."
+  },
+  "ASM-033": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "Order Volume | 2 - 50 pcs | 2 - 80000 pcs"
+    }
+   ]
+  },
+  "ASM-034": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "Order Volume | 2 - 50 pcs | 2 - 80000 pcs"
+    }
+   ]
+  },
+  "QA-002": {
+   "basis": "derived",
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "SPI | No | Yes"
+    },
+    {
+     "src": "assembly",
+     "quote": "X-ray Inspection | Yes | Yes"
+    }
+   ],
+   "note": "SPI on Standard only."
+  },
+  "SRC-001": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "component-sourcing",
+     "quote": "Turnkey Components Sourcing"
+    },
+    {
+     "src": "component-sourcing",
+     "quote": "Consigned Components Sourcing"
+    }
+   ]
+  },
+  "SRC-007": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "component-sourcing",
+     "quote": "We purchase parts from leading authorized distributors of electronic components"
+    }
+   ],
+   "note": "Also buys from channels the customer recommends. Sourcing takes about a week from ordering the parts."
+  },
+  "CO-021": {
+   "basis": "stated",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "We are certified to ISO 9001:2015, ISO 14001:2015 and IPC-6012E"
+    }
+   ],
+   "note": "Also IPC-6012E (not a tick-box on the form)."
+  },
+  "SRC-004": {
+   "basis": "derived",
+   "evidence": [
+    {
+     "src": "component-sourcing",
+     "quote": "No substitutions will be made without your approval"
+    }
+   ],
+   "note": "Page says approval, not 'written' approval."
+  }
+ }
+}

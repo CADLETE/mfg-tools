@@ -1,0 +1,65 @@
+{
+ "supplier": "orion-electrotek",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 20 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "ORION ELECTROTEK PRIVATE LIMITED | PCB Assembly"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "Through-hole (THT) assembly"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "the leading Electronics manufacturing services companies engaged in Surface mounted technology and Through-hole manufacturing technology."
+    },
+    {
+     "src": "home",
+     "quote": "services companies engaged in Surface mounted technology and Through-hole manufacturing technology."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "Box build / enclosure and cable harness integration"
+   ],
+   "evidence": [
+    {
+     "src": "solutions",
+     "quote": "Wire Harness Manufacturing"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-035",
+   "selected": [
+    "Cable and wire harness assembly"
+   ],
+   "evidence": [
+    {
+     "src": "solutions",
+     "quote": "Wire Harness Manufacturing"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

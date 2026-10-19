@@ -1,0 +1,101 @@
+{
+ "supplier": {
+  "id": "karni-tech",
+  "name": "Karni Tech Solutions Pvt Ltd",
+  "basis": "extracted",
+  "website": "https://www.karnitech.com",
+  "comment": null,
+  "sources": {
+   "about-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "92ecda372a5ce7a1806be89205253d3d1010ae1567812b10fd07e92494d45a72",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://www.karnitech.com/about-us"
+   },
+   "contact-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "726049c6f178d864a018d3fd7bae6e30e1a1a339b7a053b4a235b1c481c057bb",
+    "status": 200,
+    "textLines": 26,
+    "url": "https://www.karnitech.com/contact-us"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6386f0cba0ee86ef76b52e439f1e2f6d6f9463fc411ad99ec9a43898d9404121",
+    "status": 200,
+    "textLines": 31,
+    "url": "https://www.karnitech.com"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-032": [
+   "Box build / enclosure and cable harness integration"
+  ],
+  "CO-004": 2010,
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)"
+  ],
+  "SRC-001": [
+   "Turnkey (you buy all components)"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "We also undertake component sourcing, PCB fabrication and PCB assembly for which we have tie-ups with our business partners."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": ", application development, Signal Integrity Analysis and mechanical enclosure design."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "Established in 2010"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Testing Services – Hardware, Software and Electrical testing"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "Turn key services in fast turn around time"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

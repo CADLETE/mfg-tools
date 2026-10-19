@@ -1,0 +1,32 @@
+{
+ "supplier": "apselon",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 8 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "CO-004",
+   "value": 2021,
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "Founded in 2021, Apselon has rapidly grown into a symbol of precision engineering"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "REACH compliant"
+   ],
+   "evidence": [
+    {
+     "src": "contact",
+     "quote": "Reach out to us with your questions or for a quote."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

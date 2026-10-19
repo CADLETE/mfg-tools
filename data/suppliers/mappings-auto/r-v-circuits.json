@@ -1,0 +1,169 @@
+{
+ "supplier": "r-v-circuits",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 4 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "SMT double-sided",
+    "Mixed SMT + THT"
+   ],
+   "evidence": [
+    {
+     "src": "services-html",
+     "quote": "ROW: Assembly Types: | Surface mount Thro-hole Mixed technology (SMD & Thru-hole) Single or double sided"
+    },
+    {
+     "src": "services-html",
+     "quote": "Surface mount Thro-hole Mixed technology (SMD & Thru-hole) Single or double sided placement Conformal coating Shield cover assembly for EMI emission"
+    },
+    {
+     "src": "services-html",
+     "quote": "ROW: Assembly Types: | Surface mount Thro-hole Mixed technology (SMD & Thru-hole) Single or double sided placement Conformal coating"
+    },
+    {
+     "src": "services-html",
+     "quote": "ROW: Assembly Types: | Surface mount Thro-hole Mixed technology (SMD & Thru-hole) Single or double sided placement Conformal coating Shield cover assembly for EMI emission control"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-029",
+   "selected": [
+    "Lead-free process (SAC305 or similar)"
+   ],
+   "evidence": [
+    {
+     "src": "services-html",
+     "quote": "ROW: Solder Type: | Lead , ENIG & Lead-free - RoHS"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "Conformal coating"
+   ],
+   "evidence": [
+    {
+     "src": "services-html",
+     "quote": "Mixed technology (SMD & Thru-hole) Single or double sided placement Conformal coating Shield cover assembly for EMI emission control"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-004",
+   "value": 1985,
+   "evidence": [
+    {
+     "src": "about-html",
+     "quote": "Established in the year 1985, We are known as a distinctive manufacturer and supplier of quality"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "RoHS compliant process"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "We are the leading RoHs Lead-Free Printed Circuit Board Manufacturer ."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "services-html",
+     "quote": "Unlike single sided PCBs, double sided PCBs can mount the conductive copper and"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-002",
+   "value": 40,
+   "evidence": [
+    {
+     "src": "services-html",
+     "quote": "holes and there can be more layers as we have witnessed up to 40 layers."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Aluminium metal core PCB (MCPCB)",
+    "Polyimide flex PCB"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Metalcore PCB"
+    },
+    {
+     "src": "services-html",
+     "quote": "be panelized Max board size: 200x400 mm Board Type: Rigid PCBs, Flexible PCBs,Metal core PCBs Surface finish: lead/lead-free HASL, ENIG,"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "HASL / lead-free",
+    "ENIG (immersion gold)",
+    "OSP"
+   ],
+   "evidence": [
+    {
+     "src": "services-html",
+     "quote": "Type: Rigid PCBs, Flexible PCBs,Metal core PCBs Surface finish: lead/lead-free HASL, ENIG, Silver,OSP"
+    },
+    {
+     "src": "services-html",
+     "quote": "Immersion Gold, HASL,ROHS"
+    },
+    {
+     "src": "services-html",
+     "quote": "core PCBs Surface finish: lead/lead-free HASL, ENIG, Silver,OSP"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-082",
+   "selected": [
+    "V-score (V-cut) offered"
+   ],
+   "evidence": [
+    {
+     "src": "services-html",
+     "quote": "Routing, punching, V-Cut"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

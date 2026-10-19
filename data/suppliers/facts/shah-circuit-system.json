@@ -1,0 +1,35 @@
+{
+ "rows": [],
+ "statements": [
+  {
+   "text": "on substrate of Glass Epoxy FR4 / CEM1 & MCPCB in thicknesses ranging from 0.2mm to 3.2mm. Track width of 0.2mm and holes of 0.3mm are standards available.",
+   "src": "aboutus-html"
+  },
+  {
+   "text": "Automatic Collimated UV exposure -2kw-5kw.",
+   "src": "facilities-html"
+  },
+  {
+   "text": "Minimum hole size is 0.3mm",
+   "src": "services-html"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "We have been certified with ISO 9001",
+   "src": "aboutus-html"
+  },
+  {
+   "text": "PISM, SMOBC, ROHs, ENIG GOLD, HAL & BBT(electrical testing)",
+   "src": "aboutus-html"
+  },
+  {
+   "text": "Complete manufacturing facilities for FR4 grade double side (PTH) and single side Printed Circuit Boards & Multilayer Printed Circuit Board in ROHS & non ROHS. Strictly following ISO 9001 quality standards .",
+   "src": "services-html"
+  },
+  {
+   "text": "RoHS Compliance",
+   "src": "services-html"
+  }
+ ]
+}

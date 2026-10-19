@@ -1,0 +1,31 @@
+SOURCE: https://www.aaraavicircuit.com/pcb-capabilities.html
+FETCHED: 2026-10-18
+
+PCB Capabilities – Aaraavi Circuit
+PCB CAPABILITIES
+ROW: Specification | Standard
+ROW: Minimum conductor width | 6 mils(0.15 mm)
+ROW: Minimum conductor Spacing/Air gap | 6 mils(0.15 mm)
+ROW: Minimum Plated hole size | 16 mils(0.4mm)
+ROW: Maximum Plated hole size | 240 mils(6mm)
+ROW: Maximum board size | 300 mm x 350 mm
+ROW: Maximum number of layers | 2
+ROW: Minimum copper thickness | 1 Oz (35 microns)
+ROW: Maximum copper thickness | 3 Oz (105 microns)
+ROW: Dedicated Electrical Testing (BBT) | Available
+ROW: PCB Cutting options | Routing , V groove , Punching
+ROW: Product Finished
+ROW: Single Sided | HAL, Lacquer
+ROW: Double Sided | HAL, TIN , Electroplated Gold & Nickel
+ROW: Solder Mask Finish | PISM, Liquid Solder Mask
+ROW: Solder Mask color | Green, White, Black, Blue ,Red
+ROW: Legend/Ident color | White, Black, yellow, Green
+ROW: Special Requirement | Carbon Printing on Push Button , Selective Gold & Nickel plating on Connecting Tabs
+ROW: Minimum copper thickness | 1 Oz (35 microns)
+ROW: Maximum copper thickness | 3 Oz (105 microns)
+ROW: Dedicated Electrical Testing (BBT) | Available
+ROW: PCB Cutting options | Routing , V groove , Punching
+ROW: Product Raw Material
+ROW: Single Sided | FR1,FR4, CEM1,CEM3, PP, Metal Clad
+ROW: Double Sided | FR4
+ROW: Board Thickness (in mm) | 0.4 , 0.8 ,1.0 , 1.2, 1.6 ,2.4 , 3.2

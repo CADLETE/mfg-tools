@@ -1,0 +1,473 @@
+{
+ "supplier": "as-r-circuits",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 33 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "products-flexible-pcb",
+     "quote": "SMT and thru hole assembly services."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided"
+   ],
+   "evidence": [
+    {
+     "src": "products-flexible-pcb",
+     "quote": "SMT and thru hole assembly services."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-015",
+   "value": "0201",
+   "evidence": [
+    {
+     "src": "products-flexible-pcb",
+     "quote": "Package sizes down to 0201 & .4mm pitch."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-016",
+   "selected": [
+    "0201 package supported"
+   ],
+   "evidence": [
+    {
+     "src": "products-flexible-pcb",
+     "quote": "Package sizes down to 0201 & .4mm pitch."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-029",
+   "selected": [
+    "Lead-free process (SAC305 or similar)"
+   ],
+   "evidence": [
+    {
+     "src": "products-double-layer-pcb",
+     "quote": "Surface finish of Solder leveling / Lead free hot air leveling / Chemical Tin / Chemical Gold."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-004",
+   "value": 1988,
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "ASC is a premier PCB manufacturing company established in 1988 and has a manufacturing facility in USA."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "REACH compliant"
+   ],
+   "evidence": [
+    {
+     "src": "reach-to-us",
+     "quote": "Reach to Us - AS&R Circuits India Pvt."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "technology-capabilities",
+     "quote": "ROW: Layer Counts | 1-12 Layers | 12-56 Layers"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-002",
+   "value": 12,
+   "evidence": [
+    {
+     "src": "technology-capabilities",
+     "quote": "ROW: Layer Counts | 1-12 Layers | 12-56 Layers"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-004",
+   "selected": [
+    "FR4 high Tg (170 C or above)",
+    "Halogen-free FR4"
+   ],
+   "evidence": [
+    {
+     "src": "products-digital",
+     "quote": "– FR-4, High Tg FR-4, Polyimide, Low loss / High-speed Materials."
+    },
+    {
+     "src": "technology-capabilities",
+     "quote": "ROW: Available Laminate Material | CEM-3, FR-4 (High TG,High CTI,Halogen Free,High Frequency), PET, Ceramic Base, Metal Core Flex cyanate Easter &"
+    },
+    {
+     "src": "technology-capabilities",
+     "quote": "ROW: Available Laminate Material | CEM-3, FR-4 (High TG,High CTI,Halogen Free,High Frequency), PET, Ceramic Base, Metal Core Flex cyanate Easter & Polyamide, All Rogers, Duroid,Arlon, Fantonic, Neltech & Special Materials"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Rogers / PTFE high-frequency laminates",
+    "Aluminium metal core PCB (MCPCB)",
+    "Polyimide flex PCB",
+    "Rigid-flex PCB",
+    "Ceramic PCB"
+   ],
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "ASC’s core strengths are RF / Microwave, Flex, Rigid-Flex, Metal-backed,Metal Core, High Speed Digital and"
+    },
+    {
+     "src": "about-us",
+     "quote": "ASC’s core strengths are RF / Microwave, Flex, Rigid-Flex, Metal-backed,Metal Core, High Speed Digital and HDI PCBs."
+    },
+    {
+     "src": "about-us",
+     "quote": "),RF/microwave, RF/microwave metal-backed, hybrid, flex, and rigid-flex PCBs for the medical, automotive,industrial, defense, and aerospace"
+    },
+    {
+     "src": "products-ceramic-pcb",
+     "quote": "Ceramic PCB"
+    },
+    {
+     "src": "technology-capabilities",
+     "quote": "ROW: Available Laminate Material | CEM-3, FR-4 (High TG,High CTI,Halogen Free,High Frequency), PET, Ceramic Base, Metal Core Flex cyanate Easter & Polyamide, All Rogers, Duroid,Arlon, Fantonic, Neltech & Special Materials"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-009",
+   "value": 640.0,
+   "evidence": [
+    {
+     "src": "technology-capabilities",
+     "quote": "ROW: Max. Panel Size | 508mm*640mm | 610mm*1400mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-010",
+   "value": 508.0,
+   "evidence": [
+    {
+     "src": "technology-capabilities",
+     "quote": "ROW: Max. Panel Size | 508mm*640mm | 610mm*1400mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-015",
+   "value": 0.4,
+   "evidence": [
+    {
+     "src": "technology-capabilities",
+     "quote": "ROW: Final Board Thickness | 0.4-3.2 mm | 0.2-7.0 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-016",
+   "value": 3.2,
+   "evidence": [
+    {
+     "src": "technology-capabilities",
+     "quote": "ROW: Final Board Thickness | 0.4-3.2 mm | 0.2-7.0 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-017",
+   "selected": [
+    "3.2 mm"
+   ],
+   "evidence": [
+    {
+     "src": "products-double-layer-pcb",
+     "quote": "Thickness of 0.2 to 3.2mm (with finish copper of 3 oz)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-020",
+   "selected": [
+    "0.5 oz",
+    "1 oz",
+    "2 oz",
+    "3 oz",
+    "4 oz"
+   ],
+   "evidence": [
+    {
+     "src": "technology-capabilities",
+     "quote": "ROW: Width/Space(Min) | Copper weight upto 0.5OZ | 0.06mm"
+    },
+    {
+     "src": "technology-capabilities",
+     "quote": "ROW: Copper weight upto 0.5-1OZ | 0.075mm"
+    },
+    {
+     "src": "products-single-layer-pcb",
+     "quote": "Thickness of 0.2 to 3.2mm (with finish copper of 2 oz)"
+    },
+    {
+     "src": "products-double-layer-pcb",
+     "quote": "Thickness of 0.2 to 3.2mm (with finish copper of 3 oz)"
+    },
+    {
+     "src": "technology-capabilities",
+     "quote": "ROW: Base Copper Thickness | 1/4 -2OZ | 1/4-2OZ for flex, 1/4-4OZ for rigid"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-022",
+   "value": 4.0,
+   "evidence": [
+    {
+     "src": "technology-capabilities",
+     "quote": "ROW: Base Copper Thickness | 1/4 -2OZ | 1/4-2OZ for flex, 1/4-4OZ for rigid"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-024",
+   "selected": [
+    "Controlled impedance",
+    "Gold fingers",
+    "Castellated holes (plated half-holes)",
+    "Plated edges"
+   ],
+   "evidence": [
+    {
+     "src": "products-digital",
+     "quote": "boards on a daily basis with blind / buried vias, controlled impedance, conductive and non-conductive via fill, edge plating and"
+    },
+    {
+     "src": "products-single-layer-pcb",
+     "quote": "dealing in single sided Nickel tab PCBs, Conductive carbon PCBs, and Gold finger PCBs and impendence Control board A single-layer or single-sided PCB"
+    },
+    {
+     "src": "products-digital",
+     "quote": "impedance, conductive and non-conductive via fill, edge plating and castellations."
+    },
+    {
+     "src": "products-digital",
+     "quote": "vias, controlled impedance, conductive and non-conductive via fill, edge plating and castellations."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-026",
+   "value": 0.076,
+   "evidence": [
+    {
+     "src": "technology-capabilities",
+     "quote": "ROW: Min. Line Width/Space | 3/3 mil | 3/ 2.5mil"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-027",
+   "value": 0.076,
+   "evidence": [
+    {
+     "src": "technology-capabilities",
+     "quote": "ROW: Min. Line Width/Space | 3/3 mil | 3/ 2.5mil"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-034",
+   "value": 0.1,
+   "evidence": [
+    {
+     "src": "technology-capabilities",
+     "quote": "ROW: Min. finished hole size | 0.2mm | 0.1mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-039",
+   "value": 10.0,
+   "evidence": [
+    {
+     "src": "technology-capabilities",
+     "quote": "ROW: Max Aspect Ratio | 10:1 | 30:1"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-050",
+   "selected": [
+    "Blind vias",
+    "Buried vias",
+    "Laser microvias"
+   ],
+   "evidence": [
+    {
+     "src": "products-digital",
+     "quote": "We manufacture boards on a daily basis with blind / buried vias, controlled impedance, conductive and non-conductive via fill, edge"
+    },
+    {
+     "src": "products-digital",
+     "quote": "We manufacture boards on a daily basis with blind / buried vias, controlled impedance, conductive and non-conductive via fill,"
+    },
+    {
+     "src": "about-us",
+     "quote": "Flex, Rigid-Flex, Metal-backed,Metal Core, High Speed Digital and HDI PCBs."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "HASL / lead-free",
+    "ENIG (immersion gold)",
+    "OSP",
+    "Immersion silver",
+    "Immersion tin",
+    "Hard gold (edge connectors)"
+   ],
+   "evidence": [
+    {
+     "src": "products-double-layer-pcb",
+     "quote": "Surface finish of Solder leveling / Lead free hot air leveling / Chemical Tin / Chemical Gold."
+    },
+    {
+     "src": "products-flexible-pcb",
+     "quote": "makes Flexible PCBs with Immersion Silver, Immersion gold and OSP."
+    },
+    {
+     "src": "products-rf-rigid-flex",
+     "quote": "Electro-less Nickel immersion gold, Tin Platting, Immersion Silver, Immersion Tin,OSP and Hard Gold."
+    },
+    {
+     "src": "products-rf-rigid-flex",
+     "quote": "gold, Tin Platting, Immersion Silver, Immersion Tin,OSP and Hard Gold."
+    },
+    {
+     "src": "technology-capabilities",
+     "quote": "ROW: Surface finish | HASL, LF-HASL, ENIG, Immersion Silver, Immersion Tin, OSP, Hard Gold"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-059",
+   "value": 0.12,
+   "evidence": [
+    {
+     "src": "technology-capabilities",
+     "quote": "ROW: Solder Mask Bridge(Min) | 0.20mm for coverly, 0.12mm for LPI"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-065",
+   "value": 0.1,
+   "evidence": [
+    {
+     "src": "technology-capabilities",
+     "quote": "ROW: Silkscreen Width/Space(Min) | 0.10mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-067",
+   "value": 10,
+   "evidence": [
+    {
+     "src": "technology-capabilities",
+     "quote": "ROW: Impedance Control | 10% ohm | 5% ohm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-001",
+   "selected": [
+    "Turnkey (you buy all components)"
+   ],
+   "evidence": [
+    {
+     "src": "design-services",
+     "quote": "skill set to handle a wide range of product applications, including turnkey: specific design service support, integration, product testing and"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

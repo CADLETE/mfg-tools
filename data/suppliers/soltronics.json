@@ -1,0 +1,213 @@
+{
+ "supplier": {
+  "id": "soltronics",
+  "name": "Soltronics",
+  "basis": "extracted",
+  "website": "https://www.soltronicsindia.com",
+  "comment": null,
+  "sources": {
+   "contact-us-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d27462907ccc6c47c6f4791d541e315ae2d7ebf3cbf01067efe41fad84682b5b",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://www.soltronicsindia.com/contact-us.html"
+   },
+   "enquiry-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bd1a9b2151ac8daceff9b4dc26c3bade169558f3d5e8d41858ffc4124ec552ce",
+    "status": 200,
+    "textLines": 3,
+    "url": "https://www.soltronicsindia.com/enquiry.html"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d4a40576e4f7886709ff6b06c8dbcf0b844ddd1a270289347159fc47530aa05c",
+    "status": 200,
+    "textLines": 43,
+    "url": "https://www.soltronicsindia.com"
+   },
+   "list-of-machinery-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e78a01d143855a242cfddec9343fae871781bb82d355fb79d10f58bae6495542",
+    "status": 200,
+    "textLines": 22,
+    "url": "https://www.soltronicsindia.com/list-of-machinery.html"
+   },
+   "profile-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5eb71cf449ba275d08e72414b5a169390a1c6f65eb49b96bae937cd214e4c293",
+    "status": 200,
+    "textLines": 63,
+    "url": "https://www.soltronicsindia.com/profile.html"
+   },
+   "quality-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "767c2e4b51f2aab7da0fd608099c6cb24fcb08e92e49c2df9f0107ac50fbdb04",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://www.soltronicsindia.com/quality.html"
+   },
+   "services-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9eb45cbd95c30c73054dfdd14f7a5c6cd662ca60abbecd2712b84ebcbdf76530",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://www.soltronicsindia.com/services.html"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "Through-hole (THT) assembly",
+   "Mixed SMT + THT",
+   "Wave soldering",
+   "BGA assembly"
+  ],
+  "ASM-015": "01005",
+  "ASM-016": [
+   "01005 package supported",
+   "QFN / DFN",
+   "QFP / TQFP / LQFP",
+   "PoP (package on package) / CSP / WLCSP"
+  ],
+  "ASM-029": [
+   "Lead-free process (SAC305 or similar)"
+  ],
+  "ASM-031": [
+   "ESD-controlled production area"
+  ],
+  "ASM-032": [
+   "Glue / adhesive dispensing"
+  ],
+  "CO-021": [
+   "ISO 9001",
+   "RoHS compliant process"
+  ],
+  "QA-002": [
+   "Automated optical inspection (AOI)"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "A flat hierarchy, expert knowledge in the electronics PCB assembly business, state-of-the-art technologies and traditional values such"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "we provide development and prototyping, SMT & THT assembly, cable & device assembly, materials management, and"
+    },
+    {
+     "src": "list-of-machinery-html",
+     "quote": "ROW: 3 | Dual Wave Soldering Machine ( Non-ROHS) WSM-300 | 1 |"
+    },
+    {
+     "src": "services-html",
+     "quote": "includes the latest component spectrum from 01005 to QFP,QFN,BGA, BGA, µBGA, CSP and flip-chip and many more."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services-html",
+     "quote": "SMT placement includes the latest component spectrum from 01005 to QFP,QFN,BGA, BGA, µBGA, CSP and flip-chip and many more."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services-html",
+     "quote": "SMT placement includes the latest component spectrum from 01005 to QFP,QFN,BGA, BGA, µBGA, CSP and flip-chip and many more."
+    },
+    {
+     "src": "services-html",
+     "quote": "placement includes the latest component spectrum from 01005 to QFP,QFN,BGA, BGA, µBGA, CSP and flip-chip and many more."
+    },
+    {
+     "src": "services-html",
+     "quote": "the latest component spectrum from 01005 to QFP,QFN,BGA, BGA, µBGA, CSP and flip-chip and many more."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-029": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "list-of-machinery-html",
+     "quote": "ROW: 4 | Lead Free Dual waveSoldering Machine (ROHS) WSM - 300 | 1 |"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-031": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "profile-html",
+     "quote": "ESD compliant machining."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "list-of-machinery-html",
+     "quote": "ROW: 10 | SMT Glue Dispenser | 2 |"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "profile-html",
+     "quote": "The quality management systems ISO 9001 support us in our daily endeavour to improve processes and"
+    },
+    {
+     "src": "list-of-machinery-html",
+     "quote": "ROW: 3 | Dual Wave Soldering Machine ( Non-ROHS) WSM-300 | 1 |"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "quality-html",
+     "quote": "At your request, we can also perform AOI tests, BGA inspections, high-voltage and function tests by"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

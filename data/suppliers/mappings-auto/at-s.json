@@ -1,0 +1,397 @@
+{
+ "supplier": "at-s",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 204 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "en-service-simulation-2",
+     "quote": "conclusions on the reliability of vias and solder connections of a PCBA, which ultimately leads to a more reliable product."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided"
+   ],
+   "evidence": [
+    {
+     "src": "en-technologies-power-packaging-2",
+     "quote": "can increase power density by up to 40 percent compared to surface-mounted circuits."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-031",
+   "selected": [
+    "ESD-controlled production area"
+   ],
+   "evidence": [
+    {
+     "src": "en-company-certifications-2",
+     "quote": "ANSI ESD S20.20"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "MCU programming / firmware flashing",
+    "Serial number / label marking"
+   ],
+   "evidence": [
+    {
+     "src": "en-flexible-and-smart-industrial-robots-are-revolutionizing-production-2",
+     "quote": "Traditional metal arms that follow a rigid programming are extremely dangerous for people and are therefore operated in"
+    },
+    {
+     "src": "lieferanten",
+     "quote": "Barcodelabel"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "ISO 9001",
+    "IATF 16949 (automotive)",
+    "ISO 13485 (medical)",
+    "ISO 14001 (environment)",
+    "ISO / IEC 27001 (information security)",
+    "RoHS compliant process",
+    "REACH compliant"
+   ],
+   "evidence": [
+    {
+     "src": "en-company-certifications-2",
+     "quote": "All AT&S plants are ISO 9001:2015 certified."
+    },
+    {
+     "src": "en-company-certifications-2",
+     "quote": "IATF 16949:2016"
+    },
+    {
+     "src": "en-company-certifications-2",
+     "quote": "ISO 13485:2016"
+    },
+    {
+     "src": "en-company-certifications-2",
+     "quote": "All AT&S plants are ISO 14001:2015 and ISO 45001:2018 certified."
+    },
+    {
+     "src": "en-company-certifications-2",
+     "quote": "ISO/IEC 27001:2022"
+    },
+    {
+     "src": "innovation",
+     "quote": "nutzen wir unsere Expertise, um unseren Bedarf nach Rohstoffen und Energie möglichst gering zu halten und gleichzeitig die"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 2,
+   "evidence": [
+    {
+     "src": "en-products-flexible-and-rigid-flex-printed-circuit-boards-2",
+     "quote": "ROW: Layer Count | 2 layers to 10 layers"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-002",
+   "value": 6,
+   "evidence": [
+    {
+     "src": "en-products-flexible-and-rigid-flex-printed-circuit-boards-2",
+     "quote": "ROW: Layer Count | up to 6 layers in flex region"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-004",
+   "selected": [
+    "Halogen-free FR4"
+   ],
+   "evidence": [
+    {
+     "src": "en-products-flexible-and-rigid-flex-printed-circuit-boards-2",
+     "quote": "Halogen-free base material (medium Tg) and polyimide"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Aluminium metal core PCB (MCPCB)",
+    "Polyimide flex PCB",
+    "Rigid-flex PCB"
+   ],
+   "evidence": [
+    {
+     "src": "en-products-double-sided-printed-circuit-boards-2",
+     "quote": "Metal cores or copper inlays can enhance heat dissipation for applications"
+    },
+    {
+     "src": "en-products-flexible-and-rigid-flex-printed-circuit-boards-2",
+     "quote": "Flexible circuits can free up more surface area for memory chips and other components."
+    },
+    {
+     "src": "en-products-2",
+     "quote": "Flexible and rigid-flex printed circuit boards"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-009",
+   "value": 10.0,
+   "evidence": [
+    {
+     "src": "en-products-thermally-enhanced-printed-circuit-boards-2",
+     "quote": "ROW: Inlay Dimensions | min. 10 x 10 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-010",
+   "value": 10.0,
+   "evidence": [
+    {
+     "src": "en-products-thermally-enhanced-printed-circuit-boards-2",
+     "quote": "ROW: Inlay Dimensions | min. 10 x 10 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-015",
+   "value": 70.0,
+   "evidence": [
+    {
+     "src": "en-products-flexible-and-rigid-flex-printed-circuit-boards-2",
+     "quote": "ROW: PCB Thickness | 70 – 2400 µm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-016",
+   "value": 2400.0,
+   "evidence": [
+    {
+     "src": "en-products-flexible-and-rigid-flex-printed-circuit-boards-2",
+     "quote": "ROW: PCB Thickness | 70 – 2400 µm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-017",
+   "selected": [
+    "1.6 mm"
+   ],
+   "evidence": [
+    {
+     "src": "en-products-thermally-enhanced-printed-circuit-boards-2",
+     "quote": "ROW: PCB Thickness | Aluminium: 1 or 1.6 mm Copper: 1 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-024",
+   "selected": [
+    "Controlled impedance"
+   ],
+   "evidence": [
+    {
+     "src": "en-ats-empowers-high-speed-optical-module-pcb-manufacturing",
+     "quote": "In addition, the mSAP process improves graphical accuracy and reduces impedance fluctuations."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-026",
+   "value": 0.075,
+   "evidence": [
+    {
+     "src": "en-products-flexible-and-rigid-flex-printed-circuit-boards-2",
+     "quote": "ROW: Min. Line/Spacing | 75/75 µm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-027",
+   "value": 0.075,
+   "evidence": [
+    {
+     "src": "en-products-flexible-and-rigid-flex-printed-circuit-boards-2",
+     "quote": "ROW: Min. Line/Spacing | 75/75 µm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-034",
+   "value": 0.15,
+   "evidence": [
+    {
+     "src": "en-products-flexible-and-rigid-flex-printed-circuit-boards-2",
+     "quote": "ROW: Smallest Drill | 0.15 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-049",
+   "selected": [
+    "Copper-filled vias"
+   ],
+   "evidence": [
+    {
+     "src": "en-glass-core-substrates-from-rd-breakthrough-to-platform-technology",
+     "quote": "Metallization can involve full copper fill or sidewall plating with dielectric infill, each with distinct"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-050",
+   "selected": [
+    "Blind vias",
+    "Buried vias",
+    "Laser microvias"
+   ],
+   "evidence": [
+    {
+     "src": "en-ats-empowers-high-speed-optical-module-pcb-manufacturing",
+     "quote": "(High-Density Interconnect) and the stacking of laser blind vias with mechanical buried vias (FV2) meets the requirements of"
+    },
+    {
+     "src": "en-ats-empowers-high-speed-optical-module-pcb-manufacturing",
+     "quote": "Interconnect) and the stacking of laser blind vias with mechanical buried vias (FV2) meets the requirements of different optical module"
+    },
+    {
+     "src": "en-ats-empowers-high-speed-optical-module-pcb-manufacturing",
+     "quote": "Support for arbitrary-level HDI"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-090",
+   "selected": [
+    "100% electrical test (flying probe or fixture)",
+    "Microsection report on request"
+   ],
+   "evidence": [
+    {
+     "src": "innovation",
+     "quote": "können beispielsweise Prototypen schneller entwickelt und getestet werden, was den Innovationszyklus erheblich verkürzt."
+    },
+    {
+     "src": "en-technologies-msap-2",
+     "quote": "counterparts) mSAP conducting paths do not require triangular cross sections."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-096",
+   "selected": [
+    "IATF 16949",
+    "ISO 13485"
+   ],
+   "evidence": [
+    {
+     "src": "en-company-certifications-2",
+     "quote": "IATF 16949:2016"
+    },
+    {
+     "src": "en-company-certifications-2",
+     "quote": "ISO 13485:2016"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Burn-in / thermal cycling"
+   ],
+   "evidence": [
+    {
+     "src": "en-glass-core-substrates-from-rd-breakthrough-to-platform-technology",
+     "quote": "reducing thermomechanical stress and warpage during assembly and thermal cycling."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-003",
+   "selected": [
+    "8D / corrective action report on every defect"
+   ],
+   "evidence": [
+    {
+     "src": "lieferanten",
+     "quote": "Anleitung für Lieferanten \"Wie wird der neue Lieferanten 8D Report korrekt ausgefüllt\""
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-001",
+   "selected": [
+    "Turnkey (you buy all components)"
+   ],
+   "evidence": [
+    {
+     "src": "en-service-2",
+     "quote": "Turnkey Solutions"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

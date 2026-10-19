@@ -1,0 +1,174 @@
+{
+ "supplier": {
+  "id": "caelum-electronics",
+  "name": "Caelum Electronics",
+  "basis": "extracted",
+  "website": "https://www.caelumelectronics.co.in",
+  "comment": null,
+  "sources": {
+   "about-us-php": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "272d2b73d777124831c0558055f4444dd7e470865b5b65c994928d935a4bca3a",
+    "status": 200,
+    "textLines": 28,
+    "url": "https://www.caelumelectronics.co.in/about_us.php"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e3fc87ee23bb2d9901bdc369177a42485589180c8ed69f016254edb9f236d01a",
+    "status": 200,
+    "textLines": 39,
+    "url": "https://www.caelumelectronics.co.in"
+   },
+   "product-php": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "61c38c49133699f46f45d29790a5a75102dde813517e1c8a00ff3689932a26e3",
+    "status": 200,
+    "textLines": 30,
+    "url": "https://www.caelumelectronics.co.in/product.php"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "Wave soldering"
+  ],
+  "CO-004": 2018,
+  "CO-021": [
+   "RoHS compliant process"
+  ],
+  "FAB-001": 1,
+  "FAB-002": 12,
+  "FAB-005": [
+   "Rogers / PTFE high-frequency laminates",
+   "Aluminium metal core PCB (MCPCB)",
+   "Polyimide flex PCB"
+  ],
+  "FAB-050": [
+   "Blind vias",
+   "Buried vias"
+  ],
+  "FAB-055": [
+   "HASL / lead-free",
+   "ENIG (immersion gold)",
+   "Immersion tin"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us-php",
+     "quote": "order quantity and services include PCB design, PCB fabrication and PCB assembly."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Wave Soldering"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us-php",
+     "quote": "Caelum Electronics was established in the year 2018 in Vadodara as printed circuit board manufacturers."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "product-php",
+     "quote": "HASL/Lead Free HASL (ROHS)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us-php",
+     "quote": "Our product range includes single sided, double sided, multi-layer, as metal clad and aluminium are same"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "product-php",
+     "quote": "quality customised PCBs and supply PCBs ranging from single sided to 12 layers boards."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "product-php",
+     "quote": "High Frequency PCBs"
+    },
+    {
+     "src": "about-us-php",
+     "quote": "product range includes single sided, double sided, multi-layer, as metal clad and aluminium are same blind buried vias, Aluminium PCBs."
+    },
+    {
+     "src": "product-php",
+     "quote": "Flexible PCBs"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-050": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us-php",
+     "quote": "double sided, multi-layer, as metal clad and aluminium are same blind buried vias, Aluminium PCBs."
+    },
+    {
+     "src": "about-us-php",
+     "quote": "sided, multi-layer, as metal clad and aluminium are same blind buried vias, Aluminium PCBs."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "product-php",
+     "quote": "HASL/Lead Free HASL (ROHS)"
+    },
+    {
+     "src": "product-php",
+     "quote": "Immersion Gold (ROHS)"
+    },
+    {
+     "src": "product-php",
+     "quote": "Immersion Tin"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

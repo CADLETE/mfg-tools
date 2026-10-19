@@ -1,0 +1,308 @@
+{
+ "supplier": {
+  "id": "tekpa-designs",
+  "name": "Tekpa Designs",
+  "basis": "extracted",
+  "website": "https://tekpadesigns.in",
+  "comment": null,
+  "sources": {
+   "about-php": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "407628a7d969f61682d936d81ac5b11e7542674a20e5ffe30a2bb7492223cef5",
+    "status": 200,
+    "textLines": 28,
+    "url": "https://tekpadesigns.in/about.php"
+   },
+   "assembly-php": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f9073d33a337284cbf13ec44ae0ca727faaa118cad219d35022484d7e5361014",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://tekpadesigns.in/assembly.php"
+   },
+   "capabilities-php": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e600d0294217df68c7353f0e602e77791b9ad65a235bd3809bf6e217f74cd9aa",
+    "status": 200,
+    "textLines": 20,
+    "url": "https://tekpadesigns.in/capabilities.php"
+   },
+   "components-php": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "840e4dea2be501f79750046424741b904cbf5a06d9dd91415780599fc1d984e0",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://tekpadesigns.in/components.php"
+   },
+   "contact-php": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fecc04fff6548d2c7cc7384b138caa5c93e1c13b21c44a4e75b1a0bbe26fab22",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://tekpadesigns.in/contact.php"
+   },
+   "fabrication-php": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8bc751ac59d922fbf7172019207085ee098e3959b96451b3c768d208037f6bb9",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://tekpadesigns.in/fabrication.php"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "48205b3e4a6efc3c10cebb1801d33ea3699a14707a253679f691dac7ff33a061",
+    "status": 200,
+    "textLines": 89,
+    "url": "https://tekpadesigns.in"
+   },
+   "industries-php": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9e976b64009e6ecce8a01b659fe8b05cc3864c092297de3f2644c0d220b246ff",
+    "status": 200,
+    "textLines": 31,
+    "url": "https://tekpadesigns.in/industries.php"
+   },
+   "pcbdesign-php": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a9e9a82c40c76a31ba2e9d914dd2995805dfff2db18f6ca7af9a68658bd0f5a5",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://tekpadesigns.in/pcbdesign.php"
+   },
+   "pcbservices-php": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "c772488a72656a9f0650b67a7eda3e1f7a7a626998b79447fc33f28a61427b11",
+    "status": 200,
+    "textLines": 112,
+    "url": "https://tekpadesigns.in/pcbservices.php"
+   },
+   "quality-php": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "45869b82ad4b68fa79e53449fa20b4ef6677311d05d0630d86011bfc4417044e",
+    "status": 200,
+    "textLines": 21,
+    "url": "https://tekpadesigns.in/quality.php"
+   },
+   "resources-php": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ca9992ae0b8e0462dc69c4cc1286533d7193b1eca78b288f26d59eee605e3d5a",
+    "status": 200,
+    "textLines": 19,
+    "url": "https://tekpadesigns.in/resources.php"
+   },
+   "stencil-php": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d6c7357333370a2f1b3f640b275a71e57e79eb38c94488f35d04124ec555b52e",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://tekpadesigns.in/stencil.php"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "Through-hole (THT) assembly",
+   "Mixed SMT + THT",
+   "BGA assembly"
+  ],
+  "ASM-032": [
+   "Box build / enclosure and cable harness integration"
+  ],
+  "ASM-035": [
+   "Custom / branded packaging"
+  ],
+  "CO-004": 2022,
+  "CO-021": [
+   "RoHS compliant process"
+  ],
+  "FAB-001": 1,
+  "FAB-005": [
+   "Polyimide flex PCB"
+  ],
+  "FAB-050": [
+   "Laser microvias"
+  ],
+  "FAB-055": [
+   "HASL / leaded",
+   "HASL / lead-free",
+   "ENIG (immersion gold)",
+   "OSP",
+   "Immersion tin"
+  ],
+  "NRE-012": [
+   "Laser-cut stainless steel stencil",
+   "Framed stencil",
+   "Frameless stencil"
+  ],
+  "QA-002": [
+   "Functional test (FCT)"
+  ],
+  "SRC-001": [
+   "Turnkey (you buy all components)"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "assembly-php",
+     "quote": "Complete PCB Assembly Solutions"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "assembly-php",
+     "quote": "Using advanced SMT (Surface Mount Technology) and Through-Hole (THT) assembly"
+    },
+    {
+     "src": "assembly-php",
+     "quote": "Using advanced SMT (Surface Mount Technology) and Through-Hole (THT) assembly processes, we ensure precise component placement,"
+    },
+    {
+     "src": "assembly-php",
+     "quote": "Mixed Technology PCB Assembly"
+    },
+    {
+     "src": "assembly-php",
+     "quote": "BGA & Fine Pitch Component Assembly"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "assembly-php",
+     "quote": "Box Build Assembly"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-035": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Custom Package Creation"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Founded in 2022, TEKPA DESIGNS - Home for All PCB Solution has rapidly established"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "fabrication-php",
+     "quote": "RoHS Compliant Manufacturing"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "fabrication-php",
+     "quote": "Whether you need single-sided, double-sided, or multi-layer PCBs, our fabrication solutions are"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "fabrication-php",
+     "quote": "FR-4, Aluminium & Flexible PCBs"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-050": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "HDI PCB Layout"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "fabrication-php",
+     "quote": "Surface Finish Options (HASL, ENIG, OSP, Immersion Tin)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "NRE-012": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "stencil-php",
+     "quote": "Our laser-cut stainless steel stencils are manufactured with exceptional"
+    },
+    {
+     "src": "stencil-php",
+     "quote": "Framed & Frameless Stencils"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "assembly-php",
+     "quote": "Functional Testing & Inspection"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-php",
+     "quote": "Besides turnkey projects, we can also design and supply single conveyors, Bag"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

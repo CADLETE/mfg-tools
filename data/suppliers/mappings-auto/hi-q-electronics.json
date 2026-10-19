@@ -1,0 +1,62 @@
+{
+ "supplier": "hi-q-electronics",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 4 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "CO-021",
+   "selected": [
+    "REACH compliant"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Send us your specification for a bare-board manufacturing quote, or reach the team directly."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-050",
+   "selected": [
+    "Laser microvias"
+   ],
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "every bare-board PCB technology we manufacture — from multilayer and HDI to high-frequency and heavy-copper builds."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-090",
+   "selected": [
+    "100% electrical test (flying probe or fixture)"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "surface finishing, every board passes structured inspection — AOI, electrical test and dimensional verification — before it leaves the floor."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Automated optical inspection (AOI)"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "and surface finishing, every board passes structured inspection — AOI, electrical test and dimensional verification — before it leaves the"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

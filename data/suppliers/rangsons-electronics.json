@@ -1,0 +1,37 @@
+{
+ "supplier": {
+  "id": "rangsons-electronics",
+  "name": "Rangsons Electronics Pvt Ltd",
+  "basis": "extracted",
+  "website": "https://rangsons.com",
+  "comment": null,
+  "sources": {
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0c6ba5a1e521c545d7eb3685d88679bce118799c83c73f67455505952736e434",
+    "status": 200,
+    "textLines": 54,
+    "url": "http://rangsons.com/"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "CO-021": [
+   "REACH compliant"
+  ]
+ },
+ "detail": {
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "learning to speak a foreign language is now within everyone’s reach."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

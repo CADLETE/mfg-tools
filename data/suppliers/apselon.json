@@ -1,0 +1,104 @@
+{
+ "supplier": {
+  "id": "apselon",
+  "name": "Apselon Technology Pvt Ltd",
+  "basis": "extracted",
+  "website": "https://www.apselon.in",
+  "comment": null,
+  "sources": {
+   "about": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "026876232de6b9dbd5b6c40521181aa6a12765ac6a95b03b1658b1507fe1b35c",
+    "status": 200,
+    "textLines": 26,
+    "url": "https://www.apselon.in/about"
+   },
+   "capabilities": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "56527f1266b803e89b55710ffaa65b6a961e0a2848df0c62366772b34a2b522e",
+    "status": 200,
+    "textLines": 24,
+    "url": "https://www.apselon.in/capabilities"
+   },
+   "contact": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ac5d19d6b1ff7adeb4ebc9bdbe886df61e198ded205f88a066f14c4c4f074df8",
+    "status": 200,
+    "textLines": 14,
+    "url": "https://www.apselon.in/contact"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8676f66552fe176fb779231fe0a4e96936c4bb6d0aabcd1a5b3b5f4dfd84a09d",
+    "status": 200,
+    "textLines": 81,
+    "url": "https://www.apselon.in"
+   },
+   "products-double-side-pcb": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "51f35ef5da48a9d6ac4e08f0d972f40025043efa5767ec78111e5c4ddddb2a77",
+    "status": 200,
+    "textLines": 34,
+    "url": "https://www.apselon.in/products/double-side-pcb"
+   },
+   "products-multi-layer-pcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "567fc8b9ae71d41878d6de7579fec4ef29530d60c92cf9c31f532f7c319f3069",
+    "status": 200,
+    "textLines": 15,
+    "url": "https://www.apselon.in/products/multi-layer-pcb"
+   },
+   "products-single-side-pcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "421f11c854db9188787ec40118370f6aa15f2caf7f0db8bcbff53a37403db037",
+    "status": 200,
+    "textLines": 14,
+    "url": "https://www.apselon.in/products/single-side-pcb"
+   },
+   "products": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f78a665a3cfbd26bba46dabf45c20a8f3cd3bf3ca314d195cac3a38f43e1ea77",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://www.apselon.in/products"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "CO-004": 2021,
+  "CO-021": [
+   "REACH compliant"
+  ]
+ },
+ "detail": {
+  "CO-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "Founded in 2021, Apselon has rapidly grown into a symbol of precision engineering"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "contact",
+     "quote": "Reach out to us with your questions or for a quote."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

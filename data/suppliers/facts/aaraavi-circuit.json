@@ -1,0 +1,120 @@
+{
+ "rows": [
+  {
+   "label": "Minimum conductor width",
+   "value": "6 mils(0.15 mm)",
+   "src": "pcb-capabilities-html",
+   "line": "ROW: Minimum conductor width | 6 mils(0.15 mm)"
+  },
+  {
+   "label": "Minimum conductor Spacing/Air gap",
+   "value": "6 mils(0.15 mm)",
+   "src": "pcb-capabilities-html",
+   "line": "ROW: Minimum conductor Spacing/Air gap | 6 mils(0.15 mm)"
+  },
+  {
+   "label": "Minimum Plated hole size",
+   "value": "16 mils(0.4mm)",
+   "src": "pcb-capabilities-html",
+   "line": "ROW: Minimum Plated hole size | 16 mils(0.4mm)"
+  },
+  {
+   "label": "Maximum Plated hole size",
+   "value": "240 mils(6mm)",
+   "src": "pcb-capabilities-html",
+   "line": "ROW: Maximum Plated hole size | 240 mils(6mm)"
+  },
+  {
+   "label": "Maximum board size",
+   "value": "300 mm x 350 mm",
+   "src": "pcb-capabilities-html",
+   "line": "ROW: Maximum board size | 300 mm x 350 mm"
+  },
+  {
+   "label": "Maximum number of layers",
+   "value": "2",
+   "src": "pcb-capabilities-html",
+   "line": "ROW: Maximum number of layers | 2"
+  },
+  {
+   "label": "Minimum copper thickness",
+   "value": "1 Oz (35 microns)",
+   "src": "pcb-capabilities-html",
+   "line": "ROW: Minimum copper thickness | 1 Oz (35 microns)"
+  },
+  {
+   "label": "Maximum copper thickness",
+   "value": "3 Oz (105 microns)",
+   "src": "pcb-capabilities-html",
+   "line": "ROW: Maximum copper thickness | 3 Oz (105 microns)"
+  },
+  {
+   "label": "Dedicated Electrical Testing (BBT)",
+   "value": "Available",
+   "src": "pcb-capabilities-html",
+   "line": "ROW: Dedicated Electrical Testing (BBT) | Available"
+  },
+  {
+   "label": "PCB Cutting options",
+   "value": "Routing , V groove , Punching",
+   "src": "pcb-capabilities-html",
+   "line": "ROW: PCB Cutting options | Routing , V groove , Punching"
+  },
+  {
+   "label": "Single Sided",
+   "value": "HAL, Lacquer",
+   "src": "pcb-capabilities-html",
+   "line": "ROW: Single Sided | HAL, Lacquer"
+  },
+  {
+   "label": "Double Sided",
+   "value": "HAL, TIN , Electroplated Gold & Nickel",
+   "src": "pcb-capabilities-html",
+   "line": "ROW: Double Sided | HAL, TIN , Electroplated Gold & Nickel"
+  },
+  {
+   "label": "Solder Mask Finish",
+   "value": "PISM, Liquid Solder Mask",
+   "src": "pcb-capabilities-html",
+   "line": "ROW: Solder Mask Finish | PISM, Liquid Solder Mask"
+  },
+  {
+   "label": "Solder Mask color",
+   "value": "Green, White, Black, Blue ,Red",
+   "src": "pcb-capabilities-html",
+   "line": "ROW: Solder Mask color | Green, White, Black, Blue ,Red"
+  },
+  {
+   "label": "Legend/Ident color",
+   "value": "White, Black, yellow, Green",
+   "src": "pcb-capabilities-html",
+   "line": "ROW: Legend/Ident color | White, Black, yellow, Green"
+  },
+  {
+   "label": "Special Requirement",
+   "value": "Carbon Printing on Push Button , Selective Gold & Nickel plating on Connecting Tabs",
+   "src": "pcb-capabilities-html",
+   "line": "ROW: Special Requirement | Carbon Printing on Push Button , Selective Gold & Nickel plating on Connecting Tabs"
+  },
+  {
+   "label": "Single Sided",
+   "value": "FR1,FR4, CEM1,CEM3, PP, Metal Clad",
+   "src": "pcb-capabilities-html",
+   "line": "ROW: Single Sided | FR1,FR4, CEM1,CEM3, PP, Metal Clad"
+  },
+  {
+   "label": "Double Sided",
+   "value": "FR4",
+   "src": "pcb-capabilities-html",
+   "line": "ROW: Double Sided | FR4"
+  },
+  {
+   "label": "Board Thickness (in mm)",
+   "value": "0.4 , 0.8 ,1.0 , 1.2, 1.6 ,2.4 , 3.2",
+   "src": "pcb-capabilities-html",
+   "line": "ROW: Board Thickness (in mm) | 0.4 , 0.8 ,1.0 , 1.2, 1.6 ,2.4 , 3.2"
+  }
+ ],
+ "statements": [],
+ "equipment": []
+}

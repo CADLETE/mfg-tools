@@ -1,0 +1,36 @@
+SOURCE: https://www.rutav.in/product-services/embedded-iot-solutions/solar-tracker-2/
+FETCHED: 2026-10-18
+
+Skip to content
+Increase in energy production*
+Up to
+36
+%
+sensitivity in rotation*
+0
+°
+Installations*
+2,278
++
+Salient Features:Easy Operation, Simple configuration, high accuracyBuilt in astronomical timer25 to 40% increase in energy productionExperience of 2500+ suppliesSingle axis movementOur own mechanical structure solution including design and developmentOur structure can withstand the wind speed up to 150 km/hr
+Applications:Solar Roof top systemsSolar Power plants
+We provide Mechanical structure as well as Electronic Controller Unit.We also provide consultancy and training in EPC.
+Solar Tracker
+Description:Maximum Solar Energy can be produced through Solar Panels if the rays of the sun fall directly on the solar panel i.e. perpendicular to the solar panel. In our conventional installation of solar panels this can be achieved only in the noon time. So there is a daily loss of energy produced in the conventional installation. If we use a Solar tracking system, then it is possible to move the solar panels in the direction of the sun throughout the day. So the solar energy produced will be higher. The increase in energy production can range from 25 to 40 % depending upon type of solar panels used and geography.RES offers the solution for the above. It is a standalone system with built in astronomical timer. The system captures Latitude, longitude, date and time of the place of installation. According to that data, solar panel will be moved by the motor by a certain angle such that the solar panel is perpendicular to the rays of the sun. The movement Is given to the solar panel structure using a motor and actuator mechanism.Working:Initially the solar panels are kept horizontal. i.e. at zero deg. Using RTC the date of each day is taken as input. Based on the date, the sunrise and sunset time is calculated of the particular place whose latitude and longitude is programmed in the solar tracker system. At sunrise the Solar panels will be moved towards the sun at -45 deg. The difference between Sunrise and Sunset time is calculated and divided by 45 equal intervals. At the end of each interval time the panels will move by 1 deg towards west and at the end of 45 intervals the panels will reach +45 deg facing the sun in the west. After the reaching +45 deg the panels will be again lined up horizontally at 0 deg and throughout the night the panels will remain at 0 deg. Again on the next date this process will repeat automatically. On each solar panel structure an inclinometer sensor is mounted which gives the correct feedback of solar panel angle.system
+Inclinometer Sensor Specifications:
+10253050100 entries per pageSearch:
+ROW: PARAMETERS | SPECIFICATIONS
+ROW: SUPPLY VOLTAGE | 5Vac
+ROW: REVERSE POLARITY PROTECTION | Yes
+ROW: MEASURING ACCELERATION SCALE | 2G/+-4G/6G/8G/16G DYNAMICALLY SELECTABLE
+ROW: OUTPUT DATA RATE | 3.125HZ TO 1.6KHZ
+ROW: HARDWARE INTERFACE | I2C/RS485
+ROW: SENSITIVITY CHANGE | PER DEGREE
+ROW: OPERATING TEMPERATURE | -40 TO 85 °C
+ROW: I2C CLOCK FREQUENCY | 400kHZ MAX
+ROW: ACCELLEROMETER TYPE | 3 AXIS
+ROW: AMBIENT TEMPERATURE | 0 TO 60 °C
+Showing 1 to 10 of 10 entries
+Quote Request Form
+Scroll to Top
+WhatsApp us

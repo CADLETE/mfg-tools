@@ -1,0 +1,22 @@
+SOURCE: https://www.lioncircuits.com/faq/pcb-fab/why-should-the-annular-ring-be-0_15-for-via-holes-and-the-via-holes-be-a-minimum-of-0_4-mm
+FETCHED: 2026-10-18
+
+Why Annular Rings Should Be 0.15 & Via Holes 0.4 mm Minimum?
+News: SuperRush now available for our Make in India service (Standard service). Your boards made and dispacthed in 2 days, starting at just ₹2000*
+Try SuperRush
+Why should the annular ring be 0.15 for via holes and the via holes be a minimum of 0.4 mm?
+Via holes are drilled on the layers of a
+multilayer PCB
+to establish an electrical connection between the layers. The Annular Ring is the area (area of the copper pad) that surrounds the drilled and finished via. These annular rings establish a good connection between the vias and the copper trace.
+This dimension is recommended because the plating on the holes has to be done properly. This is the minimum required dimension. However, it is better if it is more than a 0.15 mm(6mil) gap for via holes.
+An Annular Ring Width = (diameter of the pad - diameter of the hole) / 2
+The quality of the plating on the holes will be better if the via holes dimension is 0.4 mm.
+The image below shows the exact dimension of the via hole and the annular ring,
+Other Categories
+General
+PCB Fabrication
+PCB Assembly
+Component Sourcing
+Order Related
+Pricing and Payment
+Shipment and Delivery

@@ -1,0 +1,480 @@
+{
+ "rows": [
+  {
+   "label": "Question",
+   "value": "Answer",
+   "src": "faq-html",
+   "line": "ROW: Question | Answer"
+  },
+  {
+   "label": "What is Teqtis?",
+   "value": "Teqtis is a leading professional PCB Engineering and software service provider in the PCB industry, with expertise in design, component procurement, bare board fabrication & assembly, and tailor-made express services. Comprehensive enclosures and soldering solutions are also available.",
+   "src": "faq-html",
+   "line": "ROW: What is Teqtis? | Teqtis is a leading professional PCB Engineering and software service provider in the PCB industry, with expertise in design, component procurement, bare board fabrication & assembly, and tailor-made express services. Comprehensive enclosures and soldering solutions are also available."
+  },
+  {
+   "label": "Where is your office setup?",
+   "value": "R&D in a state-of-the-art facility located in Chennai, Tamilnadu, India.",
+   "src": "faq-html",
+   "line": "ROW: Where is your office setup? | R&D in a state-of-the-art facility located in Chennai, Tamilnadu, India."
+  },
+  {
+   "label": "Can I visit the Teqtis premises?",
+   "value": "Yes, we welcome visitors to our Chennai premises interested in our R&D process.",
+   "src": "faq-html",
+   "line": "ROW: Can I visit the Teqtis premises? | Yes, we welcome visitors to our Chennai premises interested in our R&D process."
+  },
+  {
+   "label": "What are your business hours?",
+   "value": "Monday to Friday, 09:30 AM to 06:30 PM.",
+   "src": "faq-html",
+   "line": "ROW: What are your business hours? | Monday to Friday, 09:30 AM to 06:30 PM."
+  },
+  {
+   "label": "What services do you offer?",
+   "value": "Hardware Design, PCB Layout, Firmware Development, PCB Fabrication, PCB Assembly, Components Sourcing, Enclosure, Software Development.",
+   "src": "faq-html",
+   "line": "ROW: What services do you offer? | Hardware Design, PCB Layout, Firmware Development, PCB Fabrication, PCB Assembly, Components Sourcing, Enclosure, Software Development."
+  },
+  {
+   "label": "Why should I choose Teqtis?",
+   "value": "A comprehensive, tailored range of quality solutions from a single platform. Our experienced team helps you navigate our value chain.",
+   "src": "faq-html",
+   "line": "ROW: Why should I choose Teqtis? | A comprehensive, tailored range of quality solutions from a single platform. Our experienced team helps you navigate our value chain."
+  },
+  {
+   "label": "How long have you been in business?",
+   "value": "We have been producing value for our customers worldwide for the last 5 years.",
+   "src": "faq-html",
+   "line": "ROW: How long have you been in business? | We have been producing value for our customers worldwide for the last 5 years."
+  },
+  {
+   "label": "Do you have any certifications or licenses?",
+   "value": "ISO 9001:2015, MSME, Startup India.",
+   "src": "faq-html",
+   "line": "ROW: Do you have any certifications or licenses? | ISO 9001:2015, MSME, Startup India."
+  },
+  {
+   "label": "Do you have any Sales Offices outside Chennai?",
+   "value": "Yes, we've recently opened our sales office in the USA.",
+   "src": "faq-html",
+   "line": "ROW: Do you have any Sales Offices outside Chennai? | Yes, we've recently opened our sales office in the USA."
+  },
+  {
+   "label": "How big is your company?",
+   "value": "We have 6 team members who have served over 150+ customers since inception.",
+   "src": "faq-html",
+   "line": "ROW: How big is your company? | We have 6 team members who have served over 150+ customers since inception."
+  },
+  {
+   "label": "What are the inputs required for Design & Development services?",
+   "value": "Product key features, input/output details (voltage, current, etc.), and end application.",
+   "src": "faq-html",
+   "line": "ROW: What are the inputs required for Design & Development services? | Product key features, input/output details (voltage, current, etc.), and end application."
+  },
+  {
+   "label": "What is a schematic?",
+   "value": "A schematic is a representation of system elements using abstract, graphic symbols instead of realistic pictures.",
+   "src": "faq-html",
+   "line": "ROW: What is a schematic? | A schematic is a representation of system elements using abstract, graphic symbols instead of realistic pictures."
+  },
+  {
+   "label": "What is BOM (Bill of Material)?",
+   "value": "A Bill of Materials is a list of all needed parts for manufacturing, including designator, description, part numbers, footprint, and quantities.",
+   "src": "faq-html",
+   "line": "ROW: What is BOM (Bill of Material)? | A Bill of Materials is a list of all needed parts for manufacturing, including designator, description, part numbers, footprint, and quantities."
+  },
+  {
+   "label": "How do I decide how many layers my design needs?",
+   "value": "Single-Layer PCB: Basic circuits. Double-Layer PCB: Moderate designs. Multilayer PCB (up to 16 layers): Advanced/high-speed/compact designs. Other factors: signal integrity, space, power management, budget.",
+   "src": "faq-html",
+   "line": "ROW: How do I decide how many layers my design needs? | Single-Layer PCB: Basic circuits. Double-Layer PCB: Moderate designs. Multilayer PCB (up to 16 layers): Advanced/high-speed/compact designs. Other factors: signal integrity, space, power management, budget."
+  },
+  {
+   "label": "What are the deliverables for Design and Development?",
+   "value": "Schematic, Bill of Material, Gerber files, Assembly Instructions, Firmware, Testing Reports.",
+   "src": "faq-html",
+   "line": "ROW: What are the deliverables for Design and Development? | Schematic, Bill of Material, Gerber files, Assembly Instructions, Firmware, Testing Reports."
+  },
+  {
+   "label": "What do you mean by Layers?",
+   "value": "PCBs have one or more layers of dielectric and conductive materials, carrying circuits for electronics.",
+   "src": "faq-html",
+   "line": "ROW: What do you mean by Layers? | PCBs have one or more layers of dielectric and conductive materials, carrying circuits for electronics."
+  },
+  {
+   "label": "Do you support minor changes after production order is confirmed?",
+   "value": "Generally, no changes after order placement. In rare cases, minor changes may be considered depending on production status. Please review your design before ordering.",
+   "src": "faq-html",
+   "line": "ROW: Do you support minor changes after production order is confirmed? | Generally, no changes after order placement. In rare cases, minor changes may be considered depending on production status. Please review your design before ordering."
+  },
+  {
+   "label": "What is TG?",
+   "value": "Temperature gradient: the rate and direction of temperature change around a location.",
+   "src": "faq-html",
+   "line": "ROW: What is TG? | Temperature gradient: the rate and direction of temperature change around a location."
+  },
+  {
+   "label": "What is the Dispatch Unit (PCB)?",
+   "value": "The final manufactured PCB form: Single Board or Panel.",
+   "src": "faq-html",
+   "line": "ROW: What is the Dispatch Unit (PCB)? | The final manufactured PCB form: Single Board or Panel."
+  },
+  {
+   "label": "What is Board Thickness?",
+   "value": "The finished PCB board’s thickness.",
+   "src": "faq-html",
+   "line": "ROW: What is Board Thickness? | The finished PCB board’s thickness."
+  },
+  {
+   "label": "What is Start Cu Thickness?",
+   "value": "Preset copper thickness on raw material for bare board manufacturing.",
+   "src": "faq-html",
+   "line": "ROW: What is Start Cu Thickness? | Preset copper thickness on raw material for bare board manufacturing."
+  },
+  {
+   "label": "Layer count",
+   "value": "Maximum supported is 32 layers.",
+   "src": "faq-html",
+   "line": "ROW: Layer count | Maximum supported is 32 layers."
+  },
+  {
+   "label": "Standard & expedited lead times?",
+   "value": "Lead times: 3, 4, 5, 7, 10, 12, 15, 20, 25, 28 days.",
+   "src": "faq-html",
+   "line": "ROW: Standard & expedited lead times? | Lead times: 3, 4, 5, 7, 10, 12, 15, 20, 25, 28 days."
+  },
+  {
+   "label": "Do you offer turnkey, consigned, or kitted assembly?",
+   "value": "Yes, we support fabrication, component procurement, and assembly.",
+   "src": "faq-html",
+   "line": "ROW: Do you offer turnkey, consigned, or kitted assembly? | Yes, we support fabrication, component procurement, and assembly."
+  },
+  {
+   "label": "Can you handle HDI, rigid-flex, or aluminium-core PCBs?",
+   "value": "Yes.",
+   "src": "faq-html",
+   "line": "ROW: Can you handle HDI, rigid-flex, or aluminium-core PCBs? | Yes."
+  },
+  {
+   "label": "Do you offer DFM reviews?",
+   "value": "Yes (DFM Report).",
+   "src": "faq-html",
+   "line": "ROW: Do you offer DFM reviews? | Yes (DFM Report)."
+  },
+  {
+   "label": "Minimum trace width and spacing?",
+   "value": "Standard: 0.10 / 0.10 mm (critical: 0.05 / 0.05 mm).",
+   "src": "faq-html",
+   "line": "ROW: Minimum trace width and spacing? | Standard: 0.10 / 0.10 mm (critical: 0.05 / 0.05 mm)."
+  },
+  {
+   "label": "Minimum mechanical and laser drill sizes?",
+   "value": "Standard: 0.15–0.25mm (critical: 0.1mm).",
+   "src": "faq-html",
+   "line": "ROW: Minimum mechanical and laser drill sizes? | Standard: 0.15–0.25mm (critical: 0.1mm)."
+  },
+  {
+   "label": "Materials & Surface Finishes",
+   "value": "FR4 (Std, Medium & High TG), 370HR, Iteq 180A, Rogers, etc.",
+   "src": "faq-html",
+   "line": "ROW: Materials & Surface Finishes | FR4 (Std, Medium & High TG), 370HR, Iteq 180A, Rogers, etc."
+  },
+  {
+   "label": "What is Surface Finish?",
+   "value": "Coating between components and PCB to ensure solderability and protect exposed copper.",
+   "src": "faq-html",
+   "line": "ROW: What is Surface Finish? | Coating between components and PCB to ensure solderability and protect exposed copper."
+  },
+  {
+   "label": "Available surface finishes?",
+   "value": "HAL, Leadfree HAL, ENIG, OSP.",
+   "src": "faq-html",
+   "line": "ROW: Available surface finishes? | HAL, Leadfree HAL, ENIG, OSP."
+  },
+  {
+   "label": "High-frequency or high-Tg materials?",
+   "value": "Yes. FR4 High TG > 170°C, Rogers for RF.",
+   "src": "faq-html",
+   "line": "ROW: High-frequency or high-Tg materials? | Yes. FR4 High TG > 170°C, Rogers for RF."
+  },
+  {
+   "label": "Support blind, buried, via-in-pad?",
+   "value": "Yes, 1 + N + 1; internal layers connectivity leaving top & bottom layer.",
+   "src": "faq-html",
+   "line": "ROW: Support blind, buried, via-in-pad? | Yes, 1 + N + 1; internal layers connectivity leaving top & bottom layer."
+  },
+  {
+   "label": "Max copper thickness inner/outer layers?",
+   "value": "Max 4oz.",
+   "src": "faq-html",
+   "line": "ROW: Max copper thickness inner/outer layers? | Max 4oz."
+  },
+  {
+   "label": "Max aspect ratio for plated through holes?",
+   "value": "Aspect ratio 12:01 (critical: 16:01).",
+   "src": "faq-html",
+   "line": "ROW: Max aspect ratio for plated through holes? | Aspect ratio 12:01 (critical: 16:01)."
+  },
+  {
+   "label": "Controlled impedance? Tolerance?",
+   "value": "Yes, tolerance ±10% (critical ±5%).",
+   "src": "faq-html",
+   "line": "ROW: Controlled impedance? Tolerance? | Yes, tolerance ±10% (critical ±5%)."
+  },
+  {
+   "label": "What is Impedance?",
+   "value": "Opposition a circuit presents to current when voltage is applied.",
+   "src": "faq-html",
+   "line": "ROW: What is Impedance? | Opposition a circuit presents to current when voltage is applied."
+  },
+  {
+   "label": "What is Impedance Control?",
+   "value": "Characteristic impedance of transmission line formed by PCB conductors for signal integrity.",
+   "src": "faq-html",
+   "line": "ROW: What is Impedance Control? | Characteristic impedance of transmission line formed by PCB conductors for signal integrity."
+  },
+  {
+   "label": "Do you provide stencil manufacturing for SMT assembly?",
+   "value": "Yes, both plastic and stainless steel stencils.",
+   "src": "faq-html",
+   "line": "ROW: Do you provide stencil manufacturing for SMT assembly? | Yes, both plastic and stainless steel stencils."
+  },
+  {
+   "label": "Where do you source components?",
+   "value": "Industry-known suppliers like Mouser, Element-14, Digi-Key, and others.",
+   "src": "faq-html",
+   "line": "ROW: Where do you source components? | Industry-known suppliers like Mouser, Element-14, Digi-Key, and others."
+  },
+  {
+   "label": "Are your prices cost-effective?",
+   "value": "Yes, driven by efficient processes and scale economies.",
+   "src": "faq-html",
+   "line": "ROW: Are your prices cost-effective? | Yes, driven by efficient processes and scale economies."
+  },
+  {
+   "label": "Can you buy from my supplier?",
+   "value": "Yes, but we request you send the components with original packing for assembling.",
+   "src": "faq-html",
+   "line": "ROW: Can you buy from my supplier? | Yes, but we request you send the components with original packing for assembling."
+  },
+  {
+   "label": "Can I order only components?",
+   "value": "Yes, component-only orders are accepted.",
+   "src": "faq-html",
+   "line": "ROW: Can I order only components? | Yes, component-only orders are accepted."
+  },
+  {
+   "label": "What is an SMD Component?",
+   "value": "Surface-mount device, mounted directly onto PCB surface. Usually smaller than through-hole components.",
+   "src": "faq-html",
+   "line": "ROW: What is an SMD Component? | Surface-mount device, mounted directly onto PCB surface. Usually smaller than through-hole components."
+  },
+  {
+   "label": "What is a Through Hole Component?",
+   "value": "Mounted with leads inserted into drilled PCB holes and soldered on the opposite side.",
+   "src": "faq-html",
+   "line": "ROW: What is a Through Hole Component? | Mounted with leads inserted into drilled PCB holes and soldered on the opposite side."
+  },
+  {
+   "label": "What is a BGA Package?",
+   "value": "Ball-Grid Array, a surface-mount packaging system for ICs offering more interconnections.",
+   "src": "faq-html",
+   "line": "ROW: What is a BGA Package? | Ball-Grid Array, a surface-mount packaging system for ICs offering more interconnections."
+  },
+  {
+   "label": "What is a TQFP Package?",
+   "value": "Thin Quad Flat Package, a standardized package with various body sizes and lead counts.",
+   "src": "faq-html",
+   "line": "ROW: What is a TQFP Package? | Thin Quad Flat Package, a standardized package with various body sizes and lead counts."
+  },
+  {
+   "label": "What is “Assembly Side”?",
+   "value": "Specifies component assembly on top, bottom, or both sides of the PCB.",
+   "src": "faq-html",
+   "line": "ROW: What is “Assembly Side”? | Specifies component assembly on top, bottom, or both sides of the PCB."
+  },
+  {
+   "label": "What is “Stencil Side”?",
+   "value": "Indicates which side requires a stencil for SMD components.",
+   "src": "faq-html",
+   "line": "ROW: What is “Stencil Side”? | Indicates which side requires a stencil for SMD components."
+  },
+  {
+   "label": "What is conformal coating?",
+   "value": "Polymeric film applied to boards for protection against humidity, heat, corrosion, and contamination.",
+   "src": "faq-html",
+   "line": "ROW: What is conformal coating? | Polymeric film applied to boards for protection against humidity, heat, corrosion, and contamination."
+  },
+  {
+   "label": "Why is conformal coating important?",
+   "value": "Enhances durability, reliability, and protection against harsh conditions.",
+   "src": "faq-html",
+   "line": "ROW: Why is conformal coating important? | Enhances durability, reliability, and protection against harsh conditions."
+  },
+  {
+   "label": "Do you assemble partial components?",
+   "value": "Yes, include only required components in your BOM for partial assembly orders.",
+   "src": "faq-html",
+   "line": "ROW: Do you assemble partial components? | Yes, include only required components in your BOM for partial assembly orders."
+  },
+  {
+   "label": "Laminate & Prepreg standards?",
+   "value": "All as per IPC4101 & IPC-CF-150E, IPC-6012A.",
+   "src": "faq-html",
+   "line": "ROW: Laminate & Prepreg standards? | All as per IPC4101 & IPC-CF-150E, IPC-6012A."
+  },
+  {
+   "label": "Manufacture boards to which IPC Class?",
+   "value": "IPC Class II and Class III.",
+   "src": "faq-html",
+   "line": "ROW: Manufacture boards to which IPC Class? | IPC Class II and Class III."
+  },
+  {
+   "label": "Certifications?",
+   "value": "ISO 9001:2015, UL, and RoHS standards.",
+   "src": "faq-html",
+   "line": "ROW: Certifications? | ISO 9001:2015, UL, and RoHS standards."
+  },
+  {
+   "label": "Testing provided?",
+   "value": "Electrical testing, AOI, and functional testing.",
+   "src": "faq-html",
+   "line": "ROW: Testing provided? | Electrical testing, AOI, and functional testing."
+  },
+  {
+   "label": "Online quoting/order tracking?",
+   "value": "Currently not available.",
+   "src": "faq-html",
+   "line": "ROW: Online quoting/order tracking? | Currently not available."
+  },
+  {
+   "label": "Support for technical/order inquiries?",
+   "value": "Dedicated support team available for assistance.",
+   "src": "faq-html",
+   "line": "ROW: Support for technical/order inquiries? | Dedicated support team available for assistance."
+  },
+  {
+   "label": "Shipping options?",
+   "value": "By air or ship (DHL, UPS, FedEx, etc.).",
+   "src": "faq-html",
+   "line": "ROW: Shipping options? | By air or ship (DHL, UPS, FedEx, etc.)."
+  },
+  {
+   "label": "Pre-production technical queries?",
+   "value": "Handled via mail/phone for engineering clarifications.",
+   "src": "faq-html",
+   "line": "ROW: Pre-production technical queries? | Handled via mail/phone for engineering clarifications."
+  },
+  {
+   "label": "Board Thickness",
+   "value": "0.8 to 3.2 mm",
+   "src": "pcb-fabrication-html",
+   "line": "Board Thickness: 0.8 to 3.2 mm"
+  },
+  {
+   "label": "Copper Weight",
+   "value": "35 to 105 Micron",
+   "src": "pcb-fabrication-html",
+   "line": "Copper Weight: 35 to 105 Micron"
+  },
+  {
+   "label": "Min Hole Size",
+   "value": "0.3mm*",
+   "src": "pcb-fabrication-html",
+   "line": "Min Hole Size : 0.3mm*"
+  },
+  {
+   "label": "Min Annular Ring",
+   "value": "0.1 mm",
+   "src": "pcb-fabrication-html",
+   "line": "Min Annular Ring : 0.1 mm"
+  },
+  {
+   "label": "Min Track / Space",
+   "value": "0.1 mm",
+   "src": "pcb-fabrication-html",
+   "line": "Min Track / Space : 0.1 mm"
+  },
+  {
+   "label": "Min Hole Size",
+   "value": "0.2 mm*",
+   "src": "pcb-fabrication-html",
+   "line": "Min Hole Size : 0.2 mm*"
+  },
+  {
+   "label": "Min Annular Ring",
+   "value": "0.1 mm",
+   "src": "pcb-fabrication-html",
+   "line": "Min Annular Ring: 0.1 mm"
+  },
+  {
+   "label": "Min Track/Space",
+   "value": "0.1 mm",
+   "src": "pcb-fabrication-html",
+   "line": "Min Track/Space: 0.1 mm"
+  },
+  {
+   "label": "Board Thickness",
+   "value": "0.6 to 4.5 mm",
+   "src": "pcb-fabrication-html",
+   "line": "Board Thickness: 0.6 to 4.5 mm"
+  },
+  {
+   "label": "Copper Weight",
+   "value": "18 to 105 Micron",
+   "src": "pcb-fabrication-html",
+   "line": "Copper Weight: 18 to 105 Micron"
+  },
+  {
+   "label": "Min Hole Size",
+   "value": "0.1 mm*",
+   "src": "pcb-fabrication-html",
+   "line": "Min Hole Size : 0.1 mm*"
+  }
+ ],
+ "statements": [
+  {
+   "text": "- Handling up to 60 layers",
+   "src": "pcb-cam-tool-html"
+  },
+  {
+   "text": "- Less then 2 / 2 mil (50 my) Technology",
+   "src": "pcb-cam-tool-html"
+  },
+  {
+   "text": "Fine line and space down to 50 microns",
+   "src": "pcb-fabrication-html"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "RoHS and regulatory compliance",
+   "src": "electronic-components-html"
+  },
+  {
+   "text": "An ISO 9001:2015 Certified Quality Management System",
+   "src": "home"
+  },
+  {
+   "text": "Lead-free (RoHS) and lead-based solder process compatibility",
+   "src": "pcb-assembly-html"
+  },
+  {
+   "text": "Compliance with IPC, ISO, and RoHS standards",
+   "src": "pcb-board-design-html"
+  },
+  {
+   "text": "Regulatory and environmental compliance (RoHS, REACH)",
+   "src": "pcb-board-design-html"
+  },
+  {
+   "text": "Material: FR4, 370HR, Rogers...etc.",
+   "src": "pcb-fabrication-html"
+  },
+  {
+   "text": "Flexible circuits built for dynamic forms and compact designs with excellent durability.",
+   "src": "pcb-fabrication-html"
+  }
+ ]
+}

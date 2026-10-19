@@ -1,0 +1,216 @@
+{
+ "rows": [
+  {
+   "label": "Thickness",
+   "value": "0.8, 1.0, 1.6 mm",
+   "src": "aluminum-pcb",
+   "line": "ROW: Thickness | 0.8, 1.0, 1.6 mm"
+  },
+  {
+   "label": "Materials",
+   "value": "Aluminum",
+   "src": "aluminum-pcb",
+   "line": "ROW: Materials | Aluminum"
+  },
+  {
+   "label": "Copper Thickness",
+   "value": "25 μm, 35 μm",
+   "src": "aluminum-pcb",
+   "line": "ROW: Copper Thickness | 25 μm, 35 μm"
+  },
+  {
+   "label": "Solder Mask Color",
+   "value": "Green / White / Black / Red / Blue",
+   "src": "aluminum-pcb",
+   "line": "ROW: Solder Mask Color | Green / White / Black / Red / Blue"
+  },
+  {
+   "label": "Dielectric Breakdown",
+   "value": "3.7 Kv",
+   "src": "aluminum-pcb",
+   "line": "ROW: Dielectric Breakdown | 3.7 Kv"
+  },
+  {
+   "label": "Peel Strength",
+   "value": "10.4 LBS/IN",
+   "src": "aluminum-pcb",
+   "line": "ROW: Peel Strength | 10.4 LBS/IN"
+  },
+  {
+   "label": "Thermal Conductivity",
+   "value": "1W, 2W, 3W",
+   "src": "aluminum-pcb",
+   "line": "ROW: Thermal Conductivity | 1W, 2W, 3W"
+  },
+  {
+   "label": "Surface Finish",
+   "value": "HAL, TIN, LACQUER, OSP",
+   "src": "aluminum-pcb",
+   "line": "ROW: Surface Finish | HAL, TIN, LACQUER, OSP"
+  },
+  {
+   "label": "Thickness",
+   "value": "0.6, 0.8, 1.0, 1.2, 1.6, 2.0, 3.2 mm",
+   "src": "double-side-pcb",
+   "line": "ROW: Thickness | 0.6, 0.8, 1.0, 1.2, 1.6, 2.0, 3.2 mm"
+  },
+  {
+   "label": "Materials",
+   "value": "FR4",
+   "src": "double-side-pcb",
+   "line": "ROW: Materials | FR4"
+  },
+  {
+   "label": "Copper Thickness",
+   "value": "17μm, 25μm, 35μm, 70μm",
+   "src": "double-side-pcb",
+   "line": "ROW: Copper Thickness | 17μm, 25μm, 35μm, 70μm"
+  },
+  {
+   "label": "Surface Finish",
+   "value": "HAL, TIN",
+   "src": "double-side-pcb",
+   "line": "ROW: Surface Finish | HAL, TIN"
+  },
+  {
+   "label": "Layer Count",
+   "value": "4 to 8 Layer",
+   "src": "multilayer-pcb",
+   "line": "ROW: Layer Count | 4 to 8 Layer"
+  },
+  {
+   "label": "Technical Specifications",
+   "value": "Double side | Single side",
+   "src": "pcb-manufacturer-in-india",
+   "line": "ROW: Technical Specifications | Double side | Single side"
+  },
+  {
+   "label": "Lead Time",
+   "value": "1 day, 3 days, 5 days, 7 days | 1 day, 3 days, 5 days, 7 days",
+   "src": "pcb-manufacturer-in-india",
+   "line": "ROW: Lead Time | 1 day, 3 days, 5 days, 7 days | 1 day, 3 days, 5 days, 7 days"
+  },
+  {
+   "label": "Material",
+   "value": "FR-4: TG130/TG150/ TG170 | XPC, FR1, CEM1, CEM3, FR4, MC PCB, POLYMIDE",
+   "src": "pcb-manufacturer-in-india",
+   "line": "ROW: Material | FR-4: TG130/TG150/ TG170 | XPC, FR1, CEM1, CEM3, FR4, MC PCB, POLYMIDE"
+  },
+  {
+   "label": "PCB material dielectric constant",
+   "value": "4.2 | 4.2",
+   "src": "pcb-manufacturer-in-india",
+   "line": "ROW: PCB material dielectric constant | 4.2 | 4.2"
+  },
+  {
+   "label": "Board Thickness (in MM)",
+   "value": "0.8/1.0/1.6/ 2.0/2.4/3.2 | 0.1/0.3/0.8/ 1.0/1.6/2.0/2.4/3.2",
+   "src": "pcb-manufacturer-in-india",
+   "line": "ROW: Board Thickness (in MM) | 0.8/1.0/1.6/ 2.0/2.4/3.2 | 0.1/0.3/0.8/ 1.0/1.6/2.0/2.4/3.2"
+  },
+  {
+   "label": "Max. PCB area",
+   "value": "350x500 mm | 350x1200 mm",
+   "src": "pcb-manufacturer-in-india",
+   "line": "ROW: Max. PCB area | 350x500 mm | 350x1200 mm"
+  },
+  {
+   "label": "Min. PCB area",
+   "value": "10x10 mm | 10x10 mm",
+   "src": "pcb-manufacturer-in-india",
+   "line": "ROW: Min. PCB area | 10x10 mm | 10x10 mm"
+  },
+  {
+   "label": "Finish Copper Thickness",
+   "value": "1 oz , 2 oz | 0.5 oz , 1 oz , 2 oz",
+   "src": "pcb-manufacturer-in-india",
+   "line": "ROW: Finish Copper Thickness | 1 oz , 2 oz | 0.5 oz , 1 oz , 2 oz"
+  },
+  {
+   "label": "Min. track clearance",
+   "value": "0.15 mm | 0.25 mm",
+   "src": "pcb-manufacturer-in-india",
+   "line": "ROW: Min. track clearance | 0.15 mm | 0.25 mm"
+  },
+  {
+   "label": "Min. Finish hole size",
+   "value": "0.4 mm | 0.4 mm",
+   "src": "pcb-manufacturer-in-india",
+   "line": "ROW: Min. Finish hole size | 0.4 mm | 0.4 mm"
+  },
+  {
+   "label": "Mask Solder Color",
+   "value": "Green , Blue , Black , White , Red | Green , Blue , Black , White , Red",
+   "src": "pcb-manufacturer-in-india",
+   "line": "ROW: Mask Solder Color | Green , Blue , Black , White , Red | Green , Blue , Black , White , Red"
+  },
+  {
+   "label": "Legend Color",
+   "value": "Green , Blue , Black , White , Red | Green , Blue , Black , White , Red",
+   "src": "pcb-manufacturer-in-india",
+   "line": "ROW: Legend Color | Green , Blue , Black , White , Red | Green , Blue , Black , White , Red"
+  },
+  {
+   "label": "Surface Finish",
+   "value": "HAL, Lead free HASL, OSP, LACQUER, TIN PLATED | HAL, Lead free HASL, OSP, LACQUER, TIN PLATED",
+   "src": "pcb-manufacturer-in-india",
+   "line": "ROW: Surface Finish | HAL, Lead free HASL, OSP, LACQUER, TIN PLATED | HAL, Lead free HASL, OSP, LACQUER, TIN PLATED"
+  },
+  {
+   "label": "Electrical Testing",
+   "value": "FPT | FPT",
+   "src": "pcb-manufacturer-in-india",
+   "line": "ROW: Electrical Testing | FPT | FPT"
+  },
+  {
+   "label": "Pcb Seperation Method",
+   "value": "V-CUT , CNC ROUTING , DIE PUNCHING | V-CUT , CNC ROUTING , DIE PUNCHING",
+   "src": "pcb-manufacturer-in-india",
+   "line": "ROW: Pcb Seperation Method | V-CUT , CNC ROUTING , DIE PUNCHING | V-CUT , CNC ROUTING , DIE PUNCHING"
+  },
+  {
+   "label": "Hot air solder leveling (HASL)",
+   "value": "cost-effective, lead-free, contains lead, no RoHS compile.",
+   "src": "pcb-manufacturing-process",
+   "line": "Hot air solder leveling (HASL): cost-effective, lead-free, contains lead, no RoHS compile."
+  },
+  {
+   "label": "Materials",
+   "value": "FR4, CEM-1, CEM-3, FR1",
+   "src": "single-sided-pcb",
+   "line": "ROW: Materials | FR4, CEM-1, CEM-3, FR1"
+  }
+ ],
+ "statements": [
+  {
+   "text": "We offering 24X7 service to full fill customer need and for fast service availability.",
+   "src": "about-us"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "Immersion Silver: Low signal loss, lead-free, RoHS compliant, finishing with oxidize and tarnish.",
+   "src": "pcb-manufacturing-process"
+  },
+  {
+   "text": "Hard Gold: Durable, long shelf life, RoHS compliant, lead-free, expensive.",
+   "src": "pcb-manufacturing-process"
+  },
+  {
+   "text": "Electroless nickel immersion gold: Provide most common finish, long shelf life, RoHS compliant, expensive than other options.",
+   "src": "pcb-manufacturing-process"
+  },
+  {
+   "text": "Lead-free HASL: cost-effective, lead-free, RoHS compliant, reworkable.",
+   "src": "pcb-manufacturing-process"
+  },
+  {
+   "text": "Immersion tin: suitable for press-fit applications, high tolerance for holes, RoHS compliant, Soldering Problems.",
+   "src": "pcb-manufacturing-process"
+  },
+  {
+   "text": "Organic solderability preservative: RoHS compliant, cost-effective, short shelf life.",
+   "src": "pcb-manufacturing-process"
+  }
+ ]
+}

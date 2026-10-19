@@ -1,0 +1,249 @@
+{
+ "supplier": {
+  "id": "thinkcircuit",
+  "name": "Thinkcircuit Technologies Pvt Ltd",
+  "basis": "extracted",
+  "website": "https://www.thinkcircuit.com",
+  "comment": null,
+  "sources": {
+   "about-html": {
+    "fetched": "2026-10-18",
+    "how": "http-noverify",
+    "rawSha256": "ee428c9e453054d4b7c35db44dfc0a7948d897bf238d7fcd4fffe63a20349e86",
+    "status": 200,
+    "textLines": 32,
+    "tlsVerified": false,
+    "url": "https://www.thinkcircuit.com/About.html"
+   },
+   "contact-php": {
+    "fetched": "2026-10-18",
+    "how": "http-noverify",
+    "rawSha256": "da5924ebf5056add8175a8980ac1b8e692349486b35af5d15e02c27db97f0d36",
+    "status": 200,
+    "textLines": 12,
+    "tlsVerified": false,
+    "url": "https://www.thinkcircuit.com/Contact.php"
+   },
+   "downloads-php": {
+    "fetched": "2026-10-18",
+    "how": "http-noverify",
+    "rawSha256": "e3fe11fee55c7e3655e8cd02e2d144eb39b18fe1325ea09acdaa3d3a48628152",
+    "status": 200,
+    "textLines": 3,
+    "tlsVerified": false,
+    "url": "https://www.thinkcircuit.com/Downloads.php"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http-noverify",
+    "rawSha256": "b0b05b19f91b5dfc2af761b10791fef1497333d09546257e4f8a9c995b46b18e",
+    "status": 200,
+    "textLines": 25,
+    "tlsVerified": false,
+    "url": "https://www.thinkcircuit.com"
+   },
+   "products-html": {
+    "fetched": "2026-10-18",
+    "how": "http-noverify",
+    "rawSha256": "565c38b3093608ba1b29bc6de645b767d20c068584840f4a139cc21958ec40dd",
+    "status": 200,
+    "textLines": 4,
+    "tlsVerified": false,
+    "url": "https://www.thinkcircuit.com/Products.html"
+   },
+   "services-html": {
+    "fetched": "2026-10-18",
+    "how": "http-noverify",
+    "rawSha256": "57d394e0bb5d0b730190deb483aaf176df84cd103f5b61486cdf191ae50358cf",
+    "status": 200,
+    "textLines": 116,
+    "tlsVerified": false,
+    "url": "https://www.thinkcircuit.com/Services.html"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "Through-hole (THT) assembly",
+   "BGA assembly"
+  ],
+  "ASM-015": "0201",
+  "ASM-016": [
+   "0201 package supported"
+  ],
+  "ASM-029": [
+   "Lead-free process (SAC305 or similar)"
+  ],
+  "ASM-031": [
+   "ESD-controlled production area"
+  ],
+  "ASM-032": [
+   "MCU programming / firmware flashing",
+   "BGA rework and reballing",
+   "Box build / enclosure and cable harness integration"
+  ],
+  "CO-021": [
+   "ISO 9001"
+  ],
+  "FAB-024": [
+   "Controlled impedance"
+  ],
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)"
+  ],
+  "QA-001": [
+   "Flying probe electrical test",
+   "Impedance test (TDR)"
+  ],
+  "QA-002": [
+   "Automated optical inspection (AOI)",
+   "2D X-ray inspection",
+   "Functional test (FCT)"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-html",
+     "quote": "Firmware, Board bring up, Software, PCB-CAD, CAM and Manufacture, PCB Assembly and Testing."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services-html",
+     "quote": "Provide through hole to surface mount assembly"
+    },
+    {
+     "src": "services-html",
+     "quote": "BGA rework and rebelling"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services-html",
+     "quote": "And can handle 0201 and fine pitch components"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services-html",
+     "quote": "And can handle 0201 and fine pitch components"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-029": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services-html",
+     "quote": "Lead free PCB assembly"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-031": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services-html",
+     "quote": "Test plans would also take in to account of the ESD certifications and FCC/CE certifications."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services-html",
+     "quote": "FPGA and EPROM programming"
+    },
+    {
+     "src": "services-html",
+     "quote": "BGA rework and rebelling"
+    },
+    {
+     "src": "services-html",
+     "quote": "issues can be like the printer cutter does not align with the outer enclosure and has to be aligned etc."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "An ISO 9001:2008 Certified Company"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services-html",
+     "quote": "Impedance controlled stack up build"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services-html",
+     "quote": "Flying probe test service"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services-html",
+     "quote": "Flying probe test service"
+    },
+    {
+     "src": "services-html",
+     "quote": "100 percent Netlist and TDR testing"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services-html",
+     "quote": "Automated optical and X-ray inspection"
+    },
+    {
+     "src": "services-html",
+     "quote": "Analog, digital and RF functional test development"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

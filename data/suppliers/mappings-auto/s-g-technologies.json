@@ -1,0 +1,313 @@
+{
+ "supplier": "s-g-technologies",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 22 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "electronic-components-html",
+     "quote": "Electronic Components - Smt Pcb Assembly Manufacturer from New Delhi"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "SMT double-sided",
+    "Through-hole (THT) assembly",
+    "Wave soldering",
+    "BGA assembly"
+   ],
+   "evidence": [
+    {
+     "src": "electronic-components-html",
+     "quote": "Electronic Components - Smt Pcb Assembly Manufacturer from New Delhi"
+    },
+    {
+     "src": "home",
+     "quote": "Double Sided Pcb Assembly"
+    },
+    {
+     "src": "led-module-html",
+     "quote": "a widely used technique in electronics manufacturing for soldering through-hole components onto printed circuit boards (PCBs)."
+    },
+    {
+     "src": "led-module-html",
+     "quote": "complete choice of products which include smd led mounting job work, wave soldering services and led tv 17 inch power supply."
+    },
+    {
+     "src": "electronic-components-html",
+     "quote": "with various components, such as SMDs (Surface Mount Devices), BGA (Ball Grid Array), and other electronic parts.4."
+    },
+    {
+     "src": "electronic-components-html",
+     "quote": "ROW: Assembly Type | SMT Assembly"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-015",
+   "value": "0402",
+   "evidence": [
+    {
+     "src": "smt-pcb-assembly-html",
+     "quote": "ROW: Min Component Size | 0402"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-029",
+   "selected": [
+    "Leaded process (Sn63/Pb37)"
+   ],
+   "evidence": [
+    {
+     "src": "led-light-html",
+     "quote": "ROW: Solder Type | Leaded"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-004",
+   "value": 2000,
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Established in the year 2000, New Delhi, India, we \"S.G."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "ISO 9001",
+    "RoHS compliant process",
+    "REACH compliant"
+   ],
+   "evidence": [
+    {
+     "src": "profile-html",
+     "quote": "ISO 9001-2015 certification ..."
+    },
+    {
+     "src": "new-items-html",
+     "quote": "ROW: Lead Free | RoHS"
+    },
+    {
+     "src": "home",
+     "quote": "Reach Us"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "pcb-circuit-html",
+     "quote": "ROW: PCB Type | Single-Sided PCB"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-002",
+   "value": 2,
+   "evidence": [
+    {
+     "src": "pcb-circuit-html",
+     "quote": "ROW: Number of Layers | 2"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Aluminium metal core PCB (MCPCB)"
+   ],
+   "evidence": [
+    {
+     "src": "electronic-components-html",
+     "quote": "ROW: Board Material | MCPCB"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-009",
+   "value": 100.0,
+   "evidence": [
+    {
+     "src": "new-items-html",
+     "quote": "ROW: Board Size | Up to 100×100 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-010",
+   "value": 100.0,
+   "evidence": [
+    {
+     "src": "new-items-html",
+     "quote": "ROW: Board Size | Up to 100×100 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-017",
+   "selected": [
+    "0.6 mm",
+    "1.0 mm"
+   ],
+   "evidence": [
+    {
+     "src": "power-supply-html",
+     "quote": "ROW: Thickness | 0.6 mm"
+    },
+    {
+     "src": "single-sided-pcb-html",
+     "quote": "ROW: Board Thickness | 1.0 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-020",
+   "selected": [
+    "1 oz"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-circuit-html",
+     "quote": "ROW: Copper Thickness | 1 oz"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-022",
+   "value": 1.0,
+   "evidence": [
+    {
+     "src": "pcb-circuit-html",
+     "quote": "ROW: Copper Thickness | 1 oz"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "HASL / leaded",
+    "HASL / lead-free",
+    "Immersion tin"
+   ],
+   "evidence": [
+    {
+     "src": "single-sided-pcb-html",
+     "quote": "ROW: Surface Finish | HASL Leaded"
+    },
+    {
+     "src": "pcb-circuit-html",
+     "quote": "ROW: Surface Finish | Immersion Tin"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-058",
+   "selected": [
+    "green"
+   ],
+   "evidence": [
+    {
+     "src": "single-sided-pcb-html",
+     "quote": "ROW: Solder Mask | Green"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-091",
+   "value": 1000,
+   "evidence": [
+    {
+     "src": "color-tv-kit-html",
+     "quote": "ROW: Minimum Order Quantity | 1000 Piece"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "NRE-012",
+   "selected": [
+    "Laser-cut stainless steel stencil"
+   ],
+   "evidence": [
+    {
+     "src": "smt-pcb-assembly-html",
+     "quote": "ROW: Stencil Type | Laser Cut"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Manual visual inspection under magnification"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-board-html",
+     "quote": "ROW: Testing Service | Visual Inspection, In Circuit Test"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-001",
+   "selected": [
+    "Consigned / kitted (customer supplies all parts)"
+   ],
+   "evidence": [
+    {
+     "src": "electronic-components-html",
+     "quote": "ROW: Component Sourcing | Consignment"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

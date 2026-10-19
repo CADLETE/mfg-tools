@@ -1,0 +1,129 @@
+{
+ "supplier": "visai",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 9 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "PCB Assembly Board"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "Through-hole (THT) assembly"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-board-html",
+     "quote": "ROW: Machines | SMT Line, Through Hole Line, Box Build Line"
+    },
+    {
+     "src": "pcb-board-html",
+     "quote": "Components Soldering Through Hole and SMD"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "Box build / enclosure and cable harness integration"
+   ],
+   "evidence": [
+    {
+     "src": "our-product-html",
+     "quote": "ROW: Enclosure Material | Plastic"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "pcb-board-html",
+     "quote": "ROW: PCB | Single Sided PCB, Double Sided PCB and Multi Layer PCB"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Aluminium metal core PCB (MCPCB)"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-board-html",
+     "quote": "Aluminum Base"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-009",
+   "value": 21.0,
+   "evidence": [
+    {
+     "src": "pcb-board-html",
+     "quote": "ROW: Dimensions | 21 mm x 20 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-010",
+   "value": 20.0,
+   "evidence": [
+    {
+     "src": "pcb-board-html",
+     "quote": "ROW: Dimensions | 21 mm x 20 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-024",
+   "selected": [
+    "Controlled impedance"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-board-html",
+     "quote": "We focus on multi-layer printed circuit boards, impedance Controlled circuit boards and HDI PCBs in varying complexities,"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-050",
+   "selected": [
+    "Laser microvias"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-board-html",
+     "quote": "printed circuit boards, impedance Controlled circuit boards and HDI PCBs in varying complexities,"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

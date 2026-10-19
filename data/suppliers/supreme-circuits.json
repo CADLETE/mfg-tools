@@ -1,0 +1,207 @@
+{
+ "supplier": {
+  "id": "supreme-circuits",
+  "name": "Supreme Circuits",
+  "basis": "extracted",
+  "website": "https://www.supremecircuits.in",
+  "comment": null,
+  "sources": {
+   "about-php": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "de1ab78320701563a662801c4cb40676f2d93a847889c7cab989580634debf97",
+    "status": 200,
+    "textLines": 74,
+    "url": "https://www.supremecircuits.in/about.php"
+   },
+   "contact-php": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "255f89d9858943e445fbd3140b502aa449a890130a59bef2422ab93bca9a2c2a",
+    "status": 200,
+    "textLines": 37,
+    "url": "https://www.supremecircuits.in/contact.php"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "33624ab7c9527eb07086408ace932e1895271168305f5cde96b50c1b65b0241e",
+    "status": 200,
+    "textLines": 84,
+    "url": "https://www.supremecircuits.in/capabilities.php"
+   },
+   "instant-pcb-quote-php": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7079157cbedc5a5be734d8484f79afa99212788c25900193194fd99e5d26c15c",
+    "status": 200,
+    "textLines": 35,
+    "url": "https://www.supremecircuits.in/instant-pcb-quote.php"
+   },
+   "product-and-service-php": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "df7fcaa366eb88dadd7039d7d619f95f59a20602d2a3736bc4089e3357ac5da9",
+    "status": 200,
+    "textLines": 68,
+    "url": "https://www.supremecircuits.in/product-and-service.php"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-029": [
+   "Lead-free process (SAC305 or similar)"
+  ],
+  "CO-004": 1990,
+  "CO-021": [
+   "ISO 9001",
+   "ISO 14001 (environment)"
+  ],
+  "FAB-001": 1,
+  "FAB-002": 12,
+  "FAB-005": [
+   "Aluminium metal core PCB (MCPCB)"
+  ],
+  "FAB-055": [
+   "HASL / leaded",
+   "HASL / lead-free",
+   "ENIG (immersion gold)",
+   "OSP",
+   "Hard gold (edge connectors)"
+  ],
+  "FAB-082": [
+   "V-score (V-cut) offered"
+  ],
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)",
+   "Microsection report on request"
+  ],
+  "QA-001": [
+   "Flying probe electrical test",
+   "Microsection analysis"
+  ]
+ },
+ "detail": {
+  "ASM-029": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-php",
+     "quote": "HASL Machine For SOlder & Lead-Free HAL)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Established in 1990, we have over 36+ of experience and a long list of satisfied"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-php",
+     "quote": "We are ISO 9001:2015 & 14001:2004 certified, guiding our management of quality,"
+    },
+    {
+     "src": "about-php",
+     "quote": "We are ISO 9001:2015 & 14001:2004 certified, guiding our management of quality, production,"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-php",
+     "quote": "designing, PCB prototyping, and bulk PCB manufacturing of MC PCBs, Single Layer, and Double Layer PCBs."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "product-and-service-php",
+     "quote": "Multi Layer PCB (up to 12 Layers)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Metal Core PCB"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-php",
+     "quote": "HASL Machine For SOlder & Lead-Free HAL)"
+    },
+    {
+     "src": "about-php",
+     "quote": "Hard Nickel and Hard Gold Line, ENIG Line"
+    },
+    {
+     "src": "about-php",
+     "quote": "Automatic OSP Line With Auto Unload"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-082": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-php",
+     "quote": "PCB Routing/ CNC V-SCoring"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-php",
+     "quote": "Flying Probe Tester (Fixtureless)"
+    },
+    {
+     "src": "about-php",
+     "quote": "Track Measurement/PTH Hole Check/Microsection"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-php",
+     "quote": "Flying Probe Tester (Fixtureless)"
+    },
+    {
+     "src": "about-php",
+     "quote": "Track Measurement/PTH Hole Check/Microsection"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

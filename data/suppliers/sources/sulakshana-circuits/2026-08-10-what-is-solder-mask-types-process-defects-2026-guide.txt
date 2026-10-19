@@ -1,0 +1,124 @@
+SOURCE: https://sclpcb.com/2026/08/10/what-is-solder-mask-types-process-defects-2026-guide/
+FETCHED: 2026-10-18
+
+What Is Solder Mask? Types, Process & Defects (2026 Guide) - Sulakshana Circuits Limited
+Brought to you by
+Sulakshana Circuits
+— your trusted PCB manufacturer.
+What Is Solder Mask? Types, Process & Defects (2026 Guide)
+Look at almost any PCB and the first thing you notice isn't the copper — it's the colour. That green, blue, black, or red coating covering the board is
+solder mask
+, and it's doing far more than making the board look finished.
+This guide covers exactly what solder mask is, the different types fabricators use, how it's applied during manufacturing, and the defects that separate a reliable board from one that fails during assembly or in the field.
+Quick Answer
+Solder mask is a thin polymer coating applied over the copper on a PCB, insulating the traces and leaving only pads and connection points exposed. It prevents solder bridging during assembly, protects copper from oxidation and contamination, and is applied via LPI (Liquid Photoimageable) or dry film processes. Common defects include misregistration, pinholes, mask bridging over pads, poor adhesion, and incomplete curing.
+Solder mask covers the copper traces while leaving pads exposed for soldering.
+What Is Solder Mask?
+Solder mask
+(also called solder resist) is a thin, permanent polymer coating applied over the copper layer of a PCB after etching. It insulates the copper traces from each other and from the environment, while leaving pads, vias intended for soldering, and other connection points deliberately exposed.
+Without solder mask, molten solder during assembly would flow freely across the entire copper surface — bridging adjacent pads and traces into short circuits. Solder mask is what confines solder to exactly where it belongs.
+1
+Prevents Solder Bridging
+Keeps molten solder confined to pads during reflow or wave soldering
+2
+Protects Copper
+Shields traces from oxidation, moisture, dust, and chemical contamination
+3
+Electrical Insulation
+Prevents accidental shorts between closely spaced traces and pads
+Solder mask also gives the board its characteristic colour, helps technicians visually trace circuits during inspection and rework, and provides a surface for the silkscreen legend printed on top of it.
+Types of Solder Mask
+Not all solder mask is the same. The right type depends on the board's application, layer count, precision requirements, and whether the board needs to flex:
+LPI dominates modern PCB fabrication for its resolution and cost-efficiency; other types serve specific applications.
+ROW: Solder Mask Type | What It Is | Typical Use
+ROW: LPI (Liquid Photoimageable) | Liquid epoxy or acrylic ink screen- or spray-coated, then exposed and developed like a photo | Industry-standard for most rigid PCBs — high resolution, fine-pitch capable
+ROW: Dry Film Solder Mask | A pre-made photosensitive film laminated onto the board, then exposed and developed | Boards needing very consistent, even thickness across uneven surfaces
+ROW: Flexible Solder Mask | A flexible polymer (often polyimide-based) that bends without cracking | Flex and rigid-flex PCBs, wearables
+ROW: Epoxy Solder Mask (Screen-Printed) | Thermally cured epoxy screen-printed through a mesh stencil | Low-cost, low-precision boards with wide pad spacing
+ROW: Carbon / Conductive Mask | Specialty mask with conductive fillers, used selectively as an alternative contact surface | Membrane switches, keypads
+Solder Mask Colours
+Colour is a pigment added to the mask resin and has no effect on electrical performance — it's chosen for inspection contrast, brand consistency, or customer preference:
+Green
+— the industry default; best contrast for automated optical inspection (AOI)
+Black
+— popular for consumer products but makes trace inspection harder
+Blue, Red, White, Yellow, Purple
+— used for branding, product differentiation, or multi-board identification on a panel
+How Is Solder Mask Applied? The Process, Step by Step
+Solder mask application happens after the copper circuit pattern is etched and before final surface finish and silkscreen. Here's what happens at the fabrication stage, using the common LPI process:
+Surface Preparation
+The bare copper board is cleaned and lightly micro-etched to remove oxidation and improve mask adhesion before coating begins.
+Mask Application
+Liquid photoimageable ink is applied across the entire board — typically by curtain coating, screen printing, or spray coating — covering all copper uniformly.
+Tack Drying
+The board is pre-baked at low temperature to partially cure the mask, leaving it firm enough to handle but still photosensitive.
+UV Exposure
+A phototool (or direct laser imaging) exposes the mask to UV light everywhere it should remain — pads and via areas are masked off from light exposure.
+Developing
+Unexposed, uncured mask is chemically washed away, exposing copper pads and connection points while cured mask remains over the traces.
+Final Cure (Thermal or UV Bake)
+The board is baked at high temperature to fully harden the mask, giving it its final chemical resistance, hardness, and adhesion strength.
+Inspection
+The masked board is inspected for registration accuracy, coverage, thickness, and defects before moving to silkscreen and surface finish — the same quality discipline covered in our
+PTH microsection guide
+Every solder mask stage affects final registration accuracy and pad exposure quality.
+Common Solder Mask Defects
+Even a small solder mask problem can cause a board to fail assembly or field testing. These are the defects fabricators watch for most closely:
+Misregistration
+— the mask opening is shifted off the pad, exposing surrounding copper or partially covering the pad itself
+Mask Bridging (Solder Mask Dam Failure)
+— mask flows or fails to clear between fine-pitch pads, risking solder bridges during assembly
+Pinholes
+— tiny voids in the cured mask that expose copper underneath, creating oxidation or corrosion risk
+Poor Adhesion / Peeling
+— mask lifts from the copper or substrate due to inadequate surface prep or under-curing
+Incomplete Curing
+— soft, tacky, or chemically weak mask that fails solvent and thermal stress testing
+Mask Slivers
+— thin fragments of mask left in narrow gaps between pads that can break loose and cause shorts
+Colour and Thickness Inconsistency
+— uneven coating that affects both cosmetic quality and dielectric performance
+Why it matters for you:
+A misregistered or bridged solder mask doesn't always show up in a visual scan — it often surfaces as a soldering defect on the assembly line, by which point the cost of the mistake has multiplied.
+How Solder Mask Defects Are Caught
+Reliable fabricators build multiple checkpoints into the process rather than relying on a single final inspection:
+Automated Optical Inspection (AOI)
+— scans for missing mask, bridging, and registration errors across the full panel
+Peel and Adhesion Testing
+— verifies the mask bonds properly to copper and laminate
+Thickness Measurement
+— confirms mask meets IPC-SM-840 thickness requirements over copper and in dielectric areas
+Solvent and Thermal Stress Testing
+— checks that curing is complete and the mask survives assembly-line conditions
+IPC Class Compliance
+(Class 2 or Class 3) — ensures registration tolerance and coverage meet the reliability level the application demands
+Frequently Asked Questions
+What is solder mask made of?
+Most solder mask is a liquid photoimageable (LPI) epoxy or acrylic resin. Flexible boards use polyimide-based mask, and low-cost boards sometimes use thermally cured screen-printed epoxy.
+Why is solder mask usually green?
+Green became the industry default because it gives the best visual and optical contrast for automated inspection and manual rework, not because of any electrical advantage. Other colours perform identically.
+Does solder mask affect PCB performance?
+Solder mask itself doesn't carry signals, but its thickness and dielectric properties can slightly affect impedance on high-frequency boards, which is why controlled-impedance designs specify mask thickness carefully.
+What is the difference between solder mask and silkscreen?
+Solder mask is the coloured protective coating over the copper. Silkscreen is the white (or coloured) text and symbol layer printed on top of the solder mask for labelling components.
+Can solder mask defects be repaired?
+Minor cosmetic touch-ups are sometimes possible, but structural defects like bridging, pinholes, or poor adhesion typically mean the board should be reworked or scrapped rather than repaired, since reliability can't be guaranteed after the fact.
+Does Sulakshana Circuits control solder mask quality in-house?
+Yes. Sulakshana Circuits applies LPI and flexible solder mask to IPC Class 2 and Class 3 standards, with in-house AOI, registration checks, and adhesion verification on every qualifying order. Upload your Gerbers for a free design review at
+www.sclpcb.com
+Final Thoughts
+Solder mask looks like a simple cosmetic layer, but it's doing structural work — confining solder, protecting copper, and insulating traces that sit fractions of a millimetre apart. A misregistered or poorly cured mask can turn into a bridged short or a corroded trace long after the board has left the factory.
+Understanding solder mask types, process, and defects helps designers set the right specifications up front — and helps you recognise a fabricator who treats solder mask as a controlled process step, not an afterthought.
+Sulakshana Circuits
+, a leading
+PCB manufacturing Hyderabad
+facility, applies
+LPI
+with in-house registration control, AOI, and adhesion verification on every qualifying order.
+Ready to Move From Design File to Finished Board?
+Upload your Gerbers for a free DFM review — typical turnaround is within one business day.
+→ Request a Quick Quote
+→ Product & Capabilities
+Reach our engineering team directly at
+— typical DFM turnaround is within one business day.
+SCLPCB — PCB Manufacturing India | Solder Mask Types & Process | LPI Solder Mask | PCB Fabrication Services | PCB Manufacturing Hyderabad

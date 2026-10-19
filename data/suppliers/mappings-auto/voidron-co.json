@@ -1,0 +1,105 @@
+{
+ "supplier": "voidron-co",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 17 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-032",
+   "selected": [
+    "MCU programming / firmware flashing",
+    "Box build / enclosure and cable harness integration"
+   ],
+   "evidence": [
+    {
+     "src": "contact",
+     "quote": "- Device Programming"
+    },
+    {
+     "src": "home",
+     "quote": "BOX BUILD"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Rogers / PTFE high-frequency laminates",
+    "Aluminium metal core PCB (MCPCB)"
+   ],
+   "evidence": [
+    {
+     "src": "electronics",
+     "quote": "High-Frequency PCB with ENIG Surface Finish"
+    },
+    {
+     "src": "home",
+     "quote": "RIGID / FLEX / METAL CORE"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-024",
+   "selected": [
+    "Controlled impedance"
+   ],
+   "evidence": [
+    {
+     "src": "ess",
+     "quote": "With proper acoustic impedance matching, the engine sound generated is clearly audible even in loud"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "ENIG (immersion gold)"
+   ],
+   "evidence": [
+    {
+     "src": "electronics",
+     "quote": "High-Frequency PCB with ENIG Surface Finish"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Solder paste inspection (SPI)",
+    "Boundary scan / JTAG test"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "I2C / SPI"
+    },
+    {
+     "src": "sep",
+     "quote": "SWD, JTAG"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-001",
+   "selected": [
+    "Turnkey (you buy all components)"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "TURNKEY"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

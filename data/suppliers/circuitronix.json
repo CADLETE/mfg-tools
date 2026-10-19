@@ -1,0 +1,525 @@
+{
+ "supplier": {
+  "id": "circuitronix",
+  "name": "Circuitronix",
+  "basis": "extracted",
+  "website": "https://www.circuitronix.in",
+  "comment": null,
+  "sources": {
+   "blog": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0a58f2c93576d8d10c633d4050608cc1369ee8d6afcbd94c7f34a6abe314b967",
+    "status": 200,
+    "textLines": 5,
+    "url": "https://www.circuitronix.in/blog/"
+   },
+   "brighter-prospects-for-electronic-hardware-manufacturing-in-india": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "609669774578a9c6bc7a89f1db4311e933bc1282781e494b074994cc8cbab061",
+    "status": 200,
+    "textLines": 35,
+    "url": "https://www.circuitronix.in/brighter-prospects-for-electronic-hardware-manufacturing-in-india/"
+   },
+   "career": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7c28525dd68623a1293f72e8b4b77170d9d16762507ef4f3461f459eb44bf45f",
+    "status": 200,
+    "textLines": 41,
+    "url": "https://www.circuitronix.in/career/"
+   },
+   "certification": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6324c298db70ae54ddcfe8993fa7c1aace3ec3449cc76e1ec8b3fbfb5012b23a",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://www.circuitronix.in/certification/"
+   },
+   "company-profile": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5abd0d89010712347026b87e20ebfda83c9094cdd65a461be4660dc6ae511b5b",
+    "status": 200,
+    "textLines": 36,
+    "url": "https://www.circuitronix.in/company-profile/"
+   },
+   "contact-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a5aabdf3365c70f5696eb91786fcd5e3af2600cb3a86dd792ec34ff0aecb75de",
+    "status": 200,
+    "textLines": 14,
+    "url": "https://www.circuitronix.in/contact-us/"
+   },
+   "disclaimer": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8af1e7a5711867143ab360b1b8945eeed53518163f80dec06c7c059fcd387899",
+    "status": 200,
+    "textLines": 17,
+    "url": "https://www.circuitronix.in/disclaimer/"
+   },
+   "electronica-2018-recap": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ec0e6f161767c82646b8f0f973d9e7957ed8d807df3b0ec0830ce039e7eb41d3",
+    "status": 200,
+    "textLines": 29,
+    "url": "https://www.circuitronix.in/electronica-2018-recap/"
+   },
+   "fabricate-manufacture-your-pcb-sample-on-urgent-in-india": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a424e9ffb9ffe079c221ebb9887a99fdb2713413d3a40a6d5b91ad55824452af",
+    "status": 200,
+    "textLines": 60,
+    "url": "https://www.circuitronix.in/fabricate_manufacture-your-pcb-sample-on-urgent-in-india/"
+   },
+   "gallery": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1fc0a6b260252ecb20d601e50373c449283e4bbc1590cfa8ae2cc1637a5d25bd",
+    "status": 200,
+    "textLines": 6,
+    "url": "https://www.circuitronix.in/gallery/"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "82ba6a6cd562e45b1d776f55557fe2e144f8721015c14280ba4db03376bcd668",
+    "status": 200,
+    "textLines": 111,
+    "url": "https://www.circuitronix.in/critical-specification"
+   },
+   "industrial-visit": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "21609b9b3cdd316be64b0025ec3b496b67ecbb3296c3604760b8a49bb83f8d15",
+    "status": 200,
+    "textLines": 7,
+    "url": "https://www.circuitronix.in/industrial-visit/"
+   },
+   "our-capability": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4544696092c0e628a32fe526b0a031b73380a317bdc758e4e57639228c919f03",
+    "status": 200,
+    "textLines": 23,
+    "url": "https://www.circuitronix.in/our-capability/"
+   },
+   "our-technology": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "23f97cdff848f80c5a3718bd455eab71850594daede503a6a116ee7241844983",
+    "status": 200,
+    "textLines": 48,
+    "url": "https://www.circuitronix.in/our-technology/"
+   },
+   "participation-in-exhibition": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ce54e2d98d81955b2faf0f33f0760f326371297b549bcc55bfc4b1be29483efe",
+    "status": 200,
+    "textLines": 7,
+    "url": "https://www.circuitronix.in/participation-in-exhibition/"
+   },
+   "pay-now": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8f3a55fd8bd6065ad2c8eae206c2002d746fd628e139288a12028760adec69ae",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.circuitronix.in/pay-now/"
+   },
+   "payment-failed": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5ac66642e647fedb7a4909dd953cd48b5aafac407a3a3f3393cb9f42f3c3502f",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://www.circuitronix.in/payment-failed/"
+   },
+   "pdf-wp-content-uploads-2021-09-2021-company-profile-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9c9e162a9a3241e01fd07e8e1b742c946a70610cfabba78bd00186497d8ee7af",
+    "status": 200,
+    "textLines": 159,
+    "url": "https://www.circuitronix.in/wp-content/uploads/2021/09/2021-COMPANY-PROFILE.pdf"
+   },
+   "request-quote": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2c1cab0f5e4f85c99cac4d47535929cdde6156874bd0ae3f44c76f61670db912",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://www.circuitronix.in/request-quote/"
+   },
+   "return-and-refund-policy": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4d99795a8b9540466ffc04912fdfde4b06b4e18d7783df23796e19e373f6c954",
+    "status": 200,
+    "textLines": 63,
+    "url": "https://www.circuitronix.in/return-and-refund-policy/"
+   },
+   "services-pcb-design-cam-work": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b48b8306907005903e5ec7e4867b368c9d36f6c52bbdc5aebe20a22b00740097",
+    "status": 200,
+    "textLines": 61,
+    "url": "https://www.circuitronix.in/services/pcb-design-cam-work/"
+   },
+   "services-pcb-fabrication": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1f66cefd0416ad4e4d59bad6ae875b6b9af244ed20e8f4fc17a2daddefb1acf3",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://www.circuitronix.in/services/pcb-fabrication/"
+   },
+   "services": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8f03ba66eb4eeb892413646da7d1c9be8226c0a010bd36a3b29bc96145d04bdf",
+    "status": 200,
+    "textLines": 81,
+    "url": "https://www.circuitronix.in/services/"
+   },
+   "shipping-policy": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "735c0fe4d05a54a90f5f2a8d67688d9134dbe3a997a3d12a8ca1130f8522c925",
+    "status": 200,
+    "textLines": 68,
+    "url": "https://www.circuitronix.in/shipping-policy/"
+   },
+   "staff-welfare-activities": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "472ce5c78cf9b253f2d7579f89604fa738a4c950c7d1bb30803b37da6495ab93",
+    "status": 200,
+    "textLines": 7,
+    "url": "https://www.circuitronix.in/staff-welfare-activities/"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "Through-hole (THT) assembly",
+   "Mixed SMT + THT",
+   "BGA assembly"
+  ],
+  "ASM-016": [
+   "QFN / DFN"
+  ],
+  "ASM-032": [
+   "Glue / adhesive dispensing"
+  ],
+  "CO-004": 2007,
+  "CO-021": [
+   "RoHS compliant process",
+   "REACH compliant"
+  ],
+  "FAB-001": 2,
+  "FAB-002": 16,
+  "FAB-005": [
+   "Aluminium metal core PCB (MCPCB)"
+  ],
+  "FAB-015": 0.8,
+  "FAB-016": 3.2,
+  "FAB-017": [
+   "3.2 mm"
+  ],
+  "FAB-020": [
+   "1 oz",
+   "2 oz",
+   "3 oz"
+  ],
+  "FAB-022": 3.0,
+  "FAB-024": [
+   "Gold finger bevelling",
+   "Carbon ink / carbon contacts"
+  ],
+  "FAB-034": 0.25,
+  "FAB-055": [
+   "HASL / leaded",
+   "HASL / lead-free",
+   "ENIG (immersion gold)",
+   "OSP",
+   "Hard gold (edge connectors)"
+  ],
+  "FAB-058": [
+   "green",
+   "black",
+   "blue",
+   "red",
+   "white"
+  ],
+  "FAB-082": [
+   "V-score (V-cut) offered",
+   "Tab-route with mouse bites offered"
+  ],
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)"
+  ],
+  "QA-001": [
+   "Flying probe electrical test"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "company-profile",
+     "quote": "of industrial experience in PCB design, PCB CAM, PCB manufacturing, PCB assembly and R&D (entire cycle of design)."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pdf-wp-content-uploads-2021-09-2021-company-profile-pdf",
+     "quote": "Surface Mount Technology (SMT) Assembly Process,"
+    },
+    {
+     "src": "pdf-wp-content-uploads-2021-09-2021-company-profile-pdf",
+     "quote": "Thru-Hole Technology (THT) Assembly Process,"
+    },
+    {
+     "src": "pdf-wp-content-uploads-2021-09-2021-company-profile-pdf",
+     "quote": "Mixed Technology"
+    },
+    {
+     "src": "services-pcb-design-cam-work",
+     "quote": "Design for Surface mount, through-hole & mixed technology with QFN,BGA, PGA & fine pitch components."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services-pcb-design-cam-work",
+     "quote": "Design for Surface mount, through-hole & mixed technology with QFN,BGA, PGA & fine pitch components."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services-pcb-design-cam-work",
+     "quote": "Glue & Paste Stencil design as per SMT requirement."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "company-profile",
+     "quote": "is a professional PCB manufacturing & PCB design company since 2007 having wide industrial experience in PCB design & PCB CAM, PCB"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "our-capability",
+     "quote": "ROW: 15 | ROHS Compliance | Yes | Yes"
+    },
+    {
+     "src": "brighter-prospects-for-electronic-hardware-manufacturing-in-india",
+     "quote": "Reach out to us from our contact form and we will get back to you shortly."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "fabricate-manufacture-your-pcb-sample-on-urgent-in-india",
+     "quote": "for quick turn Prototypes & Bulk Quantity manufacturing for Single & Double Sided PCBs."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services-pcb-design-cam-work",
+     "quote": "Single-sided, double-sided, and multi-layer boards (up to 16 layers) with high density design handing capabilities."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "company-profile",
+     "quote": "PCB Manufacturer for Single side, Double side (PTH PCB), Aluminium (Metal core, MC PCB)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pdf-wp-content-uploads-2021-09-2021-company-profile-pdf",
+     "quote": "Double Side, 0.8-3.2 mm,FR4,Glass Epoxy, 35-70-105 µm FINISH Cu thickness,"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pdf-wp-content-uploads-2021-09-2021-company-profile-pdf",
+     "quote": "Double Side, 0.8-3.2 mm,FR4,Glass Epoxy, 35-70-105 µm FINISH Cu thickness,"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-017": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pdf-wp-content-uploads-2021-09-2021-company-profile-pdf",
+     "quote": "Double Side, 0.8-3.2 mm,FR4,Glass Epoxy, 35-70-105 µm FINISH Cu thickness,"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-020": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "our-capability",
+     "quote": "ROW: 4 | Finish Copper Thickness | 1 oz (35 µ), 2 oz (70 µ), 3 oz(105 µ) | 1 oz (35 µ), 2 oz (70 µ), 3"
+    },
+    {
+     "src": "our-capability",
+     "quote": "ROW: 4 | Finish Copper Thickness | 1 oz (35 µ), 2 oz (70 µ), 3 oz(105 µ) | 1 oz (35 µ), 2 oz (70 µ), 3 oz(105 µ)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-022": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "our-capability",
+     "quote": "ROW: 4 | Finish Copper Thickness | 1 oz (35 µ), 2 oz (70 µ), 3 oz(105 µ) | 1 oz (35 µ), 2 oz (70 µ), 3 oz(105 µ)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "our-technology",
+     "quote": "PE-UHMW spur gears & bevel gears and side holders for longer life"
+    },
+    {
+     "src": "our-capability",
+     "quote": "ROW: 14 | Special Requirement | Carbon Printing on Push Button , Selective Gold & Nickel plating on Connecting"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-034": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "our-capability",
+     "quote": "ROW: 7 | Minimum Finish Hole size | 10mil(0.25mm) | 10mil(0.25mm)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pdf-wp-content-uploads-2021-09-2021-company-profile-pdf",
+     "quote": "| [ Hot Air Leveling]"
+    },
+    {
+     "src": "our-capability",
+     "quote": "ROW: 13 | Surface Finish | HAL, ENIG, OSP, Lacquer, Nickel | HAL, ENIG, OSP, Lacquer, Nickel"
+    },
+    {
+     "src": "services-pcb-design-cam-work",
+     "quote": "Hard gold editing."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-058": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "our-capability",
+     "quote": "ROW: 11 | Mask colour | No mask, Green, Red, White, Black, Blue | No mask, Green, Red, White, Black, Blue"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-082": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "our-capability",
+     "quote": "ROW: 9 | Cutting Option | Routing , V groove , Punching | Routing , V groove , Punching"
+    },
+    {
+     "src": "services-pcb-design-cam-work",
+     "quote": "Multiboards tab rout with mouse bits."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "fabricate-manufacture-your-pcb-sample-on-urgent-in-india",
+     "quote": "few of them can give you on-time delivery with quality assurance and electrical testing."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "our-technology",
+     "quote": "ESL-608 (Flying Probe Testing)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

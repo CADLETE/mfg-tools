@@ -1,0 +1,104 @@
+{
+ "rows": [
+  {
+   "label": "Component Placement",
+   "value": "Up to 15 mm Height , BGAs, µBGAs, CSPs, flip chips and fine pitch QFP devices up to 70 x 70 mm",
+   "src": "technical-capability",
+   "line": "Component Placement - Up to 15 mm Height , BGAs, µBGAs, CSPs, flip chips and fine pitch QFP devices up to 70 x 70 mm"
+  },
+  {
+   "label": "Soldering Process",
+   "value": "Clean and No Clean",
+   "src": "technical-capability",
+   "line": "Soldering Process - Clean and No Clean"
+  }
+ ],
+ "statements": [
+  {
+   "text": "Expanded manufacturing facility by doubling floor area by 10000 sqft.",
+   "src": "about-us"
+  },
+  {
+   "text": "New Plant Architecture Plan Passing of area more than 30,000 sqft.",
+   "src": "about-us"
+  },
+  {
+   "text": "We reply within 24 hours",
+   "src": "contact-us"
+  },
+  {
+   "text": "PCB Size‎: ‎60 x 60 mm to; 250 x 250 mm",
+   "src": "technical-capability"
+  },
+  {
+   "text": "PCB Thickness‎: ‎0.3 to 3 mm",
+   "src": "technical-capability"
+  },
+  {
+   "text": "Placement Accuracy‎: ‎±0.05 mm",
+   "src": "technical-capability"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "Zeal Electromech Pvt Ltd is ISO 9001 certified.",
+   "src": "about-us"
+  },
+  {
+   "text": "Inline Automatic Optical Inspection from Omron commissioned",
+   "src": "about-us"
+  },
+  {
+   "text": "ISO 16949:2016 Certification (For Automotive Industry)",
+   "src": "about-us"
+  },
+  {
+   "text": "At Zeal we understand that quality management is at the root of our success. ISO 9001:2015 Quality Management System certification by Bureau Veritas supports our drive to increase efficiency and exceed customer expectations.",
+   "src": "certification"
+  },
+  {
+   "text": "ISO 9001:2015 and IATF 16949:2016 certification by Bureau Veritas demonstrates a commitment to quality and customer excellence. We will continue to adopt various quality standards as per customer requirements.",
+   "src": "certification"
+  },
+  {
+   "text": "ISO 9001:2015",
+   "src": "certification"
+  },
+  {
+   "text": "ISO 9001: 2015",
+   "src": "certification"
+  },
+  {
+   "text": "IATF 16949 : 2016",
+   "src": "certification"
+  },
+  {
+   "text": "We have the experience at Zeal Electromech Pvt Ltd to make high-quality PCBAs in accordance with the IATF 16949 specifications.",
+   "src": "home"
+  },
+  {
+   "text": "Wave Soldering (RoHS & Non-RoHS)",
+   "src": "manufacturing-capability"
+  },
+  {
+   "text": "Wave Soldering Machine – ROHS/Non-ROHS, Preforming Tools & 4 Manual Insertion lines",
+   "src": "manufacturing-capability"
+  },
+  {
+   "text": "PCB assembly in a ROHS/non-ROHS environment",
+   "src": "pcb-assembly"
+  },
+  {
+   "text": "IPC-610 trained Program Managers",
+   "src": "program-managers"
+  },
+  {
+   "text": "- ISO 9001 & IATF 16949",
+   "src": "sanat-project-agriculture"
+  },
+  {
+   "text": "Soldering - RoHS & Non-RoHS With required resource Management",
+   "src": "technical-capability"
+  }
+ ]
+}

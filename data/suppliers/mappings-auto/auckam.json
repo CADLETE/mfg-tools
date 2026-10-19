@@ -1,0 +1,278 @@
+{
+ "supplier": "auckam",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 58 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "avoid-mistakes-7-steps-before-iot-prototype",
+     "quote": "Pilot PCB assembly with local suppliers."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "Through-hole (THT) assembly",
+    "Mixed SMT + THT"
+   ],
+   "evidence": [
+    {
+     "src": "box-build-assembly-manufacturer",
+     "quote": "(SMT, through-hole, multi-layer boards)"
+    },
+    {
+     "src": "contract-electronic-product-development-process",
+     "quote": "This includes component sourcing, assembly (SMT, through-hole), testing, and packaging."
+    },
+    {
+     "src": "electronic-manufacturing-companies-in-chennai",
+     "quote": "Local talent is trained in modern PCB design tools, SMT and through-hole assembly, and advanced manufacturing processes."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-016",
+   "selected": [
+    "QFN / DFN"
+   ],
+   "evidence": [
+    {
+     "src": "inspection-methods-for-pcb-rework-pcb-rework",
+     "quote": "QFN packages"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-029",
+   "selected": [
+    "Lead-free process (SAC305 or similar)"
+   ],
+   "evidence": [
+    {
+     "src": "green-design-modern-electronics",
+     "quote": "Lead-free solder and environmentally safe chemicals"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "MCU programming / firmware flashing",
+    "Box build / enclosure and cable harness integration"
+   ],
+   "evidence": [
+    {
+     "src": "hardware-design-timeline",
+     "quote": "Confirm tooling, pick-and-place programming, and BOM accuracy."
+    },
+    {
+     "src": "box-build-assembly-manufacturer",
+     "quote": "How to Choose a Reliable Box Build Assembly Manufacturer"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-033",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "pcb-prototyping-no-moq",
+     "quote": "Custom PCB Prototype Service | No MOQ Orders"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-004",
+   "value": 2015,
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "At Auckam Technologies, since 2015, we deliver innovative electronic product development and"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "ISO 9001",
+    "ISO 13485 (medical)",
+    "RoHS compliant process",
+    "REACH compliant"
+   ],
+   "evidence": [
+    {
+     "src": "box-build-assembly-manufacturer",
+     "quote": "ISO 9001, IPC, and industry-specific certifications"
+    },
+    {
+     "src": "contract-electronic-product-development-process",
+     "quote": "ISO 9001, ISO 13485, or IPC-A-610"
+    },
+    {
+     "src": "box-build-assembly-manufacturer",
+     "quote": "RoHS and CE compliance"
+    },
+    {
+     "src": "contact-us",
+     "quote": "Reach Out to"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "indias-top-electronics-design-manufacturing-hub",
+     "quote": "PCB design (single-layer to high-speed multilayer)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Polyimide flex PCB"
+   ],
+   "evidence": [
+    {
+     "src": "electronic-manufacturing-companies-in-chennai",
+     "quote": "providing advanced PCB design, multi-layer board design, and flexible PCB solutions."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-024",
+   "selected": [
+    "Controlled impedance"
+   ],
+   "evidence": [
+    {
+     "src": "multilayer-vs-single-layer-pcb",
+     "quote": "continuous reference planes to minimize reflections and maintain impedance."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-090",
+   "selected": [
+    "100% electrical test (flying probe or fixture)"
+   ],
+   "evidence": [
+    {
+     "src": "inspection-methods-for-pcb-rework-pcb-rework",
+     "quote": "Electrical Testing and Continuity Verification"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-096",
+   "selected": [
+    "ISO 13485"
+   ],
+   "evidence": [
+    {
+     "src": "contract-electronic-product-development-process",
+     "quote": "ISO 9001, ISO 13485, or IPC-A-610"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Solder paste inspection (SPI)",
+    "Automated optical inspection (AOI)",
+    "2D X-ray inspection",
+    "In-circuit test (ICT)",
+    "Functional test (FCT)",
+    "Burn-in / thermal cycling",
+    "Manual visual inspection under magnification"
+   ],
+   "evidence": [
+    {
+     "src": "multilayer-vs-single-layer-pcb",
+     "quote": "High-speed SPI"
+    },
+    {
+     "src": "inspection-methods-for-pcb-rework-pcb-rework",
+     "quote": "Automated Optical Inspection (AOI)"
+    },
+    {
+     "src": "inspection-methods-for-pcb-rework-pcb-rework",
+     "quote": "X-Ray Inspection for Hidden Defects"
+    },
+    {
+     "src": "inspection-methods-for-pcb-rework-pcb-rework",
+     "quote": "In-Circuit Testing (ICT)"
+    },
+    {
+     "src": "contract-electronic-product-development-process",
+     "quote": "functional testing, compliance validation (like CE, RoHS, or ISO),"
+    },
+    {
+     "src": "indias-top-electronics-design-manufacturing-hub",
+     "quote": "grow without burning ad money or capital on avoidable mistakes"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-003",
+   "selected": [
+    "Serial number traceability for every board"
+   ],
+   "evidence": [
+    {
+     "src": "generative-ai-hardware-product-development",
+     "quote": "Design traceability"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-001",
+   "selected": [
+    "Turnkey (you buy all components)"
+   ],
+   "evidence": [
+    {
+     "src": "electronic-manufacturing-companies-in-chennai",
+     "quote": "Turnkey EMS solutions, telecom equipment, industrial controls"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

@@ -1,0 +1,222 @@
+{
+ "rows": [
+  {
+   "label": "Supply Voltage",
+   "value": "7V-24V DC/2A",
+   "src": "r-product-services-embedded-iot-solutions-on-grid-inverter-monitoring-de",
+   "line": "ROW: Supply Voltage | 7V-24V DC/2A"
+  },
+  {
+   "label": "Reverse Polarity Protection",
+   "value": "Yes",
+   "src": "r-product-services-embedded-iot-solutions-on-grid-inverter-monitoring-de",
+   "line": "ROW: Reverse Polarity Protection | Yes"
+  },
+  {
+   "label": "MCU",
+   "value": "Atmel ARM Cortex M0+ 32 bit",
+   "src": "r-product-services-embedded-iot-solutions-on-grid-inverter-monitoring-de",
+   "line": "ROW: MCU | Atmel ARM Cortex M0+ 32 bit"
+  },
+  {
+   "label": "GSM /GPRS",
+   "value": "Quad Band 850/900/1800/1900 MHz GPRS Mobile Station Class B Push type Mega SIM slot",
+   "src": "r-product-services-embedded-iot-solutions-on-grid-inverter-monitoring-de",
+   "line": "ROW: GSM /GPRS | Quad Band 850/900/1800/1900 MHz GPRS Mobile Station Class B Push type Mega SIM slot"
+  },
+  {
+   "label": "Storage",
+   "value": "Micro SD card (SDHC)(Option) Support up to 4 GB for 5 year data logging OR Inbuilt Flash which will store the data whenever gsm network not available (3-4 days data backup if considering data send interval time 15 min.)",
+   "src": "r-product-services-embedded-iot-solutions-on-grid-inverter-monitoring-de",
+   "line": "ROW: Storage | Micro SD card (SDHC)(Option) Support up to 4 GB for 5 year data logging OR Inbuilt Flash which will store the data whenever gsm network not available (3-4 days data backup if considering data send interval time 15 min.)"
+  },
+  {
+   "label": "USB Interface",
+   "value": "Inbuilt Micro USB 2.0 To read power data & other parameters on a laptop(Datalogger) Device Configuration Debug",
+   "src": "r-product-services-embedded-iot-solutions-on-grid-inverter-monitoring-de",
+   "line": "ROW: USB Interface | Inbuilt Micro USB 2.0 To read power data & other parameters on a laptop(Datalogger) Device Configuration Debug"
+  },
+  {
+   "label": "RS-485 Interface",
+   "value": "Support Standard Modbus protocol To read/write parameters of Inverter",
+   "src": "r-product-services-embedded-iot-solutions-on-grid-inverter-monitoring-de",
+   "line": "ROW: RS-485 Interface | Support Standard Modbus protocol To read/write parameters of Inverter"
+  },
+  {
+   "label": "Digital / Analog input(Option)",
+   "value": "2 digital input ( programmable )",
+   "src": "r-product-services-embedded-iot-solutions-on-grid-inverter-monitoring-de",
+   "line": "ROW: Digital / Analog input(Option) | 2 digital input ( programmable )"
+  },
+  {
+   "label": "LED indication",
+   "value": "Data transmission status Connectivity",
+   "src": "r-product-services-embedded-iot-solutions-on-grid-inverter-monitoring-de",
+   "line": "ROW: LED indication | Data transmission status Connectivity"
+  },
+  {
+   "label": "Ambient Temperature",
+   "value": "0°C to 60°C",
+   "src": "r-product-services-embedded-iot-solutions-on-grid-inverter-monitoring-de",
+   "line": "ROW: Ambient Temperature | 0°C to 60°C"
+  },
+  {
+   "label": "Data Protocol",
+   "value": "Support TCP/IP, HTTP/HTTPS",
+   "src": "r-product-services-embedded-iot-solutions-on-grid-inverter-monitoring-de",
+   "line": "ROW: Data Protocol | Support TCP/IP, HTTP/HTTPS"
+  },
+  {
+   "label": "SMS Configuration",
+   "value": "Yes Supported",
+   "src": "r-product-services-embedded-iot-solutions-on-grid-inverter-monitoring-de",
+   "line": "ROW: SMS Configuration | Yes Supported"
+  },
+  {
+   "label": "Storage",
+   "value": "Inbuilt Flash which will store the data when Connectivity loss Use for FOTA (Online firmware update)",
+   "src": "r-product-services-embedded-iot-solutions-smart-street-light-solutions",
+   "line": "ROW: Storage | Inbuilt Flash which will store the data when Connectivity loss Use for FOTA (Online firmware update)"
+  },
+  {
+   "label": "Analog I/P",
+   "value": "Support upto 5 nos. analog i/p for signal measurement (Like solar pv voltage, current, battery level etc)",
+   "src": "r-product-services-embedded-iot-solutions-smart-street-light-solutions",
+   "line": "ROW: Analog I/P | Support upto 5 nos. analog i/p for signal measurement (Like solar pv voltage, current, battery level etc)"
+  },
+  {
+   "label": "RS-485 Interface",
+   "value": "Support Standard Modbus protocol (Optional)",
+   "src": "r-product-services-embedded-iot-solutions-smart-street-light-solutions",
+   "line": "ROW: RS-485 Interface | Support Standard Modbus protocol (Optional)"
+  },
+  {
+   "label": "Digital I/P",
+   "value": "2 digital input (programmable)",
+   "src": "r-product-services-embedded-iot-solutions-smart-street-light-solutions",
+   "line": "ROW: Digital I/P | 2 digital input (programmable)"
+  },
+  {
+   "label": "Analog O/P",
+   "value": "2 nos. programmable analog o/p for dimming",
+   "src": "r-product-services-embedded-iot-solutions-smart-street-light-solutions",
+   "line": "ROW: Analog O/P | 2 nos. programmable analog o/p for dimming"
+  },
+  {
+   "label": "Enclosure",
+   "value": "Support TCP/IP, HTTP/HTTPS",
+   "src": "r-product-services-embedded-iot-solutions-smart-street-light-solutions",
+   "line": "ROW: Enclosure | Support TCP/IP, HTTP/HTTPS"
+  },
+  {
+   "label": "Supply Voltage",
+   "value": "DC 24V/500mA",
+   "src": "r-product-services-embedded-iot-solutions-solar-pump-monitoring-device",
+   "line": "ROW: Supply Voltage | DC 24V/500mA"
+  },
+  {
+   "label": "Storage",
+   "value": "Micro SD card (SDHC)(Optional) Support up to 4 GB for 5 year data logging",
+   "src": "r-product-services-embedded-iot-solutions-solar-pump-monitoring-device",
+   "line": "ROW: Storage | Micro SD card (SDHC)(Optional) Support up to 4 GB for 5 year data logging"
+  },
+  {
+   "label": "USB Interface",
+   "value": "Inbuilt Micro USB 2.0 To read power data & other parameters on a laptop",
+   "src": "r-product-services-embedded-iot-solutions-solar-pump-monitoring-device",
+   "line": "ROW: USB Interface | Inbuilt Micro USB 2.0 To read power data & other parameters on a laptop"
+  },
+  {
+   "label": "RS-485 Interface",
+   "value": "Support Standard Modbus protocol To read/write parameters of pump controller",
+   "src": "r-product-services-embedded-iot-solutions-solar-pump-monitoring-device",
+   "line": "ROW: RS-485 Interface | Support Standard Modbus protocol To read/write parameters of pump controller"
+  },
+  {
+   "label": "Display",
+   "value": "LCD 16X2 Character Alphanumeric To Display Power & other parameters",
+   "src": "r-product-services-embedded-iot-solutions-solar-pump-monitoring-device",
+   "line": "ROW: Display | LCD 16X2 Character Alphanumeric To Display Power & other parameters"
+  },
+  {
+   "label": "Digital/Analog input",
+   "value": "2 digital input (programmable) 1 digital output (On/Off pump Remotely) 2 Analog input(4-20mA for Flow Sensor)",
+   "src": "r-product-services-embedded-iot-solutions-solar-pump-monitoring-device",
+   "line": "ROW: Digital/Analog input | 2 digital input (programmable) 1 digital output (On/Off pump Remotely) 2 Analog input(4-20mA for Flow Sensor)"
+  },
+  {
+   "label": "LED indication",
+   "value": "Power On/Off Status Fault Connectivity",
+   "src": "r-product-services-embedded-iot-solutions-solar-pump-monitoring-device",
+   "line": "ROW: LED indication | Power On/Off Status Fault Connectivity"
+  },
+  {
+   "label": "Display Parameters",
+   "value": "Flow In LPM, Water output per Day, Energy, Generated Power, Solar PV voltage, Current, Frequency, Motor current & voltage, Error code, GSM signal Strength, Total UP time",
+   "src": "r-product-services-embedded-iot-solutions-solar-pump-monitoring-device",
+   "line": "ROW: Display Parameters | Flow In LPM, Water output per Day, Energy, Generated Power, Solar PV voltage, Current, Frequency, Motor current & voltage, Error code, GSM signal Strength, Total UP time"
+  },
+  {
+   "label": "SUPPLY VOLTAGE",
+   "value": "5Vac",
+   "src": "r-product-services-embedded-iot-solutions-solar-tracker-2",
+   "line": "ROW: SUPPLY VOLTAGE | 5Vac"
+  },
+  {
+   "label": "REVERSE POLARITY PROTECTION",
+   "value": "Yes",
+   "src": "r-product-services-embedded-iot-solutions-solar-tracker-2",
+   "line": "ROW: REVERSE POLARITY PROTECTION | Yes"
+  },
+  {
+   "label": "MEASURING ACCELERATION SCALE",
+   "value": "2G/+-4G/6G/8G/16G DYNAMICALLY SELECTABLE",
+   "src": "r-product-services-embedded-iot-solutions-solar-tracker-2",
+   "line": "ROW: MEASURING ACCELERATION SCALE | 2G/+-4G/6G/8G/16G DYNAMICALLY SELECTABLE"
+  },
+  {
+   "label": "OUTPUT DATA RATE",
+   "value": "3.125HZ TO 1.6KHZ",
+   "src": "r-product-services-embedded-iot-solutions-solar-tracker-2",
+   "line": "ROW: OUTPUT DATA RATE | 3.125HZ TO 1.6KHZ"
+  },
+  {
+   "label": "HARDWARE INTERFACE",
+   "value": "I2C/RS485",
+   "src": "r-product-services-embedded-iot-solutions-solar-tracker-2",
+   "line": "ROW: HARDWARE INTERFACE | I2C/RS485"
+  },
+  {
+   "label": "SENSITIVITY CHANGE",
+   "value": "PER DEGREE",
+   "src": "r-product-services-embedded-iot-solutions-solar-tracker-2",
+   "line": "ROW: SENSITIVITY CHANGE | PER DEGREE"
+  },
+  {
+   "label": "OPERATING TEMPERATURE",
+   "value": "-40 TO 85 °C",
+   "src": "r-product-services-embedded-iot-solutions-solar-tracker-2",
+   "line": "ROW: OPERATING TEMPERATURE | -40 TO 85 °C"
+  },
+  {
+   "label": "I2C CLOCK FREQUENCY",
+   "value": "400kHZ MAX",
+   "src": "r-product-services-embedded-iot-solutions-solar-tracker-2",
+   "line": "ROW: I2C CLOCK FREQUENCY | 400kHZ MAX"
+  },
+  {
+   "label": "ACCELLEROMETER TYPE",
+   "value": "3 AXIS",
+   "src": "r-product-services-embedded-iot-solutions-solar-tracker-2",
+   "line": "ROW: ACCELLEROMETER TYPE | 3 AXIS"
+  },
+  {
+   "label": "AMBIENT TEMPERATURE",
+   "value": "0 TO 60 °C",
+   "src": "r-product-services-embedded-iot-solutions-solar-tracker-2",
+   "line": "ROW: AMBIENT TEMPERATURE | 0 TO 60 °C"
+  }
+ ],
+ "statements": [],
+ "equipment": []
+}

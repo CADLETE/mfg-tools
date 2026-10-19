@@ -1,0 +1,332 @@
+{
+ "supplier": "centum-electronics",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 210 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "awards-certifications",
+     "quote": "Best Electronics Manufacturing Company in A&D category"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "SMT double-sided",
+    "Through-hole (THT) assembly",
+    "BGA assembly"
+   ],
+   "evidence": [
+    {
+     "src": "board-of-directors",
+     "quote": "Excellence Award conferred by the former Hon’ble President of India, Smt."
+    },
+    {
+     "src": "overview-capabilities",
+     "quote": "ROW: Fuji-Nxt – Multiple SMT Lines including both Single and Double Sided | Selective Wave"
+    },
+    {
+     "src": "overview-capabilities",
+     "quote": "ROW: Through Hole & SMT Mixed | Complete end product assembly"
+    },
+    {
+     "src": "overview-capabilities",
+     "quote": "ROW: Conformal Coating- Automated and manual | BGA Rework"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-015",
+   "value": "01005",
+   "evidence": [
+    {
+     "src": "overview-capabilities",
+     "quote": "ROW: Fine Pitch (0201 & 01005) | Box Build / Final Assembly / System Integration"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-016",
+   "selected": [
+    "01005 package supported",
+    "0201 package supported"
+   ],
+   "evidence": [
+    {
+     "src": "overview-capabilities",
+     "quote": "ROW: Fine Pitch (0201 & 01005) | Box Build / Final Assembly / System Integration"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-026",
+   "value": "fuji-nxt – multiple smt lines including both",
+   "evidence": [
+    {
+     "src": "overview-capabilities",
+     "quote": "ROW: Fuji-Nxt – Multiple SMT Lines including both Single and Double Sided | Selective Wave"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-031",
+   "selected": [
+    "ESD-controlled production area"
+   ],
+   "evidence": [
+    {
+     "src": "awards-certifications",
+     "quote": "ESD 20:20"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "Conformal coating",
+    "Potting / encapsulation",
+    "BGA rework and reballing",
+    "Serial number / label marking",
+    "Box build / enclosure and cable harness integration"
+   ],
+   "evidence": [
+    {
+     "src": "overview-capabilities",
+     "quote": "ROW: Conformal Coating- Automated and manual | BGA Rework"
+    },
+    {
+     "src": "overview-capabilities",
+     "quote": "ROW: Potting | Track cutting & Additive pad fixing"
+    },
+    {
+     "src": "embedded-software",
+     "quote": "control unit, thanks to our Texas Instruments Premier design house label, we proposed a full solution with the Hercules processor embedding"
+    },
+    {
+     "src": "manufacturing-services",
+     "quote": "These ranges from Printed Circuit Board assemblies to Complex box builds, LRU’s and full system integration."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "ISO 9001",
+    "ISO 13485 (medical)",
+    "AS9100 (aerospace)",
+    "ISO 14001 (environment)",
+    "ISO / IEC 27001 (information security)",
+    "RoHS compliant process",
+    "REACH compliant"
+   ],
+   "evidence": [
+    {
+     "src": "awards-certifications",
+     "quote": "ISO-9001:2015"
+    },
+    {
+     "src": "awards-certifications",
+     "quote": "ISO 13485: 2003 Medical"
+    },
+    {
+     "src": "awards-certifications",
+     "quote": "AS9100, Rev D, Aerospace"
+    },
+    {
+     "src": "awards-certifications",
+     "quote": "Environmental Management System ISO 14001: 2015"
+    },
+    {
+     "src": "awards-certifications",
+     "quote": "ISO/IEC 27001:2022"
+    },
+    {
+     "src": "awards-certifications",
+     "quote": "RoHS Compliant"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Rogers / PTFE high-frequency laminates",
+    "Ceramic PCB"
+   ],
+   "evidence": [
+    {
+     "src": "rf-microwave",
+     "quote": "As the RF/microwave landscape is shifting towards more integrated assemblies, or"
+    },
+    {
+     "src": "microelectronics",
+     "quote": "ROW: Ceramic Substrate | Alumina (96%), Beryllia (BeO), Aluminum Nitride (AIN) 10, 15, 20,"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-015",
+   "value": 0.05,
+   "evidence": [
+    {
+     "src": "manufacturing",
+     "quote": "sheet metal components, capable of processing sheet thickness from 0.05mm to 8 mm thick."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-016",
+   "value": 8.0,
+   "evidence": [
+    {
+     "src": "manufacturing",
+     "quote": "sheet metal components, capable of processing sheet thickness from 0.05mm to 8 mm thick."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-090",
+   "selected": [
+    "100% electrical test (flying probe or fixture)"
+   ],
+   "evidence": [
+    {
+     "src": "overview-capabilities",
+     "quote": "ROW: Flying Probe Tester (Takaya) | Environmental Stress & Screening (ESS) – Active &"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-096",
+   "selected": [
+    "ISO 13485"
+   ],
+   "evidence": [
+    {
+     "src": "awards-certifications",
+     "quote": "ISO 13485: 2003 Medical"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-001",
+   "selected": [
+    "Flying probe electrical test"
+   ],
+   "evidence": [
+    {
+     "src": "overview-capabilities",
+     "quote": "ROW: Flying Probe Tester (Takaya) | Environmental Stress & Screening (ESS) – Active &"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Solder paste inspection (SPI)",
+    "2D X-ray inspection",
+    "Functional test (FCT)",
+    "Boundary scan / JTAG test",
+    "Burn-in / thermal cycling",
+    "Manual visual inspection under magnification"
+   ],
+   "evidence": [
+    {
+     "src": "overview-capabilities",
+     "quote": "ROW: Automatic Solder paste inspection | Firmware & System Test"
+    },
+    {
+     "src": "overview-capabilities",
+     "quote": "ROW: 2D&3D Automatic XRAY Inspection | Functional Test Design, Development, Management"
+    },
+    {
+     "src": "overview-capabilities",
+     "quote": "ROW: Multi-Chip Modules | In-Circuit & Functional Testing"
+    },
+    {
+     "src": "overview-capabilities",
+     "quote": "in the electronics hardware manufacturing flow such as In-Circuit, Boundary scan, JTAG & continuity tests."
+    },
+    {
+     "src": "overview-capabilities",
+     "quote": "ROW: Fine & Gross Leak Testers | Burn in Chambers"
+    },
+    {
+     "src": "overview-capabilities",
+     "quote": "ROW: Internal / External Visual Inspection | Thermal Humidity Bias Test"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-003",
+   "selected": [
+    "First article inspection (FAI) report",
+    "Serial number traceability for every board"
+   ],
+   "evidence": [
+    {
+     "src": "pdf-scrutinizer-report-centum-final-pdf",
+     "quote": "| ours fai thfully"
+    },
+    {
+     "src": "overview-capabilities",
+     "quote": "technologies to manage the complete shop floor system with product traceability back to each phase of the manufacturing process."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-001",
+   "selected": [
+    "Turnkey (you buy all components)",
+    "Global distributor sourcing"
+   ],
+   "evidence": [
+    {
+     "src": "build-to-specification",
+     "quote": "CUSTOMERS CHOOSE OUR TURN-KEY BUILD TO SPEC OFFER BECAUSE OF THE FOLLOWING BENEFITS:"
+    },
+    {
+     "src": "logistics-and-supply-chain",
+     "quote": "to its customers value through innovative supply chain solutions, global sourcing support and local procurement, careful inventory management,"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

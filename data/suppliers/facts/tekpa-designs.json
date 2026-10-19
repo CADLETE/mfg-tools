@@ -1,0 +1,18 @@
+{
+ "rows": [],
+ "statements": [],
+ "equipment": [
+  {
+   "text": "RoHS Compliant Manufacturing",
+   "src": "fabrication-php"
+  },
+  {
+   "text": "IPC Standard Footprints",
+   "src": "home"
+  },
+  {
+   "text": "IPC-compliant PCB design practices",
+   "src": "quality-php"
+  }
+ ]
+}

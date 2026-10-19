@@ -1,0 +1,110 @@
+{
+ "supplier": "dixon",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 62 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Electronics Manufacturing Services | Dixon Technologies"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided"
+   ],
+   "evidence": [
+    {
+     "src": "hearables-true-wireless-buds",
+     "quote": "Dust-free facility and automated processes for zero-defect SMT production."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-026",
+   "value": "panasonic india private limited to dapl",
+   "evidence": [
+    {
+     "src": "our-recognitions",
+     "quote": "For Semi-Automatic Washing Machines from Panasonic India Private Limited to DAPL"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-031",
+   "selected": [
+    "ESD-controlled production area"
+   ],
+   "evidence": [
+    {
+     "src": "computing-devices",
+     "quote": "ESD S20.20 Certified"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "Serial number / label marking"
+   ],
+   "evidence": [
+    {
+     "src": "innovation-hub-digital-transformation",
+     "quote": "Warehouses are now digitally mapped, integrated with barcode and scanning systems to track material flow, reduce errors, and"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "ISO 9001",
+    "ISO 14001 (environment)",
+    "REACH compliant"
+   ],
+   "evidence": [
+    {
+     "src": "computing-devices",
+     "quote": "ISO 9001 Certified"
+    },
+    {
+     "src": "computing-devices",
+     "quote": "ISO 14001 Certified"
+    },
+    {
+     "src": "home",
+     "quote": "from product design to mass production, fill out the form and we’ll reach out to get started."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-003",
+   "selected": [
+    "Serial number traceability for every board"
+   ],
+   "evidence": [
+    {
+     "src": "hearables-true-wireless-buds",
+     "quote": "MES-enabled assembly with full traceability and advanced final processing."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

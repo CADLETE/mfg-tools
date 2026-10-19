@@ -1,0 +1,398 @@
+{
+ "supplier": {
+  "id": "hmpcb",
+  "name": "HMPCB Solutions",
+  "basis": "extracted",
+  "website": "https://hmpcb.in",
+  "comment": null,
+  "sources": {
+   "about-1": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "8089098db919ae1afad6403e64f637f67e84141f04e7ebdcebca2fc0062145d7",
+    "status": 200,
+    "textLines": 150,
+    "url": "https://www.hmpcb.in/about-1"
+   },
+   "about-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5811d4e204c3bc84bd97c0f774ef0b0c2528691ba848d99d1bb6d5ed56cf248d",
+    "status": 200,
+    "textLines": 7,
+    "url": "https://www.hmpcb.in/about-us"
+   },
+   "assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3af929563c27de38a525098304e33de95cd4ebae48391ec65c4e897699ae7c9b",
+    "status": 200,
+    "textLines": 6,
+    "url": "https://www.hmpcb.in/assembly"
+   },
+   "baking-oven": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "358d4cbb11dba0b11dd71bfa94cde6e6abdddaa4728a83c7963aa72223bce0cb",
+    "status": 200,
+    "textLines": 7,
+    "url": "https://www.hmpcb.in/baking-oven"
+   },
+   "blog-categories-outdoor-lighting": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "3b28228ea34d25506d18a6c7b93288ddbcf808843b9bb345eafe9837ab5aa3f6",
+    "status": 200,
+    "textLines": 160,
+    "url": "https://www.hmpcb.in/blog/categories/outdoor-lighting"
+   },
+   "blog": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5c7b20b5e1f57acf194098a581b85d7c7d984ae1a1c154faafa2610bcd20d31a",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://www.hmpcb.in/blog"
+   },
+   "book-online": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "f0ed6fc5dc3465b631b7d1a604a50e24a76de14fce38fe2a3a0df817b62968b2",
+    "status": 200,
+    "textLines": 189,
+    "url": "https://www.hmpcb.in/book-online"
+   },
+   "brushing-machines": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0eb2d440f732ede2583a99f097ecc5175bd23d8ff22d7130c24c6cd1c141e3f5",
+    "status": 200,
+    "textLines": 6,
+    "url": "https://www.hmpcb.in/brushing-machines"
+   },
+   "cem1-pcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f0b98c220bdfdbb5753c0ea137aa08e2ddeddc4aa1423c84a92518d876ee5985",
+    "status": 200,
+    "textLines": 6,
+    "url": "https://www.hmpcb.in/cem1-pcb"
+   },
+   "circuit-design": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8a36ff765d02101e9914be15d755ccda26488e77b94058a49d3582ffb52268d0",
+    "status": 200,
+    "textLines": 6,
+    "url": "https://www.hmpcb.in/circuit-design"
+   },
+   "cnc-machine": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "78fbd62dc8145a5780071cb506cee75a829c5f3f271d6762baa7b72546721987",
+    "status": 200,
+    "textLines": 6,
+    "url": "https://www.hmpcb.in/cnc-machine"
+   },
+   "contact-us": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "86ba27dd07ea1aa1640fabc63aa8d34b1741894256f78cf5913eb79cbc53eb6a",
+    "status": 200,
+    "textLines": 166,
+    "url": "https://www.hmpcb.in/contact-us"
+   },
+   "contact": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d31dbe3920efa35ef04cce37432c893a1be01abedaaef0fd50d5d2d5fd9c3893",
+    "status": 200,
+    "textLines": 7,
+    "url": "https://www.hmpcb.in/contact"
+   },
+   "ems-smt": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2d6d2d2b034c8a6b247dd7bd9017d4ab6d1b319a79297620132781ea4a841a84",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://www.hmpcb.in/ems-smt"
+   },
+   "etching": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "605a5cb830beb51d196a1a636b48743e66e0aebb141a1c18b6364d8abf00919a",
+    "status": 200,
+    "textLines": 6,
+    "url": "https://www.hmpcb.in/etching"
+   },
+   "exposure": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "730d9009a6c091ab1a30f6a278a2c962de433d59cee41945a7fd3042aa8f7cda",
+    "status": 200,
+    "textLines": 146,
+    "url": "https://www.hmpcb.in/exposure"
+   },
+   "flood-lights": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "008cb0e14d4834a2e7284c95be1bc56e943d88a4a1c4346e3b9cdbeefd49b9dc",
+    "status": 200,
+    "textLines": 6,
+    "url": "https://www.hmpcb.in/flood-lights"
+   },
+   "fr4": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c48ffead144fe471aaddd8759369207939480dcb2415af0fc017230895db7b8b",
+    "status": 200,
+    "textLines": 6,
+    "url": "https://www.hmpcb.in/fr4"
+   },
+   "highbay-light": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b7a05b710d028676907acfec8557d5a85156250a0fa800cf9dfc18ea0ff1b476",
+    "status": 200,
+    "textLines": 6,
+    "url": "https://www.hmpcb.in/highbay-light"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5a031e67737ecf0369ebd28f558c58bcf1d89af4155aff9cd34b6848422e3731",
+    "status": 200,
+    "textLines": 24,
+    "url": "https://www.hmpcb.in/post/hmpcb-solutions-leading-the-way-in-advanced-lighting-technology"
+   },
+   "lacquer-machine": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "acb51bb055859458d9fb33c349b1359b2a82e1cb62898aeade64b3400b18b00a",
+    "status": 200,
+    "textLines": 6,
+    "url": "https://www.hmpcb.in/lacquer-machine"
+   },
+   "market-segments": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9168a307fc1ef5a7dcb91052a85110e4fcbaa27498fe481b780918c7315ddb7c",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://www.hmpcb.in/market-segments"
+   },
+   "materials": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7bdc5a76512eb76c8f56d1c29440b8a3f6aae930732da69942452c534198880c",
+    "status": 200,
+    "textLines": 35,
+    "url": "https://www.hmpcb.in/materials"
+   },
+   "metal-pcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "05231ab4e7bab3f7a55920e1a0e1d5a2db1d66005c07a26e788c3ddfb775f4df",
+    "status": 200,
+    "textLines": 6,
+    "url": "https://www.hmpcb.in/metal-pcb"
+   },
+   "post-high-quality-assembly-services-for-lighting-industry-by-hmpcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "14afcc1acace80429229bba2d96e46d80cc16497c397434b8631d6f73f97b80f",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://www.hmpcb.in/post/high-quality-assembly-services-for-lighting-industry-by-hmpcb"
+   },
+   "post-power-adapters-pcb-solutions-hmpcb-manufacturer-in-uttar-pradesh": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "310cc9a0668eea50cdce550dc13994154417ca250d5c6778a4712c18bcbba70f",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://www.hmpcb.in/post/power-adapters-pcb-solutions-hmpcb-manufacturer-in-uttar-pradesh"
+   },
+   "post-single-sided-pcb-manufacturer-hmpcb-solutions-in-greater-noida": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "aa6184d8751731756a11aac11a4debcfe25fb0d50993c5816d7b12dc2f39a2af",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://www.hmpcb.in/post/single-sided-pcb-manufacturer-hmpcb-solutions-in-greater-noida"
+   },
+   "printing-table": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4ee585fc4c2cf8d9c2969617943525cbdd30adc6397c7f2c85e67be7eab1431e",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://www.hmpcb.in/printing-table"
+   },
+   "products-services": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "79e95928c4396dcec40eba10f6be5764d99a100fe604894b7366b16bcb5bf5d9",
+    "status": 200,
+    "textLines": 148,
+    "url": "https://www.hmpcb.in/products-services"
+   },
+   "quick-prototyping": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fc867fdd8c0d9e7a0b002fbf1237213d2f534df25684a2aca15cd6c39a3055ce",
+    "status": 200,
+    "textLines": 6,
+    "url": "https://www.hmpcb.in/quick-prototyping"
+   },
+   "research-development": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "90b71790a1148c9597e507f928c1e5b1db45c59b6302d1bf680a3046bfd1fc37",
+    "status": 200,
+    "textLines": 6,
+    "url": "https://www.hmpcb.in/research-development"
+   },
+   "service-page-pcb-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9b69c45e43b516ab986516329ff839fa7aad0b1fda189587040533be74a3ac96",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://www.hmpcb.in/service-page/pcb-assembly"
+   },
+   "service-page-pcb-consultation": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "988071596138b7e5113259351f7c134d9d1c0d1f9e833bd3abc76bf4c9726b68",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://www.hmpcb.in/service-page/pcb-consultation"
+   },
+   "service-page-pcb-fabrication": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "511649ea35956d3f155aea6aaa999b8a4876ec1f7f8198164a2108ca8311f085",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://www.hmpcb.in/service-page/pcb-fabrication"
+   },
+   "services": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "785a9358c73606bbc8fa15f70a38927ab52b7663569bf06c1174e812774e595f",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://www.hmpcb.in/services"
+   },
+   "shearing-machine": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "73488d0c317e530b91f49cf7795bfcece48013874ded615a4352b2af28b87cd8",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://www.hmpcb.in/shearing-machine"
+   },
+   "street-light": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "29b9aeb40cce32665179e05ffc01cf4f28f1d6e1dce51701004293dbebf4f96c",
+    "status": 200,
+    "textLines": 6,
+    "url": "https://www.hmpcb.in/street-light"
+   },
+   "uv-ir-curing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e13402ba4240f61912f41e613d52b02b1a0808870efcb4d2b4f94528d89ab6f4",
+    "status": 200,
+    "textLines": 7,
+    "url": "https://www.hmpcb.in/uv-ir-curing"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided"
+  ],
+  "ASM-031": [
+   "MSD handling and baking oven"
+  ],
+  "FAB-001": 1,
+  "FAB-005": [
+   "Aluminium metal core PCB (MCPCB)"
+  ],
+  "FAB-058": [
+   "green",
+   "black",
+   "blue",
+   "red",
+   "white"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-1",
+     "quote": "EMS (SMT)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-1",
+     "quote": "EMS (SMT)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-031": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "baking-oven",
+     "quote": "Baking Oven | Hmpcb Solutions"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "cem1-pcb",
+     "quote": "offers CEM-1 PCBs (Composite Epoxy Material 1), which are a type of single-sided printed circuit board."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "materials",
+     "quote": "Metal Based"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-058": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "materials",
+     "quote": "SOLDER MASK COLOR GREEN, BLACK, WHITE, BLUE, RED"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

@@ -1,0 +1,102 @@
+SOURCE: https://www.supremecircuits.in/capabilities.php
+FETCHED: x
+
+Technical Capabilities | Supreme Circuits - Advanced PCB Manufacturing
+Supreme Circuits is equipped with a wide range of advanced technical capabilities, enabling us to produce high-quality PCBs with precision and reliability. Below are the detailed specifications of our technical capabilities:
+Technical Capabilities
+Multilayer PCB
+ROW: Max No of layer | 12
+ROW: Max Board Size(mm) | 415mm x 585mm
+ROW: Board Thickness(mm) | 0.4 mm to 3.20 mm
+ROW: Base Material | FR4, High TG (on Demand)
+ROW: Inner Layer Copper Cladding | Max. Cu wt. for Planes 70μ Max. Cu wt. for Signals 70μ Min. Cu wt. 18μ | Max. Cu wt. for Planes | 70μ | Max. Cu wt. for Signals | 70μ | Min. Cu wt. | 18μ
+ROW: Max. Cu wt. for Planes | 70μ
+ROW: Max. Cu wt. for Signals | 70μ
+ROW: Min. Cu wt. | 18μ
+ROW: Circuit Layer (in mm) Inner Layer | For start copper thickness of 18μ min Track Width - 0.15mm (6 mil) min track spacing - 0.15mm (6 mil) For start copper thickness of 35μ min Track Width - 0.20mm min track spacing - 0.20mm For start copper thickness of 70μ min Track Width - 0.25mm min track spacing - 0.25mm | For start copper thickness of 18μ | min Track Width - 0.15mm (6 mil) min track spacing - 0.15mm (6 mil) | For start copper thickness of 35μ | min Track Width - 0.20mm min track spacing - 0.20mm | For start copper thickness of 70μ | min Track Width - 0.25mm min track spacing - 0.25mm
+ROW: For start copper thickness of 18μ | min Track Width - 0.15mm (6 mil) min track spacing - 0.15mm (6 mil)
+ROW: For start copper thickness of 35μ | min Track Width - 0.20mm min track spacing - 0.20mm
+ROW: For start copper thickness of 70μ | min Track Width - 0.25mm min track spacing - 0.25mm
+ROW: Drilling
+ROW: Blind and Buired vias manufacturable Yes Drill to track Clearance for inner layer (upto 6 Layers) 0.30 mm Drill to Track clearance for inner layer ( > 6 Layers) 0.40 mm | Blind and Buired vias manufacturable | Yes | Drill to track Clearance for inner layer (upto 6 Layers) | 0.30 mm | Drill to Track clearance for inner layer ( > 6 Layers) | 0.40 mm
+ROW: Blind and Buired vias manufacturable | Yes
+ROW: Drill to track Clearance for inner layer (upto 6 Layers) | 0.30 mm
+ROW: Drill to Track clearance for inner layer ( > 6 Layers) | 0.40 mm
+ROW: Layer Construction
+ROW: Min. Core Thickness 0.15 mm Min. Dielectric thickness 0.15 mm | Min. Core Thickness | 0.15 mm | Min. Dielectric thickness | 0.15 mm
+ROW: Min. Core Thickness | 0.15 mm
+ROW: Min. Dielectric thickness | 0.15 mm
+ROW: Copper Cladding
+ROW: Max. Copper thickness 140μ Min. Copper thickness 35μ | Max. Copper thickness | 140μ | Min. Copper thickness | 35μ
+ROW: Max. Copper thickness | 140μ
+ROW: Min. Copper thickness | 35μ
+Single Side / Double Side PCB
+ROW: Max Board Size(mm) | 600mm x 1200mm
+ROW: Board Thickness(mm) | 0.20 , 0.4 , 0.6 , 0.8 , 1.00 , 1.6 , 2.4 , 3.2
+ROW: Min Finished Board | 0.20mm
+ROW: Base Material | FR4, High TG and Rogers (on Demand)
+ROW: Circuit Layer (in mm) | For start copper thickness of 18μ min Track Width - 0.15mm (6 mil) min track spacing - 0.15mm (6 mil) For start copper thickness of 35μ min Track Width - 0.20mm min track spacing - 0.20mm For start copper thickness of 70μ min Track Width - 0.25mm min track spacing - 0.25mm | For start copper thickness of 18μ | min Track Width - 0.15mm (6 mil) min track spacing - 0.15mm (6 mil) | For start copper thickness of 35μ | min Track Width - 0.20mm min track spacing - 0.20mm | For start copper thickness of 70μ | min Track Width - 0.25mm min track spacing - 0.25mm
+ROW: For start copper thickness of 18μ | min Track Width - 0.15mm (6 mil) min track spacing - 0.15mm (6 mil)
+ROW: For start copper thickness of 35μ | min Track Width - 0.20mm min track spacing - 0.20mm
+ROW: For start copper thickness of 70μ | min Track Width - 0.25mm min track spacing - 0.25mm
+Copper Cladding
+ROW: Max. Copper thickness | 140μ
+ROW: Min. Copper thickness | 35μ
+Drilling (All Values are in mm) for Single/Double/Multilayer
+ROW: Sr | Specification |
+ROW: a) | Min. finished via hole size | 0.20mm
+ROW: b) | Min. finished via pad size | 0.50mm
+ROW: c) | Min. annular ring | 0.15mm
+ROW: d) | Drill to drill clearance | 0.20mm
+ROW: e) | Min. slot size for PTH slots (Tool size) | 0.70mm
+ROW: g) | Min. drill size for plated holes on board edge | 0.80mm
+ROW: h) | Min. drill to drill clearance for plated holes on board edge | 0.80mm
+Surface Finish
+ROW: Sr | Specification | Availability
+ROW: a) | HAL (Leaded & Lead free) | YES
+ROW: b) | Electrolytic Gold / Nickel | YES
+ROW: c) | Electroless Nickle / Gold | YES
+ROW: d) | Immersion Silver | YES
+ROW: e) | Immersion Tin | YES
+ROW: f) | SMOBC with OSP | YES
+Solder Mask
+ROW: Sr | Specification | Availability
+ROW: a) | Mask opening | 0.2 mm
+ROW: b) | Min. soldermask web width between pads | 0.2 mm
+ROW: e) | SM to trace clearance | 0.10 mm
+ROW: f) | Via fill max drill size | 0.40 mm
+ROW: g) | Mask Color availability | Green, Black, White, Blue, Red
+Legend
+ROW: Sr | Specification | Value
+ROW: a) | Legend line width | 0.15 mm to 0.20 mm
+ROW: b) | Min. character height | 1.00 mm
+Scoring
+ROW: Sr | Specification | Value
+ROW: a) | Angle for v-cut | 30 degree
+ROW: b) | Jump scoring | Yes
+Routing
+ROW: Sr | Specification | Value
+ROW: a) | Min. router size | 0.80 mm
+Copper Clearance from PCB Edge
+ROW: Sr | Specification | Value
+ROW: a) | For routing | 0.4 mm
+ROW: b) | For scoring | 0.5 mm
+ROW: c) | For inner layer | 0.5 mm
+Carbon
+ROW: Sr | Specification | Value
+ROW: a) | Min. line width | 0.30 mm
+ROW: b) | Min. carbon – carbon spacing | 0.25 mm
+Peelable
+ROW: Sr | Specification | Value
+ROW: a) | Minimum width of any Peel-off element | 1.00 mm
+ROW: b) | Maximum coverable hole ENDSIZE | 4.00 mm
+Drill Tolerances
+ROW: PTH Hole Size | PTH Tolerance | NPTH Hole Size | NPTH Tolerance
+ROW: 0.50-3.50 mm | +/- 0.075 mm | <3 mm | +/- 0.05 mm
+ROW: >3.50 mm | +/- 0.10mm | >3 mm | +/- 0.10 mm
+Other Tolerances
+ROW: PCB Size | +/- 0.20 mm
+ROW: PCB Thickness | +/- 20% (Up to 0.8 mm thickness) +/- 10% (Above 1.0 mm thickness)
+ROW: Trace Width / Spacing | +/- 10 %
+ROW: Copper Thickness Inside Hole | >= 20 um
+ROW: Bow & twist tolerance | +/- 1%

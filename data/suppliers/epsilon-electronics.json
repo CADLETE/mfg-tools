@@ -1,0 +1,1318 @@
+{
+ "supplier": {
+  "id": "epsilon-electronics",
+  "name": "Epsilon Electronics",
+  "basis": "extracted",
+  "website": "https://www.epsilonelectronics.in",
+  "comment": null,
+  "sources": {
+   "2021-05": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1e1dc42b4f4f2b2b8029b2a89beb94567bf2ac67147b7e478cdc44e57bc14e56",
+    "status": 200,
+    "textLines": 45,
+    "url": "https://www.mfg.epsilonelectronics.in/2021/05"
+   },
+   "2021": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b586b863e40cff35969b0c7a8df8d2cf9134885ffebfd5729dee1ab4b2921342",
+    "status": 200,
+    "textLines": 45,
+    "url": "https://www.mfg.epsilonelectronics.in/2021"
+   },
+   "2023-09": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b532e14511e7d990db84b72103704df0517fce3f58972cb3828087c02cd5e388",
+    "status": 200,
+    "textLines": 42,
+    "url": "https://www.mfg.epsilonelectronics.in/2023/09"
+   },
+   "2023-10": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "75413d1d8b707ab1de964d52a17ae18ec2d37eb5b42386d73e3ce69fe164e106",
+    "status": 200,
+    "textLines": 42,
+    "url": "https://www.mfg.epsilonelectronics.in/2023/10"
+   },
+   "2023-11": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2500dfe836b35da02bf26735df2ccfb97d76ccf743d5f1bd44d11314650d034b",
+    "status": 200,
+    "textLines": 42,
+    "url": "https://www.mfg.epsilonelectronics.in/2023/11"
+   },
+   "2023": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6efe92af70290e459d7c857a1d3e36b35e1604a6cc035727bbc91e95f40baeed",
+    "status": 200,
+    "textLines": 48,
+    "url": "https://www.mfg.epsilonelectronics.in/2023"
+   },
+   "2024-02": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0967b073f2327670f51d1073f33b06169cbf8c8a4b938929c536fe8e2f16ccaf",
+    "status": 200,
+    "textLines": 42,
+    "url": "https://www.mfg.epsilonelectronics.in/2024/02"
+   },
+   "2024-08": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7e6c1eef18d73be96fd178cfadef5c6a3c10fa392663898d9956d8cc4244dd93",
+    "status": 200,
+    "textLines": 42,
+    "url": "https://www.mfg.epsilonelectronics.in/2024/08"
+   },
+   "2024-10": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "eab4c06d982224a25f53bfd4bde6f5645b01dec872e4eb4b82b37976edf88940",
+    "status": 200,
+    "textLines": 42,
+    "url": "https://www.mfg.epsilonelectronics.in/2024/10"
+   },
+   "2024": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "306791361c0369e5847bd36b674615313630c0493c0d44f77d4e5a26b06df660",
+    "status": 200,
+    "textLines": 48,
+    "url": "https://www.mfg.epsilonelectronics.in/2024"
+   },
+   "2025-02": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "068fe39e5af1173f075be9aa0a52cb728a6cc187473a484f26ab65a095904be7",
+    "status": 200,
+    "textLines": 42,
+    "url": "https://www.mfg.epsilonelectronics.in/2025/02"
+   },
+   "2025-06": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "32d117daf7406027742f3ccb81aecc200cbea4dcc04395f8680ebb924e013607",
+    "status": 200,
+    "textLines": 42,
+    "url": "https://www.mfg.epsilonelectronics.in/2025/06"
+   },
+   "2025-12": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "efd0a94ccfc070c4b600216abcd434f23aa599a374710ae555548d13f2de509f",
+    "status": 200,
+    "textLines": 42,
+    "url": "https://www.mfg.epsilonelectronics.in/2025/12"
+   },
+   "2025": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1030fff0679ddb5cfea336de9e37212188c7cb45ff690eefb0e3694e7ad61f12",
+    "status": 200,
+    "textLines": 48,
+    "url": "https://www.mfg.epsilonelectronics.in/2025"
+   },
+   "2026-06": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d96bae8f3f20e185e18fa0356c71a51d91253f16577bb67269062b83d306ddd0",
+    "status": 200,
+    "textLines": 41,
+    "url": "https://www.mfg.epsilonelectronics.in/2026/06"
+   },
+   "2026": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "923ac4e19cea2616635be6b0ad690b7127552dd5e7cf6bc6d3a5f1a2606c922c",
+    "status": 200,
+    "textLines": 41,
+    "url": "https://www.mfg.epsilonelectronics.in/2026"
+   },
+   "about-us-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "330a6d35425076b95dc7689b3840689d30f218566cd2d0c589dd4682363801c1",
+    "status": 200,
+    "textLines": 77,
+    "url": "https://www.mfg.epsilonelectronics.in/about-us/"
+   },
+   "about-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2816fe3ab9967116a325cbe9fd6d9d3219f1faa904518603374721b4d38e64ad",
+    "status": 200,
+    "textLines": 91,
+    "url": "https://www.epsilonelectronics.in/about-us/"
+   },
+   "blog": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "831eaf22a3dd8a4137fbfa4c084b4f7df7926dccea9290cdb809fc9be8f5385b",
+    "status": 200,
+    "textLines": 60,
+    "url": "https://www.mfg.epsilonelectronics.in/blog"
+   },
+   "bom-sourcing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3c4564ef689246b197f2da7d9ad1ee499d5895daf51d60b3f0abf032bcc4f21e",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://www.mfg.epsilonelectronics.in/bom-sourcing"
+   },
+   "career": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "02830eecd5f422c6020eecd6bbae75fe56c4a823c9fcc72a30b6ec70da3d6da8",
+    "status": 200,
+    "textLines": 52,
+    "url": "https://www.epsilonelectronics.in/career/"
+   },
+   "certificate": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2c3b264d6f22aa913e85e057d386b762904f119c7db66e39df2787c7113c1fe1",
+    "status": 200,
+    "textLines": 6,
+    "url": "https://www.mfg.epsilonelectronics.in/certificate"
+   },
+   "common-pcb-issues-failures-guide": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5a0d4a014b0a3f47089088de598a9787a18d00500b50af9b9a1aa3f880b458e3",
+    "status": 200,
+    "textLines": 117,
+    "url": "https://www.mfg.epsilonelectronics.in/common-pcb-issues-failures-guide"
+   },
+   "contact-us-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bc188128658fb15be91ee72f43d7dfd6dbddfebc559211beb6a00899f03fb7a4",
+    "status": 200,
+    "textLines": 23,
+    "url": "https://www.mfg.epsilonelectronics.in/contact-us"
+   },
+   "contact-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "56d3d0e2a53558984263cbc33a2ff7027aa79e251e822ad20c007f3155e5df69",
+    "status": 200,
+    "textLines": 28,
+    "url": "https://www.epsilonelectronics.in/contact-us/"
+   },
+   "electronics-component-sourcing-supply-chain-challenges": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "74fcf05c450a3ee559e3078b20ef3c355c3ddd03c1b3f04b36c8e370fefa8d84",
+    "status": 200,
+    "textLines": 188,
+    "url": "https://www.mfg.epsilonelectronics.in/electronics-component-sourcing-supply-chain-challenges"
+   },
+   "electronics-product-development-company-end-to-end": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d0fc22c425bc49d348c1865956dcacfab34a3905533b453a3cefba07af750c0f",
+    "status": 200,
+    "textLines": 146,
+    "url": "https://www.epsilonelectronics.in/electronics-product-development-company-end-to-end/"
+   },
+   "epsilon-sports-analytics": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1903cd1af23a24c23d6bc98139b45439904b7114370c5dbe39c5aacf94ff896d",
+    "status": 200,
+    "textLines": 49,
+    "url": "https://www.epsilonelectronics.in/epsilon-sports-analytics/"
+   },
+   "home-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c9e0bc5a6b3f252b923f3a064a2805057eb06806d9371d90b4efe089f16ea01c",
+    "status": 200,
+    "textLines": 149,
+    "url": "https://www.mfg.epsilonelectronics.in/"
+   },
+   "home-3": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "dac9cfde64439adfe37ffb3f9195ed1ea22bd9ffeaafd831dd61cf701551549e",
+    "status": 200,
+    "textLines": 132,
+    "url": "https://www.epsilonelectronics.in/home/"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "420ce3b908a3f5c2cd8215bf1005af4efe71b18f9d4d3868b3b7f4156ad4f5b8",
+    "status": 200,
+    "textLines": 20,
+    "url": "https://www.epsilonelectronics.in"
+   },
+   "how-to-optimize-your-bom-for-production-activity": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "354b401ff34078a3324c1d9e9dd20430237981a7d0811887d9abd01e293dfea0",
+    "status": 200,
+    "textLines": 90,
+    "url": "https://www.mfg.epsilonelectronics.in/how-to-optimize-your-bom-for-production-activity"
+   },
+   "how-to-select-the-hardware-design-company": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cd70e3adc299e97813e829c45750687d274deec683519e58ab7c89d669ed66ef",
+    "status": 200,
+    "textLines": 128,
+    "url": "https://www.epsilonelectronics.in/how-to-select-the-hardware-design-company/"
+   },
+   "industry-audio-video-technology-solution": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "37db34de81d813f6f9da573c7d7ba1f1e2e59ea942753e1ce5e07c8f7c0700ad",
+    "status": 200,
+    "textLines": 67,
+    "url": "https://www.epsilonelectronics.in/industry/audio-video-technology-solution/"
+   },
+   "industry-home-building-automation-solution": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "019322b3e0e1e6fcead50e4cf3b671552554bad61e29d75101c861f94071a232",
+    "status": 200,
+    "textLines": 49,
+    "url": "https://www.epsilonelectronics.in/industry/home-building-automation-solution/"
+   },
+   "industry-industry-4-0": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6e4b798af4b4d72529f0145d2a5d8eeed3b248c30f1cfffcd59f874b033c3d16",
+    "status": 200,
+    "textLines": 42,
+    "url": "https://www.epsilonelectronics.in/industry/industry-4-0/"
+   },
+   "industry-medical-healthcare-solution": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "767bbf630f3c24ad9a58b39a207f16f0ced8cb6a99c0a11989effceea064f250",
+    "status": 200,
+    "textLines": 47,
+    "url": "https://www.epsilonelectronics.in/industry/medical-healthcare-solution/"
+   },
+   "industry-transport-automotive-solution": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8c49dffefe903359f26a3cd7342396d340ce4f84c8aa90796acc5955edd65033",
+    "status": 200,
+    "textLines": 61,
+    "url": "https://www.epsilonelectronics.in/industry/transport-automotive-solution/"
+   },
+   "industry-wearable-life-style-technology-solution": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "64e7c69c3b15a504e1d7e9ddb90e8edaba2457985d93263cc6b836daafb356e2",
+    "status": 200,
+    "textLines": 57,
+    "url": "https://www.epsilonelectronics.in/industry/wearable-life-style-technology-solution/"
+   },
+   "industry": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "57cb4a320439ee413e33e5a11b096e26c34e41040c9e34f626d585729f3d00fb",
+    "status": 200,
+    "textLines": 37,
+    "url": "https://www.epsilonelectronics.in/industry/"
+   },
+   "inquiry": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "65f186fc72b52c8e1a304b4982ca8339cca53b7b3ae8ec55b8dc1d477d3b557b",
+    "status": 200,
+    "textLines": 6,
+    "url": "https://www.mfg.epsilonelectronics.in/inquiry"
+   },
+   "internet-of-things-in-manufacturing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "812073576658724cb96e6d0b76a1c26b1ecd77ec064099e7f6ba3464499375ca",
+    "status": 200,
+    "textLines": 63,
+    "url": "https://www.epsilonelectronics.in/internet-of-things-in-manufacturing/"
+   },
+   "internet-of-things-in-medical-healthcare": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "83c827c2a2c428768c9a27a1e9088e536d1ea5c7e8b187760357fe8d6393b414",
+    "status": 200,
+    "textLines": 64,
+    "url": "https://www.epsilonelectronics.in/internet-of-things-in-medical-healthcare/"
+   },
+   "iot-in-asset-management-and-tracking": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5e32af0bb9f3a9735f189afdbd604e09dd269826cfc82bcdf06cf6ca3f7288fd",
+    "status": 200,
+    "textLines": 60,
+    "url": "https://www.epsilonelectronics.in/iot-in-asset-management-and-tracking/"
+   },
+   "iot-in-the-education-system": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cf0642d26ad251ac150c898790f3c872a75c6d6d747ec7026a9bed772815b362",
+    "status": 200,
+    "textLines": 123,
+    "url": "https://www.epsilonelectronics.in/iot-in-the-education-system/"
+   },
+   "iot-system-importance-for-hydroponics-farming-system": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "de010158570fff578dd2abe318db0e3969d8b7bf1e01b8f7e8bba6b9d3b9d2af",
+    "status": 200,
+    "textLines": 70,
+    "url": "https://www.epsilonelectronics.in/iot-system-importance-for-hydroponics-farming-system/"
+   },
+   "manufacturing-setup": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "02f12266824515036ebd735f7089443aa82cc31b936b3e0b633c3cabedb9f85b",
+    "status": 200,
+    "textLines": 92,
+    "url": "https://www.mfg.epsilonelectronics.in/manufacturing-setup"
+   },
+   "navigating-the-complexities-of-flexible-pcb-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "882a120e2dcb80125f9b5d09e128980f2a42f53704f94b9a73f035ffd8c819e5",
+    "status": 200,
+    "textLines": 100,
+    "url": "https://www.mfg.epsilonelectronics.in/navigating-the-complexities-of-flexible-pcb-assembly"
+   },
+   "pcb-assembly-service-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4874801e7280aab685344481f44ae02ec44cac400d80982757e45ec67d0c4550",
+    "status": 200,
+    "textLines": 88,
+    "url": "https://www.epsilonelectronics.in/pcb-assembly-service/"
+   },
+   "pcb-assembly-service": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3a9f50f758c52f75edeae926f2441512c99530033f23eff27843e8c9181ce3e7",
+    "status": 200,
+    "textLines": 83,
+    "url": "https://www.mfg.epsilonelectronics.in/pcb-assembly-service"
+   },
+   "pcb-layout-design-tips-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a17f20c012160c141c5082c690737f284fe215294e7dbdca29339c3e3403e3be",
+    "status": 200,
+    "textLines": 92,
+    "url": "https://www.epsilonelectronics.in/pcb-layout-design-tips/"
+   },
+   "pcb-layout-design-tips": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "58cdcd6e8e304317bedf6e99942cdcd3f5ed911cba59feac56d13a29147942d7",
+    "status": 200,
+    "textLines": 82,
+    "url": "https://www.mfg.epsilonelectronics.in/pcb-layout-design-tips"
+   },
+   "pcb-substrate-for-pcb-fabrication": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "354e9defdcf82b872698dcc0ef44a014bf36f3ceacdd94e1babc9ba548204092",
+    "status": 200,
+    "textLines": 93,
+    "url": "https://www.mfg.epsilonelectronics.in/pcb-substrate-for-pcb-fabrication"
+   },
+   "portfolio-auto-measurement-system": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d84d2ad9695f3148127547be05df19c3616150f9d500acf6bf47dee2f29fb7ff",
+    "status": 200,
+    "textLines": 46,
+    "url": "https://www.epsilonelectronics.in/portfolio/auto-measurement-system/"
+   },
+   "portfolio-ble-data-logger": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "73283307cc4e0944da3674b75da11e1c8128b9d07a38649e9dc317528c7b5250",
+    "status": 200,
+    "textLines": 50,
+    "url": "https://www.epsilonelectronics.in/portfolio/ble-data-logger/"
+   },
+   "portfolio-category-design-development-page-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "47d537fab73b86e4182ac3721f4fe56779e51d94b10234463d8609a9afa6f5bb",
+    "status": 200,
+    "textLines": 14,
+    "url": "https://www.epsilonelectronics.in/portfolio-category/design-development/page/2/"
+   },
+   "portfolio-category-design-development": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3b2895ec7d2f1cd409175944009d8ae2c68c31031d45be12b42cae28862145b9",
+    "status": 200,
+    "textLines": 59,
+    "url": "https://www.epsilonelectronics.in/portfolio-category/design-development/"
+   },
+   "portfolio-cxl-instrument": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2fb0c344be38688790083d7db83056b636abbe08707000a0d317abf7fb85d434",
+    "status": 200,
+    "textLines": 43,
+    "url": "https://www.epsilonelectronics.in/portfolio/cxl-instrument/"
+   },
+   "portfolio-infusing-pump": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c40eeb78ac1997fd081941eb0d519a0e216bfc029e776a081b0621a5cd803a8e",
+    "status": 200,
+    "textLines": 52,
+    "url": "https://www.epsilonelectronics.in/portfolio/infusing-pump/"
+   },
+   "portfolio-page-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "dc1ea7bf4f90fcf57ac7943691418203df8afd55c28bd6cd6b4264c9b5dcbe18",
+    "status": 200,
+    "textLines": 15,
+    "url": "https://www.epsilonelectronics.in/portfolio/page/2/"
+   },
+   "portfolio-single-board-computer": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e33c651beeb910b95ae2812afd11a33d882d9423254242fd4d58ab8d6d9af862",
+    "status": 200,
+    "textLines": 47,
+    "url": "https://www.epsilonelectronics.in/portfolio/single-board-computer/"
+   },
+   "portfolio-smart-connected-wallet": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a047d2270da9b7bc99820458c5b87bc71fa12693c1f7da4d870b3ff3d60e325d",
+    "status": 200,
+    "textLines": 41,
+    "url": "https://www.epsilonelectronics.in/portfolio/smart-connected-wallet/"
+   },
+   "portfolio-smart-gardening": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "031690c923f8b02303d6ee5458388794600e84825ba2f614c2e4d8d11e1bfdf3",
+    "status": 200,
+    "textLines": 37,
+    "url": "https://www.epsilonelectronics.in/portfolio/smart-gardening/"
+   },
+   "portfolio-smart-switch-board": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b00033c0f3cbeccf1aa33e05dba2055490e5f79f2cae38d35a2b8e033efc6d9a",
+    "status": 200,
+    "textLines": 41,
+    "url": "https://www.epsilonelectronics.in/portfolio/smart-switch-board/"
+   },
+   "portfolio-social-distance-device": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "36f03ffb57be9b0754323a1513982d77b45af768e5ac3c5750f61aa37373eba8",
+    "status": 200,
+    "textLines": 45,
+    "url": "https://www.epsilonelectronics.in/portfolio/social-distance-device/"
+   },
+   "portfolio-surgical-headlight-controller": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "392aaafe1f756a70b4156901d18639e97a0221e243eee5695478055620da8edc",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://www.epsilonelectronics.in/portfolio/surgical-headlight-controller/"
+   },
+   "portfolio-three-phase-bldc-motor-driver": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "810d0d68958ea231d6db347f08bd78f67b5149986e90b2094e93b16c01280d67",
+    "status": 200,
+    "textLines": 57,
+    "url": "https://www.epsilonelectronics.in/portfolio/three-phase-bldc-motor-driver/"
+   },
+   "portfolio-universal-data-logger": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b3c92a17449deea9c757defe2ed1c5956916d8fc1d09cdde250db8a885f0e5a5",
+    "status": 200,
+    "textLines": 41,
+    "url": "https://www.epsilonelectronics.in/portfolio/universal-data-logger/"
+   },
+   "portfolio-water-quality-analysis-system": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7f3d64e7792eaf6b7d404836223fdedbdb0685ca849ddbfe74dd89205dda98a4",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://www.epsilonelectronics.in/portfolio/water-quality-analysis-system/"
+   },
+   "portfolio-wireless-beacons-gateway": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0a549f3502305393f1779cc4bc428303655953d504d4df8cfdb7eaab943ad044",
+    "status": 200,
+    "textLines": 46,
+    "url": "https://www.epsilonelectronics.in/portfolio/wireless-beacons-gateway/"
+   },
+   "portfolio-wireless-ecg-system": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5614c7b2871381b788762df32a64c472fdd171ae0ad64ec18aeb5b19cfd6435d",
+    "status": 200,
+    "textLines": 54,
+    "url": "https://www.epsilonelectronics.in/portfolio/wireless-ecg-system/"
+   },
+   "portfolio-wireless-eeg-machine": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "39cef7824dbc0101e956c51295bc110187804991540bed2867b70ab0d5402fda",
+    "status": 200,
+    "textLines": 34,
+    "url": "https://www.epsilonelectronics.in/portfolio/wireless-eeg-machine/"
+   },
+   "portfolio-wireless-smart-earphone": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bfaf5fb158110cba7bc0cbbedf612741e40534924c2a08e3a2b3fb12d8dfdd15",
+    "status": 200,
+    "textLines": 50,
+    "url": "https://www.epsilonelectronics.in/portfolio/wireless-smart-earphone/"
+   },
+   "portfolio": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "85f9152a44caeaab353efb99e1e885945dac6d114fb5c033b2d6fa650e945281",
+    "status": 200,
+    "textLines": 60,
+    "url": "https://www.epsilonelectronics.in/portfolio/"
+   },
+   "pre-certified-radio-hardware-in-design": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "62232af05e5c574aa0f08bd9974a441489b2ccd2b824dccc703948941b2a4ae4",
+    "status": 200,
+    "textLines": 106,
+    "url": "https://www.epsilonelectronics.in/pre-certified-radio-hardware-in-design/"
+   },
+   "product-design-strategy-for-iot-product": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5717268063d12382e44e36237dd05c6c69afe0ff84d6f6f607e2a3dc5afd1a67",
+    "status": 200,
+    "textLines": 88,
+    "url": "https://www.epsilonelectronics.in/product-design-strategy-for-iot-product/"
+   },
+   "role-of-sensors-in-artificial-intelligence": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f13e64efc54e6a37c9756e7b5cead3c2f49047dfc607f32ddcccd90e95998e93",
+    "status": 200,
+    "textLines": 74,
+    "url": "https://www.epsilonelectronics.in/role-of-sensors-in-artificial-intelligence/"
+   },
+   "role-of-testing-for-iot-device-and-solutions": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6a0a446b4f9f7166b545b212e87e4aa9ede5405afa018d7804dad2b0cccd59c2",
+    "status": 200,
+    "textLines": 123,
+    "url": "https://www.epsilonelectronics.in/role-of-testing-for-iot-device-and-solutions/"
+   },
+   "service-bom-sourcing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c7c807a6783db5edf0c199bbf8833a70120b7273fd80ca0935012002ad13cac9",
+    "status": 200,
+    "textLines": 43,
+    "url": "https://www.mfg.epsilonelectronics.in/service/bom-sourcing/"
+   },
+   "service-box-building": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "018d2e30feb6f330261f2f437e39cfadd6d28ad36830225aeb571216cf726a0d",
+    "status": 200,
+    "textLines": 59,
+    "url": "https://www.mfg.epsilonelectronics.in/service/box-building"
+   },
+   "service-mixed-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1c20b3f88ba024594fd4bc2d06eee2373f49ab72df2c3a8c4ce2545b095c4ebc",
+    "status": 200,
+    "textLines": 62,
+    "url": "https://www.mfg.epsilonelectronics.in/service/mixed-assembly"
+   },
+   "service-pcb-designing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c71d0443c362e642779587f79a9aad60707ccb766b75f30b4e8cdeebb0cadfc9",
+    "status": 200,
+    "textLines": 61,
+    "url": "https://www.mfg.epsilonelectronics.in/service/pcb-designing"
+   },
+   "service-smt-pcb-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "51f4aaaec32f873bcc944fd456c972dbe0eb328d0466b69d15fcac18378f19b3",
+    "status": 200,
+    "textLines": 73,
+    "url": "https://www.mfg.epsilonelectronics.in/service/smt-pcb-assembly"
+   },
+   "service-testing-inspection": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "52cb2b1cac52a39af86f0510c8e90fa0d6a8c9834ea631cad66ac701c60aca5e",
+    "status": 200,
+    "textLines": 61,
+    "url": "https://www.mfg.epsilonelectronics.in/service/testing-inspection"
+   },
+   "service-through-hole-pcb-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8ccfe8581e30cc1634ea03aa11b525629d9a52a0fb00e4a6ee606aaecf645c37",
+    "status": 200,
+    "textLines": 64,
+    "url": "https://www.mfg.epsilonelectronics.in/service/through-hole-pcb-assembly/"
+   },
+   "service-turnkey-pcb-assembly-service": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "44f30619dd4695df77ccd67e8b7d6163d02c17898b8e62668e336540a128a55a",
+    "status": 200,
+    "textLines": 79,
+    "url": "https://www.mfg.epsilonelectronics.in/service/turnkey-pcb-assembly-service/"
+   },
+   "services-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d15d9668c882f5d2cb2ce0cf812e71eabaaf8d10d57005ab455dd61ae2328249",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://www.mfg.epsilonelectronics.in/services"
+   },
+   "services-certification-compliances": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ebcadb5e07362b62189b2c91b7edd33cadcf375a1d946cf8c6e5be21cca8dd6d",
+    "status": 200,
+    "textLines": 67,
+    "url": "https://www.epsilonelectronics.in/services/certification-compliances/"
+   },
+   "services-embedded-hardware": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7fe4ac547131be1053a451a7896c0936b2e40deab0a0ed49f21d2b496b7d8157",
+    "status": 200,
+    "textLines": 46,
+    "url": "https://www.epsilonelectronics.in/services/embedded-hardware/"
+   },
+   "services-embedded-software": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b583194f72efa6df6c6c619a09d19cf556099f3ddf0c25695765eddbec3bcc47",
+    "status": 200,
+    "textLines": 57,
+    "url": "https://www.epsilonelectronics.in/services/embedded-software/"
+   },
+   "services-enclosure-design-3d-printing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c005e4a74ef7ed2a35c0280f67251b830c61490512cb62241f6de0257541abdf",
+    "status": 200,
+    "textLines": 60,
+    "url": "https://www.epsilonelectronics.in/services/enclosure-design-3d-printing/"
+   },
+   "services-pcb-assembly-testing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1eb7e7584902b5792c68c9329a176db2183540dd9426f29d0455ad6bb92f6502",
+    "status": 200,
+    "textLines": 24,
+    "url": "https://www.epsilonelectronics.in/services/pcb-assembly-testing/"
+   },
+   "services-pcb-design-manufacturing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "625e86fe103a6c8404fecef70ef178cfe9230f00862b28b31e8852abaa5025da",
+    "status": 200,
+    "textLines": 49,
+    "url": "https://www.epsilonelectronics.in/services/pcb-design-manufacturing/"
+   },
+   "services": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "487056efad587dbcedc0b5067493615becd6f8fbe889e2f9efd2f5009a12e11c",
+    "status": 200,
+    "textLines": 51,
+    "url": "https://www.epsilonelectronics.in/services/"
+   },
+   "smt-vs-tht-assembly-a-practical-guide-for-engineers-and-product-teams": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "829ea600105f21df3432c86dbe6e35efdc15be4cd65da9317a3a8d2f9c415321",
+    "status": 200,
+    "textLines": 89,
+    "url": "https://www.mfg.epsilonelectronics.in/smt-vs-tht-assembly-a-practical-guide-for-engineers-and-product-teams"
+   },
+   "stencil-printing-service": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d7a4f9b137a46203d4f743209048f05cfb439a1ca103b0ed12f0f3e522ff0416",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://www.mfg.epsilonelectronics.in/stencil-printing-service"
+   },
+   "technologies-used-in-tracking-products": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "104601103441e4d58c669d19a0875b5669a0024008a395c2acac6860baff1194",
+    "status": 200,
+    "textLines": 154,
+    "url": "https://www.epsilonelectronics.in/technologies-used-in-tracking-products/"
+   },
+   "technology-ai-machine-learning": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "64771a38721ddeb13b978d202931f08519e027ca4da458a954eed4c6e2d5857e",
+    "status": 200,
+    "textLines": 66,
+    "url": "https://www.epsilonelectronics.in/technology/ai-machine-learning/"
+   },
+   "technology-ble-technology": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "aec2007d0193ae2cd07d719402522574eefc6f2c67aa762a3e8c86eee109c627",
+    "status": 200,
+    "textLines": 76,
+    "url": "https://www.epsilonelectronics.in/technology/ble-technology/"
+   },
+   "technology-insight": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2cd179506be0ec05b70b4ef1abc3824341ef1c302403fbe6946751deff26113d",
+    "status": 200,
+    "textLines": 108,
+    "url": "https://www.epsilonelectronics.in/technology-insight/"
+   },
+   "technology-lora-technology": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f5edb45d39d0bcec11ad75a1ac776520faa87bedf5916cb4079beeb286df75bb",
+    "status": 200,
+    "textLines": 49,
+    "url": "https://www.epsilonelectronics.in/technology/lora-technology/"
+   },
+   "technology-nfc-technology": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a61b96d4ef7ab4fe7982fb13a722d1aab23125509461de6810f293e2d2bc566e",
+    "status": 200,
+    "textLines": 47,
+    "url": "https://www.epsilonelectronics.in/technology/nfc-technology/"
+   },
+   "technology-smart-metering": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c0534dc8f3da0a0fa4f4f82512206c71ebccc6ab5ed9406f7e76bd11d56fa853",
+    "status": 200,
+    "textLines": 47,
+    "url": "https://www.epsilonelectronics.in/technology/smart-metering/"
+   },
+   "technology-touch-gesture": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "379aeb52913855efd1355da93b09881d517677038f2290c90a5ffa5ef45306e7",
+    "status": 200,
+    "textLines": 68,
+    "url": "https://www.epsilonelectronics.in/technology/touch-gesture/"
+   },
+   "technology-wi-fi-technology": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "073ee33f9e607fca2c98af4faaef801fd96f7c9726ea0fb4e456f7aee7e6baea",
+    "status": 200,
+    "textLines": 63,
+    "url": "https://www.epsilonelectronics.in/technology/wi-fi-technology/"
+   },
+   "technology-wireless-technology": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6ff689e145d7987b3870128f308340f620a55d74779a3d340830c410b2ed8e05",
+    "status": 200,
+    "textLines": 21,
+    "url": "https://www.epsilonelectronics.in/technology/wireless-technology/"
+   },
+   "technology": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "83bec74f31771e5c991ca4c71fdebcd7b4b36e82910bfcb86ce536deb7e9b4ba",
+    "status": 200,
+    "textLines": 26,
+    "url": "https://www.epsilonelectronics.in/technology/"
+   },
+   "testimonials": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2dd90f34e3b786ed3d0943561b6ccc749822f1e5abe5ccea6ba73ad09d2bb2dd",
+    "status": 200,
+    "textLines": 7,
+    "url": "https://www.mfg.epsilonelectronics.in/testimonials"
+   },
+   "the-crucial-role-of-solder-paste-in-pcb-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "082a30733cb407abbb94ceff4ea628885137dcf5e325c9faecc36f76e23e34a2",
+    "status": 200,
+    "textLines": 106,
+    "url": "https://www.mfg.epsilonelectronics.in/the-crucial-role-of-solder-paste-in-pcb-assembly"
+   },
+   "voice-assistant-technology-how-smart-products-are-replacing-effort-edu-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5922029838286ef6bf2723b8cc2165ac622efc0a9517371f5661a13f8f21ad5c",
+    "status": 200,
+    "textLines": 107,
+    "url": "https://www.epsilonelectronics.in/voice-assistant-technology-how-smart-products-are-replacing-effort-educating-customers-and-reshaping-the-future-of-electronics/"
+   },
+   "voice-assistant-technology-how-smart-products-are-replacing-effort-edu": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "69f8300af12a51d55fec3b5cfcef3b5795a8bdb48a7edf59991977cad342617e",
+    "status": 200,
+    "textLines": 113,
+    "url": "https://www.mfg.epsilonelectronics.in/voice-assistant-technology-how-smart-products-are-replacing-effort-educating-customers-and-reshaping-the-future-of-electronics"
+   },
+   "what-are-product-design-standards": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1a77ed1deacc2d3b8c472597a28eef8f7dcc03c971f87501e72ce35cbb4b1dff",
+    "status": 200,
+    "textLines": 201,
+    "url": "https://www.epsilonelectronics.in/what-are-product-design-standards/"
+   },
+   "what-new-original-equipment-manufacturers-should-know": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "93ed010dee98de55e2d00e49d16b42121648f6ee5a5515bbc6b62ec47f514205",
+    "status": 200,
+    "textLines": 116,
+    "url": "https://www.mfg.epsilonelectronics.in/what-new-original-equipment-manufacturers-should-know"
+   },
+   "why-do-you-need-a-turnkey-electronics-manufacturer": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "af0d40d03b46235dc841e7358ba3800f49d33e6a9976eec6490bffb5c5d7c93d",
+    "status": 200,
+    "textLines": 95,
+    "url": "https://www.mfg.epsilonelectronics.in/why-do-you-need-a-turnkey-electronics-manufacturer"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "Through-hole (THT) assembly",
+   "Mixed SMT + THT",
+   "Wave soldering",
+   "Selective soldering",
+   "BGA assembly",
+   "Flex PCB assembly"
+  ],
+  "ASM-015": "01005",
+  "ASM-016": [
+   "01005 package supported",
+   "QFP / TQFP / LQFP"
+  ],
+  "ASM-025": [
+   "Tray / tube / loose part handling"
+  ],
+  "ASM-026": "panasonic + ball screw + x/y linear guides",
+  "ASM-029": [
+   "Lead-free process (SAC305 or similar)",
+   "Leaded process (Sn63/Pb37)"
+  ],
+  "ASM-032": [
+   "Potting / encapsulation",
+   "MCU programming / firmware flashing",
+   "Serial number / label marking",
+   "Box build / enclosure and cable harness integration"
+  ],
+  "ASM-035": [
+   "Cable and wire harness assembly"
+  ],
+  "CO-021": [
+   "ISO 9001",
+   "IATF 16949 (automotive)",
+   "ISO 13485 (medical)",
+   "UL certified PCB (UL file number in Notes)",
+   "ISO 14001 (environment)",
+   "ISO / IEC 27001 (information security)",
+   "RoHS compliant process",
+   "REACH compliant"
+  ],
+  "FAB-005": [
+   "Rogers / PTFE high-frequency laminates",
+   "Aluminium metal core PCB (MCPCB)",
+   "Copper core PCB",
+   "Polyimide flex PCB",
+   "Ceramic PCB"
+  ],
+  "FAB-015": 0.2,
+  "FAB-016": 3.0,
+  "FAB-024": [
+   "Controlled impedance"
+  ],
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)"
+  ],
+  "FAB-096": [
+   "IATF 16949",
+   "ISO 13485"
+  ],
+  "QA-002": [
+   "Solder paste inspection (SPI)",
+   "Automated optical inspection (AOI)",
+   "2D X-ray inspection",
+   "In-circuit test (ICT)",
+   "Functional test (FCT)",
+   "Boundary scan / JTAG test",
+   "Burn-in / thermal cycling",
+   "Manual visual inspection under magnification"
+  ],
+  "QA-003": [
+   "Serial number traceability for every board",
+   "Statistical process control used"
+  ],
+  "SRC-001": [
+   "Turnkey (you buy all components)",
+   "Global distributor sourcing"
+  ],
+  "SRC-007": [
+   "Buys only from authorised distributors or manufacturers"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "2021-05",
+     "quote": "May, 2021 - PCB Assembly"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "2021-05",
+     "quote": "SMT vs THT Assembly – A Practical Guide for Engineers and Product Teams"
+    },
+    {
+     "src": "home-2",
+     "quote": "Mixed Assembly"
+    },
+    {
+     "src": "service-mixed-assembly",
+     "quote": "This can be done manually by soldering iron or through wave soldering, selective soldering, or other appropriate techniques."
+    },
+    {
+     "src": "service-mixed-assembly",
+     "quote": "can be done manually by soldering iron or through wave soldering, selective soldering, or other appropriate techniques."
+    },
+    {
+     "src": "manufacturing-setup",
+     "quote": "ROW: Mounted components: | from 0402 to 45х45 mm, LED, QFP, BGA, step outputs ≥ 0,5 mm"
+    },
+    {
+     "src": "2021-05",
+     "quote": "Flexible PCB Assembly"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "manufacturing-setup",
+     "quote": "ROW: Component Size: | Minimum component size down to 01005 (depending on setup)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "manufacturing-setup",
+     "quote": "ROW: Component Size: | Minimum component size down to 01005 (depending on setup)"
+    },
+    {
+     "src": "manufacturing-setup",
+     "quote": "ROW: Mounted components: | from 0402 to 45х45 mm, LED, QFP, BGA, step outputs ≥ 0,5 mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-025": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "manufacturing-setup",
+     "quote": "types supported: | Tape feeders (8–56 mm width), sticks, bulk, trays"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-026": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "manufacturing-setup",
+     "quote": "ROW: Drivers: | servomotors Panasonic + ball screw + X/Y linear guides"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-029": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "manufacturing-setup",
+     "quote": "8 Zone Lead Free compatible Reflow Oven"
+    },
+    {
+     "src": "the-crucial-role-of-solder-paste-in-pcb-assembly",
+     "quote": "Common solder alloys include tin-lead (Sn-Pb) and lead-free alloys like tin-silver-copper (Sn-Ag-Cu) or"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "is a company which is encapsulating a mighty blend of skilled engineers backed by rigid technical"
+    },
+    {
+     "src": "manufacturing-setup",
+     "quote": "/ Features: | Pre- and post-reflow inspection capability; automatic programming tools; component library; SPC (Statistical Process Control);"
+    },
+    {
+     "src": "internet-of-things-in-medical-healthcare",
+     "quote": "instrumentation, scales, wheelchairs, pumps and additional are often labelled with our more real-time location access products."
+    },
+    {
+     "src": "2021-05",
+     "quote": "Box Building Assembly"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-035": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "service-box-building",
+     "quote": "Wiring and Cable Assembly"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "service-turnkey-pcb-assembly-service",
+     "quote": "the vendor’s quality control processes, certifications (such as ISO 9001), and any quality guarantees they offer."
+    },
+    {
+     "src": "what-are-product-design-standards",
+     "quote": "Three essential standards are IATF 16949, AEC-Q100, and AEC-Q200."
+    },
+    {
+     "src": "what-are-product-design-standards",
+     "quote": "ISO 13485:"
+    },
+    {
+     "src": "services-certification-compliances",
+     "quote": "issued by UL placed on components that are intended to be part of a UL listed product."
+    },
+    {
+     "src": "what-are-product-design-standards",
+     "quote": "ISO 14001:"
+    },
+    {
+     "src": "what-are-product-design-standards",
+     "quote": "ISO 27001: ISO 27001"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-substrate-for-pcb-fabrication",
+     "quote": "High-Frequency Materials"
+    },
+    {
+     "src": "pcb-substrate-for-pcb-fabrication",
+     "quote": "Metal Core PCBs (MCPCBs)"
+    },
+    {
+     "src": "pcb-substrate-for-pcb-fabrication",
+     "quote": "that generate significant heat, metal core PCBs with aluminum or copper cores are suitable."
+    },
+    {
+     "src": "2021-05",
+     "quote": "Flexible PCB Assembly"
+    },
+    {
+     "src": "pcb-substrate-for-pcb-fabrication",
+     "quote": "Ceramic Substrates"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "manufacturing-setup",
+     "quote": "ROW: Thickness PCB: | 0.2-3 mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "manufacturing-setup",
+     "quote": "ROW: Thickness PCB: | 0.2-3 mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-layout-design-tips-2",
+     "quote": "Use a solid ground plane to provide a low-impedance return path for signals and reduce EMI."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pre-certified-radio-hardware-in-design",
+     "quote": "A project rarely fails thіѕ tеѕt аnd requires updates оr retesting."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-096": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "what-are-product-design-standards",
+     "quote": "Three essential standards are IATF 16949, AEC-Q100, and AEC-Q200."
+    },
+    {
+     "src": "what-are-product-design-standards",
+     "quote": "ISO 13485:"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "portfolio-single-board-computer",
+     "quote": "CAN, UART, SPI, I2C, GPIO"
+    },
+    {
+     "src": "manufacturing-setup",
+     "quote": "MIRTEC MV-2HTL AOI Machine"
+    },
+    {
+     "src": "common-pcb-issues-failures-guide",
+     "quote": "Regular Inspection and Testing: Use visual inspections, X-rays, and functional testing to catch issues before they lead to"
+    },
+    {
+     "src": "service-mixed-assembly",
+     "quote": "may include visual inspection, automated optical inspection (AOI), in-circuit testing (ICT), or functional testing."
+    },
+    {
+     "src": "common-pcb-issues-failures-guide",
+     "quote": "Regular Inspection and Testing: Use visual inspections, X-rays, and functional testing to catch issues before they lead to failures."
+    },
+    {
+     "src": "pcb-layout-design-tips-2",
+     "quote": "Use built-in self-test (BIST) techniques or boundary scan architectures when applicable."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-003": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronics-component-sourcing-supply-chain-challenges",
+     "quote": "authorized channels with full traceability"
+    },
+    {
+     "src": "manufacturing-setup",
+     "quote": "capability; automatic programming tools; component library; SPC (Statistical Process Control); component presence/absence, polarity,"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "2021-05",
+     "quote": "Why Do You Need a Turnkey Electronics Manufacturer ?"
+    },
+    {
+     "src": "electronics-component-sourcing-supply-chain-challenges",
+     "quote": "Authorized global distributors"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-007": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronics-component-sourcing-supply-chain-challenges",
+     "quote": "authorized channels with full traceability"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

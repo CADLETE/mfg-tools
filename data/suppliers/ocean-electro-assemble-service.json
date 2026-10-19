@@ -1,0 +1,546 @@
+{
+ "supplier": {
+  "id": "ocean-electro-assemble-service",
+  "name": "Ocean Electro Assemble Service",
+  "basis": "extracted",
+  "website": "https://oceanelectroassemble.com",
+  "comment": null,
+  "sources": {
+   "4-layer-pcb-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "98d6afabc60fff2c0de800da95fa215488a868d063a876cea8d40957f3eb358d",
+    "status": 200,
+    "textLines": 36,
+    "url": "https://oceanelectroassemble.com/4-layer-pcb-assembly/"
+   },
+   "about-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0b37d006809c3b23d36dab3cc6a7c1eab6340335c3531168cd8415e4a1f521c5",
+    "status": 200,
+    "textLines": 39,
+    "url": "https://oceanelectroassemble.com/about-us/"
+   },
+   "bga-pcb-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6595757b8b614e5db89ce2e14860c6b0655b0f59f92f1775caf01383b812bfc6",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://oceanelectroassemble.com/bga-pcb-assembly/"
+   },
+   "career": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d320be3fffc3b6be23504db8695f6e50c9924e25b444f35bc6adfc3475fbbd68",
+    "status": 200,
+    "textLines": 51,
+    "url": "https://oceanelectroassemble.com/career/"
+   },
+   "contact-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f253c272a5019ed3c5d98d8dfbd05837d2040ab08658ee200b99416859a73232",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://oceanelectroassemble.com/contact-us/"
+   },
+   "contract-manufacturing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2fb80ff64994c9d3dc791fd67dbf8ca71222f172f2a0c8634c3bb783d3a84a4d",
+    "status": 200,
+    "textLines": 30,
+    "url": "https://oceanelectroassemble.com/contract-manufacturing/"
+   },
+   "dob-pcb-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "44a5d7ce417a84a61245a73933e2a79c7f2f988f81e2376abb5dc3b4f52696b7",
+    "status": 200,
+    "textLines": 20,
+    "url": "https://oceanelectroassemble.com/dob-pcb-assembly/"
+   },
+   "infrastructure": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "004e6961b38ef4a38f6b54990253a6478e33b5aa353eaf2e6ebd7dbc18a272a4",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://oceanelectroassemble.com/infrastructure/"
+   },
+   "led-pcb-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fe21ade6d8716bb4a719b2a1648b04af08f5d5473185b1f035b9fae60864bdd3",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://oceanelectroassemble.com/led-pcb-assembly/"
+   },
+   "pcb-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d9f246dcecca53ce8bb61f975ab445c7ed2e924c12a7127064a45c777f24d23d",
+    "status": 200,
+    "textLines": 26,
+    "url": "https://oceanelectroassemble.com/pcb-assembly/"
+   },
+   "pcb-design": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a0037c38f7f1a8ea3a326b7994a4c9ef724bb73594dddd462cb8fc4cf35717e0",
+    "status": 200,
+    "textLines": 19,
+    "url": "https://oceanelectroassemble.com/pcb-design/"
+   },
+   "pcb-reverse-engineering": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8d6e2b4605a8626d8a6fc8cc1c4d8d4cc2c276f92f5108ab0c19db93f61229ec",
+    "status": 200,
+    "textLines": 22,
+    "url": "https://oceanelectroassemble.com/pcb-reverse-engineering/"
+   },
+   "pcb-stencil": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bc43a7109101facf3e8368619e5547f827f36c913516447a936facb62339f326",
+    "status": 200,
+    "textLines": 14,
+    "url": "https://oceanelectroassemble.com/pcb-stencil/"
+   },
+   "quality-control": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0b1d4173e15037964041def935822ea55951e81620b360e408f7a42e70acdd22",
+    "status": 200,
+    "textLines": 21,
+    "url": "https://oceanelectroassemble.com/quality-control/"
+   },
+   "rapid-prototyping-pcb-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9df05846ffb0f0512de18d8026048fc862f3c78fcbdceb02549e66861b80e76b",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://oceanelectroassemble.com/rapid-prototyping-pcb-assembly/"
+   },
+   "rosh-pcb-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "699f11ba58127346cbede3234f9d2f51f581af95398b430b9e8430f116e3525e",
+    "status": 200,
+    "textLines": 61,
+    "url": "https://oceanelectroassemble.com/rosh-pcb-assembly/"
+   },
+   "smt-pcb-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "21992349d1db8001af93493d0aee50f0d0051277df0f4fff23695d234f53b47a",
+    "status": 200,
+    "textLines": 26,
+    "url": "https://oceanelectroassemble.com/smt-pcb-assembly/"
+   },
+   "through-hole-pcb-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "88ca31d7d10d813a34166586ab56a311f09ce43cf2fa2611117056a77bd67ca0",
+    "status": 200,
+    "textLines": 39,
+    "url": "https://oceanelectroassemble.com/through-hole-pcb-assembly/"
+   },
+   "turnkey-pcb-manufacturing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "48237600ea88ff0571bea26c3a85d6abcb0c720020b850fb7f1923c9c2aca4bf",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://oceanelectroassemble.com/turnkey-pcb-manufacturing/"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "SMT double-sided",
+   "Through-hole (THT) assembly",
+   "Hand soldering / manual wire soldering",
+   "BGA assembly"
+  ],
+  "ASM-016": [
+   "LGA",
+   "PoP (package on package) / CSP / WLCSP"
+  ],
+  "ASM-029": [
+   "Lead-free process (SAC305 or similar)",
+   "Leaded process (Sn63/Pb37)"
+  ],
+  "ASM-032": [
+   "BGA rework and reballing",
+   "Box build / enclosure and cable harness integration"
+  ],
+  "CO-021": [
+   "ISO 9001",
+   "ISO 14001 (environment)",
+   "RoHS compliant process",
+   "REACH compliant"
+  ],
+  "FAB-001": 2,
+  "FAB-002": 6,
+  "FAB-015": 0.4,
+  "FAB-016": 6.5,
+  "FAB-017": [
+   "0.4 mm"
+  ],
+  "FAB-020": [
+   "1 oz"
+  ],
+  "FAB-022": 1.0,
+  "FAB-023": 12.0,
+  "FAB-034": 0.15,
+  "FAB-050": [
+   "Buried vias"
+  ],
+  "FAB-055": [
+   "HASL / leaded",
+   "HASL / lead-free",
+   "ENIG (immersion gold)",
+   "OSP",
+   "Immersion silver",
+   "Immersion tin",
+   "Hard gold (edge connectors)"
+  ],
+  "FAB-058": [
+   "green"
+  ],
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)"
+  ],
+  "QA-001": [
+   "Flying probe electrical test",
+   "Fixture / bed-of-nails electrical test"
+  ],
+  "QA-002": [
+   "Automated optical inspection (AOI)",
+   "2D X-ray inspection",
+   "In-circuit test (ICT)",
+   "Functional test (FCT)",
+   "Burn-in / thermal cycling",
+   "Manual visual inspection under magnification"
+  ],
+  "QA-003": [
+   "Test report supplied with shipment"
+  ],
+  "SRC-001": [
+   "Turnkey (you buy all components)",
+   "Global distributor sourcing"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "4-layer-pcb-assembly",
+     "quote": "4 Layer PCB Assembly - Ocean Electro Assemble Services"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "dob-pcb-assembly",
+     "quote": "Whether your needs range from small to high-volume SMT assembly production runs"
+    },
+    {
+     "src": "smt-pcb-assembly",
+     "quote": "It supports double-sided assembly, allowing components to be mounted on both sides of the PCB"
+    },
+    {
+     "src": "pcb-assembly",
+     "quote": "OEAS excels in Through Hole PCB Assembly, ensuring precise, high-quality, and reliable circuit"
+    },
+    {
+     "src": "through-hole-pcb-assembly",
+     "quote": "Ease of Manual Soldering and Repair"
+    },
+    {
+     "src": "bga-pcb-assembly",
+     "quote": "BGA PCB Assembly - Ocean Electro Assemble Services"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "bga-pcb-assembly",
+     "quote": "(CVBGA) Very Fine Pitch Ball Grid Array (VFBGA) Land Grid Array (LGA) Chip scale Package (CSP) Wafer level chip scale packaging (WLCSP)"
+    },
+    {
+     "src": "bga-pcb-assembly",
+     "quote": "Ball Grid Array (VFBGA) Land Grid Array (LGA) Chip scale Package (CSP) Wafer level chip scale packaging (WLCSP)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-029": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "rosh-pcb-assembly",
+     "quote": "ensuring environmentally friendly production through the use of lead-free solder finishes."
+    },
+    {
+     "src": "rapid-prototyping-pcb-assembly",
+     "quote": "ROW: Alternative Finish | Tin lead or Silver finish or Gold finish 24 drill sizes available (finished"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "bga-pcb-assembly",
+     "quote": "ROW: BGA rework | PCB Reballing Pad and Track Repair BGA Site Modification"
+    },
+    {
+     "src": "about-us",
+     "quote": "To provide high-quality PCB assembly and box building assembly services to our customers."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "infrastructure",
+     "quote": "OEAS holds ISO 9001 and ISO 14001 certifications, ensures RoHS compliance, and adheres"
+    },
+    {
+     "src": "infrastructure",
+     "quote": "OEAS holds ISO 9001 and ISO 14001 certifications, ensures RoHS compliance, and adheres to IPC"
+    },
+    {
+     "src": "4-layer-pcb-assembly",
+     "quote": "OEAS offer UL-approved circuit boards that comply with RoHS"
+    },
+    {
+     "src": "about-us",
+     "quote": "We create opportunity to reach customers"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "rapid-prototyping-pcb-assembly",
+     "quote": "ROW: Layer Count | 2-6 layers, Other as per custom specification."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "rapid-prototyping-pcb-assembly",
+     "quote": "ROW: Layer Count | 2-6 layers, Other as per custom specification."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "4-layer-pcb-assembly",
+     "quote": "ROW: Board Thickness | 0.4mm – 6.5mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "4-layer-pcb-assembly",
+     "quote": "ROW: Board Thickness | 0.4mm – 6.5mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-017": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "4-layer-pcb-assembly",
+     "quote": "ROW: Board Thickness | 0.4mm – 6.5mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-020": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "rapid-prototyping-pcb-assembly",
+     "quote": "ROW: Standard | Industry standard 0.062\" FR-4 laminate. Standard 1oz. finished copper weight. Minimum trace & space to guarantee"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-022": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "rapid-prototyping-pcb-assembly",
+     "quote": "ROW: Standard | Industry standard 0.062\" FR-4 laminate. Standard 1oz. finished copper weight. Minimum trace & space to guarantee"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-023": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "4-layer-pcb-assembly",
+     "quote": "ROW: Copper Thickness | Max to 6 oz inner copper, 12 oz outer copper"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-034": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "4-layer-pcb-assembly",
+     "quote": "ROW: Min Hole | 0.15mm by mechanical drilling, 0.1mm by laser"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-050": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "4-layer-pcb-assembly",
+     "quote": "ROW: Accept 4 layer PCB with Blind or buried Via Hole"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "rapid-prototyping-pcb-assembly",
+     "quote": "with 4 and 6 layer only) Green soldermask over bare copper (SMOBC) Hot Air Level (HAL). 1 or 2-sided silkscreen (also known as \"legend\" or"
+    },
+    {
+     "src": "4-layer-pcb-assembly",
+     "quote": "ROW: Surface Finish | Immersion gold, Immersion Silver, Immersion Tin, Hard Gold, OSP"
+    },
+    {
+     "src": "4-layer-pcb-assembly",
+     "quote": "Finish | Immersion gold, Immersion Silver, Immersion Tin, Hard Gold, OSP"
+    },
+    {
+     "src": "4-layer-pcb-assembly",
+     "quote": "Surface Finish | Immersion gold, Immersion Silver, Immersion Tin, Hard Gold, OSP"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-058": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "rapid-prototyping-pcb-assembly",
+     "quote": ".151, .167, .193, .251 (.008 available with 4 and 6 layer only) Green soldermask over bare copper (SMOBC) Hot Air Level (HAL). 1 or"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "rapid-prototyping-pcb-assembly",
+     "quote": "of Material validation Standard electrical validation test (EVT) via flying probe Visual inspection"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "rapid-prototyping-pcb-assembly",
+     "quote": "of Material validation Standard electrical validation test (EVT) via flying probe Visual inspection"
+    },
+    {
+     "src": "through-hole-pcb-assembly",
+     "quote": "Uses test fixtures and automated equipment to check the electrical performance of"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "bga-pcb-assembly",
+     "quote": "ROW: PCB Testing Protocols | X-ray inspection Functional Testing Automated Optical Inspection"
+    },
+    {
+     "src": "infrastructure",
+     "quote": "The company offers comprehensive testing, including In-Circuit Testing (ICT), X-Ray Inspection, and functional testing."
+    },
+    {
+     "src": "through-hole-pcb-assembly",
+     "quote": "connection that can withstand mechanical stress, vibrations, and thermal cycling, making it ideal for components subjected to harsh environments"
+    },
+    {
+     "src": "rapid-prototyping-pcb-assembly",
+     "quote": "Standard electrical validation test (EVT) via flying probe Visual inspection"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-003": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "rapid-prototyping-pcb-assembly",
+     "quote": "Test Reports and Documentation"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "4-layer-pcb-assembly",
+     "quote": "At OEAS, we take pride in offering reliable and innovative Turnkey PCB Manufacturing services that distinguish us from our competitors."
+    },
+    {
+     "src": "infrastructure",
+     "quote": "The company boasts sophisticated inventory management, global sourcing networks, and state-of-the-art warehousing."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

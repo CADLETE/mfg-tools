@@ -1,0 +1,338 @@
+{
+ "supplier": {
+  "id": "shogini-technoarts",
+  "name": "Shogini Technoarts Pvt Ltd",
+  "basis": "extracted",
+  "website": "https://shogini.com",
+  "comment": null,
+  "sources": {
+   "about-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b3baf050ce9de6e9cf504649aa9b2722fb863a19d58008fc550b666e6bc0e191",
+    "status": 200,
+    "textLines": 126,
+    "url": "https://www.shogini.com/about-us/"
+   },
+   "careers": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a3f99b2f29eb303abdf8b31b04acc40359251b6aea8a1b5a9202cf521ecaf246",
+    "status": 200,
+    "textLines": 64,
+    "url": "https://www.shogini.com/careers/"
+   },
+   "contact-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fbe6f58a423d8be9e2d1aceb46d11f8391c61cb3f2bc0bffcb22013022368fae",
+    "status": 200,
+    "textLines": 17,
+    "url": "https://www.shogini.com/contact-us/"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ff1b19817ce1b5fdac3860bdda9aefcd2c023c3ee38f0810ea247c76004a34ae",
+    "status": 200,
+    "textLines": 61,
+    "url": "https://www.shogini.com/product/double-sided-pcbs"
+   },
+   "industries-served": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7d4124ff699256945ee3a86b6e1ad8291b761255df1486fa928f63c7d9c8c755",
+    "status": 200,
+    "textLines": 85,
+    "url": "https://www.shogini.com/industries-served/"
+   },
+   "infrastructure": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e0b75853cccd782dbd1a2004c12fc90b2d9fc1a083070e20583d97cbef58f5bf",
+    "status": 200,
+    "textLines": 30,
+    "url": "https://www.shogini.com/infrastructure/"
+   },
+   "investor-relations": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "534b20d01e4c70d31737e27345b0bcfd642e1aeb16d17455cdb03f3e68bc40db",
+    "status": 200,
+    "textLines": 22,
+    "url": "https://www.shogini.com/investor-relations/"
+   },
+   "pdf-wp-content-uploads-2026-04-mgt-7-shogini-2024-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8247dff854e7486e9e99fba5ec1eeac0292cdfdf8330497bc782f66cf0430f31",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://www.shogini.com/wp-content/uploads/2026/04/MGT-7_Shogini_2024.pdf"
+   },
+   "pdf-wp-content-uploads-2026-04-mgt-7-shogini-2025-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "245bf3f45038120ca9fcd9139ee471257c10d80444b523761cb321b9832fe1f8",
+    "status": 200,
+    "textLines": 603,
+    "url": "https://www.shogini.com/wp-content/uploads/2026/04/MGT-7_Shogini_2025.pdf"
+   },
+   "pdf-wp-content-uploads-2026-04-nomination-and-remuneration-policy-shogini-": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c9c5702da0f88e191ba36f4b18807d75cd048c958a48b0654e4fe89e84cebf91",
+    "status": 200,
+    "textLines": 307,
+    "url": "https://www.shogini.com/wp-content/uploads/2026/04/Nomination-and-Remuneration-Policy-Shogini.pdf"
+   },
+   "pdf-wp-content-uploads-2026-04-shogini-corporate-social-responsibility-pol": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "106bfc0aa274d76af4da94fd199e438f1629b04ef563c23c383dc2da4d3d8c3d",
+    "status": 200,
+    "textLines": 384,
+    "url": "https://www.shogini.com/wp-content/uploads/2026/04/Shogini-Corporate-Social-Responsibility-Policy.pdf"
+   },
+   "pdf-wp-content-uploads-2026-04-vigil-mechanism-policy-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1dfe32d6e6168ba01ddc49d609c00d9e7c2677a49b68336c9f8612a91c90bb27",
+    "status": 200,
+    "textLines": 284,
+    "url": "https://www.shogini.com/wp-content/uploads/2026/04/Vigil-Mechanism-Policy.pdf"
+   },
+   "product-flexible-pcbs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "db3adade97768c6d3a34fd02a74ac338bee5061a950d165679ce1d9ba19ce74b",
+    "status": 200,
+    "textLines": 38,
+    "url": "https://www.shogini.com/product/flexible-pcbs/"
+   },
+   "product-metal-clad-pcbs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3bdc0c8921f2d949f985746b48ba181216bcce74c8be4a60d745b25149db7b34",
+    "status": 200,
+    "textLines": 34,
+    "url": "https://www.shogini.com/product/metal-clad-pcbs/"
+   },
+   "product-multilayer-pcbs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9b6c6212aac52c5e8163dbf9bcead2ed16e4a2ebb317fbe1e9889027b5dcaf55",
+    "status": 200,
+    "textLines": 41,
+    "url": "https://www.shogini.com/product/multilayer-pcbs/"
+   },
+   "product-single-sided-pcbs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4e6ff00dbf8266398274be2d87ecbb5f8470cfcbf55fa2fcb629ecfe146667b5",
+    "status": 200,
+    "textLines": 37,
+    "url": "https://www.shogini.com/product/single-sided-pcbs/"
+   },
+   "products": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7f7efe2af4f85975ea53c6793ebdda2a2b2e2cc3e92752df4297080cca1fcabb",
+    "status": 200,
+    "textLines": 38,
+    "url": "https://www.shogini.com/products/"
+   },
+   "sitemap": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "cbdeefeae195abef6a245caf81a6bb77e4cdc0f1ca12e0ea83cab22d37b7a6b4",
+    "status": 200,
+    "textLines": 176,
+    "url": "https://www.shogini.com/sitemap/"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "CO-004": 1979,
+  "CO-021": [
+   "ISO 9001",
+   "REACH compliant"
+  ],
+  "FAB-001": 1,
+  "FAB-002": 10,
+  "FAB-005": [
+   "Aluminium metal core PCB (MCPCB)",
+   "Polyimide flex PCB"
+  ],
+  "FAB-015": 0.2,
+  "FAB-016": 3.2,
+  "FAB-017": [
+   "2.0 mm",
+   "3.2 mm"
+  ],
+  "FAB-024": [
+   "Controlled impedance"
+  ],
+  "FAB-034": 0.15,
+  "FAB-050": [
+   "Buried vias"
+  ],
+  "FAB-055": [
+   "ENIG (immersion gold)",
+   "OSP",
+   "Hard gold (edge connectors)"
+  ],
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)"
+  ]
+ },
+ "detail": {
+  "CO-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "Shaping the blueprint of PCB innovation since 1979."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "Circuit Board manufacturing facility in Pune, India, backed by ISO 9001-2015 certification and UL approval, along with an LCSO Approval"
+    },
+    {
+     "src": "about-us",
+     "quote": "in Pune, and sales executives spread across India enable us to reach and serve our diverse clientele across India effectively."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "to create PCBs for diverse applications and industries, from simple single-layer boards to complex multi-layered designs."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "product-multilayer-pcbs",
+     "quote": "ROW: Layer Count | Up to 10 Layers"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "of various types, including single and double-sided, multilayer, metal-clad, and flex boards, each suited to multiple applications."
+    },
+    {
+     "src": "home",
+     "quote": "including single and double-sided, multilayer, metal-clad, and flex boards, each suited to multiple applications."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "product-metal-clad-pcbs",
+     "quote": "ROW: PCB with Thickness | 0.2 to 2.0 mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "product-multilayer-pcbs",
+     "quote": "ROW: PCB Thickness | 0.4 to 3.2 mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-017": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "product-metal-clad-pcbs",
+     "quote": "ROW: PCB with Thickness | 0.2 to 2.0 mm"
+    },
+    {
+     "src": "product-multilayer-pcbs",
+     "quote": "ROW: PCB Thickness | 0.4 to 3.2 mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "infrastructure",
+     "quote": "Impedance Control Testing Machine"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-034": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "product-multilayer-pcbs",
+     "quote": "ROW: Minimum Drill | 0.15 mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-050": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "product-multilayer-pcbs",
+     "quote": "ROW: Via Holes | Blind / Buried / Through"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "product-flexible-pcbs",
+     "quote": "ROW: Finish | PCBs with ENIG, OSP"
+    },
+    {
+     "src": "product-flexible-pcbs",
+     "quote": "ROW: Selective Hard Gold Plating |"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "product-flexible-pcbs",
+     "quote": "ROW: Electrical Testing | 250 V"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

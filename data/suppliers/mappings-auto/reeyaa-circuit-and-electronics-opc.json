@@ -1,0 +1,165 @@
+{
+ "supplier": "reeyaa-circuit-and-electronics-opc",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 10 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-029",
+   "selected": [
+    "Lead-free process (SAC305 or similar)"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Surface finishHASL, Lead Free Solder"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "RoHS compliant process",
+    "REACH compliant"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "- RoHS Compliance"
+    },
+    {
+     "src": "home",
+     "quote": "##### For more you can reach out to us via: reeyaacircuit.pcb@gmail.com, support@reeyaacircuit.com"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Aluminium metal core PCB (MCPCB)"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "MaterialFR1, FR4, CEM1, Paper Phenolic, Metal Clad(Al)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-020",
+   "selected": [
+    "1 oz",
+    "2 oz"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "- Finish Copper thickness 1 oz(35μ), 2 oz(70μ)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-022",
+   "value": 2.0,
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "- Finish Copper thickness 1 oz(35μ), 2 oz(70μ)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-024",
+   "selected": [
+    "Carbon ink / carbon contacts"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "- Carbon Printing on Push Button, Selective Gold & Nickel plating on connecting Tabs"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-034",
+   "value": 0.25,
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Minimum finish hole size10 mil(0.25 mm)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-058",
+   "selected": [
+    "black",
+    "blue",
+    "red",
+    "white"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Mask colorGreen, Red, White, Black, Blue, No Mask"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-082",
+   "selected": [
+    "V-score (V-cut) offered"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Cutting OptionRouting, V-groove"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-090",
+   "selected": [
+    "100% electrical test (flying probe or fixture)"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "- Electrical testing FPT(Flying probe test), BBT(Bare board test)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-001",
+   "selected": [
+    "Flying probe electrical test"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "- Electrical testing FPT(Flying probe test), BBT(Bare board test)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

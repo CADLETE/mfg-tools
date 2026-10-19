@@ -1,0 +1,90 @@
+{
+ "supplier": "hmpcb",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 38 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "about-1",
+     "quote": "EMS (SMT)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided"
+   ],
+   "evidence": [
+    {
+     "src": "about-1",
+     "quote": "EMS (SMT)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-031",
+   "selected": [
+    "MSD handling and baking oven"
+   ],
+   "evidence": [
+    {
+     "src": "baking-oven",
+     "quote": "Baking Oven | Hmpcb Solutions"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "cem1-pcb",
+     "quote": "offers CEM-1 PCBs (Composite Epoxy Material 1), which are a type of single-sided printed circuit board."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Aluminium metal core PCB (MCPCB)"
+   ],
+   "evidence": [
+    {
+     "src": "materials",
+     "quote": "Metal Based"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-058",
+   "selected": [
+    "green",
+    "black",
+    "blue",
+    "red",
+    "white"
+   ],
+   "evidence": [
+    {
+     "src": "materials",
+     "quote": "SOLDER MASK COLOR GREEN, BLACK, WHITE, BLUE, RED"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

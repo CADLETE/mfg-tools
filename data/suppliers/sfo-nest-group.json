@@ -1,0 +1,22 @@
+{
+ "supplier": {
+  "id": "sfo-nest-group",
+  "name": "SFO Technologies Pvt Ltd (NeST Group)",
+  "basis": "extracted",
+  "website": "https://nestgroup.net",
+  "comment": null,
+  "sources": {
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e847afa40a410511d6d39b77c72b48a2219c5ee254438d9766968c295d1acbee",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://nestgroup.net"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {},
+ "detail": {}
+}

@@ -1,0 +1,64 @@
+{
+ "supplier": {
+  "id": "ascent-circuits",
+  "name": "Ascent Circuits Pvt Ltd",
+  "basis": "extracted",
+  "website": "https://ascentcircuits.com",
+  "comment": null,
+  "sources": {
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "322d758b9190a7cf35e1f660c38a46d88983edeea408138d1da0356d7f7a7bed",
+    "status": 200,
+    "textLines": 436,
+    "url": "https://ascentcircuits.com"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "FAB-001": 1,
+  "FAB-005": [
+   "Aluminium metal core PCB (MCPCB)",
+   "Polyimide flex PCB"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "EMS and Entertainment"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "SINGLE SIDED PCBs"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "ALUMINIUM PCBs"
+    },
+    {
+     "src": "home",
+     "quote": "FLEXIBLE PCBs"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

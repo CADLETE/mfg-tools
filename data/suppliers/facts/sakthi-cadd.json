@@ -1,0 +1,23 @@
+{
+ "rows": [],
+ "statements": [
+  {
+   "text": "Laser cutting (1mm to 16mm)",
+   "src": "mechanical"
+  },
+  {
+   "text": "We support single-layer, multi-layer rigid, and flex PCB fabrication up-to 22 layers.",
+   "src": "pcb"
+  },
+  {
+   "text": "- Up to 20 layers",
+   "src": "pcb"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "- RoHS Compliant",
+   "src": "pcb"
+  }
+ ]
+}

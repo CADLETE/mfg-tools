@@ -1,0 +1,1937 @@
+{
+ "supplier": {
+  "id": "at-s",
+  "name": "AT&S India Pvt Ltd",
+  "basis": "extracted",
+  "website": "https://ats.net",
+  "comment": null,
+  "sources": {
+   "allgemeine-geschaeftsbedingungen": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2c458050cc44eeed823eb6fde67fa305065147345fb1b4b4fbd429aa3261218c",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://ats.net/allgemeine-geschaeftsbedingungen/"
+   },
+   "ats-newsletter-abonnieren": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8a147685d562b6f2a0a9dcacb7c06bdba923ab6b3701f68eba26e099c3156ada",
+    "status": 200,
+    "textLines": 7,
+    "url": "https://ats.net/ats-newsletter-abonnieren/"
+   },
+   "ats-supplies-nervous-systems-for-high-tech-drones": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3c9276db6dcefc1141f6b8b7f39e8a5c8647815a012f7837090df2976ba02d00",
+    "status": 200,
+    "textLines": 22,
+    "url": "https://ats.net/ats-supplies-nervous-systems-for-high-tech-drones/"
+   },
+   "blog": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b5aa57a923e6e389e4c294c0181b7c389cae784fed0d7960bbf73ec8fe25cd0b",
+    "status": 200,
+    "textLines": 327,
+    "url": "https://ats.net/blog/"
+   },
+   "datenschutz": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "98482679acc9b0f30035164cf72c5348ba99dae0314cf96d142c5a4cc71bf9f3",
+    "status": 200,
+    "textLines": 187,
+    "url": "https://ats.net/datenschutz/"
+   },
+   "en-ats-building-world-class-rd-facility-at-leoben-hq": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2b55ffae509eb7821594641ceff93a76b1099e836312c268aff5cc9e14174df3",
+    "status": 200,
+    "textLines": 33,
+    "url": "https://ats.net/en/ats-building-world-class-rd-facility-at-leoben-hq/"
+   },
+   "en-ats-empowers-high-speed-optical-module-pcb-manufacturing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bc21fcec78e2c20231c25dc105f70b7a85b001b5703074120bc6ee242d44e094",
+    "status": 200,
+    "textLines": 54,
+    "url": "https://ats.net/en/ats-empowers-high-speed-optical-module-pcb-manufacturing/"
+   },
+   "en-ats-supplies-nervous-systems-for-high-tech-drones": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "811b45d7bc1add422031aad9c885d3075687e0d11655a7a1d2c9df356f429c25",
+    "status": 200,
+    "textLines": 28,
+    "url": "https://ats.net/en/ats-supplies-nervous-systems-for-high-tech-drones/"
+   },
+   "en-company-certifications-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "66f5693a5d020ecabc48ee64cb0abf6c82536fb5d8198db911de04bee5a755ed",
+    "status": 200,
+    "textLines": 90,
+    "url": "https://develop.ats.net/en/company/certifications/"
+   },
+   "en-company-certifications": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b702708cd9a6c3692bcd874aaaa931f79149a5682e3307280a11c7f3da62c864",
+    "status": 200,
+    "textLines": 96,
+    "url": "https://ats.net/en/company/certifications/"
+   },
+   "en-flexible-and-smart-industrial-robots-are-revolutionizing-production-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5927cc2bb91d2eed529faf1a744c3af99c94f176164e346173f36c2e4f33f9a1",
+    "status": 200,
+    "textLines": 17,
+    "url": "https://develop.ats.net/en/flexible-and-smart-industrial-robots-are-revolutionizing-production/"
+   },
+   "en-flexible-and-smart-industrial-robots-are-revolutionizing-production": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7d104f3acf55d66e547eef80f1aa1b0b8a6f62cd0c9e2fb227eb619cc7eb35cd",
+    "status": 200,
+    "textLines": 29,
+    "url": "https://ats.net/en/flexible-and-smart-industrial-robots-are-revolutionizing-production/"
+   },
+   "en-glass-core-substrates-from-rd-breakthrough-to-platform-technology": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "940fd84f73841411876aefb4ee3faef591b5fc5785aab9102a201d598367c8a2",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://ats.net/en/glass-core-substrates-from-rd-breakthrough-to-platform-technology/"
+   },
+   "en-investors-orderservice-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b2c0a5858ee78776d97db18ee4632e57c26558e6196fcfe0fc5778eeaec73c9c",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://develop.ats.net/en/investors/orderservice/"
+   },
+   "en-investors-orderservice": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ae97da22093316a45f95223cf9f6abdb0c3a506c6fdbabb6a9bd1a7d36df7c67",
+    "status": 200,
+    "textLines": 18,
+    "url": "https://ats.net/en/investors/orderservice/"
+   },
+   "en-ir-news-ats-and-marvell-technology-expand-collaboration-to-support-": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "30717318514c56b713b9b8f5dd4a380dc12181fbf0a722e3d7627f0ad41d2987",
+    "status": 200,
+    "textLines": 36,
+    "url": "https://ats.net/en/ir-news/ats-and-marvell-technology-expand-collaboration-to-support-next-generation-ai-infrastructure/"
+   },
+   "en-mohd-sholihin-abd-razak-facility-excellence-at-the-kulim-campus": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "dc7d9d17b9df1c1bb9cf5cbd9068368f65f7a45dfff780ced3ee4fea8de02726",
+    "status": 200,
+    "textLines": 55,
+    "url": "https://ats.net/en/mohd-sholihin-abd-razak-facility-excellence-at-the-kulim-campus/"
+   },
+   "en-new-materials-for-sustainable-transportation-systems-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "62a01ff3416fafe3d9bb59a6c413bcd8022d86459954406b4bab57fccdf2476c",
+    "status": 200,
+    "textLines": 20,
+    "url": "https://develop.ats.net/en/new-materials-for-sustainable-transportation-systems/"
+   },
+   "en-new-materials-for-sustainable-transportation-systems": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d927f7e94962ccaed530fb71c6c0c9b12e3f74ebcf21ddb70072b38321b6613d",
+    "status": 200,
+    "textLines": 31,
+    "url": "https://ats.net/en/new-materials-for-sustainable-transportation-systems/"
+   },
+   "en-patrick-lenhardt-when-down-to-earth-roots-meet-global-technology": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5d5ef848eb08a9c627db42e90cb644eead8aa69ab9d7799615af50fc3ec5823a",
+    "status": 200,
+    "textLines": 65,
+    "url": "https://ats.net/en/patrick-lenhardt-when-down-to-earth-roots-meet-global-technology/"
+   },
+   "en-press-ats-and-marvell-technology-expand-collaboration-to-support-ne": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8de3fd5de26ea82e9193c053ad45ae8e2ae75a1dc41aca6165968d0ccb1057db",
+    "status": 200,
+    "textLines": 47,
+    "url": "https://ats.net/en/press/ats-and-marvell-technology-expand-collaboration-to-support-next-generation-ai-infrastructure/"
+   },
+   "en-press-ats-expands-kulim-site-to-support-long-term-customer-demand-a": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e0d149238a48b348859a21ba155430ffb554e8b7acae9966508dafd66526a0c7",
+    "status": 200,
+    "textLines": 43,
+    "url": "https://ats.net/en/press/ats-expands-kulim-site-to-support-long-term-customer-demand-and-deepen-strategic-technology-partnerships/"
+   },
+   "en-press-in-fehring-ats-invests-in-key-technologies-of-the-future": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "dd28baea99f35346e48a42299b2a7ed9e7075aaa379403c186aeeb07cc62f709",
+    "status": 200,
+    "textLines": 39,
+    "url": "https://ats.net/en/press/in-fehring-ats-invests-in-key-technologies-of-the-future/"
+   },
+   "en-press-when-technology-becomes-an-interpreter-ats-makes-the-world-un": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e9f1365ba41f1c3ab98aa41867f83d2aef399922ea39ef7b28f96867fce0de47",
+    "status": 200,
+    "textLines": 37,
+    "url": "https://ats.net/en/press/when-technology-becomes-an-interpreter-ats-makes-the-world-understandable/"
+   },
+   "en-products-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3dcd922e2dc0b11c89ad789152e126d7a77b0ee5f7f24e5f19e7a02a01fead4e",
+    "status": 200,
+    "textLines": 38,
+    "url": "https://develop.ats.net/en/products/"
+   },
+   "en-products-double-sided-printed-circuit-boards-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b0f221077fe72f80c0f520752a38d5983336fdee8f3892f5f3b4b91cd8eb93f0",
+    "status": 200,
+    "textLines": 49,
+    "url": "https://develop.ats.net/en/products/double-sided-printed-circuit-boards/"
+   },
+   "en-products-double-sided-printed-circuit-boards": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "07db8ae50755737e52ea402408889c16050a9fadcf8a76920fa515c34e6eccb7",
+    "status": 200,
+    "textLines": 54,
+    "url": "https://ats.net/en/products/double-sided-printed-circuit-boards/"
+   },
+   "en-products-flexible-and-rigid-flex-printed-circuit-boards-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1cba4725ef8aa8af254999985a76d05277cfe6daeab95e1faa34bbe4f3294a5c",
+    "status": 200,
+    "textLines": 80,
+    "url": "https://develop.ats.net/en/products/flexible-and-rigid-flex-printed-circuit-boards/"
+   },
+   "en-products-flexible-and-rigid-flex-printed-circuit-boards": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "08cbc85e48d73caa5854fc1ae75543f14b0fb67b7f993e43ac1715ed8f16e0f4",
+    "status": 200,
+    "textLines": 85,
+    "url": "https://ats.net/en/products/flexible-and-rigid-flex-printed-circuit-boards/"
+   },
+   "en-products-hdi-printed-circuit-boards-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7fc0502daf42fbc45779b296b25fd1b05748678a58ddca624ffb09d887a97851",
+    "status": 200,
+    "textLines": 51,
+    "url": "https://develop.ats.net/en/products/hdi-printed-circuit-boards/"
+   },
+   "en-products-hdi-printed-circuit-boards": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e6fa784b0a92265156cd82d944457ab3229bfe28abf6e15b7cfeaeb9ec119051",
+    "status": 200,
+    "textLines": 56,
+    "url": "https://ats.net/en/products/hdi-printed-circuit-boards/"
+   },
+   "en-products-ic-substrates-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "58e105c7c3a7793761c484b0d641040cac0b444dcf97a1725c4fce36020a5793",
+    "status": 200,
+    "textLines": 35,
+    "url": "https://develop.ats.net/en/products/ic-substrates/"
+   },
+   "en-products-ic-substrates": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7c1156bdf234131bcdd1440db6d132274a52a5cba6c0314c4e15dfb0d2bc4c6b",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://ats.net/en/products/ic-substrates/"
+   },
+   "en-products-modules-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1648eb983306d765d528ead864b2cdf6f26d97fa609c9896a28db5fe93036491",
+    "status": 200,
+    "textLines": 52,
+    "url": "https://develop.ats.net/en/products/modules/"
+   },
+   "en-products-modules": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "eb87afdfeb60e81f52918625b6fed1f508bc4f2bdc52017c2cfa07d02a5b8602",
+    "status": 200,
+    "textLines": 56,
+    "url": "https://ats.net/en/products/modules/"
+   },
+   "en-products-multilayer-printed-circuit-boards-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d400efa6cd24c06cf4aa9879e3dd340127966e7d766efcd32a18b9887c2c53b2",
+    "status": 200,
+    "textLines": 43,
+    "url": "https://develop.ats.net/en/products/multilayer-printed-circuit-boards/"
+   },
+   "en-products-multilayer-printed-circuit-boards": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2a57d1ef714a48ca6f0eaa3f2308dca2d1b64199f6992653aa01f8ef16f37fef",
+    "status": 200,
+    "textLines": 48,
+    "url": "https://ats.net/en/products/multilayer-printed-circuit-boards/"
+   },
+   "en-products-optical-transceiver-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3dd9d7b4ab84193ff029bf1a26c59a1c7cf38ba45daa988490fd49a29cb903ac",
+    "status": 200,
+    "textLines": 69,
+    "url": "https://develop.ats.net/en/products/optical-transceiver/"
+   },
+   "en-products-optical-transceiver": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6a8251dc8046695cfcaf23ca5501d723935c16a13af59f97d8c53b4c51c2d19c",
+    "status": 200,
+    "textLines": 74,
+    "url": "https://ats.net/en/products/optical-transceiver/"
+   },
+   "en-products-substrate-like-printed-circuit-boards-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e7ebad2da2b5f08d7e862bb6e699cd37b1ebb362ab049c9e20cd364d64463dad",
+    "status": 200,
+    "textLines": 42,
+    "url": "https://develop.ats.net/en/products/substrate-like-printed-circuit-boards/"
+   },
+   "en-products-substrate-like-printed-circuit-boards": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "91369c52fd3817e878e37dc92288452e69ae933c703d51a087c62278057f3853",
+    "status": 200,
+    "textLines": 47,
+    "url": "https://ats.net/en/products/substrate-like-printed-circuit-boards/"
+   },
+   "en-products-test-reference-boards-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7d6e3dc2cfef4acf196af37f2424c1d73355688b57bb4dfadd19ce4612e14ec8",
+    "status": 200,
+    "textLines": 39,
+    "url": "https://develop.ats.net/en/products/test-reference-boards/"
+   },
+   "en-products-test-reference-boards": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8b3a07849ce706e018752e95a615945db45a927fab97fb978430db1d5af7f0fb",
+    "status": 200,
+    "textLines": 44,
+    "url": "https://ats.net/en/products/test-reference-boards/"
+   },
+   "en-products-thermally-enhanced-printed-circuit-boards-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "54aa97172b39d40c1bc851b5bdb71a29312280331bc4e19c52b9d774296d7267",
+    "status": 200,
+    "textLines": 73,
+    "url": "https://develop.ats.net/en/products/thermally-enhanced-printed-circuit-boards/"
+   },
+   "en-products-thermally-enhanced-printed-circuit-boards": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0199ee161e7f61ddacece5d4a7030c7e59e3ad7b5b251709765d636034359fee",
+    "status": 200,
+    "textLines": 78,
+    "url": "https://ats.net/en/products/thermally-enhanced-printed-circuit-boards/"
+   },
+   "en-products": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f60147501e1793026eb5c33b5e26c306a154dcba7fbbe8f3b2a9fcf4a7aaeff2",
+    "status": 200,
+    "textLines": 44,
+    "url": "https://ats.net/en/products/"
+   },
+   "en-service-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "952957a817f69ddb459b4310af50f019c3c7405f2b82c6fb499d6e6149d123f9",
+    "status": 200,
+    "textLines": 18,
+    "url": "https://develop.ats.net/en/service/"
+   },
+   "en-service-design-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9ed187eeea71cab1af9e8d37678e965cc2e56a078c17c280470dc8bff690a349",
+    "status": 200,
+    "textLines": 23,
+    "url": "https://develop.ats.net/en/service/design/"
+   },
+   "en-service-design": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "257383de1a782f3d0d3c339bb38451cb9fd65eae154e112263acd7f31badf8eb",
+    "status": 200,
+    "textLines": 29,
+    "url": "https://ats.net/en/service/design/"
+   },
+   "en-service-simulation-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "518a239b0f3631879dd9c018a24841fea394e90a7c2e7a6df9eecd7e131a416e",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://develop.ats.net/en/service/simulation/"
+   },
+   "en-service-simulation": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "719e3db37692111f01f407cbc322735cccbca29f0b64a8cfbaad1f2236596084",
+    "status": 200,
+    "textLines": 31,
+    "url": "https://ats.net/en/service/simulation/"
+   },
+   "en-service-turnkey-solutions-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "16ef4b669397bc8722bdf783810408ead334c4327eccd021be9650ab6e7f8631",
+    "status": 200,
+    "textLines": 24,
+    "url": "https://develop.ats.net/en/service/turnkey-solutions/"
+   },
+   "en-service-turnkey-solutions": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b77d539d95b98324aa9d3b99d57409b0b3f755b5b34346a61090ec2848e8e745",
+    "status": 200,
+    "textLines": 30,
+    "url": "https://ats.net/en/service/turnkey-solutions/"
+   },
+   "en-service": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a227f16e6b89d3f8090d747973334da49a0161d1f8bfd7fa0a3909540b1e3bcb",
+    "status": 200,
+    "textLines": 24,
+    "url": "https://ats.net/en/service/"
+   },
+   "en-solutions-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "92c117a072913010d95900a67da5559bbbdf4b090b75e07a2c6579b95f09b426",
+    "status": 200,
+    "textLines": 30,
+    "url": "https://develop.ats.net/en/solutions/"
+   },
+   "en-solutions-aerospace-aviation-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "68b19c88dbd4c0f98a0b167ef883898949f6eb9bc3939ad6fee2d6acfd98d228",
+    "status": 200,
+    "textLines": 42,
+    "url": "https://develop.ats.net/en/solutions/aerospace-aviation/"
+   },
+   "en-solutions-aerospace-aviation": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "df7e0d8128012b38a6a4a8752e21cd2f311b2debd639b44a74dca278172e4a6c",
+    "status": 200,
+    "textLines": 46,
+    "url": "https://ats.net/en/solutions/aerospace-aviation/"
+   },
+   "en-solutions-automotive-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3d82901c6daf80a9ae35e0ef3cd45a253e38f5b704e438fab3b1f75e66957b8d",
+    "status": 200,
+    "textLines": 43,
+    "url": "https://develop.ats.net/en/solutions/automotive/"
+   },
+   "en-solutions-automotive": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4f19f4642c5f9401050404f2c7ff17e4f18606a1765c1fd20e4ac1bb26df1e3c",
+    "status": 200,
+    "textLines": 47,
+    "url": "https://ats.net/en/solutions/automotive/"
+   },
+   "en-solutions-communication-5g-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a07a41a93a92c8c796bb5b85f37d885af461fd1b6ed97794dc62a0fefd59bd67",
+    "status": 200,
+    "textLines": 36,
+    "url": "https://develop.ats.net/en/solutions/communication-5g/"
+   },
+   "en-solutions-communication-5g": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b63c84436ea2a7598708b0d121922d3e373cf492ec526749f3e618f2d245794a",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://ats.net/en/solutions/communication-5g/"
+   },
+   "en-solutions-consumer-electronics-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e8c85a7d207c6d6c0d6426fddf14361bfe49aefbf15117b0054da7f1f089ecda",
+    "status": 200,
+    "textLines": 39,
+    "url": "https://develop.ats.net/en/solutions/consumer-electronics/"
+   },
+   "en-solutions-consumer-electronics": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5db9002bd10ea806e2be2e2cb682cae6a80fed611b58ca78c7f7730dc42f9a4c",
+    "status": 200,
+    "textLines": 43,
+    "url": "https://ats.net/en/solutions/consumer-electronics/"
+   },
+   "en-solutions-industrial-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "05eedc5100522370e4342be65ee39378eb6acf4019d18496de4cdd2d35696000",
+    "status": 200,
+    "textLines": 50,
+    "url": "https://develop.ats.net/en/solutions/industrial/"
+   },
+   "en-solutions-industrial": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "767189535ab233f9e386f3066c52fc64c28207f38557932557e0966640adde5a",
+    "status": 200,
+    "textLines": 54,
+    "url": "https://ats.net/en/solutions/industrial/"
+   },
+   "en-solutions-medical-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4812db21e19c064fd8373c402e6c2dd3f93d23d6a2b18765e2061db9d674f539",
+    "status": 200,
+    "textLines": 56,
+    "url": "https://ats.net/en/solutions/medical/"
+   },
+   "en-solutions-medical": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ad4aa697d13e08cc5f3c207c5c0b1a9821d1ed9359233d3b02141fb0dcba3ab2",
+    "status": 200,
+    "textLines": 52,
+    "url": "https://develop.ats.net/en/solutions/medical/"
+   },
+   "en-solutions-semiconductors-modules-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "33229503b5acf306706540c1b1ae80f5b5fc2bde117c4e423d86a54de95a5d36",
+    "status": 200,
+    "textLines": 65,
+    "url": "https://develop.ats.net/en/solutions/semiconductors-modules/"
+   },
+   "en-solutions-semiconductors-modules": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d4f1f04bfb5c0a692dba354595e9a2d9c0345ca84804a11dd5fa7f20e4cc7201",
+    "status": 200,
+    "textLines": 70,
+    "url": "https://ats.net/en/solutions/semiconductors-modules/"
+   },
+   "en-solutions": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "373599f2790ba2dbc149db52d38b081da632a687d17fa5a8d1fcc5f7a106cb66",
+    "status": 200,
+    "textLines": 36,
+    "url": "https://ats.net/en/solutions/"
+   },
+   "en-technologies-2-5d-technologie-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "651b62b6e5dd176cee6a9a989611c5ac21ab18971ca0231a29ae75a5722104cc",
+    "status": 200,
+    "textLines": 74,
+    "url": "https://develop.ats.net/en/technologies/2-5d-technologie/"
+   },
+   "en-technologies-2-5d-technologie": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7157aeabba0ffc8c993e223cc625b281f3a4f2482822775ac977150f57c3b97b",
+    "status": 200,
+    "textLines": 79,
+    "url": "https://ats.net/en/technologies/2-5d-technologie/"
+   },
+   "en-technologies-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "813a27f78d12429edfe5116b43705c06e52c46b6df355959fbe402bcab46a764",
+    "status": 200,
+    "textLines": 39,
+    "url": "https://develop.ats.net/en/technologies/"
+   },
+   "en-technologies-advanced-packaging-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "75f29d7879fcaa3432abfd6795dae070231c1d6caa3c1d2767a3cc86dcd364c5",
+    "status": 200,
+    "textLines": 32,
+    "url": "https://develop.ats.net/en/technologies/advanced-packaging/"
+   },
+   "en-technologies-advanced-packaging": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6c635d2f8d692a4a0f34deb73540172a215c7ff9c7d5e4e0a647bb3d90d8c4e9",
+    "status": 200,
+    "textLines": 37,
+    "url": "https://ats.net/en/technologies/advanced-packaging/"
+   },
+   "en-technologies-cavity-printed-circuit-boards-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "84a0eb3b87c692045ed9640b59f34478392488903fa3286a3144282809a0903c",
+    "status": 200,
+    "textLines": 34,
+    "url": "https://develop.ats.net/en/technologies/cavity-printed-circuit-boards/"
+   },
+   "en-technologies-cavity-printed-circuit-boards": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b4f840c64faac539b2a2f0d827e9a3bec1d72148c058951a40126f7641b24130",
+    "status": 200,
+    "textLines": 39,
+    "url": "https://ats.net/en/technologies/cavity-printed-circuit-boards/"
+   },
+   "en-technologies-ecp-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2fa81cdfec428ab29ad5ba6b798d8d9c038bb638bf374e9bc070bc00c4d507f2",
+    "status": 200,
+    "textLines": 56,
+    "url": "https://develop.ats.net/en/technologies/ecp/"
+   },
+   "en-technologies-ecp": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ff0977eb5fc57675f7d5be03375e28d88a00158aa44bd538dbe8a573aaa5fc10",
+    "status": 200,
+    "textLines": 60,
+    "url": "https://ats.net/en/technologies/ecp/"
+   },
+   "en-technologies-msap-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9f54dfb5e1148b646837f9e135a0cb31a1e4c64597386643bbb06a0ac165bfb2",
+    "status": 200,
+    "textLines": 50,
+    "url": "https://develop.ats.net/en/technologies/msap/"
+   },
+   "en-technologies-msap": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7b49aee34bf12e35b0741d57a6b022378c477d3ecc05d5d2863538d2b0aa1871",
+    "status": 200,
+    "textLines": 54,
+    "url": "https://ats.net/en/technologies/msap/"
+   },
+   "en-technologies-power-packaging-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a427573b365acedd96ef9c7c7fcc783807098796e774d918e3cce91e906fca20",
+    "status": 200,
+    "textLines": 29,
+    "url": "https://develop.ats.net/en/technologies/power-packaging/"
+   },
+   "en-technologies-power-packaging": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8d4174e165e6dc52bedffedd6aa8aa35bc0eeb9a9a65999cd0f9e4b8a57fa95f",
+    "status": 200,
+    "textLines": 34,
+    "url": "https://ats.net/en/technologies/power-packaging/"
+   },
+   "en-technologies-radio-frequency-electronics-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b18a4a3fb02328f8d042e1bba031560c4016102a735b74dd6d99c360dcd4d9ce",
+    "status": 200,
+    "textLines": 33,
+    "url": "https://develop.ats.net/en/technologies/radio-frequency-electronics/"
+   },
+   "en-technologies-radio-frequency-electronics": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8bef92a330fdf9ffc86b582ce6829934ecab32b3d0f2b7edea287db49c05daea",
+    "status": 200,
+    "textLines": 38,
+    "url": "https://ats.net/en/technologies/radio-frequency-electronics/"
+   },
+   "en-technologies-slp-hdi-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8b2ee298151719e7e1fed6d936017128d4ab23a4d77c19d2f67007b0737cc75f",
+    "status": 200,
+    "textLines": 32,
+    "url": "https://develop.ats.net/en/technologies/slp-hdi/"
+   },
+   "en-technologies-slp-hdi": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "800f8704c2a15401fc9a8477020b3c9e52b30ab994c255a43ba50a23b14b9cc4",
+    "status": 200,
+    "textLines": 37,
+    "url": "https://ats.net/en/technologies/slp-hdi/"
+   },
+   "en-technologies-system-in-package-sip-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "765542f9a8158ba6faf98488e2c7453cda89e32a41103e6cbd194e0e2813317b",
+    "status": 200,
+    "textLines": 32,
+    "url": "https://develop.ats.net/en/technologies/system-in-package-sip/"
+   },
+   "en-technologies-system-in-package-sip": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ac91e1a67c10b676cc907fa3004f20cc08374c89187cbca186fb02e0b3b7bd7d",
+    "status": 200,
+    "textLines": 37,
+    "url": "https://ats.net/en/technologies/system-in-package-sip/"
+   },
+   "en-technologies-z-interconnect-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "90e3b198b7042d15a713dbf538568c3725f43031d225b8aaff17578c105b14f9",
+    "status": 200,
+    "textLines": 49,
+    "url": "https://develop.ats.net/en/technologies/z-interconnect/"
+   },
+   "en-technologies-z-interconnect": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bb1c1453933c6c232d6243bcef59d2ac770505b1d12af2b6801f9c127ecdacdf",
+    "status": 200,
+    "textLines": 53,
+    "url": "https://ats.net/en/technologies/z-interconnect/"
+   },
+   "en-technologies": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5a154dd11d38367cf2ebc31001f567411089b165f1c466094933b04a9c5f85c0",
+    "status": 200,
+    "textLines": 45,
+    "url": "https://ats.net/en/technologies/"
+   },
+   "en-ultra-high-density-interconnect-the-next-frontier-for-pcbs-and-ic-s": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "398d4dfbf47b235f0d3aa0cae907fa2d94ab5e714aad4caeb32a4f6238a2c36f",
+    "status": 200,
+    "textLines": 39,
+    "url": "https://ats.net/en/ultra-high-density-interconnect-the-next-frontier-for-pcbs-and-ic-substrates/"
+   },
+   "en": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d3acce8816b30c3061c87caff0b0c08ade2a7244d0673e9111e92062440b4cce",
+    "status": 200,
+    "textLines": 78,
+    "url": "https://ats.net/en/"
+   },
+   "events": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1f77771d2bb1fa5920f73342aa15ea91612a906cc368a4707912c549ac6ffac3",
+    "status": 200,
+    "textLines": 46,
+    "url": "https://ats.net/events/"
+   },
+   "flexible-and-smart-industrial-robots-are-revolutionizing-production-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ec544fcb9fdb44681cab66107a4eda5d1b0558a77005614a2d43e82dd8e498d9",
+    "status": 200,
+    "textLines": 18,
+    "url": "https://develop.ats.net/flexible-and-smart-industrial-robots-are-revolutionizing-production/"
+   },
+   "flexible-and-smart-industrial-robots-are-revolutionizing-production": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "10ceb3a61cb0e8a4f780db991e2a4327affc1d24580932e515973fc8abce5c58",
+    "status": 200,
+    "textLines": 23,
+    "url": "https://ats.net/flexible-and-smart-industrial-robots-are-revolutionizing-production/"
+   },
+   "glass-core-substrate-vom-rd-durchbruch-zur-plattformtechnologie": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "de1a2b43b0cb235b7bb82fc5a0fff8023186c670ba19e5ccda724bdc6e1d9abd",
+    "status": 200,
+    "textLines": 33,
+    "url": "https://ats.net/glass-core-substrate-vom-rd-durchbruch-zur-plattformtechnologie/"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4b00b5d0a3c64a9e678fe454897e04d0f1e2b0eb72d5b363d6e238b94de67a5b",
+    "status": 200,
+    "textLines": 92,
+    "url": "https://ats.net"
+   },
+   "impressum": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "dd0470a5ad363692d05339d601ab1abf40c6305d7b574ef275e588e01b33e648",
+    "status": 200,
+    "textLines": 34,
+    "url": "https://ats.net/impressum/"
+   },
+   "innovation": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9997ad6d9069fd635b98648d544f176041f836a0b1f37568bb6d73f4a6e56b36",
+    "status": 200,
+    "textLines": 167,
+    "url": "https://ats.net/innovation/"
+   },
+   "investoren-aktie-aktionaersstruktur": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "700bcc6b83b832adfc9e322575854174e196a5d36a4cb86ff30733fdeef0135c",
+    "status": 200,
+    "textLines": 18,
+    "url": "https://ats.net/investoren/aktie/aktionaersstruktur/"
+   },
+   "investoren-aktie-coverage-analystenempfehlungen": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "632852082571e874bc3c7bd6f0b7b1271346cf57007b8ac39b7b65d253267395",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://ats.net/investoren/aktie/coverage-analystenempfehlungen/"
+   },
+   "investoren-aktie-dividende": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d4068172c34cd1cea77bf525a8ccfdd7a814c1f0687dc52b7653c45082296cc0",
+    "status": 200,
+    "textLines": 38,
+    "url": "https://ats.net/investoren/aktie/dividende/"
+   },
+   "investoren-aktie-kursentwicklung": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "12ab5812b2e3fc23a640b8f1dcf7aa3ed9ed76919271dd20c5fecf1b4a69a72a",
+    "status": 200,
+    "textLines": 15,
+    "url": "https://ats.net/investoren/aktie/kursentwicklung/"
+   },
+   "investoren-aktie-total-return-kalkulator": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8589a586f79760f5b2a0cfe187ae9d5900ddf3d735a5acb0efdd5378cc0ce867",
+    "status": 200,
+    "textLines": 15,
+    "url": "https://ats.net/investoren/aktie/total-return-kalkulator/"
+   },
+   "investoren-aktie": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7ce88ce833bbf9855d3ba4f9c1c8334d19b4ae5ea6e93d0141c016d176d45d26",
+    "status": 200,
+    "textLines": 55,
+    "url": "https://ats.net/investoren/aktie/"
+   },
+   "investoren-bestellservice-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e16197fbe58a8fda7297d304ffae63457573ff926fb811f3bd8b5ec1b2bbdf8a",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://develop.ats.net/investoren/bestellservice/"
+   },
+   "investoren-bestellservice": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "28dca95ee04b70ad0fbca609092d7ddf7e518fb8e7fc8697f17dc296961f0868",
+    "status": 200,
+    "textLines": 7,
+    "url": "https://ats.net/investoren/bestellservice/"
+   },
+   "investoren-credit-relations-entwicklung-der-finanzkennzahlen": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "19d8804054ac066db2692e0f46696abe612914a7dfbc85c49163d381e71f35c4",
+    "status": 200,
+    "textLines": 15,
+    "url": "https://ats.net/investoren/credit-relations/entwicklung-der-finanzkennzahlen/"
+   },
+   "investoren-credit-relations-entwicklung-der-finanzschulden": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "55234974adbe0e1cb5c1f36bbc41ed4f96213e3013e87e83fcc638d90ef54da2",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://ats.net/investoren/credit-relations/entwicklung-der-finanzschulden/"
+   },
+   "investoren-credit-relations-hybrid-wandelschuldverschreibung": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "893a4e69bc7f7242e25103f6d3d04db5a5ff3ee1162b1ac4d68dbc01354c9892",
+    "status": 200,
+    "textLines": 47,
+    "url": "https://ats.net/investoren/credit-relations/hybrid-wandelschuldverschreibung/"
+   },
+   "investoren-credit-relations-hybridanleihe-2022": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6eb3db9da97b10b58f495707797692473fab026d14d98f48c9dbf1f317ea9f2e",
+    "status": 200,
+    "textLines": 49,
+    "url": "https://ats.net/investoren/credit-relations/hybridanleihe-2022/"
+   },
+   "investoren-credit-relations": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2bbf1c8af53cb00c99d89713595dc42cb7bb499a58d5d27567954b22ef81b15e",
+    "status": 200,
+    "textLines": 29,
+    "url": "https://ats.net/investoren/credit-relations/"
+   },
+   "investoren-finanzberichte-praesentationen": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0107fa158149726845e896154d543d867d382e27ee8777c2b2ce5cb786b43975",
+    "status": 200,
+    "textLines": 200,
+    "url": "https://ats.net/investoren/finanzberichte-praesentationen/"
+   },
+   "investoren-finanzkalender": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "dbc6110465e618790163b1af3a44a2ecb660d456be650f92988acdc342c1e1c0",
+    "status": 200,
+    "textLines": 38,
+    "url": "https://ats.net/investoren/finanzkalender/"
+   },
+   "investoren-hauptversammlung": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "98795460d97aea9f1dce5125d2a65acdffe3af5ef0f2f49852c294a54893a51a",
+    "status": 200,
+    "textLines": 1722,
+    "url": "https://ats.net/investoren/hauptversammlung/"
+   },
+   "investoren-ir-news-ad-hoc-meldungen": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "80940b8b9800a41c9995608cc287abf0a5390eb178ff5eb42b2a37e9e7f6d9c2",
+    "status": 200,
+    "textLines": 37,
+    "url": "https://ats.net/investoren/ir-news/ad-hoc-meldungen/"
+   },
+   "investoren-ir-news-corporate-news": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "76f040a14b91efb57d1c0078c582e02e8f6f1c4fdb641e4b23d39b4864a55bb0",
+    "status": 200,
+    "textLines": 37,
+    "url": "https://ats.net/investoren/ir-news/corporate-news/"
+   },
+   "investoren-ir-news-eigengeschaefte-von-fuehrungskraeften": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9beb4395e4e81c558f176fa6d786eb294698735bcc99cf4e7970f0aa87d1b174",
+    "status": 200,
+    "textLines": 114,
+    "url": "https://ats.net/investoren/ir-news/eigengeschaefte-von-fuehrungskraeften/"
+   },
+   "investoren-ir-news": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "79fb3a127ef15a1abdf2e703281d55012ee7f6f7c9d6806f6eb752fe19f8817f",
+    "status": 200,
+    "textLines": 55,
+    "url": "https://ats.net/investoren/ir-news/"
+   },
+   "investoren-kennzahlen": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cbbc528a555c2138caf43ef38d1169a1f2e3c4c68ce1bcb7596183b1360d81a4",
+    "status": 200,
+    "textLines": 31,
+    "url": "https://ats.net/investoren/kennzahlen/"
+   },
+   "investoren": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2a56a647b06a596d90bb59d9d283c7a27971276e5871b00440bd1c106b18a83f",
+    "status": 200,
+    "textLines": 61,
+    "url": "https://ats.net/investoren/"
+   },
+   "ir-news-ats-kuendigt-vorzeitige-rueckzahlung-der-hybridanleihe-2022-an": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "15b7ea28a88d13052801e26b727370a6208e368fd72addda5434fe23fe05fdc8",
+    "status": 200,
+    "textLines": 28,
+    "url": "https://ats.net/ir-news/ats-kuendigt-vorzeitige-rueckzahlung-der-hybridanleihe-2022-an/"
+   },
+   "ir-news-ats-und-marvell-technology-bauen-zusammenarbeit-bei-ki-infrast": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fd674564519c462de1ba8b81de1f28ded5d6d98d1e1a98bdfcfdfb95ad3466d5",
+    "status": 200,
+    "textLines": 29,
+    "url": "https://ats.net/ir-news/ats-und-marvell-technology-bauen-zusammenarbeit-bei-ki-infrastruktur-der-naechsten-generation-aus/"
+   },
+   "ir-news-veroeffentlichung-gemaess-c2-a7-135-abs-2-boerseg-mit-dem-ziel-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "85fb979846b64be5ee6c9b53d76035b669abfe8c490f1fabadb81f35e35ed855",
+    "status": 200,
+    "textLines": 71,
+    "url": "https://ats.net/ir-news/veroeffentlichung-gemaess-%c2%a7-135-abs-2-boerseg-mit-dem-ziel-der-europaweiten-verbreitung-82/"
+   },
+   "ir-news-veroeffentlichung-gemaess-c2-a7-135-abs-2-boerseg-mit-dem-ziel": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "56c52c21f7683626c60318c714a02dc0cc735e2c061c322c22c5f4a5a924cf11",
+    "status": 200,
+    "textLines": 72,
+    "url": "https://ats.net/ir-news/veroeffentlichung-gemaess-%c2%a7-135-abs-2-boerseg-mit-dem-ziel-der-europaweiten-verbreitung-70/"
+   },
+   "karriere-ausbildung": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "466a0a265fac16bc82c35582e8da539dc6ba76d982aec211f7088492daaec9c5",
+    "status": 200,
+    "textLines": 391,
+    "url": "https://ats.net/karriere/ausbildung/"
+   },
+   "karriere": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "95ea5ad8ddf0262ce51136b1d8ed70ab07e2d5544c04d3ac5382a765e22ba388",
+    "status": 200,
+    "textLines": 101,
+    "url": "https://ats.net/karriere/"
+   },
+   "kidscorner": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d6da4197cb3232fe7aa1e628a4a26b3146eb49f5b8c5dac729ede96b68b15114",
+    "status": 200,
+    "textLines": 77,
+    "url": "https://ats.net/kidscorner/"
+   },
+   "kontakt": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fb3b3db558549baff67c1baf20a6c6ecbd58a608b5d66705acccbd9400e667b5",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://ats.net/kontakt/"
+   },
+   "lieferanten": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fe290b84ebfe49ff5463c561ad1d25a7512e5afd063366a0f2bc2624874bba96",
+    "status": 200,
+    "textLines": 128,
+    "url": "https://ats.net/lieferanten/"
+   },
+   "mohd-sholihin-abd-razak-facility-excellence-am-kulim-campus": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "63664d5b7a541d9cef1a0f04e1639759ae12e29adf3109be3f3e26a6747181ea",
+    "status": 200,
+    "textLines": 45,
+    "url": "https://ats.net/mohd-sholihin-abd-razak-facility-excellence-am-kulim-campus/"
+   },
+   "nachhaltigkeit": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c6dd2433ca66544c16f63b015f7b50d421be6e4a4d5a9a42d0399e40479ec669",
+    "status": 200,
+    "textLines": 209,
+    "url": "https://ats.net/nachhaltigkeit/"
+   },
+   "presse-achtung-hinweis-zu-betrugsversuchen-per-e-mail": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c0c042d5ef5e0b7b125603edcb196ca741f9a6dd950f97881734c8219011bf93",
+    "status": 200,
+    "textLines": 19,
+    "url": "https://ats.net/presse/achtung-hinweis-zu-betrugsversuchen-per-e-mail/"
+   },
+   "presse-ats-erweitert-standort-kulim-um-langfristige-kundennachfrage-zu": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "703967885956e1b76b0d5c206beb2b5d821ed573e7eb1214d3634a46d2abf1ff",
+    "status": 200,
+    "textLines": 37,
+    "url": "https://ats.net/presse/ats-erweitert-standort-kulim-um-langfristige-kundennachfrage-zu-unterstuetzen-und-strategische-technologiepartnerschaften-zu-vertiefen/"
+   },
+   "presse-ats-investiert-in-fehring-in-schluesseltechnologien-der-zukunft": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f5aed8bced0ea2510fa43214e5da2474dc2a783697d478ea41e5faad30f0d931",
+    "status": 200,
+    "textLines": 33,
+    "url": "https://ats.net/presse/ats-investiert-in-fehring-in-schluesseltechnologien-der-zukunft/"
+   },
+   "presse-ats-kuendigt-vorzeitige-rueckzahlung-der-hybridanleihe-2022-an": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "50ae9c69c3ec91b97980998392782cab068c9b8685198727d6285d47b94a99f2",
+    "status": 200,
+    "textLines": 33,
+    "url": "https://ats.net/presse/ats-kuendigt-vorzeitige-rueckzahlung-der-hybridanleihe-2022-an/"
+   },
+   "presse-ats-und-marvell-technology-bauen-zusammenarbeit-bei-ki-infrastr": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "89e33818ae55f9ce1244b90a268cb0c68258fe1c114a5f2b4773c9567db23678",
+    "status": 200,
+    "textLines": 43,
+    "url": "https://ats.net/presse/ats-und-marvell-technology-bauen-zusammenarbeit-bei-ki-infrastruktur-der-naechsten-generation-aus/"
+   },
+   "presse-pressedownloads": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c82aaaac6ce03a7b01e3df3771fd89f6de07844ca8961f32b6c8170e7c99ef58",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://ats.net/presse/pressedownloads"
+   },
+   "presse-welcome-day-ats-bildet-21-neue-lehrlinge-fuer-die-hightech-bran": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9285adb7e625033bbfc19c53df0af82017ff4bfba1639752368e642ada70f7fa",
+    "status": 200,
+    "textLines": 32,
+    "url": "https://ats.net/presse/welcome-day-ats-bildet-21-neue-lehrlinge-fuer-die-hightech-branche-aus/"
+   },
+   "presse-wenn-technologie-zum-dolmetscher-wird-ats-macht-die-welt-versta": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bbdfac565241f57af9998b1f0b5430a5a54a6572dac5221bd670c845e1582787",
+    "status": 200,
+    "textLines": 31,
+    "url": "https://ats.net/presse/wenn-technologie-zum-dolmetscher-wird-ats-macht-die-welt-verstaendlich/"
+   },
+   "presse": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8a8f425097f35f319ab376db0a2411a56ab18ccf991b61d6c711b07f99047391",
+    "status": 200,
+    "textLines": 159,
+    "url": "https://ats.net/presse/"
+   },
+   "produkte-doppelseitige-leiterplatten": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4010f54d4a401e18ba40719567b7412b9c6471f0f96238adcfe06f173508d37c",
+    "status": 200,
+    "textLines": 47,
+    "url": "https://ats.net/produkte/doppelseitige-leiterplatten/"
+   },
+   "produkte-flexible-starrflexible-leiterplatten-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b978be4ce45f4ad298033c2be6b4af295d438ce267168ac8100aadf69cc9b099",
+    "status": 200,
+    "textLines": 80,
+    "url": "https://develop.ats.net/produkte/flexible-starrflexible-leiterplatten/"
+   },
+   "produkte-flexible-starrflexible-leiterplatten": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6f149f5bc84ce38d207f05b4198b14f9264d4f0686c70c5fad1e43229c1ad8f5",
+    "status": 200,
+    "textLines": 78,
+    "url": "https://ats.net/produkte/flexible-starrflexible-leiterplatten/"
+   },
+   "produkte-hdi-leiterplatten-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b0b240b02bc48c7ac2b8c77c0fa2db8c91859aeb8d0fb2601d3bb0d6a9fba43b",
+    "status": 200,
+    "textLines": 51,
+    "url": "https://develop.ats.net/produkte/hdi-leiterplatten/"
+   },
+   "produkte-hdi-leiterplatten": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a66d31d34dddba80a19ed08b335e05400d26b9e027581545d6c5ce0b64e7ba48",
+    "status": 200,
+    "textLines": 49,
+    "url": "https://ats.net/produkte/hdi-leiterplatten/"
+   },
+   "produkte-ic-substrate": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "78ec46eabbefdf65028b541f389defd14aca7f24cfcf967156573507f2a16a82",
+    "status": 200,
+    "textLines": 33,
+    "url": "https://ats.net/produkte/ic-substrate/"
+   },
+   "produkte-module": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0e56c76249d23c6af3552c8f26a85458b540f596e4dab176da6607e379c80700",
+    "status": 200,
+    "textLines": 49,
+    "url": "https://ats.net/produkte/module/"
+   },
+   "produkte-multilayer-leiterplatten-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "aefad1925eb6e31c42ec5df62103235243d7f84104ce30eff3fc05ef5e831e83",
+    "status": 200,
+    "textLines": 44,
+    "url": "https://develop.ats.net/produkte/multilayer-leiterplatten/"
+   },
+   "produkte-multilayer-leiterplatten": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7ec4a846ea10b803fc33f3cd23e5bc28cee8c60f88eec7ec2ff82a377775ab8a",
+    "status": 200,
+    "textLines": 42,
+    "url": "https://ats.net/produkte/multilayer-leiterplatten/"
+   },
+   "produkte-optical-transceiver": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6c5f947804ec7c3e03ebf3dcf2ec7b602e7a396138e1854210fff7f6e17d60b9",
+    "status": 200,
+    "textLines": 66,
+    "url": "https://ats.net/produkte/optical-transceiver/"
+   },
+   "produkte-substrataehnliche-leiterplatten": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "74e77a5f7c3bb89033a2aa83a273cf37ac88402f5e60fc34e0b7f38c5d6d2071",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://ats.net/produkte/substrataehnliche-leiterplatten/"
+   },
+   "produkte-test-reference-boards": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ecb4a1f39214174bf5b945676084af9ae3d8af8b411dc472a2973b3b3e121973",
+    "status": 200,
+    "textLines": 38,
+    "url": "https://ats.net/produkte/test-reference-boards/"
+   },
+   "produkte": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "00e349a77a8d094976516ba790de5582530e2f0afac4e7509e55512da807151a",
+    "status": 200,
+    "textLines": 36,
+    "url": "https://ats.net/produkte/"
+   },
+   "service-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "87e126969740c8b6f74f59bf9af813068b2b098ee1d389a63806c7b5d3d2e4e8",
+    "status": 200,
+    "textLines": 18,
+    "url": "https://develop.ats.net/service/"
+   },
+   "service-design-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "edbb2ba8fda08302bb1a6f35d3352d168a26b4a6f6e1bb82b518ef0c9dbd79ee",
+    "status": 200,
+    "textLines": 23,
+    "url": "https://develop.ats.net/service/design/"
+   },
+   "service-design": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5de3011c24339340713b3253aa097c50a29507efdfb873127eba2532b9c8f4d0",
+    "status": 200,
+    "textLines": 22,
+    "url": "https://ats.net/service/design/"
+   },
+   "service-simulation-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e45edbadf675e7dc15277fe57537d313c0a240f6106550e90f75a0a9684ee98f",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://develop.ats.net/service/simulation/"
+   },
+   "service-simulation": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c0d3ac55394d4933cb83cf3867a59ecf410d6fec08faa376d9ef2d239e4736b7",
+    "status": 200,
+    "textLines": 24,
+    "url": "https://ats.net/service/simulation/"
+   },
+   "service-turnkey-solutions-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e25c18861edc911f5cd5261405aa5ee11fe11b0375c21df0587e67ed95e63f9e",
+    "status": 200,
+    "textLines": 24,
+    "url": "https://develop.ats.net/service/turnkey-solutions/"
+   },
+   "service-turnkey-solutions": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7c93825085ea6f55280526d391721c217345b0bd0c24f455024e2e39e39877e8",
+    "status": 200,
+    "textLines": 23,
+    "url": "https://ats.net/service/turnkey-solutions/"
+   },
+   "service": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1df7a4c2c09d7a2bd013f8beff4c4da243493c891f1b89c6f3c9d149df66aacb",
+    "status": 200,
+    "textLines": 17,
+    "url": "https://ats.net/service/"
+   },
+   "solutions-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1191cbdb0e0de1cf13669ce397a38421f6919d05ba3ff7829e172eb1608868dc",
+    "status": 200,
+    "textLines": 30,
+    "url": "https://develop.ats.net/solutions/"
+   },
+   "solutions-aerospace-aviation-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c390d5d3c4be3962f619537d14aaee97ad2d3e19a235ac62b69ce5b5a1506e9e",
+    "status": 200,
+    "textLines": 44,
+    "url": "https://develop.ats.net/solutions/aerospace-aviation/"
+   },
+   "solutions-aerospace-aviation": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "568db49e282f73f60db91260e78493f464570e72e77fe6c1817eb82b79bc90d8",
+    "status": 200,
+    "textLines": 41,
+    "url": "https://ats.net/solutions/aerospace-aviation/"
+   },
+   "solutions-automotive-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5130b77046510e940d34c90a451f4c218a7bba48d2f5a7ad95d3e237c7fa7fac",
+    "status": 200,
+    "textLines": 45,
+    "url": "https://develop.ats.net/solutions/automotive/"
+   },
+   "solutions-automotive": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e442df17bdc096763891e3ed9ba5cd2ddc89a410c6f9caf33c92e62cc587b6c4",
+    "status": 200,
+    "textLines": 42,
+    "url": "https://ats.net/solutions/automotive/"
+   },
+   "solutions-communication-5g-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e157a52a84e0200df5dff4873dfb4148002a2886969b7a9cd55cb01452db5cf6",
+    "status": 200,
+    "textLines": 36,
+    "url": "https://develop.ats.net/solutions/communication-5g/"
+   },
+   "solutions-communication-5g": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "88850bb64a547f16fd356a8f7181ffc507f46b3b2e8cafc0ccd1f7bd793f6b19",
+    "status": 200,
+    "textLines": 33,
+    "url": "https://ats.net/solutions/communication-5g/"
+   },
+   "solutions-consumer-electronics-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c40a62146a4a35e0b156f445a017a87c4073dede56d58e923622ba6802a12d2a",
+    "status": 200,
+    "textLines": 39,
+    "url": "https://develop.ats.net/solutions/consumer-electronics/"
+   },
+   "solutions-consumer-electronics": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8a52671a674bd904aeb2d90f5e27d074a518fe1504bb82e1a65c4107e80baec7",
+    "status": 200,
+    "textLines": 36,
+    "url": "https://ats.net/solutions/consumer-electronics/"
+   },
+   "solutions-halbleiter-module-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "16a8b07fdefef4bf8d4879df030b8916c411b01d016dd575d9fd49a92077d0ed",
+    "status": 200,
+    "textLines": 66,
+    "url": "https://develop.ats.net/solutions/halbleiter-module/"
+   },
+   "solutions-halbleiter-module": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "dcf204f4ab505086ca3ecc5144a4c4b26f655a30bad44c5a94b5009925772f9e",
+    "status": 200,
+    "textLines": 64,
+    "url": "https://ats.net/solutions/halbleiter-module/"
+   },
+   "solutions-industrial-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "994520b757f89cc054eb4e57504c03b915ddce01b54b2418b852ef144e4dae15",
+    "status": 200,
+    "textLines": 50,
+    "url": "https://develop.ats.net/solutions/industrial/"
+   },
+   "solutions-industrial": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "87e496fbb0a1e763eab8ce63d6d52fa3563618ee1ee5fe690c0990687dce1db8",
+    "status": 200,
+    "textLines": 47,
+    "url": "https://ats.net/solutions/industrial/"
+   },
+   "solutions-medical-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "17e11a6f89c6780270944ea71943ecbb2c9e0ee020ada8384f9c0fb787cf049f",
+    "status": 200,
+    "textLines": 53,
+    "url": "https://develop.ats.net/solutions/medical/"
+   },
+   "solutions-medical": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f0718ef718d0e889b7774557255a2899cdf8128a69c522f48086659afd4b2c21",
+    "status": 200,
+    "textLines": 50,
+    "url": "https://ats.net/solutions/medical/"
+   },
+   "solutions": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1c85cd656c40afb674e06f8bbf2137d3c5f4a812c670025cfd67749a1bfeb47f",
+    "status": 200,
+    "textLines": 29,
+    "url": "https://ats.net/solutions/"
+   },
+   "technologien-2-5d-technologie-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8f468989950ee32830fa9949105967eb350bf1152db0bcf582dcbfdf1f4644e3",
+    "status": 200,
+    "textLines": 74,
+    "url": "https://develop.ats.net/technologien/2-5d-technologie/"
+   },
+   "technologien-2-5d-technologie": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cb88c4c692494972be19ca158faa0e6f028da5df532506de33443f93981b79f9",
+    "status": 200,
+    "textLines": 72,
+    "url": "https://ats.net/technologien/2-5d-technologie/"
+   },
+   "technologien-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "34b075108d3a2436e3599fc9e1b2ab524448fca35bb014f073b895d173d14eae",
+    "status": 200,
+    "textLines": 38,
+    "url": "https://develop.ats.net/technologien/"
+   },
+   "technologien-advanced-packaging-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "18d43e5e52ef88eec73e6a2a26e0aeab8501b8a3faa0340408cb2148b5109603",
+    "status": 200,
+    "textLines": 33,
+    "url": "https://develop.ats.net/technologien/advanced-packaging/"
+   },
+   "technologien-advanced-packaging": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "96166558f0878d6495d696416c0f9fd9b96353e9dd0549bf5aff5f2d31dd7c58",
+    "status": 200,
+    "textLines": 31,
+    "url": "https://ats.net/technologien/advanced-packaging/"
+   },
+   "technologien-cavity-leiterplatten-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3251b5274c6b072412bf144275a7a8b45decb036d6e8928e7191cad122c6aade",
+    "status": 200,
+    "textLines": 34,
+    "url": "https://develop.ats.net/technologien/cavity-leiterplatten/"
+   },
+   "technologien-cavity-leiterplatten": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "59f1e31947db77b0814ea94605e15b4f202b70fcf00907bfa88c75927c0593b5",
+    "status": 200,
+    "textLines": 32,
+    "url": "https://ats.net/technologien/cavity-leiterplatten/"
+   },
+   "technologien-ecp-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "83787bc708d513486f8d93c9754f88f12732eac559e412b7e81109307b2526b6",
+    "status": 200,
+    "textLines": 56,
+    "url": "https://develop.ats.net/technologien/ecp/"
+   },
+   "technologien-ecp": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b1f329f9b7be7dc38e31f517aa8c0cbd771f3ca86c70fc5576b5bf2c0a4e564d",
+    "status": 200,
+    "textLines": 53,
+    "url": "https://ats.net/technologien/ecp/"
+   },
+   "technologien-msap-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "552111f71e89d1b9070c3d8b1bda0c849bccaa2119529e8f0ea1c1f46bc3ab46",
+    "status": 200,
+    "textLines": 50,
+    "url": "https://develop.ats.net/technologien/msap/"
+   },
+   "technologien-msap": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7b0d98ca339a5aaa8fd1d53d1c499f365e9d5d9e2e9a8b76532c89955adb5c20",
+    "status": 200,
+    "textLines": 47,
+    "url": "https://ats.net/technologien/msap/"
+   },
+   "technologien-power-packaging-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2a8d15f57dcd9d29628d133b83c42eafce4fcc34f11e44ffd4bda631eb1330a7",
+    "status": 200,
+    "textLines": 29,
+    "url": "https://develop.ats.net/technologien/power-packaging/"
+   },
+   "technologien-power-packaging": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6fcb531ab8300a1ea9e2caa1fdc9354b79878dd3ae28cb118c9d0594963f61a8",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://ats.net/technologien/power-packaging/"
+   },
+   "technologien-radio-frequency-electronics-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ddc4089b2d42890bfd35e7321642c32dd38176fdef62a7f4f6c3155b2cf5a70b",
+    "status": 200,
+    "textLines": 33,
+    "url": "https://develop.ats.net/technologien/radio-frequency-electronics/"
+   },
+   "technologien-radio-frequency-electronics": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d0301204ca9228a767890232f023155804ef61be13a748d9db15a9d6c2596bbe",
+    "status": 200,
+    "textLines": 31,
+    "url": "https://ats.net/technologien/radio-frequency-electronics/"
+   },
+   "technologien-slp-hdi-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "aa27db0c0b9ec2287c772c749ea28a915c854c3a3425a66ee24da9f51ecaa2ce",
+    "status": 200,
+    "textLines": 32,
+    "url": "https://develop.ats.net/technologien/slp-hdi/"
+   },
+   "technologien-slp-hdi": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "37498d9d6c8f6678c625460f8f89ea5ca57c87bda0fb459f68ababc02384a980",
+    "status": 200,
+    "textLines": 30,
+    "url": "https://ats.net/technologien/slp-hdi/"
+   },
+   "technologien-system-in-package-sip-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7f7c269c2f7a05effe8ebc102aec1ca6dc0ba77460e27876748453602f5b06e9",
+    "status": 200,
+    "textLines": 32,
+    "url": "https://develop.ats.net/technologien/system-in-package-sip/"
+   },
+   "technologien-system-in-package-sip": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7967fc6e547c8cd25f6b18ef189374c511205ab1e5ea7b13574605eb43450afa",
+    "status": 200,
+    "textLines": 30,
+    "url": "https://ats.net/technologien/system-in-package-sip/"
+   },
+   "technologien-z-interconnect-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3370a133e09fe4d19f4609bc7057b14cc24a4d106761747e2c5e25482b92779b",
+    "status": 200,
+    "textLines": 50,
+    "url": "https://develop.ats.net/technologien/z-interconnect/"
+   },
+   "technologien-z-interconnect": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0c73325355c7d74387bfa3f08e1bdcd7bf82618995736ecc12c8c6d7b122acfb",
+    "status": 200,
+    "textLines": 47,
+    "url": "https://ats.net/technologien/z-interconnect/"
+   },
+   "technologien": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "13292eea33875424bad6111237dd14f4fdb6db71d4640acae21b079f25d91ec2",
+    "status": 200,
+    "textLines": 37,
+    "url": "https://ats.net/technologien/"
+   },
+   "ultra-high-density-interconnect-das-naechste-level-fuer-pcbs-und-ic-su": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "411c3fa965502f31f7b816cb03a15eeb343008a0256b697fe258efe724bcd817",
+    "status": 200,
+    "textLines": 32,
+    "url": "https://ats.net/ultra-high-density-interconnect-das-naechste-level-fuer-pcbs-und-ic-substrate/"
+   },
+   "unternehmen-zertifikate": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8ebccadd991cd3262c29d7e68485608d2b1ed90a32efd5a90e283a16e3d43db8",
+    "status": 200,
+    "textLines": 90,
+    "url": "https://develop.ats.net/unternehmen/zertifikate/"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided"
+  ],
+  "ASM-031": [
+   "ESD-controlled production area"
+  ],
+  "ASM-032": [
+   "MCU programming / firmware flashing",
+   "Serial number / label marking"
+  ],
+  "CO-021": [
+   "ISO 9001",
+   "IATF 16949 (automotive)",
+   "ISO 13485 (medical)",
+   "ISO 14001 (environment)",
+   "ISO / IEC 27001 (information security)",
+   "RoHS compliant process",
+   "REACH compliant"
+  ],
+  "FAB-001": 2,
+  "FAB-002": 36,
+  "FAB-004": [
+   "Halogen-free FR4"
+  ],
+  "FAB-005": [
+   "Aluminium metal core PCB (MCPCB)",
+   "Polyimide flex PCB",
+   "Rigid-flex PCB"
+  ],
+  "FAB-017": [
+   "1.6 mm"
+  ],
+  "FAB-024": [
+   "Controlled impedance"
+  ],
+  "FAB-049": [
+   "Copper-filled vias"
+  ],
+  "FAB-050": [
+   "Blind vias",
+   "Buried vias",
+   "Laser microvias"
+  ],
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)",
+   "Microsection report on request"
+  ],
+  "FAB-096": [
+   "IATF 16949",
+   "ISO 13485"
+  ],
+  "QA-002": [
+   "Burn-in / thermal cycling"
+  ],
+  "QA-003": [
+   "8D / corrective action report on every defect"
+  ],
+  "SRC-001": [
+   "Turnkey (you buy all components)"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "en-service-simulation-2",
+     "quote": "conclusions on the reliability of vias and solder connections of a PCBA, which ultimately leads to a more reliable product."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "en-technologies-power-packaging-2",
+     "quote": "can increase power density by up to 40 percent compared to surface-mounted circuits."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-031": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "en-company-certifications-2",
+     "quote": "ANSI ESD S20.20"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "en-flexible-and-smart-industrial-robots-are-revolutionizing-production-2",
+     "quote": "Traditional metal arms that follow a rigid programming are extremely dangerous for people and are therefore operated in"
+    },
+    {
+     "src": "lieferanten",
+     "quote": "Barcodelabel"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "en-company-certifications-2",
+     "quote": "All AT&S plants are ISO 9001:2015 certified."
+    },
+    {
+     "src": "en-company-certifications-2",
+     "quote": "IATF 16949:2016"
+    },
+    {
+     "src": "en-company-certifications-2",
+     "quote": "ISO 13485:2016"
+    },
+    {
+     "src": "en-company-certifications-2",
+     "quote": "All AT&S plants are ISO 14001:2015 and ISO 45001:2018 certified."
+    },
+    {
+     "src": "en-company-certifications-2",
+     "quote": "ISO/IEC 27001:2022"
+    },
+    {
+     "src": "innovation",
+     "quote": "nutzen wir unsere Expertise, um unseren Bedarf nach Rohstoffen und Energie möglichst gering zu halten und gleichzeitig die"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "en-products-double-sided-printed-circuit-boards-2",
+     "quote": "Double-sided PCBs are a mature technology that performs its tasks reliably and"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "en-products-test-reference-boards-2",
+     "quote": "These reference boards are highly complex, have 12 to 36 layers, and are designed in HDI technology with a very high circuit density."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "en-products-flexible-and-rigid-flex-printed-circuit-boards-2",
+     "quote": "Halogen-free base material (medium Tg) and polyimide"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "en-products-double-sided-printed-circuit-boards-2",
+     "quote": "Metal cores or copper inlays can enhance heat dissipation for applications"
+    },
+    {
+     "src": "en-products-flexible-and-rigid-flex-printed-circuit-boards-2",
+     "quote": "Flexible circuits can free up more surface area for memory chips and other components."
+    },
+    {
+     "src": "en-products-2",
+     "quote": "Flexible and rigid-flex printed circuit boards"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-017": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "en-products-thermally-enhanced-printed-circuit-boards-2",
+     "quote": "ROW: PCB Thickness | Aluminium: 1 or 1.6 mm Copper: 1 mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "en-ats-empowers-high-speed-optical-module-pcb-manufacturing",
+     "quote": "In addition, the mSAP process improves graphical accuracy and reduces impedance fluctuations."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-049": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "en-glass-core-substrates-from-rd-breakthrough-to-platform-technology",
+     "quote": "Metallization can involve full copper fill or sidewall plating with dielectric infill, each with distinct"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-050": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "en-ats-empowers-high-speed-optical-module-pcb-manufacturing",
+     "quote": "(High-Density Interconnect) and the stacking of laser blind vias with mechanical buried vias (FV2) meets the requirements of"
+    },
+    {
+     "src": "en-ats-empowers-high-speed-optical-module-pcb-manufacturing",
+     "quote": "Interconnect) and the stacking of laser blind vias with mechanical buried vias (FV2) meets the requirements of different optical module"
+    },
+    {
+     "src": "en-ats-empowers-high-speed-optical-module-pcb-manufacturing",
+     "quote": "Support for arbitrary-level HDI"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "innovation",
+     "quote": "können beispielsweise Prototypen schneller entwickelt und getestet werden, was den Innovationszyklus erheblich verkürzt."
+    },
+    {
+     "src": "en-technologies-msap-2",
+     "quote": "counterparts) mSAP conducting paths do not require triangular cross sections."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-096": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "en-company-certifications-2",
+     "quote": "IATF 16949:2016"
+    },
+    {
+     "src": "en-company-certifications-2",
+     "quote": "ISO 13485:2016"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "en-glass-core-substrates-from-rd-breakthrough-to-platform-technology",
+     "quote": "reducing thermomechanical stress and warpage during assembly and thermal cycling."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-003": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "lieferanten",
+     "quote": "Anleitung für Lieferanten \"Wie wird der neue Lieferanten 8D Report korrekt ausgefüllt\""
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "en-service-2",
+     "quote": "Turnkey Solutions"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

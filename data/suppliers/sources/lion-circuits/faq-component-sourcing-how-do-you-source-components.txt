@@ -1,0 +1,37 @@
+SOURCE: https://www.lioncircuits.com/faq/component-sourcing/how-do-you-source-components
+FETCHED: 2026-10-18
+
+How do you source Components?
+News: SuperRush now available for our Make in India service (Standard service). Your boards made and dispacthed in 2 days, starting at just ₹2000*
+Try SuperRush
+How do you source components?
+At Lioncircuits we source your components based on the manufacturer part number & description provided by the customer.
+We only procure from leading authorized distributor of electronic components like
+Digi-Key, Mouser Electronics, Element14, Arrow Electronics, Avnet, RS Components,
+and so on. This makes it possible for us to procure any of your required components at its best price.
+However, we do consider the vendors recommended by our customers.
+Our automated component Procurement Tool serves this purpose. Please upload your BOM file to start with component sourcing. You can download the
+sample BOM Template
+from here.
+These are the mandatory fields required in your BOM file,
+Item Description
+Manufacturer Part Number
+Name
+Package
+Designator
+Quantity
+We accept BOM files in these formats-
+.csv, .xlsm, .xlsx, .xls
+Watch our Component Procurement Tool Demo video on our PCB
+Component Sourcing page.
+This gives you the step-by-step process of how to procure your components for your project.
+You can also visit our YouTube channel to watch this
+Demo video.
+Other Categories
+General
+PCB Fabrication
+PCB Assembly
+Component Sourcing
+Order Related
+Pricing and Payment
+Shipment and Delivery

@@ -1,0 +1,76 @@
+{
+ "supplier": "capronics",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 4 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "CO-021",
+   "selected": [
+    "ISO 9001",
+    "RoHS compliant process",
+    "REACH compliant"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "ISO 9001-2000"
+    },
+    {
+     "src": "home",
+     "quote": "SMOBC with Hot Air Level, ROHS and Non-ROHS, Electroless Nickel & Immersion Gold Plating, Edge"
+    },
+    {
+     "src": "r-cp-1792356314932-access-mode-open-resume-true-command-quota-exceed-lan",
+     "quote": "reach their target groups."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Single Layer, Double Layer, Multilayer - On FR4 grade, Glass epoxy 0.80mm,"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Aluminium metal core PCB (MCPCB)"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Glass epoxy 0.80mm, 1.20mm, 1.60mm, 2.40mm & 3.20mm thick laminates, MCPCB"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "HASL / leaded",
+    "HASL / lead-free",
+    "ENIG (immersion gold)"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "SMOBC with Hot Air Level, ROHS and Non-ROHS, Electroless Nickel & Immersion Gold Plating,"
+    },
+    {
+     "src": "home",
+     "quote": "SMOBC with Hot Air Level, ROHS and Non-ROHS, Electroless Nickel & Immersion Gold Plating, Edge connectors plated with Nickel & Gold"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

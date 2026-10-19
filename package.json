@@ -22,6 +22,17 @@
     "capabilities:build": "python3 -I packages/schema/tools/make_supplier_form.py && python3 -I packages/schema/tools/make_catalogue.py",
     "golive:check": "node packages/schema/tools/golive_check.mjs",
     "golive:report": "node packages/schema/tools/golive_check.mjs --write",
+    "suppliers:import-vendors": "python3 -I packages/schema/tools/import_vendor_list.py",
+    "suppliers:extract": "python3 -I packages/schema/tools/extract_capabilities.py",
+    "suppliers:test": "python3 -I packages/schema/tools/test_extract.py",
+    "suppliers:scrape": "python3 -I packages/schema/tools/scrape_capabilities.py",
+    "suppliers:render": "python3 -I packages/schema/tools/render_sites.py",
+    "suppliers:ocr": "python3 -I packages/schema/tools/ocr_images.py",
+    "suppliers:facts": "python3 -I packages/schema/tools/facts_report.py",
+    "suppliers:explorer": "python3 -I packages/schema/tools/build_explorer.py",
+    "suppliers:build": "python3 -I packages/schema/tools/build_suppliers.py",
+    "suppliers:check": "python3 -I packages/schema/tools/build_suppliers.py --check",
+    "suppliers:import-form": "python3 -I packages/schema/tools/import_supplier_form.py",
     "samples:build": "python3 fixtures/samples/build_samples.py"
   }
 }

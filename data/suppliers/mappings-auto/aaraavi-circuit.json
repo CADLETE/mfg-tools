@@ -1,0 +1,195 @@
+{
+ "supplier": "aaraavi-circuit",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 9 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "CO-004",
+   "value": 2015,
+   "evidence": [
+    {
+     "src": "company-profile-html",
+     "quote": "Established in the year 2015 at Gandhinagar, Gujarat from India, we “Aaraavi Circuit” is a"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "company-profile-html",
+     "quote": "of a wide range of Circuit Boards, Printed Circuit Boards (PCBs), Single Sided PCB, Double Sided PCB-PTH/NON PTH, Alluminium Clad PCB, Multi Layer"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-002",
+   "value": 2,
+   "evidence": [
+    {
+     "src": "pcb-capabilities-html",
+     "quote": "ROW: Maximum number of layers | 2"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Aluminium metal core PCB (MCPCB)"
+   ],
+   "evidence": [
+    {
+     "src": "aluminium-clad-pcb-html",
+     "quote": "Aluminium Clad PCB Manufacturer and Supplier in Gandhinagar at Gujarat - Aaraavi"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-009",
+   "value": 350.0,
+   "evidence": [
+    {
+     "src": "pcb-capabilities-html",
+     "quote": "ROW: Maximum board size | 300 mm x 350 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-010",
+   "value": 300.0,
+   "evidence": [
+    {
+     "src": "pcb-capabilities-html",
+     "quote": "ROW: Maximum board size | 300 mm x 350 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-020",
+   "selected": [
+    "1 oz",
+    "3 oz"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-capabilities-html",
+     "quote": "ROW: Minimum copper thickness | 1 Oz (35 microns)"
+    },
+    {
+     "src": "pcb-capabilities-html",
+     "quote": "ROW: Maximum copper thickness | 3 Oz (105 microns)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-022",
+   "value": 3.0,
+   "evidence": [
+    {
+     "src": "pcb-capabilities-html",
+     "quote": "ROW: Maximum copper thickness | 3 Oz (105 microns)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-024",
+   "selected": [
+    "Carbon ink / carbon contacts"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-capabilities-html",
+     "quote": "ROW: Special Requirement | Carbon Printing on Push Button , Selective Gold & Nickel plating on Connecting"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-034",
+   "value": 0.4,
+   "evidence": [
+    {
+     "src": "pcb-capabilities-html",
+     "quote": "ROW: Minimum Plated hole size | 16 mils(0.4mm)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-035",
+   "value": 6.096,
+   "evidence": [
+    {
+     "src": "pcb-capabilities-html",
+     "quote": "ROW: Maximum Plated hole size | 240 mils(6mm)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-058",
+   "selected": [
+    "green",
+    "black",
+    "blue",
+    "red",
+    "white"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-capabilities-html",
+     "quote": "ROW: Solder Mask color | Green, White, Black, Blue ,Red"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-082",
+   "selected": [
+    "V-score (V-cut) offered"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-capabilities-html",
+     "quote": "ROW: PCB Cutting options | Routing , V groove , Punching"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-090",
+   "selected": [
+    "100% electrical test (flying probe or fixture)"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-capabilities-html",
+     "quote": "ROW: Dedicated Electrical Testing (BBT) | Available"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

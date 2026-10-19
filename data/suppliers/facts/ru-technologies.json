@@ -1,0 +1,830 @@
+{
+ "rows": [
+  {
+   "label": "CCTV Power Supplies",
+   "value": "Click 12V 8A CCTV Power Supply Exporter & Manufacturer from New Delhi",
+   "src": "cctv-power-supplies-html",
+   "line": "CCTV Power Supplies - Click 12V 8A CCTV Power Supply Exporter & Manufacturer from New Delhi"
+  },
+  {
+   "label": "No. of Channels",
+   "value": "8 Channel",
+   "src": "cctv-power-supplies-html",
+   "line": "ROW: No. of Channels | 8 Channel"
+  },
+  {
+   "label": "Input Voltage",
+   "value": "110-240VAC",
+   "src": "cctv-power-supplies-html",
+   "line": "ROW: Input Voltage | 110-240VAC"
+  },
+  {
+   "label": "Output Voltage",
+   "value": "12V",
+   "src": "cctv-power-supplies-html",
+   "line": "ROW: Output Voltage | 12V"
+  },
+  {
+   "label": "Certification",
+   "value": "BIS",
+   "src": "cctv-power-supplies-html",
+   "line": "ROW: Certification | BIS"
+  },
+  {
+   "label": "Warranty",
+   "value": "1 Year Warranty Off Site",
+   "src": "cctv-power-supplies-html",
+   "line": "ROW: Warranty | 1 Year Warranty Off Site"
+  },
+  {
+   "label": "Country of Origin",
+   "value": "Made in India",
+   "src": "cctv-power-supplies-html",
+   "line": "ROW: Country of Origin | Made in India"
+  },
+  {
+   "label": "Colour",
+   "value": "White",
+   "src": "cctv-power-supplies-html",
+   "line": "ROW: Colour | White"
+  },
+  {
+   "label": "Wide Output Range 12V",
+   "value": "15V (Settable using Potentiometer)",
+   "src": "cctv-power-supplies-html",
+   "line": "Wide Output Range 12V - 15V (Settable using Potentiometer)"
+  },
+  {
+   "label": "No Load Power Consumption",
+   "value": "0.5W",
+   "src": "cctv-power-supplies-html",
+   "line": "No Load Power Consumption : 0.5W"
+  },
+  {
+   "label": "Power Supply",
+   "value": "Up to 10W",
+   "src": "laptop-adapters-html",
+   "line": "ROW: Power Supply | Up to 10W"
+  },
+  {
+   "label": "Brand",
+   "value": "Intel",
+   "src": "laptop-adapters-html",
+   "line": "ROW: Brand | Intel"
+  },
+  {
+   "label": "Components",
+   "value": "Laptop Cable",
+   "src": "laptop-adapters-html",
+   "line": "ROW: Components | Laptop Cable"
+  },
+  {
+   "label": "Color",
+   "value": "Black",
+   "src": "laptop-adapters-html",
+   "line": "ROW: Color | Black"
+  },
+  {
+   "label": "Packaging Type",
+   "value": "Box",
+   "src": "laptop-adapters-html",
+   "line": "ROW: Packaging Type | Box"
+  },
+  {
+   "label": "Condition:",
+   "value": "100% Brand New | Color: | black",
+   "src": "laptop-adapters-html",
+   "line": "ROW: Condition: | 100% Brand New | Color: | black"
+  },
+  {
+   "label": "AC Input:",
+   "value": "100 ~ 240V 50~60Hz | DC Output: | 19V 4.7A",
+   "src": "laptop-adapters-html",
+   "line": "ROW: AC Input: | 100 ~ 240V 50~60Hz | DC Output: | 19V 4.7A"
+  },
+  {
+   "label": "Wattage:",
+   "value": "90W | Voltage: | 19V",
+   "src": "laptop-adapters-html",
+   "line": "ROW: Wattage: | 90W | Voltage: | 19V"
+  },
+  {
+   "label": "Connecter size:",
+   "value": "5.5mmx2.5mm | Warranty: | 12 months warranty",
+   "src": "laptop-adapters-html",
+   "line": "ROW: Connecter size: | 5.5mmx2.5mm | Warranty: | 12 months warranty"
+  },
+  {
+   "label": "Brand",
+   "value": "Dell",
+   "src": "laptop-adapters-html",
+   "line": "ROW: Brand | Dell"
+  },
+  {
+   "label": "Power",
+   "value": "65 W",
+   "src": "laptop-adapters-html",
+   "line": "ROW: Power | 65 W"
+  },
+  {
+   "label": "Components",
+   "value": "Laptop Charger",
+   "src": "laptop-adapters-html",
+   "line": "ROW: Components | Laptop Charger"
+  },
+  {
+   "label": "Compatible With",
+   "value": "Dell Laptop and Notebook",
+   "src": "laptop-adapters-html",
+   "line": "ROW: Compatible With | Dell Laptop and Notebook"
+  },
+  {
+   "label": "Connector Type",
+   "value": "7.4x5.0 Thich Pin",
+   "src": "laptop-adapters-html",
+   "line": "ROW: Connector Type | 7.4x5.0 Thich Pin"
+  },
+  {
+   "label": "Input Voltage",
+   "value": "100-240VAC",
+   "src": "laptop-adapters-html",
+   "line": "ROW: Input Voltage | 100-240VAC"
+  },
+  {
+   "label": "Model Name",
+   "value": "RUSQ11",
+   "src": "laptop-adapters-html",
+   "line": "ROW: Model Name | RUSQ11"
+  },
+  {
+   "label": "Brand",
+   "value": "HP",
+   "src": "laptop-adapters-html",
+   "line": "ROW: Brand | HP"
+  },
+  {
+   "label": "Compatible With",
+   "value": "HP Laptops",
+   "src": "laptop-adapters-html",
+   "line": "ROW: Compatible With | HP Laptops"
+  },
+  {
+   "label": "Power Output",
+   "value": "65W",
+   "src": "laptop-adapters-html",
+   "line": "ROW: Power Output | 65W"
+  },
+  {
+   "label": "Compatible Brand",
+   "value": "Lenovo",
+   "src": "laptop-adapters-html",
+   "line": "ROW: Compatible Brand | Lenovo"
+  },
+  {
+   "label": "Warranty",
+   "value": "1 Year Off Site",
+   "src": "laptop-adapters-html",
+   "line": "ROW: Warranty | 1 Year Off Site"
+  },
+  {
+   "label": "Input Voltage",
+   "value": "110-240 VAC",
+   "src": "laptop-adapters-html",
+   "line": "ROW: Input Voltage | 110-240 VAC"
+  },
+  {
+   "label": "Output Voltage",
+   "value": "20V",
+   "src": "laptop-adapters-html",
+   "line": "ROW: Output Voltage | 20V"
+  },
+  {
+   "label": "Brand",
+   "value": "Click",
+   "src": "laptop-adapters-html",
+   "line": "ROW: Brand | Click"
+  },
+  {
+   "label": "AC Input:",
+   "value": "100 ~ 240V 50~60Hz | DC Output: | 20v 3.25a",
+   "src": "laptop-adapters-html",
+   "line": "ROW: AC Input: | 100 ~ 240V 50~60Hz | DC Output: | 20v 3.25a"
+  },
+  {
+   "label": "Wattage:",
+   "value": "65W | Voltage: | 20V",
+   "src": "laptop-adapters-html",
+   "line": "ROW: Wattage: | 65W | Voltage: | 20V"
+  },
+  {
+   "label": "Connecter size:",
+   "value": "USB | Warranty: | 12 months warranty",
+   "src": "laptop-adapters-html",
+   "line": "ROW: Connecter size: | USB | Warranty: | 12 months warranty"
+  },
+  {
+   "label": "Power",
+   "value": "65W",
+   "src": "laptop-adapters-html",
+   "line": "ROW: Power | 65W"
+  },
+  {
+   "label": "Compatible Brand",
+   "value": "HP",
+   "src": "laptop-adapters-html",
+   "line": "ROW: Compatible Brand | HP"
+  },
+  {
+   "label": "Output Voltage",
+   "value": "10V",
+   "src": "laptop-adapters-html",
+   "line": "ROW: Output Voltage | 10V"
+  },
+  {
+   "label": "Connecter size:",
+   "value": "4.5x3.0 Blue Tip | Warranty: | 12 months warranty",
+   "src": "laptop-adapters-html",
+   "line": "ROW: Connecter size: | 4.5x3.0 Blue Tip | Warranty: | 12 months warranty"
+  },
+  {
+   "label": "Compatible Brand",
+   "value": "Acer",
+   "src": "laptop-adapters-html",
+   "line": "ROW: Compatible Brand | Acer"
+  },
+  {
+   "label": "Output Voltage",
+   "value": "19V",
+   "src": "laptop-adapters-html",
+   "line": "ROW: Output Voltage | 19V"
+  },
+  {
+   "label": "AC Input:",
+   "value": "100 ~ 240V 50~60Hz | DC Output: | 19V 3.42A",
+   "src": "laptop-adapters-html",
+   "line": "ROW: AC Input: | 100 ~ 240V 50~60Hz | DC Output: | 19V 3.42A"
+  },
+  {
+   "label": "Wattage:",
+   "value": "65W | Voltage: | 19V",
+   "src": "laptop-adapters-html",
+   "line": "ROW: Wattage: | 65W | Voltage: | 19V"
+  },
+  {
+   "label": "Connecter size:",
+   "value": "5.5mmx2.1mm | Warranty: | 12 months warranty",
+   "src": "laptop-adapters-html",
+   "line": "ROW: Connecter size: | 5.5mmx2.1mm | Warranty: | 12 months warranty"
+  },
+  {
+   "label": "Voltage",
+   "value": "19V",
+   "src": "mini-pc-thin-client-adapter-html",
+   "line": "ROW: Voltage | 19V"
+  },
+  {
+   "label": "Usage/Application",
+   "value": "Industrial Automation",
+   "src": "mini-pc-thin-client-adapter-html",
+   "line": "ROW: Usage/Application | Industrial Automation"
+  },
+  {
+   "label": "Type",
+   "value": "Adaptor",
+   "src": "mini-pc-thin-client-adapter-html",
+   "line": "ROW: Type | Adaptor"
+  },
+  {
+   "label": "Current Rating",
+   "value": "3.42A",
+   "src": "mini-pc-thin-client-adapter-html",
+   "line": "ROW: Current Rating | 3.42A"
+  },
+  {
+   "label": "Cables Included",
+   "value": "Yes",
+   "src": "mini-pc-thin-client-adapter-html",
+   "line": "ROW: Cables Included | Yes"
+  },
+  {
+   "label": "Voltage",
+   "value": "12",
+   "src": "mini-pc-thin-client-adapter-html",
+   "line": "ROW: Voltage | 12"
+  },
+  {
+   "label": "Power",
+   "value": "60",
+   "src": "mini-pc-thin-client-adapter-html",
+   "line": "ROW: Power | 60"
+  },
+  {
+   "label": "Current",
+   "value": "5",
+   "src": "mini-pc-thin-client-adapter-html",
+   "line": "ROW: Current | 5"
+  },
+  {
+   "label": "Cable Length",
+   "value": "1.2 Metre",
+   "src": "mini-pc-thin-client-adapter-html",
+   "line": "ROW: Cable Length | 1.2 Metre"
+  },
+  {
+   "label": "Minimum Order Quantity",
+   "value": "20 Pieces",
+   "src": "mini-pc-thin-client-adapter-html",
+   "line": "Minimum Order Quantity: 20 Pieces"
+  },
+  {
+   "label": "Brand",
+   "value": "CLICK",
+   "src": "mini-pc-thin-client-adapter-html",
+   "line": "ROW: Brand | CLICK"
+  },
+  {
+   "label": "Model Name",
+   "value": "12V5A",
+   "src": "mini-pc-thin-client-adapter-html",
+   "line": "ROW: Model Name | 12V5A"
+  },
+  {
+   "label": "Num Of Pins",
+   "value": "3",
+   "src": "mini-pc-thin-client-adapter-html",
+   "line": "ROW: Num Of Pins | 3"
+  },
+  {
+   "label": "Model Id",
+   "value": "CP1250",
+   "src": "mini-pc-thin-client-adapter-html",
+   "line": "ROW: Model Id | CP1250"
+  },
+  {
+   "label": "Power Input",
+   "value": "100 - 240 V",
+   "src": "mini-pc-thin-client-adapter-html",
+   "line": "ROW: Power Input | 100 - 240 V"
+  },
+  {
+   "label": "Power Consumption (W)",
+   "value": "75-80 W max",
+   "src": "mini-pc-thin-client-adapter-html",
+   "line": "ROW: Power Consumption (W) | 75-80 W max"
+  },
+  {
+   "label": "Power Output",
+   "value": "12 V, 5 A",
+   "src": "mini-pc-thin-client-adapter-html",
+   "line": "ROW: Power Output | 12 V, 5 A"
+  },
+  {
+   "label": "Covered in Warranty",
+   "value": "Warranty of the product is limited to failure due to manufacturing defects",
+   "src": "mini-pc-thin-client-adapter-html",
+   "line": "ROW: Covered in Warranty | Warranty of the product is limited to failure due to manufacturing defects"
+  },
+  {
+   "label": "Warranty Summary",
+   "value": "1 Year Nation Wide Replacement Warranty. Carry in.",
+   "src": "mini-pc-thin-client-adapter-html",
+   "line": "ROW: Warranty Summary | 1 Year Nation Wide Replacement Warranty. Carry in."
+  },
+  {
+   "label": "Not Covered in Warranty",
+   "value": "Physical damage, misuse, burnt connectors are not covered under warranty",
+   "src": "mini-pc-thin-client-adapter-html",
+   "line": "ROW: Not Covered in Warranty | Physical damage, misuse, burnt connectors are not covered under warranty"
+  },
+  {
+   "label": "Model Number",
+   "value": "CKCU-01",
+   "src": "mobile-usb-chargers-html",
+   "line": "ROW: Model Number | CKCU-01"
+  },
+  {
+   "label": "Usage/Application",
+   "value": "Mobile Charging",
+   "src": "mobile-usb-chargers-html",
+   "line": "ROW: Usage/Application | Mobile Charging"
+  },
+  {
+   "label": "Mobile Brand",
+   "value": "Multi Brand",
+   "src": "mobile-usb-chargers-html",
+   "line": "ROW: Mobile Brand | Multi Brand"
+  },
+  {
+   "label": "Type",
+   "value": "Travel",
+   "src": "mobile-usb-chargers-html",
+   "line": "ROW: Type | Travel"
+  },
+  {
+   "label": "Packaging Type",
+   "value": "Retail",
+   "src": "mobile-usb-chargers-html",
+   "line": "ROW: Packaging Type | Retail"
+  },
+  {
+   "label": "Charger Brand",
+   "value": "Click",
+   "src": "mobile-usb-chargers-html",
+   "line": "ROW: Charger Brand | Click"
+  },
+  {
+   "label": "Cable Length",
+   "value": "1 Metre",
+   "src": "mobile-usb-chargers-html",
+   "line": "ROW: Cable Length | 1 Metre"
+  },
+  {
+   "label": "Interface",
+   "value": "USB",
+   "src": "mobile-usb-chargers-html",
+   "line": "ROW: Interface | USB"
+  },
+  {
+   "label": "Warranty",
+   "value": "1 Year",
+   "src": "mobile-usb-chargers-html",
+   "line": "ROW: Warranty | 1 Year"
+  },
+  {
+   "label": "Color",
+   "value": "White",
+   "src": "mobile-usb-chargers-html",
+   "line": "ROW: Color | White"
+  },
+  {
+   "label": "Output",
+   "value": "5V DC 2A",
+   "src": "mobile-usb-chargers-html",
+   "line": "Output: 5V DC 2A"
+  },
+  {
+   "label": "Current Rating",
+   "value": "2A",
+   "src": "pcb-board-html",
+   "line": "ROW: Current Rating | 2A"
+  },
+  {
+   "label": "Material",
+   "value": "FRP",
+   "src": "pcb-board-html",
+   "line": "ROW: Material | FRP"
+  },
+  {
+   "label": "Usage/Application",
+   "value": "Electronics",
+   "src": "pcb-board-html",
+   "line": "ROW: Usage/Application | Electronics"
+  },
+  {
+   "label": "Thickness",
+   "value": "1.6 mm",
+   "src": "pcb-board-html",
+   "line": "ROW: Thickness | 1.6 mm"
+  },
+  {
+   "label": "Client Type",
+   "value": "Manufacturer",
+   "src": "pcb-board-html",
+   "line": "ROW: Client Type | Manufacturer"
+  },
+  {
+   "label": "Copper Thickness",
+   "value": "35 Micron",
+   "src": "pcb-board-html",
+   "line": "ROW: Copper Thickness | 35 Micron"
+  },
+  {
+   "label": "Current Type",
+   "value": "DC",
+   "src": "pcb-board-html",
+   "line": "ROW: Current Type | DC"
+  },
+  {
+   "label": "Pin Type",
+   "value": "2 Pin",
+   "src": "pos-printer-adapters-html",
+   "line": "ROW: Pin Type | 2 Pin"
+  },
+  {
+   "label": "Port Type",
+   "value": "Type C",
+   "src": "pos-printer-adapters-html",
+   "line": "ROW: Port Type | Type C"
+  },
+  {
+   "label": "Warranty",
+   "value": "1 Year Warranty",
+   "src": "pos-printer-adapters-html",
+   "line": "ROW: Warranty | 1 Year Warranty"
+  },
+  {
+   "label": "Output Voltage",
+   "value": "5 V",
+   "src": "power-adapters-html",
+   "line": "ROW: Output Voltage | 5 V"
+  },
+  {
+   "label": "Current",
+   "value": "2 A",
+   "src": "power-adapters-html",
+   "line": "ROW: Current | 2 A"
+  },
+  {
+   "label": "Usage/Application",
+   "value": "Electronic Instruments",
+   "src": "power-adapters-html",
+   "line": "ROW: Usage/Application | Electronic Instruments"
+  },
+  {
+   "label": "Type",
+   "value": "Adapter",
+   "src": "power-adapters-html",
+   "line": "ROW: Type | Adapter"
+  },
+  {
+   "label": "Material",
+   "value": "Plastic",
+   "src": "power-adapters-html",
+   "line": "ROW: Material | Plastic"
+  },
+  {
+   "label": "Output Voltage",
+   "value": "12 V",
+   "src": "power-adapters-html",
+   "line": "ROW: Output Voltage | 12 V"
+  },
+  {
+   "label": "Pin Type",
+   "value": "3 Pin",
+   "src": "power-adapters-html",
+   "line": "ROW: Pin Type | 3 Pin"
+  },
+  {
+   "label": "Output Voltage",
+   "value": "24 V",
+   "src": "power-adapters-html",
+   "line": "ROW: Output Voltage | 24 V"
+  },
+  {
+   "label": "Current",
+   "value": "2.5 Amp",
+   "src": "power-adapters-html",
+   "line": "ROW: Current | 2.5 Amp"
+  },
+  {
+   "label": "Input Voltage",
+   "value": "100-240VAC 50-60Hz",
+   "src": "power-adapters-html",
+   "line": "ROW: Input Voltage | 100-240VAC 50-60Hz"
+  },
+  {
+   "label": "Power (Watt)",
+   "value": "60",
+   "src": "power-adapters-html",
+   "line": "ROW: Power (Watt) | 60"
+  },
+  {
+   "label": "Material",
+   "value": "ABS+PC",
+   "src": "power-adapters-html",
+   "line": "ROW: Material | ABS+PC"
+  },
+  {
+   "label": "Model Name/Number",
+   "value": "RU2425",
+   "src": "power-adapters-html",
+   "line": "ROW: Model Name/Number | RU2425"
+  },
+  {
+   "label": "Warranty",
+   "value": "1 Year Replacement Warranty",
+   "src": "power-adapters-html",
+   "line": "ROW: Warranty | 1 Year Replacement Warranty"
+  },
+  {
+   "label": "Output Voltage",
+   "value": "12V 1A",
+   "src": "power-adapters-html",
+   "line": "Output Voltage : 12V 1A"
+  },
+  {
+   "label": "Current Rating",
+   "value": "5A",
+   "src": "power-adapters-html",
+   "line": "ROW: Current Rating | 5A"
+  },
+  {
+   "label": "Current",
+   "value": "5 A",
+   "src": "power-adapters-html",
+   "line": "ROW: Current | 5 A"
+  },
+  {
+   "label": "Type",
+   "value": "Desktop",
+   "src": "power-adapters-html",
+   "line": "ROW: Type | Desktop"
+  },
+  {
+   "label": "Frequency",
+   "value": "50 Hz",
+   "src": "power-adapters-html",
+   "line": "ROW: Frequency | 50 Hz"
+  },
+  {
+   "label": "Nature of Business",
+   "value": "Manufacturer",
+   "src": "profile-html",
+   "line": "ROW: Nature of Business | Manufacturer"
+  },
+  {
+   "label": "Additional Business",
+   "value": "Office / Sale Office Warehouse / Depot Factory / Manufacturing Export Wholesale Business",
+   "src": "profile-html",
+   "line": "ROW: Additional Business | Office / Sale Office Warehouse / Depot Factory / Manufacturing Export Wholesale Business"
+  },
+  {
+   "label": "Company CEO",
+   "value": "Ujjwal Thapar",
+   "src": "profile-html",
+   "line": "ROW: Company CEO | Ujjwal Thapar"
+  },
+  {
+   "label": "Registered Address",
+   "value": "T-3/200 First Floor Mangolpuri Industrial Area Phase 1, New Delhi- 110058, Delhi, India",
+   "src": "profile-html",
+   "line": "ROW: Registered Address | T-3/200 First Floor Mangolpuri Industrial Area Phase 1, New Delhi- 110058, Delhi, India"
+  },
+  {
+   "label": "Total Number of Employees",
+   "value": "11 to 25 People",
+   "src": "profile-html",
+   "line": "ROW: Total Number of Employees | 11 to 25 People"
+  },
+  {
+   "label": "Legal Status of Firm",
+   "value": "Partnership",
+   "src": "profile-html",
+   "line": "ROW: Legal Status of Firm | Partnership"
+  },
+  {
+   "label": "Annual Turnover",
+   "value": "1.5 - 5 Cr",
+   "src": "profile-html",
+   "line": "ROW: Annual Turnover | 1.5 - 5 Cr"
+  },
+  {
+   "label": "GST Partner Name",
+   "value": "Ujjwal Thapar, Anjali Thapar",
+   "src": "profile-html",
+   "line": "ROW: GST Partner Name | Ujjwal Thapar, Anjali Thapar"
+  },
+  {
+   "label": "Export Percentage",
+   "value": "upto 20%",
+   "src": "profile-html",
+   "line": "ROW: Export Percentage | upto 20%"
+  },
+  {
+   "label": "Import Export Code (IEC)",
+   "value": "AATFR3097D",
+   "src": "profile-html",
+   "line": "ROW: Import Export Code (IEC) | AATFR3097D"
+  },
+  {
+   "label": "Tan No.",
+   "value": "DELR2*****",
+   "src": "profile-html",
+   "line": "ROW: Tan No. | DELR2*****"
+  },
+  {
+   "label": "Banker",
+   "value": "UCO BANK",
+   "src": "profile-html",
+   "line": "ROW: Banker | UCO BANK"
+  },
+  {
+   "label": "GST No.",
+   "value": "07AATFR3097D1ZT",
+   "src": "profile-html",
+   "line": "ROW: GST No. | 07AATFR3097D1ZT"
+  },
+  {
+   "label": "Payment Mode",
+   "value": "Cash Credit Card Cheque DD Online",
+   "src": "profile-html",
+   "line": "ROW: Payment Mode | Cash Credit Card Cheque DD Online"
+  },
+  {
+   "label": "Shipment Mode",
+   "value": "By Road By Cargo By Sea",
+   "src": "profile-html",
+   "line": "ROW: Shipment Mode | By Road By Cargo By Sea"
+  }
+ ],
+ "statements": [
+  {
+   "text": "Wide AC Input Voltage Range 150V-250V 50/60Hz",
+   "src": "cctv-power-supplies-html"
+  },
+  {
+   "text": "Designed with 30A Output Connector to provide long life and strong support.",
+   "src": "cctv-power-supplies-html"
+  },
+  {
+   "text": "CLICK 24V Power Adapter for TSC Barcode Printer",
+   "src": "home"
+  },
+  {
+   "text": "100-240VAC 50-60Hz",
+   "src": "home"
+  },
+  {
+   "text": "12V 2A PCB Board",
+   "src": "home"
+  },
+  {
+   "text": "Click 12V 5A 60W Adapter For Mini Pc Thin Client",
+   "src": "home"
+  },
+  {
+   "text": "Universal AC Input Voltage (110-240V 50/60Hz)",
+   "src": "laptop-adapters-html"
+  },
+  {
+   "text": "0C19880,ADLX45NLC3,36200246,45N0293,45N0294,ADLX45NDC3,ADLX45NDC3,ADLX45NLC3A",
+   "src": "laptop-adapters-html"
+  },
+  {
+   "text": "Manufacturer of a wide range of products which include click cpla-08 ac adapter for mini pc and thin pc and click 12v 5a 60w adapter for mini pc thin client.",
+   "src": "mini-pc-thin-client-adapter-html"
+  },
+  {
+   "text": "12V 5A BIS CERTIFIED Adapters for industrial and domestic use.",
+   "src": "mini-pc-thin-client-adapter-html"
+  },
+  {
+   "text": "These are high current 12V adapters with a desktop form factor similar to laptop chargers.",
+   "src": "mini-pc-thin-client-adapter-html"
+  },
+  {
+   "text": "2 A Single USB Adapter2 A with Single-USB Port",
+   "src": "mobile-usb-chargers-html"
+  },
+  {
+   "text": "Fast charging 2A portable USB Adapter with single USB Port.",
+   "src": "mobile-usb-chargers-html"
+  },
+  {
+   "text": "Offering you a complete choice of products which include mobile charger pcb board and 12v 2a pcb board.",
+   "src": "pcb-board-html"
+  },
+  {
+   "text": "The 12V 2A Power Adapter PCBA is a compact and efficient PCBA solution designed for various electronic devices. It converts AC input voltage (100-240V) to a stable 12V DC output with a current capacity of 2A.",
+   "src": "pcb-board-html"
+  },
+  {
+   "text": "AC Input Voltage 110V -240V 50/60Hz",
+   "src": "power-adapters-html"
+  },
+  {
+   "text": "5.5x2.5 Molded Output PIN",
+   "src": "power-adapters-html"
+  },
+  {
+   "text": "Less than 0.5W no load consumption",
+   "src": "power-adapters-html"
+  },
+  {
+   "text": " Universal AC Input Voltage 100V - 250V 50/60Hz",
+   "src": "power-adapters-html"
+  },
+  {
+   "text": " 5.5x2.5 Molded Output PIN",
+   "src": "power-adapters-html"
+  },
+  {
+   "text": " Less than 0.5W no load",
+   "src": "power-adapters-html"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "UL Certified Output Connector",
+   "src": "cctv-power-supplies-html"
+  },
+  {
+   "text": "UL Certified Output Connectors",
+   "src": "cctv-power-supplies-html"
+  },
+  {
+   "text": "Not only do we place a lot of emphasis on product quality, we also work actively towards environmental protection by incorporating “GREEN” technologies in our products by using RoHS certified components and high efficiency circuit designs.",
+   "src": "profile-html"
+  }
+ ]
+}

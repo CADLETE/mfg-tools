@@ -1,0 +1,424 @@
+{
+ "rows": [
+  {
+   "label": "Quality Grade:",
+   "value": "FR4,TG135 LESON",
+   "src": "our-services",
+   "line": "ROW: Quality Grade: | FR4,TG135 LESON"
+  },
+  {
+   "label": "Prototype:",
+   "value": "Minimum 5pc",
+   "src": "our-services",
+   "line": "ROW: Prototype: | Minimum 5pc"
+  },
+  {
+   "label": "Order Quantity:",
+   "value": "100pc – 10,000+pcs",
+   "src": "our-services",
+   "line": "ROW: Order Quantity: | 100pc – 10,000+pcs"
+  },
+  {
+   "label": "Build Time:",
+   "value": "1 – 5 days(ProtoType), 1 – 2 weeks(Production), or scheduled deliveries",
+   "src": "our-services",
+   "line": "ROW: Build Time: | 1 – 5 days(ProtoType), 1 – 2 weeks(Production), or scheduled deliveries"
+  },
+  {
+   "label": "PCB Spec Requirements:",
+   "value": "PCB whose width/length is less than 50mm should be panelized Max board size: 200×400 mm Board Type: Rigid PCBs, Flexible PCBs,Metal core PCBs Surface finish: lead/lead-free HASL, ENIG,",
+   "src": "our-services",
+   "line": "ROW: PCB Spec Requirements: | PCB whose width/length is less than 50mm should be panelized Max board size: 200×400 mm Board Type: Rigid PCBs, Flexible PCBs,Metal core PCBs Surface finish: lead/lead-free HASL, ENIG,"
+  },
+  {
+   "label": "Solder Type:",
+   "value": "Lead , ENIG & Lead-free – RoHS",
+   "src": "our-services",
+   "line": "ROW: Solder Type: | Lead , ENIG & Lead-free – RoHS"
+  },
+  {
+   "label": "Board Teting via under list of proces:",
+   "value": "BBT and FPT",
+   "src": "our-services",
+   "line": "ROW: Board Teting via under list of proces: | BBT and FPT"
+  },
+  {
+   "label": "PCB Masking Colour Type’s:",
+   "value": "GREEN RED BLUE BLACK WHITE",
+   "src": "our-services",
+   "line": "ROW: PCB Masking Colour Type’s: | GREEN RED BLUE BLACK WHITE"
+  },
+  {
+   "label": "For 1oz",
+   "value": "6/6 mil For 2oz: 10/10 mil For 3oz: 12/12 mil",
+   "src": "our-services",
+   "line": "For 1oz: 6/6 mil For 2oz: 10/10 mil For 3oz: 12/12 mil"
+  },
+  {
+   "label": "For 1oz",
+   "value": "8/8mil For 2oz: 10/10mil",
+   "src": "our-services",
+   "line": "For 1oz: 8/8mil For 2oz: 10/10mil"
+  },
+  {
+   "label": "Layer count",
+   "value": "1,2,4, layers | The number of copper layers in the board.",
+   "src": "our-services",
+   "line": "ROW: Layer count | 1,2,4, layers | The number of copper layers in the board. |"
+  },
+  {
+   "label": "Controlled Impedance",
+   "value": "2/4 layer, default layer stack-up | Controlled Impedance PCB Layer Stackup PCB Impedance Calculator",
+   "src": "our-services",
+   "line": "ROW: Controlled Impedance | 2/4 layer, default layer stack-up | Controlled Impedance PCB Layer Stackup PCB Impedance Calculator |"
+  },
+  {
+   "label": "Material",
+   "value": "FR-4 | FR-4 Standard Tg 130-140/ Tg 155",
+   "src": "our-services",
+   "line": "ROW: Material | FR-4 | FR-4 Standard Tg 130-140/ Tg 155 |"
+  },
+  {
+   "label": "Dielectric constant",
+   "value": "4.5(double-side PCB) | 7628 structure 4.6 2313 structure 4.05 2116 structure 4.25",
+   "src": "our-services",
+   "line": "ROW: Dielectric constant | 4.5(double-side PCB) | 7628 structure 4.6 2313 structure 4.05 2116 structure 4.25 |"
+  },
+  {
+   "label": "Max. Dimension",
+   "value": "400x500mm | The maximum dimension nsm circuits can accept",
+   "src": "our-services",
+   "line": "ROW: Max. Dimension | 400x500mm | The maximum dimension nsm circuits can accept |"
+  },
+  {
+   "label": "Dimension Tolerance",
+   "value": "±0.2mm | ±0.2mm for CNC routing, and ±0.4mm for V-scoring",
+   "src": "our-services",
+   "line": "ROW: Dimension Tolerance | ±0.2mm | ±0.2mm for CNC routing, and ±0.4mm for V-scoring |"
+  },
+  {
+   "label": "Board Thickness",
+   "value": "0.4.6/0.6/0.8/1.0/1.2/1.6/2.0mm\\2.4mm \\3.2mm | The thickness of finished board",
+   "src": "our-services",
+   "line": "ROW: Board Thickness | 0.4.6/0.6/0.8/1.0/1.2/1.6/2.0mm\\2.4mm \\3.2mm | The thickness of finished board |"
+  },
+  {
+   "label": "Thickness Tolerance ( Thickness≥1.0mm)",
+   "value": "± 10% | e.g. For the 1.6mm board thickness, the finished board thickness ranges from 1.44mm(T-1.6×10%) to 1.76mm(T+1.6×10%)",
+   "src": "our-services",
+   "line": "ROW: Thickness Tolerance ( Thickness≥1.0mm) | ± 10% | e.g. For the 1.6mm board thickness, the finished board thickness ranges from 1.44mm(T-1.6×10%) to 1.76mm(T+1.6×10%) |"
+  },
+  {
+   "label": "Thickness Tolerance ( Thickness < 1.0mm)",
+   "value": "± 0.1mm | e.g. For the 0.8mm board thickness, the finished board thickness ranges from 0.7mm(T-0.1) to 0.9mm(T+0.1).",
+   "src": "our-services",
+   "line": "ROW: Thickness Tolerance ( Thickness < 1.0mm) | ± 0.1mm | e.g. For the 0.8mm board thickness, the finished board thickness ranges from 0.7mm(T-0.1) to 0.9mm(T+0.1). |"
+  },
+  {
+   "label": "Minimum annular ring",
+   "value": "PTH | Patterns",
+   "src": "our-services",
+   "line": "ROW: | Minimum annular ring | PTH | Patterns"
+  },
+  {
+   "label": "1oz Copper",
+   "value": "0.13mm | 0.3mm",
+   "src": "our-services",
+   "line": "ROW: 1oz Copper | 0.13mm | 0.3mm |"
+  },
+  {
+   "label": "Layer count",
+   "value": "Min. BGA Pad Dimensions | Min. Distance Between BGA | Patterns",
+   "src": "our-services",
+   "line": "ROW: Layer count | Min. BGA Pad Dimensions | Min. Distance Between BGA | Patterns"
+  },
+  {
+   "label": "1/2 layers",
+   "value": "0.5 mm | 0.127mm",
+   "src": "our-services",
+   "line": "ROW: 1/2 layers | 0.5 mm | 0.127mm |"
+  },
+  {
+   "label": "Drill Hole Size (Mechanical)",
+   "value": "0.30mm- 6.30mm | Min. drill size is 0.30mm. Max. drill size is 6.30mm.",
+   "src": "our-services",
+   "line": "ROW: Drill Hole Size (Mechanical) | 0.30mm- 6.30mm | Min. drill size is 0.30mm. Max. drill size is 6.30mm. |"
+  },
+  {
+   "label": "Drill Hole Size Tolerance",
+   "value": "+0.13/-0.08mm | e.g. for the 0.6mm hole size, the finished hole size between 0.52mm to 0.73mm is acceptable.",
+   "src": "our-services",
+   "line": "ROW: Drill Hole Size Tolerance | +0.13/-0.08mm | e.g. for the 0.6mm hole size, the finished hole size between 0.52mm to 0.73mm is acceptable. |"
+  },
+  {
+   "label": "Blind/Buried Vias",
+   "value": "Don’t support | Currently we don’t support Blind/Buried Vias, only make through holes.",
+   "src": "our-services",
+   "line": "ROW: Blind/Buried Vias | Don’t support | Currently we don’t support Blind/Buried Vias, only make through holes. |"
+  },
+  {
+   "label": "Min. Via hole size",
+   "value": "0.3mm | For Single&Double Layer PCB, the minimum via hole size is 0.3mm;For Multi Layer PCB, the minimum via hole size is 0.3mm",
+   "src": "our-services",
+   "line": "ROW: Min. Via hole size | 0.3mm | For Single&Double Layer PCB, the minimum via hole size is 0.3mm;For Multi Layer PCB, the minimum via hole size is 0.3mm |"
+  },
+  {
+   "label": "Min. Via diameter",
+   "value": "0.45mm | For Single&Double Layer PCB, the minimum Via diameter is 0.6mm;For Multi Layer PCB, the minimum via diameter is 0.45mm.",
+   "src": "our-services",
+   "line": "ROW: Min. Via diameter | 0.45mm | For Single&Double Layer PCB, the minimum Via diameter is 0.6mm;For Multi Layer PCB, the minimum via diameter is 0.45mm. |"
+  },
+  {
+   "label": "DPTH hole Size",
+   "value": "0.30mm – 6.35mm | The annular ring size will be enlarged to 0.15mm in production.",
+   "src": "our-services",
+   "line": "ROW: DPTH hole Size | 0.30mm – 6.35mm | The annular ring size will be enlarged to 0.15mm in production. |"
+  },
+  {
+   "label": "Pad Size",
+   "value": "0.70mm- 6.35mm | The pad hole size will be enlarged 0.15mm in production.",
+   "src": "our-services",
+   "line": "ROW: Pad Size | 0.70mm- 6.35mm | The pad hole size will be enlarged 0.15mm in production. |"
+  },
+  {
+   "label": "Min. Non-plated holes",
+   "value": "0.50mm | The minimum NPTH dimension is 0.50mm, Please add the NPTH in the mechanical layer or keep out layer.",
+   "src": "our-services",
+   "line": "ROW: Min. Non-plated holes | 0.50mm | The minimum NPTH dimension is 0.50mm, Please add the NPTH in the mechanical layer or keep out layer. |"
+  },
+  {
+   "label": "Min. Plated Slots",
+   "value": "0.75mm | The minimum plated slot width is 0.75mm, which is drawn with a pad.",
+   "src": "our-services",
+   "line": "ROW: Min. Plated Slots | 0.75mm | The minimum plated slot width is 0.75mm, which is drawn with a pad. |"
+  },
+  {
+   "label": "Min. Non-Plated Slots",
+   "value": "1.0mm | The minimum Non-Plated Slot Width is 1.0mm, please draw the slot outline in the mechanical layer(GML or GKO)",
+   "src": "our-services",
+   "line": "ROW: Min. Non-Plated Slots | 1.0mm | The minimum Non-Plated Slot Width is 1.0mm, please draw the slot outline in the mechanical layer(GML or GKO) |"
+  },
+  {
+   "label": "Min. Castellated Holes",
+   "value": "0.60mm | The minimum diameter of castellated holes is 0.60mm.",
+   "src": "our-services",
+   "line": "ROW: Min. Castellated Holes | 0.60mm | The minimum diameter of castellated holes is 0.60mm. |"
+  },
+  {
+   "label": "Hole size Tolerance (Plated)",
+   "value": "+0.13mm/-0.08mm | e.g. for the 1.00mm Plated hole, the finished hole size between 0.92mm to 1.13mm is acceptable.",
+   "src": "our-services",
+   "line": "ROW: Hole size Tolerance (Plated) | +0.13mm/-0.08mm | e.g. for the 1.00mm Plated hole, the finished hole size between 0.92mm to 1.13mm is acceptable. |"
+  },
+  {
+   "label": "Hole size Tolerance (Non-Plated)",
+   "value": "±0.2mm | e.g. for the 1.00mm Non-Plated hole, the finished hole size between 0.80mm to 1.20mm is acceptable.",
+   "src": "our-services",
+   "line": "ROW: Hole size Tolerance (Non-Plated) | ±0.2mm | e.g. for the 1.00mm Non-Plated hole, the finished hole size between 0.80mm to 1.20mm is acceptable. |"
+  },
+  {
+   "label": "Rectangle Hole/Slot",
+   "value": "Don’t support | We don’t make rectangle hole/slot,the rectangle hole/slot will be made as round or oval hole/slot by defalut.",
+   "src": "our-services",
+   "line": "ROW: Rectangle Hole/Slot | Don’t support | We don’t make rectangle hole/slot,the rectangle hole/slot will be made as round or oval hole/slot by defalut. |"
+  },
+  {
+   "label": "Hole to hole clearance(Different nets)",
+   "value": "0.54mm",
+   "src": "our-services",
+   "line": "ROW: Hole to hole clearance(Different nets) | 0.54mm |"
+  },
+  {
+   "label": "Via to Via clearance(Same nets)",
+   "value": "0.254mm",
+   "src": "our-services",
+   "line": "ROW: Via to Via clearance(Same nets) | 0.254mm |"
+  },
+  {
+   "label": "Pad to Pad clearance(Pad without hole, Different nets)",
+   "value": "0.127mm",
+   "src": "our-services",
+   "line": "ROW: Pad to Pad clearance(Pad without hole, Different nets) | 0.127mm |"
+  },
+  {
+   "label": "Pad to Pad clearance(Pad with hole, Different nets)",
+   "value": "0.54mm",
+   "src": "our-services",
+   "line": "ROW: Pad to Pad clearance(Pad with hole, Different nets) | 0.54mm |"
+  },
+  {
+   "label": "Via to Track",
+   "value": "0.254mm",
+   "src": "our-services",
+   "line": "ROW: Via to Track | 0.254mm |"
+  },
+  {
+   "label": "PTH to Track",
+   "value": "0.33mm",
+   "src": "our-services",
+   "line": "ROW: PTH to Track | 0.33mm |"
+  },
+  {
+   "label": "NPTH to Track",
+   "value": "0.254mm",
+   "src": "our-services",
+   "line": "ROW: NPTH to Track | 0.254mm |"
+  },
+  {
+   "label": "Pad to Track",
+   "value": "0.2mm",
+   "src": "our-services",
+   "line": "ROW: Pad to Track | 0.2mm |"
+  },
+  {
+   "label": "Copper weight",
+   "value": "Min. Trace width | Min. Spacing | Patterns",
+   "src": "our-services",
+   "line": "ROW: Copper weight | Min. Trace width | Min. Spacing | Patterns"
+  },
+  {
+   "label": "H/HOZ (Inner layer)",
+   "value": "5mil (0.127mm) | 5mil (0.127mm)",
+   "src": "our-services",
+   "line": "ROW: H/HOZ (Inner layer) | 5mil (0.127mm) | 5mil (0.127mm) |"
+  },
+  {
+   "label": "Trace to Outline",
+   "value": "0.2mm | Ships as individual board(Rounting):Trace to Outline≥0.2mm",
+   "src": "our-services",
+   "line": "ROW: Trace to Outline | 0.2mm | Ships as individual board(Rounting):Trace to Outline≥0.2mm |"
+  },
+  {
+   "label": "Trace to V-cut line",
+   "value": "0.4mm | Ship as panel with V-scoring: Trace to V-cut line≥0.4mm",
+   "src": "our-services",
+   "line": "ROW: Trace to V-cut line | 0.4mm | Ship as panel with V-scoring: Trace to V-cut line≥0.4mm |"
+  },
+  {
+   "label": "Solder mask opening/ expansion",
+   "value": "0.05mm | The solder mask should have a minimum of a 0.05 mm “growth/mask opening” around the pad to allow for any mis-registration.",
+   "src": "our-services",
+   "line": "ROW: Solder mask opening/ expansion | 0.05mm | The solder mask should have a minimum of a 0.05 mm “growth/mask opening” around the pad to allow for any mis-registration. |"
+  },
+  {
+   "label": "Solder bridge",
+   "value": "0.2mm(green) 0.254mm(other colors) | To have solder mask bridge, the spacing between copper pads edge must be 0.2mm (8mils) or more.",
+   "src": "our-services",
+   "line": "ROW: Solder bridge | 0.2mm(green) 0.254mm(other colors) | To have solder mask bridge, the spacing between copper pads edge must be 0.2mm (8mils) or more. |"
+  },
+  {
+   "label": "Solder mask color",
+   "value": "green, red, yellow, blue, white, and black. | We use LPI (Liquid Photo Imageable) solder mask. It is the most common type of mask used today.",
+   "src": "our-services",
+   "line": "ROW: Solder mask color | green, red, yellow, blue, white, and black. | We use LPI (Liquid Photo Imageable) solder mask. It is the most common type of mask used today. |"
+  },
+  {
+   "label": "Solder mask dielectric constant",
+   "value": "3.8",
+   "src": "our-services",
+   "line": "ROW: Solder mask dielectric constant | 3.8 | |"
+  },
+  {
+   "label": "Solder mask thickness",
+   "value": "10-15UM",
+   "src": "our-services",
+   "line": "ROW: Solder mask thickness | 10-15UM | |"
+  },
+  {
+   "label": "Minimum Line Width",
+   "value": "6 mil (0.153mm) | Characters width less than 6mil(0.153mm) will be unidentifiable.",
+   "src": "our-services",
+   "line": "ROW: Minimum Line Width | 6 mil (0.153mm) | Characters width less than 6mil(0.153mm) will be unidentifiable. |"
+  },
+  {
+   "label": "Minimum text height",
+   "value": "32 mil (0.8mm) | Characters height less than 32mil(0.8mm) will be unidentifiable.",
+   "src": "our-services",
+   "line": "ROW: Minimum text height | 32 mil (0.8mm) | Characters height less than 32mil(0.8mm) will be unidentifiable. |"
+  },
+  {
+   "label": "Character width to height ratio",
+   "value": "1:6 | The preferred ratio of width to height is 1:6.",
+   "src": "our-services",
+   "line": "ROW: Character width to height ratio | 1:6 | The preferred ratio of width to height is 1:6. |"
+  },
+  {
+   "label": "Pad To Silkscreen",
+   "value": "0.15mm | The Minimum Distance Between Pad and Silkscreen is 0.15mm.",
+   "src": "our-services",
+   "line": "ROW: Pad To Silkscreen | 0.15mm | The Minimum Distance Between Pad and Silkscreen is 0.15mm. |"
+  },
+  {
+   "label": "Panelization without space",
+   "value": "0mm | The space between boards is 0mm.",
+   "src": "our-services",
+   "line": "ROW: Panelization without space | 0mm | The space between boards is 0mm. |"
+  },
+  {
+   "label": "Panelization with space",
+   "value": "2mm | Make sure the space between boards should be ≥2mm,otherwise it will be hard to process for rounding.",
+   "src": "our-services",
+   "line": "ROW: Panelization with space | 2mm | Make sure the space between boards should be ≥2mm,otherwise it will be hard to process for rounding. |"
+  },
+  {
+   "label": "Panelized Round board",
+   "value": "≥20mmx20mm | The single round board size should be≥20mmx20mm. Panelize with stamp holes and add tooling strips on four board edges",
+   "src": "our-services",
+   "line": "ROW: Panelized Round board | ≥20mmx20mm | The single round board size should be≥20mmx20mm. Panelize with stamp holes and add tooling strips on four board edges |"
+  },
+  {
+   "label": "Panelized castellated holes board",
+   "value": "Panelize with stamp holes and add tooling strips on four board edges | The distance between castellated hole and board corner should be larger than 3mm. Recommended diameter of stamp hole is 0.5mm-0.8mm; Recommended distance between the two stamp holes is 0.2-0.3mm",
+   "src": "our-services",
+   "line": "ROW: Panelized castellated holes board | Panelize with stamp holes and add tooling strips on four board edges | The distance between castellated hole and board corner should be larger than 3mm. Recommended diameter of stamp hole is 0.5mm-0.8mm; Recommended distance between the two stamp holes is 0.2-0.3mm |"
+  },
+  {
+   "label": "Min. Width of Breakaway Tab",
+   "value": "3mm | The minimum width of breakaway tab is 3mm. For breakaway with mouse-bites, the minimum width is 5mm.",
+   "src": "our-services",
+   "line": "ROW: Min. Width of Breakaway Tab | 3mm | The minimum width of breakaway tab is 3mm. For breakaway with mouse-bites, the minimum width is 5mm. |"
+  },
+  {
+   "label": "Min. Edge Rails",
+   "value": "3mm | If choosing panel by nsm circuits, we will add 5mm edge rails on both sides by default.",
+   "src": "our-services",
+   "line": "ROW: Min. Edge Rails | 3mm | If choosing panel by nsm circuits, we will add 5mm edge rails on both sides by default. |"
+  }
+ ],
+ "statements": [
+  {
+   "text": "0.8, 1.0, 1.5, 2.0, 3.0 W/m.K.",
+   "src": "our-services"
+  },
+  {
+   "text": "0.5mm~3.0mm(0.02″~0.12″)",
+   "src": "our-services"
+  },
+  {
+   "text": "0.5 OZ, 1.0 OZ, 2.0 OZ, 3.0 OZ.",
+   "src": "our-services"
+  },
+  {
+   "text": "0.5 OZ, 1.0 OZ, 2.0 OZ,",
+   "src": "our-services"
+  },
+  {
+   "text": "height = 0.5842mm /23mil trace width = 0.152mm /6mil",
+   "src": "our-services"
+  },
+  {
+   "text": "For 1oz = 6mil For 2oz = 10mil For 3oz=12mil",
+   "src": "our-services"
+  },
+  {
+   "text": "For 1oz = 8mil For 2oz = 12mil",
+   "src": "our-services"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "Immersion Gold, HASL,ROHS",
+   "src": "our-services"
+  }
+ ]
+}

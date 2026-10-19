@@ -1,0 +1,711 @@
+{
+ "supplier": {
+  "id": "acme-circuits",
+  "name": "Acme Circuits",
+  "basis": "extracted",
+  "website": "https://acmecircuit.com",
+  "comment": null,
+  "sources": {
+   "2022-04": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b49449276e4f56c47c2c68e6f9445c216ea1811d967223354cc3c194a46e3961",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://www.acmecircuit.com/2022/04/"
+   },
+   "2022-06": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5a7ceef9054143bc1210d896cc44fc49d73d234fff8aac75539a29dadd19c90e",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://www.acmecircuit.com/2022/06/"
+   },
+   "2022": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "05cdb38dd84e27dc69ff2377d1ca0fad194fd2e29981a50cc25e7f062425a0d2",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://www.acmecircuit.com/2022/"
+   },
+   "2025-06": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ee8b77ba86c739ba344ef9ee1165f5bd4a57c928d35835f494b82171daee1700",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://www.acmecircuit.com/2025/06/"
+   },
+   "2025-09": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "854a4ee451de836a3964fa3b657bd63ebdc1baf6c43773d369d61a9711824fa4",
+    "status": 200,
+    "textLines": 17,
+    "url": "https://www.acmecircuit.com/2025/09/"
+   },
+   "2025-11": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e76d256e70ea2221f688714c495828da664eb90f6f17bad1343d1aca56118822",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://www.acmecircuit.com/2025/11/"
+   },
+   "2025-12": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1fc67343e27685c1da3245d4e8c7630ef20e7007124aa18c6dc0a2101f994dc7",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://www.acmecircuit.com/2025/12/"
+   },
+   "2025": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e9e9b729e63e0709f47453cf8699c996e013479ad4b46f7b05cae93680a580fc",
+    "status": 200,
+    "textLines": 36,
+    "url": "https://www.acmecircuit.com/2025/"
+   },
+   "2026-01": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ebf02a7b6c97a5276fbc3253b5f78a00c6ca83d34fcd25aa617e2037435466cc",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://www.acmecircuit.com/2026/01/"
+   },
+   "2026-02": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "61f006304a039dd4f23128421055dc292be04c0a81dcea8b0f9b623b19768afe",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://www.acmecircuit.com/2026/02/"
+   },
+   "2026": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3fefe4e9ee0425d2eb00ce6e520b101c3f696abf3077bbfbe99d43738bf6ed2c",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://www.acmecircuit.com/2026/"
+   },
+   "best-pcb-printed-circuit-board-assembly-services-in-europe": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bf2f3ae827f75efee65536211110c5144b132a7909d01872715c6309679437b6",
+    "status": 200,
+    "textLines": 97,
+    "url": "https://www.acmecircuit.com/best-pcb-printed-circuit-board-assembly-services-in-europe/"
+   },
+   "best-pcb-printed-circuit-board-manufacturer-in-europe": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6868055d47ba7a6211cda969837a8affa53e8f6dd932d610cfc613556db7d164",
+    "status": 200,
+    "textLines": 100,
+    "url": "https://www.acmecircuit.com/best-pcb-printed-circuit-board-manufacturer-in-europe/"
+   },
+   "blog-page-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0db54b86a428d50218c2508eeafcfa06f2fc9f51c3f09f03ff06c82c744efc6e",
+    "status": 200,
+    "textLines": 21,
+    "url": "https://www.acmecircuit.com/blog/page/2/"
+   },
+   "blog": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5ada6fd16bc2b86770b51ef1ad46faa9b557182eab52736be7ef9c504b9b9596",
+    "status": 200,
+    "textLines": 36,
+    "url": "https://www.acmecircuit.com/blog/"
+   },
+   "box-building": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7d1a33f0bb4b983bd1e8afa9df0037b9139f07a94b19eeaa8cc7ccf0822aa3cf",
+    "status": 200,
+    "textLines": 14,
+    "url": "https://www.acmecircuit.com/box-building/"
+   },
+   "catalogues": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "36b98b07b45324b2bb4418ecc3cb7162e4d181f320ce9463a421154605e96f32",
+    "status": 200,
+    "textLines": 355,
+    "url": "https://www.acmecircuit.com/catalogues/"
+   },
+   "clientele": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "d10878447f9cadd88c53d7a966aab0b9a3f2bcf312e45c2faf12bb7fca457be9",
+    "status": 200,
+    "textLines": 352,
+    "url": "https://www.acmecircuit.com/clientele/"
+   },
+   "complete-guide-to-pcba-assembly-turnkey-pcb-assembly-services-in-the-u-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "af73eb202a161058e556b27c0b9796f2088533d5faaf161ff780eeeb2da62e98",
+    "status": 200,
+    "textLines": 73,
+    "url": "https://www.acmecircuit.com/complete-guide-to-pcba-assembly-turnkey-pcb-assembly-services-in-the-usa/"
+   },
+   "complete-guide-to-pcba-assembly-turnkey-pcb-assembly-services-in-the-u": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "dd18a30e23e9c606821604f5f86feb35924f1c4dca2256a51147f9b8cd813dfc",
+    "status": 200,
+    "textLines": 77,
+    "url": "https://www.acmecircuit.com/complete-guide-to-pcba-assembly-turnkey-pcb-assembly-services-in-the-uk/"
+   },
+   "contact": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "26601a0538003e902b3e82631e3e04463155caa1dabe082894eb0dc1d72c863a",
+    "status": 200,
+    "textLines": 15,
+    "url": "https://www.acmecircuit.com/contact/"
+   },
+   "electronic-manufacturing-2": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "68597488517d27c4bc59ec1df890ab43d9156f3bef69cce27d3ad6a109d6b78d",
+    "status": 200,
+    "textLines": 350,
+    "url": "https://www.acmecircuit.com/electronic-manufacturing-2/"
+   },
+   "end-to-end-electronics-manufacturing-solutions-powering-innovation-acr": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5ac38aa96026fd33e22ae0c93725dd0eec1ef4175223d5c7cf2d32ed1d1d5f8b",
+    "status": 200,
+    "textLines": 56,
+    "url": "https://www.acmecircuit.com/end-to-end-electronics-manufacturing-solutions-powering-innovation-across-the-uk/"
+   },
+   "hello-world-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3e1dce1c1b0c472f0e14fb28861a5eeb4f304f2bfdb288424c6fa4200bccf490",
+    "status": 200,
+    "textLines": 46,
+    "url": "https://www.acmecircuit.com/hello-world-2/"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8627cd5a984346222fdf03d002849e3e5e12a70de00882065b8d97d7b28e331c",
+    "status": 200,
+    "textLines": 120,
+    "url": "https://www.acmecircuit.com/"
+   },
+   "how-to-choose-the-right-semiconductor-distributor-ic-components-suppli": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b18c5dc1dc9b9ec988ac371f23f46b536c03a50c92a923ceba3cd13454f88c35",
+    "status": 200,
+    "textLines": 55,
+    "url": "https://www.acmecircuit.com/how-to-choose-the-right-semiconductor-distributor-ic-components-supplier-and-active-passive-components-supplier-for-global-sourcing/"
+   },
+   "how-to-select-the-best-electronic-components-manufacturer-suppliers-pa": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b81ccce71e51d33c56204e2cbae25fe15b8152970d67bb1f9c59438243776af5",
+    "status": 200,
+    "textLines": 35,
+    "url": "https://www.acmecircuit.com/how-to-select-the-best-electronic-components-manufacturer-suppliers-passive-components-manufacturer-in-europe/"
+   },
+   "members-certifications": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "ad4f06f6a52c62549c6a547bc9c275eba75c617fe9da36f9f82061683bbee95b",
+    "status": 200,
+    "textLines": 352,
+    "url": "https://www.acmecircuit.com/members-certifications/"
+   },
+   "our-infrastructure-machinery": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c8583ef7b5e38cb9b127616c5360fd10f483da63f1eda8dc1b1d4ecdb71f904a",
+    "status": 200,
+    "textLines": 24,
+    "url": "https://www.acmecircuit.com/our-infrastructure-machinery/"
+   },
+   "pcb-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c66945ae1eefa9ba9ce6809224bde935f1e49b2b04b7b14b4e63292b7151ec7c",
+    "status": 200,
+    "textLines": 45,
+    "url": "https://www.acmecircuit.com/pcb-assembly/"
+   },
+   "plastic-metal-parts-and-enclosures-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c99ba2462e7ee7523b4f04e9359dfab78a94913363a09d1588c55a7e7e3e1787",
+    "status": 200,
+    "textLines": 45,
+    "url": "https://www.acmecircuit.com/plastic-metal-parts-and-enclosures-2/"
+   },
+   "printed-circuit-board": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a2a0bf2c18341d1a2f8be662ebc84732ef05610ff77b1369851c568ce8d4c68a",
+    "status": 200,
+    "textLines": 186,
+    "url": "https://www.acmecircuit.com/printed-circuit-board/"
+   },
+   "providing-top-quality-cleaning-and-related-services-charms": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e3ab6f8cccc1cfa73922d10d77c4db7e4bb94407ab1d2a8a58405b6589779466",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://www.acmecircuit.com/providing-top-quality-cleaning-and-related-services-charms/"
+   },
+   "top-10-best-pcb-manufacturing-companies-in-india-2025-26": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7c7c6d396ac4460242587a2755a2a0c2f9c19a145a86179486f4048847dfdc98",
+    "status": 200,
+    "textLines": 52,
+    "url": "https://www.acmecircuit.com/top-10-best-pcb-manufacturing-companies-in-india-2025-26/"
+   },
+   "top-10-best-pcb-printing-companies-in-india-2025-26": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0230b304dca9c3fa3ae545bbc67499c9fbed2e454e3bb2756ce3354702a0edab",
+    "status": 200,
+    "textLines": 52,
+    "url": "https://www.acmecircuit.com/top-10-best-pcb-printing-companies-in-india-2025-26/"
+   },
+   "top-10-pcb-assembly-companies-in-india-2025-26": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ec4f87781ac21c2e2fae9f719f7bc9b15be3a17d1bd0005765ad23832c94309b",
+    "status": 200,
+    "textLines": 50,
+    "url": "https://www.acmecircuit.com/top-10-pcb-assembly-companies-in-india-2025-26/"
+   },
+   "top-10-pcb-manufacturers-in-the-world": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e7c95d9d30007ceb92d2ca1188eb5e4b9c2ef92be932e989e499a5ac1bc0f2a3",
+    "status": 200,
+    "textLines": 56,
+    "url": "https://www.acmecircuit.com/top-10-pcb-manufacturers-in-the-world/"
+   },
+   "who-we-are": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b2390fbd1b06e805fa8fc758a9e47d2832e218b87bea2e46e898e08d84dafa01",
+    "status": 200,
+    "textLines": 50,
+    "url": "https://www.acmecircuit.com/who-we-are/"
+   },
+   "your-trusted-partner-for-high-quality-electronic-components-and-semico": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "941c51dd2cb26189ce774c47d74dba7e2d17aa134b6dd70af0caebe460f92d4c",
+    "status": 200,
+    "textLines": 49,
+    "url": "https://www.acmecircuit.com/your-trusted-partner-for-high-quality-electronic-components-and-semiconductor-solutions-in-the-uk/"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "Mixed SMT + THT",
+   "Flex PCB assembly"
+  ],
+  "ASM-015": "01005",
+  "ASM-016": [
+   "01005 package supported",
+   "QFN / DFN",
+   "PoP (package on package) / CSP / WLCSP"
+  ],
+  "ASM-031": [
+   "ESD-controlled production area"
+  ],
+  "ASM-032": [
+   "Conformal coating",
+   "Potting / encapsulation",
+   "MCU programming / firmware flashing",
+   "Serial number / label marking",
+   "Box build / enclosure and cable harness integration"
+  ],
+  "ASM-033": 1,
+  "CO-004": 2005,
+  "CO-021": [
+   "ISO 9001",
+   "UL certified PCB (UL file number in Notes)",
+   "REACH compliant"
+  ],
+  "FAB-001": 1,
+  "FAB-004": [
+   "FR4 high Tg (170 C or above)",
+   "Halogen-free FR4"
+  ],
+  "FAB-005": [
+   "Rogers / PTFE high-frequency laminates",
+   "Aluminium metal core PCB (MCPCB)",
+   "Copper core PCB",
+   "Polyimide flex PCB",
+   "Rigid-flex PCB"
+  ],
+  "FAB-024": [
+   "Controlled impedance",
+   "Castellated holes (plated half-holes)",
+   "Plated edges",
+   "Blind slots / controlled-depth routing"
+  ],
+  "FAB-026": 0.076,
+  "FAB-027": 0.076,
+  "FAB-050": [
+   "Laser microvias"
+  ],
+  "FAB-055": [
+   "HASL / leaded",
+   "ENIG (immersion gold)",
+   "OSP",
+   "Immersion silver"
+  ],
+  "FAB-067": 5,
+  "QA-002": [
+   "Solder paste inspection (SPI)",
+   "Automated optical inspection (AOI)",
+   "2D X-ray inspection",
+   "Functional test (FCT)"
+  ],
+  "QA-003": [
+   "Serial number traceability for every board"
+  ],
+  "SRC-001": [
+   "Turnkey (you buy all components)",
+   "Global distributor sourcing"
+  ],
+  "SRC-007": [
+   "Buys only from authorised distributors or manufacturers"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "2022-06",
+     "quote": "The PCB assembly process involves placing and soldering components onto the board."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "complete-guide-to-pcba-assembly-turnkey-pcb-assembly-services-in-the-u-2",
+     "quote": "SMT PCB Assembly in the USA"
+    },
+    {
+     "src": "pcb-assembly",
+     "quote": "We provide contract manufacturing with high-speed SMT and through-hole lines for both prototypes and large"
+    },
+    {
+     "src": "pcb-assembly",
+     "quote": "Flex & Rigid-Flex PCB Assembly"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "SMT > 01005 to 102mm SMT Components Size"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "SMT > 01005 to 102mm SMT Components Size"
+    },
+    {
+     "src": "pcb-assembly",
+     "quote": "SMT > Micro BGA/Large BGA, CSP, Flip-Chip, Fine Pitch, QFN & Modules/SOM"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-031": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "our-infrastructure-machinery",
+     "quote": "with centrally air-conditioned, ESD-protected production zone."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "Conformal Coating"
+    },
+    {
+     "src": "pcb-assembly",
+     "quote": "Epoxy Potting"
+    },
+    {
+     "src": "pcb-assembly",
+     "quote": "We also offer functional testing, programming,"
+    },
+    {
+     "src": "end-to-end-electronics-manufacturing-solutions-powering-innovation-acr",
+     "quote": "For brands looking to outsource complete production under their own label,"
+    },
+    {
+     "src": "box-building",
+     "quote": "Box Building - Acme Circuits"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-033": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "No MOQ, Proto, High-Mix Low"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Since 2005, our company has been a leading manufacturer, supplier and exporter"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "We are an ISO 9001:2015 certified company working with a commitment to adhere to the"
+    },
+    {
+     "src": "printed-circuit-board",
+     "quote": "FR-4 (Low Tg, or High Tg, UL Approved)"
+    },
+    {
+     "src": "your-trusted-partner-for-high-quality-electronic-components-and-semico",
+     "quote": "Global Reach and Export Capabilities"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Whether you need single-layer, multi-layer, or custom PCBs, we provide innovative solutions to"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "printed-circuit-board",
+     "quote": "FR-4 (Low Tg, or High Tg, UL Approved)"
+    },
+    {
+     "src": "printed-circuit-board",
+     "quote": "Halogen-free"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "printed-circuit-board",
+     "quote": "Rogers Ceramic & Duroid"
+    },
+    {
+     "src": "printed-circuit-board",
+     "quote": "Manufacturing includes single-sided, Metal core, and multi-layer constructions using an array of base"
+    },
+    {
+     "src": "printed-circuit-board",
+     "quote": "Copper Core"
+    },
+    {
+     "src": "pcb-assembly",
+     "quote": "Flex & Rigid-Flex PCB Assembly"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "printed-circuit-board",
+     "quote": "Impedance Tolerance: 5%"
+    },
+    {
+     "src": "printed-circuit-board",
+     "quote": "Plated Edges / Castellations"
+    },
+    {
+     "src": "printed-circuit-board",
+     "quote": "Control Depth Routing"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-026": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "printed-circuit-board",
+     "quote": "Smallest Trace/Space: 3/3 mils Smallest PadSize: 3 mils"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-027": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "printed-circuit-board",
+     "quote": "Smallest Trace/Space: 3/3 mils Smallest PadSize: 3 mils"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-050": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "single-sided, double-sided, multi-layered, flexible, rigid, HDI, and prototype PCBs."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "printed-circuit-board",
+     "quote": "HASL (lead or lead-free):"
+    },
+    {
+     "src": "printed-circuit-board",
+     "quote": "ENIG :"
+    },
+    {
+     "src": "printed-circuit-board",
+     "quote": "OSP"
+    },
+    {
+     "src": "printed-circuit-board",
+     "quote": "Immersion Silver :"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-067": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "printed-circuit-board",
+     "quote": "Impedance Tolerance: 5%"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "KOH YOUNG KY8080: 3D SPI"
+    },
+    {
+     "src": "complete-guide-to-pcba-assembly-turnkey-pcb-assembly-services-in-the-u-2",
+     "quote": "Leading manufacturers employ advanced testing methods, including automated optical inspection, functional testing, and traceability systems."
+    },
+    {
+     "src": "pcb-assembly",
+     "quote": "GLENBROOKE: X-Ray"
+    },
+    {
+     "src": "complete-guide-to-pcba-assembly-turnkey-pcb-assembly-services-in-the-u-2",
+     "quote": "advanced testing methods, including automated optical inspection, functional testing, and traceability systems."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-003": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "box-building",
+     "quote": "printers, and marking machines to streamline operations and enhance traceability."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "2025-12",
+     "quote": "At the heart of this industry are PCBA (Assembly & Turnkey) in the USA, which provide end-to-end solutions for electronics"
+    },
+    {
+     "src": "2026-02",
+     "quote": "Global sourcing of electronic components has become increasingly complex as"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-007": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "All major global authorised distributors"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

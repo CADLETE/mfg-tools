@@ -1,0 +1,118 @@
+SOURCE: https://sclpcb.com/2026/08/10/pcb-surface-finishes-hasl-vs-enig-vs-osp-2026-guide/
+FETCHED: 2026-10-18
+
+PCB Surface Finishes: HASL vs ENIG vs OSP (2026 Guide) - Sulakshana Circuits Limited
+Brought to you by
+Sulakshana Circuits
+— your trusted PCB manufacturer.
+PCB Surface Finishes: HASL vs ENIG vs OSP (2026 Guide)
+Every PCB order form has a line that quietly decides how well your board solders, how long it sits on a shelf before assembly, and how much you pay per panel — the
+surface finish
+. Get it wrong and you can end up with cold solder joints, gold embrittlement, or components that won't wet properly six months after fabrication.
+This guide compares the three finishes designers ask about most —
+HASL, ENIG, and OSP
+— along with lead-free HASL, so you can specify the right one with confidence instead of defaulting to whatever the fabricator quotes first.
+Quick Answer
+A PCB surface finish is a protective coating applied to exposed copper pads to prevent oxidation and keep them solderable until assembly. HASL (Hot Air Solder Leveling) is the cheapest and most common but leaves an uneven surface unsuitable for fine-pitch parts. ENIG (Electroless Nickel Immersion Gold) gives a flat, gold-plated surface ideal for fine-pitch BGAs and long shelf life, at higher cost. OSP (Organic Solderability Preservative) is a thin, flat, lead-free organic coating that's cost-effective but has a shorter shelf life and is more sensitive to handling and multiple reflow cycles.
+HASL, ENIG, and OSP finishes side by side — surface texture and colour differ visibly.
+What Is a PCB Surface Finish?
+After copper etching and solder mask application, the pads and other connection points on a PCB are left as bare copper. Bare copper oxidizes within hours of exposure to air, so a
+surface finish
+is applied as the final fabrication step to keep those pads solderable until the board reaches assembly.
+1
+Preserves Solderability
+Protects bare copper pads from oxidation between fabrication and assembly
+2
+Enables Reliable Joints
+Provides a wettable surface for solder paste or wave soldering during reflow
+3
+Determines Shelf Life
+Sets how long a bare board can sit in storage before solderability degrades
+The right finish depends on component density, pad pitch, expected storage time, RoHS requirements, and budget — there's no single "best" finish for every board.
+HASL vs ENIG vs OSP: At a Glance
+ROW: Surface Finish | What It Is | Typical Use
+ROW: HASL (Leaded) | Board is dipped in molten tin-lead solder, then levelled with hot air knives | Low-cost, general-purpose boards where fine pitch and RoHS aren't required
+ROW: Lead-Free HASL | Same process using a tin-copper-nickel or similar lead-free alloy | RoHS-compliant boards needing a budget finish with wider pad spacing
+ROW: ENIG | Electroless nickel layer plated with a thin immersion gold layer over it | Fine-pitch BGAs, gold fingers, boards needing a flat surface and long shelf life
+ROW: OSP | A thin organic (azole-based) coating applied directly on bare copper | High-volume, flat SMT boards assembled soon after fabrication
+Detailed Comparison
+ROW: Factor | HASL | ENIG | OSP
+ROW: Cost | Lowest | Highest | Low-Moderate
+ROW: Surface Flatness | Uneven, not ideal for fine pitch | Very flat, excellent for fine pitch and BGA | Very flat
+ROW: Shelf Life | 6–12 months | 12+ months | 3–6 months
+ROW: RoHS Compliant | Only lead-free version | Yes | Yes
+ROW: Rework / Multiple Reflows | Good | Very good | Degrades after repeated reflow cycles
+ROW: Fine-Pitch / BGA Suitability | Poor | Excellent | Good
+How Each Finish Is Applied
+HASL / Lead-Free HASL
+The bare board is fluxed and dipped into a bath of molten solder alloy, then passed between hot air knives that blow off excess solder, levelling the coating across every pad.
+ENIG
+An electroless nickel layer (typically 3–6 microns) is deposited on the copper as a barrier and base, followed by a thin immersion gold layer (a few microinches) that protects the nickel from oxidation and provides a solderable, wire-bondable surface.
+OSP
+An organic azole compound is applied directly onto clean bare copper, forming a molecular-thin protective film that decomposes cleanly under soldering heat, exposing solderable copper underneath — the same clean-copper discipline covered in our
+copper plating thickness guide
+Each finish adds a different final step after solder mask and before electrical test.
+Common Defects by Finish Type
+Every finish has its own failure modes, and fabricators build inspection steps around each one:
+HASL — Uneven Coplanarity:
+pad thickness varies across the board, causing problems for fine-pitch components during placement
+HASL — Solder Bridging:
+excess solder left between closely spaced pads after hot air levelling
+ENIG — Black Pad:
+excessive nickel corrosion during the gold immersion step, leading to brittle, unreliable solder joints that can pass visual inspection and fail later
+ENIG — Gold Embrittlement:
+excess gold thickness dissolving into the solder joint and weakening it
+OSP — Coating Breakdown:
+the organic layer degrading from extended storage, humidity, or handling, leaving copper exposed to oxidation
+OSP — Poor Wetting After Multiple Reflows:
+the coating not surviving a second or third reflow pass on double-sided or rework boards
+Why it matters for you:
+Black pad and OSP breakdown are two of the hardest surface-finish defects to catch visually — both can look fine under inspection and fail only once a board is stressed in the field.
+How Finish Quality Is Verified
+Solderability Testing
+— confirms the finish wets properly under real reflow or wave soldering conditions
+X-Ray Fluorescence (XRF)
+— measures nickel and gold thickness on ENIG boards to catch under- or over-plating
+Ionic Contamination Testing
+— checks OSP and bare-board cleanliness before coating
+Storage & Handling Controls
+— nitrogen-sealed packaging and climate-controlled storage to protect shelf life, especially for OSP
+IPC Class Compliance
+— finish thickness and coverage checked against IPC-4552 (ENIG), IPC-4553 (OSP), and IPC-4550 (HASL) as applicable
+Which Finish Should You Choose?
+Choose HASL / Lead-Free HASL
+if the board has wide pad spacing, cost is the priority, and you don't need RoHS or fine-pitch capability
+Choose ENIG
+if the design has fine-pitch BGAs, gold fingers, wire bonding, or needs long shelf life and excellent flatness
+Choose OSP
+if the board is flat SMT with no fine-pitch challenges, will be assembled soon after fabrication, and needs a cost-effective RoHS-compliant finish
+Frequently Asked Questions
+Which surface finish is best for BGA components?
+ENIG is generally preferred for BGAs and fine-pitch components because of its flat, uniform surface, which improves solder joint consistency compared to the uneven coating left by HASL.
+Is OSP as reliable as ENIG?
+OSP can be highly reliable for boards assembled soon after fabrication, but it has a shorter shelf life and is more sensitive to handling and multiple reflow cycles than ENIG.
+Is HASL RoHS compliant?
+Standard HASL uses a tin-lead alloy and is not RoHS compliant. Lead-free HASL uses an alternative alloy (commonly tin-copper-nickel) to meet RoHS requirements.
+What causes black pad in ENIG boards?
+Black pad results from excessive corrosion of the nickel layer during the immersion gold plating step. It can be invisible externally but causes brittle joints, which is why nickel and gold thickness are closely controlled and tested.
+Can I mix surface finishes on one board?
+Selective finishing is possible — for example, ENIG on fine-pitch BGA areas and HASL elsewhere — though it adds process steps and cost, so it's typically reserved for boards with a clear technical need.
+Does Sulakshana Circuits offer all three finishes?
+Yes. Sulakshana Circuits applies HASL, lead-free
+HASL,ENIG
+with in-house thickness verification and solderability testing on every qualifying order. Upload your Gerbers for a free design review at
+www.sclpcb.com
+Final Thoughts
+Surface finish looks like a minor checkbox on a fabrication order, but it directly affects solder joint reliability, shelf life, and cost. HASL suits budget-driven boards with wider pad spacing, ENIG serves fine-pitch and high-reliability designs, and OSP offers a flat, economical option for boards moving quickly to assembly.
+Matching the finish to your component mix, storage timeline, and RoHS requirements up front avoids solderability issues that are far more expensive to fix once boards reach assembly.
+Sulakshana Circuits
+, a leading
+PCB manufacturing Hyderabad
+facility, applies HASL, lead-free HASL, ENIG finishes with in-house thickness verification and solderability testing on every qualifying order.
+Not Sure Which Finish Fits Your Design?
+Upload your Gerbers for a free DFM review — typical turnaround is within one business day.
+→ Request a Quick Quote
+→ Product & Capabilities
+Reach our engineering team directly at
+— typical DFM turnaround is within one business day.
+SCLPCB — PCB Manufacturing India | PCB Surface Finish Comparison | HASL vs ENIG vs OSP | PCB Fabrication Services | PCB Manufacturing Hyderabad

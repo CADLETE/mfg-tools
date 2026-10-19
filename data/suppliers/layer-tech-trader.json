@@ -1,0 +1,61 @@
+{
+ "supplier": {
+  "id": "layer-tech-trader",
+  "name": "Layer Tech Trader",
+  "basis": "extracted",
+  "website": "https://www.layertechno.com",
+  "comment": null,
+  "sources": {
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "006768992948bb3c215f7599adab59aaa8c452b090199a496ec26726bc9df7da",
+    "status": 200,
+    "textLines": 41,
+    "url": "https://www.layertechno.com"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided"
+  ],
+  "FAB-005": [
+   "Aluminium metal core PCB (MCPCB)"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Professional PCB Manufacturing & Assembly Services"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "As one of the most experienced PCB manufacturers and SMT assemblers in India, we aim to be your trusted"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "CAM-CAD, single-side, Double side PCB, Aluminium PCB."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

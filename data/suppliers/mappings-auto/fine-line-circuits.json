@@ -1,0 +1,395 @@
+{
+ "supplier": "fine-line-circuits",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 78 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "pdf-wp-content-uploads-2019-05-annual-report-2016-17-pdf",
+     "quote": "| Support the Electronics manufacturing has formulated & announced the National Policy on Electronics having"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "SMT double-sided"
+   ],
+   "evidence": [
+    {
+     "src": "about-us-board-of-directors",
+     "quote": "Smt."
+    },
+    {
+     "src": "capabilities-finishes",
+     "quote": "ROW: Applications | SMT(Double Sided) Computer, Computer Products"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "Conformal coating",
+    "Serial number / label marking"
+   ],
+   "evidence": [
+    {
+     "src": "equipments-automated-optical-inspection",
+     "quote": "Build-up Layers : Laservias (Conformal & Non-Conformal Masks)"
+    },
+    {
+     "src": "pdf-wp-content-uploads-2019-05-annual-report-2016-17-pdf",
+     "quote": "| number which is mentioned in address label as sr no affixed on Annual Report, in the"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-004",
+   "value": 1990,
+   "evidence": [
+    {
+     "src": "about-us-board-of-directors",
+     "quote": "Doshi aged about 55 years is on the Board of the Company since 1990."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "ISO 9001",
+    "ISO 13485 (medical)",
+    "AS9100 (aerospace)",
+    "ISO / IEC 27001 (information security)",
+    "REACH compliant"
+   ],
+   "evidence": [
+    {
+     "src": "about-us-aspirations",
+     "quote": "To achieve true & sustainable AS9100C, TS16949, MIL Approval ISO 9001:2008."
+    },
+    {
+     "src": "about-us",
+     "quote": "MEDICAL ISO 13485:2012 accredited"
+    },
+    {
+     "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf",
+     "quote": "| NOT AVAILABLE | C/O BANK OF BARODINDIA | Rajasthan | Banswara | 327001 | C004343 | Amount for unclaimed an | 50.00 30‐SEP‐2014"
+    },
+    {
+     "src": "investors-relations-structure-guiding-principles",
+     "quote": "“Golden” products and new finishes & move up the PCB layer count to reach a 60% Gross Margin."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 2,
+   "evidence": [
+    {
+     "src": "products-single-double-sided-pcbs",
+     "quote": "Single & Double Sided PCBs – Fine-Line Circuits Limited"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-002",
+   "value": 24,
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "High Count Multilayer upto 24 Layers"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-004",
+   "selected": [
+    "FR4 high Tg (170 C or above)",
+    "Halogen-free FR4"
+   ],
+   "evidence": [
+    {
+     "src": "pdf-wp-content-uploads-2019-05-annual-report-2016-17-pdf",
+     "quote": "|  | Superior hole preparation on High Tg Materials."
+    },
+    {
+     "src": "pdf-wp-content-uploads-2019-05-annual-report-2015-16-pdf",
+     "quote": "|  | Processing of Halogen free materials of higher Tg"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Rogers / PTFE high-frequency laminates",
+    "Aluminium metal core PCB (MCPCB)",
+    "Polyimide flex PCB",
+    "Rigid-flex PCB"
+   ],
+   "evidence": [
+    {
+     "src": "capabilities-product-capabilities",
+     "quote": "Production Capabilities for RF / Microwave PCBs"
+    },
+    {
+     "src": "pdf-wp-content-uploads-2019-05-annual-report-2015-16-pdf",
+     "quote": "|  | Metal backed (Thick Copper plane/core) pcbs"
+    },
+    {
+     "src": "about-us-aspirations",
+     "quote": "customer 100%” in the complex High Count Multilayer Rigid & Rigid-Flex PCB."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-015",
+   "value": 4.0,
+   "evidence": [
+    {
+     "src": "capabilities-finishes",
+     "quote": "ROW: Thickness (micron) | 4-12"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-016",
+   "value": 12.0,
+   "evidence": [
+    {
+     "src": "capabilities-finishes",
+     "quote": "ROW: Thickness (micron) | 4-12"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-023",
+   "value": 6.0,
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Multilayer PCBs upto 6 Oz Outer Layer Copper Finish 4 Oz Inner Layer Finish"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-024",
+   "selected": [
+    "Controlled impedance",
+    "Press-fit holes",
+    "Heavy copper (3 oz and above) boards"
+   ],
+   "evidence": [
+    {
+     "src": "about-us-certifications-2",
+     "quote": "- Multilayer Impedance Controlled Blind / Buried Via PCBs"
+    },
+    {
+     "src": "capabilities-finishes",
+     "quote": "ROW: Press Fit Technology | + –"
+    },
+    {
+     "src": "pdf-wp-content-uploads-2019-05-annual-report-2015-16-pdf",
+     "quote": "|  | Metal backed (Thick Copper plane/core) pcbs"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-034",
+   "value": 0.2,
+   "evidence": [
+    {
+     "src": "pdf-wp-content-uploads-2019-05-annual-report-2015-16-pdf",
+     "quote": "|  | Minimum finished hole size 0.20 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-049",
+   "selected": [
+    "Via-in-pad"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "BGA with Via-in-Pad Technology with Cap Plating"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-050",
+   "selected": [
+    "Blind vias",
+    "Buried vias",
+    "Laser microvias"
+   ],
+   "evidence": [
+    {
+     "src": "about-us-certifications-2",
+     "quote": "- Multilayer Impedance Controlled Blind / Buried Via PCBs"
+    },
+    {
+     "src": "equipments-cnc-equipments",
+     "quote": "Micro Via Capability"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "HASL / leaded",
+    "HASL / lead-free",
+    "ENIG (immersion gold)",
+    "Immersion silver",
+    "Immersion tin",
+    "Hard gold (edge connectors)"
+   ],
+   "evidence": [
+    {
+     "src": "capabilities-finishes",
+     "quote": "HASL"
+    },
+    {
+     "src": "capabilities-finishes",
+     "quote": "Immersion Gold"
+    },
+    {
+     "src": "home",
+     "quote": "Surface Finish include 1 to 4 um Gold of Copper, ENIG, Immersion Tin, Immersion Silver, Electro-Deposited Tin"
+    },
+    {
+     "src": "capabilities-finishes",
+     "quote": "Electrolytic Gold on Copper"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-067",
+   "value": 5,
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Variety of Impedance (Single & Differential) with -/+ 5%"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-090",
+   "selected": [
+    "100% electrical test (flying probe or fixture)",
+    "Ionic contamination (cleanliness) testing"
+   ],
+   "evidence": [
+    {
+     "src": "equipments-b-b-t-2",
+     "quote": "- A3 Flying Probe Testers"
+    },
+    {
+     "src": "equipments-p-i-s-m",
+     "quote": "Ultra Ionic Contamination"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-096",
+   "selected": [
+    "ISO 13485"
+   ],
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "MEDICAL ISO 13485:2012 accredited"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-001",
+   "selected": [
+    "Flying probe electrical test",
+    "Ionic contamination test"
+   ],
+   "evidence": [
+    {
+     "src": "equipments-b-b-t-2",
+     "quote": "- A3 Flying Probe Testers"
+    },
+    {
+     "src": "equipments-p-i-s-m",
+     "quote": "Ultra Ionic Contamination"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Automated optical inspection (AOI)"
+   ],
+   "evidence": [
+    {
+     "src": "about-us-certifications-2",
+     "quote": "- Automated Optical Inspection (AOI)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-003",
+   "selected": [
+    "Statistical process control used"
+   ],
+   "evidence": [
+    {
+     "src": "quality",
+     "quote": "SPC methods"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

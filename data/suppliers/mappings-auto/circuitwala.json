@@ -1,0 +1,241 @@
+{
+ "supplier": "circuitwala",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 2 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "r-home",
+     "quote": "We operate from India's fastest-growing electronics manufacturing corridor — with in-house lamination, precision drilling, copper"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided"
+   ],
+   "evidence": [
+    {
+     "src": "r-home",
+     "quote": "Zero Compromise.Advanced SMT lines, automated AOI inspection, and real-time production tracking."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "RoHS compliant process"
+   ],
+   "evidence": [
+    {
+     "src": "r-home",
+     "quote": "Partners BlueDart Delhivery DTDC Quality Standards IPC Standards RoHS Compliant MAKE IN INDIA"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "r-home",
+     "quote": "1 to 2 layers with precision stack-up."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-002",
+   "value": 2,
+   "evidence": [
+    {
+     "src": "r-home",
+     "quote": "Assembled with PerfectionFR4 single to 2-layer boards built to IPC Class 2 standards."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Rogers / PTFE high-frequency laminates"
+   ],
+   "evidence": [
+    {
+     "src": "r-home",
+     "quote": "FR4 / Rogers Material Options HASL · LFHASL · OSP Finishes 100% Electrical Test"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-024",
+   "selected": [
+    "Controlled impedance",
+    "Castellated holes (plated half-holes)"
+   ],
+   "evidence": [
+    {
+     "src": "r-home",
+     "quote": "Min trace / space: 4/4 mil.Stack-up & Impedance Control1 to 2 layer boards with controlled impedance and electrical"
+    },
+    {
+     "src": "r-home",
+     "quote": "by next-day EOD.Custom RequirementsCustom board shapes, V-scoring, castellated holes, special surface finishes, and non-standard panel sizes —"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-026",
+   "value": 0.102,
+   "evidence": [
+    {
+     "src": "r-home",
+     "quote": "Min trace / space: 4/4 mil.Stack-up & Impedance Control1 to 2 layer boards with controlled"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-027",
+   "value": 0.102,
+   "evidence": [
+    {
+     "src": "r-home",
+     "quote": "Min trace / space: 4/4 mil.Stack-up & Impedance Control1 to 2 layer boards with controlled"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-049",
+   "selected": [
+    "Via-in-pad"
+   ],
+   "evidence": [
+    {
+     "src": "r-home",
+     "quote": "Single & Double-Sided BoardsPrecision drilling down to 0.3 mm, via-in-pad support, 1 to 2 layer boards with tight tolerances."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "HASL / lead-free",
+    "ENIG (immersion gold)",
+    "OSP"
+   ],
+   "evidence": [
+    {
+     "src": "r-home",
+     "quote": "FR4 / Rogers Material Options HASL · LFHASL · OSP Finishes 100% Electrical Test Guaranteed Get Your PCB Quote"
+    },
+    {
+     "src": "r-home",
+     "quote": "Review 02PCB FabricationFR4 substrate, precision CNC drilling, ENIG / HASL finish options."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-082",
+   "selected": [
+    "V-score (V-cut) offered"
+   ],
+   "evidence": [
+    {
+     "src": "r-home",
+     "quote": "dispatched by next-day EOD.Custom RequirementsCustom board shapes, V-scoring, castellated holes, special surface finishes, and non-standard panel"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-090",
+   "selected": [
+    "100% electrical test (flying probe or fixture)",
+    "Microsection report on request"
+   ],
+   "evidence": [
+    {
+     "src": "r-home",
+     "quote": "AOI inspection and 100% electrical testing standard on every board."
+    },
+    {
+     "src": "r-home",
+     "quote": "QC covering AOI, flying-probe electrical test, and cross-section microsection checks on every order.Timely DeliverySLAs we enforce"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-001",
+   "selected": [
+    "Microsection analysis"
+   ],
+   "evidence": [
+    {
+     "src": "r-home",
+     "quote": "QC covering AOI, flying-probe electrical test, and cross-section microsection checks on every order.Timely DeliverySLAs we enforce with proactive"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Automated optical inspection (AOI)"
+   ],
+   "evidence": [
+    {
+     "src": "r-home",
+     "quote": "Zero Compromise.Advanced SMT lines, automated AOI inspection, and real-time production tracking."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-003",
+   "selected": [
+    "Serial number traceability for every board",
+    "Test report supplied with shipment"
+   ],
+   "evidence": [
+    {
+     "src": "r-home",
+     "quote": "production stage Automated optical inspection on all boards Lot traceability and material certificates included Express 24-hr fabrication"
+    },
+    {
+     "src": "r-home",
+     "quote": "CIRCUITWLA handled both, supplied detailed inspection reports, and met the delivery date exactly.\"APAnjali PillaiSystems"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

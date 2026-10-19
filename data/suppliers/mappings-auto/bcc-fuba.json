@@ -1,0 +1,18 @@
+{
+ "supplier": "bcc-fuba",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 12 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "r-products-single",
+     "quote": "Leading PCB Manufacturer100%Single Layer PCBsCost-effective solutions for simple applications with reliable"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

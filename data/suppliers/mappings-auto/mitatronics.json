@@ -1,0 +1,213 @@
+{
+ "supplier": "mitatronics",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 24 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "We aspire to become the most preferred Electronics Manufacturing Partner for Our Customers the medium volume, high mix and high tech"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-015",
+   "value": "0201",
+   "evidence": [
+    {
+     "src": "contract-manufacturing",
+     "quote": "0201 passives 16 mil fine pitch IC’s to QFN/LGA/BGA/CSP"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-016",
+   "selected": [
+    "0201 package supported",
+    "QFN / DFN",
+    "LGA",
+    "PoP (package on package) / CSP / WLCSP"
+   ],
+   "evidence": [
+    {
+     "src": "contract-manufacturing",
+     "quote": "0201 passives 16 mil fine pitch IC’s to QFN/LGA/BGA/CSP"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-029",
+   "selected": [
+    "Lead-free process (SAC305 or similar)"
+   ],
+   "evidence": [
+    {
+     "src": "team",
+     "quote": "publications in the field of Thermal Management of Electronics, Lead free Soldering and Reliability of electronics."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-031",
+   "selected": [
+    "ESD-controlled production area",
+    "Board cleaning (ultrasonic / aqueous)"
+   ],
+   "evidence": [
+    {
+     "src": "pdf-assets-mitatronics-brochure-pdf",
+     "quote": "| Electro Static Discharge [ESD] & Its importance in Electronics Manufacturing Facility"
+    },
+    {
+     "src": "home",
+     "quote": "Ultrasonic Cleaning Machine"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "Conformal coating",
+    "Potting / encapsulation",
+    "MCU programming / firmware flashing",
+    "Box build / enclosure and cable harness integration"
+   ],
+   "evidence": [
+    {
+     "src": "contract-manufacturing",
+     "quote": "material, printed circuit board assemblies, wire harness, box build, conformal coating, testing, tooling, burn in and system integration."
+    },
+    {
+     "src": "contract-manufacturing",
+     "quote": "Conformal Coating and Potting:"
+    },
+    {
+     "src": "contract-manufacturing",
+     "quote": "Programming tools for all generic micro controllers"
+    },
+    {
+     "src": "contract-manufacturing",
+     "quote": "sourcing of bill of material, printed circuit board assemblies, wire harness, box build, conformal coating, testing, tooling, burn in and system"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-035",
+   "selected": [
+    "Cable and wire harness assembly"
+   ],
+   "evidence": [
+    {
+     "src": "contract-manufacturing",
+     "quote": "sourcing of bill of material, printed circuit board assemblies, wire harness, box build, conformal coating, testing, tooling, burn in and system"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "ISO 9001",
+    "ISO 14001 (environment)",
+    "RoHS compliant process"
+   ],
+   "evidence": [
+    {
+     "src": "pdf-assets-mitatronics-brochure-pdf",
+     "quote": "| EN ISO 9001"
+    },
+    {
+     "src": "pdf-assets-mitatronics-brochure-pdf",
+     "quote": "| EN ISO 14001"
+    },
+    {
+     "src": "engineering-design-services",
+     "quote": "ROHS Compliant Electronics"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-024",
+   "selected": [
+    "Press-fit holes"
+   ],
+   "evidence": [
+    {
+     "src": "contract-manufacturing",
+     "quote": "PTH to Pressfit"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-090",
+   "selected": [
+    "100% electrical test (flying probe or fixture)"
+   ],
+   "evidence": [
+    {
+     "src": "pdf-assets-vibration-test-article-pdf",
+     "quote": "Pre-Test Inspection: Visual"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Functional test (FCT)",
+    "Burn-in / thermal cycling"
+   ],
+   "evidence": [
+    {
+     "src": "contract-manufacturing",
+     "quote": "Equipped with all basic tools and testing equipments for functional testing of printed circuit board assemblies"
+    },
+    {
+     "src": "contract-manufacturing",
+     "quote": "wire harness, box build, conformal coating, testing, tooling, burn in and system integration."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-003",
+   "selected": [
+    "Serial number traceability for every board",
+    "MSL moisture-barrier packaging with humidity card"
+   ],
+   "evidence": [
+    {
+     "src": "contract-manufacturing",
+     "quote": "is solid to provide 100% genuine goods and timely service and 100% traceability."
+    },
+    {
+     "src": "contract-manufacturing",
+     "quote": "Our IQC team is well trained to check for MSL, batch code and technical specifications for incoming goods."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

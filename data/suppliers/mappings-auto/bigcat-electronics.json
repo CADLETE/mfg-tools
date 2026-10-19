@@ -1,0 +1,155 @@
+{
+ "supplier": "bigcat-electronics",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 6 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "contact-us",
+     "quote": "Global PCB Assembly Specialists: Delivering Superior Assembly Solutions and"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "Through-hole (THT) assembly",
+    "Mixed SMT + THT",
+    "Selective soldering",
+    "BGA assembly"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "SMT and Through-Hole PCB Assembly"
+    },
+    {
+     "src": "home",
+     "quote": "are inserted either manually or automatically, with wave or selective soldering techniques employed."
+    },
+    {
+     "src": "home",
+     "quote": "BGA IC’s can be replaced by BGA rework station."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-031",
+   "selected": [
+    "ESD-controlled production area"
+   ],
+   "evidence": [
+    {
+     "src": "pdf-wp-content-uploads-2024-11-esd-compliance-certificate-bigcat-electroni",
+     "quote": "| Certificate of ESD Compliance"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "BGA rework and reballing"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "BGA IC’s can be replaced by BGA rework station."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-004",
+   "value": 2022,
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "BIGCAT Electronics Private Limited, established in 2022, boasts a team of experienced professionals specializing in"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Automated optical inspection (AOI)",
+    "2D X-ray inspection",
+    "Functional test (FCT)"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "use advanced methodologies like Automated 3D Optical Inspection (AOI) & 3D X-RAY Machine, and Functional Circuit Testing (FCT) to verify"
+    },
+    {
+     "src": "home",
+     "quote": "methodologies like Automated 3D Optical Inspection (AOI) & 3D X-RAY Machine, and Functional Circuit Testing (FCT) to verify the"
+    },
+    {
+     "src": "services",
+     "quote": "methodologies such as Automated Optical Inspection (AOI), and Functional Testing, we thoroughly evaluate each board to detect any issues."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-003",
+   "selected": [
+    "Serial number traceability for every board",
+    "Test report supplied with shipment"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Our inventory features warrantied and traceable components offered at competitive prices."
+    },
+    {
+     "src": "home",
+     "quote": "from overseas markets through authorized channels, providing lab test reports to ensure their reliability."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-001",
+   "selected": [
+    "Turnkey (you buy all components)"
+   ],
+   "evidence": [
+    {
+     "src": "services",
+     "quote": "Turnkey Solution"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-007",
+   "selected": [
+    "Buys only from authorised distributors or manufacturers"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "We excel in sourcing reliable products from overseas markets through authorized channels, providing lab test reports to ensure their reliability."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

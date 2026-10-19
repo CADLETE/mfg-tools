@@ -1,0 +1,582 @@
+{
+ "supplier": {
+  "id": "p-c-process",
+  "name": "P C Process Pvt Ltd",
+  "basis": "extracted",
+  "website": "https://www.pcprocess.in",
+  "comment": null,
+  "sources": {
+   "about-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "54ca390d2b174476548197200d314a4c8d3ffd4950ab64bb5485ee43c6de3816",
+    "status": 200,
+    "textLines": 44,
+    "url": "https://www.pcprocess.in/about-us/"
+   },
+   "automation-pcb-manufacturer": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fdb9383cb7b54554390a71acb9d9e3af804b869dec73701ccdfafa281506f0bd",
+    "status": 200,
+    "textLines": 113,
+    "url": "https://www.pcprocess.in/automation-pcb-manufacturer/"
+   },
+   "blind-and-buried-via-boards": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ce2cf4193de6b70ca91140b5fc08fcc2c3c35ae2c7d1b30a07ff99e48f783cc1",
+    "status": 200,
+    "textLines": 135,
+    "url": "https://www.pcprocess.in/blind-and-buried-via-boards/"
+   },
+   "blog-controlled-impedance-pcb-explained-for-high-speed-designs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e74b75b11f5fdf2c11147755bdeec3428e41b710a06697c5c41c3b0308ced7e3",
+    "status": 200,
+    "textLines": 85,
+    "url": "https://www.pcprocess.in/blog/controlled-impedance-pcb-explained-for-high-speed-designs/"
+   },
+   "blog-different-types-of-printed-circuit-boards-pcb-and-their-applicati": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9c091f36bb1700dfc5db9c1220aa0506510b7181f6fad5751be7200f187f8a22",
+    "status": 200,
+    "textLines": 123,
+    "url": "https://www.pcprocess.in/blog/different-types-of-printed-circuit-boards-pcb-and-their-applications/"
+   },
+   "blog-how-to-choose-a-prototype-pcb-manufacturer-in-india": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a716d3258fb1ebb2dcfbee943193c3e0c621f5b6ca8bb6434f82ebe9002d4ffd",
+    "status": 200,
+    "textLines": 122,
+    "url": "https://www.pcprocess.in/blog/how-to-choose-a-prototype-pcb-manufacturer-in-india/"
+   },
+   "blog-how-to-choose-the-best-pcb-manufacturing-partner-in-bangalore": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e77d320abfe6e3f092468bd310a56a837aa8fb5f07dc30fdeca785bd70e59887",
+    "status": 200,
+    "textLines": 111,
+    "url": "https://www.pcprocess.in/blog/how-to-choose-the-best-pcb-manufacturing-partner-in-bangalore/"
+   },
+   "blog-pcb-fabrication-in-bangalore": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d00695f62c44ae348481def71d96233566a339e0c08f25a65656cc4abd480ec9",
+    "status": 200,
+    "textLines": 174,
+    "url": "https://www.pcprocess.in/blog/pcb-fabrication-in-bangalore/"
+   },
+   "blog-why-advanced-pcb-manufacturing-is-becoming-more-important": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a998a84f683b8df04decb78ad3dd928314d085e4e46b78045d61a4c3e46c8747",
+    "status": 200,
+    "textLines": 77,
+    "url": "https://www.pcprocess.in/blog/why-advanced-pcb-manufacturing-is-becoming-more-important/"
+   },
+   "blog": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5357497e63e91a54b8824502ecbc15e7df5cfc9aec12b1bc2b49dfe809aca426",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://www.pcprocess.in/blog/"
+   },
+   "capabilities": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4678de868f3f81083fa6af77237dc508ee5902739f42fb1dbdca751c57e896f0",
+    "status": 200,
+    "textLines": 95,
+    "url": "https://www.pcprocess.in/capabilities/"
+   },
+   "contact-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c9237eb0f58c913a23e6d3daecb08be489c1324f0030fd75d613edfacfbb1159",
+    "status": 200,
+    "textLines": 22,
+    "url": "https://www.pcprocess.in/contact-us/"
+   },
+   "controlled-impedance-pcb-manufacturing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a69684b3b89b8de7fa1293a98e8371997653b88f9404db138575095bf66e3fef",
+    "status": 200,
+    "textLines": 85,
+    "url": "https://www.pcprocess.in/controlled-impedance-pcb-manufacturing/"
+   },
+   "defence-pcb-manufacturer": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "56845ff51f9396e17572b03cbf5ecbd47951f0e6f1cf716e2569badd088faf0d",
+    "status": 200,
+    "textLines": 119,
+    "url": "https://www.pcprocess.in/defence-pcb-manufacturer/"
+   },
+   "faq": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5dea6bb64744aef5aa7caded8f7dc7a15e568c811f1e49dab4111da689c5ac6c",
+    "status": 200,
+    "textLines": 68,
+    "url": "https://www.pcprocess.in/faq/"
+   },
+   "fr4-rogers-pcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e8a6540bed2a38a39525f30d16dd6041eb57d6b926069e0ef31324bc9f615a3a",
+    "status": 200,
+    "textLines": 134,
+    "url": "https://www.pcprocess.in/fr4-rogers-pcb/"
+   },
+   "heavy-copper-boards": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e17125858bed31b3dc3879bd922883067777954a3be88993864caab6860d5c38",
+    "status": 200,
+    "textLines": 96,
+    "url": "https://www.pcprocess.in/heavy-copper-boards/"
+   },
+   "home-elementskit-template-header": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "3423e32d54586491d60c218e0a802e139daa7df2738bde806115aaf299f91b35",
+    "status": 200,
+    "textLines": 375,
+    "url": "https://www.pcprocess.in/?elementskit_template=header"
+   },
+   "home-elementskit-template-main-footer": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5ad7a5007fc20bf858c90e3fd468e5f954c98ca6500dbac241576366c7c9eaf3",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://www.pcprocess.in/?elementskit_template=main-footer"
+   },
+   "home-elementskit-template-main-header": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "276a6af4510ba574936ca3da1eb5042b2d5cf8fca6c1249d83dfa3150509f56f",
+    "status": 200,
+    "textLines": 7,
+    "url": "https://www.pcprocess.in/?elementskit_template=main-header"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2049af29519201064437865ee6027ac86a776778f6ab6a02bda19a90b5d78566",
+    "status": 200,
+    "textLines": 129,
+    "url": "https://www.pcprocess.in/blog/prototype-pcb-vs-production-pcb-whats-the-difference"
+   },
+   "infrastructure": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "56c5876ce759d1261b67fb70520a44ece28812d0b319bf2ba7432f2f518d8b66",
+    "status": 200,
+    "textLines": 72,
+    "url": "https://www.pcprocess.in/infrastructure/"
+   },
+   "medical-pcb-manufacturing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3b203244c587fbd2076d518b4130821db9270a13a1b85947244c38b70dc42be9",
+    "status": 200,
+    "textLines": 99,
+    "url": "https://www.pcprocess.in/medical-pcb-manufacturing/"
+   },
+   "multilayer-pcb-manufacturer-in-bangalore": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "74edb1522f34c028883f9ebd576904288c30c27cfdfb4850c85ca3a8554c8dd1",
+    "status": 200,
+    "textLines": 112,
+    "url": "https://www.pcprocess.in/multilayer-pcb-manufacturer-in-bangalore/"
+   },
+   "pcb-manufacturing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "68150ce58f61e4016ba4b30f55dc146b97ed5a7b274c63095f4c997dbfb2160f",
+    "status": 200,
+    "textLines": 81,
+    "url": "https://www.pcprocess.in/pcb-manufacturing/"
+   },
+   "pcb-prototype-manufacturer": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cd19cc927b2cfdfeefca791aaa20c07a228bbe0f132dde3e3ae0ede3fa7d4ee2",
+    "status": 200,
+    "textLines": 126,
+    "url": "https://www.pcprocess.in/pcb-prototype-manufacturer/"
+   },
+   "quick-turn-pcb-manufacturer": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3b661b24f564adb146a485fcc33e6ea86bf7e454a70f28fb5a4e63498fd1823e",
+    "status": 200,
+    "textLines": 102,
+    "url": "https://www.pcprocess.in/quick-turn-pcb-manufacturer/"
+   },
+   "railway-pcb-manufacturing-solutions": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "47675a3b9ae3af70354e33085d8db0d343487a23f18947986084ce80dda46a35",
+    "status": 200,
+    "textLines": 111,
+    "url": "https://www.pcprocess.in/railway-pcb-manufacturing-solutions/"
+   },
+   "telecom-and-it-pcb-manufacturer": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "dbfaf156765c6da015236cbc171ea84685a12ef87fb0f14b76983c5ef2297225",
+    "status": 200,
+    "textLines": 116,
+    "url": "https://www.pcprocess.in/telecom-and-it-pcb-manufacturer/"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-029": [
+   "Lead-free process (SAC305 or similar)"
+  ],
+  "ASM-032": [
+   "Serial number / label marking",
+   "Box build / enclosure and cable harness integration"
+  ],
+  "CO-004": 1983,
+  "CO-021": [
+   "ISO 9001",
+   "ISO 13485 (medical)",
+   "REACH compliant"
+  ],
+  "FAB-001": 2,
+  "FAB-002": 24,
+  "FAB-005": [
+   "Rogers / PTFE high-frequency laminates",
+   "Polyimide flex PCB"
+  ],
+  "FAB-020": [
+   "2 oz",
+   "3 oz"
+  ],
+  "FAB-022": 3.0,
+  "FAB-024": [
+   "Controlled impedance",
+   "Castellated holes (plated half-holes)",
+   "Plated edges",
+   "Heavy copper (3 oz and above) boards"
+  ],
+  "FAB-050": [
+   "Blind vias",
+   "Buried vias",
+   "Laser microvias"
+  ],
+  "FAB-055": [
+   "HASL / lead-free",
+   "ENIG (immersion gold)",
+   "OSP",
+   "Immersion silver"
+  ],
+  "FAB-067": 0,
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)"
+  ],
+  "FAB-096": [
+   "ISO 13485"
+  ],
+  "QA-001": [
+   "Flying probe electrical test",
+   "Fixture / bed-of-nails electrical test",
+   "Impedance test (TDR)"
+  ],
+  "QA-002": [
+   "Automated optical inspection (AOI)",
+   "Burn-in / thermal cycling",
+   "Manual visual inspection under magnification"
+  ],
+  "QA-003": [
+   "First article inspection (FAI) report",
+   "Serial number traceability for every board"
+  ],
+  "SRC-001": [
+   "Customer-supplied parts accepted"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "faq",
+     "quote": "since the 1970s specifically to concentrate engineering and electronics manufacturing in one connected zone."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-029": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "faq",
+     "quote": "ENIG, HASL, lead-free HASL, OSP, and immersion silver, with the right pick depending on"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "blind-and-buried-via-boards",
+     "quote": "Call it ‘advanced PCB manufacturing’ if you want the label."
+    },
+    {
+     "src": "automation-pcb-manufacturer",
+     "quote": "fits display and control circuitry into compact panel-mount enclosures."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "About PC Process | Trusted PCB Manufacturing Since 1983"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "automation-pcb-manufacturer",
+     "quote": "ISO 9001:2015 and LCSO JSS 52302 certified, manufacturing since 1983."
+    },
+    {
+     "src": "medical-pcb-manufacturing",
+     "quote": "Does PC Process hold ISO 13485?"
+    },
+    {
+     "src": "contact-us",
+     "quote": "Reach Us Directly"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "Our manufacturing capabilities support PCB designs ranging from 2 layers up to 24 layers, depending on project requirements."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "High-performance multi-layer PCBs up to 24 layers with impedance control and premium materials for demanding"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "up to 24 layers, heavy copper PCBs, impedance-controlled PCBs, and Rogers material PCBs."
+    },
+    {
+     "src": "pcb-manufacturing",
+     "quote": "Quick-turn prototyping sits alongside flexible circuits, HDI boards"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-020": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "heavy-copper-boards",
+     "quote": "A standard PCB runs 1 to 2 oz copper, fine for signal-level current."
+    },
+    {
+     "src": "heavy-copper-boards",
+     "quote": "Heavy copper starts around 3 oz and climbs from there, and every oz beyond standard changes how the"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-022": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "heavy-copper-boards",
+     "quote": "Heavy copper starts around 3 oz and climbs from there, and every oz beyond standard changes how the"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "High-performance multi-layer PCBs up to 24 layers with impedance control and premium materials for demanding applications."
+    },
+    {
+     "src": "capabilities",
+     "quote": "Half PTH Castellated holes"
+    },
+    {
+     "src": "capabilities",
+     "quote": "Edge plating"
+    },
+    {
+     "src": "about-us",
+     "quote": "PCB manufacturing, including multi-layer PCBs up to 24 layers, heavy copper PCBs, impedance-controlled PCBs, and Rogers material PCBs."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-050": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "blind-and-buried-via-boards",
+     "quote": "Blind Buried Via PCB Manufacturer Bangalore | PC Process"
+    },
+    {
+     "src": "blind-and-buried-via-boards",
+     "quote": "Is blind and buried via technology the same as HDI PCB design?"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "faq",
+     "quote": "ENIG, HASL, lead-free HASL, OSP, and immersion silver, with the right pick depending on"
+    },
+    {
+     "src": "about-us",
+     "quote": "We offer ENIG and HASL surface finishes, ensuring reliable performance and"
+    },
+    {
+     "src": "faq",
+     "quote": "ENIG, HASL, lead-free HASL, OSP, and immersion silver, with the right pick depending on application,"
+    },
+    {
+     "src": "faq",
+     "quote": "ENIG, HASL, lead-free HASL, OSP, and immersion silver, with the right pick depending on application, shelf life, and"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-067": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "automation-pcb-manufacturer",
+     "quote": "AOI, fly probe, impedance and CMI checks run on 100% of production, not a sample batch."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "automation-pcb-manufacturer",
+     "quote": "through one in-house pipeline, from Gerber file review to final electrical test, with nothing handed off outside the facility."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-096": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "medical-pcb-manufacturing",
+     "quote": "Does PC Process hold ISO 13485?"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "medical-pcb-manufacturing",
+     "quote": "Flying Probe Testing"
+    },
+    {
+     "src": "fr4-rogers-pcb",
+     "quote": "verifies electrical continuity without the cost of a dedicated test fixture, useful for prototype and low-volume Rogers runs."
+    },
+    {
+     "src": "pcb-prototype-manufacturer",
+     "quote": "TDR-based impedance measurement confirms signal integrity performance"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "automation-pcb-manufacturer",
+     "quote": "AOI, fly probe, impedance and CMI checks run on 100% of production, not"
+    },
+    {
+     "src": "automation-pcb-manufacturer",
+     "quote": "noise off a nearby VFD, a via that gives out after the thousandth thermal cycle."
+    },
+    {
+     "src": "blind-and-buried-via-boards",
+     "quote": "board, not a sample batch, since a buried via void won’t show up on visual inspection alone."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-003": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-prototype-manufacturer",
+     "quote": "First Article Inspection"
+    },
+    {
+     "src": "blind-and-buried-via-boards",
+     "quote": "LCSO certified under JSS 52302 for defence-grade traceability."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "blind-and-buried-via-boards",
+     "quote": "Testimonial copy in this section requires client-supplied quotes."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

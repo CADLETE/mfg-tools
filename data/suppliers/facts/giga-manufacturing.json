@@ -1,0 +1,186 @@
+{
+ "rows": [
+  {
+   "label": "QFN & QFP",
+   "value": "0.2mm Pitch, Passive Components: 0402,",
+   "src": "pcb-assembly",
+   "line": "QFN & QFP: 0.2mm Pitch, Passive Components: 0402,"
+  },
+  {
+   "label": "Small Chip Packages",
+   "value": "0201, Max Size: 50x50x10mm​",
+   "src": "pcb-assembly",
+   "line": "Small Chip Packages: 0201, Max Size: 50x50x10mm​"
+  },
+  {
+   "label": "Tray (Max Panel Size",
+   "value": "200x300mm)",
+   "src": "pcb-assembly",
+   "line": "Tray (Max Panel Size: 200x300mm)"
+  },
+  {
+   "label": "Min. Board Size",
+   "value": "50x50mm (Panel form for Smaller PCBs), Max. Board Size: 300x450mm,",
+   "src": "pcb-assembly",
+   "line": "Min. Board Size: 50x50mm (Panel form for Smaller PCBs), Max. Board Size: 300x450mm,"
+  },
+  {
+   "label": "Acceptable Board Thickness",
+   "value": "0.4mm - 2mm",
+   "src": "pcb-assembly",
+   "line": "Acceptable Board Thickness: 0.4mm - 2mm"
+  },
+  {
+   "label": "Dimensions",
+   "value": "3x3mm - 600x500mm (Rigid)",
+   "src": "pcb-fabrication",
+   "line": "Dimensions: 3x3mm - 600x500mm (Rigid)"
+  },
+  {
+   "label": "Dimension Tolerance",
+   "value": "±0.1mm",
+   "src": "pcb-fabrication",
+   "line": "Dimension Tolerance: ±0.1mm"
+  },
+  {
+   "label": "Board Thickness",
+   "value": "0.4-2.5mm",
+   "src": "pcb-fabrication",
+   "line": "Board Thickness: 0.4-2.5mm"
+  },
+  {
+   "label": "Thickness Tolerance",
+   "value": "±10% (Thickness ≥1.0mm), ±0.1mm (Thickness<1.0mm)",
+   "src": "pcb-fabrication",
+   "line": "Thickness Tolerance: ±10% (Thickness ≥1.0mm), ±0.1mm (Thickness<1.0mm)"
+  },
+  {
+   "label": "Outer Layer",
+   "value": "35um / 70um",
+   "src": "pcb-fabrication",
+   "line": "Outer Layer: 35um / 70um"
+  },
+  {
+   "label": "Inner Layer",
+   "value": "17.5um / 35um / 70um",
+   "src": "pcb-fabrication",
+   "line": "Inner Layer: 17.5um / 35um / 70um"
+  },
+  {
+   "label": "Minimum Solder Bridge",
+   "value": "0.10mm",
+   "src": "pcb-fabrication",
+   "line": "Minimum Solder Bridge: 0.10mm"
+  },
+  {
+   "label": "Panel Spacing",
+   "value": "≥2.0mm, ≥20x20mm (Round Board)",
+   "src": "pcb-fabrication",
+   "line": "Panel Spacing: ≥2.0mm, ≥20x20mm (Round Board)"
+  },
+  {
+   "label": "Breakaway Tab Minimum Width",
+   "value": "4mm, Edge Rails Minimum Width: 3mm",
+   "src": "pcb-fabrication",
+   "line": "Breakaway Tab Minimum Width: 4mm, Edge Rails Minimum Width: 3mm"
+  },
+  {
+   "label": "Size",
+   "value": "0.15-6.30mm, Tolerance: +0.13/-0.08mm",
+   "src": "pcb-fabrication",
+   "line": "Size: 0.15-6.30mm, Tolerance: +0.13/-0.08mm"
+  },
+  {
+   "label": "Minimum Via Hole Size",
+   "value": "0.15-0.25mm, Pad Size: ≥1.0mm, Hole Clearance: 0.5mm",
+   "src": "pcb-fabrication",
+   "line": "Minimum Via Hole Size: 0.15-0.25mm, Pad Size: ≥1.0mm, Hole Clearance: 0.5mm"
+  },
+  {
+   "label": "Minimum Track Width",
+   "value": "0.125mm (1-2 Layers), 0.09 (4+ Layers)",
+   "src": "pcb-fabrication",
+   "line": "Minimum Track Width: 0.125mm (1-2 Layers), 0.09 (4+ Layers)"
+  },
+  {
+   "label": "Minimum Track Spacing",
+   "value": "0.125mm (1-2 Layers), 0.09 (4+ Layers)",
+   "src": "pcb-fabrication",
+   "line": "Minimum Track Spacing: 0.125mm (1-2 Layers), 0.09 (4+ Layers)"
+  },
+  {
+   "label": "Stainless Steel Stencil",
+   "value": "18x18\", 23x23\", 29x29\", 17x36\", 23x36\", 17x55\", 17x58\",",
+   "src": "pcb-stencil",
+   "line": "Stainless Steel Stencil: 18x18\", 23x23\", 29x29\", 17x36\", 23x36\", 17x55\", 17x58\","
+  },
+  {
+   "label": "Stainless Steel Stencil",
+   "value": "0.4mm, 0.5mm, 0.6mm",
+   "src": "pcb-stencil",
+   "line": "Stainless Steel Stencil: 0.4mm, 0.5mm, 0.6mm"
+  },
+  {
+   "label": "Mylar Stencil",
+   "value": "0.6mm",
+   "src": "pcb-stencil",
+   "line": "Mylar Stencil: 0.6mm"
+  },
+  {
+   "label": "Aperture Accuracy",
+   "value": "±5um",
+   "src": "pcb-stencil",
+   "line": "Aperture Accuracy: ±5um"
+  },
+  {
+   "label": "Positioning Accuracy",
+   "value": "±10um",
+   "src": "pcb-stencil",
+   "line": "Positioning Accuracy: ±10um"
+  }
+ ],
+ "statements": [
+  {
+   "text": "Reels, Cut Tape (Continuous and 300mm+ length), Tube,",
+   "src": "pcb-assembly"
+  },
+  {
+   "text": "No MOQ, Minimum Lead Time of 24hrs,",
+   "src": "pcb-assembly"
+  },
+  {
+   "text": "1 - 20 Layers PCB Manufacturing",
+   "src": "pcb-fabrication"
+  },
+  {
+   "text": "Aluminum (1W/m.K), Copper Core (380W/m.K)",
+   "src": "pcb-fabrication"
+  },
+  {
+   "text": "4 Layer PCB Fabrication",
+   "src": "pcb-fabrication"
+  },
+  {
+   "text": "20x55\", 20x58\", 23x55\", 23x58\", Mylar Stencil: 18\"x18\"",
+   "src": "pcb-stencil"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "Compliance with RoHS and REACH standards",
+   "src": "component-sourcing"
+  },
+  {
+   "text": "Leaded & Lead-Free (RoHS)",
+   "src": "electronic-manufacturing-services-india"
+  },
+  {
+   "text": "Material: FR4, Metal Core, Flex, Rogers, PTFE Teflon",
+   "src": "electronic-manufacturing-services-india"
+  },
+  {
+   "text": "Lead-free (RoHS Compliant)",
+   "src": "pcb-assembly"
+  }
+ ]
+}

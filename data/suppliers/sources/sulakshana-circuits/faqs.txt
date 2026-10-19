@@ -1,0 +1,167 @@
+SOURCE: https://sclpcb.com/faqs/
+FETCHED: 2026-10-18
+
+FAQ's - PCB Manufacturing FAQs | Capability & Quality | SCLPCBs
+Frequently Asked Questions about SCLPCB (FAQ)
+Everything you need to know about Sulakshana Circuits' PCB manufacturing capabilities, quality standards, materials, and delivery process. Can't find your answer?
+Contact our team
+directly.
+About SCLPCB
+What is SCLPCB and what services do they offer?
++
+SCLPCB (Sulakshana Circuits Limited) is a
+PCB manufacturer in Hyderabad, India
+, established in 1988 with Canadian collaboration. We specialize in
+quick-turn double-sided and multi-layer PCB fabrication
+, offering end-to-end prototype and production PCB manufacturing for automotive, industrial, defence, telecom, railway, and space electronics customers.
+Our services span the full PCB lifecycle —
+design-for-manufacturability (DFM) review
+, fabrication, 100% electrical testing, and on-time delivery — so customers get a single accountable partner instead of coordinating multiple vendors. See our full range on the
+page.
+Where is SCLPCB located, and what advantage does that give customers?
++
+SCLPCB is based at Plot No. 36 & 37, ANRICH Industrial Estate, IDA Bollaram, Hyderabad, Telangana — a hub for India's electronics, defence, and aerospace manufacturing. Our proximity to Hyderabad International Airport keeps logistics fast for both domestic dispatch and international shipments.
+This positioning also puts us close to major automotive and defence OEMs already sourcing PCBs from us, which shortens the feedback loop during prototype iterations. Get directions on our
+Contact page
+What is SCLPCB's technical collaboration background?
++
+SCLPCB was founded in 1988 by Canadians of Indian origin, with technical collaboration from Lazer-Tech (Canada). That partnership brought international PCB fabrication know-how to India at a time when the domestic industry was still nascent, and it shaped the process discipline we still follow today.
+Read more about our founding and milestones on the
+page.
+What does SCLPCB's 30+ years of experience mean for customers?
++
+Over three decades in PCB manufacturing means our team has already seen most of the failure modes — plating voids, delamination, drill breakout, registration drift — and builds process checks that catch them before they reach your board. New customers benefit from that accumulated troubleshooting knowledge from their very first order, not after a few costly iterations.
+It also means stable supplier relationships and predictable material lead times, which directly protects your production schedule.
+How does SCLPCB maintain ethical standards in its operations?
++
+SCLPCB follows strict ethical standards across procurement, environmental practice, and customer relations — from sourcing raw materials only through verified, quality-conscious suppliers to being transparent with customers about capability limits and lead times rather than over-promising.
+Can I visit SCLPCB's manufacturing facility?
++
+Yes. We welcome customer visits to our Hyderabad facility to meet the team, audit our processes, and see fabrication and testing equipment firsthand — many of our defence and automotive clients do this as part of vendor qualification.
+to schedule a visit.
+Manufacturing Capabilities
+What types and layer counts of PCBs does SCLPCB manufacture?
++
+We manufacture single-sided, double-sided, and multi-layer PCBs from
+1 up to 8 layers
+. This range covers everything from simple control boards to dense multi-layer boards used in automotive ECUs and defence systems, giving customers flexibility as their designs scale in complexity.
+What are the minimum drill hole and line/space capabilities?
++
+Our CNC drills reliably achieve minimum drill holes of
+0.20 mm (8 mil)
+, and we hold a minimum line/space of
+0.152/0.152 mm (6 mil)
+. These specs support fine-pitch component placement and high-density routing without compromising yield.
+What is the minimum annular ring SCLPCB can achieve?
++
+SCLPCB achieves a minimum annular ring of
+0.10 mm (4 mil)
+, in line with IPC Class 2 requirements for compact, high-density designs. If you're unsure what annular ring your design needs, our team can review your via and pad structure during DFM.
+What copper weights are available?
++
+We offer base copper thicknesses from
+17 µm (1/2 oz) to 105 µm (3 oz)
+. Heavier copper weights are typically specified for power electronics boards that need to carry higher current without excessive trace heating — our team can help you select the right weight for your current-carrying requirements.
+What laminate thicknesses does SCLPCB offer?
++
+We offer laminate thicknesses from
+0.5 mm to 3.2 mm
+, allowing us to match board rigidity and thermal behavior to your enclosure and application requirements.
+What is the tolerance on V-scoring web thickness?
++
+We hold a web thickness tolerance of
+±0.075 mm (3 mil)
+on V-scoring, ensuring boards separate cleanly from a panel during assembly without cracking traces near the panel edge.
+Can SCLPCB handle complex shapes, routing, and fine-pitch BGAs?
++
+Yes. Our Posalux (Switzerland) and Pluritec (Italy) CNC drills and routers cut precise, complex board outlines, and our fabrication process supports fine-pitch BGAs and high-density Double-Sided/Double-Density (DS/DD) SMD layouts — critical for compact modern designs where component pitch keeps shrinking.
+Can SCLPCB handle quick-turn prototypes as well as production volumes?
++
+Yes — quick-turn double-sided and multi-layer prototyping is a core strength, backed by spare equipment capacity so a rush prototype run doesn't disrupt scheduled production jobs. Once your design is validated, we scale the same process into high-volume production without re-qualifying tooling.
+What is SCLPCB's current production capacity?
++
+Following a multi-year growth plan, SCLPCB has doubled its production capacity and continues to add equipment. See our current machine list on the
+page.
+Materials & Surface Finishes
+What laminate materials are available?
++
+We stock standard
+FR4 (Tg 135 and Tg 170)
+for general applications, plus
+RT/duroid
+and
+Teflon-base copper
+for high-frequency RF designs. Tg 170 is typically recommended for boards facing higher operating temperatures or lead-free reflow cycles — our team can advise on the right grade for your application.
+What surface finishes does SCLPCB offer, and which one should I choose?
++
+We offer standard HASL, RoHS-compliant Lead-free HASL, Electrolytic Gold over Nickel (0.5–1.0 µm gold over 2–5 µm nickel), ENIG (Electroless Nickel Immersion Gold), and Peelable Solder Mask.
+HASL suits general-purpose boards on a budget; ENIG gives a flatter surface for fine-pitch SMT and better shelf life; Electrolytic Gold is preferred for edge connectors and gold-finger contacts. Tell us your assembly process and component mix and we'll recommend the right finish.
+Does SCLPCB offer lead-free (RoHS) PCB manufacturing?
++
+Yes. We run dedicated CEMCO (UK) Hot Air Leveling machines for RoHS-compliant lead-free finishing, separate from our tin-lead line, so there's no cross-contamination risk between lead and lead-free processes.
+What solder mask colors and finishes are available?
++
+We offer solder mask in green, white, blue, black, and red, in both glossy and matte finishes — matte is often preferred where optical inspection or AOI systems need reduced glare.
+What is Peelable Solder Mask used for?
++
+Peelable Solder Mask temporarily protects specific board areas — such as gold fingers or test pads — during hand soldering of temperature-sensitive components, and is simply peeled off afterward. It's especially useful for boards with mixed SMT/through-hole assembly stages.
+Does SCLPCB support specialized applications like high-frequency RF designs?
++
+Yes — for high-frequency applications we work with RT/duroid laminates, and for thermally demanding designs we help select laminate and copper weight combinations suited to the heat load. Share your application details and our DFM team will recommend a material stack.
+Quality, Testing & Certifications
+What certifications and quality standards does SCLPCB hold?
++
+SCLPCB is
+ISO 9001:2015 certified
+and
+UL approved
+, and holds C-DOT, CACT, LCSO, RDSO, JSS, and other major Indian government approvals. Our boards conform to IPC-A-600, UL 796, JSS 52300, and PERFAG standards — the combination that lets us supply regulated sectors like defence and railways.
+What does ISO 9001:2015 certification mean in practice?
++
+It means our quality management system is independently audited against a globally recognized standard — documented process controls, traceability, and corrective-action procedures — rather than quality being dependent on any one individual's judgment on the shop floor.
+How does SCLPCB ensure consistently high-quality PCBs?
++
+Quality comes from combining premium imported raw materials, modern imported capital equipment, experienced managers overseeing each production stage, and skilled operators — with
+100% electrical testing
+on every board before shipment, not sample-based checking.
+How does SCLPCB test complex PCBs, and what equipment is used?
++
+Every complex board is tested on our ATG (Germany) 3010 double-sided, double-density Bare Board Tester (BBT), which checks for shorts, opens, and impedance issues before a board ever leaves the facility. Prototype and low-volume boards are additionally verified on our Microcraft (Japan) Emma E8L6151 flying probe tester — 8 probes, testing up to 10,000 points per minute — which doesn't require a dedicated test fixture, so it's economical even for one-off prototype runs.
+How does SCLPCB ensure consistency in high-volume plating?
++
+Our fully automated plating line keeps plating thickness and adhesion consistent across a production run — removing the batch-to-batch variation you get with manual plating tanks, which directly affects solderability and long-term reliability.
+What advanced equipment does SCLPCB use?
++
+Our line includes Microcraft (Japan) 8-head flying probe testers, a fully automated plating line, CEMCO (UK) Hot Air Leveling machines for both tin-lead and RoHS lead-free, Posalux (Switzerland) and Pluritec (Italy) CNC drills/routers, and ATG (Germany) Bare Board Testers — all imported from the USA, Europe, and Japan. Full details are on our
+page.
+How does SCLPCB manage environmental responsibility in production?
++
+We treat and re-use most discharged process water through dedicated effluent treatment facilities, and all solid waste is handled and disposed of per regulatory procedure — an important consideration for customers with their own ESG/sustainability sourcing requirements.
+Industries & Applications
+What industries does SCLPCB serve?
++
+We supply automotive electronics, industrial controls, railways, telecommunications, defence, aerospace, space electronics, power electronics, and mobile electronics customers. Our certifications (RDSO, JSS, UL) are specifically why defence and railway customers can qualify us as a vendor, and our automotive customers value the same discipline for their own quality audits.
+Can SCLPCB supply high-reliability PCBs for defence and aerospace?
++
+Yes — this is one of our core segments. Our RDSO, JSS 52300, and government approvals exist specifically to serve defence and aerospace procurement requirements, and our quality systems are built around the stricter tolerances these applications demand.
+Where does SCLPCB source its raw materials from?
++
+We import laminates, copper foil, and chemicals from established, quality-conscious suppliers in Taiwan, Singapore, the UK, and China — chosen for consistent material specifications batch to batch, since raw material variability is one of the most common root causes of PCB reliability issues.
+Delivery, Cost & Working With Us
+How does SCLPCB ensure on-time delivery?
++
+We maintain spare equipment capacity, healthy inventories of spare parts and raw materials, and an experienced in-house maintenance team, so an unplanned equipment issue doesn't cascade into a missed delivery date. Customers consistently rate our delivery performance as "Excellent."
+How does SCLPCB help reduce overall PCB costs, not just unit price?
++
+Cost reduction happens mainly through
+Design for Manufacturability (DFM) review
+before production starts — catching issues like tight tolerances, drill-to-copper spacing, or unnecessary layer counts that would otherwise cause scrap, re-spins, or assembly-line rework. That upfront review typically saves more than any per-board price negotiation would.
+What does SCLPCB's DFM (Design for Manufacturability) support actually involve?
++
+Before your board goes into production, our team reviews your Gerbers against our process capabilities — checking annular ring, trace/space, drill sizes, and copper balance — and flags anything likely to cause yield loss, so problems are caught on paper instead of in a failed batch.
+What makes SCLPCB a reliable long-term PCB partner rather than a one-off supplier?
++
+Many of our automotive and defence customers have worked with us for years, not because of a single order but because our process anticipates problems before they occur — from material sourcing through DFM to 100% testing. That consistency in quality, delivery timelines, and cost is what turns a first order into a long-term relationship. Ready to start?
+Place an order
+or
+talk to our team

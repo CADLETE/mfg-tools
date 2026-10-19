@@ -1,0 +1,230 @@
+{
+ "supplier": {
+  "id": "platinum-electronics",
+  "name": "Platinum Electronics",
+  "basis": "extracted",
+  "website": "https://platinumelectronics.github.io/Platinum-Electronics",
+  "comment": null,
+  "sources": {
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b7e7a967334763a798f6059658319d2882097a6d2fb60275d3b219ee9dd0b053",
+    "status": 200,
+    "textLines": 93,
+    "url": "https://platinumelectronics.github.io/Platinum-Electronics/"
+   },
+   "platinum-electronics-double-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c8d35ab085939091021b49ee4cb13c2b559a67bc6f4c9a4965361c3ac843930d",
+    "status": 200,
+    "textLines": 28,
+    "url": "https://platinumelectronics.github.io/Platinum-Electronics/double.html"
+   },
+   "platinum-electronics-led-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cd836febc4c113366e614b5dc8c0cd65a8a72b4f2ed995a31f3e27762539dfb4",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://platinumelectronics.github.io/Platinum-Electronics/led.html"
+   },
+   "platinum-electronics-pc-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fdbf941ac75be06a5180ad58408ea42d16ccb7b9d143bff041160653d1edb4c0",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://platinumelectronics.github.io/Platinum-Electronics/pc.html"
+   },
+   "platinum-electronics-pcb-circuit-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "336794a36d0287687f43c4b0dbf30a4879960096875f324e44a65d7c15bb710d",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://platinumelectronics.github.io/Platinum-Electronics/pcb-circuit.html"
+   },
+   "platinum-electronics-pcb-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1f81d42cbc194fdeb28977d5115f5c6afd1f04988a59b03530ffdc5e181530d8",
+    "status": 200,
+    "textLines": 21,
+    "url": "https://platinumelectronics.github.io/Platinum-Electronics/pcb.html"
+   },
+   "platinum-electronics-pth-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fd9dbd82707569a3311bfb0b02776455a9c3f46676f2a19a7bb1b0726ade521b",
+    "status": 200,
+    "textLines": 19,
+    "url": "https://platinumelectronics.github.io/Platinum-Electronics/pth.html"
+   },
+   "platinum-electronics-single-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "301f1e94be3e999a2c5607d5a3a75d7d4a550da10105e906e4fceed8ddae9aeb",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://platinumelectronics.github.io/Platinum-Electronics/single.html"
+   },
+   "platinum-electronics-singlesided-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fb814fe0ab5cf04a54ec1652e4932ad9fc01c79ceed151c453303e9c10a81c73",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://platinumelectronics.github.io/Platinum-Electronics/singlesided.html"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-029": [
+   "Lead-free process (SAC305 or similar)"
+  ],
+  "CO-021": [
+   "RoHS compliant process"
+  ],
+  "FAB-001": 1,
+  "FAB-002": 24,
+  "FAB-005": [
+   "Aluminium metal core PCB (MCPCB)"
+  ],
+  "FAB-017": [
+   "0.4 mm",
+   "0.6 mm",
+   "0.8 mm",
+   "1.2 mm",
+   "1.6 mm"
+  ],
+  "FAB-024": [
+   "Carbon ink / carbon contacts"
+  ],
+  "FAB-026": 0.127,
+  "FAB-027": 0.127,
+  "FAB-055": [
+   "ENIG (immersion gold)"
+  ]
+ },
+ "detail": {
+  "ASM-029": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Immersion Gold is a PCB surface finish that provides a durable, lead-free, and solderable surface."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "ROHS PCBs"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "We provide quality multi-layered printed circuit boards ranging from 1 to 24 layers as per our client’s requirement."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "We provide quality multi-layered printed circuit boards ranging from 1 to 24 layers as per our client’s requirement."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Aluminium PCB Board"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-017": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "platinum-electronics-pth-html",
+     "quote": "ROW: Board Thickness | 0.4mm"
+    },
+    {
+     "src": "platinum-electronics-pth-html",
+     "quote": "ROW: Board Thickness | 0.6mm"
+    },
+    {
+     "src": "platinum-electronics-pc-html",
+     "quote": "ROW: Board Thickness | 0.8 mm"
+    },
+    {
+     "src": "platinum-electronics-double-html",
+     "quote": "ROW: Board Thickness | 1.2mm"
+    },
+    {
+     "src": "platinum-electronics-double-html",
+     "quote": "ROW: Board Thickness | 1.6mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "PCB with Carbon Printing"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-026": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "platinum-electronics-double-html",
+     "quote": "ROW: Width Spacing | 5/5 mils"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-027": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "platinum-electronics-double-html",
+     "quote": "ROW: Width Spacing | 5/5 mils"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "ENIG Finish PCBs"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

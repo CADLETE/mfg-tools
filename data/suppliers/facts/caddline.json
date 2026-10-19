@@ -1,0 +1,42 @@
+{
+ "rows": [
+  {
+   "label": "Film Thickness",
+   "value": "4 mil / 5 mil",
+   "src": "general-8",
+   "line": "Film Thickness: 4 mil / 5 mil"
+  },
+  {
+   "label": "Plotting Resolution",
+   "value": "Up to 25,000 dpi",
+   "src": "general-8",
+   "line": "Plotting Resolution: Up to 25,000 dpi"
+  },
+  {
+   "label": "Alignment Accuracy",
+   "value": "±10 microns",
+   "src": "general-8",
+   "line": "Alignment Accuracy: ±10 microns"
+  }
+ ],
+ "statements": [
+  {
+   "text": "The design image is transferred onto a 4 mil or 5 mil thickness film using a photo plotter.",
+   "src": "general-8"
+  },
+  {
+   "text": "Multilayer Upto 12 Layers",
+   "src": "home"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "##### Reach Us:",
+   "src": "contact-us"
+  },
+  {
+   "text": "Separate processes for leaded or RoHS-compliant assemblies.",
+   "src": "general-3"
+  }
+ ]
+}

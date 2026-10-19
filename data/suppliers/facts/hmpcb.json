@@ -1,0 +1,22 @@
+{
+ "rows": [],
+ "statements": [
+  {
+   "text": "​MAX. BOARD SIZE 560 mm X 1200 mm",
+   "src": "materials"
+  },
+  {
+   "text": "MIN. DRILL HOLE 0.3 mm",
+   "src": "materials"
+  },
+  {
+   "text": "MIN. TRACK WIDTH 0.15 mm OR 6 mil",
+   "src": "materials"
+  },
+  {
+   "text": "MIN. TRACK SPACING 0.15 mm OR 6 mil",
+   "src": "materials"
+  }
+ ],
+ "equipment": []
+}

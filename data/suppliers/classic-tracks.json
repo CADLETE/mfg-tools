@@ -1,0 +1,141 @@
+{
+ "supplier": {
+  "id": "classic-tracks",
+  "name": "Classic Tracks",
+  "basis": "extracted",
+  "website": "https://www.classictracks.in",
+  "comment": null,
+  "sources": {
+   "contact-us-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d5876743f8789590f02ba16572a2c11924f6cf65e09af4156611fa79745deb29",
+    "status": 200,
+    "textLines": 39,
+    "url": "http://www.classictracks.in/contact-us.html"
+   },
+   "glass-epoxy-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e7ffeed1f944b9f1c1f318cd0554929a1f849cd2405e6319db12eb555945ac9c",
+    "status": 200,
+    "textLines": 45,
+    "url": "http://www.classictracks.in/glass-epoxy.html"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "98abdeaa239761746099be15afbd23bb076986d7087ba95752177127f3c8684b",
+    "status": 200,
+    "textLines": 56,
+    "url": "http://www.classictracks.in/metal-core-pcb.html"
+   },
+   "pth-pcb-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "409defb527a1a2880f03c3e398dc46db29d7bb2a82cd95af47a6d401474c1e5c",
+    "status": 200,
+    "textLines": 47,
+    "url": "http://www.classictracks.in/pth-pcb.html"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "CO-021": [
+   "UL certified PCB (UL file number in Notes)",
+   "RoHS compliant process"
+  ],
+  "FAB-001": 1,
+  "FAB-005": [
+   "Aluminium metal core PCB (MCPCB)"
+  ],
+  "FAB-015": 0.6,
+  "FAB-016": 3.2,
+  "FAB-017": [
+   "0.6 mm",
+   "3.2 mm"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pth-pcb-html",
+     "quote": "This makes the double sided PTH PCB a much more physically robust item."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pth-pcb-html",
+     "quote": "UL listed."
+    },
+    {
+     "src": "pth-pcb-html",
+     "quote": "RoHS compliant."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "contact-us-html",
+     "quote": "SINGLE SIDED PCB"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "contact-us-html",
+     "quote": "Metal Core PCB"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "glass-epoxy-html",
+     "quote": "FR2 / FR3 / FR4 grade copper clad laminates thickness ranging from 0.6mm to 3.2mm with copper thickness of 18/35/70 microns."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "glass-epoxy-html",
+     "quote": "FR2 / FR3 / FR4 grade copper clad laminates thickness ranging from 0.6mm to 3.2mm with copper thickness of 18/35/70 microns."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-017": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "glass-epoxy-html",
+     "quote": "FR2 / FR3 / FR4 grade copper clad laminates thickness ranging from 0.6mm to 3.2mm with copper thickness of 18/35/70 microns."
+    },
+    {
+     "src": "glass-epoxy-html",
+     "quote": "/ FR4 grade copper clad laminates thickness ranging from 0.6mm to 3.2mm with copper thickness of 18/35/70 microns."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

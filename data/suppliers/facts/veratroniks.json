@@ -1,0 +1,63 @@
+{
+ "rows": [
+  {
+   "label": "AC Input",
+   "value": "230 V AC,",
+   "src": "products-htm",
+   "line": "AC Input : 230 V AC,"
+  },
+  {
+   "label": "DC Output",
+   "value": "5V, 0.5A, +12V, 1A, -12 V,..",
+   "src": "products-htm",
+   "line": "DC Output: 5V, 0.5A, +12V, 1A, -12 V,.."
+  },
+  {
+   "label": "AC INPUT",
+   "value": "230 V AC",
+   "src": "products-htm",
+   "line": "AC INPUT : 230 V AC"
+  },
+  {
+   "label": "DC OUTPUT",
+   "value": "5V, 0.5A , +12V, 1A, -12 V,250 mA , -15V,150mA",
+   "src": "products-htm",
+   "line": "DC OUTPUT: 5V, 0.5A , +12V, 1A, -12 V,250 mA , -15V,150mA"
+  }
+ ],
+ "statements": [
+  {
+   "text": "Supply of High resolution Laser Photo Plot films of 7 mil thickness for PCB designs and contact film",
+   "src": "ourservices-htm"
+  },
+  {
+   "text": "16 X 2 LCD with Back light",
+   "src": "products-htm"
+  },
+  {
+   "text": "4 x 3 membrane keypad for programming",
+   "src": "products-htm"
+  },
+  {
+   "text": "1 C/O of 6 A Contact rating each,",
+   "src": "products-htm"
+  },
+  {
+   "text": "1 C/O of 6 A Contact rating each",
+   "src": "products-htm"
+  },
+  {
+   "text": "Display 24 Hrs. Data split into as..",
+   "src": "products-htm"
+  },
+  {
+   "text": "Display 24 Hrs. Data split into 3 shifts",
+   "src": "products-htm"
+  },
+  {
+   "text": "Small display (1\") - 4 nos. to give day's total and previous 3 shifts data",
+   "src": "products-htm"
+  }
+ ],
+ "equipment": []
+}

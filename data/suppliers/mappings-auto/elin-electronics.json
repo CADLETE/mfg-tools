@@ -1,0 +1,167 @@
+{
+ "supplier": "elin-electronics",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 123 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "assembly-belts",
+     "quote": "Electronics Manufacturing Services"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "BGA assembly"
+   ],
+   "evidence": [
+    {
+     "src": "electronics-manufacturing-services",
+     "quote": "Our plant is equipped with the most modern state-of-the-art SMT Lines,"
+    },
+    {
+     "src": "electronics-manufacturing-services",
+     "quote": "• BGA Rework Station"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-016",
+   "selected": [
+    "PoP (package on package) / CSP / WLCSP"
+   ],
+   "evidence": [
+    {
+     "src": "product-category-kitchen-appliances-pop-up-toaster",
+     "quote": "Pop up toaster Archives - Elin Electronics Ltd"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-026",
+   "value": "panasonic-npmw2(m1+m2),",
+   "evidence": [
+    {
+     "src": "electronics-manufacturing-services",
+     "quote": "• 10 SMT Lines with 600,000 CPH capacity [PANASONIC-NPMW2(M1+M2),"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "BGA rework and reballing",
+    "Serial number / label marking",
+    "Box build / enclosure and cable harness integration"
+   ],
+   "evidence": [
+    {
+     "src": "electronics-manufacturing-services",
+     "quote": "• BGA Rework Station"
+    },
+    {
+     "src": "benefits-of-using-air-motors-in-food-beverage-industries",
+     "quote": "Labeling and packaging machines"
+    },
+    {
+     "src": "how-air-motors-improve-safety-in-hazardous-work-environments",
+     "quote": "Using air motors can reduce the need for explosion-proof electrical enclosures, grounding systems, or costly insulation."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-004",
+   "value": 1969,
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Elin was established in 1969 at DELHI / NCR."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "ISO 9001",
+    "IATF 16949 (automotive)",
+    "ISO 14001 (environment)",
+    "REACH compliant"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "ISO 9001, ISO 14001 & IATF 16949"
+    },
+    {
+     "src": "contact-us",
+     "quote": "Reach out and discover the quality of products you deserve."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-096",
+   "selected": [
+    "IATF 16949"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "ISO 9001, ISO 14001 & IATF 16949"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Automated optical inspection (AOI)",
+    "2D X-ray inspection"
+   ],
+   "evidence": [
+    {
+     "src": "electronics-manufacturing-services",
+     "quote": "• AOI Station"
+    },
+    {
+     "src": "electronics-manufacturing-services",
+     "quote": "• x-Ray Testing [XAVIS:XSCAN-AIOOR]"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-003",
+   "selected": [
+    "Serial number traceability for every board"
+   ],
+   "evidence": [
+    {
+     "src": "product-infrared-vein-finder",
+     "quote": "at every production stage, Elin guarantees superior quality, traceability, and compliance with global medical standards."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

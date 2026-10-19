@@ -1,0 +1,260 @@
+{
+ "supplier": {
+  "id": "pcb-scientist",
+  "name": "PCB Scientist",
+  "basis": "extracted",
+  "website": "https://www.pcbscientist.com",
+  "comment": null,
+  "sources": {
+   "about-aspx": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "732efc6a609bb8d3f49191b93529a8c810cbace78631fc43bb55c9f51730b947",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://pcbscientist.com/about.aspx"
+   },
+   "blogs-complete-pcb-design-process-from-idea-to-manufacturing-aspx": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5d50b12a7372c65d4a5f187b20fcd2217b9f66d1f5c96abfcf6e986ce0b8fa50",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://pcbscientist.com/blogs/complete-pcb-design-process-from-idea-to-manufacturing.aspx"
+   },
+   "blogs-default-aspx": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8015f2328641fdeeac524b3f2d485b7c8d4f0ff6026bf1879ba05f99919e0b32",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://pcbscientist.com/blogs/default.aspx"
+   },
+   "blogs-importance-of-multi-layer-pcb-design-in-modern-electronics-aspx": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "595cd60180506008741316f9e77516609c590b2cc10fbd443f46e45fc1b0a4da",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://pcbscientist.com/blogs/importance-of-multi-layer-pcb-design-in-modern-electronics.aspx"
+   },
+   "blogs-pcb-designing-what-is-pcb-designing-types-process-software-and-b": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a621172c6541076b8e989a878373664b0e133e1d1b944a70b3785751d26b5c1d",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://pcbscientist.com/blogs/pcb-designing-what-is-pcb-designing-types-process-software-and-best-practices.aspx"
+   },
+   "blogs-pcb-fabrication-vs-pcb-assembly-understanding-the-difference-asp": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "887b8b585b308ed920c4d8aacc97ea6a496fd8be6a936b10f6ab9331c154c2f8",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://pcbscientist.com/blogs/pcb-fabrication-vs-pcb-assembly-understanding-the-difference.aspx"
+   },
+   "contact-aspx": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "313f84484c7fcf2f0d3b85df9577602e91929035f84a8191ee644cd7e7539320",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://pcbscientist.com/contact.aspx"
+   },
+   "electronic-design-services-aspx": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "83d55663615b384537a0395cbaf155a01b5c64ab424cf4cdcea9e23cf2db420b",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://pcbscientist.com/electronic-design-services.aspx"
+   },
+   "electronics-components-services-aspx": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "467fcc0d72182ad6060524f625721f71318d61bc3ab072ecac75bc5c07b78e0a",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://pcbscientist.com/electronics-components-services.aspx"
+   },
+   "electronics-measurements-instruments-aspx": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "15d7d5e535439a947f1cc1b86e5c2c3947085a9d8eef354e2dfe358677fb5929",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://pcbscientist.com/electronics-measurements-instruments.aspx"
+   },
+   "electronics-reverse-engineering-services-aspx": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0672f223eae51c0fd4961066522a898799befb79135e724966366d8c19860214",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://pcbscientist.com/electronics-reverse-engineering-services.aspx"
+   },
+   "embedded-system-design-hardware-software-services-aspx": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "83911078a748b9696350fed037d576876184be35466d5cad7e333637de77d8d4",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://pcbscientist.com/embedded-system-design-hardware-software-services.aspx"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "57d2131f867a34b76412e58a76a0c5075bfe33d792f507d5561d8a6611773b35",
+    "status": 200,
+    "textLines": 30,
+    "url": "https://pcbscientist.com/blogs/common-mistakes-in-pcb-designing-and-their-solutions.aspx"
+   },
+   "pcb-assembly-price-calculator-aspx": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a4114bf12995c534ca0b5ecb9e556b7767de6caca079227a97351d6c2b7e68ac",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://pcbscientist.com/pcb-assembly-price-calculator.aspx"
+   },
+   "pcb-assembly-services-aspx": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3aa8b54529948dc672d757d75649393bdb19c8c7b06f9596600f326aefbe58af",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://pcbscientist.com/pcb-assembly-services.aspx"
+   },
+   "pcb-design-price-calculator-aspx": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "52fbdae831e90363a8a9f1c9cdf93134200445a1faf1925f81330e9073752728",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://pcbscientist.com/pcb-design-price-calculator.aspx"
+   },
+   "pcb-design-services-aspx": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f4fa243d8ef89bcac847f60b7cd61c72ca2278f1c30e7945edaa48fd9aa3998c",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://pcbscientist.com/pcb-design-services.aspx"
+   },
+   "pcb-fabrication-price-calculator-aspx": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "167f6539bebce6c5f09203c25b8fb58e7de71aa9d1213fe0eb4457e905fceb37",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://pcbscientist.com/pcb-fabrication-price-calculator.aspx"
+   },
+   "pcb-fabrication-services-aspx": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3eaa7eabca8014add872c726b45dbc55414020ced9dc958b98fb99c4f923eae0",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://pcbscientist.com/pcb-fabrication-services.aspx"
+   },
+   "pcb-repair-services-aspx": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c3fb170c6acb2fb670474b916571e1b0c20327d971055ec8f65fde8c67a7908e",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://pcbscientist.com/pcb-repair-services.aspx"
+   },
+   "projects-aspx": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f5311b5c307c27e4425730eba852c3ba13ac4063dc56a9ba9b2fd4266485c12a",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://pcbscientist.com/projects.aspx"
+   },
+   "services-aspx": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "4ce13a6423586e8faac283758c8977968ba183b6b18f892939504cb121329746",
+    "status": 200,
+    "textLines": 146,
+    "url": "https://pcbscientist.com/services.aspx"
+   },
+   "team-aspx": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fdb86a9ad0642ba60732091840fd99c143ab91bb92975900680968322e8e151b",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://pcbscientist.com/team.aspx"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided"
+  ],
+  "FAB-005": [
+   "Rogers / PTFE high-frequency laminates",
+   "Aluminium metal core PCB (MCPCB)",
+   "Polyimide flex PCB"
+  ],
+  "FAB-050": [
+   "Laser microvias"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-assembly-price-calculator-aspx",
+     "quote": "PCB Assembly Price Calculator - PCBScientist"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services-aspx",
+     "quote": "low-volume high-mix assembly, high-volume assembly, and mixed SMT & Thru-hole technology."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services-aspx",
+     "quote": "in high-speed, multi-layer digital PCB designs, high-frequency RF/Microwave PCB designs, ultra-low EMI designs, DDR memory designs, and printed"
+    },
+    {
+     "src": "services-aspx",
+     "quote": "We offer standard PCB, prototype PCB, aluminum PCB, LED PCB, HDI PCB, flexible PCB, and stencil services for various"
+    },
+    {
+     "src": "services-aspx",
+     "quote": "We offer standard PCB, prototype PCB, aluminum PCB, LED PCB, HDI PCB, flexible PCB, and stencil services for various applications."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-050": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services-aspx",
+     "quote": "We offer standard PCB, prototype PCB, aluminum PCB, LED PCB, HDI PCB, flexible PCB, and stencil services for various applications."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

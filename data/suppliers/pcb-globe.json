@@ -1,0 +1,422 @@
+{
+ "supplier": {
+  "id": "pcb-globe",
+  "name": "PCB Globe (India) Pvt Ltd",
+  "basis": "extracted",
+  "website": "https://pcbglobe.com",
+  "comment": null,
+  "sources": {
+   "about": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a920d4fbbe3adc393302d84b188f9e0b12bbedb162a6c347421395acce1d4036",
+    "status": 200,
+    "textLines": 123,
+    "url": "https://www.pcbglobe.com/about"
+   },
+   "blog-choosing-the-best-pcb-manufacturer-in-india-a-2026-guide-for-hard": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "801a9f6d01fa4084688966a46c79ba61a8d2af6f7dc78c9a3b4bb3ac7334efda",
+    "status": 200,
+    "textLines": 29,
+    "url": "https://www.pcbglobe.com/blog/choosing-the-best-pcb-manufacturer-in-india-a-2026-guide-for-hardware-innovators"
+   },
+   "blog": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e512c80ebc40ec5bb57ae017a831e1a80fceb0a88f729c6fb12e3a3b5ce95b58",
+    "status": 200,
+    "textLines": 29,
+    "url": "https://www.pcbglobe.com/blog"
+   },
+   "components": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9ef71893cdd1fa87b5160173874a994967f1a7fc983d3c09d7f64b190d352aa0",
+    "status": 200,
+    "textLines": 81,
+    "url": "https://www.pcbglobe.com/components"
+   },
+   "contact": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e784e19e49c45eee097805451daabd83e38a49c04c8395fefce4ca7c304af3d2",
+    "status": 200,
+    "textLines": 36,
+    "url": "https://www.pcbglobe.com/contact"
+   },
+   "double-sided-prototype-pcb-manufacturing-gujrat": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5dee1367f8fd7775a40e3603e392a4d457b8039e8f90cd12f6c6a4021bedea97",
+    "status": 200,
+    "textLines": 102,
+    "url": "https://www.pcbglobe.com/double-sided-prototype-pcb-manufacturing-gujrat"
+   },
+   "double-sided-prototype-pcb-manufacturing-pune": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9957af6db13326b29645b66b66ba7a7dcd5773a68a6496639a62a1f276cb2f12",
+    "status": 200,
+    "textLines": 89,
+    "url": "https://www.pcbglobe.com/double-sided-prototype-pcb-manufacturing-pune"
+   },
+   "double-sided-prototype-pcb-manufacturing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1fef832872b0023dc28ebefb02bbffb96ba629a788a70de21959bc0d25e139ae",
+    "status": 200,
+    "textLines": 101,
+    "url": "https://www.pcbglobe.com/double-sided-prototype-pcb-manufacturing"
+   },
+   "faq": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9123b730c85eaf42050b02d787eb0396c6a2e938204ba38c3756f9f243b5abb8",
+    "status": 200,
+    "textLines": 297,
+    "url": "https://www.pcbglobe.com/faq"
+   },
+   "flex-pcb-manufacturer-in-bangalore": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4baca7a886e5c8ca9fe3f8687d5b2be377a61e892a63634339540f2f800ec168",
+    "status": 200,
+    "textLines": 61,
+    "url": "https://www.pcbglobe.com/flex-pcb-manufacturer-in-bangalore"
+   },
+   "fr4-pcb-manufacturer-in-bangalore": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8e5440b77c7efd28e41310bb58eca5fe582c4c8808bc4a5e450a97bd2de12389",
+    "status": 200,
+    "textLines": 98,
+    "url": "https://www.pcbglobe.com/fr4-pcb-manufacturer-in-bangalore"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "101511eedc56fb37a3f9691cba4e8d82e33d14a79846a83859f56353bdaed2ab",
+    "status": 200,
+    "textLines": 191,
+    "url": "https://www.pcbglobe.com/multilayer-pcb-prototype-fabrication-service-in-bangalore"
+   },
+   "pcb-assembly-services-in-bangalore": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "352d69b94147e140d709cba296c1974d3d40ff9b43831e619650cc57530c8e86",
+    "status": 200,
+    "textLines": 57,
+    "url": "https://www.pcbglobe.com/pcb-assembly-services-in-bangalore"
+   },
+   "pcb-fabrication-services": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b90c2305dc74e11d2ca5e597ee600d6318ee42a51b45d8087e027a17cd41e5d3",
+    "status": 200,
+    "textLines": 93,
+    "url": "https://www.pcbglobe.com/pcb-fabrication-services"
+   },
+   "pcb-prototype-manufacturer-india": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e493945ce085b72304732672d55b647db24c21aff9121da31c6699cfbfa05f9e",
+    "status": 200,
+    "textLines": 100,
+    "url": "https://www.pcbglobe.com/pcb-prototype-manufacturer-india"
+   },
+   "pcb-stencil-manufacturer-in-bangalore": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1e3ef35adf10d3674a886ca18c265915cbfa35849946346a15517bdb3294001e",
+    "status": 200,
+    "textLines": 92,
+    "url": "https://www.pcbglobe.com/pcb-stencil-manufacturer-in-bangalore"
+   },
+   "product-1": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "829591dfbb89f4565528f91a2b6193a58553092faff80ea1445698bfcfc0d3bd",
+    "status": 200,
+    "textLines": 37,
+    "url": "https://www.pcbglobe.com/product/1"
+   },
+   "product-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2027e12c4d2d0e7cbf417f11f95689646d2d3855a3a4da1144d147c52ddd83a3",
+    "status": 200,
+    "textLines": 24,
+    "url": "https://www.pcbglobe.com/product/2"
+   },
+   "product-3": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ffe53308595b3f5ae02117da2e593249b6015509b76b382fa28c705704786622",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://www.pcbglobe.com/product/3"
+   },
+   "product-4": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "69d3b20481307ddacb2b2c56c47be69801ad4df39a9a619aaafd67b226d94dc4",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://www.pcbglobe.com/product/4"
+   },
+   "product-7": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f1e98a29a3bab99e8ea1a07ad746a004e9072e50555f878de5ac030f61c4c04b",
+    "status": 200,
+    "textLines": 32,
+    "url": "https://www.pcbglobe.com/product/7"
+   },
+   "quote": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c2585c457d31f71279a67985bc24d70d5f8ea6d9188e333a25cc109c21eca257",
+    "status": 200,
+    "textLines": 84,
+    "url": "https://www.pcbglobe.com/quote"
+   },
+   "services-pcb-fabrication": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1c487c8ea805e04d3a3b9aa20cf43abb088200ba49d2a86df9852a70c22584b2",
+    "status": 200,
+    "textLines": 75,
+    "url": "https://www.pcbglobe.com/services/pcb-fabrication"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "Through-hole (THT) assembly"
+  ],
+  "CO-021": [
+   "ISO 9001",
+   "REACH compliant"
+  ],
+  "FAB-001": 1,
+  "FAB-002": 32,
+  "FAB-004": [
+   "FR4 high Tg (170 C or above)"
+  ],
+  "FAB-005": [
+   "Rogers / PTFE high-frequency laminates",
+   "Aluminium metal core PCB (MCPCB)",
+   "Polyimide flex PCB"
+  ],
+  "FAB-024": [
+   "Controlled impedance"
+  ],
+  "FAB-026": 0.064,
+  "FAB-027": 0.064,
+  "FAB-034": 0.3,
+  "FAB-050": [
+   "Blind vias",
+   "Buried vias"
+  ],
+  "FAB-082": [
+   "V-score (V-cut) offered",
+   "Break-away rails offered"
+  ],
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)"
+  ],
+  "NRE-012": [
+   "Laser-cut stainless steel stencil"
+  ],
+  "SRC-001": [
+   "Parts from our own in-stock library"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "to support your product development and electronics manufacturing needs."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "faq",
+     "quote": "Does PCB Globe provide SMT stencils in Bangalore?"
+    },
+    {
+     "src": "faq",
+     "quote": "We offer SMT, SMD, Surface Mount, Through Hole and THT PCB assembly, along with rapid, prototype and custom PCB"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "ISO 9001"
+    },
+    {
+     "src": "about",
+     "quote": "Reach out to our PCB experts for personalised"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "including single-sided and double-sided PCBs, prototype boards and custom PCB fabrication."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services-pcb-fabrication",
+     "quote": "Up to 32 Layers"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services-pcb-fabrication",
+     "quote": "High-TG / Rogers / Polyimide"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services-pcb-fabrication",
+     "quote": "High-TG / Rogers / Polyimide"
+    },
+    {
+     "src": "home",
+     "quote": "Metal Core PCBs"
+    },
+    {
+     "src": "faq",
+     "quote": "Flex PCB Manufacturer"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services-pcb-fabrication",
+     "quote": "Controlled Impedance"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-026": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services-pcb-fabrication",
+     "quote": "ROW: Min Trace/Space | 6/6 mil | 4/4 mil | 2.5/2.5 mil"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-027": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services-pcb-fabrication",
+     "quote": "ROW: Min Trace/Space | 6/6 mil | 4/4 mil | 2.5/2.5 mil"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-034": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services-pcb-fabrication",
+     "quote": "ROW: Min Hole Size | 0.3mm | 0.2mm | 0.1mm (Laser)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-050": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services-pcb-fabrication",
+     "quote": "Blind & Buried Vias"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-082": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "quote",
+     "quote": "V-CUT / ROUT"
+    },
+    {
+     "src": "quote",
+     "quote": "Edge Rails"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "fr4-pcb-manufacturer-in-bangalore",
+     "quote": "End-to-end quality assurance and strict electrical testing"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "NRE-012": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "faq",
+     "quote": "Does PCB Globe offer laser cut PCB stencils?"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "components",
+     "quote": "In Stock"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

@@ -1,0 +1,28 @@
+SOURCE: https://www.lioncircuits.com/faq/pcb-fab/why-should-the-minimum-annular-ring-size-be-025-mm-for-through-holes
+FETCHED: 2026-10-18
+
+Minimum angular ring size-Lioncircuits
+News: SuperRush now available for our Make in India service (Standard service). Your boards made and dispacthed in 2 days, starting at just ₹2000*
+Try SuperRush
+Why should the Minimum annular ring size be 0.15 mm for through holes?
+What is an Annular Ring in PCB?
+Vias is a vertical trace in a PCB which brings in electrical communication between the different
+layers of PCB
+. The Annular Ring is the area (area of the copper pad) that surrounds the drilled and finished via.
+The width of the annular ring plays an important role during PCB manufacturing. If the width of the annular ring is not adequate, the drilled holes could touch the boundaries of the pad which is termed as
+‘Tangency’.
+In the extreme scenario, the hole could be beyond the boundary of the pad and is termed as
+‘Breakout’.
+Both terms are a must to avoid factors.
+At Lioncircuits we recommend,
+0.15 mm
+size for Through Holes as you will get sufficient pad for soldering, and the component will be soldered properly.
+Minimum Annular Ring=0.15mm
+Other Categories
+General
+PCB Fabrication
+PCB Assembly
+Component Sourcing
+Order Related
+Pricing and Payment
+Shipment and Delivery

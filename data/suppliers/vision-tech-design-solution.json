@@ -1,0 +1,48 @@
+{
+ "supplier": {
+  "id": "vision-tech-design-solution",
+  "name": "Vision Tech Design Solution",
+  "basis": "extracted",
+  "website": "https://visiontechdesignsolution.com",
+  "comment": null,
+  "sources": {
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "99a13dfb7aabcaa16162b595a370584af3bf7301da9015bca41e05666bbb2922",
+    "status": 200,
+    "textLines": 58,
+    "url": "https://visiontechdesignsolution.com"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "FAB-024": [
+   "Controlled impedance"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "PCB Assembly"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "High-speed board design requires expertise in signal integrity, impedance control, and meticulous routing techniques."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

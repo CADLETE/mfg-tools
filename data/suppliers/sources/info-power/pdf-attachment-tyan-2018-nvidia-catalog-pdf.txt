@@ -1,0 +1,241 @@
+SOURCE: https://www.iptl.in/attachment/TYAN_2018_NVIDIA_catalog.pdf
+FETCHED: 2026-10-18
+
+NVIDIA GPU Supporting Platforms
+| World Class Server Platforms
+Product Catalog 2018 Rev.1
+TYAN’S NVIDIA® TESLA®
+VALIDATED SOLUTIONS
+Fueling your Business with AI and Deep Learning
+AI is transforming every industry by enabling more accurate decisions to be made based on the massive amounts of data
+being collected. TYAN’s GPU server platforms are based on the latest NVIDIA® Tesla® technology and are optimized to
+deliver faster overall performance, greater efficiency, and lower energy and cost per unit of computation for the AI
+revolution. You can embrace an AI-enabled future with TYAN’s leading GPU-accelerated server platforms to add
+economic value to your business.
+| NVIDIA® Tesla® V100/ P100/ P40/ P4 Validated Platforms
+Thunder HX
+FA77-B7119
+| x 10
+| NVIDIA® Tesla® | 4U2S 10-GPU server platform
+| designed for AI/Deep Learning
+| applications
+| Model Number | FA77-B7119
+| Enclosure Form Factor | 4U (30.3" in depth)
+| Supported CPU | (2) Intel® Xeon® Scalable Processor
+| Chipset | Intel® C621 PCH + (2) PLX PEX8796 PCIe switches
+| CPU Interconnect | (2) Intel® UPI 10.4/9.6 GT/s
+| Number of DIMM Slot | 24/ (12+12)
+| Memory Type | Follow latest Intel® Xeon® Scalable Platform DDR4 Memory POR*
+| (max. capacity) | *: Actual memory speed depends on populated CPU models
+| Storage Controller | Intel® C621 PCH (SATA 6Gb/s)
+| RAID Support | RAID 0, 1, 5, 10 (Intel® RSTe)
+| Networking | (2) 10GbE + (1) IPMI
+| (10) double-wide PCIe x16 + (1) single-wide PCIe x16 +
+| PCI Expansion Slots
+| (1) PCIe x16 Tyan Mezz. slots + (2) OCuLink 8x (SFF-8612) connectors for 4x NVMe
+| Power Supply | (3+1) 4,800W RPSU
+| Standard Model | # Storage Bay | # PCIe slots | Networking
+| B7119F77V14HR-2T-N | (14) hot-swap 2.5" | (10) DW PCIe x16 + | (2) 10GBase-T +
+| (SAS/SATA only) | (1) PCIe x16 + | (1) 1000Base-T (IPMI)
+| (1) Storage Mezz.
+| B7119F77V10E4HR-2T-N | (14) hot-swap 2.5" | (10) DW PCIe x16 + | (2) 10GBase-T +
+| (up to 4x NVMe U.2) | (1) PCIe x16 + | (1) 1000Base-T (IPMI)
+| (1) Storage Mezz.
+| NVIDIA® Tesla® V100/ P100/ P4 Validated Platforms
+Thunder HX
+FT48T-B7105
+| Pedestal/4U2S 5-GPU workstation
+| platform designed for GPU
+| accelerated technical computing
+| Model Number | FT48T-B7105
+| Enclosure Form Factor | Pedestal/4U (27.5" in depth)
+| x5
+| Supported CPU | (2) Intel® Xeon® Scalable Processor
+| Chipset | Intel® C621 PCH
+| CPU Interconnect | (2) Intel® UPI 10.4/9.6 GT/s
+| Number of DIMM Slot | 12/ (6+6)
+| NVIDIA® Tesla® | Memory Type | Follow latest Intel® Xeon® Scalable Platform DDR4 Memory POR*
+| (max. capacity) | *: Actual memory speed depends on populated CPU models
+| Storage Controller | Intel® C621 PCH (SATA 6Gb/s)
+| RAID Support | RAID 0, 1, 5, 10 (Intel® RSTe)
+| Networking | (2) 10GbE + (1) IPMI
+| (5) double-wide PCIe x16 + (1) single-wide PCIe x16 +
+| PCI Expansion Slots
+| (2) NVMe M.2 (22110/2280) slots
+| Power Supply | (1+1) 2,000W RPSU
+| Standard Model | # Storage Bay | # PCIe slots | Networking
+| B7105F48TV4HR-2T-N | (4) hot-swap 3.5" | (5) DW PCIe x16 + | (2) 10GBase-T +
+| (6 system fans) | (SAS/SATA only) | (1) PCIe x16 + (2) M.2 | (1) 1000Base-T (IPMI)
+| B7105F48TV4HR-2T-G | (4) hot-swap 3.5" | (5) DW PCIe x16 + | (2) 10GBase-T +
+| (3 system fans) | (SAS/SATA only) | (1) PCIe x16 + (2) M.2 | (1) 1000Base-T (IPMI)
+| B7105F48TV8HR-2T-G | (8) hot-swap 3.5" | (5) DW PCIe x16 + | (2) 10GBase-T +
+| (3 system fans) | (SAS/SATA only) | (1) PCIe x16 + (2) M.2 | (1) 1000Base-T (IPMI)
+| NVIDIA® Tesla® V100/P100/ P40/ M10 Validated Platforms
+Thunder SX
+TN76-B7102
+| 2U2S server platform with
+| x2 | maximum memory support for
+| virtualization applications
+| NVIDIA® Tesla® | Model Number | TN76-B7102
+| Enclosure Form Factor | 2U (30.1" in depth)
+| Supported CPU | (2) Intel® Xeon® Scalable Processor
+| Chipset | Intel® C621 PCH
+| CPU Interconnect | (2) Intel® UPI 10.4/9.6 GT/s
+| Number of DIMM Slot | 24/ (12+12)
+| Memory Type | Follow latest Intel® Xeon® Scalable Platform DDR4 Memory POR*
+| (max. capacity) | *: Actual memory speed depends on populated CPU models
+| Storage Controller | Intel® C621 PCH (SATA 6Gb/s)
+| RAID Support | RAID 0, 1, 5, 10 (Intel® RSTe)
+| Networking | (2) 10GbE + (1) IPMI
+| (3) PCIe x16 (2 support double-width GPU cards) or (6) PCIe x8 (on risers) +
+| PCI Expansion Slots | (2) PCIe x8 + (1) PCIe x8 OCP Mezz. slot + (1) PCIe x8 Storage Mezz. slot +
+| (2) NVMe M.2(2280) slots
+| Power Supply | (1+1) 1,200W RPSU
+| Standard Model | # Storage Bay | # PCIe slots | Networking
+| B7102T76V12HR-2T-N | (12) hot-swap 3.5" | (2) PCIe x16 + | (2) 10GBase-T +
+| (SAS/SATA only) | (4) PCIe x8 + (1) OCP Mezz. + | (1) 1000Base-T (IPMI)
+| (1) Storage Mezz. + (2) M.2
+| B7102T76V12HR-2T-G | (12) hot-swap 3.5" | (2) PCIe x16 + (2) PCIe x8 + | (2) 10GBase-T +
+| (SAS/SATA only) | (1) OCP Mezz. + | (1) 1000Base-T (IPMI)
+| (1) Storage Mezz. + (2) M.2
+| B7102T76V8E4HR-2T-N | (12) hot-swap 3.5" | (2) PCIe x16 + | (2) 10GBase-T +
+| (up to 4x NVMe U.2) | (2) PCIe x8 + (1) OCP Mezz. + | (1) 1000Base-T (IPMI)
+| (1) Storage Mezz. + (2) M.2
+| NVIDIA® Tesla® V100/ P100/ P40/ P4 Validated Platforms
+Thunder HX
+FT77D-B7109
+| x8
+| NVIDIA® Tesla®
+| 4U2S 8-GPU server platform
+| designed for embarrassingly
+| parallel workloads
+| Model Number | FT77D-B7109
+| Enclosure Form Factor | 4U (30.3" in depth)
+| Supported CPU | (2) Intel® Xeon® Scalable Processor
+| Chipset | Intel® C621 PCH + (4) PLX PEX8747 PCIe switches
+| CPU Interconnect | (2) Intel® UPI 10.4/9.6 GT/s
+| Number of DIMM Slot | 24/ (12+12)
+| Memory Type | Follow latest Intel® Xeon® Scalable Platform DDR4 Memory POR*
+| (max. capacity) | *: Actual memory speed depends on populated CPU models
+| Storage Controller | Intel® C621 PCH (SATA 6Gb/s)
+| RAID Support | RAID 0, 1, 5, 10 (Intel® RSTe)
+| Networking | (2) 10GbE + (1) IPMI
+| (8) double-wide PCIe x16 + (1) single-wide PCIe x16 +
+| PCI Expansion Slots
+| (2) PCIe x8 Tyan Mezz. slots
+| Power Supply | (2+1) 3,200W RPSU
+| Standard Model | # Storage Bay | # PCIe slots | Networking
+| B7109F77DV14HR-2T-N | (14) hot-swap 2.5" | (8) DW PCIe x16 + | (2) 10GBase-T +
+| (SAS/SATA only) | (1) PCIe x16 + (2) Tyan Mezz. | (1) 1000Base-T (IPMI)
+| B7109F77DV10E4HR-2T-N | (14) hot-swap 2.5" | (8) DW PCIe x16 + | (2) 10GBase-T +
+| (up to 4x NVMe U.2) | (2) Tyan Mezz. | (1) 1000Base-T (IPMI)
+| NVIDIA® Tesla® V100 SXM2 Validated Platforms
+Thunder HX
+TA88-B7107
+| x8
+| NVIDIA® Tesla®
+| 2U2S 8-GPU server platform with
+| NVLink designed for GPUDirect
+| RDMA applications
+| Model Number | TA88-B7107
+| Enclosure Form Factor | 2U (34.25" in depth)
+| Supported CPU | (2) Intel® Xeon® Scalable Processor
+| Chipset | Intel® C621 PCH + (2) PLX PEX8796 PCIe switches
+| CPU Interconnect | (2) Intel® UPI 10.4/9.6 GT/s
+| Number of DIMM Slot | 24/ (12+12)
+| Memory Type | Follow latest Intel® Xeon® Scalable Platform DDR4 Memory POR*
+| (max. capacity) | *: Actual memory speed depends on populated CPU models
+| Intel® Xeon® Scalable Processor &
+| Storage Controller
+| Intel® C621 PCH (SATA 6Gb/s)
+| RAID Support | RAID 0, 1, 5, 10 (Intel® RSTe)
+| Networking | (2) 10GbE + (1) IPMI
+| PCI Expansion Slots | (4) PCIe x16 + (2) NVMe M.2 (22110/2280) slots
+| Power Supply | (2+2) 4,400W RPSU
+| Standard Model | # Storage Bay | # PCIe slots | Networking
+| B7107T88E2HR-2F-N8 | (2) hot-swap 2.5" | (4) PCIe x16 + (2) M.2 | (2) 10GBase SFP+
+| (NVMe only) | (1) 1000Base-T (IPMI)
+| NVIDIA® Tesla® V100/ P100/ P40/ P4 Validated Platforms
+Thunder HX
+GA88-B5631
+| x4 | 1U1S 4-GPU server platform
+| NVIDIA® Tesla® | designed for AI/Machine Learning
+| and HPC applications
+| Model Number | GA88-B5631
+| Enclosure Form Factor | 1U (34.84” in depth)
+| Supported CPU | (1) Intel® Xeon® Scalable Processor
+| Chipset | Intel® C621 PCH + (2) PLX PEX8747 PCIe switches
+| CPU Interconnect | -
+| Number of DIMM Slot | 12
+| Memory Type | Follow latest Intel® Xeon® Scalable Platform DDR4 Memory POR*
+| (max. capacity) | *: Actual memory speed depends on populated CPU models
+| Storage Controller | Intel® C621 PCH (SATA 6Gb/s)
+| RAID Support | RAID 0, 1, 5, 10 (Intel® RSTe)
+| Networking | (2) 10GbE + (1) IPMI
+| (4) double-wide PCIe x16 + (1) single-wide PCIe x16 +
+| PCI Expansion Slots
+| (2) NVMe M.2 (22110/2280) slots
+| Power Supply | (1+1) 1,600W RPSU
+| Standard Model | # Storage Bay | # PCIe slots | Networking
+| B5631G88V2HR-2T-N | (2) hot-swap 2.5" | (4) DW PCIe x16 + | (2) 10GBase-T +
+| (SATA only) | (1) PCIe x16 + (2) M.2 | (1) 1000Base-T (IPMI)
+| NVIDIA® Tesla® V100/ P40/ P4 Validated Platforms
+Transport HX
+GA88-B8021
+| x4 | x6
+| NVIDIA® Tesla® | NVIDIA® Tesla®
+| 1U1S GPGPU server platform
+| designed for AI/Machine
+| Learning and HPC applications
+| Model Number | GA88-B8021
+| Enclosure Form Factor | 1U (34.84" in depth)
+| Supported CPU | (1) AMD EPYC™ 7000 series processor
+| Number of DIMM Slot | 16
+| Follow latest AMD Naples Platform DDR4 Memory POR*
+| Memory Type
+| RDIMM/LRDIMM 2666/2400 (1,024GB)
+| (max. capacity)
+| *: Actual memory speed depends on memory population topology
+| Storage Controller | AMD EPYC 7000 series processor (SATA 6Gb/s)
+| RAID Support | -
+| Networking | (2) 10GbE + (1) IPMI
+| (4) double-width PCI-E Gen3 x16 + (1) single-width PCI-E Gen3 x16 +
+| PCI Expansion Slots
+| (2) NVMe M.2 (22110/2280) slots
+| Power Supply | (1+1) 1,600W RPSU
+| Standard Model | # Storage Bay | # PCIe slots | Networking
+| B8021G88V2HR-2T-N | (2) hot-swap 2.5" | (4) DW PCIe x16 + (1) PCIe | (2) 10GBase-T +
+| (SATA only) | x16 + (2) M.2 | (1) 1000Base-T (IPMI)
+TYAN® Business Unit
+USA
+3288 Laurelview Court,
+Fremont, CA 94538 United States
+TEL: +1-510-651-8868
+Pre-Sales: +1-510-651-8868
+FAX: +1-510-440-8808
+Email: Sales_america@tyan.com
+Taiwan
+No.200, Wen Hwa 2nd Rd.,
+Kuei Shan Dist., Taoyuan City 33383, Taiwan
+TEL: +886-3-327-5988 #2873 Johnson Chang
+FAX: +886-3-327-6312
+Email: johnson.chang@tyan.com.tw
+China
+No.213 Jiang Chang San Road,
+Zha Bei District,Shanghai (200436)
+Shanghai TEL: +86-021-61431188 #1361
+Beijing TEL: +86-010-62381108 #2485 & #2013
+Email: chinats@mic.com.tw
+Japan
+Yasuda Shibaura 2nd Building 3F Kaigan 3-chome 2-12,
+Minato-ku, Tokyo 108-0022, Japan
+TEL: +81-3-3769-8311
+FAX: +81-3-3769-8328
+Email: TYAN@mitac.co.jp
+EMEA
+Tewkesbury, Gloucestershire
+England
+TEL: +44 07540328523 Robin Daunter
+Email: robin.daunter@tyan.com
+| connie.lai@tyan.com.tw
+Please contact your sales representative or TYAN authorized distributors.

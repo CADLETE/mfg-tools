@@ -1,0 +1,39 @@
+{
+ "rows": [],
+ "statements": [
+  {
+   "text": "Yindu 21A, Duhui100 Building,",
+   "src": "contact"
+  },
+  {
+   "text": "– Up to 16 layers with custom stack-ups.",
+   "src": "pcb-design"
+  },
+  {
+   "text": "– Single, Double, and Multilayer PCBs (up to 24 Layers)",
+   "src": "pcb-fabrication"
+  },
+  {
+   "text": "– Track/Spacing: 4/4 mil, Min hole size: 0.2 mm, Copper thickness: 1oz–3oz.",
+   "src": "pcb-fabrication"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "♻️ RoHS/REACH Compliance",
+   "src": "features"
+  },
+  {
+   "text": "– Safety, EMI, and RoHS/REACH standards.",
+   "src": "hardware-development"
+  },
+  {
+   "text": "Our dedicated team is ready to address your questions and provide tailored solutions. Reach out to us anytime for personalized assistance.",
+   "src": "home"
+  },
+  {
+   "text": "– FR4, Aluminum (MCPCB), Rogers, Polyimide, Flex & Rigid-Flex.",
+   "src": "pcb-fabrication"
+  }
+ ]
+}

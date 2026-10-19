@@ -1,0 +1,14 @@
+{
+ "rows": [],
+ "statements": [],
+ "equipment": [
+  {
+   "text": "THT / Through-Hole Assembly (IPC-A-610 compliant)",
+   "src": "about-html"
+  },
+  {
+   "text": "Lead-Free Soldering (RoHS compliant)",
+   "src": "about-html"
+  }
+ ]
+}

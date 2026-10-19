@@ -1,0 +1,1068 @@
+{
+ "supplier": {
+  "id": "rapid-circuit",
+  "name": "Rapid Circuit",
+  "basis": "extracted",
+  "website": "https://www.rapidcircuit.in",
+  "comment": null,
+  "sources": {
+   "404-notfound": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "94384722bacbbc249443981c26b924e7074bed7bacfea8f7904eb0f1b1ade53a",
+    "status": 200,
+    "textLines": 20,
+    "url": "https://www.rapidcircuit.in/404-notfound/"
+   },
+   "about-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "08319cdad9adb66d62efa190d04c7929e38cc3d5803ba73cb4c7d16050469ec9",
+    "status": 200,
+    "textLines": 88,
+    "url": "https://www.rapidcircuit.in/about-us"
+   },
+   "antenna-pcb-manufacturing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cdc1d58e7800923ccbf393105b5f71692c12bb438e4d2b67d05753f408228de9",
+    "status": 200,
+    "textLines": 104,
+    "url": "https://www.rapidcircuit.in/antenna-pcb-manufacturing"
+   },
+   "blogs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cf4babd1f52da47a0322b3ee2b46882bbe1df050e3700d16da8f0cfab2e816db",
+    "status": 200,
+    "textLines": 22,
+    "url": "https://www.rapidcircuit.in/blogs"
+   },
+   "certificate-zed-certificate": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "c8bdbf596e5a272db846e63fd6be86940482fd1344442881c1adfcb9c5744bb7",
+    "status": 200,
+    "textLines": 410,
+    "url": "https://www.rapidcircuit.in/certificate/zed-certificate"
+   },
+   "certificate": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "f15eeff75873367ed250da27147b68f850de0168140e904ee1fb6cabf7c600cd",
+    "status": 200,
+    "textLines": 414,
+    "url": "https://www.rapidcircuit.in/certificate"
+   },
+   "contact-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "39248c1c761a9e935dcb18ca8cb204b77753799c5504117bdebd634151535149",
+    "status": 200,
+    "textLines": 57,
+    "url": "https://www.rapidcircuit.in/contact-us"
+   },
+   "customer-support": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cf606081b6d088651fc3ced3cdb1a8769b9d9028f63efa8c806d7202d4780196",
+    "status": 200,
+    "textLines": 33,
+    "url": "https://www.rapidcircuit.in/customer-support"
+   },
+   "disclaimer": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "527d53042975cf26c8bc0c24f81a2456ec391c9f79aa94f5b8c8190d07ca5e82",
+    "status": 200,
+    "textLines": 18,
+    "url": "https://www.rapidcircuit.in/disclaimer"
+   },
+   "dxf-to-excellon": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "51a1ba55db74c4cdb12c9de0e4451230a3b168867f0f79c03042b5186e5df9a7",
+    "status": 200,
+    "textLines": 38,
+    "url": "https://www.rapidcircuit.in/dxf-to-excellon"
+   },
+   "dxf-to-gerber": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "25259edd759bb46e51052cadffa373ee39abc7b65ab92734d7c1659c8f670c74",
+    "status": 200,
+    "textLines": 471,
+    "url": "https://www.rapidcircuit.in/dxf-to-gerber"
+   },
+   "gerber-rs274d-to-rs274x": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5d62eb9d4516a5c511ab2a51f935283d7fa4ca92d84a7f96b459f9faeb02e8c0",
+    "status": 200,
+    "textLines": 22,
+    "url": "https://www.rapidcircuit.in/gerber-rs274d-to-rs274x"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "83436555d9f520e83bfcce1c37a9529fddca077b07a13f2eaf9f1c9627c23b6e",
+    "status": 200,
+    "textLines": 196,
+    "url": "https://www.rapidcircuit.in/pcb-manufacturing-capabilities"
+   },
+   "pcb-glossary": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d6eebe8506c10629e6171fc9fa65cd7f223be4da9b5ee6abe2062631f4602215",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://www.rapidcircuit.in/pcb-glossary"
+   },
+   "pcb-manufacturer-in-ahmedabad": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "45f4a97acdac1f8beaeaf1bdf9d3f52731686f8df0bafcdcac39c415ac110ab3",
+    "status": 200,
+    "textLines": 500,
+    "url": "https://www.rapidcircuit.in/pcb-manufacturer-in-ahmedabad"
+   },
+   "pcb-manufacturer-in-andhra-pradesh": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d0433e840181b9d0b09e9f5389b4e0fd03818974692b2a91979b2f869ca98053",
+    "status": 200,
+    "textLines": 119,
+    "url": "https://www.rapidcircuit.in/pcb-manufacturer-in-andhra-pradesh"
+   },
+   "pcb-manufacturer-in-bangalore": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4a3fc49b91c082e8acc509964840e975ef4419b958b91e759aca393ed4721990",
+    "status": 200,
+    "textLines": 283,
+    "url": "https://www.rapidcircuit.in/pcb-manufacturer-in-bangalore"
+   },
+   "pcb-manufacturer-in-bihar": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d70b4e6b14783c395830cf66f6141ab044d824d3d2af887e9b9f3f4141cb5930",
+    "status": 200,
+    "textLines": 133,
+    "url": "https://www.rapidcircuit.in/pcb-manufacturer-in-bihar"
+   },
+   "pcb-manufacturer-in-chennai": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8fc2e9b8e48d65522bffe8a60adaac62e7e74f6576e840d13c9c67e359ea3056",
+    "status": 200,
+    "textLines": 111,
+    "url": "https://www.rapidcircuit.in/pcb-manufacturer-in-chennai"
+   },
+   "pcb-manufacturer-in-chhattisgarh": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3fddf9938670daf4343aa0d9dc582f263367bd613c4831514db51bba14de3dea",
+    "status": 200,
+    "textLines": 136,
+    "url": "https://www.rapidcircuit.in/pcb-manufacturer-in-chhattisgarh"
+   },
+   "pcb-manufacturer-in-coimbatore": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "29eb1edb40aed5472e6ac06dadb01bbf09ad22a27ce37329f1f0701d4bfe0700",
+    "status": 200,
+    "textLines": 421,
+    "url": "https://www.rapidcircuit.in/pcb-manufacturer-in-coimbatore"
+   },
+   "pcb-manufacturer-in-faridabad": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "eeb99a540c213c339b991b5ede6812109fe96bef7dae84fe47de8cdc71a3cb33",
+    "status": 200,
+    "textLines": 430,
+    "url": "https://www.rapidcircuit.in/pcb-manufacturer-in-faridabad"
+   },
+   "pcb-manufacturer-in-goa": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b9c1ea2641e7beaffcd0bfa018da4ee750a1da60c7ab4bc2cf9f49b058f2ad78",
+    "status": 200,
+    "textLines": 112,
+    "url": "https://www.rapidcircuit.in/pcb-manufacturer-in-goa"
+   },
+   "pcb-manufacturer-in-gujarat": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d47ec2c4af5646a9f09ca09e9f715d59329a96501024bb76ae85170f44f1fc37",
+    "status": 200,
+    "textLines": 141,
+    "url": "https://www.rapidcircuit.in/pcb-manufacturer-in-gujarat"
+   },
+   "pcb-manufacturer-in-haryana": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7a676fba738826aeed07eb2668e683b105a52124ce77f228db8dce94cbe0cf99",
+    "status": 200,
+    "textLines": 171,
+    "url": "https://www.rapidcircuit.in/pcb-manufacturer-in-haryana"
+   },
+   "pcb-manufacturer-in-himachal-pradesh": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e0d949621a0ad5dde14fd7a24e00d1ac1817774fec1b53c0b7679da24d648ddb",
+    "status": 200,
+    "textLines": 122,
+    "url": "https://www.rapidcircuit.in/pcb-manufacturer-in-himachal-pradesh"
+   },
+   "pcb-manufacturer-in-hyderabad": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bec573157f7d1761cf129e8c84185c708d6841d1f32290c7a61c41ef9378be8d",
+    "status": 200,
+    "textLines": 439,
+    "url": "https://www.rapidcircuit.in/pcb-manufacturer-in-hyderabad"
+   },
+   "pcb-manufacturer-in-india": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f6e51b07a0c2efce74413611411ebe7d2bb288bd0ca55904f1da1bb64c9719f5",
+    "status": 200,
+    "textLines": 112,
+    "url": "https://www.rapidcircuit.in/pcb-manufacturer-in-india"
+   },
+   "pcb-manufacturer-in-jharkhand": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "be0c4306db0ced6e288816bc702e4e00255eb7a59673b2ccc18eac1b46f75f26",
+    "status": 200,
+    "textLines": 151,
+    "url": "https://www.rapidcircuit.in/pcb-manufacturer-in-jharkhand"
+   },
+   "pcb-manufacturer-in-karnataka": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5740962599b2ecf6fd4fadfe45831cc2421fb935251a2ae987697e8aff640cff",
+    "status": 200,
+    "textLines": 128,
+    "url": "https://www.rapidcircuit.in/pcb-manufacturer-in-karnataka"
+   },
+   "pcb-manufacturer-in-kerala": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "657bb1be037f5ee294346ba100dc38c04632cef816892d16575f3e5572e66cb3",
+    "status": 200,
+    "textLines": 112,
+    "url": "https://www.rapidcircuit.in/pcb-manufacturer-in-kerala"
+   },
+   "pcb-manufacturer-in-kota": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "06dc973bfda1506d0d25425fa64a1f68f49c3284a98e4206f0fef7a0da7b9180",
+    "status": 200,
+    "textLines": 118,
+    "url": "https://www.rapidcircuit.in/pcb-manufacturer-in-kota"
+   },
+   "pcb-manufacturer-in-madhya-pradesh": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8ce2ca210fbff0187fe790b067af610b104492e1141cf1f295652a240b0eecb6",
+    "status": 200,
+    "textLines": 146,
+    "url": "https://www.rapidcircuit.in/pcb-manufacturer-in-madhya-pradesh"
+   },
+   "pcb-manufacturer-in-maharashtra": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d0580104e4ecc0f756278bd4afa87360f9769995f37aa5dc35573955d4d8d1d4",
+    "status": 200,
+    "textLines": 123,
+    "url": "https://www.rapidcircuit.in/pcb-manufacturer-in-maharashtra"
+   },
+   "pcb-manufacturer-in-mumbai": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "40efbd1abf48f5037d92d30d4f7589c11073e49b5bc26e836f1a70568821745b",
+    "status": 200,
+    "textLines": 150,
+    "url": "https://www.rapidcircuit.in/pcb-manufacturer-in-mumbai"
+   },
+   "pcb-manufacturer-in-nashik": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "61442f2c8c201c8df9a265d5a75db1305f89b24c5a49a7dd33af59371fa6ac82",
+    "status": 200,
+    "textLines": 346,
+    "url": "https://www.rapidcircuit.in/pcb-manufacturer-in-nashik"
+   },
+   "pcb-manufacturer-in-noida": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "54e7098454707db9cd9820579b7f4ad457babe04d8819c1d160de96782a74c31",
+    "status": 200,
+    "textLines": 326,
+    "url": "https://www.rapidcircuit.in/pcb-manufacturer-in-noida"
+   },
+   "pcb-manufacturer-in-odisha": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "100547392fb23062aff0b04f64808f8a428f002abd972d5d44b42c1cf51dfcc3",
+    "status": 200,
+    "textLines": 130,
+    "url": "https://www.rapidcircuit.in/pcb-manufacturer-in-odisha"
+   },
+   "pcb-manufacturer-in-pune": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f40229d326876ded064eab6530061687986002f18fdf1266c9b178e8a0e48620",
+    "status": 200,
+    "textLines": 358,
+    "url": "https://www.rapidcircuit.in/pcb-manufacturer-in-pune"
+   },
+   "pcb-manufacturer-in-punjab": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c52e7794166daccf038a3c3eceb31c43fb328a90b445e8b5246d55cb5d8752a5",
+    "status": 200,
+    "textLines": 114,
+    "url": "https://www.rapidcircuit.in/pcb-manufacturer-in-punjab"
+   },
+   "pcb-manufacturer-in-rajasthan": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d1a34b712e4377a2ed3c7be74bfe02900c6afcafeecab8a2519ccbbfaaf10381",
+    "status": 200,
+    "textLines": 120,
+    "url": "https://www.rapidcircuit.in/pcb-manufacturer-in-rajasthan"
+   },
+   "pcb-manufacturer-in-rajkot": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0e173460d40d04b7cb201c797a2652cf2d54c343752cca3e7ede1a360b851099",
+    "status": 200,
+    "textLines": 297,
+    "url": "https://www.rapidcircuit.in/pcb-manufacturer-in-rajkot"
+   },
+   "pcb-manufacturer-in-surat": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "46f9c2ade2f8bf2e6213820ceef32152b1e10d9947c75081d410188f0156f110",
+    "status": 200,
+    "textLines": 368,
+    "url": "https://www.rapidcircuit.in/pcb-manufacturer-in-surat"
+   },
+   "pcb-manufacturer-in-udaipur": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7e0343e90b2358514c2eda2bac08111e4cd8499dc67f990f068e44ce986f99e7",
+    "status": 200,
+    "textLines": 127,
+    "url": "https://www.rapidcircuit.in/pcb-manufacturer-in-udaipur"
+   },
+   "pcb-manufacturer-in-united-states": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fb4a683d0b66338ffec2f51faa98edf702e8efb8ec65f69d3cc401e20e29b296",
+    "status": 200,
+    "textLines": 114,
+    "url": "https://www.rapidcircuit.in/pcb-manufacturer-in-united-states"
+   },
+   "pcb-manufacturer-in-vadodara": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ff0310afd568fbcc3dadade574543b39144cceb894ca2a716f9439b4f385abb6",
+    "status": 200,
+    "textLines": 410,
+    "url": "https://www.rapidcircuit.in/pcb-manufacturer-in-vadodara"
+   },
+   "pcb-manufacturers-in-delhi": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4fc678e54ad6e9d051968ec37fa3ee08a9ae4504b5c22d9e273c5fb82ade623b",
+    "status": 200,
+    "textLines": 214,
+    "url": "https://www.rapidcircuit.in/pcb-manufacturers-in-delhi"
+   },
+   "pcb-manufacturing-in-gurgaon": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2cb01ace3a8ff91750d65d87a59f889ef9b7be73fb0f8a207cb3850c81369fa7",
+    "status": 200,
+    "textLines": 382,
+    "url": "https://www.rapidcircuit.in/pcb-manufacturing-in-gurgaon"
+   },
+   "pcb-quote": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "a706f28d7584d195956da2d034febbd6c09939d3791fad95b3f43cbc2aa19d18",
+    "status": 200,
+    "textLines": 569,
+    "url": "https://www.rapidcircuit.in/pcb-quote"
+   },
+   "pcb-reverse-engineering-faqs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "96215b964d5a98dd9221e6ee0c4710591576f6af8946b0689db956172e4b3b79",
+    "status": 200,
+    "textLines": 53,
+    "url": "https://www.rapidcircuit.in/pcb-reverse-engineering-faqs"
+   },
+   "pdf-to-gerber": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0937cab0441ab5b4a91604560c5efd56c8f63dda757c9d90b629b18a7b232ced",
+    "status": 200,
+    "textLines": 68,
+    "url": "https://www.rapidcircuit.in/pdf-to-gerber"
+   },
+   "pdf-to-nc-drill-file": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6fd098d21080429ed33d3d4e172bf79d634a639d41ed7e310bfb144cef061a98",
+    "status": 200,
+    "textLines": 31,
+    "url": "https://www.rapidcircuit.in/pdf-to-nc-drill-file"
+   },
+   "postscript-to-gerber": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "90fe8d49944d3cca5caa1580ef1c0b98e271507dff55519535712c0fe0ca2933",
+    "status": 200,
+    "textLines": 87,
+    "url": "https://www.rapidcircuit.in/postscript-to-gerber"
+   },
+   "products-aluminium-pcb-manufacturer": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bcb2c29e2def699575e9b75bbde5cb38e5c13bc90cfdfaefbcaef8c11c3392ca",
+    "status": 200,
+    "textLines": 129,
+    "url": "https://www.rapidcircuit.in/products/aluminium-pcb-manufacturer"
+   },
+   "products-cem1-pcb-manufacturer": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "585af11989f2e3a874c5f62bdff52994e4d42a3d24bec9ad7183f14b82bd86b4",
+    "status": 200,
+    "textLines": 124,
+    "url": "https://www.rapidcircuit.in/products/cem1-pcb-manufacturer"
+   },
+   "products-cem3-pcb-manufacturer": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8d38ce89435597c29cd1e85f50f742ce363d0bdfdf74843f35fe94867c60f172",
+    "status": 200,
+    "textLines": 134,
+    "url": "https://www.rapidcircuit.in/products/cem3-pcb-manufacturer"
+   },
+   "products-double-layer-pcb-manufacturer": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a6213b34dff01936745425297b2e04c6de09e467a4c8031cbc377ba7dc7067f4",
+    "status": 200,
+    "textLines": 248,
+    "url": "https://www.rapidcircuit.in/products/double-layer-pcb-manufacturer"
+   },
+   "products-fr1-pcb-manufacturer": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "53878f6e8400863a71eefe4762dcd62ebb6f749d5d514acc2ca38ca978f6480e",
+    "status": 200,
+    "textLines": 121,
+    "url": "https://www.rapidcircuit.in/products/fr1-pcb-manufacturer"
+   },
+   "products-fr4-pcb-manufacturer": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2700449dfcb4aad3d3366a69a0f2617edf25d747f698aba2d7724338d9d947e1",
+    "status": 200,
+    "textLines": 130,
+    "url": "https://www.rapidcircuit.in/products/fr4-pcb-manufacturer"
+   },
+   "products-multilayer-pcb-manufacturer": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c52c3d2398fd46f31f0c5c8e5d6626adc1f1817d092a541a9f1a3c9796712d98",
+    "status": 200,
+    "textLines": 148,
+    "url": "https://www.rapidcircuit.in/products/multilayer-pcb-manufacturer"
+   },
+   "products-single-layer-pcb-manufacturer": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0959b9b3cde606258d2b489094b738b10ebcd6d3e49d7eadd9c4d0ff35bd2ecb",
+    "status": 200,
+    "textLines": 232,
+    "url": "https://www.rapidcircuit.in/products/single-layer-pcb-manufacturer"
+   },
+   "products-xpc-pcb-manufacturer": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ac4304aa140c29376afd3aa05872b7349c7452ee6db9da04e6db1cc85ea1bdac",
+    "status": 200,
+    "textLines": 120,
+    "url": "https://www.rapidcircuit.in/products/xpc-pcb-manufacturer"
+   },
+   "products": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9c0a144984e259dfcc2dbe09cf5b8e9888f5d85fe4970d38e582e9d4c3bc657a",
+    "status": 200,
+    "textLines": 107,
+    "url": "https://www.rapidcircuit.in/products"
+   },
+   "services-gerber-file-services": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "7b98b882f84aaafa22491463b71c589f32d1cfbb3dd85c56d0cd433cbb6589d9",
+    "status": 200,
+    "textLines": 525,
+    "url": "https://www.rapidcircuit.in/services/gerber-file-services"
+   },
+   "services-pcb-cam-engineering-services": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "14daf5a4a175d61e4b3a8b136ed075f9669c5c93500079391938edbe1a3a5b11",
+    "status": 200,
+    "textLines": 156,
+    "url": "https://www.rapidcircuit.in/services/pcb-cam-engineering-services"
+   },
+   "services-pcb-design-services": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ec19e0d2bf9230cf03151115cc835e51a4ecfaf467378fde298a29ff242ae308",
+    "status": 200,
+    "textLines": 219,
+    "url": "https://www.rapidcircuit.in/services/pcb-design-services"
+   },
+   "services-pcb-prototyping-services": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6dbca295daa3dbe93dafccbe248acd902036b675df44fc2c9b870667bb3ed2d2",
+    "status": 200,
+    "textLines": 114,
+    "url": "https://www.rapidcircuit.in/services/pcb-prototyping-services"
+   },
+   "services-pcb-reverse-engineering": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f8c9df223ab8328181c52c38ccb57882711203fcd9837516796b6b40e2cebeac",
+    "status": 200,
+    "textLines": 124,
+    "url": "https://www.rapidcircuit.in/services/pcb-reverse-engineering"
+   },
+   "services": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "41bb2f4bf862957df892e83e892385ea0b26efddb2f6559a088637417dbbade4",
+    "status": 200,
+    "textLines": 112,
+    "url": "https://www.rapidcircuit.in/services"
+   },
+   "shipping-policy": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "70e4b9d48581bdcb980d9d151bbb408b563a4e2d2b5c1444b8405f6a199b7be5",
+    "status": 200,
+    "textLines": 74,
+    "url": "https://www.rapidcircuit.in/shipping-policy"
+   },
+   "vintage-pcb-manufacturing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b41d027cc3d29a53e077da56be10f145d325210eb55ce0790f14be8abfb6d324",
+    "status": 200,
+    "textLines": 66,
+    "url": "https://www.rapidcircuit.in/vintage-pcb-manufacturing"
+   },
+   "zatka-machine-pcb-manufacturing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "57e03dc11e0aea53dcd58bb611f50005b574a55734b14b6285c0b1cabde04be7",
+    "status": 200,
+    "textLines": 92,
+    "url": "https://www.rapidcircuit.in/zatka-machine-pcb-manufacturing"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "Through-hole (THT) assembly"
+  ],
+  "ASM-032": [
+   "Potting / encapsulation",
+   "MCU programming / firmware flashing",
+   "Serial number / label marking",
+   "Box build / enclosure and cable harness integration"
+  ],
+  "ASM-033": 1,
+  "CO-004": 2017,
+  "CO-021": [
+   "RoHS compliant process",
+   "REACH compliant"
+  ],
+  "FAB-001": 1,
+  "FAB-002": 16,
+  "FAB-004": [
+   "FR4 high Tg (170 C or above)"
+  ],
+  "FAB-005": [
+   "Rogers / PTFE high-frequency laminates",
+   "Aluminium metal core PCB (MCPCB)",
+   "Polyimide flex PCB",
+   "Rigid-flex PCB"
+  ],
+  "FAB-015": 0.4,
+  "FAB-016": 3.2,
+  "FAB-017": [
+   "0.4 mm",
+   "0.8 mm",
+   "1.0 mm",
+   "1.2 mm",
+   "1.6 mm",
+   "2.0 mm",
+   "2.4 mm",
+   "3.2 mm"
+  ],
+  "FAB-020": [
+   "1 oz",
+   "2 oz",
+   "3 oz"
+  ],
+  "FAB-022": 3.0,
+  "FAB-024": [
+   "Controlled impedance",
+   "Gold fingers",
+   "Plated edges",
+   "Countersink / counterbore",
+   "Blind slots / controlled-depth routing",
+   "Carbon ink / carbon contacts",
+   "Heavy copper (3 oz and above) boards"
+  ],
+  "FAB-049": [
+   "Plugged vias (mask or epoxy plug)"
+  ],
+  "FAB-050": [
+   "Laser microvias"
+  ],
+  "FAB-055": [
+   "HASL / leaded",
+   "HASL / lead-free",
+   "ENIG (immersion gold)",
+   "OSP",
+   "Immersion silver",
+   "Immersion tin",
+   "Hard gold (edge connectors)"
+  ],
+  "FAB-058": [
+   "green",
+   "black",
+   "blue",
+   "red",
+   "white"
+  ],
+  "FAB-082": [
+   "V-score (V-cut) offered",
+   "Tab-route with mouse bites offered",
+   "Break-away rails offered"
+  ],
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)"
+  ],
+  "QA-001": [
+   "Flying probe electrical test"
+  ],
+  "QA-002": [
+   "Automated optical inspection (AOI)",
+   "Functional test (FCT)",
+   "Manual visual inspection under magnification"
+  ],
+  "QA-003": [
+   "Serial number traceability for every board"
+  ],
+  "SRC-001": [
+   "Consigned / kitted (customer supplies all parts)",
+   "Customer-supplied parts accepted"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-manufacturer-in-andhra-pradesh",
+     "quote": "The electronics manufacturing sector in Andhra Pradesh has grown significantly in recent years,"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-reverse-engineering-faqs",
+     "quote": "Yes, we can clone PCBs that incorporate both Surface-Mount Devices (SMDs) and through-hole components.​"
+    },
+    {
+     "src": "pcb-reverse-engineering-faqs",
+     "quote": "clone PCBs that incorporate both Surface-Mount Devices (SMDs) and through-hole components.​"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "postscript-to-gerber",
+     "quote": "PostScript (PS) and Encapsulated PostScript (EPS) files are commonly used in design environments"
+    },
+    {
+     "src": "services-pcb-cam-engineering-services",
+     "quote": "Programming & Outputs"
+    },
+    {
+     "src": "services-pcb-design-services",
+     "quote": "Add net labels"
+    },
+    {
+     "src": "pcb-manufacturer-in-ahmedabad",
+     "quote": "Product enclosure fit"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-033": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-reverse-engineering-faqs",
+     "quote": "The minimum order quantity is one unit."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "Support Since 2017"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-manufacturer-in-kerala",
+     "quote": "Add certifications such as ISO, RoHS compliance, UL approval, AOI inspection, flying probe testing, or"
+    },
+    {
+     "src": "pcb-manufacturer-in-odisha",
+     "quote": "Odisha with dependable nationwide shipping, ensuring PCB orders reach businesses efficiently and securely."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "Our services include single-layer, double-layer, and multilayer PCB manufacturing, along with PCB"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-multilayer-pcb-manufacturer",
+     "quote": "• 4 to 16 layers PCB fabrication"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "antenna-pcb-manufacturing",
+     "quote": "High-TG Options"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "antenna-pcb-manufacturing",
+     "quote": "FR4 & Rogers Materials"
+    },
+    {
+     "src": "certificate-zed-certificate",
+     "quote": "- Aluminium PCB"
+    },
+    {
+     "src": "home",
+     "quote": "Flexible PCB Manufacturing for Different"
+    },
+    {
+     "src": "services-pcb-cam-engineering-services",
+     "quote": "manufacturing technologies, including single-layer, multilayer, HDI, rigid-flex, RF/microwave, and high-speed digital circuit boards."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-manufacturer-in-ahmedabad",
+     "quote": "Board thicknesses may range from 0.4 mm to 3.2 mm, while common"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-manufacturer-in-ahmedabad",
+     "quote": "Board thicknesses may range from 0.4 mm to 3.2 mm, while common"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-017": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-manufacturer-in-ahmedabad",
+     "quote": "on the selected material and design, thickness options may include 0.4 mm, 0.8"
+    },
+    {
+     "src": "pcb-manufacturer-in-bangalore",
+     "quote": "selected material and design, thickness options may include 0.4 mm, 0.8 mm, 1.0 mm, 1.2 mm, 1.6 mm, 2.0 mm, 2.4 mm and 3.2 mm."
+    },
+    {
+     "src": "pcb-manufacturer-in-bangalore",
+     "quote": "material and design, thickness options may include 0.4 mm, 0.8 mm, 1.0 mm, 1.2 mm, 1.6 mm, 2.0 mm, 2.4 mm and 3.2 mm."
+    },
+    {
+     "src": "pcb-manufacturer-in-bangalore",
+     "quote": "and design, thickness options may include 0.4 mm, 0.8 mm, 1.0 mm, 1.2 mm, 1.6 mm, 2.0 mm, 2.4 mm and 3.2 mm."
+    },
+    {
+     "src": "pcb-manufacturer-in-bangalore",
+     "quote": "thickness options may include 0.4 mm, 0.8 mm, 1.0 mm, 1.2 mm, 1.6 mm, 2.0 mm, 2.4 mm and 3.2 mm."
+    },
+    {
+     "src": "pcb-manufacturer-in-bangalore",
+     "quote": "options may include 0.4 mm, 0.8 mm, 1.0 mm, 1.2 mm, 1.6 mm, 2.0 mm, 2.4 mm and 3.2 mm."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-020": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-manufacturer-in-ahmedabad",
+     "quote": "copper requirements include 1 oz, 2 oz and 3 oz."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-022": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-manufacturer-in-ahmedabad",
+     "quote": "copper requirements include 1 oz, 2 oz and 3 oz."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "antenna-pcb-manufacturing",
+     "quote": "Tight tolerance fabrication with accurate trace widths and controlled impedance to ensure repeatable, high-quality antenna performance."
+    },
+    {
+     "src": "services-pcb-cam-engineering-services",
+     "quote": "Gold finger processing"
+    },
+    {
+     "src": "services-pcb-cam-engineering-services",
+     "quote": "Routing programs for plated edges after drilling and before etching"
+    },
+    {
+     "src": "services-pcb-cam-engineering-services",
+     "quote": "Counterbore and countersink programming"
+    },
+    {
+     "src": "services-pcb-cam-engineering-services",
+     "quote": "Controlled-depth routing programs"
+    },
+    {
+     "src": "services-pcb-cam-engineering-services",
+     "quote": "Via plugging, peelable mask, and carbon ink processing"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-049": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services-pcb-cam-engineering-services",
+     "quote": "Via plugging, peelable mask, and carbon ink processing"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-050": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "contact-us",
+     "quote": "with our PCB manufacturing experts for Prototype, Multilayer, HDI, RF, and Production PCB solutions."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-manufacturer-in-ahmedabad",
+     "quote": "tin-lead HASL, lead-free HASL and OSP."
+    },
+    {
+     "src": "antenna-pcb-manufacturing",
+     "quote": "ENIG Surface Finish"
+    },
+    {
+     "src": "products-double-layer-pcb-manufacturer",
+     "quote": "• Immersion Silver"
+    },
+    {
+     "src": "products-double-layer-pcb-manufacturer",
+     "quote": "Surface finishes such as HASL, Lead-Free HASL, ENIG, Immersion Tin,"
+    },
+    {
+     "src": "services-pcb-cam-engineering-services",
+     "quote": "Gold finger processing"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-058": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-manufacturer-in-bangalore",
+     "quote": "Green is commonly selected, while white, black, blue, red and other"
+    },
+    {
+     "src": "pcb-manufacturer-in-ahmedabad",
+     "quote": "is commonly selected, while white, black, blue, red and other confirmed solder-mask colours may be available"
+    },
+    {
+     "src": "pcb-manufacturer-in-ahmedabad",
+     "quote": "is commonly selected, while white, black, blue, red and other confirmed solder-mask colours may be"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-082": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-manufacturer-in-ahmedabad",
+     "quote": "CNC routing, V-scoring or precision punching may be considered according to the"
+    },
+    {
+     "src": "pcb-quote",
+     "quote": "Tab Routing"
+    },
+    {
+     "src": "pcb-manufacturer-in-ahmedabad",
+     "quote": "Edge rails"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "PCB manufacturing supported by inspection and applicable electrical testing processes."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-manufacturer-in-andhra-pradesh",
+     "quote": "Flying probe testing"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-manufacturer-in-andhra-pradesh",
+     "quote": "AOI (Automated Optical Inspection)"
+    },
+    {
+     "src": "pcb-manufacturer-in-coimbatore",
+     "quote": "Early functional testing"
+    },
+    {
+     "src": "pcb-manufacturer-in-ahmedabad",
+     "quote": "Visual inspection"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-003": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-manufacturer-in-madhya-pradesh",
+     "quote": "Material traceability"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "shipping-policy",
+     "quote": "may include the courier name, Airway Bill number, docket number, consignment number, tracking link, or other shipment reference details,"
+    },
+    {
+     "src": "pcb-manufacturer-in-bangalore",
+     "quote": "We manufacture PCBs according to customer-supplied Gerber files, fabrication drawings and technical specifications."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

@@ -1,0 +1,522 @@
+{
+ "supplier": "giga-manufacturing",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 15 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "box-build-assembly",
+     "quote": "Giga Manufacturing offers comprehensive Electronic Box Build Assembly services, covering every aspect of assembly from simple enclosures to complex"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "SMT double-sided",
+    "Through-hole (THT) assembly",
+    "Mixed SMT + THT",
+    "Wave soldering",
+    "Hand soldering / manual wire soldering",
+    "Flex PCB assembly"
+   ],
+   "evidence": [
+    {
+     "src": "electronic-manufacturing-services-india",
+     "quote": "Our advanced assembly techniques, including surface mount technology (SMT) and through-hole soldering, are performed by"
+    },
+    {
+     "src": "pcb-assembly",
+     "quote": "Single or Double-sided Placement"
+    },
+    {
+     "src": "electronic-manufacturing-services-india",
+     "quote": "assembly techniques, including surface mount technology (SMT) and through-hole soldering, are performed by skilled technicians using"
+    },
+    {
+     "src": "pcb-assembly",
+     "quote": "Surface Mount (SMT), Through-Hole (THT), Mixed Technology (SMT / Through-Hole)"
+    },
+    {
+     "src": "electronic-manufacturing-services-india",
+     "quote": "Wave Soldering for THT Components"
+    },
+    {
+     "src": "pcb-assembly",
+     "quote": "Manual Assembly: 30000 Solder Points/Day,"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-015",
+   "value": "0201",
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "Small Chip Packages: 0201, Max Size: 50x50x10mm​"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-016",
+   "selected": [
+    "0201 package supported",
+    "QFN / DFN",
+    "QFP / TQFP / LQFP"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "Small Chip Packages: 0201, Max Size: 50x50x10mm​"
+    },
+    {
+     "src": "electronic-manufacturing-services-india",
+     "quote": "BGA, QFN & QFP"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-031",
+   "selected": [
+    "ESD-controlled production area"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "ESD Protected Assembly, Clean Rooms,"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "Conformal coating",
+    "MCU programming / firmware flashing",
+    "Serial number / label marking",
+    "Box build / enclosure and cable harness integration"
+   ],
+   "evidence": [
+    {
+     "src": "box-build-assembly",
+     "quote": "Conformal Coating Protection"
+    },
+    {
+     "src": "electronic-manufacturing-services-india",
+     "quote": "and assembly to cable harnesses, panel wiring, sub-assemblies, programming and system integration."
+    },
+    {
+     "src": "electronic-manufacturing-services-india",
+     "quote": "team ensures each product is meticulously assembled, protected, labelled, packaged and rigorously tested to meet the highest quality of"
+    },
+    {
+     "src": "box-build-assembly",
+     "quote": "Box Build Assembly | Giga Manufacturing | Thane"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-033",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "No MOQ, Minimum Lead Time of 24hrs,"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-035",
+   "selected": [
+    "Cable and wire harness assembly",
+    "Custom / branded packaging"
+   ],
+   "evidence": [
+    {
+     "src": "box-build-assembly",
+     "quote": "Our turnkey solutions include the integration of PCBs, cable and wire harness assembly, and custom packaging."
+    },
+    {
+     "src": "box-build-assembly",
+     "quote": "the integration of PCBs, cable and wire harness assembly, and custom packaging."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "RoHS compliant process",
+    "REACH compliant"
+   ],
+   "evidence": [
+    {
+     "src": "component-sourcing",
+     "quote": "Compliance with RoHS and REACH standards"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "1 - 20 Layers"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-002",
+   "value": 20,
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "1 - 20 Layers"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-004",
+   "selected": [
+    "FR4 standard Tg (130 to 140 C)",
+    "FR4 mid Tg (150 to 170 C)",
+    "FR4 high Tg (170 C or above)"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "FR-4: Tg135 / Tg140 / Tg155 / Tg170"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Rogers / PTFE high-frequency laminates",
+    "Aluminium metal core PCB (MCPCB)",
+    "Copper core PCB",
+    "Polyimide flex PCB"
+   ],
+   "evidence": [
+    {
+     "src": "electronic-manufacturing-services-india",
+     "quote": "Material: FR4, Metal Core, Flex, Rogers, PTFE Teflon"
+    },
+    {
+     "src": "pcb-fabrication",
+     "quote": "Aluminum (1W/m.K), Copper Core (380W/m.K)"
+    },
+    {
+     "src": "pcb-assembly",
+     "quote": "Flex PCB Assembly"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-008",
+   "value": 50.0,
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "Min. Board Size: 50x50mm (Panel form for Smaller PCBs), Max. Board Size: 300x450mm,"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-009",
+   "value": 300.0,
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "Tray (Max Panel Size: 200x300mm)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-010",
+   "value": 200.0,
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "Tray (Max Panel Size: 200x300mm)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-015",
+   "value": 0.4,
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "Acceptable Board Thickness: 0.4mm - 2mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-016",
+   "value": 2.0,
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "Acceptable Board Thickness: 0.4mm - 2mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-017",
+   "selected": [
+    "0.4 mm",
+    "1.0 mm"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "Acceptable Board Thickness: 0.4mm - 2mm"
+    },
+    {
+     "src": "pcb-fabrication",
+     "quote": "Thickness Tolerance: ±10% (Thickness ≥1.0mm), ±0.1mm (Thickness<1.0mm)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-018",
+   "value": 10.0,
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "Thickness Tolerance: ±10% (Thickness ≥1.0mm), ±0.1mm (Thickness<1.0mm)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-024",
+   "selected": [
+    "Castellated holes (plated half-holes)",
+    "Plated edges"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "Castellated Holes, Edge Plating, 4-Wire Kelvin Test, Paper between PCBs,"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-026",
+   "value": 1.0,
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "Minimum Track Width: 0.125mm (1-2 Layers), 0.09 (4+ Layers)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-027",
+   "value": 2.0,
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "Minimum Track Width: 0.125mm (1-2 Layers), 0.09 (4+ Layers)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-034",
+   "value": 0.25,
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "Minimum Via Hole Size: 0.15-0.25mm, Pad Size: ≥1.0mm, Hole Clearance: 0.5mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-050",
+   "selected": [
+    "Blind vias"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "Blind Vias, Peelable Solder Mask"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "HASL / leaded",
+    "HASL / lead-free",
+    "ENIG (immersion gold)",
+    "OSP"
+   ],
+   "evidence": [
+    {
+     "src": "electronic-manufacturing-services-india",
+     "quote": "HASL, Lead-free, ENIG Surface Finish"
+    },
+    {
+     "src": "pcb-fabrication",
+     "quote": "ENIG, OSP"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-082",
+   "selected": [
+    "Break-away rails offered"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "Breakaway Tab Minimum Width: 4mm, Edge Rails Minimum Width: 3mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "NRE-012",
+   "selected": [
+    "Laser-cut stainless steel stencil",
+    "Framed stencil",
+    "Frameless stencil"
+   ],
+   "evidence": [
+    {
+     "src": "electronic-manufacturing-services-india",
+     "quote": "Our stencils are crafted with precision using state-of-the-art laser cutting technology, ensuring accurate and consistent solder paste"
+    },
+    {
+     "src": "pcb-stencil",
+     "quote": "Framed / Frameless SMT Stencil"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Functional test (FCT)",
+    "Burn-in / thermal cycling",
+    "Manual visual inspection under magnification"
+   ],
+   "evidence": [
+    {
+     "src": "electronic-manufacturing-services-india",
+     "quote": "Functional Testing"
+    },
+    {
+     "src": "electronic-manufacturing-services-india",
+     "quote": "Burn-In Chamber"
+    },
+    {
+     "src": "pcb-assembly",
+     "quote": "Visual Inspection, Microscope Assisted Inspection,"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-003",
+   "selected": [
+    "Serial number traceability for every board",
+    "Test report supplied with shipment"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "Clean Rooms, 100% Traceability, 7-Day Repair Warranty"
+    },
+    {
+     "src": "electronic-manufacturing-services-india",
+     "quote": "Regular Test Reports Shared with Client"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-001",
+   "selected": [
+    "Turnkey (you buy all components)",
+    "Parts from our own in-stock library",
+    "Global distributor sourcing"
+   ],
+   "evidence": [
+    {
+     "src": "box-build-assembly",
+     "quote": "Our turnkey solutions include the integration of PCBs, cable and wire harness"
+    },
+    {
+     "src": "component-sourcing",
+     "quote": "Thousands of Components Readily In-stock"
+    },
+    {
+     "src": "component-sourcing",
+     "quote": "Verified and Tested Network of Global Distributors"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

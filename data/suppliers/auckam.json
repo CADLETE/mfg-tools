@@ -1,0 +1,736 @@
+{
+ "supplier": {
+  "id": "auckam",
+  "name": "Auckam Technologies Pvt Ltd",
+  "basis": "extracted",
+  "website": "https://auckam.com",
+  "comment": null,
+  "sources": {
+   "about-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b3b693f16b8896f0ced8870933628cc8bba001025365fbbf5f2f003d813a5ec5",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://auckam.com/about-us/"
+   },
+   "avoid-mistakes-7-steps-before-iot-prototype": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "50bf955010ab7bd4b3bebbb4b73a7439fb2c94583b89f33608b2d750e62e3f89",
+    "status": 200,
+    "textLines": 93,
+    "url": "https://auckam.com/avoid-mistakes-7-steps-before-iot-prototype/"
+   },
+   "blog-grid-d6af838-paged-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d761352640ade653f50839da5995173cb5e0323389091dc4825c2004528faf1a",
+    "status": 200,
+    "textLines": 19,
+    "url": "https://auckam.com/blog-grid/?d6af838-paged=2"
+   },
+   "blog-grid-d6af838-paged-3": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a068519285e0b03b8227678dd043b7511a30474341ff871813d64129d415dbcc",
+    "status": 200,
+    "textLines": 21,
+    "url": "https://auckam.com/blog-grid/?d6af838-paged=3"
+   },
+   "blog-grid-d6af838-paged-4": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "365dea8b314be92e336aa2bd1e0b556a10645de314c525d4495851d62390892c",
+    "status": 200,
+    "textLines": 22,
+    "url": "https://auckam.com/blog-grid/?d6af838-paged=4"
+   },
+   "blog-grid": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1840a8d583d244a3215526d1a0eb279c4b277acdc7807d3d7cf8b1a0c8971a5a",
+    "status": 200,
+    "textLines": 23,
+    "url": "https://auckam.com/blog-grid/"
+   },
+   "box-build-assembly-manufacturer": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1fbc7c17e5baf215b5562c9f0e2953037bf4eb14aa8bf2fb28458c8ead368fda",
+    "status": 200,
+    "textLines": 147,
+    "url": "https://auckam.com/box-build-assembly-manufacturer/"
+   },
+   "choose-right-network-for-iot-device": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2bbe28a66acd645c2e58a1dcd28585ffaf30d8bedb3130f13fbccc7d0b650b1c",
+    "status": 200,
+    "textLines": 215,
+    "url": "https://auckam.com/choose-right-network-for-iot-device/"
+   },
+   "contact-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a62b104e6c6be666d322828c79662ada783d167b1aae47966a684623946af7d4",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://auckam.com/contact-us/"
+   },
+   "contract-electronic-product-development-process": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ee6aacfe0321794353bc3b812a22c3f0455ee2e160db149f738a7187f33c9387",
+    "status": 200,
+    "textLines": 143,
+    "url": "https://auckam.com/contract-electronic-product-development-process/"
+   },
+   "electronic-manufacturing-companies-in-chennai": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6cb370593f017c1e9f15e207735cf15cd55d05df21d2aabfa3e626ff9b1dc8ac",
+    "status": 200,
+    "textLines": 165,
+    "url": "https://auckam.com/electronic-manufacturing-companies-in-chennai/"
+   },
+   "generative-ai-hardware-product-development": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0f7b1b8f24f701101554e7fab2f9206bd55f2fa28650e500a3b78e8dde45e5e0",
+    "status": 200,
+    "textLines": 229,
+    "url": "https://auckam.com/generative-ai-hardware-product-development/"
+   },
+   "get-accurate-electronics-manufacturing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f3284590a23107586fe4e0e499b4bb42daf30fa1fb38637ab22700efa3a86e48",
+    "status": 200,
+    "textLines": 167,
+    "url": "https://auckam.com/get-accurate-electronics-manufacturing/"
+   },
+   "green-design-modern-electronics": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "08ac3bc49de479b290dbb22a3c0ad3d7162c3d7dbbadd2987c963f752e0ae125",
+    "status": 200,
+    "textLines": 174,
+    "url": "https://auckam.com/green-design-modern-electronics/"
+   },
+   "hardware-design-timeline": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "646534cb5834f6714138f704aa43f18e9c25734edfa4f93f25fc7d3effa3c31a",
+    "status": 200,
+    "textLines": 134,
+    "url": "https://auckam.com/hardware-design-timeline/"
+   },
+   "hardware-product-development-trends-future": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "75757bc81e8136ae0fd7c379d07abc4fb51452d76195bd2d087cdc19d64bf25c",
+    "status": 200,
+    "textLines": 205,
+    "url": "https://auckam.com/hardware-product-development-trends-future/"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "087dd85d5cc2b7addc5c834b95c4a738b8eda78b0ac943e7dafa9e8764cd32aa",
+    "status": 200,
+    "textLines": 108,
+    "url": "https://auckam.com/electronic-manufacturing"
+   },
+   "indias-top-electronics-design-manufacturing-hub": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b0cb857270041477bb2a15c843bdb23be894c13ff4b7a3755c30990ec2f061d4",
+    "status": 200,
+    "textLines": 157,
+    "url": "https://auckam.com/indias-top-electronics-design-manufacturing-hub/"
+   },
+   "inspection-methods-for-pcb-rework-pcb-rework": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b1971cf13167a32101d20a80adef8e2462c7e768bd1cd49673e80a86c2dd41e6",
+    "status": 200,
+    "textLines": 193,
+    "url": "https://auckam.com/inspection-methods-for-pcb-rework-pcb-rework/"
+   },
+   "iot-electronics-product-roadmap": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2a55bfc64e8dc2d895a7b061ccd660d226b846d57f3930449314cb1c1bddf700",
+    "status": 200,
+    "textLines": 112,
+    "url": "https://auckam.com/iot-electronics-product-roadmap/"
+   },
+   "menu": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b73c95f816c3f14ca49023bca31333d1c3723ab7b2f9f163d8c56457dcf4afc2",
+    "status": 200,
+    "textLines": 23,
+    "url": "https://auckam.com/menu/"
+   },
+   "multilayer-vs-single-layer-pcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2bd046457319fa0c13f13d2be8174a7a837a63f5f463dc30761a1842cb738ba8",
+    "status": 200,
+    "textLines": 193,
+    "url": "https://auckam.com/multilayer-vs-single-layer-pcb/"
+   },
+   "odm-vs-oem-vs-cm-best-manufacturer": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3730efd2d433a98a72e25d43d1eac5595855d052ae2fc98bddba16fe554797c3",
+    "status": 200,
+    "textLines": 271,
+    "url": "https://auckam.com/odm-vs-oem-vs-cm-best-manufacturer/"
+   },
+   "outsourcing-pcb-design-india": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "60569ced035ad0977488939b114909c98feab0134cb766a44cd2ae066038c24d",
+    "status": 200,
+    "textLines": 161,
+    "url": "https://auckam.com/outsourcing-pcb-design-india/"
+   },
+   "pcb-assembly-defects-and-solutions": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7e0002f65982d1ccbaa2bdae421833dc0744bf1279622f2e71aa7ea28c182a8a",
+    "status": 200,
+    "textLines": 180,
+    "url": "https://auckam.com/pcb-assembly-defects-and-solutions/"
+   },
+   "pcb-prototyping-no-moq": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3c5284ea41d5c769a2a75197a57a647a75b8ac0de9667a154d055f8a914f8467",
+    "status": 200,
+    "textLines": 80,
+    "url": "https://auckam.com/pcb-prototyping-no-moq/"
+   },
+   "prevent-costly-contract-manufacturing-errors": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a625cafbff11f12ec4a930adccde4954774850a7152d4e2313734f7a3a256948",
+    "status": 200,
+    "textLines": 126,
+    "url": "https://auckam.com/prevent-costly-contract-manufacturing-errors/"
+   },
+   "product-consulting": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f5bd1f5a3ce9ed790601003b44ecd95ce81a099eea6f98b4b8fced9cd04e2f54",
+    "status": 200,
+    "textLines": 107,
+    "url": "https://auckam.com/product-consulting/"
+   },
+   "product-development-costs-smart-design": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0b12e6204c32703d4e452c4abb924397ace084b9278067ba6cc9c4012a5fdc31",
+    "status": 200,
+    "textLines": 249,
+    "url": "https://auckam.com/product-development-costs-smart-design/"
+   },
+   "product-engineering": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4c7cda5b8776fa7b962b9cb803a069c51863ffb67175f1e0d4e8fce1a668d09e",
+    "status": 200,
+    "textLines": 108,
+    "url": "https://auckam.com/product-engineering/"
+   },
+   "service": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6d49191661fa5d0fa4cc884744a7f9132702e5da6dda870e66345d50b769036e",
+    "status": 200,
+    "textLines": 23,
+    "url": "https://auckam.com/service/"
+   },
+   "services-bill-of-materials-bom-services": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "dde1413e76a5af60d385e7209a295c49ebba9632d8e97e9697eab1822b62b1e8",
+    "status": 200,
+    "textLines": 77,
+    "url": "https://auckam.com/services/bill-of-materials-bom-services/"
+   },
+   "services-contract-manufacturing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "dd604c9b6312baf5e57ccd6bf595649a1eba79a0ffb080503ead9cd7becc847b",
+    "status": 200,
+    "textLines": 80,
+    "url": "https://auckam.com/services/contract-manufacturing/"
+   },
+   "services-custom-box-build-assembly-solutions": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f001aa9bcfc28f9e8fb918cf5771ce16bba58773ffa948e218aa6e27ac5d1ea3",
+    "status": 200,
+    "textLines": 77,
+    "url": "https://auckam.com/services/custom-box-build-assembly-solutions/"
+   },
+   "services-design-for-manufacturing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "403f78c83e95ceed7b007bd1bda60a554bf939effa65bd9a3eacca1fa106e729",
+    "status": 200,
+    "textLines": 58,
+    "url": "https://auckam.com/services/design-for-manufacturing/"
+   },
+   "services-embedded-system-design": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "18d0575dee91ae196b9e25ef598b9dda0106e873f9fded6c90405361ba329032",
+    "status": 200,
+    "textLines": 59,
+    "url": "https://auckam.com/services/embedded-system-design/"
+   },
+   "services-firmware-development": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "512a07d779c8fa5088c782f6b643a81b59e584b7eb27012ee5c556825f518759",
+    "status": 200,
+    "textLines": 57,
+    "url": "https://auckam.com/services/firmware-development/"
+   },
+   "services-global-component-sourcing-solutions": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1a933aea6b57c79f23015a6a76f39d25accfbc9d63488dafd6bb0c2232ea660c",
+    "status": 200,
+    "textLines": 60,
+    "url": "https://auckam.com/services/global-component-sourcing-solutions/"
+   },
+   "services-hardware-design-consulting-services": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e7f763b9544b6c0d10d20c7be24608cda2f205238548813176c985b2a1bcca2c",
+    "status": 200,
+    "textLines": 59,
+    "url": "https://auckam.com/services/hardware-design-consulting-services/"
+   },
+   "services-hardware-design": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1c0f6e7069f76faad6a8c77083116f3bc03d868dba906cfa925a32d7ad4729a0",
+    "status": 200,
+    "textLines": 58,
+    "url": "https://auckam.com/services/hardware-design/"
+   },
+   "services-page-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b174c7338f465fb7f33349efa82e13e4425e3f780ce76610d3404db1f184485d",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://auckam.com/services/page/2/"
+   },
+   "services-page-3": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e7cf84a8a9cad3671f716cd7fbcbb625d1cf8ea72cb8b7adaa85497070584a86",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://auckam.com/services/page/3/"
+   },
+   "services-pcb-assembly-india": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1634a7ad6d9dbae4d4ab4e54534d970901272cf95d4d35e3f145c48f431e142a",
+    "status": 200,
+    "textLines": 64,
+    "url": "https://auckam.com/services/pcb-assembly-india/"
+   },
+   "services-pcb-design-layout-solutions": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5ad5692fb5eac534cab299283303b2da023f06f74f23f0e524ba3b7f0f119ffd",
+    "status": 200,
+    "textLines": 57,
+    "url": "https://auckam.com/services/pcb-design-layout-solutions/"
+   },
+   "services-poc-prototyping-services": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bd7ab715c7dd137fc1bb06cd7c04d73ac07e69beff6864798af83c70eb175823",
+    "status": 200,
+    "textLines": 58,
+    "url": "https://auckam.com/services/poc-prototyping-services/"
+   },
+   "services": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d0ec77246586fd85106041887e636b3a45ec8547e06f32e4974f24d3d89b7a44",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://auckam.com/services/"
+   },
+   "smart-sensors-modern-electronics": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0e6178883cc0d5015034b2094037448170e8a1cd6df40de08e175903025ff32e",
+    "status": 200,
+    "textLines": 155,
+    "url": "https://auckam.com/smart-sensors-modern-electronics/"
+   },
+   "smart-tech-solutions-for-deep-tech-startups": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "afafca8e1b46a307790e6bd48963a436e6f3ec14f12e943229fbd3be409ca74e",
+    "status": 200,
+    "textLines": 170,
+    "url": "https://auckam.com/smart-tech-solutions-for-deep-tech-startups/"
+   },
+   "team-aishwarya-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f012726452ba135debb20ae939b44ad4cf5096edd53166c6c7b0a7b86f5d3e5c",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://auckam.com/team/aishwarya-2/"
+   },
+   "team-alan-begham-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0a8988cc2eecee23a419d25638438fc335b7a9ea88ac185be7bf9721ce0bdd69",
+    "status": 200,
+    "textLines": 30,
+    "url": "https://auckam.com/team/alan-begham-2/"
+   },
+   "team-dan-smith": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0e33157fc8717eb93131e74b51e3ef45e4e149b558cc388ba6178cf68e105d42",
+    "status": 200,
+    "textLines": 30,
+    "url": "https://auckam.com/team/dan-smith/"
+   },
+   "team-durairaj-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "de4c178a81c679c1df24c5a1e78b216d832f9b64a410ef80b463129879b3fc19",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://auckam.com/team/durairaj-2/"
+   },
+   "team-durairaj": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b0097912a1680c695e66e8a549f2ff2cc33542c0d620fdab0573cd456a5687f1",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://auckam.com/team/durairaj/"
+   },
+   "team-srinivas-parikshith": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "196a018f202403f60d0e91b061456dab5ddb4d2c66ce1a3a8213c6eb06ba87e2",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://auckam.com/team/srinivas-parikshith/"
+   },
+   "team-tim-bearton": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "685082260ccbb3f769cd0c26e4c61022cc1c6d82e9d943257b6f3bd01e3d1576",
+    "status": 200,
+    "textLines": 30,
+    "url": "https://auckam.com/team/tim-bearton/"
+   },
+   "team": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6ae482d07693d5f5aa40a9bccc97819e632ce5bfb47753425a55ac4e5d2e93a5",
+    "status": 200,
+    "textLines": 19,
+    "url": "https://auckam.com/team/"
+   },
+   "trusted-test-benches": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c128d68d5314d4b16ba72a556fdaf59c24a64dd3922e76738fb94cdd04338b91",
+    "status": 200,
+    "textLines": 93,
+    "url": "https://auckam.com/trusted-test-benches/"
+   },
+   "turnkey-manufacturing-guide": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6e3c88e2f515a11413f7d313b2e02f53c2df4aaf78abcb009f13267cac409ed7",
+    "status": 200,
+    "textLines": 147,
+    "url": "https://auckam.com/turnkey-manufacturing-guide/"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "Through-hole (THT) assembly",
+   "Mixed SMT + THT"
+  ],
+  "ASM-016": [
+   "QFN / DFN"
+  ],
+  "ASM-029": [
+   "Lead-free process (SAC305 or similar)"
+  ],
+  "ASM-032": [
+   "MCU programming / firmware flashing",
+   "Box build / enclosure and cable harness integration"
+  ],
+  "ASM-033": 1,
+  "CO-004": 2015,
+  "CO-021": [
+   "ISO 9001",
+   "ISO 13485 (medical)",
+   "RoHS compliant process",
+   "REACH compliant"
+  ],
+  "FAB-001": 1,
+  "FAB-005": [
+   "Polyimide flex PCB"
+  ],
+  "FAB-024": [
+   "Controlled impedance"
+  ],
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)"
+  ],
+  "FAB-096": [
+   "ISO 13485"
+  ],
+  "QA-002": [
+   "Solder paste inspection (SPI)",
+   "Automated optical inspection (AOI)",
+   "2D X-ray inspection",
+   "In-circuit test (ICT)",
+   "Functional test (FCT)",
+   "Burn-in / thermal cycling",
+   "Manual visual inspection under magnification"
+  ],
+  "QA-003": [
+   "Serial number traceability for every board"
+  ],
+  "SRC-001": [
+   "Turnkey (you buy all components)"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "avoid-mistakes-7-steps-before-iot-prototype",
+     "quote": "Pilot PCB assembly with local suppliers."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "box-build-assembly-manufacturer",
+     "quote": "(SMT, through-hole, multi-layer boards)"
+    },
+    {
+     "src": "contract-electronic-product-development-process",
+     "quote": "This includes component sourcing, assembly (SMT, through-hole), testing, and packaging."
+    },
+    {
+     "src": "electronic-manufacturing-companies-in-chennai",
+     "quote": "Local talent is trained in modern PCB design tools, SMT and through-hole assembly, and advanced manufacturing processes."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "inspection-methods-for-pcb-rework-pcb-rework",
+     "quote": "QFN packages"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-029": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "green-design-modern-electronics",
+     "quote": "Lead-free solder and environmentally safe chemicals"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "hardware-design-timeline",
+     "quote": "Confirm tooling, pick-and-place programming, and BOM accuracy."
+    },
+    {
+     "src": "box-build-assembly-manufacturer",
+     "quote": "How to Choose a Reliable Box Build Assembly Manufacturer"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-033": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-prototyping-no-moq",
+     "quote": "Custom PCB Prototype Service | No MOQ Orders"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "At Auckam Technologies, since 2015, we deliver innovative electronic product development and"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "box-build-assembly-manufacturer",
+     "quote": "ISO 9001, IPC, and industry-specific certifications"
+    },
+    {
+     "src": "contract-electronic-product-development-process",
+     "quote": "ISO 9001, ISO 13485, or IPC-A-610"
+    },
+    {
+     "src": "box-build-assembly-manufacturer",
+     "quote": "RoHS and CE compliance"
+    },
+    {
+     "src": "contact-us",
+     "quote": "Reach Out to"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "indias-top-electronics-design-manufacturing-hub",
+     "quote": "PCB design (single-layer to high-speed multilayer)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronic-manufacturing-companies-in-chennai",
+     "quote": "providing advanced PCB design, multi-layer board design, and flexible PCB solutions."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "multilayer-vs-single-layer-pcb",
+     "quote": "continuous reference planes to minimize reflections and maintain impedance."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "inspection-methods-for-pcb-rework-pcb-rework",
+     "quote": "Electrical Testing and Continuity Verification"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-096": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "contract-electronic-product-development-process",
+     "quote": "ISO 9001, ISO 13485, or IPC-A-610"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "multilayer-vs-single-layer-pcb",
+     "quote": "High-speed SPI"
+    },
+    {
+     "src": "inspection-methods-for-pcb-rework-pcb-rework",
+     "quote": "Automated Optical Inspection (AOI)"
+    },
+    {
+     "src": "inspection-methods-for-pcb-rework-pcb-rework",
+     "quote": "X-Ray Inspection for Hidden Defects"
+    },
+    {
+     "src": "inspection-methods-for-pcb-rework-pcb-rework",
+     "quote": "In-Circuit Testing (ICT)"
+    },
+    {
+     "src": "contract-electronic-product-development-process",
+     "quote": "functional testing, compliance validation (like CE, RoHS, or ISO),"
+    },
+    {
+     "src": "indias-top-electronics-design-manufacturing-hub",
+     "quote": "grow without burning ad money or capital on avoidable mistakes"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-003": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "generative-ai-hardware-product-development",
+     "quote": "Design traceability"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronic-manufacturing-companies-in-chennai",
+     "quote": "Turnkey EMS solutions, telecom equipment, industrial controls"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

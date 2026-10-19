@@ -1,0 +1,106 @@
+{
+ "supplier": "classic-tracks",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 4 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "pth-pcb-html",
+     "quote": "This makes the double sided PTH PCB a much more physically robust item."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "UL certified PCB (UL file number in Notes)",
+    "RoHS compliant process"
+   ],
+   "evidence": [
+    {
+     "src": "pth-pcb-html",
+     "quote": "UL listed."
+    },
+    {
+     "src": "pth-pcb-html",
+     "quote": "RoHS compliant."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "contact-us-html",
+     "quote": "SINGLE SIDED PCB"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Aluminium metal core PCB (MCPCB)"
+   ],
+   "evidence": [
+    {
+     "src": "contact-us-html",
+     "quote": "Metal Core PCB"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-015",
+   "value": 0.6,
+   "evidence": [
+    {
+     "src": "glass-epoxy-html",
+     "quote": "FR2 / FR3 / FR4 grade copper clad laminates thickness ranging from 0.6mm to 3.2mm with copper thickness of 18/35/70 microns."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-016",
+   "value": 3.2,
+   "evidence": [
+    {
+     "src": "glass-epoxy-html",
+     "quote": "FR2 / FR3 / FR4 grade copper clad laminates thickness ranging from 0.6mm to 3.2mm with copper thickness of 18/35/70 microns."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-017",
+   "selected": [
+    "0.6 mm",
+    "3.2 mm"
+   ],
+   "evidence": [
+    {
+     "src": "glass-epoxy-html",
+     "quote": "FR2 / FR3 / FR4 grade copper clad laminates thickness ranging from 0.6mm to 3.2mm with copper thickness of 18/35/70 microns."
+    },
+    {
+     "src": "glass-epoxy-html",
+     "quote": "/ FR4 grade copper clad laminates thickness ranging from 0.6mm to 3.2mm with copper thickness of 18/35/70 microns."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

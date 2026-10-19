@@ -1,0 +1,295 @@
+{
+ "supplier": {
+  "id": "pcb-zone",
+  "name": "PCB Zone",
+  "basis": "extracted",
+  "website": "https://pcbzone.in",
+  "comment": null,
+  "sources": {
+   "2024-01-23-mastering-art-of-designing-circuit-boards": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "87ca6c8d0077b30051cd4311b845b24939a6cdff2c0199f2482135708dc33e68",
+    "status": 200,
+    "textLines": 66,
+    "url": "https://pcbzone.in/2024/01/23/mastering-art-of-designing-circuit-boards/"
+   },
+   "2024-01-31-pcb-landscape": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "77c7a0c608cb5d78818a1fa87e95f5fefcaa8aeba1dc104e8c6871fbaaacce59",
+    "status": 200,
+    "textLines": 64,
+    "url": "https://pcbzone.in/2024/01/31/pcb-landscape/"
+   },
+   "blog": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c1f5ddb03f702d67de1d109055f15e56c65830ada9de8f5150191f64f2c19b7f",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://pcbzone.in/blog/"
+   },
+   "contact-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "dcc822902b25cab5303e984f4f9b319f7ab5040bdff5ed312c35565dc6f10815",
+    "status": 200,
+    "textLines": 20,
+    "url": "https://pcbzone.in/contact-us/"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "07a7d58b263b9693a42cf02e929a87c3e423d308014f23f7cb25ed85db4aadf0",
+    "status": 200,
+    "textLines": 138,
+    "url": "https://pcbzone.in/2024/01/19/pcb-power-components"
+   },
+   "portfolio-a-lacus-bibendum-pulvinar": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "32c8683f7701fea071c1769c99ddfe881882ff8328f93081fe06b187c1eb2a59",
+    "status": 200,
+    "textLines": 44,
+    "url": "https://pcbzone.in/portfolio/a-lacus-bibendum-pulvinar/"
+   },
+   "portfolio-et-vestibulum-quis-a-suspendisse": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "798114c73be707a7c0e88b2f77d48801413015e80b07f2401bfa0ec000eccfe6",
+    "status": 200,
+    "textLines": 44,
+    "url": "https://pcbzone.in/portfolio/et-vestibulum-quis-a-suspendisse/"
+   },
+   "portfolio-imperdiet-mauris-a-nontin": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e865191aa3e0997309148594425ea758d16ae45cace063ff990bb5836263c01c",
+    "status": 200,
+    "textLines": 17,
+    "url": "https://pcbzone.in/portfolio/imperdiet-mauris-a-nontin/"
+   },
+   "portfolio-leo-uteu-ullamcorper": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7c51691d1c8d30095a8dce22e53ddb44db7b4bbfbaf69256e2bc32c56c3040aa",
+    "status": 200,
+    "textLines": 45,
+    "url": "https://pcbzone.in/portfolio/leo-uteu-ullamcorper/"
+   },
+   "portfolio-netus-eu-mollis-hac-dignis": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c08cf525fe834849925c2466831a60c4b150f11a22bddf390303bb61d5d48eed",
+    "status": 200,
+    "textLines": 17,
+    "url": "https://pcbzone.in/portfolio/netus-eu-mollis-hac-dignis/"
+   },
+   "portfolio-potenti-parturient-parturie": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3e132d6c4fd78427543e4a1ad6a4a92fa632f373bb5fd8aa26ef3a5d066e08c2",
+    "status": 200,
+    "textLines": 17,
+    "url": "https://pcbzone.in/portfolio/potenti-parturient-parturie/"
+   },
+   "portfolio-rhoncus-quisque-sollicitudin": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ee565892af66ac84909ef1c76058ee269d24a21df3e76bcd9d7abae0f479d748",
+    "status": 200,
+    "textLines": 17,
+    "url": "https://pcbzone.in/portfolio/rhoncus-quisque-sollicitudin/"
+   },
+   "portfolio-suspendisse-quam-at-vestibulum": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e7649c4d7532c2d59c26191f78500227d4ae7ce3744252644e930d539ebb70b2",
+    "status": 200,
+    "textLines": 17,
+    "url": "https://pcbzone.in/portfolio/suspendisse-quam-at-vestibulum/"
+   },
+   "portfolio-venenatis-nam-phasellus": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "47a13fd7a19ca656f7072f3c8f4d2de470cee1208e553d0fd0788aa05c8b656d",
+    "status": 200,
+    "textLines": 17,
+    "url": "https://pcbzone.in/portfolio/venenatis-nam-phasellus/"
+   },
+   "portfolio": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "35f4f688b868d8da0cc38014876435ac71670ab8f6f957ac21b0e1819ff0ffac",
+    "status": 200,
+    "textLines": 14,
+    "url": "https://pcbzone.in/portfolio/"
+   },
+   "products": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c7654ca018007bc30387ed3b64d3fdfa26d5ea095909ae2f52603cc97210328c",
+    "status": 200,
+    "textLines": 49,
+    "url": "https://pcbzone.in/products/"
+   },
+   "project-cat-accessories": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a89511c5bf84dc61716dc24c0a09a7c0c8a9ea62e597942c0ddb437921aedf17",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://pcbzone.in/project-cat/accessories/"
+   },
+   "project-cat-decor": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0511341e2519a9d6782220c7d65df899de9efce101f143fb613d102d30d8d8a6",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://pcbzone.in/project-cat/decor/"
+   },
+   "project-cat-furniture": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "34a851720779270c8d7063cbbbbf86a9fc49fc9c3264799c8930aa443fd76b19",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://pcbzone.in/project-cat/furniture/"
+   },
+   "project-cat-kitchen": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2a29633fe24a39f6ec528390591ae021bc33408e18fc80904d32700788448b2c",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://pcbzone.in/project-cat/kitchen/"
+   },
+   "project-cat-lighting": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "765fd4107ec64cf8e87e236f9d7b8b4dcf8d7a5a38365444ffde9e01e5a39af7",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://pcbzone.in/project-cat/lighting/"
+   },
+   "woodmart-slider-grocery-slider": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "60c5c6d7eeef951b565019e94478abacca3c7eddf31e6e889876a6ed98d1b886",
+    "status": 200,
+    "textLines": 5,
+    "url": "https://pcbzone.in/woodmart_slider/grocery-slider/"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided"
+  ],
+  "CO-004": 2003,
+  "CO-021": [
+   "UL certified PCB (UL file number in Notes)"
+  ],
+  "FAB-001": 1,
+  "FAB-005": [
+   "Rogers / PTFE high-frequency laminates",
+   "Aluminium metal core PCB (MCPCB)"
+  ],
+  "FAB-024": [
+   "Controlled impedance"
+  ],
+  "FAB-055": [
+   "OSP"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "2024-01-23-mastering-art-of-designing-circuit-boards",
+     "quote": "PCb Assembly"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "SMT Service"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Ltd is a company of Om LED Solution established in 2003 at Ahmedabad."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "High grade 1030 heat transfer material, sharp finished holes, UL Certified Material."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Single sided MCPCB"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "2024-01-23-mastering-art-of-designing-circuit-boards",
+     "quote": "Navigating the PCB Landscape: Unraveling the Differences Between Rogers PCB and FR4 PCB"
+    },
+    {
+     "src": "home",
+     "quote": "identity in manufacturing and supplying a broad bundle of LED PCB, Metal Core PCB, Single Side PCB etc.."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "2024-01-23-mastering-art-of-designing-circuit-boards",
+     "quote": "Pay close attention to trace width, impedance matching, and signal integrity guidelines to mitigate potential"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "OSP Finished for good solder bonding and long life, Material 1.6mm 35um"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

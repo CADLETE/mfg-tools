@@ -1,0 +1,173 @@
+{
+ "rows": [
+  {
+   "label": "Max. Voltage",
+   "value": "84 Volts | 56 Volts",
+   "src": "charging-solutions-products",
+   "line": "ROW: Max. Voltage | 84 Volts | 56 Volts"
+  },
+  {
+   "label": "Max. Current",
+   "value": "10 Amps | 10 Amps",
+   "src": "charging-solutions-products",
+   "line": "ROW: Max. Current | 10 Amps | 10 Amps"
+  },
+  {
+   "label": "Product Type",
+   "value": "Onboard | Onboard",
+   "src": "charging-solutions-products",
+   "line": "ROW: Product Type | Onboard | Onboard"
+  },
+  {
+   "label": "Battery Type",
+   "value": "Lithium Ion | Lithium Ion",
+   "src": "charging-solutions-products",
+   "line": "ROW: Battery Type | Lithium Ion | Lithium Ion"
+  },
+  {
+   "label": "Output Overload Protection",
+   "value": "✓ | ✓",
+   "src": "charging-solutions-products",
+   "line": "ROW: Output Overload Protection | ✓ | ✓"
+  },
+  {
+   "label": "Output Over Voltage Protection",
+   "value": "✓ | ✓",
+   "src": "charging-solutions-products",
+   "line": "ROW: Output Over Voltage Protection | ✓ | ✓"
+  },
+  {
+   "label": "Over Temperature Protection",
+   "value": "✓ | ✓",
+   "src": "charging-solutions-products",
+   "line": "ROW: Over Temperature Protection | ✓ | ✓"
+  },
+  {
+   "label": "Short Circuit Protection",
+   "value": "✓ | ✓",
+   "src": "charging-solutions-products",
+   "line": "ROW: Short Circuit Protection | ✓ | ✓"
+  },
+  {
+   "label": "CAN 2.0 Communication",
+   "value": "As per requirement | As per requirement",
+   "src": "charging-solutions-products",
+   "line": "ROW: CAN 2.0 Communication | As per requirement | As per requirement"
+  },
+  {
+   "label": "Max. Voltage",
+   "value": "58 Volts | 65 Volts",
+   "src": "charging-solutions-products",
+   "line": "ROW: Max. Voltage | 58 Volts | 65 Volts"
+  },
+  {
+   "label": "Max. Current",
+   "value": "25 Amps | 18 Amps",
+   "src": "charging-solutions-products",
+   "line": "ROW: Max. Current | 25 Amps | 18 Amps"
+  },
+  {
+   "label": "Product Type",
+   "value": "Onboard | Off-Board",
+   "src": "charging-solutions-products",
+   "line": "ROW: Product Type | Onboard | Off-Board"
+  },
+  {
+   "label": "Battery Type",
+   "value": "Lithium Ion | Lead Acid",
+   "src": "charging-solutions-products",
+   "line": "ROW: Battery Type | Lithium Ion | Lead Acid"
+  },
+  {
+   "label": "Input Voltage",
+   "value": "42–84 Volts | 42–60 Volts",
+   "src": "charging-solutions-products",
+   "line": "ROW: Input Voltage | 42–84 Volts | 42–60 Volts"
+  },
+  {
+   "label": "Output Voltage",
+   "value": "12 Volts | 12 Volts",
+   "src": "charging-solutions-products",
+   "line": "ROW: Output Voltage | 12 Volts | 12 Volts"
+  },
+  {
+   "label": "Peak Current",
+   "value": "25 Amps | 20 Amps",
+   "src": "charging-solutions-products",
+   "line": "ROW: Peak Current | 25 Amps | 20 Amps"
+  },
+  {
+   "label": "Product Type",
+   "value": "IP20/IP67 | IP20/IP67",
+   "src": "charging-solutions-products",
+   "line": "ROW: Product Type | IP20/IP67 | IP20/IP67"
+  },
+  {
+   "label": "Output Voltage",
+   "value": "24 Volts",
+   "src": "charging-solutions-products",
+   "line": "ROW: Output Voltage | 24 Volts"
+  },
+  {
+   "label": "Max. Current",
+   "value": "2 Amps",
+   "src": "charging-solutions-products",
+   "line": "ROW: Max. Current | 2 Amps"
+  },
+  {
+   "label": "Product Type",
+   "value": "IP30",
+   "src": "charging-solutions-products",
+   "line": "ROW: Product Type | IP30"
+  },
+  {
+   "label": "Output Overload Protection",
+   "value": "✓",
+   "src": "charging-solutions-products",
+   "line": "ROW: Output Overload Protection | ✓"
+  },
+  {
+   "label": "Output Over Voltage Protection",
+   "value": "✓",
+   "src": "charging-solutions-products",
+   "line": "ROW: Output Over Voltage Protection | ✓"
+  },
+  {
+   "label": "Over Temperature Protection",
+   "value": "✓",
+   "src": "charging-solutions-products",
+   "line": "ROW: Over Temperature Protection | ✓"
+  },
+  {
+   "label": "Short Circuit Protection",
+   "value": "✓",
+   "src": "charging-solutions-products",
+   "line": "ROW: Short Circuit Protection | ✓"
+  },
+  {
+   "label": "CAN 2.0 Communication",
+   "value": "As per requirement",
+   "src": "charging-solutions-products",
+   "line": "ROW: CAN 2.0 Communication | As per requirement"
+  }
+ ],
+ "statements": [
+  {
+   "text": "2W Battery Chargers",
+   "src": "charging-solutions-products"
+  },
+  {
+   "text": "3W Battery Chargers",
+   "src": "charging-solutions-products"
+  },
+  {
+   "text": "2W Battery Charger – Specifications",
+   "src": "charging-solutions-products"
+  },
+  {
+   "text": "3W Battery Charger – Specifications",
+   "src": "charging-solutions-products"
+  }
+ ],
+ "equipment": []
+}

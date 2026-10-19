@@ -1,0 +1,608 @@
+{
+ "rows": [
+  {
+   "label": "CNC FOR ALU DRILLER/ROUTER 2 SPINDLE",
+   "value": "02 NOS",
+   "src": "our-machineries",
+   "line": "CNC FOR ALU DRILLER/ROUTER 2 SPINDLE – 02 NOS"
+  },
+  {
+   "label": "CNC FOR ALU DRILLER/ROUTER 4 SPINDLE",
+   "value": "02 NOS",
+   "src": "our-machineries",
+   "line": "CNC FOR ALU DRILLER/ROUTER 4 SPINDLE – 02 NOS"
+  },
+  {
+   "label": "AUTOMATIC SCREEN PRINTING MACHINE (4FEET)",
+   "value": "02 NOS",
+   "src": "our-machineries",
+   "line": "AUTOMATIC SCREEN PRINTING MACHINE (4FEET) – 02 NOS"
+  },
+  {
+   "label": "AUTOMATIC SCREEN PRINTING MACHINE (2FEET)",
+   "value": "02 NOS",
+   "src": "our-machineries",
+   "line": "AUTOMATIC SCREEN PRINTING MACHINE (2FEET) – 02 NOS"
+  },
+  {
+   "label": "IR OVENS",
+   "value": "02 NOS",
+   "src": "our-machineries",
+   "line": "IR OVENS – 02 NOS"
+  },
+  {
+   "label": "UV CURING MACHINE",
+   "value": "02 NOS",
+   "src": "our-machineries",
+   "line": "UV CURING MACHINE – 02 NOS"
+  },
+  {
+   "label": "MANUAL V-GROOVING MACHINES FOR (FR-4)",
+   "value": "02 NOS",
+   "src": "our-machineries",
+   "line": "MANUAL V-GROOVING MACHINES FOR (FR-4) – 02 NOS"
+  },
+  {
+   "label": "Framed PCB Stencil Area",
+   "value": "Maximum area that can be used",
+   "src": "pcb-stencil-technical-capabilities",
+   "line": "ROW: Framed PCB Stencil Area | Maximum area that can be used"
+  },
+  {
+   "label": "29*29 inch",
+   "value": "475*475mm",
+   "src": "pcb-stencil-technical-capabilities",
+   "line": "ROW: 29*29 inch | 475*475mm"
+  },
+  {
+   "label": "25*25 inch",
+   "value": "460*460mm",
+   "src": "pcb-stencil-technical-capabilities",
+   "line": "ROW: 25*25 inch | 460*460mm"
+  },
+  {
+   "label": "23*23 inch",
+   "value": "370*370mm",
+   "src": "pcb-stencil-technical-capabilities",
+   "line": "ROW: 23*23 inch | 370*370mm"
+  },
+  {
+   "label": "22*22 inch",
+   "value": "350*350mm",
+   "src": "pcb-stencil-technical-capabilities",
+   "line": "ROW: 22*22 inch | 350*350mm"
+  },
+  {
+   "label": "20*20 inch",
+   "value": "300*300mm",
+   "src": "pcb-stencil-technical-capabilities",
+   "line": "ROW: 20*20 inch | 300*300mm"
+  },
+  {
+   "label": "Frame width",
+   "value": "The Frame width we offer is 39mm +- 1mm",
+   "src": "pcb-stencil-technical-capabilities",
+   "line": "ROW: Frame width | The Frame width we offer is 39mm +- 1mm"
+  },
+  {
+   "label": "Max. no. of Layers",
+   "value": "24",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Max. no. of Layers | 24"
+  },
+  {
+   "label": "Max. Board Size (L x W)",
+   "value": "430 x 585 (For SS & DS) 415 x 565 (For Multi layers)",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Max. Board Size (L x W) | 430 x 585 (For SS & DS) 415 x 565 (For Multi layers)"
+  },
+  {
+   "label": "Max. Board Thickness",
+   "value": "3.20",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Max. Board Thickness | 3.20"
+  },
+  {
+   "label": "Min. Finished Board Thickness",
+   "value": "0.20 (No HAL / Masking)",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Min. Finished Board Thickness | 0.20 (No HAL / Masking)"
+  },
+  {
+   "label": "Base Material",
+   "value": "FR4",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Base Material | FR4"
+  },
+  {
+   "label": "* Max. Cu Wt. For Planes (Oz.)",
+   "value": "2",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: * Max. Cu Wt. For Planes (Oz.) | 2"
+  },
+  {
+   "label": "* Max. Cu Wt. For Signals (Oz.)",
+   "value": "2",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: * Max. Cu Wt. For Signals (Oz.) | 2"
+  },
+  {
+   "label": "* Min. Cu Wt. (Oz.)",
+   "value": "0.5",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: * Min. Cu Wt. (Oz.) | 0.5"
+  },
+  {
+   "label": "c)",
+   "value": "Outer Layer Copper Clading",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: c) | Outer Layer Copper Clading"
+  },
+  {
+   "label": "* Max Cu Wt. (Oz.)",
+   "value": "3",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: * Max Cu Wt. (Oz.) | 3"
+  },
+  {
+   "label": "* Min Cu Wt. (Oz.)",
+   "value": "0.5",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: * Min Cu Wt. (Oz.) | 0.5"
+  },
+  {
+   "label": "For Outer Layer",
+   "value": "Min Track Width | 0.09",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: For Outer Layer | Min Track Width | 0.09"
+  },
+  {
+   "label": "For Outer Layer",
+   "value": "Min Spacing | 0.09",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: For Outer Layer | Min Spacing | 0.09"
+  },
+  {
+   "label": "For Inner Layer",
+   "value": "Min Track Width | 0.125",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: For Inner Layer | Min Track Width | 0.125"
+  },
+  {
+   "label": "For Inner Layer",
+   "value": "Min. Spacing | 0.125",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: For Inner Layer | Min. Spacing | 0.125"
+  },
+  {
+   "label": "Min Track Width",
+   "value": "0.15",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Min Track Width | 0.15"
+  },
+  {
+   "label": "Min. Spacing",
+   "value": "0.15",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Min. Spacing | 0.15"
+  },
+  {
+   "label": "Min Track Width",
+   "value": "0.175",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Min Track Width | 0.175"
+  },
+  {
+   "label": "Min. Spacing",
+   "value": "0.20",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Min. Spacing | 0.20"
+  },
+  {
+   "label": "Min. Finished via Hole Size",
+   "value": "0.10",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Min. Finished via Hole Size | 0.10"
+  },
+  {
+   "label": "Outer Layers",
+   "value": "0.40",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Outer Layers | 0.40"
+  },
+  {
+   "label": "Inner Layers",
+   "value": "0.45",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Inner Layers | 0.45"
+  },
+  {
+   "label": "Min. Annular Ring",
+   "value": "0.10",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Min. Annular Ring | 0.10"
+  },
+  {
+   "label": "Drill to Drill Clearance",
+   "value": "0.15",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Drill to Drill Clearance | 0.15"
+  },
+  {
+   "label": "Min. Slot Size For PTH Slots (Tool size)",
+   "value": "0.50",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Min. Slot Size For PTH Slots (Tool size) | 0.50"
+  },
+  {
+   "label": "Blind & Buried vias Manufacturable",
+   "value": "Yes",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Blind & Buried vias Manufacturable | Yes"
+  },
+  {
+   "label": "Drill to Track Clearance For Inner Layers (upto 6 layer)",
+   "value": "0.25",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Drill to Track Clearance For Inner Layers (upto 6 layer) | 0.25"
+  },
+  {
+   "label": "Drill to Track Clearance for Inner Layers (>6 layer)",
+   "value": "0.35",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Drill to Track Clearance for Inner Layers (>6 layer) | 0.35"
+  },
+  {
+   "label": "Min. Drill Size For Plated Holes on Board Edge",
+   "value": "0.80",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Min. Drill Size For Plated Holes on Board Edge | 0.80"
+  },
+  {
+   "label": "Min. Drill to Drill Clearance For Plated Holes on Board Edge",
+   "value": "0.80",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Min. Drill to Drill Clearance For Plated Holes on Board Edge | 0.80"
+  },
+  {
+   "label": "HASL (Lead free & PB/Sn both)",
+   "value": "Yes",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: HASL (Lead free & PB/Sn both) | Yes"
+  },
+  {
+   "label": "Electrolytic Gold",
+   "value": "Yes",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Electrolytic Gold | Yes"
+  },
+  {
+   "label": "Electroless Nickle / Gold",
+   "value": "Yes",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Electroless Nickle / Gold | Yes"
+  },
+  {
+   "label": "Immersion Tin",
+   "value": "Yes",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Immersion Tin | Yes"
+  },
+  {
+   "label": "Min. Core Thickness",
+   "value": "0.15",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Min. Core Thickness | 0.15"
+  },
+  {
+   "label": "Min. Possible Dielectric Thickness",
+   "value": "0.15",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Min. Possible Dielectric Thickness | 0.15"
+  },
+  {
+   "label": "Controlled Impedance Measurement",
+   "value": "Yes",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Controlled Impedance Measurement | Yes"
+  },
+  {
+   "label": "Green & Blue Masking",
+   "value": "0.06",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Green & Blue Masking | 0.06"
+  },
+  {
+   "label": "Min. Soldermask Web Width Between Pads",
+   "value": "0.08",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Min. Soldermask Web Width Between Pads | 0.08"
+  },
+  {
+   "label": "Other than Green & Blue Masking",
+   "value": "0.120",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Other than Green & Blue Masking | 0.120"
+  },
+  {
+   "label": "Min. Soldermask Web Width Between Pads",
+   "value": "0.120",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Min. Soldermask Web Width Between Pads | 0.120"
+  },
+  {
+   "label": "SM to Trace Clearance",
+   "value": "0.10",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: SM to Trace Clearance | 0.10"
+  },
+  {
+   "label": "Via Fill Max Drill Size",
+   "value": "0.40",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Via Fill Max Drill Size | 0.40"
+  },
+  {
+   "label": "Legend Line Width",
+   "value": "0.15 to 0.20",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Legend Line Width | 0.15 to 0.20"
+  },
+  {
+   "label": "Min. Character Height",
+   "value": "1.00",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Min. Character Height | 1.00"
+  },
+  {
+   "label": "Angle For v-cut",
+   "value": "30 degree",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Angle For v-cut | 30 degree"
+  },
+  {
+   "label": "Jump Scoring",
+   "value": "Yes",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Jump Scoring | Yes"
+  },
+  {
+   "label": "Min. Router Size",
+   "value": "0.80",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Min. Router Size | 0.80"
+  },
+  {
+   "label": "For Routing",
+   "value": "0.25",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: For Routing | 0.25"
+  },
+  {
+   "label": "For Scoring",
+   "value": "0.45",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: For Scoring | 0.45"
+  },
+  {
+   "label": "For Inner layer",
+   "value": "0.4",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: For Inner layer | 0.4"
+  },
+  {
+   "label": "Min. Line Width",
+   "value": "0.30",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Min. Line Width | 0.30"
+  },
+  {
+   "label": "Min. Carbon – Carbon Spacing",
+   "value": "0.25",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Min. Carbon – Carbon Spacing | 0.25"
+  },
+  {
+   "label": "Minimum Width of Any Peel-off Element",
+   "value": "0.50",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Minimum Width of Any Peel-off Element | 0.50"
+  },
+  {
+   "label": "Maximum Coverable Hole ENDSIZE",
+   "value": "6.00",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Maximum Coverable Hole ENDSIZE | 6.00"
+  },
+  {
+   "label": "Minimum Overlap on Copper Pattern",
+   "value": "0.254",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Minimum Overlap on Copper Pattern | 0.254"
+  },
+  {
+   "label": "Minimum Clearance to Free Copper",
+   "value": "0.254",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Minimum Clearance to Free Copper | 0.254"
+  },
+  {
+   "label": "Minimum Distance From PCB Outline",
+   "value": "0.50",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Minimum Distance From PCB Outline | 0.50"
+  },
+  {
+   "label": "PTH Hole Size",
+   "value": "PTH Tolerance | NPTH Hole Size | NPTH Tolerance",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: PTH Hole Size | PTH Tolerance | NPTH Hole Size | NPTH Tolerance"
+  },
+  {
+   "label": "PCB Size",
+   "value": "PCB Thickness | Trace Width / Spacing | Copper Thickness Inside Hole | Bow & twist tolerance",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: PCB Size | PCB Thickness | Trace Width / Spacing | Copper Thickness Inside Hole | Bow & twist tolerance"
+  },
+  {
+   "label": "+/- 0.20 mm",
+   "value": "+/- 20% (Up to 0.8 mm thickness) | +/- 0.20 % | >= 0.0002 | +/- 1%",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: +/- 0.20 mm | +/- 20% (Up to 0.8 mm thickness) | +/- 0.20 % | >= 0.0002 | +/- 1%"
+  },
+  {
+   "label": "RoHS Compliances finishes",
+   "value": "Non-RoHS Finish",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: RoHS Compliances finishes | Non-RoHS Finish"
+  },
+  {
+   "label": "Lead Free HAL",
+   "value": "HAL(sn PB)",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Lead Free HAL | HAL(sn PB)"
+  },
+  {
+   "label": "Color",
+   "value": "Value",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Color | Value"
+  },
+  {
+   "label": "White",
+   "value": "Yes",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: White | Yes"
+  },
+  {
+   "label": "Black",
+   "value": "Yes",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Black | Yes"
+  },
+  {
+   "label": "Yellow",
+   "value": "Yes",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Yellow | Yes"
+  },
+  {
+   "label": "Green",
+   "value": "Yes",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Green | Yes"
+  },
+  {
+   "label": "Blue",
+   "value": "Yes",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Blue | Yes"
+  },
+  {
+   "label": "Red",
+   "value": "Yes",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Red | Yes"
+  },
+  {
+   "label": "Impedance Control",
+   "value": "Yes",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Impedance Control | Yes"
+  },
+  {
+   "label": "Blind / Buried Vias",
+   "value": "Yes",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Blind / Buried Vias | Yes"
+  },
+  {
+   "label": "Carbon Printing",
+   "value": "Yes",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Carbon Printing | Yes"
+  },
+  {
+   "label": "Hard Gold Tabs",
+   "value": "Yes",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Hard Gold Tabs | Yes"
+  },
+  {
+   "label": "Peelable Solder Mask",
+   "value": "Yes",
+   "src": "pcb-technical-capabilities",
+   "line": "ROW: Peelable Solder Mask | Yes"
+  },
+  {
+   "label": "One-Stop-Shop",
+   "value": "PROTO, Pilot and Production volume PCB Fabrication supported",
+   "src": "service-pcb-fabrication-service-in-ahmedabad",
+   "line": "One-Stop-Shop – PROTO, Pilot and Production volume PCB Fabrication supported"
+  }
+ ],
+ "statements": [
+  {
+   "text": "Give us a call or drop by anytime, we endeavour to answer all enquiries within 24 hours on business days. We will be happy to answer your questions.",
+   "src": "contact-us"
+  },
+  {
+   "text": "We can offer maximum outline size of 520*520mm (this will be the useable area)",
+   "src": "pcb-stencil-technical-capabilities"
+  },
+  {
+   "text": "Our standard stencil thickness is 4mil ,5mil, 6mil and 8mil",
+   "src": "pcb-stencil-technical-capabilities"
+  },
+  {
+   "text": "Name of the sample | : | PCB FTS LED 18W 9.5",
+   "src": "pdf-wp-content-uploads-2021-12-tuv-certificate-pdf"
+  },
+  {
+   "text": "Description of sample | : | One sample of 'PCB FTS LED 18W 9.5' received for analysis of",
+   "src": "pdf-wp-content-uploads-2021-12-tuv-certificate-pdf"
+  },
+  {
+   "text": "Quick Turn Express Delivery In 3 Days, 7 Days, And 15 Days",
+   "src": "service-pcb-fabrication-service-in-ahmedabad"
+  },
+  {
+   "text": "We offer different types of laminates like FR-1, FR-2, FR-4, CEM-1, CEM-3, ALCCL , Polyamide (all UL94V-0-rated)",
+   "src": "service-pcb-fabrication-service"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "Quality is paramount at every step. Our PCBs undergo rigorous testing and inspection to ensure they meet your exact specifications. We follow IPC standards to ensure reliability and performance in all assembled boards.",
+   "src": "pcb-assembly-service-in-gandhinagar"
+  },
+  {
+   "text": "| ISO 9001:2008",
+   "src": "pdf-wp-content-uploads-2021-12-iso-certificate-pdf"
+  },
+  {
+   "text": "| Limit | ROHS Directive",
+   "src": "pdf-wp-content-uploads-2021-12-tuv-certificate-pdf"
+  },
+  {
+   "text": "| Substances (ROHS) Directive.",
+   "src": "pdf-wp-content-uploads-2021-12-tuv-certificate-pdf"
+  },
+  {
+   "text": "IPC standards",
+   "src": "service-pcb-assembly-service-in-ahmedabad"
+  },
+  {
+   "text": "IPC III standard compliant",
+   "src": "service-pcb-assembly-service"
+  },
+  {
+   "text": "Leaded Assembly, Lead-free or RoHS Compliant Assembly and No-clean Process Assembly",
+   "src": "service-pcb-assembly-service"
+  },
+  {
+   "text": "Specials Materials for RF & Defense applications like Rogers, Arlon, Tectonic, and Polyimide Pyralux",
+   "src": "service-pcb-fabrication-service-in-ahmedabad"
+  }
+ ]
+}

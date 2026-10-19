@@ -1,0 +1,360 @@
+{
+ "supplier": "p-c-process",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 29 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "faq",
+     "quote": "since the 1970s specifically to concentrate engineering and electronics manufacturing in one connected zone."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-029",
+   "selected": [
+    "Lead-free process (SAC305 or similar)"
+   ],
+   "evidence": [
+    {
+     "src": "faq",
+     "quote": "ENIG, HASL, lead-free HASL, OSP, and immersion silver, with the right pick depending on"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "Serial number / label marking",
+    "Box build / enclosure and cable harness integration"
+   ],
+   "evidence": [
+    {
+     "src": "blind-and-buried-via-boards",
+     "quote": "Call it ‘advanced PCB manufacturing’ if you want the label."
+    },
+    {
+     "src": "automation-pcb-manufacturer",
+     "quote": "fits display and control circuitry into compact panel-mount enclosures."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-004",
+   "value": 1983,
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "About PC Process | Trusted PCB Manufacturing Since 1983"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "ISO 9001",
+    "ISO 13485 (medical)",
+    "REACH compliant"
+   ],
+   "evidence": [
+    {
+     "src": "automation-pcb-manufacturer",
+     "quote": "ISO 9001:2015 and LCSO JSS 52302 certified, manufacturing since 1983."
+    },
+    {
+     "src": "medical-pcb-manufacturing",
+     "quote": "Does PC Process hold ISO 13485?"
+    },
+    {
+     "src": "contact-us",
+     "quote": "Reach Us Directly"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 2,
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "Our manufacturing capabilities support PCB designs ranging from 2 layers up to 24 layers, depending on project requirements."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-002",
+   "value": 24,
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "High-performance multi-layer PCBs up to 24 layers with impedance control and premium materials for demanding"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Rogers / PTFE high-frequency laminates",
+    "Polyimide flex PCB"
+   ],
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "up to 24 layers, heavy copper PCBs, impedance-controlled PCBs, and Rogers material PCBs."
+    },
+    {
+     "src": "pcb-manufacturing",
+     "quote": "Quick-turn prototyping sits alongside flexible circuits, HDI boards"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-020",
+   "selected": [
+    "2 oz",
+    "3 oz"
+   ],
+   "evidence": [
+    {
+     "src": "heavy-copper-boards",
+     "quote": "A standard PCB runs 1 to 2 oz copper, fine for signal-level current."
+    },
+    {
+     "src": "heavy-copper-boards",
+     "quote": "Heavy copper starts around 3 oz and climbs from there, and every oz beyond standard changes how the"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-022",
+   "value": 3.0,
+   "evidence": [
+    {
+     "src": "heavy-copper-boards",
+     "quote": "Heavy copper starts around 3 oz and climbs from there, and every oz beyond standard changes how the"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-024",
+   "selected": [
+    "Controlled impedance",
+    "Castellated holes (plated half-holes)",
+    "Plated edges",
+    "Heavy copper (3 oz and above) boards"
+   ],
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "High-performance multi-layer PCBs up to 24 layers with impedance control and premium materials for demanding applications."
+    },
+    {
+     "src": "capabilities",
+     "quote": "Half PTH Castellated holes"
+    },
+    {
+     "src": "capabilities",
+     "quote": "Edge plating"
+    },
+    {
+     "src": "about-us",
+     "quote": "PCB manufacturing, including multi-layer PCBs up to 24 layers, heavy copper PCBs, impedance-controlled PCBs, and Rogers material PCBs."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-050",
+   "selected": [
+    "Blind vias",
+    "Buried vias",
+    "Laser microvias"
+   ],
+   "evidence": [
+    {
+     "src": "blind-and-buried-via-boards",
+     "quote": "Blind Buried Via PCB Manufacturer Bangalore | PC Process"
+    },
+    {
+     "src": "blind-and-buried-via-boards",
+     "quote": "Is blind and buried via technology the same as HDI PCB design?"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "HASL / lead-free",
+    "ENIG (immersion gold)",
+    "OSP",
+    "Immersion silver"
+   ],
+   "evidence": [
+    {
+     "src": "faq",
+     "quote": "ENIG, HASL, lead-free HASL, OSP, and immersion silver, with the right pick depending on"
+    },
+    {
+     "src": "about-us",
+     "quote": "We offer ENIG and HASL surface finishes, ensuring reliable performance and"
+    },
+    {
+     "src": "faq",
+     "quote": "ENIG, HASL, lead-free HASL, OSP, and immersion silver, with the right pick depending on application,"
+    },
+    {
+     "src": "faq",
+     "quote": "ENIG, HASL, lead-free HASL, OSP, and immersion silver, with the right pick depending on application, shelf life, and"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-067",
+   "value": 0,
+   "evidence": [
+    {
+     "src": "automation-pcb-manufacturer",
+     "quote": "AOI, fly probe, impedance and CMI checks run on 100% of production, not a sample batch."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-090",
+   "selected": [
+    "100% electrical test (flying probe or fixture)"
+   ],
+   "evidence": [
+    {
+     "src": "automation-pcb-manufacturer",
+     "quote": "through one in-house pipeline, from Gerber file review to final electrical test, with nothing handed off outside the facility."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-096",
+   "selected": [
+    "ISO 13485"
+   ],
+   "evidence": [
+    {
+     "src": "medical-pcb-manufacturing",
+     "quote": "Does PC Process hold ISO 13485?"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-001",
+   "selected": [
+    "Flying probe electrical test",
+    "Fixture / bed-of-nails electrical test",
+    "Impedance test (TDR)"
+   ],
+   "evidence": [
+    {
+     "src": "medical-pcb-manufacturing",
+     "quote": "Flying Probe Testing"
+    },
+    {
+     "src": "fr4-rogers-pcb",
+     "quote": "verifies electrical continuity without the cost of a dedicated test fixture, useful for prototype and low-volume Rogers runs."
+    },
+    {
+     "src": "pcb-prototype-manufacturer",
+     "quote": "TDR-based impedance measurement confirms signal integrity performance"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Automated optical inspection (AOI)",
+    "Burn-in / thermal cycling",
+    "Manual visual inspection under magnification"
+   ],
+   "evidence": [
+    {
+     "src": "automation-pcb-manufacturer",
+     "quote": "AOI, fly probe, impedance and CMI checks run on 100% of production, not"
+    },
+    {
+     "src": "automation-pcb-manufacturer",
+     "quote": "noise off a nearby VFD, a via that gives out after the thousandth thermal cycle."
+    },
+    {
+     "src": "blind-and-buried-via-boards",
+     "quote": "board, not a sample batch, since a buried via void won’t show up on visual inspection alone."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-003",
+   "selected": [
+    "First article inspection (FAI) report",
+    "Serial number traceability for every board"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-prototype-manufacturer",
+     "quote": "First Article Inspection"
+    },
+    {
+     "src": "blind-and-buried-via-boards",
+     "quote": "LCSO certified under JSS 52302 for defence-grade traceability."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-001",
+   "selected": [
+    "Customer-supplied parts accepted"
+   ],
+   "evidence": [
+    {
+     "src": "blind-and-buried-via-boards",
+     "quote": "Testimonial copy in this section requires client-supplied quotes."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

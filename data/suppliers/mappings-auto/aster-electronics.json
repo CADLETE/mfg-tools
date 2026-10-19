@@ -1,0 +1,248 @@
+{
+ "supplier": "aster-electronics",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 22 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "Our Mission is to provide electronics Manufacturing facilities to all so everybody can use high quality products and"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided"
+   ],
+   "evidence": [
+    {
+     "src": "advanced-robotics-revolutionizing-industrial-workflows",
+     "quote": "The invention of the surface-mount technology in the 1960s further increased the use of PCBs, as"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "Serial number / label marking"
+   ],
+   "evidence": [
+    {
+     "src": "complete-guide-to-pcb-manufacturing-in-india",
+     "quote": "Component labels, polarity markings, logos, and reference designators are printed on"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "ISO 9001",
+    "RoHS compliant process",
+    "REACH compliant"
+   ],
+   "evidence": [
+    {
+     "src": "complete-guide-to-pcb-manufacturing-in-india",
+     "quote": "ROW: ISO 9001 | Quality management system"
+    },
+    {
+     "src": "complete-guide-to-pcb-manufacturing-in-india",
+     "quote": "ROW: Lead-Free HASL | RoHS compliant | General electronics"
+    },
+    {
+     "src": "about-us",
+     "quote": "In 1930 - Global Reach"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "we, are a prominent name engaged in manufacturing and Supplying Single Sided PCB, Double Sided PCB, Metal Clad PCB, LED PCB."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Rogers / PTFE high-frequency laminates",
+    "Aluminium metal core PCB (MCPCB)",
+    "Polyimide flex PCB",
+    "Rigid-flex PCB"
+   ],
+   "evidence": [
+    {
+     "src": "discover-various-types-of-printed-circuit-boards",
+     "quote": "High-Frequency PCBs"
+    },
+    {
+     "src": "about-us",
+     "quote": "in manufacturing and Supplying Single Sided PCB, Double Sided PCB, Metal Clad PCB, LED PCB."
+    },
+    {
+     "src": "discover-various-types-of-printed-circuit-boards",
+     "quote": "Flexible PCBs"
+    },
+    {
+     "src": "discover-various-types-of-printed-circuit-boards",
+     "quote": "Rigid-Flex PCBs"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-024",
+   "selected": [
+    "Controlled impedance"
+   ],
+   "evidence": [
+    {
+     "src": "sustainable-practices-reducing-waste-in-industrial-production",
+     "quote": "Multilayer PCBs are also used when impedance control is important, such as in some RF applications."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-050",
+   "selected": [
+    "Laser microvias"
+   ],
+   "evidence": [
+    {
+     "src": "sustainable-practices-reducing-waste-in-industrial-production",
+     "quote": "HDI PCBs are often used in cell phones and other portable devices"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "HASL / lead-free",
+    "ENIG (immersion gold)",
+    "OSP"
+   ],
+   "evidence": [
+    {
+     "src": "complete-guide-to-pcb-manufacturing-in-india",
+     "quote": "ROW: Lead-Free HASL | RoHS compliant | General electronics"
+    },
+    {
+     "src": "complete-guide-to-pcb-manufacturing-in-india",
+     "quote": "ROW: ENIG | Flat surface, excellent solderability | Fine-pitch components"
+    },
+    {
+     "src": "complete-guide-to-pcb-manufacturing-in-india",
+     "quote": "ROW: OSP | Low cost | High-volume manufacturing"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-090",
+   "selected": [
+    "100% electrical test (flying probe or fixture)"
+   ],
+   "evidence": [
+    {
+     "src": "complete-guide-to-pcb-manufacturing-in-india",
+     "quote": "Step 10: Electrical Testing"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "NRE-012",
+   "selected": [
+    "Laser-cut stainless steel stencil",
+    "Framed stencil",
+    "Frameless stencil"
+   ],
+   "evidence": [
+    {
+     "src": "services-pcb-smt-stencil",
+     "quote": "Solder paste stencils are laser cut directly from customer supplied Gerber data."
+    },
+    {
+     "src": "services-pcb-smt-stencil",
+     "quote": "To help engineers we currently provide both framed and frameless stencil options for solder paste application on PCB"
+    },
+    {
+     "src": "services-pcb-smt-stencil",
+     "quote": "To help engineers we currently provide both framed and frameless stencil options for solder paste application on PCB boards."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Manual visual inspection under magnification"
+   ],
+   "evidence": [
+    {
+     "src": "complete-guide-to-pcb-manufacturing-in-india",
+     "quote": "Visual inspection"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-003",
+   "selected": [
+    "Serial number traceability for every board",
+    "Statistical process control used"
+   ],
+   "evidence": [
+    {
+     "src": "complete-guide-to-pcb-manufacturing-in-india",
+     "quote": "process analytics are helping manufacturers improve efficiency and traceability."
+    },
+    {
+     "src": "complete-guide-to-pcb-manufacturing-in-india",
+     "quote": "Statistical process control helps maintain consistent production quality over large"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-001",
+   "selected": [
+    "Customer-supplied parts accepted"
+   ],
+   "evidence": [
+    {
+     "src": "services-pcb-smt-stencil",
+     "quote": "Solder paste stencils are laser cut directly from customer supplied Gerber data."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

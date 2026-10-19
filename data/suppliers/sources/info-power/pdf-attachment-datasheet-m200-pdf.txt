@@ -1,0 +1,89 @@
+SOURCE: https://www.iptl.in/attachment/datasheet/M200.pdf
+FETCHED: 2026-10-18
+
+M200 | 19.5" All In One System
+| Intel Intel N2930
+Intel Braswell | IPS panel | HD video in | HD Webcam | Auto rotation
+| (Optional)
+Thin & Light | Wireless LAN | Multi touch
+Feature
+● 19.5" HD TFT LCD with 30,000 hrs backlight lifetime
+● True-flat touchscreen with projected capacitive multi-touch control
+| I/O Interface
+For POS (Point of Sales ) | For POC (Point of Care )
+Scenario: | Scenario:
+| 1
+| 2
+| 3
+| 4
+| 5
+| 6
+●Retail POS Terminal | ●Clinical Monitor | 7
+| 8
+●Self Service Terminal | ●Nursing Cart
+| 1 Card Reader | 5 HDMI-in
+| 2 Audio Jack | 6 Giga LAN
+| 3 USB 2.0 | 7 DC-in Jack
+| 4 USB 3.0 | 8 Kensington Lock
+●Hospitality Terminal | ●Bedside Terminal
+Dimension (mm)
+| 109
+| Industrial
+M200 | Panel PC
+Commercial Panel PC
+LCD
+Display Type | 19.5" TFT-LCD
+Max. Resolution | 1600 x 900
+Max. Colors | 16.7M (6bit)
+Luminance | 250 cd/m2
+Viewing Angle | 178°/178°
+Led Backlight (Hours) | 30000
+TOUCH SCREEN
+Type | P-CAP
+Touch Screen | True-flat 10 points
+SYSTEM
+| ® | ®
+| Processor | Intel Celeron Processor N2930 (2M Cache, up to 2.16 GHz)
+| Chipset | Integrated
+| System Memory | DDR3L 1333MHz, 1 x 204-pin SO-DIMM, Max. 8GB (Non-ECC)
+| Ethernet | Realtek RTL8111G Giga LAN
+| 1 x DC-in Jack
+| 1 x USB 3.0
+| 1 x USB 2.0
+| I/O Port
+Motherboard | 1 x RJ-45
+| 1 x HDMI-in
+| 1 x Audio Combo Jack (1 x Line-out , 1 x Mic-in)
+| Watchdog Timer | -
+| Storage Disk Drive | 1 x SATA 2.5”/3.5" HDD/SSD bay
+| 1 x mPCIe Full size (SATA / USB / PCIe)
+| Expansion Slot
+| 1 x mPCIe Half size (USB / PCIe)
+| Stereo Speaker | 2 x 2W
+| Os Support | Windows 7 32/64bit, Windows 10 64bit, Linux (support by request)
+SIDE I/O PORTS
+SD Card Reader | 1
+Webcam | 1.0 HD mega pixel, HD 720p 16:9 lens with array digital microphone
+System Button | Power,HDMI-in,Volume
+POWER REQUIREMENT
+Power Input | DC 19V
+Power Adapter | AC to DC 65W adapter
+MECHANICAL
+Mounting | VESA mount support 100mm x 100mm (optional)
+Dimension | 501.7mm x 309.41mm x 29mm
+Weight | 3kg (6.6 lb)
+ENVIRONMENTAL
+Operating Temperature | 0°C ~ 35°C
+Storage Temperature | -20°C ~ 60°C
+Storage Humidity | 10% ~ 95% @60°C non-condensing
+Vibration Resistance | Operating Random vibration Test 5-500Hz, 0.3Grms@with HDD
+Shock Resistance | Operating 50 G peak (3 ms duration)
+EMC | CE, FCC Class B
+Front Panel Protection | -
+Ordering Information
+| System I/O
+| USB 3.0 / 2.0 /
+Model Number | CPU | HDMI | Line out / Mic-in | mini PCIe Full / Half size | RS232 | LAN | Wifi/BT | Power
+| CardReader
+| M200 | N2930 | 1 | 1/1/1 | 1(combo jack) | 1/1 | 0 | 1 | optional | DC-in 19V
+| 110

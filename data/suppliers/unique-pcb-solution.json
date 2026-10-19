@@ -1,0 +1,219 @@
+{
+ "supplier": {
+  "id": "unique-pcb-solution",
+  "name": "Unique PCB Solution",
+  "basis": "extracted",
+  "website": "https://uniquepcb.com",
+  "comment": null,
+  "sources": {
+   "about-cfm": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "6748dbe04e15e6f289559fcb3ccf3ee2ee4cc4d557ae5e279aacd0d68566eaa8",
+    "status": 200,
+    "textLines": 33,
+    "url": "https://www.hugedomains.com/about.cfm"
+   },
+   "buying-guide-cfm": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "2e7ed90ed9e822fd50a264f6218a14bce7bb1b2ed46da22d7aee8366911e7151",
+    "status": 200,
+    "textLines": 18,
+    "url": "https://www.hugedomains.com/buying_guide.cfm"
+   },
+   "case-studies-cfm": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "db53f3c4c3fae2ece58239c822f772fc14c8ff7a9b194902aff67be663873d13",
+    "status": 200,
+    "textLines": 15,
+    "url": "https://www.hugedomains.com/case-studies.cfm"
+   },
+   "case-study-crypto-adventure-cfm": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "ad5d43c61ff3e08bd9e5152bca6f42cf1f21e4a87dd7334c2eec86c7c021a78a",
+    "status": 200,
+    "textLines": 28,
+    "url": "https://www.hugedomains.com/case-study-crypto-adventure.cfm"
+   },
+   "categories-cfm": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "bab29e6c2ad2dc8ff04194c281d925b69024357c8a6626679c4a7a6401280972",
+    "status": 200,
+    "textLines": 21,
+    "url": "https://www.hugedomains.com/categories.cfm"
+   },
+   "contact-cfm": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "2f12560b2716a42e7b1893633a587de9c3cc55a8357746fa5797650e330e07f0",
+    "status": 200,
+    "textLines": 21,
+    "url": "https://www.hugedomains.com/contact.cfm"
+   },
+   "domain-profile-cfm-d-fpcdoctor-com": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f5810708eaf3b9aa0908a8f1c8eb777718bfce6e168b54fc18a14e12e7e41bf4",
+    "status": 200,
+    "textLines": 120,
+    "url": "https://www.hugedomains.com/domain_profile.cfm?d=FpcDoctor.com"
+   },
+   "domain-profile-cfm-d-fpcpcb-com": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "aa96285a8b3f3619adb3762b4eb0f81a9bb80d187403a3a49a75e54b4d4d0b67",
+    "status": 200,
+    "textLines": 124,
+    "url": "https://www.hugedomains.com/domain_profile.cfm?d=FpcPcb.com"
+   },
+   "domain-profile-cfm-d-gofpc-com": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "471a0b4e4976b7c80d7121ef35676d80042f956187ca6031c0f416c96a1b7f30",
+    "status": 200,
+    "textLines": 124,
+    "url": "https://www.hugedomains.com/domain_profile.cfm?d=GoFpc.com"
+   },
+   "domain-profile-cfm-d-mrpcb-com": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "37635838a0859eebd7a0da73a7bb868e630802bd588a8c2701481954e0356b24",
+    "status": 200,
+    "textLines": 117,
+    "url": "https://www.hugedomains.com/domain_profile.cfm?d=MrPcb.com"
+   },
+   "domain-profile-cfm-d-pcblib-com": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d2a383605b81805c1fa28b5e5ffd8fd270540ad009997642e6fba0d4d956ac55",
+    "status": 200,
+    "textLines": 117,
+    "url": "https://www.hugedomains.com/domain_profile.cfm?d=PcbLib.com"
+   },
+   "domain-search-cfm-domain-name-pcb": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "e0ea433b8063db76b94bf11194b364000ae4ed10ab5dd9dd1d11dcbccbec22f4",
+    "status": 200,
+    "textLines": 237,
+    "url": "https://www.hugedomains.com/domain_search.cfm?domain_name=Pcb"
+   },
+   "domain-search-cfm-domain-name-unique": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "c2d72051243f1a849bb77b5fdccc02654d02d9727e059f28c713a5064d9c115b",
+    "status": 200,
+    "textLines": 237,
+    "url": "https://www.hugedomains.com/domain_search.cfm?domain_name=Unique"
+   },
+   "escrow-cfm": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "b71a80955172e825934f5b5c5bc0975558ae780efced34c160709a0435c1dc35",
+    "status": 200,
+    "textLines": 17,
+    "url": "https://www.hugedomains.com/escrow.cfm"
+   },
+   "faq-cfm": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "fe2b54c6af95e83769aba2cdce64835f4ef8565fec9f66b6ff1afbcdc434dcaf",
+    "status": 200,
+    "textLines": 112,
+    "url": "https://www.hugedomains.com/faq.cfm"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "876058c3ae5a68710ddf3855bbb56f01d0d1bd3f7c084df41f3d06f885e95b5c",
+    "status": 200,
+    "textLines": 137,
+    "url": "https://www.hugedomains.com/domain_profile.cfm?d=uniquepcb.com"
+   },
+   "index-cfm": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "2ea29085284f1d53d7aa667b21108210846d0f9b3bb6e240cd5c0135fd25a301",
+    "status": 200,
+    "textLines": 202,
+    "url": "https://www.hugedomains.com/index.cfm"
+   },
+   "my-favorites-cfm": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "7068c99596d7d6a3ba2b3f68ef7e8f5087ecf36547b9b132761a38412d68fb22",
+    "status": 200,
+    "textLines": 6,
+    "url": "https://www.hugedomains.com/my-favorites.cfm"
+   },
+   "namebright-cfm": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "f91d0d5729b6e5049456a5a9bf2a44522ebf49836ca239fdc55c3c7a41af67cd",
+    "status": 200,
+    "textLines": 28,
+    "url": "https://www.hugedomains.com/namebright.cfm"
+   },
+   "payment-plan-login-cfm": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "ecb7caf4e4a6a8418290972fde3cce06e21223e9af8a0d550ebeb62d14f7fd05",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://www.hugedomains.com/payment-plan-login.cfm"
+   },
+   "payment-plan-setup-cfm-d-uniquepcb-com": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "7310b0d618a9559c313c7f9790d2a5e57c5f1de984a62ae45916e7c048b567a5",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://www.hugedomains.com/payment-plan-setup.cfm?d=UniquePcb.com"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "CO-004": 2005,
+  "FAB-005": [
+   "Polyimide flex PCB"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "domain-search-cfm-domain-name-pcb",
+     "quote": "PcbPcba.com$2,595.00"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-cfm",
+     "quote": "We've been online since 2005 and in that time have helped thousands of customers find their"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "domain-profile-cfm-d-fpcdoctor-com",
+     "quote": "Fpc"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

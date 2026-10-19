@@ -1,0 +1,415 @@
+{
+ "supplier": "nsm-circuits",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 3 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "Through-hole (THT) assembly"
+   ],
+   "evidence": [
+    {
+     "src": "our-services",
+     "quote": "– supports both through-hole and surface-mount technology (SMT"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-029",
+   "selected": [
+    "Lead-free process (SAC305 or similar)"
+   ],
+   "evidence": [
+    {
+     "src": "our-services",
+     "quote": "ROW: Solder Type: | Lead , ENIG & Lead-free – RoHS"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "RoHS compliant process"
+   ],
+   "evidence": [
+    {
+     "src": "our-services",
+     "quote": "Immersion Gold, HASL,ROHS"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Single-layer, double-layer & multilayer PCBs (up to 10+ layers)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-002",
+   "value": 2,
+   "evidence": [
+    {
+     "src": "our-services",
+     "quote": "Reduced board size compared to 2-layer alternatives"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-004",
+   "selected": [
+    "FR4 standard Tg (130 to 140 C)",
+    "FR4 mid Tg (150 to 170 C)",
+    "FR4 high Tg (170 C or above)"
+   ],
+   "evidence": [
+    {
+     "src": "our-services",
+     "quote": "ROW: Material | FR-4 | FR-4 Standard Tg 130-140/ Tg 155 |"
+    },
+    {
+     "src": "home",
+     "quote": "High-Frequency, High-TG, and HDI PCBs"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Aluminium metal core PCB (MCPCB)",
+    "Polyimide flex PCB",
+    "Rigid-flex PCB"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Metal Core (MCPCB) and Aluminum PCBs"
+    },
+    {
+     "src": "home",
+     "quote": "Rigid, Flex, and Rigid-Flex boards"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-009",
+   "value": 500.0,
+   "evidence": [
+    {
+     "src": "our-services",
+     "quote": "ROW: Max. Dimension | 400x500mm | The maximum dimension nsm circuits can accept |"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-010",
+   "value": 400.0,
+   "evidence": [
+    {
+     "src": "our-services",
+     "quote": "ROW: Max. Dimension | 400x500mm | The maximum dimension nsm circuits can accept |"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-015",
+   "value": 2.0,
+   "evidence": [
+    {
+     "src": "our-services",
+     "quote": "ROW: Board Thickness | 0.4.6/0.6/0.8/1.0/1.2/1.6/2.0mm\\2.4mm \\3.2mm | The thickness of finished board |"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-016",
+   "value": 3.2,
+   "evidence": [
+    {
+     "src": "our-services",
+     "quote": "ROW: Board Thickness | 0.4.6/0.6/0.8/1.0/1.2/1.6/2.0mm\\2.4mm \\3.2mm | The thickness of finished board |"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-017",
+   "selected": [
+    "0.8 mm",
+    "1.0 mm",
+    "1.6 mm",
+    "2.0 mm",
+    "2.4 mm",
+    "3.2 mm"
+   ],
+   "evidence": [
+    {
+     "src": "our-services",
+     "quote": "Thickness Tolerance ( Thickness < 1.0mm) | ± 0.1mm | e.g. For the 0.8mm board thickness, the finished board thickness ranges from"
+    },
+    {
+     "src": "our-services",
+     "quote": "ROW: Thickness Tolerance ( Thickness≥1.0mm) | ± 10% | e.g. For the 1.6mm board thickness, the finished board"
+    },
+    {
+     "src": "our-services",
+     "quote": "ROW: Thickness Tolerance ( Thickness≥1.0mm) | ± 10% | e.g. For the 1.6mm board thickness, the finished board thickness ranges from"
+    },
+    {
+     "src": "our-services",
+     "quote": "ROW: Board Thickness | 0.4.6/0.6/0.8/1.0/1.2/1.6/2.0mm\\2.4mm \\3.2mm | The thickness of finished board |"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-018",
+   "value": 10.0,
+   "evidence": [
+    {
+     "src": "our-services",
+     "quote": "ROW: Thickness Tolerance ( Thickness≥1.0mm) | ± 10% | e.g. For the 1.6mm board thickness, the finished board thickness ranges from 1.44mm(T-1.6×10%) to 1.76mm(T+1.6×10%) |"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-019",
+   "value": 0.1,
+   "evidence": [
+    {
+     "src": "our-services",
+     "quote": "ROW: Thickness Tolerance ( Thickness < 1.0mm) | ± 0.1mm | e.g. For the 0.8mm board thickness, the finished board thickness ranges from 0.7mm(T-0.1) to 0.9mm(T+0.1). |"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-020",
+   "selected": [
+    "1 oz"
+   ],
+   "evidence": [
+    {
+     "src": "our-services",
+     "quote": "ROW: 1oz Copper | 0.13mm | 0.3mm |"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-022",
+   "value": 1.0,
+   "evidence": [
+    {
+     "src": "our-services",
+     "quote": "ROW: 1oz Copper | 0.13mm | 0.3mm |"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-024",
+   "selected": [
+    "Controlled impedance",
+    "Castellated holes (plated half-holes)"
+   ],
+   "evidence": [
+    {
+     "src": "our-services",
+     "quote": "ROW: Controlled Impedance | 2/4 layer, default layer stack-up | Controlled Impedance PCB Layer"
+    },
+    {
+     "src": "our-services",
+     "quote": "Edge Castellation"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-034",
+   "value": 0.3,
+   "evidence": [
+    {
+     "src": "our-services",
+     "quote": "ROW: Drill Hole Size (Mechanical) | 0.30mm- 6.30mm | Min. drill size is 0.30mm. Max. drill size is 6.30mm. |"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-035",
+   "value": 6.3,
+   "evidence": [
+    {
+     "src": "our-services",
+     "quote": "ROW: Drill Hole Size (Mechanical) | 0.30mm- 6.30mm | Min. drill size is 0.30mm. Max. drill size is 6.30mm. |"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-040",
+   "value": 0.08,
+   "evidence": [
+    {
+     "src": "our-services",
+     "quote": "ROW: Hole size Tolerance (Plated) | +0.13mm/-0.08mm | e.g. for the 1.00mm Plated hole, the finished hole size between 0.92mm to 1.13mm is acceptable. |"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-050",
+   "selected": [
+    "Blind vias",
+    "Buried vias",
+    "Laser microvias"
+   ],
+   "evidence": [
+    {
+     "src": "our-services",
+     "quote": "ROW: Blind/Buried Vias | Don’t support | Currently we don’t support Blind/Buried Vias,"
+    },
+    {
+     "src": "our-services",
+     "quote": "ROW: Blind/Buried Vias | Don’t support | Currently we don’t support Blind/Buried Vias, only"
+    },
+    {
+     "src": "home",
+     "quote": "High-Frequency, High-TG, and HDI PCBs"
+    },
+    {
+     "src": "our-services",
+     "quote": "ROW: Blind/Buried Vias | Don’t support | Currently we don’t support Blind/Buried Vias, only make through holes. |"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "HASL / lead-free",
+    "ENIG (immersion gold)"
+   ],
+   "evidence": [
+    {
+     "src": "our-services",
+     "quote": "Type: Rigid PCBs, Flexible PCBs,Metal core PCBs Surface finish: lead/lead-free HASL, ENIG,"
+    },
+    {
+     "src": "our-services",
+     "quote": "Immersion Gold, HASL,ROHS"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-058",
+   "selected": [
+    "green",
+    "black",
+    "blue",
+    "red",
+    "white",
+    "yellow"
+   ],
+   "evidence": [
+    {
+     "src": "our-services",
+     "quote": "ROW: Solder bridge | 0.2mm(green) 0.254mm(other colors) | To have solder mask bridge, the spacing"
+    },
+    {
+     "src": "our-services",
+     "quote": "ROW: Solder mask color | green, red, yellow, blue, white, and black. | We use LPI (Liquid Photo Imageable) solder mask. It is the most"
+    },
+    {
+     "src": "our-services",
+     "quote": "ROW: Solder mask color | green, red, yellow, blue, white, and black. | We use LPI (Liquid Photo Imageable) solder"
+    },
+    {
+     "src": "our-services",
+     "quote": "ROW: Solder mask color | green, red, yellow, blue, white, and black. | We use LPI (Liquid Photo"
+    },
+    {
+     "src": "our-services",
+     "quote": "ROW: Solder mask color | green, red, yellow, blue, white, and black. | We use LPI (Liquid Photo Imageable) solder mask. It is"
+    },
+    {
+     "src": "our-services",
+     "quote": "ROW: Solder mask color | green, red, yellow, blue, white, and black. | We use LPI (Liquid Photo Imageable)"
+    },
+    {
+     "src": "our-services",
+     "quote": "ROW: Solder mask color | green, red, yellow, blue, white, and black. | We use LPI (Liquid Photo Imageable) solder mask. It is the most common type of mask used today. |"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-082",
+   "selected": [
+    "V-score (V-cut) offered",
+    "Tab-route with mouse bites offered",
+    "Break-away rails offered"
+   ],
+   "evidence": [
+    {
+     "src": "our-services",
+     "quote": "Routing, punching, V-Cut"
+    },
+    {
+     "src": "our-services",
+     "quote": "| The single round board size should be≥20mmx20mm. Panelize with stamp holes and add tooling strips on four board edges |"
+    },
+    {
+     "src": "our-services",
+     "quote": "ROW: Min. Width of Breakaway Tab | 3mm | The minimum width of breakaway tab is 3mm. For breakaway"
+    },
+    {
+     "src": "our-services",
+     "quote": "ROW: Trace to V-cut line | 0.4mm | Ship as panel with V-scoring: Trace to V-cut line≥0.4mm |"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

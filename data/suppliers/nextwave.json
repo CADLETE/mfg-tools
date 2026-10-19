@@ -1,0 +1,131 @@
+{
+ "supplier": {
+  "id": "nextwave",
+  "name": "Nextwave Technologies",
+  "basis": "extracted",
+  "website": "https://nextwavetechnologies.in",
+  "comment": null,
+  "sources": {
+   "brands-we-cater": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5cd23b1a4b935d1ce7416c6b0cd947dbd0cc1ca688c1c84e99ad2e8d77303ef0",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://nextwavetechnologies.in/brands-we-cater"
+   },
+   "brochure-26-line-card": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7bd952dbeae161c7acbdc166bbfba891b9d27e9316bf0382cc41e8fed6c704c2",
+    "status": 200,
+    "textLines": 29,
+    "url": "https://nextwavetechnologies.in/brochure-%26-line-card"
+   },
+   "contact-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "55cbfcb9f4fafa29f921016eaed2245d6abe0bb11fb14a5cb5fc78ec94e076f5",
+    "status": 200,
+    "textLines": 42,
+    "url": "https://nextwavetechnologies.in/contact-us"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7fe10ab093772846f59f8ad1ace50f99791484b94095429180119b9cc72fa2df",
+    "status": 200,
+    "textLines": 35,
+    "url": "https://nextwavetechnologies.in/about-us"
+   },
+   "our-specialization": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0cf891ed8af8dc52061378529f4ed4ee431a9bd2fc0d542b7d4764d024fb0112",
+    "status": 200,
+    "textLines": 43,
+    "url": "https://nextwavetechnologies.in/our-specialization"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "Through-hole (THT) assembly",
+   "Mixed SMT + THT"
+  ],
+  "FAB-001": 1,
+  "FAB-002": 22,
+  "FAB-017": [
+   "1.6 mm"
+  ],
+  "FAB-055": [
+   "HASL / leaded",
+   "HASL / lead-free"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "IC Suppliers, PCB Suppliers, PCB Designing, PCB Fabrication, PCB Assembly, PCB Prototyping, PCB Testing, Troubleshooting"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "our-specialization",
+     "quote": "We offer customized Electronics SMT & THT PCB Assembly solutions."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "our-specialization",
+     "quote": "in supplying high precision customized PCB fabrication ranging from single-sided PCB fabrication to 22 layers."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "our-specialization",
+     "quote": "customized PCB fabrication ranging from single-sided PCB fabrication to 22 layers."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-017": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "brands-we-cater",
+     "quote": "(1.6 mm Thickness, upto 100mm*100mm, 35um, HASL, 2L)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "brands-we-cater",
+     "quote": "(1.6 mm Thickness, upto 100mm*100mm, 35um, HASL, 2L)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

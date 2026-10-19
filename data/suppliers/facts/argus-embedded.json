@@ -1,0 +1,604 @@
+{
+ "rows": [
+  {
+   "label": "Service Location",
+   "value": "India",
+   "src": "electronic-contract-manufacturing-service-html",
+   "line": "ROW: Service Location | India"
+  },
+  {
+   "label": "Type of Product",
+   "value": "Kitted",
+   "src": "electronic-contract-manufacturing-service-html",
+   "line": "ROW: Type of Product | Kitted"
+  },
+  {
+   "label": "Standards",
+   "value": "ISO 14001, ISO 9001",
+   "src": "electronic-contract-manufacturing-service-html",
+   "line": "ROW: Standards | ISO 14001, ISO 9001"
+  },
+  {
+   "label": "Structures Material",
+   "value": "FR4",
+   "src": "electronic-contract-manufacturing-service-html",
+   "line": "ROW: Structures Material | FR4"
+  },
+  {
+   "label": "Pcb Layer Type",
+   "value": "Multilayer",
+   "src": "electronic-contract-manufacturing-service-html",
+   "line": "ROW: Pcb Layer Type | Multilayer"
+  },
+  {
+   "label": "Levels Of Box Build Assembly",
+   "value": "Box Level",
+   "src": "electronic-contract-manufacturing-service-html",
+   "line": "ROW: Levels Of Box Build Assembly | Box Level"
+  },
+  {
+   "label": "Board Thickness",
+   "value": "0.8/1.6/2.0/2.4mm",
+   "src": "electronic-contract-manufacturing-service-html",
+   "line": "ROW: Board Thickness | 0.8/1.6/2.0/2.4mm"
+  },
+  {
+   "label": "Material",
+   "value": "FR4",
+   "src": "electronic-contract-manufacturing-service-html",
+   "line": "ROW: Material | FR4"
+  },
+  {
+   "label": "Number Of Layers",
+   "value": "30",
+   "src": "electronic-contract-manufacturing-service-html",
+   "line": "ROW: Number Of Layers | 30"
+  },
+  {
+   "label": "Color",
+   "value": "Green, Red, Black, white",
+   "src": "electronic-contract-manufacturing-service-html",
+   "line": "ROW: Color | Green, Red, Black, white"
+  },
+  {
+   "label": "Brand",
+   "value": "Argus",
+   "src": "electronic-contract-manufacturing-service-html",
+   "line": "ROW: Brand | Argus"
+  },
+  {
+   "label": "Flame Resistance",
+   "value": "Yes",
+   "src": "electronic-contract-manufacturing-service-html",
+   "line": "ROW: Flame Resistance | Yes"
+  },
+  {
+   "label": "Testing Point",
+   "value": "FPT, BBT",
+   "src": "electronic-contract-manufacturing-service-html",
+   "line": "ROW: Testing Point | FPT, BBT"
+  },
+  {
+   "label": "Type of Mechanical Design",
+   "value": "Product Design",
+   "src": "electronic-contract-manufacturing-service-html",
+   "line": "ROW: Type of Mechanical Design | Product Design"
+  },
+  {
+   "label": "Type of Technology",
+   "value": "CAD / CAM",
+   "src": "electronic-contract-manufacturing-service-html",
+   "line": "ROW: Type of Technology | CAD / CAM"
+  },
+  {
+   "label": "Type of Service Provider",
+   "value": "Designing Firm",
+   "src": "electronic-contract-manufacturing-service-html",
+   "line": "ROW: Type of Service Provider | Designing Firm"
+  },
+  {
+   "label": "Type of Service Contract",
+   "value": "Project Based",
+   "src": "electronic-contract-manufacturing-service-html",
+   "line": "ROW: Type of Service Contract | Project Based"
+  },
+  {
+   "label": "Thickness",
+   "value": "1mm/2mm/custom",
+   "src": "electronic-contract-manufacturing-service-html",
+   "line": "ROW: Thickness | 1mm/2mm/custom"
+  },
+  {
+   "label": "Service Mode",
+   "value": "Offline",
+   "src": "electronic-contract-manufacturing-service-html",
+   "line": "ROW: Service Mode | Offline"
+  },
+  {
+   "label": "Type Of Enclosure",
+   "value": "plastic, metal",
+   "src": "electronic-contract-manufacturing-service-html",
+   "line": "ROW: Type Of Enclosure | plastic, metal"
+  },
+  {
+   "label": "Service Type",
+   "value": "Installation",
+   "src": "electronic-contract-manufacturing-service-html",
+   "line": "ROW: Service Type | Installation"
+  },
+  {
+   "label": "Service Charges",
+   "value": "as per project complexity",
+   "src": "electronic-contract-manufacturing-service-html",
+   "line": "ROW: Service Charges | as per project complexity"
+  },
+  {
+   "label": "Material",
+   "value": "RoHS",
+   "src": "electronic-contract-manufacturing-service-html",
+   "line": "ROW: Material | RoHS"
+  },
+  {
+   "label": "Automation Grade",
+   "value": "Automatic",
+   "src": "electronic-contract-manufacturing-service-html",
+   "line": "ROW: Automation Grade | Automatic"
+  },
+  {
+   "label": "Copper Thickness",
+   "value": "35/70/105",
+   "src": "electronic-contract-manufacturing-service-html",
+   "line": "ROW: Copper Thickness | 35/70/105"
+  },
+  {
+   "label": "Line Spacing (Millimeter)",
+   "value": ".1mm",
+   "src": "electronic-contract-manufacturing-service-html",
+   "line": "ROW: Line Spacing (Millimeter) | .1mm"
+  },
+  {
+   "label": "Type Of Layers",
+   "value": "multilayer",
+   "src": "electronic-contract-manufacturing-service-html",
+   "line": "ROW: Type Of Layers | multilayer"
+  },
+  {
+   "label": "Board Thickness (Millimeter)",
+   "value": "0.8/1.0/1.6/2.0/2.4/3.2",
+   "src": "electronic-contract-manufacturing-service-html",
+   "line": "ROW: Board Thickness (Millimeter) | 0.8/1.0/1.6/2.0/2.4/3.2"
+  },
+  {
+   "label": "Assembly Type",
+   "value": "Surface Mount Technology",
+   "src": "electronics-assembly-services-html",
+   "line": "ROW: Assembly Type | Surface Mount Technology"
+  },
+  {
+   "label": "Usage/Application",
+   "value": "Electronics",
+   "src": "electronics-assembly-services-html",
+   "line": "ROW: Usage/Application | Electronics"
+  },
+  {
+   "label": "Board Type",
+   "value": "Multi Layered",
+   "src": "electronics-assembly-services-html",
+   "line": "ROW: Board Type | Multi Layered"
+  },
+  {
+   "label": "Country of Origin",
+   "value": "Made in India",
+   "src": "electronics-assembly-services-html",
+   "line": "ROW: Country of Origin | Made in India"
+  },
+  {
+   "label": "service location",
+   "value": "india",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: service location | india"
+  },
+  {
+   "label": "application",
+   "value": "PCB assembky",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: application | PCB assembky"
+  },
+  {
+   "label": "Service Type",
+   "value": "Turnkey",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Service Type | Turnkey"
+  },
+  {
+   "label": "Assembly Type",
+   "value": "SMT",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Assembly Type | SMT"
+  },
+  {
+   "label": "Order Volume",
+   "value": "Mid Volume",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Order Volume | Mid Volume"
+  },
+  {
+   "label": "Usage/Application",
+   "value": "Automotive",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Usage/Application | Automotive"
+  },
+  {
+   "label": "Inspection Type",
+   "value": "Pre Shipment Inspection",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Inspection Type | Pre Shipment Inspection"
+  },
+  {
+   "label": "min SMT size",
+   "value": "01002",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: min SMT size | 01002"
+  },
+  {
+   "label": "max pcb size",
+   "value": "510mmx510mm",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: max pcb size | 510mmx510mm"
+  },
+  {
+   "label": "additional service",
+   "value": "conformal coating",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: additional service | conformal coating"
+  },
+  {
+   "label": "Product Type",
+   "value": "PCB Assembly",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Product Type | PCB Assembly"
+  },
+  {
+   "label": "Application",
+   "value": "IoT Devices, Security Systems, Consumer Electronics, Medical Devices, Aerospace & Defense, Industrial Control, Power Electronics, Lighting, Automotive, Telecommunication",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Application | IoT Devices, Security Systems, Consumer Electronics, Medical Devices, Aerospace & Defense, Industrial Control, Power Electronics, Lighting, Automotive, Telecommunication"
+  },
+  {
+   "label": "Usage/Application",
+   "value": "PCB Assembly",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Usage/Application | PCB Assembly"
+  },
+  {
+   "label": "Industry Served",
+   "value": "Medical, Automotive, Telecom, Industrial, Consumer, Defence",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Industry Served | Medical, Automotive, Telecom, Industrial, Consumer, Defence"
+  },
+  {
+   "label": "Solder Type",
+   "value": "Lead Free",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Solder Type | Lead Free"
+  },
+  {
+   "label": "Soldering Method",
+   "value": "Reflow Soldering, Wave Soldering, Manual Soldering, Dip Soldering, Selective Soldering",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Soldering Method | Reflow Soldering, Wave Soldering, Manual Soldering, Dip Soldering, Selective Soldering"
+  },
+  {
+   "label": "Material",
+   "value": "SS",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Material | SS"
+  },
+  {
+   "label": "Part Number",
+   "value": "Argus",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Part Number | Argus"
+  },
+  {
+   "label": "PCB Layer Count",
+   "value": "10 Layer",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: PCB Layer Count | 10 Layer"
+  },
+  {
+   "label": "Max PCB Size",
+   "value": "401–600 mm",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Max PCB Size | 401–600 mm"
+  },
+  {
+   "label": "Production Volume",
+   "value": "High Volume",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Production Volume | High Volume"
+  },
+  {
+   "label": "Testing Offered",
+   "value": "Burn In, Functional Test, Visual Inspection, In Circuit Test, X Ray",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Testing Offered | Burn In, Functional Test, Visual Inspection, In Circuit Test, X Ray"
+  },
+  {
+   "label": "types",
+   "value": "micro stencil, mini stencil, full board stencil",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: types | micro stencil, mini stencil, full board stencil"
+  },
+  {
+   "label": "additional service",
+   "value": "stepped cut pcb stencil",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: additional service | stepped cut pcb stencil"
+  },
+  {
+   "label": "Layer Count",
+   "value": "12",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Layer Count | 12"
+  },
+  {
+   "label": "Type of PCB",
+   "value": "Multi Layer PCB",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Type of PCB | Multi Layer PCB"
+  },
+  {
+   "label": "Base Material",
+   "value": "FR4",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Base Material | FR4"
+  },
+  {
+   "label": "Board Size",
+   "value": "100 x 150 mm",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Board Size | 100 x 150 mm"
+  },
+  {
+   "label": "Board Type",
+   "value": "Copper Clad",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Board Type | Copper Clad"
+  },
+  {
+   "label": "Copper Thickness",
+   "value": "1 oz",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Copper Thickness | 1 oz"
+  },
+  {
+   "label": "Hole Pitch",
+   "value": "2.54 mm",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Hole Pitch | 2.54 mm"
+  },
+  {
+   "label": "Board Thickness",
+   "value": "1.6 mm",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Board Thickness | 1.6 mm"
+  },
+  {
+   "label": "Solder Mask",
+   "value": "Green",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Solder Mask | Green"
+  },
+  {
+   "label": "Usage/Application",
+   "value": "commercial",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Usage/Application | commercial"
+  },
+  {
+   "label": "Material",
+   "value": "electronic assemblies",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Material | electronic assemblies"
+  },
+  {
+   "label": "Structures Material",
+   "value": "Mild Steel",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Structures Material | Mild Steel"
+  },
+  {
+   "label": "product type",
+   "value": "electronic assemblies",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: product type | electronic assemblies"
+  },
+  {
+   "label": "country of origin",
+   "value": "India",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: country of origin | India"
+  },
+  {
+   "label": "Type Of layers",
+   "value": "Multi Layer",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Type Of layers | Multi Layer"
+  },
+  {
+   "label": "Compomemt Embeded Method",
+   "value": "PWB, PCBA, PCA",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Compomemt Embeded Method | PWB, PCBA, PCA"
+  },
+  {
+   "label": "Methods Of production",
+   "value": "Large Volume",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Methods Of production | Large Volume"
+  },
+  {
+   "label": "Service Charges",
+   "value": "NA",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Service Charges | NA"
+  },
+  {
+   "label": "Customization",
+   "value": "Customized",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Customization | Customized"
+  },
+  {
+   "label": "Circuit Printing Methods",
+   "value": "Photoengraving",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Circuit Printing Methods | Photoengraving"
+  },
+  {
+   "label": "Jig type",
+   "value": "Testing jig",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Jig type | Testing jig"
+  },
+  {
+   "label": "PCB size",
+   "value": "Up to 400x400 mm",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: PCB size | Up to 400x400 mm"
+  },
+  {
+   "label": "Display Type",
+   "value": "Analog",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Display Type | Analog"
+  },
+  {
+   "label": "Base material",
+   "value": "Aluminium",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Base material | Aluminium"
+  },
+  {
+   "label": "Usage/Application",
+   "value": "Industrial",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Usage/Application | Industrial"
+  },
+  {
+   "label": "Operation",
+   "value": "Semi automatic",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Operation | Semi automatic"
+  },
+  {
+   "label": "Fixture type",
+   "value": "Adjustable",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Fixture type | Adjustable"
+  },
+  {
+   "label": "Packaging Type",
+   "value": "Box",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Packaging Type | Box"
+  },
+  {
+   "label": "Color",
+   "value": "Black",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Color | Black"
+  },
+  {
+   "label": "Grade",
+   "value": "Semi Automatic",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Grade | Semi Automatic"
+  },
+  {
+   "label": "Material",
+   "value": "Mild Steel",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Material | Mild Steel"
+  },
+  {
+   "label": "Application Method",
+   "value": "Spray",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Application Method | Spray"
+  },
+  {
+   "label": "Color",
+   "value": "Clear",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Color | Clear"
+  },
+  {
+   "label": "Brand",
+   "value": "Humiseal",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Brand | Humiseal"
+  },
+  {
+   "label": "Material",
+   "value": "Silicone",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Material | Silicone"
+  },
+  {
+   "label": "Curing Method",
+   "value": "UV Cure",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Curing Method | UV Cure"
+  },
+  {
+   "label": "Design Type",
+   "value": "PCB Design",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Design Type | PCB Design"
+  },
+  {
+   "label": "Service Location",
+   "value": "India USA",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Service Location | India USA"
+  },
+  {
+   "label": "Type Of Product",
+   "value": "prototype",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Type Of Product | prototype"
+  },
+  {
+   "label": "Structures Material",
+   "value": "PCB",
+   "src": "electronics-manufacturing-services-html",
+   "line": "ROW: Structures Material | PCB"
+  }
+ ],
+ "statements": [
+  {
+   "text": "Custom sheet metal enclosure manufacturing solutions in aluminium, mild steel and stainless steel with sheet thickness 0.5 mm to 10 mm.",
+   "src": "electronics-assembly-services-html"
+  },
+  {
+   "text": "Multilayer boards up to 60 layers",
+   "src": "electronics-manufacturing-services-html"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "PCB assembly includes Solder Joint quality analysis with x-ray inspection and digital stereoscope as per IPC-A-610 Acceptable Solder Criteria for class 1, Class 2 and class 3 Printed Circuit Board Assembly.",
+   "src": "electronics-manufacturing-services-html"
+  },
+  {
+   "text": "Our operations are guided to attain highest level of certification required to support the customer and product requirements. Our facilities are ISO 13485:2003 & ISO9001:2008 certified; FDA and Singapore HSA registered facilities.",
+   "src": "electronics-manufacturing-services-html"
+  },
+  {
+   "text": "ISO 14001, ISO 9001",
+   "src": "home"
+  }
+ ]
+}

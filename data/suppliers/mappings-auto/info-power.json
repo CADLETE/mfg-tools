@@ -1,0 +1,523 @@
+{
+ "supplier": "info-power",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 59 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "about-us-html",
+     "quote": "in India which has been growing rapidly since the year 2000 when the electronics manufacturing market started to open in India."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "Through-hole (THT) assembly",
+    "Mixed SMT + THT",
+    "Wave soldering",
+    "BGA assembly"
+   ],
+   "evidence": [
+    {
+     "src": "about-us-html",
+     "quote": "Infopower has 2 state-of-the-art fully automated JUKI SMT lines with capability to assemble boards with BGA’s, uBGA’s, CSP,"
+    },
+    {
+     "src": "pdf-images-complete-20flow-20chart-revb-pdf",
+     "quote": "| Off-Line Codes Programming | Surface Mount Production | Through Hole Preparation & Mounting"
+    },
+    {
+     "src": "facilities-capabilities-html",
+     "quote": "extremely dense and miniature packages for a range of high mix and mixed technology PCBA’s."
+    },
+    {
+     "src": "facilities-capabilities-html",
+     "quote": "Lead Free Wave Soldering Machine"
+    },
+    {
+     "src": "about-us-html",
+     "quote": "automated JUKI SMT lines with capability to assemble boards with BGA’s, uBGA’s, CSP, QFP’s, POP’s and all other critical and dense pitch"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-015",
+   "value": "01005",
+   "evidence": [
+    {
+     "src": "about-us-html",
+     "quote": "critical and dense pitch devices besides handling chip components of 01005 size."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-016",
+   "selected": [
+    "01005 package supported",
+    "QFN / DFN",
+    "QFP / TQFP / LQFP",
+    "PoP (package on package) / CSP / WLCSP"
+   ],
+   "evidence": [
+    {
+     "src": "about-us-html",
+     "quote": "critical and dense pitch devices besides handling chip components of 01005 size."
+    },
+    {
+     "src": "facilities-capabilities-html",
+     "quote": "with glue dispensing and can handle various IC packages such as QFP, QFN, DFN, TSSOP, MSOP, TQFP, Package on Package, PBGA’s, etc."
+    },
+    {
+     "src": "about-us-html",
+     "quote": "lines with capability to assemble boards with BGA’s, uBGA’s, CSP, QFP’s, POP’s and all other critical and dense pitch devices besides"
+    },
+    {
+     "src": "about-us-html",
+     "quote": "SMT lines with capability to assemble boards with BGA’s, uBGA’s, CSP, QFP’s, POP’s and all other critical and dense pitch devices besides"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-026",
+   "value": "juki smt lines with capability to assemble b",
+   "evidence": [
+    {
+     "src": "about-us-html",
+     "quote": "Infopower has 2 state-of-the-art fully automated JUKI SMT lines with capability to assemble boards with BGA’s, uBGA’s, CSP, QFP’s, POP’s and all other critical"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-029",
+   "selected": [
+    "Lead-free process (SAC305 or similar)"
+   ],
+   "evidence": [
+    {
+     "src": "facilities-capabilities-html",
+     "quote": "Lead Free Wave Soldering Machine"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-031",
+   "selected": [
+    "MSD handling and baking oven",
+    "ESD-controlled production area",
+    "Board cleaning (ultrasonic / aqueous)"
+   ],
+   "evidence": [
+    {
+     "src": "pdf-images-complete-20flow-20chart-revb-pdf",
+     "quote": "| Contract Review | New Product | Moisture Sensitive | Off-Line codes | 8.5 Improvement"
+    },
+    {
+     "src": "pdf-images-complete-20flow-20chart-revb-pdf",
+     "quote": "| ESD Procedure | Measurement"
+    },
+    {
+     "src": "facilities-capabilities-html",
+     "quote": "Ultrasonic Cleaning Machines"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "Conformal coating",
+    "Potting / encapsulation",
+    "Glue / adhesive dispensing",
+    "MCU programming / firmware flashing",
+    "Serial number / label marking",
+    "Box build / enclosure and cable harness integration"
+   ],
+   "evidence": [
+    {
+     "src": "facilities-capabilities-html",
+     "quote": "Semi Automatic Conformal Coating"
+    },
+    {
+     "src": "pdf-images-complete-20flow-20chart-revb-pdf",
+     "quote": "| In-Circuit Testing | Functional Testing | Conformal Coating/Epoxy Potting | Shipping"
+    },
+    {
+     "src": "facilities-capabilities-html",
+     "quote": "with 01005 chip packages, BGA’s, uBGA’s, Double Side SMT with glue dispensing and can handle various IC packages such as QFP, QFN, DFN,"
+    },
+    {
+     "src": "dashboard-cameras-html",
+     "quote": "- Testing & Programming"
+    },
+    {
+     "src": "facilities-capabilities-html",
+     "quote": "MRP Labeling Machine"
+    },
+    {
+     "src": "box-pc-html",
+     "quote": "Sealed enclosure"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-035",
+   "selected": [
+    "Cable and wire harness assembly"
+   ],
+   "evidence": [
+    {
+     "src": "facilities-capabilities-html",
+     "quote": "complete box build solutions and system assemblies with all types of wire harnesses, sheet metal parts, plastic injection moulded and precision parts."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-004",
+   "value": 2000,
+   "evidence": [
+    {
+     "src": "about-us-html",
+     "quote": "the domestic market demand in India which has been growing rapidly since the year 2000 when the electronics manufacturing market started to open in India."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "ISO 9001",
+    "IATF 16949 (automotive)",
+    "UL certified PCB (UL file number in Notes)",
+    "RoHS compliant process",
+    "REACH compliant"
+   ],
+   "evidence": [
+    {
+     "src": "about-us-html",
+     "quote": "Infopower has 2 PCB Fabrication facilities, both ISO 9001:2015 & IATF 16949:2016 certified which help in meeting captive"
+    },
+    {
+     "src": "about-us-html",
+     "quote": "Infopower has 2 PCB Fabrication facilities, both ISO 9001:2015 & IATF 16949:2016 certified which help in meeting captive demand for the"
+    },
+    {
+     "src": "about-us-html",
+     "quote": "Infopower was the first PCB fabrication company in India to offer UL approved Metal Core PCB’s to its customers for LED Lighting applications"
+    },
+    {
+     "src": "about-us-html",
+     "quote": "The boards are fabricated to IPC standards and meet RoHS and REACH regulations."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Aluminium metal core PCB (MCPCB)"
+   ],
+   "evidence": [
+    {
+     "src": "about-us-html",
+     "quote": "state of the art equipment for manufacturing PCB's right from S/S & MCPCB's up to 10L boards."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-009",
+   "value": 355.0,
+   "evidence": [
+    {
+     "src": "panel-pc-d150-b-html",
+     "quote": "Dimension (L x W x H): 280 x 355 x 55.1 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-010",
+   "value": 280.0,
+   "evidence": [
+    {
+     "src": "panel-pc-d150-b-html",
+     "quote": "Dimension (L x W x H): 280 x 355 x 55.1 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-024",
+   "selected": [
+    "Gold fingers"
+   ],
+   "evidence": [
+    {
+     "src": "facilities-capabilities-html",
+     "quote": "with all types of board finishes such as Immersion Gold, Tab Gold/Gold Fingers, Lead Free HASL, Tin Lead HASL and OSP."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "HASL / leaded",
+    "HASL / lead-free",
+    "ENIG (immersion gold)",
+    "OSP",
+    "Hard gold (edge connectors)"
+   ],
+   "evidence": [
+    {
+     "src": "facilities-capabilities-html",
+     "quote": "such as Immersion Gold, Tab Gold/Gold Fingers, Lead Free HASL, Tin Lead HASL and OSP."
+    },
+    {
+     "src": "facilities-capabilities-html",
+     "quote": "of board finishes such as Immersion Gold, Tab Gold/Gold Fingers, Lead Free HASL, Tin Lead HASL and OSP."
+    },
+    {
+     "src": "facilities-capabilities-html",
+     "quote": "4L, 6L, 8L and 10L PCB’s with all types of board finishes such as Immersion Gold, Tab Gold/Gold Fingers, Lead Free HASL, Tin Lead HASL and OSP."
+    },
+    {
+     "src": "facilities-capabilities-html",
+     "quote": "Gold, Tab Gold/Gold Fingers, Lead Free HASL, Tin Lead HASL and OSP."
+    },
+    {
+     "src": "facilities-capabilities-html",
+     "quote": "with all types of board finishes such as Immersion Gold, Tab Gold/Gold Fingers, Lead Free HASL, Tin Lead HASL and OSP."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-058",
+   "selected": [
+    "green",
+    "black",
+    "blue",
+    "red",
+    "white"
+   ],
+   "evidence": [
+    {
+     "src": "facilities-capabilities-html",
+     "quote": "of Solder Mask colors such as Blue, Red, Black, White and standard Green Mask."
+    },
+    {
+     "src": "facilities-capabilities-html",
+     "quote": "we use all types of Solder Mask colors such as Blue, Red, Black, White and standard Green Mask."
+    },
+    {
+     "src": "facilities-capabilities-html",
+     "quote": "requirements we use all types of Solder Mask colors such as Blue, Red, Black, White and standard Green Mask."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-082",
+   "selected": [
+    "V-score (V-cut) offered"
+   ],
+   "evidence": [
+    {
+     "src": "facilities-capabilities-html",
+     "quote": "CNC Jump V-Scoring Machine"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-090",
+   "selected": [
+    "100% electrical test (flying probe or fixture)",
+    "Microsection report on request"
+   ],
+   "evidence": [
+    {
+     "src": "testing-programming-html",
+     "quote": "testing of bare PCB’s via our dedicated bare board testers and/or flying probe testers during the bare board manufacturing process."
+    },
+    {
+     "src": "testing-programming-html",
+     "quote": "We also make test coupons (micro-sections) for bare PCB’s and provide to customers on request to check"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-096",
+   "selected": [
+    "IATF 16949"
+   ],
+   "evidence": [
+    {
+     "src": "about-us-html",
+     "quote": "Infopower has 2 PCB Fabrication facilities, both ISO 9001:2015 & IATF 16949:2016 certified which help in meeting captive demand for the"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-001",
+   "selected": [
+    "Flying probe electrical test",
+    "Microsection analysis"
+   ],
+   "evidence": [
+    {
+     "src": "testing-programming-html",
+     "quote": "testing of bare PCB’s via our dedicated bare board testers and/or flying probe testers during the bare board manufacturing process."
+    },
+    {
+     "src": "testing-programming-html",
+     "quote": "We also make test coupons (micro-sections) for bare PCB’s and provide to customers on request to check"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Solder paste inspection (SPI)",
+    "Automated optical inspection (AOI)",
+    "In-circuit test (ICT)",
+    "Functional test (FCT)",
+    "Burn-in / thermal cycling",
+    "High-pot / safety test",
+    "Manual visual inspection under magnification"
+   ],
+   "evidence": [
+    {
+     "src": "quality-systems-html",
+     "quote": "3D Solder Paste Inspection Machine"
+    },
+    {
+     "src": "facilities-capabilities-html",
+     "quote": "AOI Machine"
+    },
+    {
+     "src": "facilities-capabilities-html",
+     "quote": "In-Circuit Testers"
+    },
+    {
+     "src": "pdf-images-complete-20flow-20chart-revb-pdf",
+     "quote": "| In-Circuit Testing | Functional Testing | Conformal Coating/Epoxy Potting | Shipping"
+    },
+    {
+     "src": "testing-programming-html",
+     "quote": "tests, vibration tests, endurance testing in environmental chambers, burn-in tests and any other specialized testing necessary for production"
+    },
+    {
+     "src": "testing-programming-html",
+     "quote": "Hi-Pot Tester"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-003",
+   "selected": [
+    "First article inspection (FAI) report",
+    "Serial number traceability for every board",
+    "Statistical process control used",
+    "8D / corrective action report on every defect"
+   ],
+   "evidence": [
+    {
+     "src": "pdf-images-complete-20flow-20chart-revb-pdf",
+     "quote": "| RepeatProducts | Quoting | First Article Run | Piece/Validation"
+    },
+    {
+     "src": "pdf-images-complete-20flow-20chart-revb-pdf",
+     "quote": "| Accepts | Traceabilty | Board Masking"
+    },
+    {
+     "src": "quality-systems-html",
+     "quote": "Application of SPC methodology and data collection forms the basis of the quality"
+    },
+    {
+     "src": "quality-systems-html",
+     "quote": "issues, in-process quality concerns, customer quality incidents, 8D reports and managements set quality KPI’s."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-001",
+   "selected": [
+    "Turnkey (you buy all components)",
+    "Partial turnkey (you buy some / customer supplies some)",
+    "Customer-supplied parts accepted"
+   ],
+   "evidence": [
+    {
+     "src": "ems-html",
+     "quote": "Infopower carries out the EMS business on turnkey basis producing the bare PCB’s in-house and procuring all the"
+    },
+    {
+     "src": "panel-pc-d151-11ks-html",
+     "quote": "ROW: Audio Jack | 1 x combo jack w/mic-in and line-out"
+    },
+    {
+     "src": "testing-programming-html",
+     "quote": "per customer requirements with jigs and fixtures built in house or customer supplied."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-007",
+   "selected": [
+    "Buys only from authorised distributors or manufacturers"
+   ],
+   "evidence": [
+    {
+     "src": "pdf-attachment-tyan-2018-nvidia-catalog-pdf",
+     "quote": "Please contact your sales representative or TYAN authorized distributors."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

@@ -1,0 +1,191 @@
+{
+ "supplier": "cipsa-ric-cipsa-tec",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 7 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "CMs & EMS"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-004",
+   "value": 2006,
+   "evidence": [
+    {
+     "src": "our-company",
+     "quote": "CIPSATEC Founded in 2006 at Doddaballapur by Acquiring Business From RIC ( Rao Insulating"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "ISO 9001",
+    "IATF 16949 (automotive)",
+    "UL certified PCB (UL file number in Notes)",
+    "REACH compliant"
+   ],
+   "evidence": [
+    {
+     "src": "our-company",
+     "quote": "adhere to world-class quality standards, holding IATF 16949:2016 and ISO 9001:2015 certifications."
+    },
+    {
+     "src": "our-company",
+     "quote": "We adhere to world-class quality standards, holding IATF 16949:2016 and ISO 9001:2015 certifications."
+    },
+    {
+     "src": "our-company",
+     "quote": "QMS Certifications (ISO 9001 & TS 16949) & UL Certifications."
+    },
+    {
+     "src": "home",
+     "quote": "Reach out to us for inquiries, support, or to learn more about our"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 2,
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Indian-owned manufacturer specializing in high-quality double-sided and multi-layer printed circuit boards (PCBs)."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Aluminium metal core PCB (MCPCB)"
+   ],
+   "evidence": [
+    {
+     "src": "products-services",
+     "quote": "Metal Clad PCBs"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-015",
+   "value": 0.8,
+   "evidence": [
+    {
+     "src": "products-services",
+     "quote": "Thickness: 0.8mm to 3.2mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-016",
+   "value": 3.2,
+   "evidence": [
+    {
+     "src": "products-services",
+     "quote": "Thickness: 0.8mm to 3.2mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-017",
+   "selected": [
+    "0.8 mm",
+    "3.2 mm"
+   ],
+   "evidence": [
+    {
+     "src": "products-services",
+     "quote": "Thickness: 0.8mm to 3.2mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-021",
+   "selected": [
+    "2 oz"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "0.8mm to 3.2mm thick, support up to 3 oz copper outer layers and 2 oz inner layers."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-023",
+   "value": 3.0,
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Our Multi-Layer Boards, 0.8mm to 3.2mm thick, support up to 3 oz copper outer layers and 2 oz inner layers."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-034",
+   "value": 0.3,
+   "evidence": [
+    {
+     "src": "products-services",
+     "quote": "Minimum Finished Hole Size: 0.3mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "HASL / leaded",
+    "HASL / lead-free"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Minimum hole size is 0.3mm, and surface finishes include HASL & HAL Lead-Free."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-096",
+   "selected": [
+    "IATF 16949"
+   ],
+   "evidence": [
+    {
+     "src": "our-company",
+     "quote": "We adhere to world-class quality standards, holding IATF 16949:2016 and ISO 9001:2015 certifications."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

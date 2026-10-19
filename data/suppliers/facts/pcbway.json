@@ -1,0 +1,3612 @@
+{
+ "rows": [
+  {
+   "label": "Part Number",
+   "value": "AL-01-B10 | AL-01-B15 | AL-01-B30 | AL-01-B20 | GL12, GL22",
+   "src": "aluminum-pcb",
+   "line": "ROW: Part Number | AL-01-B10 | AL-01-B15 | AL-01-B30 | AL-01-B20 | GL12, GL22"
+  },
+  {
+   "label": "Vendor",
+   "value": "BOYU | BOYU | BOYU | BOYU | GDM",
+   "src": "aluminum-pcb",
+   "line": "ROW: Vendor | BOYU | BOYU | BOYU | BOYU | GDM"
+  },
+  {
+   "label": "Thermal Conductivity (W/m·k)",
+   "value": "1.0 | 1.5 | 3.0 | 2.0 | 1.0 < λ≤1.5",
+   "src": "aluminum-pcb",
+   "line": "ROW: Thermal Conductivity (W/m·k) | 1.0 | 1.5 | 3.0 | 2.0 | 1.0 < λ≤1.5"
+  },
+  {
+   "label": "Peel Strength (Lb/in)",
+   "value": "≥8 | ≥8 | ≥8 | ≥8 | ≥6",
+   "src": "aluminum-pcb",
+   "line": "ROW: Peel Strength (Lb/in) | ≥8 | ≥8 | ≥8 | ≥8 | ≥6"
+  },
+  {
+   "label": "Breakdown Voltage (AC/KV)",
+   "value": "5.0 | 5.0 | 4.0 for 75um dielectric thickness 4.5 for 100um dielectric thickness 6.0 for 125um dielectric thickness | 1.5 for 60um dielectric thickness 3.5 for 75um dielectric thickness 4.0 for 100um dielectric thickness 5.0 for 125um dielectric thickness | ≥2",
+   "src": "aluminum-pcb",
+   "line": "ROW: Breakdown Voltage (AC/KV) | 5.0 | 5.0 | 4.0 for 75um dielectric thickness 4.5 for 100um dielectric thickness 6.0 for 125um dielectric thickness | 1.5 for 60um dielectric thickness 3.5 for 75um dielectric thickness 4.0 for 100um dielectric thickness 5.0 for 125um dielectric thickness | ≥2"
+  },
+  {
+   "label": "Tg (°C)",
+   "value": "110 | 110 | 150 | 130 | AABUS",
+   "src": "aluminum-pcb",
+   "line": "ROW: Tg (°C) | 110 | 110 | 150 | 130 | AABUS"
+  },
+  {
+   "label": "Td (°C)",
+   "value": "380 | 380 | 380 | 380 | AABUS",
+   "src": "aluminum-pcb",
+   "line": "ROW: Td (°C) | 380 | 380 | 380 | 380 | AABUS"
+  },
+  {
+   "label": "Dk (@1MHz)",
+   "value": "4.8 | 4.8 | 4.8 | 4.8 | AABUS",
+   "src": "aluminum-pcb",
+   "line": "ROW: Dk (@1MHz) | 4.8 | 4.8 | 4.8 | 4.8 | AABUS"
+  },
+  {
+   "label": "Df (@1MHz)",
+   "value": "≤0.02 | ≤0.02 | ≤0.02 | ≤0.02 | AABUS",
+   "src": "aluminum-pcb",
+   "line": "ROW: Df (@1MHz) | ≤0.02 | ≤0.02 | ≤0.02 | ≤0.02 | AABUS"
+  },
+  {
+   "label": "MOT",
+   "value": "130°C | 130°C | 130°C | 130°C",
+   "src": "aluminum-pcb",
+   "line": "ROW: MOT | 130°C | 130°C | 130°C | 130°C | -"
+  },
+  {
+   "label": "Material",
+   "value": "Aluminum core (Domestic 1060), Copper core, FR4 covering",
+   "src": "aluminum-pcb",
+   "line": "ROW: Material | Aluminum core (Domestic 1060), Copper core, FR4 covering"
+  },
+  {
+   "label": "Thermal Conductivity",
+   "value": "1.0W/(m⋅K) 1.5W/(m⋅K) 2.0W/(m⋅K) 3.0W/(m⋅K)",
+   "src": "aluminum-pcb",
+   "line": "ROW: Thermal Conductivity | 1.0W/(m⋅K) 1.5W/(m⋅K) 2.0W/(m⋅K) 3.0W/(m⋅K)"
+  },
+  {
+   "label": "Min. Track/Spacing",
+   "value": "4mil",
+   "src": "aluminum-pcb",
+   "line": "ROW: Min. Track/Spacing | 4mil"
+  },
+  {
+   "label": "Min. Hole Size",
+   "value": "1layer（0.8mm) 2layers (0.2mm)",
+   "src": "aluminum-pcb",
+   "line": "ROW: Min. Hole Size | 1layer（0.8mm) 2layers (0.2mm)"
+  },
+  {
+   "label": "Board Thickness",
+   "value": "0.4-3.2mm",
+   "src": "aluminum-pcb",
+   "line": "ROW: Board Thickness | 0.4-3.2mm"
+  },
+  {
+   "label": "Surface Finishing",
+   "value": "Immersion gold, OSP, Hard gold, Immersion silver, ENEPIG",
+   "src": "aluminum-pcb",
+   "line": "ROW: Surface Finishing | Immersion gold, OSP, Hard gold, Immersion silver, ENEPIG"
+  },
+  {
+   "label": "Finsih copper",
+   "value": "1-4oz",
+   "src": "aluminum-pcb",
+   "line": "ROW: Finsih copper | 1-4oz"
+  },
+  {
+   "label": "Solder Mask",
+   "value": "Green, Red, Yellow, Blue, White, Black, Purple, Matte black, Matte green",
+   "src": "aluminum-pcb",
+   "line": "ROW: Solder Mask | Green, Red, Yellow, Blue, White, Black, Purple, Matte black, Matte green"
+  },
+  {
+   "label": "Silkscreen",
+   "value": "White, Black",
+   "src": "aluminum-pcb",
+   "line": "ROW: Silkscreen | White, Black"
+  },
+  {
+   "label": "Via Process",
+   "value": "Tenting Vias, Plugged Vias, Vias not covered",
+   "src": "aluminum-pcb",
+   "line": "ROW: Via Process | Tenting Vias, Plugged Vias, Vias not covered"
+  },
+  {
+   "label": "Testing",
+   "value": "Fly Probe Testing (Free) and A.O.I. testing",
+   "src": "aluminum-pcb",
+   "line": "ROW: Testing | Fly Probe Testing (Free) and A.O.I. testing"
+  },
+  {
+   "label": "Build Time",
+   "value": "2-3 days",
+   "src": "aluminum-pcb",
+   "line": "ROW: Build Time | 2-3 days"
+  },
+  {
+   "label": "Lead Time",
+   "value": "3-4 days",
+   "src": "aluminum-pcb",
+   "line": "ROW: Lead Time | 3-4 days"
+  },
+  {
+   "label": "Substrate Materia:",
+   "value": "Aluminum Base",
+   "src": "aluminum-pcb",
+   "line": "ROW: Substrate Materia: | Aluminum Base"
+  },
+  {
+   "label": "Board Thickness/Copper Thickness:",
+   "value": "2.0mm/70um",
+   "src": "aluminum-pcb",
+   "line": "ROW: Board Thickness/Copper Thickness: | 2.0mm/70um"
+  },
+  {
+   "label": "Thermal Conductivity:",
+   "value": "1.0 - 5.0W/m.k",
+   "src": "aluminum-pcb",
+   "line": "ROW: Thermal Conductivity: | 1.0 - 5.0W/m.k"
+  },
+  {
+   "label": "Surface Treatment:",
+   "value": "HAL/OSP/HASL(LF)",
+   "src": "aluminum-pcb",
+   "line": "ROW: Surface Treatment: | HAL/OSP/HASL(LF)"
+  },
+  {
+   "label": "Breakdown Voltage:",
+   "value": "1.5-3.0KV(DC)",
+   "src": "aluminum-pcb",
+   "line": "ROW: Breakdown Voltage: | 1.5-3.0KV(DC)"
+  },
+  {
+   "label": "Substrate Material:",
+   "value": "Aluminum Base",
+   "src": "aluminum-pcb",
+   "line": "ROW: Substrate Material: | Aluminum Base"
+  },
+  {
+   "label": "Thermal Conductivity:",
+   "value": "1.0 - 3.0W/m.k",
+   "src": "aluminum-pcb",
+   "line": "ROW: Thermal Conductivity: | 1.0 - 3.0W/m.k"
+  },
+  {
+   "label": "Breakdown Voltage:",
+   "value": "1.0-3.0KV(DC)",
+   "src": "aluminum-pcb",
+   "line": "ROW: Breakdown Voltage: | 1.0-3.0KV(DC)"
+  },
+  {
+   "label": "Board Thickness/Copper Thickness:",
+   "value": "0.6mm/70um",
+   "src": "aluminum-pcb",
+   "line": "ROW: Board Thickness/Copper Thickness: | 0.6mm/70um"
+  },
+  {
+   "label": "Surface Treatment:",
+   "value": "OSP/HAL/HASL(LF)",
+   "src": "aluminum-pcb",
+   "line": "ROW: Surface Treatment: | OSP/HAL/HASL(LF)"
+  },
+  {
+   "label": "Substrate Material:",
+   "value": "FR-4",
+   "src": "aluminum-pcb",
+   "line": "ROW: Substrate Material: | FR-4"
+  },
+  {
+   "label": "Process Characteristics:",
+   "value": "High Density P1.25 - P2.5",
+   "src": "aluminum-pcb",
+   "line": "ROW: Process Characteristics: | High Density P1.25 - P2.5"
+  },
+  {
+   "label": "Number of Layers:",
+   "value": "2-8 Layers",
+   "src": "aluminum-pcb",
+   "line": "ROW: Number of Layers: | 2-8 Layers"
+  },
+  {
+   "label": "Board Thickness/Copper Thickness:",
+   "value": "1.2-2.0mm/35um",
+   "src": "aluminum-pcb",
+   "line": "ROW: Board Thickness/Copper Thickness: | 1.2-2.0mm/35um"
+  },
+  {
+   "label": "Surface Treatment:",
+   "value": "OSP / ENIG, etc",
+   "src": "aluminum-pcb",
+   "line": "ROW: Surface Treatment: | OSP / ENIG, etc"
+  },
+  {
+   "label": "Process Characteristics:",
+   "value": "High Density",
+   "src": "aluminum-pcb",
+   "line": "ROW: Process Characteristics: | High Density"
+  },
+  {
+   "label": "Surface Treatment:",
+   "value": "OSP / ENIG, etc.",
+   "src": "aluminum-pcb",
+   "line": "ROW: Surface Treatment: | OSP / ENIG, etc."
+  },
+  {
+   "label": "Item #",
+   "value": "Item Name | PCBA Capability",
+   "src": "assembly-overview",
+   "line": "ROW: Item # | Item Name | PCBA Capability"
+  },
+  {
+   "label": "Turn-key",
+   "value": "With our wide and powerful network of parts sourcing, we offer Turn-key PCBA service. We do not mark up on the parts cost. Considering the big price gap between different suppliers, we only source from reliable suppliers who may have no price advantages. We will always ask for your approval before m",
+   "src": "assembly-overview",
+   "line": "ROW: Turn-key | With our wide and powerful network of parts sourcing, we offer Turn-key PCBA service. We do not mark up on the parts cost. Considering the big price gap between different suppliers, we only source from reliable suppliers who may have no price advantages. We will always ask for your approval before making any decisions."
+  },
+  {
+   "label": "Partial Turn-key/Combo",
+   "value": "This is our regular practice which you offer the main devices and components, while we source the rest for you. Just like the Turn-key service, we will ask for your approval on every details of the parts concerning price, quality and availability.",
+   "src": "assembly-overview",
+   "line": "ROW: Partial Turn-key/Combo | This is our regular practice which you offer the main devices and components, while we source the rest for you. Just like the Turn-key service, we will ask for your approval on every details of the parts concerning price, quality and availability."
+  },
+  {
+   "label": "Serial number",
+   "value": "Material type/name | Specifications | Material picture example | Quantity 1-20 PCS | Quantity 20-1000 PCS | Quantity >1000 PCS | Quantity >5000 PCS | Materials with a delivery date of more than 3 days must have the quantity of spare parts.",
+   "src": "assembly-smt-ordering-guide",
+   "line": "ROW: Serial number | Material type/name | Specifications | Material picture example | Quantity 1-20 PCS | Quantity 20-1000 PCS | Quantity >1000 PCS | Quantity >5000 PCS | Materials with a delivery date of more than 3 days must have the quantity of spare parts."
+  },
+  {
+   "label": "Figure 1",
+   "value": "Figure 2 | Figure 3 | Figure 4 | Quantity of spare parts | Quantity of spare parts | Quantity of spare parts | Quantity of spare parts",
+   "src": "assembly-smt-ordering-guide",
+   "line": "ROW: Figure 1 | Figure 2 | Figure 3 | Figure 4 | Quantity of spare parts | Quantity of spare parts | Quantity of spare parts | Quantity of spare parts"
+  },
+  {
+   "label": "SOT23-SOT26",
+   "value": ">5 PCS | >20 PCS | 2% | 3‰ | 20 PCS",
+   "src": "assembly-smt-ordering-guide",
+   "line": "ROW: SOT23-SOT26 | >5 PCS | >20 PCS | 2% | 3‰ | 20 PCS"
+  },
+  {
+   "label": "SMA-SMC(2010- 3220)",
+   "value": ">3 PCS | >10 PCS | 2% | 3‰ | 10 PCS",
+   "src": "assembly-smt-ordering-guide",
+   "line": "ROW: SMA-SMC(2010- 3220) | | | | | >3 PCS | >10 PCS | 2% | 3‰ | 10 PCS"
+  },
+  {
+   "label": "QFN8-QFN16",
+   "value": ">2 PCS | >3-5 PCS | 1% | 3‰ | 5 PCS",
+   "src": "assembly-smt-ordering-guide",
+   "line": "ROW: QFN8-QFN16 | | | | | >2 PCS | >3-5 PCS | 1% | 3‰ | 5 PCS"
+  },
+  {
+   "label": "BGA4pin-BGA16pin",
+   "value": ">2 PCS | >3-5 PCS | 1% | 3‰ | 5 PCS",
+   "src": "assembly-smt-ordering-guide",
+   "line": "ROW: BGA4pin-BGA16pin | | | | | >2 PCS | >3-5 PCS | 1% | 3‰ | 5 PCS"
+  },
+  {
+   "label": "IC with over 16 pins",
+   "value": "0 | >2 PCS | 0.5% | 0.5‰ | 1 PCS",
+   "src": "assembly-smt-ordering-guide",
+   "line": "ROW: IC with over 16 pins | | | | | 0 | >2 PCS | 0.5% | 0.5‰ | 1 PCS"
+  },
+  {
+   "label": "Soaking Zone",
+   "value": "The PCB remains at a temperature of 140°C-160°C for a soaking period of 60-90 seconds.",
+   "src": "assembly-smt",
+   "line": "Soaking Zone: The PCB remains at a temperature of 140°C-160°C for a soaking period of 60-90 seconds."
+  },
+  {
+   "label": "PCB Thickness",
+   "value": "Castellated Hole Limitation | Castellated Hole Diameter | Minimum Size after Routing",
+   "src": "castellated-holes",
+   "line": "ROW: PCB Thickness | Castellated Hole Limitation | Castellated Hole Diameter | Minimum Size after Routing"
+  },
+  {
+   "label": "Attention",
+   "value": "No substitutes will be used without getting your approval.",
+   "src": "components-sourcing",
+   "line": "Attention: No substitutes will be used without getting your approval."
+  },
+  {
+   "label": "01.Pre Production Engineering",
+   "value": "02.Board Cutting | 03.Print inner layers | 04.Etch inner layers | 05.AOI",
+   "src": "equipment",
+   "line": "ROW: 01.Pre Production Engineering | 02.Board Cutting | 03.Print inner layers | 04.Etch inner layers | 05.AOI"
+  },
+  {
+   "label": "06.Lay-up and bond",
+   "value": "07.Drilling the PCB | 08.Electroless copper deposition | 09.Image the outer layers | 10.Plating",
+   "src": "equipment",
+   "line": "ROW: 06.Lay-up and bond | 07.Drilling the PCB | 08.Electroless copper deposition | 09.Image the outer layers | 10.Plating"
+  },
+  {
+   "label": "11.Etch outer layer",
+   "value": "12.AOI | 13.Soldermask | 14.Surface finish | 15.Profile",
+   "src": "equipment",
+   "line": "ROW: 11.Etch outer layer | 12.AOI | 13.Soldermask | 14.Surface finish | 15.Profile"
+  },
+  {
+   "label": "16.Electrical test",
+   "value": "17.Final inspection | 18.Packaging | 19.Delivery | 20.After-Sales Service",
+   "src": "equipment",
+   "line": "ROW: 16.Electrical test | 17.Final inspection | 18.Packaging | 19.Delivery | 20.After-Sales Service"
+  },
+  {
+   "label": "Layer",
+   "value": "1-12",
+   "src": "flex-overview",
+   "line": "ROW: Layer | 1-12"
+  },
+  {
+   "label": "Board thickness (without stiffener)",
+   "value": "4‐40 mil",
+   "src": "flex-overview",
+   "line": "ROW: Board thickness (without stiffener) | 4‐40 mil"
+  },
+  {
+   "label": "Tolerance of single layer",
+   "value": "±1.0mil",
+   "src": "flex-overview",
+   "line": "ROW: Tolerance of single layer | ±1.0mil"
+  },
+  {
+   "label": "Tolerance of double‐layer (≤12mil)",
+   "value": "±1.2 mil",
+   "src": "flex-overview",
+   "line": "ROW: Tolerance of double‐layer (≤12mil) | ±1.2 mil"
+  },
+  {
+   "label": "Tolerance of multi‐layer (≤12mil)",
+   "value": "±1.2 mil",
+   "src": "flex-overview",
+   "line": "ROW: Tolerance of multi‐layer (≤12mil) | ±1.2 mil"
+  },
+  {
+   "label": "Tolerance of multi‐layer (12mil‐32mil)",
+   "value": "±8%",
+   "src": "flex-overview",
+   "line": "ROW: Tolerance of multi‐layer (12mil‐32mil) | ±8%"
+  },
+  {
+   "label": "Tolerance of board thickness (including PI stiffener)",
+   "value": "±10%",
+   "src": "flex-overview",
+   "line": "ROW: Tolerance of board thickness (including PI stiffener) | ±10%"
+  },
+  {
+   "label": "Min. board size",
+   "value": "0.0788” *0.1576” (without bridge) 0.3152” * 0.3152” (with bridge)",
+   "src": "flex-overview",
+   "line": "ROW: Min. board size | 0.0788” *0.1576” (without bridge) 0.3152” * 0.3152” (with bridge)"
+  },
+  {
+   "label": "Max. board size",
+   "value": "8.668” * 27.5”",
+   "src": "flex-overview",
+   "line": "ROW: Max. board size | 8.668” * 27.5”"
+  },
+  {
+   "label": "Impedance control tolerance",
+   "value": "±4Ω (≤50Ω), ±7% (>50Ω)",
+   "src": "flex-overview",
+   "line": "ROW: Impedance control tolerance | ±4Ω (≤50Ω), ±7% (>50Ω)"
+  },
+  {
+   "label": "Min. coverlay bridge",
+   "value": "8 mil",
+   "src": "flex-overview",
+   "line": "ROW: Min. coverlay bridge | 8 mil"
+  },
+  {
+   "label": "Min. bend radius of single layer",
+   "value": "3‐6 times of board thickness",
+   "src": "flex-overview",
+   "line": "ROW: Min. bend radius of single layer | 3‐6 times of board thickness"
+  },
+  {
+   "label": "Min. bend radius of double‐layer",
+   "value": "7‐10 times of board thickness",
+   "src": "flex-overview",
+   "line": "ROW: Min. bend radius of double‐layer | 7‐10 times of board thickness"
+  },
+  {
+   "label": "Min. bend radius of multi‐layer",
+   "value": "10‐15 times of board thickness",
+   "src": "flex-overview",
+   "line": "ROW: Min. bend radius of multi‐layer | 10‐15 times of board thickness"
+  },
+  {
+   "label": "Min. mechanical drill hole",
+   "value": "4 mil",
+   "src": "flex-overview",
+   "line": "ROW: Min. mechanical drill hole | 4 mil"
+  },
+  {
+   "label": "Inner Layer Trace/ Space",
+   "value": "2/ 2 mil",
+   "src": "flex-overview",
+   "line": "ROW: Inner Layer Trace/ Space | 2/ 2 mil"
+  },
+  {
+   "label": "Outer Layer Trace/ Space",
+   "value": "2/ 2 mil",
+   "src": "flex-overview",
+   "line": "ROW: Outer Layer Trace/ Space | 2/ 2 mil"
+  },
+  {
+   "label": "Solder mask color",
+   "value": "Green\\Black",
+   "src": "flex-overview",
+   "line": "ROW: Solder mask color | Green\\Black"
+  },
+  {
+   "label": "Surface treatment",
+   "value": "HASL, ENIG, ENEPIG, Electrolytic Nickel Gold, Soft gold, Hard gold, Immersion silver and OSP, Immersion tin",
+   "src": "flex-overview",
+   "line": "ROW: Surface treatment | HASL, ENIG, ENEPIG, Electrolytic Nickel Gold, Soft gold, Hard gold, Immersion silver and OSP, Immersion tin"
+  },
+  {
+   "label": "Laser accuracy (Routing)",
+   "value": "±2 mil",
+   "src": "flex-overview",
+   "line": "ROW: Laser accuracy (Routing) | ±2 mil"
+  },
+  {
+   "label": "Punching accuracy (Routing)",
+   "value": "±2 mil ‐ ±6 mil",
+   "src": "flex-overview",
+   "line": "ROW: Punching accuracy (Routing) | ±2 mil ‐ ±6 mil"
+  },
+  {
+   "label": "Layer",
+   "value": "26L",
+   "src": "flex-overview",
+   "line": "ROW: Layer | 26L"
+  },
+  {
+   "label": "Min. Track/Spacing",
+   "value": "0.065 mm/0.065 mm",
+   "src": "flex-overview",
+   "line": "ROW: Min. Track/Spacing | 0.065 mm/0.065 mm"
+  },
+  {
+   "label": "Min. Hole/pa Size",
+   "value": "0.10/0.35 mm",
+   "src": "flex-overview",
+   "line": "ROW: Min. Hole/pa Size | 0.10/0.35 mm"
+  },
+  {
+   "label": "Rigid-Flex Thickness",
+   "value": "0.25-6.0mm",
+   "src": "flex-overview",
+   "line": "ROW: Rigid-Flex Thickness | 0.25-6.0mm"
+  },
+  {
+   "label": "MAX CU Thickness",
+   "value": "4 OZ",
+   "src": "flex-overview",
+   "line": "ROW: MAX CU Thickness | 4 OZ"
+  },
+  {
+   "label": "Drilling accuracy",
+   "value": "+/-0.05 mm",
+   "src": "flex-overview",
+   "line": "ROW: Drilling accuracy | +/-0.05 mm"
+  },
+  {
+   "label": "PTH diameter tolerance",
+   "value": "+/-0.05 mm",
+   "src": "flex-overview",
+   "line": "ROW: PTH diameter tolerance | +/-0.05 mm"
+  },
+  {
+   "label": "MAX WPNL SIZE",
+   "value": "620 mm × 500 mm",
+   "src": "flex-overview",
+   "line": "ROW: MAX WPNL SIZE | 620 mm × 500 mm"
+  },
+  {
+   "label": "Finish Copper (Flex Part)",
+   "value": "0.5-2oz",
+   "src": "flex-overview",
+   "line": "ROW: Finish Copper (Flex Part) | 0.5-2oz"
+  },
+  {
+   "label": "Finish Copper (Rigid Part)",
+   "value": "1-4oz",
+   "src": "flex-overview",
+   "line": "ROW: Finish Copper (Rigid Part) | 1-4oz"
+  },
+  {
+   "label": "Surface treatment",
+   "value": "ENIG, Electric gold, IM-Ag, Electric Ag, HASL, HASL-LF, IM-Sn, Electric Sn, OSP, Caborn, Pt, NI-Pd-AU",
+   "src": "flex-overview",
+   "line": "ROW: Surface treatment | ENIG, Electric gold, IM-Ag, Electric Ag, HASL, HASL-LF, IM-Sn, Electric Sn, OSP, Caborn, Pt, NI-Pd-AU"
+  },
+  {
+   "label": "Max board thickness: PTH diameter",
+   "value": "13:1",
+   "src": "flex-overview",
+   "line": "ROW: Max board thickness: PTH diameter | 13:1"
+  },
+  {
+   "label": "Build time",
+   "value": "7-20 days",
+   "src": "flex-overview",
+   "line": "ROW: Build time | 7-20 days"
+  },
+  {
+   "label": "RFQ",
+   "value": "1-2 days",
+   "src": "flex-overview",
+   "line": "ROW: RFQ | 1-2 days"
+  },
+  {
+   "label": "Material:",
+   "value": "PI, FR-4",
+   "src": "flex-overview",
+   "line": "ROW: Material: | PI, FR-4"
+  },
+  {
+   "label": "Layers:",
+   "value": "12",
+   "src": "flex-overview",
+   "line": "ROW: Layers: | 12"
+  },
+  {
+   "label": "Thickness:",
+   "value": "1.6mm",
+   "src": "flex-overview",
+   "line": "ROW: Thickness: | 1.6mm"
+  },
+  {
+   "label": "Min Hole Size:",
+   "value": "0.25mm",
+   "src": "flex-overview",
+   "line": "ROW: Min Hole Size: | 0.25mm"
+  },
+  {
+   "label": "Min Track/Spacing:",
+   "value": "3/3mil",
+   "src": "flex-overview",
+   "line": "ROW: Min Track/Spacing: | 3/3mil"
+  },
+  {
+   "label": "Layers:",
+   "value": "2",
+   "src": "flex-overview",
+   "line": "ROW: Layers: | 2"
+  },
+  {
+   "label": "Thickness:",
+   "value": "0.1mm",
+   "src": "flex-overview",
+   "line": "ROW: Thickness: | 0.1mm"
+  },
+  {
+   "label": "Min Hole Size:",
+   "value": "0.2mm",
+   "src": "flex-overview",
+   "line": "ROW: Min Hole Size: | 0.2mm"
+  },
+  {
+   "label": "Surface Finish:",
+   "value": "Immersion gold(ENIG)",
+   "src": "flex-overview",
+   "line": "ROW: Surface Finish: | Immersion gold(ENIG)"
+  },
+  {
+   "label": "Layers:",
+   "value": "4",
+   "src": "flex-overview",
+   "line": "ROW: Layers: | 4"
+  },
+  {
+   "label": "Min Hole Size:",
+   "value": "0.75mm",
+   "src": "flex-overview",
+   "line": "ROW: Min Hole Size: | 0.75mm"
+  },
+  {
+   "label": "Structure:",
+   "value": "1+2F+1",
+   "src": "flex-overview",
+   "line": "ROW: Structure: | 1+2F+1"
+  },
+  {
+   "label": "Inner layer LW/SP:",
+   "value": "3/3mil",
+   "src": "flex-overview",
+   "line": "ROW: Inner layer LW/SP: | 3/3mil"
+  },
+  {
+   "label": "FPC Thickness:",
+   "value": "25um, no IVH hole design",
+   "src": "flex-overview",
+   "line": "ROW: FPC Thickness: | 25um, no IVH hole design"
+  },
+  {
+   "label": "Rigid-Flex Thickness:",
+   "value": "0.275 +/- 0.028mm",
+   "src": "flex-overview",
+   "line": "ROW: Rigid-Flex Thickness: | 0.275 +/- 0.028mm"
+  },
+  {
+   "label": "Surface Finish:",
+   "value": "ENIG + Silver Paste",
+   "src": "flex-overview",
+   "line": "ROW: Surface Finish: | ENIG + Silver Paste"
+  },
+  {
+   "label": "FPC Thickness:",
+   "value": "25um, with IVH hole design",
+   "src": "flex-overview",
+   "line": "ROW: FPC Thickness: | 25um, with IVH hole design"
+  },
+  {
+   "label": "Rigid-Flex Thickness:",
+   "value": "0.295 +/- 0.052mm",
+   "src": "flex-overview",
+   "line": "ROW: Rigid-Flex Thickness: | 0.295 +/- 0.052mm"
+  },
+  {
+   "label": "PCB Type:",
+   "value": "Rigid-Flex Board",
+   "src": "flex-overview",
+   "line": "ROW: PCB Type: | Rigid-Flex Board"
+  },
+  {
+   "label": "Sample Project:",
+   "value": "Telecom",
+   "src": "flex-overview",
+   "line": "ROW: Sample Project: | Telecom"
+  },
+  {
+   "label": "Structure:",
+   "value": "(2+1+2F+1+2) HDI",
+   "src": "flex-overview",
+   "line": "ROW: Structure: | (2+1+2F+1+2) HDI"
+  },
+  {
+   "label": "Layers:",
+   "value": "8 layered Rigid flex",
+   "src": "flex-overview",
+   "line": "ROW: Layers: | 8 layered Rigid flex"
+  },
+  {
+   "label": "Technical characteristics:",
+   "value": "Double-sided flex inner layer core",
+   "src": "flex-overview",
+   "line": "ROW: Technical characteristics: | Double-sided flex inner layer core"
+  },
+  {
+   "label": "Layers:",
+   "value": "12 Layers(4R+4F+4R)",
+   "src": "flex-overview",
+   "line": "ROW: Layers: | 12 Layers(4R+4F+4R)"
+  },
+  {
+   "label": "Finished Thickness:",
+   "value": "1.70mm",
+   "src": "flex-overview",
+   "line": "ROW: Finished Thickness: | 1.70mm"
+  },
+  {
+   "label": "Min Hole:",
+   "value": "0.20mm",
+   "src": "flex-overview",
+   "line": "ROW: Min Hole: | 0.20mm"
+  },
+  {
+   "label": "Technical characteristics:",
+   "value": "HDI Rig-flex",
+   "src": "flex-overview",
+   "line": "ROW: Technical characteristics: | HDI Rig-flex"
+  },
+  {
+   "label": "Layers:",
+   "value": "2R+2F",
+   "src": "flex-overview",
+   "line": "ROW: Layers: | 2R+2F"
+  },
+  {
+   "label": "Min Line Width/Spacing:",
+   "value": "3/3mil",
+   "src": "flex-overview",
+   "line": "ROW: Min Line Width/Spacing: | 3/3mil"
+  },
+  {
+   "label": "Min Hole:",
+   "value": "0.25mm",
+   "src": "flex-overview",
+   "line": "ROW: Min Hole: | 0.25mm"
+  },
+  {
+   "label": "Finished Thickness:",
+   "value": "1.2mm",
+   "src": "flex-overview",
+   "line": "ROW: Finished Thickness: | 1.2mm"
+  },
+  {
+   "label": "Product use:",
+   "value": "Industrial control",
+   "src": "flex-overview",
+   "line": "ROW: Product use: | Industrial control"
+  },
+  {
+   "label": "Layers:",
+   "value": "4 Layers(1R+2F+1R)",
+   "src": "flex-overview",
+   "line": "ROW: Layers: | 4 Layers(1R+2F+1R)"
+  },
+  {
+   "label": "Finished Thickness:",
+   "value": "0.35mm",
+   "src": "flex-overview",
+   "line": "ROW: Finished Thickness: | 0.35mm"
+  },
+  {
+   "label": "Layers:",
+   "value": "6 Layers(2R+2F+2R)",
+   "src": "flex-overview",
+   "line": "ROW: Layers: | 6 Layers(2R+2F+2R)"
+  },
+  {
+   "label": "Min Line Width/Spacing:",
+   "value": "3/3.5mil",
+   "src": "flex-overview",
+   "line": "ROW: Min Line Width/Spacing: | 3/3.5mil"
+  },
+  {
+   "label": "Min Hole:",
+   "value": "1.00mm",
+   "src": "flex-overview",
+   "line": "ROW: Min Hole: | 1.00mm"
+  },
+  {
+   "label": "Product use:",
+   "value": "Spend products",
+   "src": "flex-overview",
+   "line": "ROW: Product use: | Spend products"
+  },
+  {
+   "label": "Layers:",
+   "value": "10 Layers(4R+2F+4R)",
+   "src": "flex-overview",
+   "line": "ROW: Layers: | 10 Layers(4R+2F+4R)"
+  },
+  {
+   "label": "Finished Thickness:",
+   "value": "1.0mm",
+   "src": "flex-overview",
+   "line": "ROW: Finished Thickness: | 1.0mm"
+  },
+  {
+   "label": "Min Hole:",
+   "value": "1.20mm",
+   "src": "flex-overview",
+   "line": "ROW: Min Hole: | 1.20mm"
+  },
+  {
+   "label": "Layers:",
+   "value": "14 Layers(10R+3F+1R)",
+   "src": "flex-overview",
+   "line": "ROW: Layers: | 14 Layers(10R+3F+1R)"
+  },
+  {
+   "label": "Finished Thickness:",
+   "value": "2.6mm",
+   "src": "flex-overview",
+   "line": "ROW: Finished Thickness: | 2.6mm"
+  },
+  {
+   "label": "Max Aperture Ratio:",
+   "value": "13:1",
+   "src": "flex-overview",
+   "line": "ROW: Max Aperture Ratio: | 13:1"
+  },
+  {
+   "label": "Technical characteristics:",
+   "value": "Thickness is dissymmetry",
+   "src": "flex-overview",
+   "line": "ROW: Technical characteristics: | Thickness is dissymmetry"
+  },
+  {
+   "label": "Top coverlay",
+   "value": "PET | 25um",
+   "src": "flex-stackup",
+   "line": "ROW: Top coverlay | PET | 25um"
+  },
+  {
+   "label": "Adhesive",
+   "value": "25um",
+   "src": "flex-stackup",
+   "line": "ROW: Adhesive | 25um"
+  },
+  {
+   "label": "Top copper layer",
+   "value": "Copper | 18um (Finished copper thickness 18um)",
+   "src": "flex-stackup",
+   "line": "ROW: Top copper layer | Copper | 18um (Finished copper thickness 18um)"
+  },
+  {
+   "label": "Adhesive",
+   "value": "20um",
+   "src": "flex-stackup",
+   "line": "ROW: | Adhesive | 20um"
+  },
+  {
+   "label": "PET",
+   "value": "25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)",
+   "src": "flex-stackup",
+   "line": "ROW: | PET | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)"
+  },
+  {
+   "label": "Total thickness",
+   "value": "113um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 113um"
+  },
+  {
+   "label": "Top copper layer",
+   "value": "Copper | 18um (Finished copper thickness 24um)",
+   "src": "flex-stackup",
+   "line": "ROW: Top copper layer | Copper | 18um (Finished copper thickness 24um)"
+  },
+  {
+   "label": "Bottom copper layer",
+   "value": "Copper | 18um (Finished copper thickness 24um)",
+   "src": "flex-stackup",
+   "line": "ROW: Bottom copper layer | Copper | 18um (Finished copper thickness 24um)"
+  },
+  {
+   "label": "Bottom coverlay",
+   "value": "Adhesive | 25um",
+   "src": "flex-stackup",
+   "line": "ROW: Bottom coverlay | Adhesive | 25um"
+  },
+  {
+   "label": "PET",
+   "value": "25um",
+   "src": "flex-stackup",
+   "line": "ROW: PET | 25um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "201um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 201um"
+  },
+  {
+   "label": "Top copper layer",
+   "value": "Copper | 35um (Finished copper thickness 41um)",
+   "src": "flex-stackup",
+   "line": "ROW: Top copper layer | Copper | 35um (Finished copper thickness 41um)"
+  },
+  {
+   "label": "Bottom copper layer",
+   "value": "Copper | 35um (Finished copper thickness 41um)",
+   "src": "flex-stackup",
+   "line": "ROW: Bottom copper layer | Copper | 35um (Finished copper thickness 41um)"
+  },
+  {
+   "label": "Total thickness",
+   "value": "235um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 235um"
+  },
+  {
+   "label": "Top copper layer",
+   "value": "Copper | 9um",
+   "src": "flex-stackup",
+   "line": "ROW: Top copper layer | Copper | 9um"
+  },
+  {
+   "label": "PI",
+   "value": "12.5um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)",
+   "src": "flex-stackup",
+   "line": "ROW: | PI | 12.5um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)"
+  },
+  {
+   "label": "Total thickness",
+   "value": "21.5um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 21.5um"
+  },
+  {
+   "label": "Top coverlay",
+   "value": "PI | 12.5um",
+   "src": "flex-stackup",
+   "line": "ROW: Top coverlay | PI | 12.5um"
+  },
+  {
+   "label": "Adhesive",
+   "value": "12.5um",
+   "src": "flex-stackup",
+   "line": "ROW: Adhesive | 12.5um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "46.5um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 46.5um"
+  },
+  {
+   "label": "Top copper layer",
+   "value": "Copper | 9um (Finished copper thickness 15um)",
+   "src": "flex-stackup",
+   "line": "ROW: Top copper layer | Copper | 9um (Finished copper thickness 15um)"
+  },
+  {
+   "label": "Bottom copper layer",
+   "value": "Copper | 9um (Finished copper thickness 15um)",
+   "src": "flex-stackup",
+   "line": "ROW: Bottom copper layer | Copper | 9um (Finished copper thickness 15um)"
+  },
+  {
+   "label": "Bottom coverlay",
+   "value": "Adhesive | 12.5um",
+   "src": "flex-stackup",
+   "line": "ROW: Bottom coverlay | Adhesive | 12.5um"
+  },
+  {
+   "label": "PI",
+   "value": "12.5um",
+   "src": "flex-stackup",
+   "line": "ROW: PI | 12.5um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "80.5um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 80.5um"
+  },
+  {
+   "label": "Top coverlay (Yellow coverlay / Black coverlay)",
+   "value": "PI | 12.5um",
+   "src": "flex-stackup",
+   "line": "ROW: Top coverlay (Yellow coverlay / Black coverlay) | PI | 12.5um"
+  },
+  {
+   "label": "Adhesive",
+   "value": "15um",
+   "src": "flex-stackup",
+   "line": "ROW: Adhesive | 15um"
+  },
+  {
+   "label": "Adhesive",
+   "value": "13um",
+   "src": "flex-stackup",
+   "line": "ROW: | Adhesive | 13um"
+  },
+  {
+   "label": "PI",
+   "value": "25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)",
+   "src": "flex-stackup",
+   "line": "ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)"
+  },
+  {
+   "label": "Total thickness",
+   "value": "83.5um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 83.5um"
+  },
+  {
+   "label": "Top coverlay (Yellow coverlay / Black coverlay)",
+   "value": "PI | 25um",
+   "src": "flex-stackup",
+   "line": "ROW: Top coverlay (Yellow coverlay / Black coverlay) | PI | 25um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "106um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 106um"
+  },
+  {
+   "label": "Top coverlay (White coverlay)",
+   "value": "PI | 31um",
+   "src": "flex-stackup",
+   "line": "ROW: Top coverlay (White coverlay) | PI | 31um"
+  },
+  {
+   "label": "Adhesive",
+   "value": "18um",
+   "src": "flex-stackup",
+   "line": "ROW: Adhesive | 18um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "105um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 105um"
+  },
+  {
+   "label": "Top coverlay (White coverlay)",
+   "value": "PI | 43um",
+   "src": "flex-stackup",
+   "line": "ROW: Top coverlay (White coverlay) | PI | 43um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "124um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 124um"
+  },
+  {
+   "label": "Top copper layer",
+   "value": "Copper | 35um (Finished copper thickness 35um)",
+   "src": "flex-stackup",
+   "line": "ROW: Top copper layer | Copper | 35um (Finished copper thickness 35um)"
+  },
+  {
+   "label": "Total thickness",
+   "value": "130um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 130um"
+  },
+  {
+   "label": "Adhesive",
+   "value": "0um",
+   "src": "flex-stackup",
+   "line": "ROW: | Adhesive | 0um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "128um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 128um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "148um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 148um"
+  },
+  {
+   "label": "Adhesive",
+   "value": "50um",
+   "src": "flex-stackup",
+   "line": "ROW: Adhesive | 50um"
+  },
+  {
+   "label": "Top copper layer",
+   "value": "Copper | 70um (Finished copper thickness 70um)",
+   "src": "flex-stackup",
+   "line": "ROW: Top copper layer | Copper | 70um (Finished copper thickness 70um)"
+  },
+  {
+   "label": "Total thickness",
+   "value": "157.5um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 157.5um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "163um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 163um"
+  },
+  {
+   "label": "Adhesive",
+   "value": "25um",
+   "src": "flex-stackup",
+   "line": "ROW: | Adhesive | 25um"
+  },
+  {
+   "label": "PI",
+   "value": "43um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)",
+   "src": "flex-stackup",
+   "line": "ROW: | PI | 43um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)"
+  },
+  {
+   "label": "Total thickness",
+   "value": "171um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 171um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "183um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 183um"
+  },
+  {
+   "label": "Top coverlay",
+   "value": "PI | 25um",
+   "src": "flex-stackup",
+   "line": "ROW: Top coverlay | PI | 25um"
+  },
+  {
+   "label": "Adhesive",
+   "value": "45um",
+   "src": "flex-stackup",
+   "line": "ROW: Adhesive | 45um"
+  },
+  {
+   "label": "Top copper layer",
+   "value": "Copper | 88um (Finished copper thickness 88um)",
+   "src": "flex-stackup",
+   "line": "ROW: Top copper layer | Copper | 88um (Finished copper thickness 88um)"
+  },
+  {
+   "label": "Total thickness",
+   "value": "203um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 203um"
+  },
+  {
+   "label": "Top copper layer",
+   "value": "Copper | 12um (Finished copper thickness 18um)",
+   "src": "flex-stackup",
+   "line": "ROW: Top copper layer | Copper | 12um (Finished copper thickness 18um)"
+  },
+  {
+   "label": "Bottom copper layer",
+   "value": "Copper | 12um (Finished copper thickness 18um)",
+   "src": "flex-stackup",
+   "line": "ROW: Bottom copper layer | Copper | 12um (Finished copper thickness 18um)"
+  },
+  {
+   "label": "Bottom coverlay (Yellow coverlay / Black coverlay)",
+   "value": "Adhesive | 15um",
+   "src": "flex-stackup",
+   "line": "ROW: Bottom coverlay (Yellow coverlay / Black coverlay) | Adhesive | 15um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "104um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 104um"
+  },
+  {
+   "label": "Bottom copper layer",
+   "value": "Copper | >18um (Finished copper thickness 24um)",
+   "src": "flex-stackup",
+   "line": "ROW: Bottom copper layer | Copper | >18um (Finished copper thickness 24um)"
+  },
+  {
+   "label": "Total thickness",
+   "value": "116um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 116um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "129.5um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 129.5um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "156um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 156um"
+  },
+  {
+   "label": "Bottom coverlay (White coverlay)",
+   "value": "Adhesive | 18um",
+   "src": "flex-stackup",
+   "line": "ROW: Bottom coverlay (White coverlay) | Adhesive | 18um"
+  },
+  {
+   "label": "PI",
+   "value": "31um",
+   "src": "flex-stackup",
+   "line": "ROW: PI | 31um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "147um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 147um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "159um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 159um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "172.5um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 172.5um"
+  },
+  {
+   "label": "Bottom coverlay (Yellow coverlay / Black coverlay)",
+   "value": "Adhesive | 25um",
+   "src": "flex-stackup",
+   "line": "ROW: Bottom coverlay (Yellow coverlay / Black coverlay) | Adhesive | 25um"
+  },
+  {
+   "label": "PI",
+   "value": "25um",
+   "src": "flex-stackup",
+   "line": "ROW: PI | 25um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "187um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 187um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "195um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 195um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "199um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 199um"
+  },
+  {
+   "label": "Bottom coverlay (White coverlay)",
+   "value": "Adhesive | 25um",
+   "src": "flex-stackup",
+   "line": "ROW: Bottom coverlay (White coverlay) | Adhesive | 25um"
+  },
+  {
+   "label": "PI",
+   "value": "43um",
+   "src": "flex-stackup",
+   "line": "ROW: PI | 43um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "223um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 223um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "231um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 231um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "237um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 237um"
+  },
+  {
+   "label": "Top copper layer",
+   "value": "Copper | 50um (Finished copper thickness 58um)",
+   "src": "flex-stackup",
+   "line": "ROW: Top copper layer | Copper | 50um (Finished copper thickness 58um)"
+  },
+  {
+   "label": "Bottom copper layer",
+   "value": "Copper | 50um (Finished copper thickness 58um)",
+   "src": "flex-stackup",
+   "line": "ROW: Bottom copper layer | Copper | 50um (Finished copper thickness 58um)"
+  },
+  {
+   "label": "Bottom coverlay (Yellow coverlay / Black coverlay)",
+   "value": "Adhesive | 50um",
+   "src": "flex-stackup",
+   "line": "ROW: Bottom coverlay (Yellow coverlay / Black coverlay) | Adhesive | 50um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "250um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 250um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "261um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 261um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "271um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 271um"
+  },
+  {
+   "label": "Top copper layer",
+   "value": "Copper | 70um (Finished copper thickness 80um)",
+   "src": "flex-stackup",
+   "line": "ROW: Top copper layer | Copper | 70um (Finished copper thickness 80um)"
+  },
+  {
+   "label": "Bottom copper layer",
+   "value": "Copper | 70um (Finished copper thickness 80um)",
+   "src": "flex-stackup",
+   "line": "ROW: Bottom copper layer | Copper | 70um (Finished copper thickness 80um)"
+  },
+  {
+   "label": "Total thickness",
+   "value": "290um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 290um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "301um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 301um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "340um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 340um"
+  },
+  {
+   "label": "Top copper layer",
+   "value": "Copper | 88um (Finished copper thickness 80um)",
+   "src": "flex-stackup",
+   "line": "ROW: Top copper layer | Copper | 88um (Finished copper thickness 80um)"
+  },
+  {
+   "label": "Bottom copper layer",
+   "value": "Copper | 88um (Finished copper thickness 80um)",
+   "src": "flex-stackup",
+   "line": "ROW: Bottom copper layer | Copper | 88um (Finished copper thickness 80um)"
+  },
+  {
+   "label": "Bottom coverlay",
+   "value": "Adhesive | 45um",
+   "src": "flex-stackup",
+   "line": "ROW: Bottom coverlay | Adhesive | 45um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "341um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 341um"
+  },
+  {
+   "label": "Top copper layer",
+   "value": "Copper | 70um",
+   "src": "flex-stackup",
+   "line": "ROW: Top copper layer | Copper | 70um"
+  },
+  {
+   "label": "Bottom copper layer",
+   "value": "Copper | 70um",
+   "src": "flex-stackup",
+   "line": "ROW: Bottom copper layer | Copper | 70um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "351um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 351um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "381um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 381um"
+  },
+  {
+   "label": "Pure gum",
+   "value": "13um",
+   "src": "flex-stackup",
+   "line": "ROW: | Pure gum | 13um"
+  },
+  {
+   "label": "Inner 2 layer",
+   "value": "Copper | 12um",
+   "src": "flex-stackup",
+   "line": "ROW: Inner 2 layer | Copper | 12um"
+  },
+  {
+   "label": "Inner 3 layer",
+   "value": "Copper | 12um",
+   "src": "flex-stackup",
+   "line": "ROW: Inner 3 layer | Copper | 12um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "204um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 204um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "216um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 216um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "230um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 230um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "247um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 247um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "268um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 268um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "259um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 259um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "273um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 273um"
+  },
+  {
+   "label": "Inner 2 layer",
+   "value": "Copper | 18um",
+   "src": "flex-stackup",
+   "line": "ROW: Inner 2 layer | Copper | 18um"
+  },
+  {
+   "label": "Inner 3 layer",
+   "value": "Copper | 18um",
+   "src": "flex-stackup",
+   "line": "ROW: Inner 3 layer | Copper | 18um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "299um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 299um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "295um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 295um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "331um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 331um"
+  },
+  {
+   "label": "Rigid part",
+   "value": "Flex part",
+   "src": "flex-stackup",
+   "line": "ROW: | Rigid part | Flex part"
+  },
+  {
+   "label": "Top soldermask layer",
+   "value": "20um",
+   "src": "flex-stackup",
+   "line": "ROW: | Top soldermask layer | 20um | |"
+  },
+  {
+   "label": "Rigid-top copper layer",
+   "value": "Copper | 18um (Finished copper thickness 35um)",
+   "src": "flex-stackup",
+   "line": "ROW: Rigid-top copper layer | Copper | 18um (Finished copper thickness 35um) | |"
+  },
+  {
+   "label": "FR4",
+   "value": "680um | PI | 12.5um",
+   "src": "flex-stackup",
+   "line": "ROW: | FR4 | 680um | PI | 12.5um"
+  },
+  {
+   "label": "Pure gum",
+   "value": "13um | Adhesive | 15um",
+   "src": "flex-stackup",
+   "line": "ROW: | Pure gum | 13um | Adhesive | 15um"
+  },
+  {
+   "label": "Flex-copper 2 layer",
+   "value": "Copper | 18um | Copper | 18um",
+   "src": "flex-stackup",
+   "line": "ROW: Flex-copper 2 layer | Copper | 18um | Copper | 18um"
+  },
+  {
+   "label": "Adhesive",
+   "value": "13um | Adhesive | 13um",
+   "src": "flex-stackup",
+   "line": "ROW: | Adhesive | 13um | Adhesive | 13um"
+  },
+  {
+   "label": "PI",
+   "value": "25um dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.) | PI | 25um dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)",
+   "src": "flex-stackup",
+   "line": "ROW: | PI | 25um dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.) | PI | 25um dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)"
+  },
+  {
+   "label": "Flex-copper 3 layer",
+   "value": "Copper | 18um | Copper | 18um",
+   "src": "flex-stackup",
+   "line": "ROW: Flex-copper 3 layer | Copper | 18um | Copper | 18um"
+  },
+  {
+   "label": "Rigid-bottom copper layer",
+   "value": "Copper | 18um (Finished copper thickness 35um)",
+   "src": "flex-stackup",
+   "line": "ROW: Rigid-bottom copper layer | Copper | 18um (Finished copper thickness 35um) | |"
+  },
+  {
+   "label": "Bottom soldermask layer",
+   "value": "20um",
+   "src": "flex-stackup",
+   "line": "ROW: | Bottom soldermask layer | 20um | |"
+  },
+  {
+   "label": "Total thickness",
+   "value": "1549um | FPC thickness | 142um",
+   "src": "flex-stackup",
+   "line": "ROW: | Total thickness | 1549um | FPC thickness | 142um"
+  },
+  {
+   "label": "Coverlay",
+   "value": "27.5um",
+   "src": "flex-stackup",
+   "line": "ROW: | Coverlay | 27.5um"
+  },
+  {
+   "label": "Inner 4 layer",
+   "value": "Copper | 12um",
+   "src": "flex-stackup",
+   "line": "ROW: Inner 4 layer | Copper | 12um"
+  },
+  {
+   "label": "Inner 5 layer",
+   "value": "Copper | 12um",
+   "src": "flex-stackup",
+   "line": "ROW: Inner 5 layer | Copper | 12um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "293.5um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 293.5um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "331.5um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 331.5um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "336.5um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 336.5um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "374.5um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 374.5um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "384.5um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 384.5um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "420.5um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 420.5um"
+  },
+  {
+   "label": "Top copper layer",
+   "value": "Copper | 18um",
+   "src": "flex-stackup",
+   "line": "ROW: Top copper layer | Copper | 18um"
+  },
+  {
+   "label": "Inner 6 layer",
+   "value": "Copper | 12um",
+   "src": "flex-stackup",
+   "line": "ROW: Inner 6 layer | Copper | 12um"
+  },
+  {
+   "label": "Inner 7 layer",
+   "value": "Copper | 12um",
+   "src": "flex-stackup",
+   "line": "ROW: Inner 7 layer | Copper | 12um"
+  },
+  {
+   "label": "Bottom copper layer",
+   "value": "Copper | 18um",
+   "src": "flex-stackup",
+   "line": "ROW: Bottom copper layer | Copper | 18um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "453um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 453um"
+  },
+  {
+   "label": "Inner 8 layer",
+   "value": "Copper | 12um",
+   "src": "flex-stackup",
+   "line": "ROW: Inner 8 layer | Copper | 12um"
+  },
+  {
+   "label": "Inner 9 layer",
+   "value": "Copper | 12um",
+   "src": "flex-stackup",
+   "line": "ROW: Inner 9 layer | Copper | 12um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "567um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 567um"
+  },
+  {
+   "label": "Inner 10 layer",
+   "value": "Copper | 12um",
+   "src": "flex-stackup",
+   "line": "ROW: Inner 10 layer | Copper | 12um"
+  },
+  {
+   "label": "Inner 11 layer",
+   "value": "Copper | 12um",
+   "src": "flex-stackup",
+   "line": "ROW: Inner 11 layer | Copper | 12um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "681um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 681um"
+  },
+  {
+   "label": "Inner 12 layer",
+   "value": "Copper | 12um",
+   "src": "flex-stackup",
+   "line": "ROW: Inner 12 layer | Copper | 12um"
+  },
+  {
+   "label": "Inner 13 layer",
+   "value": "Copper | 12um",
+   "src": "flex-stackup",
+   "line": "ROW: Inner 13 layer | Copper | 12um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "795um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 795um"
+  },
+  {
+   "label": "Inner 14 layer",
+   "value": "Copper | 12um",
+   "src": "flex-stackup",
+   "line": "ROW: Inner 14 layer | Copper | 12um"
+  },
+  {
+   "label": "Inner 15 layer",
+   "value": "Copper | 12um",
+   "src": "flex-stackup",
+   "line": "ROW: Inner 15 layer | Copper | 12um"
+  },
+  {
+   "label": "Total thickness",
+   "value": "909um",
+   "src": "flex-stackup",
+   "line": "ROW: Total thickness | | 909um"
+  },
+  {
+   "label": "Type",
+   "value": "Polyester(PET) | Adhesive Polyimide | Adhesiveless Polyimide",
+   "src": "flex",
+   "line": "ROW: Type | Polyester(PET) | Adhesive Polyimide | Adhesiveless Polyimide"
+  },
+  {
+   "label": "Flexibility (2mm radius)",
+   "value": "Bad | Good | Best",
+   "src": "flex",
+   "line": "ROW: Flexibility (2mm radius) | Bad | Good | Best"
+  },
+  {
+   "label": "Tear strength",
+   "value": "800g | 500g | 500g",
+   "src": "flex",
+   "line": "ROW: Tear strength | 800g | 500g | 500g"
+  },
+  {
+   "label": "Strip strength in the air",
+   "value": "1050N/M | 1750N/M | 1225N/M",
+   "src": "flex",
+   "line": "ROW: Strip strength in the air | 1050N/M | 1750N/M | 1225N/M"
+  },
+  {
+   "label": "Eatching>=20%",
+   "value": "BEST | Bad | Good",
+   "src": "flex",
+   "line": "ROW: Eatching>=20% | BEST | Bad | Good"
+  },
+  {
+   "label": "Working temperature (℃)",
+   "value": "80 | 85~165 | 105~200",
+   "src": "flex",
+   "line": "ROW: Working temperature (℃) | 80 | 85~165 | 105~200"
+  },
+  {
+   "label": "Chip",
+   "value": "Bad | Good | Best",
+   "src": "flex",
+   "line": "ROW: Chip | Bad | Good | Best"
+  },
+  {
+   "label": "Material：",
+   "value": "PI, FR-4",
+   "src": "flex",
+   "line": "ROW: Material： | PI, FR-4"
+  },
+  {
+   "label": "Layers：",
+   "value": "12",
+   "src": "flex",
+   "line": "ROW: Layers： | 12"
+  },
+  {
+   "label": "Thickness：",
+   "value": "1.6mm",
+   "src": "flex",
+   "line": "ROW: Thickness： | 1.6mm"
+  },
+  {
+   "label": "Min Track/Spacing：",
+   "value": "3/3mil",
+   "src": "flex",
+   "line": "ROW: Min Track/Spacing： | 3/3mil"
+  },
+  {
+   "label": "Layers：",
+   "value": "2",
+   "src": "flex",
+   "line": "ROW: Layers： | 2"
+  },
+  {
+   "label": "Thickness：",
+   "value": "0.1mm",
+   "src": "flex",
+   "line": "ROW: Thickness： | 0.1mm"
+  },
+  {
+   "label": "Min Hole Size：",
+   "value": "0.2mm",
+   "src": "flex",
+   "line": "ROW: Min Hole Size： | 0.2mm"
+  },
+  {
+   "label": "Surface Finish：",
+   "value": "Immersion gold(ENIG)",
+   "src": "flex",
+   "line": "ROW: Surface Finish： | Immersion gold(ENIG)"
+  },
+  {
+   "label": "Layers：",
+   "value": "7",
+   "src": "flex",
+   "line": "ROW: Layers： | 7"
+  },
+  {
+   "label": "Thickness：",
+   "value": "0.45mm",
+   "src": "flex",
+   "line": "ROW: Thickness： | 0.45mm"
+  },
+  {
+   "label": "Min Hole Size：",
+   "value": "0.3mm",
+   "src": "flex",
+   "line": "ROW: Min Hole Size： | 0.3mm"
+  },
+  {
+   "label": "Min Track/Spacing：",
+   "value": "4/4mil",
+   "src": "flex",
+   "line": "ROW: Min Track/Spacing： | 4/4mil"
+  },
+  {
+   "label": "Layers：",
+   "value": "4",
+   "src": "flex",
+   "line": "ROW: Layers： | 4"
+  },
+  {
+   "label": "Min Hole Size：",
+   "value": "0.75mm",
+   "src": "flex",
+   "line": "ROW: Min Hole Size： | 0.75mm"
+  },
+  {
+   "label": "Layers：",
+   "value": "10",
+   "src": "flex",
+   "line": "ROW: Layers： | 10"
+  },
+  {
+   "label": "Thickness：",
+   "value": "2.0mm",
+   "src": "flex",
+   "line": "ROW: Thickness： | 2.0mm"
+  },
+  {
+   "label": "Min Hole Size：",
+   "value": "0.25mm",
+   "src": "flex",
+   "line": "ROW: Min Hole Size： | 0.25mm"
+  },
+  {
+   "label": "Board thickness and via diameter ratio：",
+   "value": "8:1",
+   "src": "flex",
+   "line": "ROW: Board thickness and via diameter ratio： | 8:1"
+  },
+  {
+   "label": "Material：",
+   "value": "PI",
+   "src": "flex",
+   "line": "ROW: Material： | PI"
+  },
+  {
+   "label": "Thickness：",
+   "value": "0.2mm",
+   "src": "flex",
+   "line": "ROW: Thickness： | 0.2mm"
+  },
+  {
+   "label": "Min Hole Size：",
+   "value": "0.15mm",
+   "src": "flex",
+   "line": "ROW: Min Hole Size： | 0.15mm"
+  },
+  {
+   "label": "Min Track/Spacing：",
+   "value": "2.2/2.2mil",
+   "src": "flex",
+   "line": "ROW: Min Track/Spacing： | 2.2/2.2mil"
+  },
+  {
+   "label": "Thickness：",
+   "value": "0.8mm",
+   "src": "flex",
+   "line": "ROW: Thickness： | 0.8mm"
+  },
+  {
+   "label": "Min Track/Spacing：",
+   "value": "2.5/2.5mil",
+   "src": "flex",
+   "line": "ROW: Min Track/Spacing： | 2.5/2.5mil"
+  },
+  {
+   "label": "Angle(α)",
+   "value": "PCB thickness(d) | Remaining thickness(s) | Chamfer depth(h)",
+   "src": "gold-fingers",
+   "line": "ROW: Angle(α) | PCB thickness(d) | Remaining thickness(s) | Chamfer depth(h)"
+  },
+  {
+   "label": "2.0mm",
+   "value": "0.65mm | 1.85mm",
+   "src": "gold-fingers",
+   "line": "ROW: 2.0mm | 0.65mm | 1.85mm"
+  },
+  {
+   "label": "2.4mm",
+   "value": "0.7mm | 2.34mm",
+   "src": "gold-fingers",
+   "line": "ROW: 2.4mm | 0.7mm | 2.34mm"
+  },
+  {
+   "label": "2.0mm",
+   "value": "0.65mm | 1.16mm",
+   "src": "gold-fingers",
+   "line": "ROW: 2.0mm | 0.65mm | 1.16mm"
+  },
+  {
+   "label": "2.4mm",
+   "value": "0.7mm | 1.47mm",
+   "src": "gold-fingers",
+   "line": "ROW: 2.4mm | 0.7mm | 1.47mm"
+  },
+  {
+   "label": "2.0mm",
+   "value": "0.65mm | 0.65mm",
+   "src": "gold-fingers",
+   "line": "ROW: 2.0mm | 0.65mm | 0.65mm"
+  },
+  {
+   "label": "2.4mm",
+   "value": "0.7mm | 0.7mm",
+   "src": "gold-fingers",
+   "line": "ROW: 2.4mm | 0.7mm | 0.7mm"
+  },
+  {
+   "label": "Gold finger chamfer height tolerance",
+   "value": "+/- 5 mil.",
+   "src": "gold-fingers",
+   "line": "Gold finger chamfer height tolerance: +/- 5 mil."
+  },
+  {
+   "label": "Via Types",
+   "value": "Blind via, buried via, through-hole via",
+   "src": "hdi",
+   "line": "ROW: Via Types | Blind via, buried via, through-hole via"
+  },
+  {
+   "label": "Number of layers",
+   "value": "Up to 60 layers (evaluation required above 30 layers)",
+   "src": "hdi",
+   "line": "ROW: Number of layers | Up to 60 layers (evaluation required above 30 layers)"
+  },
+  {
+   "label": "HDI builds",
+   "value": "1+N+1, 2+N+2 , ... , 6+N+6（≥6 orders require evaluation）",
+   "src": "hdi",
+   "line": "ROW: HDI builds | 1+N+1, 2+N+2 , ... , 6+N+6（≥6 orders require evaluation）"
+  },
+  {
+   "label": "Copper weights( finished）",
+   "value": "18um-70um",
+   "src": "hdi",
+   "line": "ROW: Copper weights( finished） | 18um-70um"
+  },
+  {
+   "label": "Min trace/spacing",
+   "value": "0.065mm/0.065mm",
+   "src": "hdi",
+   "line": "ROW: Min trace/spacing | 0.065mm/0.065mm"
+  },
+  {
+   "label": "PCB thickness",
+   "value": "0.1-8.0mm (evaluation required for less than 0.2mm or greater than 6.5mm)",
+   "src": "hdi",
+   "line": "ROW: PCB thickness | 0.1-8.0mm (evaluation required for less than 0.2mm or greater than 6.5mm)"
+  },
+  {
+   "label": "Max. PCB dimension(finished)",
+   "value": "2-20 layers, 21*33 inches; length ≤ 1000mm; evaluate if short side > 21 inches",
+   "src": "hdi",
+   "line": "ROW: Max. PCB dimension(finished) | 2-20 layers, 21*33 inches; length ≤ 1000mm; evaluate if short side > 21 inches"
+  },
+  {
+   "label": "Min. mechanical drilling",
+   "value": "0.15mm",
+   "src": "hdi",
+   "line": "ROW: Min. mechanical drilling | 0.15mm"
+  },
+  {
+   "label": "Min. laser drilling",
+   "value": "Standard 4 mil, 3 mil require evaluation (corresponding to single 106PP).",
+   "src": "hdi",
+   "line": "ROW: Min. laser drilling | Standard 4 mil, 3 mil require evaluation (corresponding to single 106PP)."
+  },
+  {
+   "label": "Max. laser drilling",
+   "value": "8 mil (corresponding dielectric thickness cannot exceed 0.15mm)",
+   "src": "hdi",
+   "line": "ROW: Max. laser drilling | 8 mil (corresponding dielectric thickness cannot exceed 0.15mm)"
+  },
+  {
+   "label": "Min. controlled depth drilling",
+   "value": "PTH: 0.15mm; NPTH: 0.25mm",
+   "src": "hdi",
+   "line": "ROW: Min. controlled depth drilling | PTH: 0.15mm; NPTH: 0.25mm"
+  },
+  {
+   "label": "Aspect ratio",
+   "value": "Max 14:1; evaluate if greater.",
+   "src": "hdi",
+   "line": "ROW: Aspect ratio | Max 14:1; evaluate if greater."
+  },
+  {
+   "label": "Min. solder mask bridge",
+   "value": "4mil(green, ≤1OZ） 5mil(other colors, ≤1OZ）",
+   "src": "hdi",
+   "line": "ROW: Min. solder mask bridge | 4mil(green, ≤1OZ） 5mil(other colors, ≤1OZ）"
+  },
+  {
+   "label": "Diameter range of resin-filled vias",
+   "value": "0.254-6.5mm",
+   "src": "hdi",
+   "line": "ROW: Diameter range of resin-filled vias | 0.254-6.5mm"
+  },
+  {
+   "label": "Applications：",
+   "value": "Car communication",
+   "src": "hdi",
+   "line": "ROW: Applications： | Car communication"
+  },
+  {
+   "label": "Features：",
+   "value": "2 times laser drilling, 3 times pressing, 2nd order HDI board",
+   "src": "hdi",
+   "line": "ROW: Features： | 2 times laser drilling, 3 times pressing, 2nd order HDI board"
+  },
+  {
+   "label": "Material：",
+   "value": "/",
+   "src": "hdi",
+   "line": "ROW: Material： | /"
+  },
+  {
+   "label": "Layers:",
+   "value": "14 Layers",
+   "src": "hdi",
+   "line": "ROW: Layers: | 14 Layers"
+  },
+  {
+   "label": "Thickness：",
+   "value": "1.6±0.16mm",
+   "src": "hdi",
+   "line": "ROW: Thickness： | 1.6±0.16mm"
+  },
+  {
+   "label": "Min Hole Size：",
+   "value": "Laser hole 0.10mm; mechanical hole 0.20mm",
+   "src": "hdi",
+   "line": "ROW: Min Hole Size： | Laser hole 0.10mm; mechanical hole 0.20mm"
+  },
+  {
+   "label": "Min Track/Spacingh：",
+   "value": "75/75um",
+   "src": "hdi",
+   "line": "ROW: Min Track/Spacingh： | 75/75um"
+  },
+  {
+   "label": "Minimum board thickness and hole ratio：",
+   "value": "8:1",
+   "src": "hdi",
+   "line": "ROW: Minimum board thickness and hole ratio： | 8:1"
+  },
+  {
+   "label": "Surface Finish：",
+   "value": "OSP",
+   "src": "hdi",
+   "line": "ROW: Surface Finish： | OSP"
+  },
+  {
+   "label": "Applications：",
+   "value": "Semiconductor test",
+   "src": "hdi",
+   "line": "ROW: Applications： | Semiconductor test"
+  },
+  {
+   "label": "Features：",
+   "value": "/",
+   "src": "hdi",
+   "line": "ROW: Features： | /"
+  },
+  {
+   "label": "Material：",
+   "value": "S1000-2M",
+   "src": "hdi",
+   "line": "ROW: Material： | S1000-2M"
+  },
+  {
+   "label": "Layers：",
+   "value": "8 Layers",
+   "src": "hdi",
+   "line": "ROW: Layers： | 8 Layers"
+  },
+  {
+   "label": "Thickness：",
+   "value": "4.4±0.4mm",
+   "src": "hdi",
+   "line": "ROW: Thickness： | 4.4±0.4mm"
+  },
+  {
+   "label": "Min Hole Size：",
+   "value": "Laser hole 0.1mm; mechanical hole 0.3mm",
+   "src": "hdi",
+   "line": "ROW: Min Hole Size： | Laser hole 0.1mm; mechanical hole 0.3mm"
+  },
+  {
+   "label": "Min Track/Spacingh：",
+   "value": "127/85um",
+   "src": "hdi",
+   "line": "ROW: Min Track/Spacingh： | 127/85um"
+  },
+  {
+   "label": "Minimum board thickness and hole ratio：",
+   "value": "15:1",
+   "src": "hdi",
+   "line": "ROW: Minimum board thickness and hole ratio： | 15:1"
+  },
+  {
+   "label": "Surface Finish：",
+   "value": "Immersion gold(ENIG) 0.05um",
+   "src": "hdi",
+   "line": "ROW: Surface Finish： | Immersion gold(ENIG) 0.05um"
+  },
+  {
+   "label": "Applications：",
+   "value": "/",
+   "src": "hdi",
+   "line": "ROW: Applications： | /"
+  },
+  {
+   "label": "Material：",
+   "value": "A1000-2M",
+   "src": "hdi",
+   "line": "ROW: Material： | A1000-2M"
+  },
+  {
+   "label": "Thickness：",
+   "value": "2.5±0.25mm",
+   "src": "hdi",
+   "line": "ROW: Thickness： | 2.5±0.25mm"
+  },
+  {
+   "label": "Min Hole Size：",
+   "value": "Laser blind hole 0.1mm; mechanical hole 0.25mm",
+   "src": "hdi",
+   "line": "ROW: Min Hole Size： | Laser blind hole 0.1mm; mechanical hole 0.25mm"
+  },
+  {
+   "label": "Min Track/Spacingh：",
+   "value": "127/127um",
+   "src": "hdi",
+   "line": "ROW: Min Track/Spacingh： | 127/127um"
+  },
+  {
+   "label": "Minimum board thickness and hole ratio：",
+   "value": "10:1",
+   "src": "hdi",
+   "line": "ROW: Minimum board thickness and hole ratio： | 10:1"
+  },
+  {
+   "label": "Applications：",
+   "value": "5G Internet of Things",
+   "src": "hdi",
+   "line": "ROW: Applications： | 5G Internet of Things"
+  },
+  {
+   "label": "Thickness：",
+   "value": "1.0±0.1mm",
+   "src": "hdi",
+   "line": "ROW: Thickness： | 1.0±0.1mm"
+  },
+  {
+   "label": "Min Hole Size：",
+   "value": "Laser hole 0.1mm; mechanical hole 0.20mm",
+   "src": "hdi",
+   "line": "ROW: Min Hole Size： | Laser hole 0.1mm; mechanical hole 0.20mm"
+  },
+  {
+   "label": "Min Track/Spacingh：",
+   "value": "55/55um",
+   "src": "hdi",
+   "line": "ROW: Min Track/Spacingh： | 55/55um"
+  },
+  {
+   "label": "Surface Finish：",
+   "value": "Immersion gold(ENIG)+OSP",
+   "src": "hdi",
+   "line": "ROW: Surface Finish： | Immersion gold(ENIG)+OSP"
+  },
+  {
+   "label": "Applications：",
+   "value": "Test",
+   "src": "hdi",
+   "line": "ROW: Applications： | Test"
+  },
+  {
+   "label": "Features：",
+   "value": "Ladder board + ENEPIG + bonding",
+   "src": "hdi",
+   "line": "ROW: Features： | Ladder board + ENEPIG + bonding"
+  },
+  {
+   "label": "Layers：",
+   "value": "10 Layers",
+   "src": "hdi",
+   "line": "ROW: Layers： | 10 Layers"
+  },
+  {
+   "label": "Thickness：",
+   "value": "1.3±0.13mm",
+   "src": "hdi",
+   "line": "ROW: Thickness： | 1.3±0.13mm"
+  },
+  {
+   "label": "Min Hole Size：",
+   "value": "Laser hole 0.1mm",
+   "src": "hdi",
+   "line": "ROW: Min Hole Size： | Laser hole 0.1mm"
+  },
+  {
+   "label": "Min Track/Spacingh：",
+   "value": "65/65um",
+   "src": "hdi",
+   "line": "ROW: Min Track/Spacingh： | 65/65um"
+  },
+  {
+   "label": "Minimum board thickness and hole ratio：",
+   "value": "12: 1",
+   "src": "hdi",
+   "line": "ROW: Minimum board thickness and hole ratio： | 12: 1"
+  },
+  {
+   "label": "Surface Finish：",
+   "value": "Immersion gold(ENIG) 50u\"",
+   "src": "hdi",
+   "line": "ROW: Surface Finish： | Immersion gold(ENIG) 50u\""
+  },
+  {
+   "label": "Applications：",
+   "value": "Digital products and automotive electronics",
+   "src": "hdi",
+   "line": "ROW: Applications： | Digital products and automotive electronics"
+  },
+  {
+   "label": "Layers：",
+   "value": "14 Layers",
+   "src": "hdi",
+   "line": "ROW: Layers： | 14 Layers"
+  },
+  {
+   "label": "Thickness：",
+   "value": "1.6±0.1mm",
+   "src": "hdi",
+   "line": "ROW: Thickness： | 1.6±0.1mm"
+  },
+  {
+   "label": "Min Hole Size：",
+   "value": "Laser hole 0.15mm; mechanical hole 0.20mm",
+   "src": "hdi",
+   "line": "ROW: Min Hole Size： | Laser hole 0.15mm; mechanical hole 0.20mm"
+  },
+  {
+   "label": "Laser frequency：",
+   "value": "1 time",
+   "src": "hdi",
+   "line": "ROW: Laser frequency： | 1 time"
+  },
+  {
+   "label": "Lamination frequency：",
+   "value": "1 time",
+   "src": "hdi",
+   "line": "ROW: Lamination frequency： | 1 time"
+  },
+  {
+   "label": "Finished Copper：",
+   "value": "2oz",
+   "src": "hdi",
+   "line": "ROW: Finished Copper： | 2oz"
+  },
+  {
+   "label": "Solder Mask：",
+   "value": "None",
+   "src": "hdi",
+   "line": "ROW: Solder Mask： | None"
+  },
+  {
+   "label": "Base material：",
+   "value": "SYTECH",
+   "src": "hdi",
+   "line": "ROW: Base material： | SYTECH"
+  },
+  {
+   "label": "Min Hole Size：",
+   "value": "0.2mm (Laser hole)",
+   "src": "hdi",
+   "line": "ROW: Min Hole Size： | 0.2mm (Laser hole)"
+  },
+  {
+   "label": "Laser frequency：",
+   "value": "2 times",
+   "src": "hdi",
+   "line": "ROW: Laser frequency： | 2 times"
+  },
+  {
+   "label": "Lamination frequency：",
+   "value": "3 times",
+   "src": "hdi",
+   "line": "ROW: Lamination frequency： | 3 times"
+  },
+  {
+   "label": "Solder Mask：",
+   "value": "Matte black",
+   "src": "hdi",
+   "line": "ROW: Solder Mask： | Matte black"
+  },
+  {
+   "label": "Layers：",
+   "value": "6 layers",
+   "src": "hdi",
+   "line": "ROW: Layers： | 6 layers"
+  },
+  {
+   "label": "Finished Copper：",
+   "value": "3oz",
+   "src": "hdi",
+   "line": "ROW: Finished Copper： | 3oz"
+  },
+  {
+   "label": "Solder Mask：",
+   "value": "Purple",
+   "src": "hdi",
+   "line": "ROW: Solder Mask： | Purple"
+  },
+  {
+   "label": "Thickness：",
+   "value": "1.4mm",
+   "src": "hdi",
+   "line": "ROW: Thickness： | 1.4mm"
+  },
+  {
+   "label": "Rogers RO4003C (Reinforced Hydrocarbon/Ceramic)",
+   "value": "3.38 | 0.0027 | >280 | 425 | 46 | 4.2 x 109 | 0.71 | 1.05",
+   "src": "high-frequency",
+   "line": "ROW: Rogers RO4003C (Reinforced Hydrocarbon/Ceramic) | 3.38 | 0.0027 | >280 | 425 | 46 | 4.2 x 109 | 0.71 | 1.05"
+  },
+  {
+   "label": "Rogers RO4350B (Reinforced Hydrocarbon/Ceramic)",
+   "value": "3.48 | 0.0037 | >280 | 390 | 32 | 5.7 x 109 | 0.69 | 0.88",
+   "src": "high-frequency",
+   "line": "ROW: Rogers RO4350B (Reinforced Hydrocarbon/Ceramic) | 3.48 | 0.0037 | >280 | 390 | 32 | 5.7 x 109 | 0.69 | 0.88"
+  },
+  {
+   "label": "Material",
+   "value": "RO4003C, RO4350B, Ro3003, Ro3010, RT5880",
+   "src": "high-frequency",
+   "line": "ROW: Material | RO4003C, RO4350B, Ro3003, Ro3010, RT5880"
+  },
+  {
+   "label": "Min. Track/Spacing",
+   "value": "2mil",
+   "src": "high-frequency",
+   "line": "ROW: Min. Track/Spacing | 2mil"
+  },
+  {
+   "label": "Min. Hole Size",
+   "value": "0.15mm",
+   "src": "high-frequency",
+   "line": "ROW: Min. Hole Size | 0.15mm"
+  },
+  {
+   "label": "Finished Cooper",
+   "value": "1-2oz",
+   "src": "high-frequency",
+   "line": "ROW: Finished Cooper | 1-2oz"
+  },
+  {
+   "label": "Board Thickness",
+   "value": "0.2-3.2mm",
+   "src": "high-frequency",
+   "line": "ROW: Board Thickness | 0.2-3.2mm"
+  },
+  {
+   "label": "Surface Finishing",
+   "value": "Immersion gold, OSP, Hard Gold,Immersion SIlver,Enepig",
+   "src": "high-frequency",
+   "line": "ROW: Surface Finishing | Immersion gold, OSP, Hard Gold,Immersion SIlver,Enepig"
+  },
+  {
+   "label": "Finsih Cooper",
+   "value": "0.5-13oz",
+   "src": "high-frequency",
+   "line": "ROW: Finsih Cooper | 0.5-13oz"
+  },
+  {
+   "label": "Solder Mask",
+   "value": "Green, Red, Yellow, Blue, White, Black, Purple, Matte Black, Matte green",
+   "src": "high-frequency",
+   "line": "ROW: Solder Mask | Green, Red, Yellow, Blue, White, Black, Purple, Matte Black, Matte green"
+  },
+  {
+   "label": "Via Process",
+   "value": "Tenting Vias,Plugged Vias,Vias not covered",
+   "src": "high-frequency",
+   "line": "ROW: Via Process | Tenting Vias,Plugged Vias,Vias not covered"
+  },
+  {
+   "label": "Build time",
+   "value": "7-10 days",
+   "src": "high-frequency",
+   "line": "ROW: Build time | 7-10 days"
+  },
+  {
+   "label": "Lead time",
+   "value": "2-3 days",
+   "src": "high-frequency",
+   "line": "ROW: Lead time | 2-3 days"
+  },
+  {
+   "label": "Higher Efficiency",
+   "value": "Incandescent bulbs emit a significant amount of heat, while LEDs can reduce it by up to 20%. This means that unnecessary heating can be reduced even when using higher-power LED lights.",
+   "src": "led-pcb",
+   "line": "Higher Efficiency: Incandescent bulbs emit a significant amount of heat, while LEDs can reduce it by up to 20%. This means that unnecessary heating can be reduced even when using higher-power LED lights."
+  },
+  {
+   "label": "General Tg FR4",
+   "value": "Shengyi S1141, Kingboard KB6160A, GDM GF212 | Shengyi S1141, Kingboard KB6160A, GDM GF212",
+   "src": "material-classification",
+   "line": "ROW: General Tg FR4 | Shengyi S1141, Kingboard KB6160A, GDM GF212 | Shengyi S1141, Kingboard KB6160A, GDM GF212"
+  },
+  {
+   "label": "Medium Tg FR4",
+   "value": "Shengyi S1150G , Kingboard KB6165F, Kingboard KB6165G (halogen-free) | Shengyi S1150G, Kingboard KB6165F, Kingboard KB6165G (halogen-free)",
+   "src": "material-classification",
+   "line": "ROW: Medium Tg FR4 | Shengyi S1150G , Kingboard KB6165F, Kingboard KB6165G (halogen-free) | Shengyi S1150G, Kingboard KB6165F, Kingboard KB6165G (halogen-free)"
+  },
+  {
+   "label": "High Tg FR4",
+   "value": "Shengyi S1165 (halogen-free), Kingboard KB6167G (halogen-free), Kingboard KB6167F | Shengyi S1165 (halogen-free), Kingboard KB6167G (halogen-free), Kingboard KB6167F",
+   "src": "material-classification",
+   "line": "ROW: High Tg FR4 | Shengyi S1165 (halogen-free), Kingboard KB6167G (halogen-free), Kingboard KB6167F | Shengyi S1165 (halogen-free), Kingboard KB6167G (halogen-free), Kingboard KB6167F"
+  },
+  {
+   "label": "Aluminum",
+   "value": "GDM GL12,GL22 CS-AL-88/89 AD2, JQ-143 1-8 layer mixed FR-4,BOYU AL-01-B10/B15/B30 | GDM GL12,GL22 CS-AL-88/89 AD2, JQ-143 1-8 layer mixed FR-4,BOYU AL-01-B10/B15/B30",
+   "src": "material-classification",
+   "line": "ROW: Aluminum | GDM GL12,GL22 CS-AL-88/89 AD2, JQ-143 1-8 layer mixed FR-4,BOYU AL-01-B10/B15/B30 | GDM GL12,GL22 CS-AL-88/89 AD2, JQ-143 1-8 layer mixed FR-4,BOYU AL-01-B10/B15/B30"
+  },
+  {
+   "label": "General Tg FR4",
+   "value": "shengyi S1141, Kingboard KB6160A, black core, EM825, EM827 | shengyi S1141, black core",
+   "src": "material-classification",
+   "line": "ROW: General Tg FR4 | shengyi S1141, Kingboard KB6160A, black core, EM825, EM827 | shengyi S1141, black core"
+  },
+  {
+   "label": "High-Tg Halogen-free",
+   "value": "shengyi S1170G Halogen-free TG170,TU-862 HF TG170 | shengyi S1170G Halogen-free TG170 ,TU-862 HF TG170",
+   "src": "material-classification",
+   "line": "ROW: High-Tg Halogen-free | shengyi S1170G Halogen-free TG170,TU-862 HF TG170 | shengyi S1170G Halogen-free TG170 ,TU-862 HF TG170"
+  },
+  {
+   "label": "Medium Tg Halogen-free",
+   "value": "shengyi S1150G Halogen-free TG150, Panasonic R-1566 | shengyi S1150G Halogen-free TG150",
+   "src": "material-classification",
+   "line": "ROW: Medium Tg Halogen-free | shengyi S1150G Halogen-free TG150, Panasonic R-1566 | shengyi S1150G Halogen-free TG150"
+  },
+  {
+   "label": "High Halogen-free CTI",
+   "value": "shengyi S1151G( CTI≥600V) | shengyi S1151G( CTI≥600V)",
+   "src": "material-classification",
+   "line": "ROW: High Halogen-free CTI | shengyi S1151G( CTI≥600V) | shengyi S1151G( CTI≥600V)"
+  },
+  {
+   "label": "High CTI",
+   "value": "shengyi S1600( CTI≥600V) Kingboard KB6160C | shengyi S1600( CTI≥600V) Kingboard KB6160C",
+   "src": "material-classification",
+   "line": "ROW: High CTI | shengyi S1600( CTI≥600V) Kingboard KB6160C | shengyi S1600( CTI≥600V) Kingboard KB6160C"
+  },
+  {
+   "label": "Special Material(High low temperature)",
+   "value": "shengyi SH260, ARLON85N | shengyi SH260",
+   "src": "material-classification",
+   "line": "ROW: Special Material(High low temperature) | shengyi SH260, ARLON85N | shengyi SH260"
+  },
+  {
+   "label": "High Tg FR4",
+   "value": "S1000-2, S1000-2M, IT180A, VT-47, VT-901(TG250) | S1000-2, S1000-2M, IT180A, VT-47",
+   "src": "material-classification",
+   "line": "ROW: High Tg FR4 | S1000-2, S1000-2M, IT180A, VT-47, VT-901(TG250) | S1000-2, S1000-2M, IT180A, VT-47"
+  },
+  {
+   "label": "Ceramic powder filled high frequency",
+   "value": "Rogers4003, Rogers4350, Arlon25N, shengyi S7136 | Rogers4350, Rogers4003, shengyi S7136",
+   "src": "material-classification",
+   "line": "ROW: Ceramic powder filled high frequency | Rogers4003, Rogers4350, Arlon25N, shengyi S7136 | Rogers4350, Rogers4003, shengyi S7136"
+  },
+  {
+   "label": "PTFE high frequency material:",
+   "value": "Rogers, Taconic, Arlon,Taizhou wangling, Teflon series | Rogers, Taconic, Arlon,Taizhou wangling",
+   "src": "material-classification",
+   "line": "ROW: PTFE high frequency material: | Rogers, Taconic, Arlon,Taizhou wangling, Teflon series | Rogers, Taconic, Arlon,Taizhou wangling"
+  },
+  {
+   "label": "High Frequency PCB PP",
+   "value": "RO4450 0.1mm,shengyi Synamic6, | RO4450 0.1mm, shengyi s6",
+   "src": "material-classification",
+   "line": "ROW: High Frequency PCB PP | RO4450 0.1mm,shengyi Synamic6, | RO4450 0.1mm, shengyi s6"
+  },
+  {
+   "label": "High Speed( 1-5G)",
+   "value": "MEG4 ,Tu-862, Tu-662 , Tu-768 , S7038, S1165, Isola-FR408HR, Isola-FR406,EMC TW -EM370,EM828G IT170GRANP175FM(Nanya) | MEG4 , Tu-862, Tu-662, Tu-768,S7038, S1165, Isola-FR408HR, Isola-FR406,EMC TW -EM370, EM828GIT170GRA,NP175FM(Nanya)",
+   "src": "material-classification",
+   "line": "ROW: High Speed( 1-5G) | MEG4 ,Tu-862, Tu-662 , Tu-768 , S7038, S1165, Isola-FR408HR, Isola-FR406,EMC TW -EM370,EM828G IT170GRANP175FM(Nanya) | MEG4 , Tu-862, Tu-662, Tu-768,S7038, S1165, Isola-FR408HR, Isola-FR406,EMC TW -EM370, EM828GIT170GRA,NP175FM(Nanya)"
+  },
+  {
+   "label": "High Speed( 5-10G)",
+   "value": "MEG4 ,Tu-872, N4000-13, M4, Tu-863( Halogen-free ), Synamic4, EM-888, I-Speed(Isola) N4800-20SI(Nelco) IT-958G | MEG4 ,Tu-872, N4000-13, M4, Tu-863( Halogen-free ), Synamic4, EM-888, I-Speed(Isola) N4800-20SI(Nelco) IT-958G",
+   "src": "material-classification",
+   "line": "ROW: High Speed( 5-10G) | MEG4 ,Tu-872, N4000-13, M4, Tu-863( Halogen-free ), Synamic4, EM-888, I-Speed(Isola) N4800-20SI(Nelco) IT-958G | MEG4 ,Tu-872, N4000-13, M4, Tu-863( Halogen-free ), Synamic4, EM-888, I-Speed(Isola) N4800-20SI(Nelco) IT-958G"
+  },
+  {
+   "label": "High Speed( 10-25G)",
+   "value": "MEG6, Tu-883 ,shengyi Synamic6, Meteorwave1000/2000/3000(Nelco), EM-891(EMC TW),EM-888K, IT-968, I-Tera MT40(Isola) | MEG6, Tu-883 ,shengyi Synamic6, Meteorwave1000/2000/3000(Nelco), EM-891(EMC TW), EM-888K, IT-968 I-Tera MT40(Isola)",
+   "src": "material-classification",
+   "line": "ROW: High Speed( 10-25G) | MEG6, Tu-883 ,shengyi Synamic6, Meteorwave1000/2000/3000(Nelco), EM-891(EMC TW),EM-888K, IT-968, I-Tera MT40(Isola) | MEG6, Tu-883 ,shengyi Synamic6, Meteorwave1000/2000/3000(Nelco), EM-891(EMC TW), EM-888K, IT-968 I-Tera MT40(Isola)"
+  },
+  {
+   "label": "High Speed(＞25G)",
+   "value": "MEG7 , Tu-933, Meteorwave4000( Nelco), IT-988, Tachyon 100G(Isola) | MEG7 , Tu-933, Meteorwave4000( Nelco), IT-988 Tachyon 100G(Isola)",
+   "src": "material-classification",
+   "line": "ROW: High Speed(＞25G) | MEG7 , Tu-933, Meteorwave4000( Nelco), IT-988, Tachyon 100G(Isola) | MEG7 , Tu-933, Meteorwave4000( Nelco), IT-988 Tachyon 100G(Isola)"
+  },
+  {
+   "label": "High Frequency PCB DK 2.2-2.25",
+   "value": "RO5880, TLY-5(Taconic) SCGA-500 GF220(shengyi), F4BK225 | /",
+   "src": "material-classification",
+   "line": "ROW: High Frequency PCB DK 2.2-2.25 | RO5880, TLY-5(Taconic) SCGA-500 GF220(shengyi), F4BK225 | /"
+  },
+  {
+   "label": "High Frequency PCB DK 2.33",
+   "value": "RO5870, TLY-3(Taconic) | /",
+   "src": "material-classification",
+   "line": "ROW: High Frequency PCB DK 2.33 | RO5870, TLY-3(Taconic) | /"
+  },
+  {
+   "label": "High Frequency PCB DK 2.45",
+   "value": "TLX-0(Taconic), TLT-0(Taconic) | /",
+   "src": "material-classification",
+   "line": "ROW: High Frequency PCB DK 2.45 | TLX-0(Taconic), TLT-0(Taconic) | /"
+  },
+  {
+   "label": "High Frequency PCB DK 2.5-2.55",
+   "value": "AD250(Arlon), TLT-9(Taconic), TLY-9(Taconic)； SCGA-500 GF255(shengyi), TLT-8(Taconic), TLY-8(Taconic), F4B255 | /",
+   "src": "material-classification",
+   "line": "ROW: High Frequency PCB DK 2.5-2.55 | AD250(Arlon), TLT-9(Taconic), TLY-9(Taconic)； SCGA-500 GF255(shengyi), TLT-8(Taconic), TLY-8(Taconic), F4B255 | /"
+  },
+  {
+   "label": "High Frequency PCB DK 2.6-2.65",
+   "value": "TLT-7(Taconic), TLY-7(Taconic)； TLT-6(Taconic), TLY-6(Taconic), SCGA-500 GF265(shengyi), F4B265 | /",
+   "src": "material-classification",
+   "line": "ROW: High Frequency PCB DK 2.6-2.65 | TLT-7(Taconic), TLY-7(Taconic)； TLT-6(Taconic), TLY-6(Taconic), SCGA-500 GF265(shengyi), F4B265 | /"
+  },
+  {
+   "label": "High Frequency PCB DK 2.7-2.75",
+   "value": "AD270(Arlon); TLC-27(Taconic) | /",
+   "src": "material-classification",
+   "line": "ROW: High Frequency PCB DK 2.7-2.75 | AD270(Arlon); TLC-27(Taconic) | /"
+  },
+  {
+   "label": "High Frequency PCB DK 2.92-2.94",
+   "value": "RO6002, CLTE( Arlon) | /",
+   "src": "material-classification",
+   "line": "ROW: High Frequency PCB DK 2.92-2.94 | RO6002, CLTE( Arlon) | /"
+  },
+  {
+   "label": "High Frequency PCB DK 2.95",
+   "value": "AD295(Arlon), TLE-95(Taconic) | /",
+   "src": "material-classification",
+   "line": "ROW: High Frequency PCB DK 2.95 | AD295(Arlon), TLE-95(Taconic) | /"
+  },
+  {
+   "label": "High Frequency PCB DK 3.0",
+   "value": "SCGA-500 GF300(AR-320(Arlon), (Taconic), TLC-30(Taconic), RO3203, F4BK300 | /",
+   "src": "material-classification",
+   "line": "ROW: High Frequency PCB DK 3.0 | SCGA-500 GF300(AR-320(Arlon), (Taconic), TLC-30(Taconic), RO3203, F4BK300 | /"
+  },
+  {
+   "label": "High Frequency PCB DK 3.2-3.28",
+   "value": "AD320(Arlon), AR-320(Arlon), TLC-32(Taconic);TMM-3( Rogers);25N(Arlon) | /",
+   "src": "material-classification",
+   "line": "ROW: High Frequency PCB DK 3.2-3.28 | AD320(Arlon), AR-320(Arlon), TLC-32(Taconic);TMM-3( Rogers);25N(Arlon) | /"
+  },
+  {
+   "label": "High Frequency PCB DK 3.37-3.38",
+   "value": "25FR(Arlon), Ro4003 | /",
+   "src": "material-classification",
+   "line": "ROW: High Frequency PCB DK 3.37-3.38 | 25FR(Arlon), Ro4003 | /"
+  },
+  {
+   "label": "High Frequency PCB DK 3.48-3.5",
+   "value": "RO4350, RO4835, AR-350(Arlon), RF-35(Taconic), F4BK350 | /",
+   "src": "material-classification",
+   "line": "ROW: High Frequency PCB DK 3.48-3.5 | RO4350, RO4835, AR-350(Arlon), RF-35(Taconic), F4BK350 | /"
+  },
+  {
+   "label": "High Frequency PCB DK 3.6",
+   "value": "AD360(Arlon) | /",
+   "src": "material-classification",
+   "line": "ROW: High Frequency PCB DK 3.6 | AD360(Arlon) | /"
+  },
+  {
+   "label": "High Frequency PCB DK 4.5",
+   "value": "AR-450(Arlon), TMM-4( Rogers) | /",
+   "src": "material-classification",
+   "line": "ROW: High Frequency PCB DK 4.5 | AR-450(Arlon), TMM-4( Rogers) | /"
+  },
+  {
+   "label": "High Frequency PCB DK 6.0",
+   "value": "AR-600(Arlon), TMM-6( Rogers) | /",
+   "src": "material-classification",
+   "line": "ROW: High Frequency PCB DK 6.0 | AR-600(Arlon), TMM-6( Rogers) | /"
+  },
+  {
+   "label": "High Frequency PCB DK 6.15",
+   "value": "RO3006, RO6006, RO4360 | /",
+   "src": "material-classification",
+   "line": "ROW: High Frequency PCB DK 6.15 | RO3006, RO6006, RO4360 | /"
+  },
+  {
+   "label": "High Frequency PCB DK 9.2-9.8",
+   "value": "TMM-10( Rogers), TMM-101( Rogers) | /",
+   "src": "material-classification",
+   "line": "ROW: High Frequency PCB DK 9.2-9.8 | TMM-10( Rogers), TMM-101( Rogers) | /"
+  },
+  {
+   "label": "High Frequency PCB DK 10.0-10.2",
+   "value": "AR-1000(Arlon), CER-10(Taconic), RO3010, RO3210, RO6010 | /",
+   "src": "material-classification",
+   "line": "ROW: High Frequency PCB DK 10.0-10.2 | AR-1000(Arlon), CER-10(Taconic), RO3010, RO3210, RO6010 | /"
+  },
+  {
+   "label": "Material",
+   "value": "Tg | Thickness(mm) | Copper Thickness(oz） | Suppliers",
+   "src": "material-classification",
+   "line": "ROW: Material | Tg | Thickness(mm) | Copper Thickness(oz） | Suppliers"
+  },
+  {
+   "label": "General Tg FR4 Medium Tg FR4",
+   "value": "135℃ 150℃ | 0.1-3.0 | 0.5, 1, 2, 3, 4 | Shengyi: S1000H ITEQ: IT158 GOW-RLD:GW1500 Kingboard: KB6160, KB6165",
+   "src": "material-classification",
+   "line": "ROW: General Tg FR4 Medium Tg FR4 | 135℃ 150℃ | 0.1-3.0 | 0.5, 1, 2, 3, 4 | Shengyi: S1000H ITEQ: IT158 GOW-RLD:GW1500 Kingboard: KB6160, KB6165"
+  },
+  {
+   "label": "High Tg FR4",
+   "value": "≥170℃ | 0.1-3.0 | 0.5, 1, 2, 3, 4 | Shengyi: S1170, S1000-2 ITEQ: IT180, IT180A GOW-RLD:GW1700 Kingboard: KB6167",
+   "src": "material-classification",
+   "line": "ROW: High Tg FR4 | ≥170℃ | 0.1-3.0 | 0.5, 1, 2, 3, 4 | Shengyi: S1170, S1000-2 ITEQ: IT180, IT180A GOW-RLD:GW1700 Kingboard: KB6167"
+  },
+  {
+   "label": "Design Parameter",
+   "value": "Value",
+   "src": "milling",
+   "line": "ROW: Design Parameter | Value"
+  },
+  {
+   "label": "Minimum mill tool diameter",
+   "value": "0.8mm",
+   "src": "milling",
+   "line": "ROW: Minimum mill tool diameter | 0.8mm"
+  },
+  {
+   "label": "Standard mill tool diameter",
+   "value": "2.0mm",
+   "src": "milling",
+   "line": "ROW: Standard mill tool diameter | 2.0mm"
+  },
+  {
+   "label": "Special mill tool diameter",
+   "value": "0.8mm≤ Ø≤2.0mm",
+   "src": "milling",
+   "line": "ROW: Special mill tool diameter | 0.8mm≤ Ø≤2.0mm"
+  },
+  {
+   "label": "PP Type",
+   "value": "Thickness(Brand difference)",
+   "src": "prepreg-cores-foils",
+   "line": "ROW: PP Type | Thickness(Brand difference)"
+  },
+  {
+   "label": "PP Type",
+   "value": "Thickness/Dk",
+   "src": "prepreg-cores-foils",
+   "line": "ROW: PP Type | Thickness/Dk"
+  },
+  {
+   "label": "Rogers 4350B",
+   "value": "0.1mm/Dk=3.48 ±0.05",
+   "src": "prepreg-cores-foils",
+   "line": "ROW: Rogers 4350B | 0.1mm/Dk=3.48 ±0.05"
+  },
+  {
+   "label": "Rogers 4450B",
+   "value": "0.1mm/Dk=3.54 ±0.05",
+   "src": "prepreg-cores-foils",
+   "line": "ROW: Rogers 4450B | 0.1mm/Dk=3.54 ±0.05"
+  },
+  {
+   "label": "Rogers 4450F",
+   "value": "0.1mm/Dk=3.52 ±0.05",
+   "src": "prepreg-cores-foils",
+   "line": "ROW: Rogers 4450F | 0.1mm/Dk=3.52 ±0.05"
+  },
+  {
+   "label": "Note",
+   "value": "This material is not available and needs to be purchased. It would be a lot more expensive and take a long time to produce. You can make an inquiry for the price and delivery time.",
+   "src": "prepreg-cores-foils",
+   "line": "Note: This material is not available and needs to be purchased. It would be a lot more expensive and take a long time to produce. You can make an inquiry for the price and delivery time."
+  },
+  {
+   "label": "Finished Board Thickness",
+   "value": "Core Thickness | Copper thickness",
+   "src": "prepreg-cores-foils",
+   "line": "ROW: Finished Board Thickness | Core Thickness | Copper thickness"
+  },
+  {
+   "label": "0.6mm",
+   "value": "0.2mm | 18μm/18μm; 35μm/35μm",
+   "src": "prepreg-cores-foils",
+   "line": "ROW: 0.6mm | 0.2mm | 18μm/18μm; 35μm/35μm"
+  },
+  {
+   "label": "0.8mm",
+   "value": "0.5mm | 18μm/18μm; 35μm/35μm",
+   "src": "prepreg-cores-foils",
+   "line": "ROW: 0.8mm | 0.5mm | 18μm/18μm; 35μm/35μm"
+  },
+  {
+   "label": "1.0mm",
+   "value": "0.8mm | 18μm/18μm; 35μm/35μm; 70μm/70μm;",
+   "src": "prepreg-cores-foils",
+   "line": "ROW: 1.0mm | 0.8mm | 18μm/18μm; 35μm/35μm; 70μm/70μm;"
+  },
+  {
+   "label": "1.2mm",
+   "value": "1.0mm | 18μm/18μm; 35μm/35μm; 70μm/70μm;",
+   "src": "prepreg-cores-foils",
+   "line": "ROW: 1.2mm | 1.0mm | 18μm/18μm; 35μm/35μm; 70μm/70μm;"
+  },
+  {
+   "label": "1.6mm",
+   "value": "1.2mm | 18μm/18μm; 35μm/35μm; 70μm/70μm;",
+   "src": "prepreg-cores-foils",
+   "line": "ROW: 1.6mm | 1.2mm | 18μm/18μm; 35μm/35μm; 70μm/70μm;"
+  },
+  {
+   "label": "2.0mm",
+   "value": "1.6mm | 18μm/18μm; 35μm/35μm; 70μm/70μm;",
+   "src": "prepreg-cores-foils",
+   "line": "ROW: 2.0mm | 1.6mm | 18μm/18μm; 35μm/35μm; 70μm/70μm;"
+  },
+  {
+   "label": "2.4mm",
+   "value": "2.0mm | 18μm/18μm; 35μm/35μm; 70μm/70μm;",
+   "src": "prepreg-cores-foils",
+   "line": "ROW: 2.4mm | 2.0mm | 18μm/18μm; 35μm/35μm; 70μm/70μm;"
+  },
+  {
+   "label": "Min. Line Width",
+   "value": "0.076mm/3mil",
+   "src": "prototype-pcb",
+   "line": "ROW: Min. Line Width | 0.076mm/3mil"
+  },
+  {
+   "label": "Min. Hole Size",
+   "value": "0.15mm --- 1mm",
+   "src": "prototype-pcb",
+   "line": "ROW: Min. Hole Size | 0.15mm --- 1mm"
+  },
+  {
+   "label": "Min. Line Spacing",
+   "value": "0.076mm/3mil",
+   "src": "prototype-pcb",
+   "line": "ROW: Min. Line Spacing | 0.076mm/3mil"
+  },
+  {
+   "label": "Copper Thickness",
+   "value": "1oz---13oz",
+   "src": "prototype-pcb",
+   "line": "ROW: Copper Thickness | 1oz---13oz"
+  },
+  {
+   "label": "Base Material",
+   "value": "Aluminum, FR4, Flex, Flex-rigid, HDI, Rogers, etc.",
+   "src": "prototype-pcb",
+   "line": "ROW: Base Material | Aluminum, FR4, Flex, Flex-rigid, HDI, Rogers, etc."
+  },
+  {
+   "label": "Board Thickness",
+   "value": "0.2,0.4, 0.6,0.8,1.0,1.2,1.6,2.0,2.4 mm",
+   "src": "prototype-pcb",
+   "line": "ROW: Board Thickness | 0.2,0.4, 0.6,0.8,1.0,1.2,1.6,2.0,2.4 mm"
+  },
+  {
+   "label": "Surface Finishing",
+   "value": "HASL with lead HASL, Lead-free, Immersion gold, OSP, Hard Gold",
+   "src": "prototype-pcb",
+   "line": "ROW: Surface Finishing | HASL with lead HASL, Lead-free, Immersion gold, OSP, Hard Gold"
+  },
+  {
+   "label": "Finsih Cooper",
+   "value": "1-13oz",
+   "src": "prototype-pcb",
+   "line": "ROW: Finsih Cooper | 1-13oz"
+  },
+  {
+   "label": "Build time",
+   "value": "24 hours",
+   "src": "prototype-pcb",
+   "line": "ROW: Build time | 24 hours"
+  },
+  {
+   "label": "PCB Order Quantity (m2)",
+   "value": "Original Lead Time (Days) | Current Lead Time (Hours)",
+   "src": "quickturn",
+   "line": "ROW: PCB Order Quantity (m2) | Original Lead Time (Days) | Current Lead Time (Hours)"
+  },
+  {
+   "label": "0- 50 pcs & < 1m2",
+   "value": "2 - 3 Days | 24 Hours",
+   "src": "quickturn",
+   "line": "ROW: 0- 50 pcs & < 1m2 | 2 - 3 Days | 24 Hours"
+  },
+  {
+   "label": "1m2 - 5m2",
+   "value": "5 - 6 Days | 3 - 4 Days",
+   "src": "quickturn",
+   "line": "ROW: 1m2 - 5m2 | 5 - 6 Days | 3 - 4 Days"
+  },
+  {
+   "label": "5m2 - 10m2",
+   "value": "6 - 7 Days | 4 - 5 Days",
+   "src": "quickturn",
+   "line": "ROW: 5m2 - 10m2 | 6 - 7 Days | 4 - 5 Days"
+  },
+  {
+   "label": "More than 10m2",
+   "value": "8 - 10 Days | 5 - 6 Days",
+   "src": "quickturn",
+   "line": "ROW: More than 10m2 | 8 - 10 Days | 5 - 6 Days"
+  },
+  {
+   "label": "Layers",
+   "value": "PCB Order Quantity (m2) | Build Time (Days) | Extra Urgent (Hours)",
+   "src": "quickturn",
+   "line": "ROW: Layers | PCB Order Quantity (m2) | Build Time (Days) | Extra Urgent (Hours)"
+  },
+  {
+   "label": "2 Layers",
+   "value": "<1 m2 | 5 Days | 48 Hours",
+   "src": "quickturn",
+   "line": "ROW: 2 Layers | <1 m2 | 5 Days | 48 Hours"
+  },
+  {
+   "label": "1-5 m2",
+   "value": "7 Days",
+   "src": "quickturn",
+   "line": "ROW: 1-5 m2 | 7 Days"
+  },
+  {
+   "label": ">5 m2",
+   "value": "8 Days",
+   "src": "quickturn",
+   "line": "ROW: >5 m2 | 8 Days"
+  },
+  {
+   "label": "4 Layers",
+   "value": "<1 m2 | 5 Days | 48 Hours",
+   "src": "quickturn",
+   "line": "ROW: 4 Layers | <1 m2 | 5 Days | 48 Hours"
+  },
+  {
+   "label": ">5 m2",
+   "value": "12 Days",
+   "src": "quickturn",
+   "line": "ROW: >5 m2 | 12 Days"
+  },
+  {
+   "label": "6 Layers / 8 Layers",
+   "value": "<1 m2 | 7 Days | 72 Hours",
+   "src": "quickturn",
+   "line": "ROW: 6 Layers / 8 Layers | <1 m2 | 7 Days | 72 Hours"
+  },
+  {
+   "label": "1-5 m2",
+   "value": "9 Days",
+   "src": "quickturn",
+   "line": "ROW: 1-5 m2 | 9 Days"
+  },
+  {
+   "label": "10 Layers",
+   "value": "<1 m2 | 10 Days | 96 Hours",
+   "src": "quickturn",
+   "line": "ROW: 10 Layers | <1 m2 | 10 Days | 96 Hours"
+  },
+  {
+   "label": "1-5 m2",
+   "value": "10 Days",
+   "src": "quickturn",
+   "line": "ROW: 1-5 m2 | 10 Days"
+  },
+  {
+   "label": ">5 m2",
+   "value": "15 Days",
+   "src": "quickturn",
+   "line": "ROW: >5 m2 | 15 Days"
+  },
+  {
+   "label": "10 or more Layers",
+   "value": "<1 m2 | 10 Days | 96 Hours",
+   "src": "quickturn",
+   "line": "ROW: 10 or more Layers | <1 m2 | 10 Days | 96 Hours"
+  },
+  {
+   "label": "Number of Layers",
+   "value": "General PCB board | 2-36 | 2-40 | 2-64",
+   "src": "rigid-advanced",
+   "line": "ROW: Number of Layers | General PCB board | 2-36 | 2-40 | 2-64"
+  },
+  {
+   "label": "Buried IC",
+   "value": "no | yes | yes",
+   "src": "rigid-advanced",
+   "line": "ROW: Buried IC | no | yes | yes"
+  },
+  {
+   "label": "HDI（buried and blind vias)",
+   "value": "HDI(2+N+2) staggered and stacked vias | HDI(4+N+4) staggered and stacked vias | HDI(7+N+7) staggered and stacked vias",
+   "src": "rigid-advanced",
+   "line": "ROW: HDI（buried and blind vias) | HDI(2+N+2) staggered and stacked vias | HDI(4+N+4) staggered and stacked vias | HDI(7+N+7) staggered and stacked vias"
+  },
+  {
+   "label": "Materials",
+   "value": "FR4(shengyi) | yes | yes | yes",
+   "src": "rigid-advanced",
+   "line": "ROW: Materials | FR4(shengyi) | yes | yes | yes"
+  },
+  {
+   "label": "High Tg",
+   "value": "Tg-170 | Tg-210 | Tg-220",
+   "src": "rigid-advanced",
+   "line": "ROW: High Tg | Tg-170 | Tg-210 | Tg-220"
+  },
+  {
+   "label": "Halogen Free",
+   "value": "yes | yes | yes",
+   "src": "rigid-advanced",
+   "line": "ROW: Halogen Free | yes | yes | yes"
+  },
+  {
+   "label": "High Frequency",
+   "value": "yes | yes | yes",
+   "src": "rigid-advanced",
+   "line": "ROW: High Frequency | yes | yes | yes"
+  },
+  {
+   "label": "Maximum board size",
+   "value": "20*30inch(508*762mm) | 20*30inch(508*762mm) | 20*35inch(508*889mm)",
+   "src": "rigid-advanced",
+   "line": "ROW: Maximum board size | | 20*30inch(508*762mm) | 20*30inch(508*762mm) | 20*35inch(508*889mm)"
+  },
+  {
+   "label": "Board thickness",
+   "value": "0.21-6.0mm | 0.21-6.0mm | 0.21-6.0mm",
+   "src": "rigid-advanced",
+   "line": "ROW: Board thickness | | 0.21-6.0mm | 0.21-6.0mm | 0.21-6.0mm"
+  },
+  {
+   "label": "Minimum track line",
+   "value": "3mil-inner 3mil-outer | 2mil-inner 3mil-outer | Portion 2mil-inner 2mil-outer",
+   "src": "rigid-advanced",
+   "line": "ROW: Minimum track line | | 3mil-inner 3mil-outer | 2mil-inner 3mil-outer | Portion 2mil-inner 2mil-outer"
+  }
+ ],
+ "statements": [
+  {
+   "text": "Learn how to calculate Aluminum layer thickness(Take 2 layer aluminum PCB as an example）",
+   "src": "aluminum-intro"
+  },
+  {
+   "text": "Aluminum PCBs are typically stored in a dark and dry environment. Most aluminum PCBs are prone to moisture absorption, yellowing, and darkening. Generally, they should be used within 48 hours after being unsealed.",
+   "src": "aluminum-intro"
+  },
+  {
+   "text": "We currently support aluminum bases from BOYU, CSEM and GDM with thermal conductivity of 1.0~3.0W/m·k.",
+   "src": "aluminum-intro"
+  },
+  {
+   "text": "BGA packaging is highly robust. Unlike QFP with a 20mil pitch, BGA does not have pins that can bend or break. Generally, BGA removal requires the use of a BGA rework station at high temperatures.",
+   "src": "assembly-bga"
+  },
+  {
+   "text": ", we will respond if we can do or not within 24 hours.",
+   "src": "assembly-overview"
+  },
+  {
+   "text": "Min panel for assembly can be 50*50mm and max can be 330*530mm. Panel design can be provided by you or we do the panel design according to your request. You can leave message about panel design to us when you submit new order on PCBWay.",
+   "src": "assembly-panel"
+  },
+  {
+   "text": "For V-scoring panelization, space between boards can be 0mm or 3mm. Please take following images as reference.",
+   "src": "assembly-panel"
+  },
+  {
+   "text": "For panel with tab routes, 1.6mm space is needed between boards. There are 2 kinds of tab routes be used for panel. One is tab route with breaking holes(stamp holes) and the other one is tab route with tab.(no holes).",
+   "src": "assembly-panel"
+  },
+  {
+   "text": "For tab route with breaking holes diameter should be ≥0.45mm, regular diameter is 0.55mm-0.6mm. Holes space has to be ≥0.35mm, usually we will add 5-6 holes to each tab, please take following image as reference.",
+   "src": "assembly-panel"
+  },
+  {
+   "text": "Tab width has to be at least 2mm, please find following image.",
+   "src": "assembly-panel"
+  },
+  {
+   "text": "For panel with both V-scoring and tab routes, V-scoring area space should be 3mm and tab routes area space should be 1.6mm, please take following image as reference.",
+   "src": "assembly-panel"
+  },
+  {
+   "text": "Fiducial marks are needed during assembly, usually there are 3 fiducial marks in each panel.Marks diameter is 1.0mm with 1.7mm soldermask opening and placed in the middle of edge rails.Please find following image to get more information.",
+   "src": "assembly-panel"
+  },
+  {
+   "text": "Small Chip Packages (0.2mm pitch )",
+   "src": "assembly-smt"
+  },
+  {
+   "text": "Standard (As-Milled)(Ra 125μin)",
+   "src": "assembly-testing"
+  },
+  {
+   "text": "Only 29$ for 20pcs PCBA & Component sourcing & Online quote & 24h delivery services.",
+   "src": "assembly-testing"
+  },
+  {
+   "text": "No specified board thickness; 0.8mm is acceptable.",
+   "src": "backdrill"
+  },
+  {
+   "text": "Minimum diameter for back-drilled through holes is 0.15mm, and for blind vias is 0.25mm.",
+   "src": "backdrill"
+  },
+  {
+   "text": "Back-drilled holes are 0.1mm larger than through holes.",
+   "src": "backdrill"
+  },
+  {
+   "text": "Tolerance for back drilling depth is +/-0.1mm.",
+   "src": "backdrill"
+  },
+  {
+   "text": "Minimum half-hole diameter:Typically,the minimum half-hole diameter is 0.6mm,but PCBWay accepts a minimum half-hole diameter of 0.4mm.",
+   "src": "castellated-holes"
+  },
+  {
+   "text": "Minimum edge-to-edge spacing between holes:0.55mm.If it is between 0.47mm and 0.55mm,there will be an increase in price and lead time.",
+   "src": "castellated-holes"
+  },
+  {
+   "text": "Minimum solder mask bridge size:0.1mm.",
+   "src": "castellated-holes"
+  },
+  {
+   "text": "plated the panel with 25 microns of copper through the hole and an additional 25 – 30 microns on the tracks and pads",
+   "src": "equipment"
+  },
+  {
+   "text": "FPC 4 layers -Thickness:1.6mm",
+   "src": "flex-overview"
+  },
+  {
+   "text": "12Layers Rigid-flex board(4R+4F+4R)",
+   "src": "flex-overview"
+  },
+  {
+   "text": "4Layers Rigid-flex board(1R+2F+1R)",
+   "src": "flex-overview"
+  },
+  {
+   "text": "6Layers Blue Rigid-flex board(2R+2F+2R)",
+   "src": "flex-overview"
+  },
+  {
+   "text": "10Layers Rigid-flex board(4R+2F+4R)",
+   "src": "flex-overview"
+  },
+  {
+   "text": "20Layers Rigid-flex board(1R+6F+6M6+6F+1R)",
+   "src": "flex-overview"
+  },
+  {
+   "text": "Between -200° C and 400° C - which explains why they are so",
+   "src": "flex-overview"
+  },
+  {
+   "text": "0.11mm (Single Layer)",
+   "src": "flex-stackup"
+  },
+  {
+   "text": "0.2mm (2 Layers)",
+   "src": "flex-stackup"
+  },
+  {
+   "text": "0.23mm (2 Layers)",
+   "src": "flex-stackup"
+  },
+  {
+   "text": "0.025mm (Single Layer)",
+   "src": "flex-stackup"
+  },
+  {
+   "text": "0.05mm (Single Layer)",
+   "src": "flex-stackup"
+  },
+  {
+   "text": "0.08mm (2 Layers)",
+   "src": "flex-stackup"
+  },
+  {
+   "text": "2 Layers FPC Stackup",
+   "src": "flex-stackup"
+  },
+  {
+   "text": "4 Layers FPC Stackup",
+   "src": "flex-stackup"
+  },
+  {
+   "text": "4 Layers Rigid-Flex Stackup",
+   "src": "flex-stackup"
+  },
+  {
+   "text": "6 Layers FPC Stackup",
+   "src": "flex-stackup"
+  },
+  {
+   "text": "8-16 Layers FPC Stackup",
+   "src": "flex-stackup"
+  },
+  {
+   "text": "0.45mm (8 Layers)",
+   "src": "flex-stackup"
+  },
+  {
+   "text": "0.57mm (10 Layers)",
+   "src": "flex-stackup"
+  },
+  {
+   "text": "0.68mm (12 Layers)",
+   "src": "flex-stackup"
+  },
+  {
+   "text": "0.8mm (14 Layers)",
+   "src": "flex-stackup"
+  },
+  {
+   "text": "0.91mm (16 Layers)",
+   "src": "flex-stackup"
+  },
+  {
+   "text": "0.16mm (2 Layers)",
+   "src": "flex-stackup"
+  },
+  {
+   "text": "0.24mm (4 Layers)",
+   "src": "flex-stackup"
+  },
+  {
+   "text": "0.37mm (6 Layers)",
+   "src": "flex-stackup"
+  },
+  {
+   "text": "0.5mm (8 Layers)",
+   "src": "flex-stackup"
+  },
+  {
+   "text": "FPC 4 layers -Thickness:0.2mm",
+   "src": "flex"
+  },
+  {
+   "text": "There should be a minimum distance of 0.5mm between the gold fingers and the PCB board outline.",
+   "src": "gold-fingers"
+  },
+  {
+   "text": "No SMD components, plated holes, or solder pads are allowed within a 1mm range of the gold fingers.",
+   "src": "gold-fingers"
+  },
+  {
+   "text": "The length of all gold fingers should not exceed 40mm.",
+   "src": "gold-fingers"
+  },
+  {
+   "text": "Product Data sheet： Download(PDF) IT-180A",
+   "src": "high-tg"
+  },
+  {
+   "text": "(only sampling 100Ω differential impedance)",
+   "src": "impedance-control"
+  },
+  {
+   "text": "Design stackup. The min. dielectric thickness between layers should be 50um.",
+   "src": "impedance-control"
+  },
+  {
+   "text": "the trace/space width for stackup 1# is 70/130um;",
+   "src": "impedance-control"
+  },
+  {
+   "text": "the trace/space width for stackup 2# is 95/140um;",
+   "src": "impedance-control"
+  },
+  {
+   "text": "the trace/space width for stackup 3# is 125/130um;",
+   "src": "impedance-control"
+  },
+  {
+   "text": "the trace/space width for stackup 4# is 105/150um.",
+   "src": "impedance-control"
+  },
+  {
+   "text": "Stackup for 4, 6, 8,..., 18 layers Multi-layer laminated structure",
+   "src": "layer-stackup"
+  },
+  {
+   "text": "2835: 2835 refers to the size and type of LED chip used in the LED strip. The number 2835 represents the dimensions of the LED chip, which is 2.8mm by 3.5mm. It is a commonly used size for LED chips in LED strips.",
+   "src": "led-pcb"
+  },
+  {
+   "text": "Copper layer 1oz. to 6oz. (most commonly used is 1oz. to 2oz.)",
+   "src": "metal-core"
+  },
+  {
+   "text": "The typical material for the metal core is aluminum,so the thermal conductivity of COB MCPCB exceeds 200 W/m.K.",
+   "src": "metal-core"
+  },
+  {
+   "text": "High-power LEDs (up to 200W)",
+   "src": "metal-core"
+  },
+  {
+   "text": "Minimum mill tool diameter is 0.8mm,standard mill tool diameter is 2.0mm,special mill tool diameter is 0.8mm≤Ø≤2.0mm.As described in the table below.",
+   "src": "milling"
+  },
+  {
+   "text": "To prevent issues with measurements and dimensions, a line width of 0.2mm should be used to indicate the inner and outer contours of the PCB. Typically, the traces are routed at the center of the lines.",
+   "src": "milling"
+  },
+  {
+   "text": "PP Type:1080(3.1mil), 3313(4.2mil), 2116(5.4mil), 7628(7.7mil).",
+   "src": "multilayer-structure"
+  },
+  {
+   "text": "For V-scoring panelization, space between boards can be 0mm or 2mm. Please take following images as reference.",
+   "src": "panel-creation"
+  },
+  {
+   "text": "The gap between the individual circuit boards in the layout is 0mm based on the minimum spacing between copper pattern (trace/pad/copper ground) and V-cut line is 0.4mm.",
+   "src": "panel-creation"
+  },
+  {
+   "text": "Scoring lines must be straight; horizontal and vertical lines are possible, so the board's frame must be regular, and the size of boards must be over 45mm*60mm.",
+   "src": "panel-creation"
+  },
+  {
+   "text": "For stability, We recommend using V-scoring only for board thicknesses greater than 0.6mm.",
+   "src": "panel-creation"
+  },
+  {
+   "text": "For tab route and stamp holes, it can be used in the irregular boards. However, For the tab route, the space between boards should be 1.6mm.",
+   "src": "panel-creation"
+  },
+  {
+   "text": "For panel with tab routes, 1.6mm space is needed between boards. There are 2 kinds of tab routes be used for panel. One is tab route with breaking holes(stamp holes) and the other one is tab route with tab(no holes).",
+   "src": "panel-creation"
+  },
+  {
+   "text": "Tab route with tab,tab width has to be at least 2mm, please find following image.",
+   "src": "panel-creation"
+  },
+  {
+   "text": "The width of the panel is fixed to 250 mm, and the length is within 250 mm as far as possible. The larger the size of the panel, the greater the offset, the worse the production accuracy, and the higher the product failure rate.",
+   "src": "panel-creation"
+  },
+  {
+   "text": "PCB prototyping used to be the nightmares of many electronics professionals. PCBWay now terminates the nightmares! We can get your first-try boards in 24 hours!",
+   "src": "prototype-pcb"
+  },
+  {
+   "text": "4-8 layer PCB standard stackup",
+   "src": "prototype-stackup"
+  },
+  {
+   "text": "PCB prototyping used to the nightmares of many electronics professionals. PCBWay now terminates the nightmares! We can get your first-try boards right in 24 hours!",
+   "src": "prototyping"
+  },
+  {
+   "text": "As quick as 24 hours",
+   "src": "quickturn"
+  },
+  {
+   "text": "6Layers Rigid-flex board(1R+2F+2F+1R)",
+   "src": "rigid-flex"
+  },
+  {
+   "text": "14Layers Rigid-flex board(10R+3F+1R)",
+   "src": "rigid-flex"
+  },
+  {
+   "text": "6Layers Green Rigid-flex board(2R+2F+2R)",
+   "src": "rigid-flex"
+  },
+  {
+   "text": "Cadmium (Cd): < 100 ppm",
+   "src": "rohs"
+  },
+  {
+   "text": "Lead (Pb): < 1000 ppm",
+   "src": "rohs"
+  },
+  {
+   "text": "Mercury (Hg): < 1000 ppm",
+   "src": "rohs"
+  },
+  {
+   "text": "Hexavalent Chromium: (Cr VI) < 1000 ppm",
+   "src": "rohs"
+  },
+  {
+   "text": "Polybrominated Biphenyls (PBB): < 1000 ppm",
+   "src": "rohs"
+  },
+  {
+   "text": "Polybrominated Diphenyl Ethers (PBDE): < 1000 ppm",
+   "src": "rohs"
+  },
+  {
+   "text": "Bis(2-Ethylhexyl) phthalate (DEHP): < 1000 ppm",
+   "src": "rohs"
+  },
+  {
+   "text": "Benzyl butyl phthalate (BBP): < 1000 ppm",
+   "src": "rohs"
+  },
+  {
+   "text": "Dibutyl phthalate (DBP): < 1000 ppm",
+   "src": "rohs"
+  },
+  {
+   "text": "Diisobutyl phthalate (DIBP): < 1000 ppm",
+   "src": "rohs"
+  },
+  {
+   "text": "The minimum overlap value should be 0.5mm.",
+   "src": "sideplating"
+  },
+  {
+   "text": "For the connection layers, a minimum of 0.3mm of a connecting copper line must be defined.",
+   "src": "sideplating"
+  },
+  {
+   "text": "On non-connection layers, the copper should be kept at least 0.8mm apart from the edge of outer contour.",
+   "src": "sideplating"
+  },
+  {
+   "text": "1oz outer copper thickness For solder bridge, the spacing between IC pads should be min 0.19mm(7.5mil) for green, blue, red, purple color,others require min 0.22mm(9mil).",
+   "src": "solder-mask"
+  },
+  {
+   "text": "2oz outer copper thickness For solder bridge, the spacing between IC pads should be min 0.2mm(8mil) for green, blue, red, purple color,others require min 0.22mm(9mil).",
+   "src": "solder-mask"
+  },
+  {
+   "text": "3oz outer copper thickness For solder bridge, the spacing between IC pads should be min 0.25mm(9.8mil) for green, blue, red, purple color; White, black require min 0.3mm(11.8mil); Matte black require min 0.35 mm(13.8mil).",
+   "src": "solder-mask"
+  },
+  {
+   "text": "1oz outer copper thickness For solder bridge, the spacing between IC pads should be min 7mil for green color,black require min 9mil (prototype pcb green min 6mil,black min 8mil).",
+   "src": "solder-mask"
+  },
+  {
+   "text": "2oz outer copper thickness For solder bridge, the spacing between IC pads should be min 8mil for green (solder bridge 4mil) color,black color (solder bridge 5-6mil) require min 10mil.",
+   "src": "solder-mask"
+  },
+  {
+   "text": "Solder mask clearance: the suggested soldermask clearance in GERBER is 2-4 mils.",
+   "src": "solder-mask"
+  },
+  {
+   "text": "Typically, most PCBs are manufactured using copper thicknesses ranging from 1oz to 3oz.However,a heavy copper PCB refers to a PCB where 3oz or greater copper is used on all layers of the board (both inner and outer layers).",
+   "src": "thick-copper"
+  },
+  {
+   "text": "The minimum PCB size for V-scoring is 60mm*45mm, maximum size is 600mm*1200mm.",
+   "src": "v-scoring"
+  },
+  {
+   "text": "Alignment tolerance between upper and lower blades for V-scoring: ±0.05mm.",
+   "src": "v-scoring"
+  },
+  {
+   "text": "Tolerance for remaining thickness after V-scoring: Typically manufactured with a tolerance of ±0.10mm.",
+   "src": "v-scoring"
+  },
+  {
+   "text": "Control of remaining thickness: When the finished thickness is ≤1.0mm, the remaining thickness is generally set to 0.3mm.",
+   "src": "v-scoring"
+  },
+  {
+   "text": "When the final thickness is greater than 1.0mm, the remaining thickness is generally 1/3 of the board thickness. The minimum V-cut remaining thickness is 0.25+0.05/-0mm.",
+   "src": "v-scoring"
+  },
+  {
+   "text": "Minimum spacing for skip V-scoring: The minimum distance between skip cuts should be 5mm.",
+   "src": "v-scoring"
+  },
+  {
+   "text": "Breakaway rails should have a minimum width of 5mm.",
+   "src": "v-scoring"
+  },
+  {
+   "text": "We recommend using V-scoring only for board thicknesses greater than 0.6mm.",
+   "src": "v-scoring"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "PCBWay’s production facilities are ISO9001 certified to ensure we go beyond your expectations.",
+   "src": "assembly-overview"
+  },
+  {
+   "text": "ISO9001 certified",
+   "src": "assembly-overview"
+  },
+  {
+   "text": "ROHS-Lead Free",
+   "src": "assembly-testing"
+  },
+  {
+   "text": "ITECH DC Electronic Load",
+   "src": "assembly-testing"
+  },
+  {
+   "text": "Ul Certificate &ISO 9001:2008 Certificate",
+   "src": "assembly-testing"
+  },
+  {
+   "text": "PCBWay’s production facilities are ISO9001,ISO 13485, IATF 16949, UL etc. certified to ensure we go beyond your expectations.",
+   "src": "assembly"
+  },
+  {
+   "text": "1.ISO9001,ISO 13485, IATF 16949, UL etc. certified",
+   "src": "assembly"
+  },
+  {
+   "text": "IPC standards recommend that the diameter of blind vias and buried vias should not exceed 6 mils (150μm).",
+   "src": "blind-buried-vias"
+  },
+  {
+   "text": "Our printed circuit board assembly services make use of our own PCB manufacturing facility, electronic components procurement team and PCB assembly house in Shenzhen, China. As an UL member, PCBWay has certified all of its facilities to",
+   "src": "components-sourcing"
+  },
+  {
+   "text": "ISO9001.ISO 13485 IATF 16949",
+   "src": "components-sourcing"
+  },
+  {
+   "text": "Our engineering teams follow strict IPC-2223 and other guidelines to meet customers' needs.",
+   "src": "flex-overview"
+  },
+  {
+   "text": "European Union RoHS certification, European Union CE certification,",
+   "src": "flex-overview"
+  },
+  {
+   "text": "American UL certification, American FCC certification, DLC",
+   "src": "flex-overview"
+  },
+  {
+   "text": "ISO 9001:2015",
+   "src": "flex-overview"
+  },
+  {
+   "text": "ISO 13485:2016",
+   "src": "flex-overview"
+  },
+  {
+   "text": "mounting or as dynamic flexing design. Low weight and",
+   "src": "flex-overview"
+  },
+  {
+   "text": "HDI PCB stands for High-Density Interconnect board. According to IPC-2226, HDI is defined as a printed",
+   "src": "hdi"
+  },
+  {
+   "text": "The following table shows the relevant parameters of Rogers RO4003C and Rogers 4350B high-frequency materials commonly used by PCBWay.",
+   "src": "high-frequency"
+  },
+  {
+   "text": "What is a Rogers PCB? | PCB Knowledg",
+   "src": "high-frequency"
+  },
+  {
+   "text": "Product Data sheet： Download(PDF) Rogers 4350B",
+   "src": "high-tg"
+  },
+  {
+   "text": "Rogers Prepregs",
+   "src": "prepreg-cores-foils"
+  },
+  {
+   "text": "RoHs Lead Free",
+   "src": "rohs"
+  },
+  {
+   "text": "What is ROHS？",
+   "src": "rohs"
+  },
+  {
+   "text": "Directive 2015/863 is known as RoHS 3. RoHS 3 added four additional restricted substances (phthalates) to the list of six hazardous substances.",
+   "src": "rohs"
+  },
+  {
+   "text": "What are the restricted substances stipulated by RoHS?",
+   "src": "rohs"
+  },
+  {
+   "text": "Newly-added 4 substances-ROHS 3((EU)2015/863):",
+   "src": "rohs"
+  },
+  {
+   "text": "Why is RoHS compliance important?",
+   "src": "rohs"
+  },
+  {
+   "text": "Market Access: Selling products that do not comply with RoHS requirements is prohibited in all member states of the European Union and California. Manufacturing lead-free products enables you to sell in these lucrative markets.",
+   "src": "rohs"
+  },
+  {
+   "text": "Will RoHS impact the Quality of PCBs？",
+   "src": "rohs"
+  },
+  {
+   "text": "In the IPC-1601 standard, the classification of the shelf life of PCBs with different surface treatments is as follows:",
+   "src": "shelf-life"
+  },
+  {
+   "text": "Sometimes designers may not fully understand all the available types of via covering. To make that clear, we recommend reading the IPC-4761document, which can help designers and manufacturers better understand the seven types of Via covering.",
+   "src": "via-covering"
+  },
+  {
+   "text": "The following is a summary of seven different types of via covering from the IPC-4761 \"Design Guide for Protection of Printed Board Via Structures\".",
+   "src": "via-covering"
+  },
+  {
+   "text": "IPC 4761 Type I:Tented Via",
+   "src": "via-covering"
+  },
+  {
+   "text": "IPC 4761 Type II:Tented and Covered Via",
+   "src": "via-covering"
+  },
+  {
+   "text": "IPC 4761 Type III:Plugged Via",
+   "src": "via-covering"
+  },
+  {
+   "text": "IPC 4761 Type IV:Plugged and Covered Via",
+   "src": "via-covering"
+  },
+  {
+   "text": "IPC 4761 Type V:Filled Via",
+   "src": "via-covering"
+  },
+  {
+   "text": "IPC 4761 Type VI:Filled and Covered Via",
+   "src": "via-covering"
+  },
+  {
+   "text": "IPC 4761 Type VII:Filled and Capped Via",
+   "src": "via-covering"
+  }
+ ]
+}

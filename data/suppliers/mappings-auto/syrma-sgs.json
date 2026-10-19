@@ -1,0 +1,34 @@
+{
+ "supplier": "syrma-sgs",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 1 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "QA-002",
+   "selected": [
+    "Automated optical inspection (AOI)"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "\u0014�*���\u0017�*`�\u0019F�\u0016���&���Ɛ� �;\u001b\"*\u001a1w4\u0002�0\u000ew/�S��w*~S@�.�g���.F_���� ��\u00051�\u0002aoi��(�ns\u0004���m\u000fp\u0014P����\u0005"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-003",
+   "selected": [
+    "8D / corrective action report on every defect"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "mJq�r� � � ��`��NH�+8d\u001a��M�� �A \u0005Ob�\u0007c���}c��)�:�\u0003\u0017��L7\u0015US�ڠ�[x��Z:�\u0004�����\u0017���h{�H��&��� ���"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

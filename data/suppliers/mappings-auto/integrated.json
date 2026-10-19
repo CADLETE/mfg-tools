@@ -1,0 +1,161 @@
+{
+ "supplier": "integrated",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 4 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "gallery",
+     "quote": "PCBA"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "Through-hole (THT) assembly",
+    "Mixed SMT + THT",
+    "Wave soldering"
+   ],
+   "evidence": [
+    {
+     "src": "services",
+     "quote": "(SMT AND INSERTION)"
+    },
+    {
+     "src": "services",
+     "quote": "We produce Dual-Sided SMT and Through-Hole Insertion with >200 unique components, with Conformal Coating using"
+    },
+    {
+     "src": "services",
+     "quote": "We produce Dual-Sided SMT and Through-Hole Insertion with >200 unique components, with Conformal Coating"
+    },
+    {
+     "src": "services",
+     "quote": "Wave Solder"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "Conformal coating",
+    "Potting / encapsulation",
+    "Box build / enclosure and cable harness integration"
+   ],
+   "evidence": [
+    {
+     "src": "services",
+     "quote": "SMT and Through-Hole Insertion with >200 unique components, with Conformal Coating using the following:"
+    },
+    {
+     "src": "services",
+     "quote": "Magnetics Manufacturing of Winding, Assembly, and Encapsulation using the following:"
+    },
+    {
+     "src": "gallery",
+     "quote": "Wire Harness"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-035",
+   "selected": [
+    "Cable and wire harness assembly"
+   ],
+   "evidence": [
+    {
+     "src": "gallery",
+     "quote": "Wire Harness"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "ISO 9001",
+    "REACH compliant"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "ISO 9001:2015 CERTIFIED"
+    },
+    {
+     "src": "r-cp-1792356316994-access-mode-open-resume-true-command-quota-exceed-lan",
+     "quote": "reach their target groups."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-001",
+   "selected": [
+    "Fixture / bed-of-nails electrical test"
+   ],
+   "evidence": [
+    {
+     "src": "gallery",
+     "quote": "(AUTOMATION OF CALIBRATION, AUTOMATED PCBA FUNCTION TEST FIXTURES, AUTOMATED END OF LINE TESTING MACHINES, ETC..)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Automated optical inspection (AOI)",
+    "In-circuit test (ICT)",
+    "Functional test (FCT)"
+   ],
+   "evidence": [
+    {
+     "src": "services",
+     "quote": "Automated Optical Inspection (AOI)"
+    },
+    {
+     "src": "services",
+     "quote": "In-Circuit Tester (ICT)"
+    },
+    {
+     "src": "services",
+     "quote": "Customized Functional Test Fixtures"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-001",
+   "selected": [
+    "Turnkey (you buy all components)",
+    "Global distributor sourcing"
+   ],
+   "evidence": [
+    {
+     "src": "services",
+     "quote": "ODM & Turnkey Solutions:"
+    },
+    {
+     "src": "services",
+     "quote": "made to satisfy Q-D-C to meet customer requirement by leveraging our global sourcing and manufacturing footprint."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

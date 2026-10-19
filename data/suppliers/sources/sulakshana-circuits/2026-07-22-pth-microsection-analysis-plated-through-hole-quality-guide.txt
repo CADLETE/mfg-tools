@@ -1,0 +1,125 @@
+SOURCE: https://sclpcb.com/2026/07/22/pth-microsection-analysis-plated-through-hole-quality-guide-sulakshana-circuits-2026/
+FETCHED: 2026-10-18
+
+PTH Microsection Analysis: Plated Through-Hole Quality Guide - Sulakshana Circuits Limited PTH Microsection Analysis: Plated Through-Hole Quality Guide
+1 Comment
+Brought to you by
+Sulakshana Circuits
+— your trusted PCB manufacturer.
+PTH Microsection Analysis: What It Reveals About Your PCB’s Plated Through-Hole Quality (2026 Guide)
+Inside every reliable circuit board is a network of copper-plated holes you can’t see from the outside — and the only way to know for certain that they’re built right is to look inside them. That’s exactly what
+PTH microsection analysis
+does.
+In PCB manufacturing, Plated Through-Holes (PTHs) provide the electrical connections between copper layers. Their quality directly shapes a board’s electrical performance, mechanical strength, and long-term reliability. This guide covers what a PTH actually is, why microsection testing matters, the defects it catches, and what to look for when choosing a
+PCB manufacturer
+that takes plated through-hole quality control seriously.
+Microsection cross-section of a double-sided PCB plated through-hole showing uniform, void-free copper barrel plating — the pass criteria fabricators check for under magnification.
+What Is a Plated Through-Hole (PTH)?
+A Plated Through-Hole is a drilled hole whose inner wall is coated with copper through an electroplating process. This copper plating creates the electrical path that connects the different conductive layers of a PCB — including the top and bottom copper layers on a
+double-sided board
+The primary functions of a PTH are:
+Establishing electrical continuity
+between PCB layers
+Providing mechanical support
+for through-hole components
+Ensuring reliable signal and power transmission
+across the board
+Since every electrical connection depends on proper plating, maintaining high PTH quality is essential for product reliability — which is exactly why understanding what is a plated through hole in PCB design is the first step toward understanding board reliability as a whole.
+Why Microsection Testing Matters
+Microsection analysis
+is a quality inspection method that involves cutting and polishing a small section of a PCB to examine the internal structure of plated through-holes under a microscope. It provides insight into internal PCB quality that external inspection simply cannot reach. Its key benefits include:
+Verification of plating quality
+Detection of hidden manufacturing defects
+Compliance with
+IPC quality standards
+and IPC-6012 acceptance criteria
+Improved product reliability
+Prevention of costly
+PCB field failures
+Process improvement through root cause analysis
+For high-reliability industries, microsection testing is an essential part of quality assurance — including
+aerospace, automotive, telecommunications, medical devices,
+and
+industrial electronics
+. Any application where a board simply cannot fail in the field depends on this level of internal verification.
+How Microsection Analysis Is Performed
+A fabricator doesn’t just take plating quality on trust. A sample coupon or board is cross-sectioned through the hole, ground down, polished to a mirror finish, and examined under magnification. This reveals the exact copper thickness on the barrel wall, plating consistency from top to bottom of the hole, and whether the copper adhered properly to the base laminate — details that no amount of surface-level visual inspection or AOI can uncover.
+Why Should You Care About PTH Microsection Analysis When Choosing a PCB Manufacturer?
+1. Product Reliability
+Customers want PCBs that work reliably throughout the product’s lifetime. Verified PTH quality:
+Prevents unexpected failures
+Improves long-term durability
+Ensures consistent electrical performance
+2. Reduced Field Failures
+No customer wants returns or warranty claims. Microsection analysis helps identify hidden defects before products leave the factory, reducing:
+Open circuits
+Intermittent failures
+Product recalls
+3. Consistent Manufacturing Quality
+Customers value consistency from one production batch to the next. Regular microsection inspections ensure uniform copper plating, stable manufacturing processes, and repeatable product quality across every reorder.
+4. Compliance With Industry Standards
+Many customers require PCB manufacturers to comply with IPC standards, including IPC acceptance criteria, international quality standards, and customer-specific specifications. IPC-6012 compliance isn’t optional for regulated or high-reliability industries — it’s the baseline.
+5. Improved Product Lifespan
+Poor PTH quality can lead to failures after repeated heating and cooling cycles. Good PTH quality means longer service life, better thermal reliability, and improved mechanical strength through every reflow cycle a board experiences.
+6. Lower Overall Cost
+Although microsection testing adds quality control effort, it reduces repair costs, production rework, and customer complaints — the cost of catching a defect on a test coupon is nothing compared to the cost of a field return.
+7. Confidence in the Manufacturer
+Customers want assurance that the manufacturer has robust quality control — and routine microsection testing is proof of exactly that. It’s one of the clearest signals of a supplier that takes quality, compliance, and long-term reliability seriously.
+Common Defects Detected Through Microsection Analysis
+Internal defects that visual inspection alone cannot catch include:
+ROW: Defect | Why It Matters
+ROW: Thin or uneven copper plating | Weakens current-carrying capacity and long-term durability
+ROW: Plating voids | Creates open circuits or intermittent connections
+ROW: Barrel cracks | Fails under thermal cycling stress
+ROW: Resin smear | Blocks proper copper-to-copper connection between layers
+ROW: Delamination | Layers separate, compromising structural integrity
+ROW: Poor copper adhesion | Plating lifts away from the hole wall over time
+ROW: Internal layer misalignment | Reduces annular ring and risks broken connections
+Here’s what three of the most common defects actually look like under microsection magnification on a double-sided PCB:
+ROW: Thin / Uneven Plating Weakens current-carrying capacity and reduces long-term durability | Barrel Crack Breaks electrical continuity, often after thermal cycling stress | Plating Void Creates open circuits or intermittent electrical connections
+Choosing a PCB Manufacturer That Takes PTH Quality Seriously
+Not every PCB manufacturer runs microsection analysis with the same rigor. Because the process adds time and cost, some shops treat it as an occasional spot-check rather than a routine control. As a buyer or designer, this matters for a few practical reasons:
+Fewer field returns.
+A fabricator that microsections routinely — not just when a customer asks — catches plating problems before they ship.
+Documented proof of quality.
+A manufacturer that can hand you a microsection report on request demonstrates real process control, not just a claim of compliance.
+Consistent quality across reorders.
+Repeatable plating performance matters most for products with a multi-year production life.
+When evaluating a PCB manufacturing partner, ask directly about their microsection testing frequency, their IPC class certifications, and whether they provide microsection reports on request. At
+Sulakshana Circuits
+, our quality team performs microsection analysis as part of standard process control on qualifying jobs — so plating issues are caught on a test coupon, not in your customer’s hands.
+Frequently Asked Questions
+1
+Why is Plated Through-Hole (PTH) quality important?
+PTH quality ensures reliable electrical connections between PCB layers. Poor plating can lead to open circuits, intermittent failures, reduced product lifespan, and costly field failures.
+2
+What is microsection analysis in PCB manufacturing?
+Microsection analysis is a quality inspection method that involves cutting and polishing a small section of a PCB to examine the internal structure of plated through-holes under a microscope. It helps verify plating quality and detect hidden defects that visual inspection cannot reach.
+3
+Why can’t visual inspection alone ensure PTH quality?
+Visual inspection only checks the PCB surface. Internal defects such as thin copper plating, barrel cracks, voids, or poor copper adhesion can only be detected through microsection analysis, cross-sectioning, or X-ray inspection.
+4
+What defects can microsection analysis detect?
+Thin or uneven copper plating, plating voids, barrel cracks, resin smear, delamination, poor copper adhesion, and internal layer misalignment — all defects that can lead to field failures if left undetected.
+Does Sulakshana Circuits perform PTH microsection analysis?
+Yes. Sulakshana Circuits performs microsection analysis and plating quality verification as part of standard process control, alongside IPC Class 2 and Class 3 compliant fabrication. You can request a microsection report or upload your Gerbers for a free design review at
+www.sclpcb.com
+Final Thoughts
+PTH microsection analysis isn’t a checkbox — it’s a window into the true reliability of every board that leaves the factory. Understanding what happens inside a plated through-hole, the defects that can hide there, and how routine testing catches them before shipment will help you make a far more informed decision about who fabricates your boards.
+When choosing a PCB manufacturing partner, ask about their microsection testing process. It’s one of the clearest signals of a supplier that takes quality, compliance, and long-term reliability seriously.
+PTH quality
+is only as good as the manufacturer’s willingness to actually check it. Prioritise a fabricator that runs
+microsection analysis
+routinely — not just when a customer demands a report — along with certified capability, in-house testing, and transparent pricing over the lowest quote.
+Sulakshana Circuits
+, a leading
+PCB manufacturing Hyderabad
+facility, builds IPC Class 2 and Class 3 compliant boards with routine microsection analysis, in-house AOI, electrical testing, and a free DFM review on every order — whether you’re prototyping or scaling production.
+Ready to get verified PTH quality on your next PCB order?
+→ Request a Quick Quote
+→ Product & Capabilities
+Reach our engineering team directly at
+— typical DFM turnaround is within one business day.
+SCLPCB — PCB Manufacturing India | Multilayer PCB Manufacturer | Quick Turn PCB India | PCB Fabrication Services | PCB Manufacturing Hyderabad
+One Comment
+Pingback:

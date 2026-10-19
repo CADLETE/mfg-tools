@@ -1,0 +1,219 @@
+{
+ "supplier": "vikin-electronics",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 8 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "about-us-aspx",
+     "quote": "Electronics Manufacturing Services (EMS) Company."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "SMT double-sided",
+    "Through-hole (THT) assembly",
+    "Mixed SMT + THT",
+    "Wave soldering"
+   ],
+   "evidence": [
+    {
+     "src": "about-us-aspx",
+     "quote": "equipped with the latest SMT technology and machinery and is dedicated to"
+    },
+    {
+     "src": "home",
+     "quote": "- Single sided, double sided SMT, through hole and mixed technology assemblies"
+    },
+    {
+     "src": "home",
+     "quote": "- Wave soldering machine with skilled manual/ PTH soldering operators"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-015",
+   "value": "01005",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "- Capable of handling 01005” chip components, BGAs, micro BGAs, CSPs, QFNs and other lead less"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-016",
+   "selected": [
+    "01005 package supported"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "- Capable of handling 01005” chip components, BGAs, micro BGAs, CSPs, QFNs and other lead less"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-026",
+   "value": "fuji",
+   "evidence": [
+    {
+     "src": "home-2",
+     "quote": "#### Fully automated SMT line from Fuji"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-031",
+   "selected": [
+    "ESD-controlled production area"
+   ],
+   "evidence": [
+    {
+     "src": "infrastructure-aspx",
+     "quote": "#### SMT clean room with 100% ESD flooring"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "Serial number / label marking",
+    "Box build / enclosure and cable harness integration"
+   ],
+   "evidence": [
+    {
+     "src": "home-2",
+     "quote": "From enclosure assembly to wiring, labelling, and final testing, we manage the entire assembly process with"
+    },
+    {
+     "src": "box-build-services-aspx",
+     "quote": "#### Box Build Services"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "RoHS compliant process"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "- RoHS compliant multi-zone reflow oven"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-090",
+   "selected": [
+    "100% electrical test (flying probe or fixture)"
+   ],
+   "evidence": [
+    {
+     "src": "testing-and-inspection-aspx",
+     "quote": "- X-Ray, ICT and Flying probe testing can be provided on discussion with the customer"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-001",
+   "selected": [
+    "Flying probe electrical test"
+   ],
+   "evidence": [
+    {
+     "src": "testing-and-inspection-aspx",
+     "quote": "- X-Ray, ICT and Flying probe testing can be provided on discussion with the customer"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Solder paste inspection (SPI)",
+    "Automated optical inspection (AOI)",
+    "2D X-ray inspection",
+    "In-circuit test (ICT)",
+    "Functional test (FCT)"
+   ],
+   "evidence": [
+    {
+     "src": "infrastructure-aspx",
+     "quote": "Solder Paste Inspection"
+    },
+    {
+     "src": "home-2",
+     "quote": "We employ automated optical inspection (AOI), in-circuit testing (ICT), and functional testing"
+    },
+    {
+     "src": "infrastructure-aspx",
+     "quote": "X-Ray Inspection"
+    },
+    {
+     "src": "home-2",
+     "quote": "We employ automated optical inspection (AOI), in-circuit testing (ICT), and functional testing to verify product functionality,"
+    },
+    {
+     "src": "home-2",
+     "quote": "automated optical inspection (AOI), in-circuit testing (ICT), and functional testing to verify product functionality, reliability, and compliance."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-003",
+   "selected": [
+    "Serial number traceability for every board"
+   ],
+   "evidence": [
+    {
+     "src": "home-2",
+     "quote": "#### Industry 4.0 component traceability"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-001",
+   "selected": [
+    "Turnkey (you buy all components)"
+   ],
+   "evidence": [
+    {
+     "src": "home-2",
+     "quote": "We have built an ecosystem of rapid prototyping of EMS job-work & turnkey projects that dramatically reduces manufacturing time and catalyses"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

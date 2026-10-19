@@ -1,0 +1,503 @@
+{
+ "supplier": "a7-circuit",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 103 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "is your premier destination for PCB design, manufacturing, and assembly services."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "SMT double-sided",
+    "Through-hole (THT) assembly",
+    "Mixed SMT + THT",
+    "Wave soldering",
+    "Selective soldering",
+    "Hand soldering / manual wire soldering",
+    "BGA assembly",
+    "Flex PCB assembly"
+   ],
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "We handle global component sourcing, bare board fabrication, and SMT assembly under one roof."
+    },
+    {
+     "src": "marketplace-pcb-manufacturer-in-noida",
+     "quote": "Whether you need a prototype PCB, custom PCB, double-sided PCB, multilayer PCB, metal-clad PCB, SMT assembly, through-hole"
+    },
+    {
+     "src": "home",
+     "quote": "We handle both Surface Mount (SMT) and Through-Hole components using advanced pick-and-place lines."
+    },
+    {
+     "src": "marketplace-pcb-manufacturer-in-noida",
+     "quote": "Depending on the product design, SMT and through-hole components can also be combined on the same PCB."
+    },
+    {
+     "src": "pcb-assembly",
+     "quote": "Wave soldering and selective soldering."
+    },
+    {
+     "src": "stencil-fabrication",
+     "quote": "Custom-sized frameless stencils intended for manual solder paste application using squeegees during R&D phases."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-015",
+   "value": "01005",
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "Ultra-small 0402, 0201, and 01005 packages."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-016",
+   "selected": [
+    "01005 package supported",
+    "0201 package supported",
+    "QFN / DFN"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "Ultra-small 0402, 0201, and 01005 packages."
+    },
+    {
+     "src": "pcb-assembly",
+     "quote": "Mandatory for all BGA, QFN, and leadless packages to verify hidden solder joint integrity."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-026",
+   "value": "fuji and yamaha pick-and-place machines, all",
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "Our facility is equipped with state-of-the-art Fuji and Yamaha pick-and-place machines, allowing us to assemble the most densely populated and complex boards"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-029",
+   "selected": [
+    "Lead-free process (SAC305 or similar)"
+   ],
+   "evidence": [
+    {
+     "src": "marketplace-highprecision-pcb-fabrication-services-in-mumbai",
+     "quote": "We also offer multiple surface finishes including HASL (Lead-Free), ENIG, and OSP to suit your specific assembly needs."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-031",
+   "selected": [
+    "ESD-controlled production area"
+   ],
+   "evidence": [
+    {
+     "src": "shipping-policy",
+     "quote": "Individually packed in Anti-Static (ESD) shielding bags to protect sensitive ICs from electrostatic"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "MCU programming / firmware flashing",
+    "Box build / enclosure and cable harness integration"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "Custom jigs and firmware flashing to verify real-world operational performance."
+    },
+    {
+     "src": "pcb-design",
+     "quote": "files and a 3D STEP model of the finished PCBA for mechanical enclosure integration."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "ISO 9001",
+    "RoHS compliant process",
+    "REACH compliant"
+   ],
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "ISO 9001 Compliance"
+    },
+    {
+     "src": "about",
+     "quote": "RoHS & IPC-A-600 Compliant"
+    },
+    {
+     "src": "about",
+     "quote": "Global Reach"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Single Layer PCBs"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-002",
+   "value": 32,
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "1 to 32 Layers"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-004",
+   "selected": [
+    "FR4 high Tg (170 C or above)"
+   ],
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "FR4, High TG & Special Materials"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Aluminium metal core PCB (MCPCB)",
+    "Polyimide flex PCB"
+   ],
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "Aluminum (MCPCB), CEM1 & FR1"
+    },
+    {
+     "src": "marketplace-pcb-manufacturer-in-noida",
+     "quote": "Startups and R&D teams often require flexible PCB manufacturing support during product development."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-020",
+   "selected": [
+    "1 oz",
+    "3 oz"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "Standard 1oz to 3oz Copper Weight"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-022",
+   "value": 3.0,
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "Standard 1oz to 3oz Copper Weight"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-024",
+   "selected": [
+    "Controlled impedance",
+    "Carbon ink / carbon contacts"
+   ],
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "Supporting academic and corporate research with highly complex, impedance-controlled multi-layer boards for experimental technology."
+    },
+    {
+     "src": "capabilities",
+     "quote": "Carbon Printing, Selective Gold Plating on Connecting Tabs"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-026",
+   "value": 0.102,
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "Tight Trace/Space tolerances (4/4 mil)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-027",
+   "value": 0.102,
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "Tight Trace/Space tolerances (4/4 mil)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-050",
+   "selected": [
+    "Blind vias",
+    "Buried vias",
+    "Laser microvias"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Blind/Buried Vias • HDI"
+    },
+    {
+     "src": "contact-us",
+     "quote": "Whether you need engineering support on a complex multi-layer HDI design or an immediate quote for mass production, our technical team"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "HASL / lead-free",
+    "ENIG (immersion gold)",
+    "OSP"
+   ],
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "Roller Tin, HASL, Lead-Free HASL (RoHS), OSP, Lacquer"
+    },
+    {
+     "src": "marketplace-highprecision-pcb-fabrication-services-in-mumbai",
+     "quote": "We also offer multiple surface finishes including HASL (Lead-Free), ENIG, and OSP to suit your specific assembly needs."
+    },
+    {
+     "src": "about",
+     "quote": "HASL, Rollertin Finish & OSP Finish"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-067",
+   "value": 5,
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "Strict Impedance Control (±5%)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-082",
+   "selected": [
+    "V-score (V-cut) offered"
+   ],
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "CNC Routing, V-Scoring, Precision Punching"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-090",
+   "selected": [
+    "100% electrical test (flying probe or fixture)"
+   ],
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "E-Tested Boards"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "NRE-012",
+   "selected": [
+    "Laser-cut stainless steel stencil",
+    "Step (stepped) stencil",
+    "Framed stencil",
+    "Frameless stencil"
+   ],
+   "evidence": [
+    {
+     "src": "stencil-fabrication",
+     "quote": "PCB Stencil Fabrication Services | Laser-Cut SMT Stencils | A7 Circuit"
+    },
+    {
+     "src": "stencil-fabrication",
+     "quote": "Step Stencils"
+    },
+    {
+     "src": "stencil-fabrication",
+     "quote": "Framed Stencils"
+    },
+    {
+     "src": "stencil-fabrication",
+     "quote": "Custom-sized frameless stencils intended for manual solder paste application using"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-001",
+   "selected": [
+    "Flying probe electrical test"
+   ],
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "BBT (Bare Board Test), FPT (Flying Probe Test) —"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Solder paste inspection (SPI)",
+    "Automated optical inspection (AOI)",
+    "2D X-ray inspection",
+    "Functional test (FCT)"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "Automated stencil printing and SPI inspection."
+    },
+    {
+     "src": "about",
+     "quote": "From 100% E-Testing to Automated Optical Inspection (AOI) and X-Ray for BGA components."
+    },
+    {
+     "src": "marketplace-turnkey-pcb-assembly-pcba-solutions-in-pune",
+     "quote": "functionality checks, including X-Ray inspection and optional functional testing, ensuring zero-defect delivery to your Pune facility."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-001",
+   "selected": [
+    "Turnkey (you buy all components)",
+    "Partial turnkey (you buy some / customer supplies some)",
+    "Consigned / kitted (customer supplies all parts)"
+   ],
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "End-to-End Turnkey"
+    },
+    {
+     "src": "pcb-assembly",
+     "quote": "Partial Turnkey"
+    },
+    {
+     "src": "home",
+     "quote": "Yes, we provide full turnkey assembly, consigned assembly, and partial consigned assembly."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-007",
+   "selected": [
+    "Buys only from authorised distributors or manufacturers",
+    "Digi-Key",
+    "Mouser",
+    "Arrow / Avnet"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "supply chains to source original, authentic components directly from authorized distributors (Digi-Key, Mouser, Arrow, TI)."
+    },
+    {
+     "src": "pcb-assembly",
+     "quote": "authentic components directly from authorized distributors (Digi-Key, Mouser, Arrow, TI)."
+    },
+    {
+     "src": "pcb-assembly",
+     "quote": "components directly from authorized distributors (Digi-Key, Mouser, Arrow, TI)."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

@@ -1,0 +1,267 @@
+{
+ "supplier": {
+  "id": "techno-advance",
+  "name": "Techno Advance Systems",
+  "basis": "extracted",
+  "website": "https://www.technoadvance.co.in",
+  "comment": null,
+  "sources": {
+   "box-build-assembly-manufacturer": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9d208d209a9f68b694d48ab800e1648b275826fae2925eebf28064f06d267e1e",
+    "status": 200,
+    "textLines": 48,
+    "url": "https://www.technoadvance.co.in/box-build-assembly-manufacturer/"
+   },
+   "careers-cercuit-board-assembly-services": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d3aa9afa119aa829448423c9f32372e541658d0f10054382f0d5dd17a6835b0c",
+    "status": 200,
+    "textLines": 29,
+    "url": "https://www.technoadvance.co.in/careers-cercuit-board-assembly-services/"
+   },
+   "ceo-company-double-side-pcb-manufacturing-in-gandhinagar": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f17c3ea223bfd7d2934e248cf801c29120e425bcceb96b2987571c8083373a0c",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://www.technoadvance.co.in/ceo-company-double-side-pcb-manufacturing-in-gandhinagar/"
+   },
+   "contact-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f18db6171d465c0d8d6cd8b338d10f87638fe8c38ad946a1209af0a15d9283a4",
+    "status": 200,
+    "textLines": 31,
+    "url": "https://www.technoadvance.co.in/contact-us/"
+   },
+   "gallery-double-sides-pcb-manufacturer": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d9a131b9a58aef4c2963efa60b763c592249976027106f643c4d63ca32460463",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.technoadvance.co.in/gallery-double-sides-pcb-manufacturer/"
+   },
+   "get-in-touch-ems-solutions-in-india": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "34809c5e9c27bd43684a4de51fd45387cd1d3010845f14b2a16489e127817f92",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://www.technoadvance.co.in/get-in-touch-ems-solutions-in-india/"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "895c51e09593e88a117544955598092ac458114d1c7adf7f8d8771db1ff69c6b",
+    "status": 200,
+    "textLines": 116,
+    "url": "https://www.technoadvance.co.in"
+   },
+   "infrastructure-facility-single-sides-pcb-manufacturer": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4ca68f3d95f9046a1e9918bbad3c38702676543f941dff7ddf0c7da1de7db0e0",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://www.technoadvance.co.in/infrastructure-facility-single-sides-pcb-manufacturer/"
+   },
+   "led-pcb-assembly-manufacturer": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c4fb48afc5cede09d8dbb3cf42dfd445a0737ecde9f42bdf0da36df0aadeb8d1",
+    "status": 200,
+    "textLines": 68,
+    "url": "https://www.technoadvance.co.in/led-pcb-assembly-manufacturer/"
+   },
+   "locations-wow-soldering-in-india": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ade57c99abb3022b8ac1bf4f07794cbf0699cc69a26efae5302d53507d016fa2",
+    "status": 200,
+    "textLines": 17,
+    "url": "https://www.technoadvance.co.in/locations-wow-soldering-in-india/"
+   },
+   "pcb-assembly-manufacturer": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ab8eebd5efee5fe4866516773e3a204dff096e2f5f29e9888e19385b06ef5e24",
+    "status": 200,
+    "textLines": 38,
+    "url": "https://www.technoadvance.co.in/pcb-assembly-manufacturer/"
+   },
+   "pcb-assembly-process-work": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6d4dc390eef8e5227f84bc08bf62594bcd1f6db4e3829fd581d1a0e1d460ffc8",
+    "status": 200,
+    "textLines": 46,
+    "url": "https://www.technoadvance.co.in/pcb-assembly-process-work/"
+   },
+   "pcb-assembly-used-for": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6841c48b5ff9b1e5591a8b669c3af1b5bb2bfbb1c472ecbedda67f2a6b8ce71d",
+    "status": 200,
+    "textLines": 46,
+    "url": "https://www.technoadvance.co.in/pcb-assembly-used-for/"
+   },
+   "quality-smd-pcb-assembly-in-gandhinagar": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "eb1551814c3ec5ab54c1671b8fd448eb563c1551c6b1a4312a905543a1a6a480",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://www.technoadvance.co.in/quality-smd-pcb-assembly-in-gandhinagar/"
+   },
+   "services-through-hole-soldering-in-india": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "541424847bac88aef06238bb3f7410c6d9809fbc23762767cbb7fccec8200d68",
+    "status": 200,
+    "textLines": 22,
+    "url": "https://www.technoadvance.co.in/services-through-hole-soldering-in-india/"
+   },
+   "tas-applications-led-pcb-soldering-in-india": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9ac4810eb1201f6e7f0efb832e0a3ae738ab57c88f2db2d7bb4fb9b28f7059ba",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://www.technoadvance.co.in/tas-applications-led-pcb-soldering-in-india/"
+   },
+   "what-is-pcb-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "27ee93198781b46ac9548db429d5005291238925e9897d81529093ed3c4bbcc5",
+    "status": 200,
+    "textLines": 46,
+    "url": "https://www.technoadvance.co.in/what-is-pcb-assembly/"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "Through-hole (THT) assembly",
+   "Mixed SMT + THT",
+   "Wave soldering"
+  ],
+  "ASM-032": [
+   "Box build / enclosure and cable harness integration"
+  ],
+  "CO-021": [
+   "REACH compliant"
+  ],
+  "FAB-001": 1,
+  "QA-001": [
+   "Fixture / bed-of-nails electrical test"
+  ],
+  "QA-002": [
+   "Functional test (FCT)"
+  ],
+  "SRC-001": [
+   "Turnkey (you buy all components)"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "box-build-assembly-manufacturer",
+     "quote": "Box Build Assembly | Box Build Assembly Service in Gandhinagar"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "for traditional Dual In-line Packages (DIP), chips and micro Surface Mounted Devices (SMD), as well as automation equipment."
+    },
+    {
+     "src": "box-build-assembly-manufacturer",
+     "quote": "Step 5: THT Component Fixation and Soldering."
+    },
+    {
+     "src": "box-build-assembly-manufacturer",
+     "quote": "flexible to manufacture single and dual side assemblies as well as mixed technology PCBAs."
+    },
+    {
+     "src": "locations-wow-soldering-in-india",
+     "quote": "Advance System specializes in Wave Soldering | Wave Soldering"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "box-build-assembly-manufacturer",
+     "quote": "Box Build Assembly | Box Build Assembly Service in Gandhinagar"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-assembly-process-work",
+     "quote": "coach Kate Crocco, MSW, LCSW, suggested being the first person to reach out."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "infrastructure-facility-single-sides-pcb-manufacturer",
+     "quote": "Single Sided PCB Manufacturer | double sided PCB in Ahmedabad"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "tas-applications-led-pcb-soldering-in-india",
+     "quote": "services for R&D projects, including the assembly of prototypes, test fixtures, and other essential components."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "box-build-assembly-manufacturer",
+     "quote": "Step 6: Final Inspection and Functional Test"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "box-build-assembly-manufacturer",
+     "quote": "Specialised turnkey manufacturing."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

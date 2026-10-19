@@ -1,0 +1,147 @@
+{
+ "supplier": {
+  "id": "universal-circuits",
+  "name": "Universal Circuits",
+  "basis": "extracted",
+  "website": "https://universalcircuits.in",
+  "comment": null,
+  "sources": {
+   "about-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "62fd0c101a618dfba4815423f913c4300eeb2c8b66c6c34d863db6a362556930",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://universalcircuits.in/about.html"
+   },
+   "contact-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c787cdf3d0e847382d49b6d54c8d7190f4410555b8c832533876407f4ec757b2",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://universalcircuits.in/contact.html"
+   },
+   "doubleside-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "babe7fb833afb3b6f6a711a8888982c4b163957bb172026c1fa89fb4dfa9444c",
+    "status": 200,
+    "textLines": 34,
+    "url": "https://universalcircuits.in/doubleside.html"
+   },
+   "gallery-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f3682a892921e33f133708fa3b2dbfe332c8e117ff6950cd7a7c09fc4ebdd246",
+    "status": 200,
+    "textLines": 17,
+    "url": "https://universalcircuits.in/gallery.html"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "645bcb7695086179e4e24243c88514c30c439f06ec5e5638580c40c578619f54",
+    "status": 200,
+    "textLines": 38,
+    "url": "https://universalcircuits.in"
+   },
+   "metalclad-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "945c87c6a257b50b889d9f3ea297cc09e6c563c54eca7fb9f087e7805c0c277b",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://universalcircuits.in/metalclad.html"
+   },
+   "pcbassembley-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b7fdc236cea3e76c18ce2cf45d1e983ea34f5cbc758d020f1f3ae4a074af249a",
+    "status": 200,
+    "textLines": 7,
+    "url": "https://universalcircuits.in/pcbassembley.html"
+   },
+   "singleside-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6fb8d414e40bd6189fc151c6359885393c3353025830ee650680107471ee0c9b",
+    "status": 200,
+    "textLines": 28,
+    "url": "https://universalcircuits.in/singleside.html"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "Through-hole (THT) assembly",
+   "Wave soldering"
+  ],
+  "CO-021": [
+   "ISO 9001"
+  ],
+  "FAB-001": 1,
+  "FAB-005": [
+   "Aluminium metal core PCB (MCPCB)"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "doubleside-html",
+     "quote": "all the way through the board connections make double sided PTH PCB a much more physically robust item."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "doubleside-html",
+     "quote": "This type of pcb can be used for both through hole and surface mount components."
+    },
+    {
+     "src": "gallery-html",
+     "quote": "Wave Soldering M/c"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-html",
+     "quote": "All of our PCB’s are made in ISO-9001 certified facilities ."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-html",
+     "quote": "Prototype to production of Single Sided to Double Sided PCB’s and Metal Clad with Excellent service."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-html",
+     "quote": "Prototype to production of Single Sided to Double Sided PCB’s and Metal Clad with Excellent service."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

@@ -1,0 +1,259 @@
+{
+ "supplier": "enthu",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 20 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "about-us-html",
+     "quote": "Fully SMT Line for PCB Assembly"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "BGA assembly"
+   ],
+   "evidence": [
+    {
+     "src": "about-us-html",
+     "quote": "Major Technology Organizations like Dragino, TataTeleservices and YX SMT Manufacturer."
+    },
+    {
+     "src": "about-us-html",
+     "quote": "like IoT, LoRa, NB-IoT and also have PCB Prototype Machine, PCB - BGA Rework Machine, SMT Full line Assembly machine, PCB Design and"
+    },
+    {
+     "src": "electric-control-panel-html",
+     "quote": "ROW: SMT | 3 fully automated smt lines"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-015",
+   "value": "0201",
+   "evidence": [
+    {
+     "src": "cctv-camera-html",
+     "quote": "ROW: Least Package | 0201"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-016",
+   "selected": [
+    "0201 package supported",
+    "QFN / DFN",
+    "QFP / TQFP / LQFP"
+   ],
+   "evidence": [
+    {
+     "src": "cctv-camera-html",
+     "quote": "ROW: Least Package | 0201"
+    },
+    {
+     "src": "smt-assembly-line-machinery-html",
+     "quote": "Support Min 0201 Package to Max 40*40mm Size IC, BGA, QFN, LQFP etc"
+    },
+    {
+     "src": "smt-assembly-line-machinery-html",
+     "quote": "ROW: Mounting Capability | 0201, 0402, 0603, 0805, 1206, SOT. SOD, SOP, SSOP, QFN, VCQFN, BGA..etc"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-028",
+   "value": 8,
+   "evidence": [
+    {
+     "src": "cctv-camera-html",
+     "quote": "ROW: Reflow | 8 zone reflow"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "MCU programming / firmware flashing",
+    "BGA rework and reballing",
+    "Box build / enclosure and cable harness integration"
+   ],
+   "evidence": [
+    {
+     "src": "robotic-systems-html",
+     "quote": "Aerodynamics- IP53 Certified- Hand Launchable and Recoverable- AI PROGRAMMING COMPILER"
+    },
+    {
+     "src": "about-us-html",
+     "quote": "like IoT, LoRa, NB-IoT and also have PCB Prototype Machine, PCB - BGA Rework Machine, SMT Full line Assembly machine, PCB Design and Prototype"
+    },
+    {
+     "src": "electric-control-panel-html",
+     "quote": "led panel assembling, electronics assembly services, electronics enclosure service, electrical panel work, electrical panel assembly and led"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-035",
+   "selected": [
+    "Cable and wire harness assembly"
+   ],
+   "evidence": [
+    {
+     "src": "new-items-html",
+     "quote": "Wire Harness Assembly & 3d Printing Services Exporter & Manufacturer from"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-004",
+   "value": 2007,
+   "evidence": [
+    {
+     "src": "about-us-html",
+     "quote": "9001:2018 Certified Company) – An Exponential Grown Organization Since 2007 which is founded by a First Generation Entrepreneurs."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "ISO 9001"
+   ],
+   "evidence": [
+    {
+     "src": "about-us-html",
+     "quote": "Enthu Technology Solutions India Private Limited (ISO 9001:2018 Certified Company) – An Exponential Grown Organization Since"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Aluminium metal core PCB (MCPCB)"
+   ],
+   "evidence": [
+    {
+     "src": "smt-assembly-line-machinery-html",
+     "quote": "ROW: Object To Be Printed | Apply the Solder Paste in the PCB or MCPCB Board"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-009",
+   "value": 450.0,
+   "evidence": [
+    {
+     "src": "new-items-html",
+     "quote": "ROW: Dimensions | 450x450mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-010",
+   "value": 450.0,
+   "evidence": [
+    {
+     "src": "new-items-html",
+     "quote": "ROW: Dimensions | 450x450mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-015",
+   "value": 0.5,
+   "evidence": [
+    {
+     "src": "new-items-html",
+     "quote": "ROW: Thickness | 0.5 to 5mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-016",
+   "value": 5.0,
+   "evidence": [
+    {
+     "src": "new-items-html",
+     "quote": "ROW: Thickness | 0.5 to 5mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-091",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "3d-printer-html",
+     "quote": "ROW: Minimum Order Quantity | 1 Piece"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Automated optical inspection (AOI)"
+   ],
+   "evidence": [
+    {
+     "src": "product-groups-html",
+     "quote": "ROW: Solder Paste Mixer Machine | AOI PCB Machine"
+    },
+    {
+     "src": "smt-assembly-line-machinery-html",
+     "quote": "ROW: Inspection Type | Automated Optical Inspection (AOI)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-001",
+   "selected": [
+    "Turnkey (you buy all components)"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-prototyping-services-html",
+     "quote": "Turn Key Support"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

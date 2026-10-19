@@ -1,0 +1,10 @@
+SOURCE: chrome-error://chromewebdata/
+FETCHED: 2026-10-18
+
+This site can’t provide a secure connection
+gargelectronics.com uses an unsupported protocol.
+ERR_SSL_VERSION_OR_CIPHER_MISMATCH
+Details
+Unsupported protocol
+The client and server don't support a common SSL protocol version or cipher suite.
+gargelectronics.com uses an unsupported protocol.

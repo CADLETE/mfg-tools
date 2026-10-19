@@ -1,0 +1,67 @@
+{
+ "rows": [],
+ "statements": [
+  {
+   "text": "0.4 mm to 3.2 mm",
+   "src": "double-sided-printed-circuit-board-php"
+  },
+  {
+   "text": "18/18, 35/35, 70/70, and 105/105 µm",
+   "src": "double-sided-printed-circuit-board-php"
+  },
+  {
+   "text": "85 μm to 3.2 mm",
+   "src": "rf-printed-circuit-board-php"
+  },
+  {
+   "text": "35/35 , 70/70, 18/18 µm",
+   "src": "rf-printed-circuit-board-php"
+  },
+  {
+   "text": "Track Tolerances = + / - 20 micron",
+   "src": "rf-printed-circuit-board-php"
+  },
+  {
+   "text": "0.8 mm to 1.6 mm",
+   "src": "single-sided-printed-circuit-board-php"
+  },
+  {
+   "text": "35 µm and 70 µm",
+   "src": "single-sided-printed-circuit-board-php"
+  },
+  {
+   "text": "0.4 mm (CNC), 0.8 mm (Punch)",
+   "src": "single-sided-printed-circuit-board-php"
+  },
+  {
+   "text": "1200 mm X 500 mm",
+   "src": "single-sided-printed-circuit-board-php"
+  },
+  {
+   "text": "0.5W, 0.6W, 0.8W, 1W, 1.5W, 2W, 2.5W, 3.0W, 4W, 5W to 10W.",
+   "src": "single-sided-printed-circuit-board-php"
+  },
+  {
+   "text": "15, 18, 25, 35,70, 105, 210 microns.",
+   "src": "single-sided-printed-circuit-board-php"
+  },
+  {
+   "text": "Excellent plating uniformity i.e. <6um range of plating distribution & COV >95%.",
+   "src": "vertical-continuous-plating-php"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "Acknowledging the dynamic nature of technology and business, we are agile, responsive, and adaptive in all aspects of operations to meet clients' evolving needs.",
+   "src": "about-php"
+  },
+  {
+   "text": "Unlock your potential to dive into a world of advanced technology and engineering excellence. From single layer PCBs, RF PCBs, multilayer PCBs to flexible PCBs, we offer a dynamic environment where your skills can thrive, and your ideas can shape the industry.",
+   "src": "careers-php"
+  },
+  {
+   "text": "PTFE – (Rogers, Arlon, Neltec, Taconic, Isola), FR 4",
+   "src": "rf-printed-circuit-board-php"
+  }
+ ]
+}

@@ -1,0 +1,181 @@
+SOURCE: https://www.iptl.in/panel-pc/D210-10RI.html
+FETCHED: 2026-10-18
+
+MiTAC Panel PC - D210-10RI
+D210-10RI
+Panel PC
+D210-10RI
+Commercial Panel PC
+Industrial Panel PC
+Overview
+Key Features
+Dimension
+Specification
+Datasheet
+D210-10RI is a 21.5" ultra-thin wide-screen fanless Panel PC featuring both Intel Braswell N3160 quad-core processor / Kabylake ULV processor. The distinct aluminum extrusion frame with matte black or silver finish gives the system an understated luxury and elegant look. The series also featuring a bright TFT-LCD with LED backlight display and true flat 10-point projective capacitive multi-touch front panel that's IP65 compliant, along with optional universal snap-in peripherals (MSR, Smart card reader, NFC / RFID reader, barcode scanner, camera), making it perfect for diversified self-service and interactive signage markets including retail, hospitality, gaming, corporate, healthcare and light industrial applications.
+Application Scenario
+ROW: Retail |
+Shop
+Department
+Hyper
+Showroom
+ROW: Public Service & Hospitality |
+Hotel
+Restaruant
+Airport
+Train
+ROW: Gaming, Commercial, Education |
+Casino
+Meeting
+Bank
+Library
+ROW: Healthcare |
+Patient Room
+Hospital Self
+Nursing
+Fitness
+ROW: Industrial Automation |
+Conterol
+Production
+Warehouse
+Automation
+Sleek yet Ruggedized
+Fanless Design
+IP65(in front) Dust & Water resistant
+Ultra Slim Frame
+Peripheral Options
+Peripheral options
+Peripheral Datasheet
+Magnetic Stripe Card Reader
+PERIF-01
+Magnetic Stripe Card Reader for
+D210 Series
+ROW: Specifications
+ROW: Interface | USB
+ROW: Track Configuration | Three tracks support
+ROW: Media Formats | ISO 7811, AAMVA, and other F2F formats
+ROW: Read Speed | 5 to 65 ips (7.6 to 165 cm/s)
+ROW: Magnetic Head Life | 1,000,000 times
+ROW: OS Support | Windows 7/10
+ROW: Dimensions | 90 x 52 x 35mm
+ROW: Operating Temperature | 0 ~ 40°C
+Magnetic Stripe + Smart Card 2-in-1 Reader
+PERIF-02
+Magnetic Stripe Card +
+Smart Card 2-in-1 Reader for D210 Series
+ROW: Specifications
+ROW: Interface | USB
+ROW: EMV Card Reader / Reliability | 500,000 cycles
+ROW: Media Formats | MSR: ISO 7811, AAMVA
+ROW: EMV: ISO 7816
+ROW: MSR Read Speed | 3 to 60 inches per second, bidirectional
+ROW: Magnetic Head Life | 1,000,000 times
+ROW: OS Support | Windows 7/10
+ROW: Dimensions | 128 x 54 x 50mm
+ROW: Operating Temperature | 0 ~ 40°C
+RFID Reader
+PERIF-03
+RFID Reader for D210 Series
+ROW: Specifications
+ROW: Interface | USB
+ROW: Frequency | 13.56MHz
+ROW: NFC R/W Mode | NFCIP-1 (ISO/IEC 18092) /
+ROW: NFCIP-2 (ISO/IEC21481)
+ROW: HF RFID R/W | ISO15693, ISO14443A/B, Felica, Mifare, Tag-it,
+ROW: ST LRI 1K, ST M24LRXX
+ROW: Reading Range | 4cm ± 1cm
+ROW: OS Support | Windows 7/10
+ROW: Dimensions | 119 x 48 x 40mm
+ROW: Operating Temperature | 0 ~ 40°C
+5M Camera Module
+PERIF-06
+5M Camera Module for D210 Series
+ROW: Specifications
+ROW: Interface | USB
+ROW: Image Resolution | 2592 (H) x 1944 (V)
+ROW: Focusing Range | 10 cm ~ ∞ ; support auto focus
+ROW: Frame Rate | 640 x 480 @ 30 fps max
+ROW: 1024 x 768 @ 30 fps max
+ROW: 1920 x 1080 @ 30 fps max
+ROW: 1600 x 1200 @ 15 fps max
+ROW: Video Format | MJPEG
+ROW: OS Support | Windows 7/10
+ROW: Dimensions | 119 x 48 x 40mm
+ROW: Operating Temperature | 0 ~ 40°C
+1D/2D Barcode Reader
+PERIF-07
+1D/2D Barcode Reader for D210 Series
+ROW: Specifications
+ROW: Interface | USB
+ROW: Scanning Performance | Scan angle: 42.0° (horizontal), 28.0° (vertical)
+ROW: Image Resolution: 640 (h) X 400 (v) pixels
+ROW: Optical Resolution: 5.0 mil (Code 39)
+ROW: 6.6 mil (PDF417)
+ROW: Typical Reading Distances Standard | Symbology | Density | Min.Dist. | Max.Dist.
+ROW: Code 39 | 5.0 mil | 2.0 in / 5.1 cm | 6.4 in / 16.2 cm
+ROW: PDF417 | 6.6 mil | 2.5 in / 6.3 cm | 6.3 in / 16.0 cm
+ROW: UPC | 13 mil | 2.0 in / 5.0 cm* | 12.5 in / 31.7 cm
+ROW: Data Matrix | 20 mil | 1.5 in / 3.8 cm | 13.5 in / 34.3 cm
+ROW: QR Code | 20 mil | 1.5 in / 3.8 cm | 11.0 in / 27.9 cm
+ROW: *Limited by width of bar code in field of view.
+ROW: Symbologies | 1D Symbologies: UPC-A; UPC-E; EAN-8/JAN 8;
+ROW: EAN-13/JAN 13; GS1 DataBar-14;
+ROW: GS1 DataBar Limited; GS1 DataBar Expanded
+ROW: 2D Symbologies: PDF417; Data Matrix;
+ROW: QR Code; MicroQR; Aztec
+ROW: Postal Codes: Transmit US Postal Check Digit;
+ROW: Transmit UK Postal Check Digit;
+ROW: Australia Post Format
+ROW: OS Support | Windows 7/10
+ROW: Dimensions | 119 x 48 x 40mm
+ROW: Operating Temperature | 0 ~ 40°C
+ROW: LCD
+ROW: Display Type | 21.5" TFT-LCD
+ROW: Max. Resolution | 1920 x 1080
+ROW: Max. Colors | 16.7M (8 bit/color)
+ROW: Luminance | 250 cd/m 2
+ROW: Viewing Angle | 178°(H), 178°( V)
+ROW: Led Backlight (Hours) | 40,000
+ROW: TOUCH SCREEN
+ROW: Type | P-CAP
+ROW: Touch Screen | True-flat 10 points
+ROW: SYSTEM
+ROW: PD10RI | Processor | Intel ® Celeron ® Processor N3160 (Quad Core, 2M Cache, up to 2.24GHz)
+ROW: Chipset | Integrated
+ROW: System Memory | DDR3L 1866MHz, 204-pin SO-DIMM x 2, Max. 8GB (Non-ECC)
+ROW: Ethernet | Realtek RTL8111G Giga LAN
+ROW: I/O Port | DC Jack x 1
+ROW: USB3.0 x 4
+ROW: RJ45 x 1
+ROW: VGA x 1
+ROW: HDMI x 1
+ROW: Line out x 1
+ROW: Mic-in x 1
+ROW: COM x 2 (RS232 / RS422 / RS485)
+ROW: Watchdog Timer | 1~255 steps by software program
+ROW: Storage Disk Drive | SATA 2.5” HDD / SSD bay x 1
+ROW: Expansion Slot | 1 x PCI Express Full-/Half-Mini Card slot
+ROW: 1 x PCI Express Half-Mini Card slot
+ROW: Stereo Speaker | 3W x 2
+ROW: OS Support | Windows ® 7 32/64bit, Windows ® 10 64bit, Linux (support by request)
+ROW: POWER REQUIREMENT
+ROW: Power Input | DC 8 ~ 24V
+ROW: Power Adapter | AC to DC,DC19V / 3.4A, 65W adaptor
+ROW: MECHANICAL
+ROW: Mounting | VESA 100/Stand
+ROW: Dimension | 520 x 315 x 42 (mm)
+ROW: Weight | 10kg (22.04 lb)
+ROW: ENVIRONMENTAL
+ROW: Operating Temperature | 0°C ~ 40°C (32°F ~ 104°F)
+ROW: Storage Temperature | -20°C ~ 60°C (-4°F ~ 140°F)
+ROW: Storage Humidity | 10% ~ 95% @40°C non-condensing
+ROW: Vibration Resistance | Operating Random vibration Test 5-500Hz, 0.3Grms@with HDD
+ROW: Shock Resistance | Operating 50 G peak (3 ms duration)
+ROW: EMC | CE, FCC Class A
+ROW: Front Panel Protection | IP6 Compliant
+Ordering Information
+ROW: System I/O
+ROW: SKU NAME | CPU | VGA | DP | HDMI | USB 3.0 / 2.0 | Line out / Mic-in | RS-232 | LAN | Wifi/BT | POWER
+ROW: D210-10RI | Celeron N3160 | 1 | 0 | 1 | 4 / 0 | 1 / 1 | 2 | 2 | optional | DC-in 8~24V(2.5mm/ID, 5.5mm/OD)
+Copyright © 2020 -
+Infopower Technologies Ltd.

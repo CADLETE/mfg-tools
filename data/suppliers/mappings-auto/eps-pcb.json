@@ -1,0 +1,152 @@
+{
+ "supplier": "eps-pcb",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 14 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Discover the future of electronics manufacturing with EPSCB Technologies!"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "ISO 9001",
+    "RoHS compliant process"
+   ],
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "We have been certified with ISO 9001:2015"
+    },
+    {
+     "src": "about-us",
+     "quote": "The facilities like PISM, SMOBC, ROHs, ENIG GOLD, HAL & BBT(electrical testing) on substrate of Glass"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "our-facilities",
+     "quote": "ROW: 2. | TYPES OF PCB | 1TO 6 LAYERS"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-002",
+   "value": 6,
+   "evidence": [
+    {
+     "src": "our-facilities",
+     "quote": "ROW: 2. | TYPES OF PCB | 1TO 6 LAYERS"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Aluminium metal core PCB (MCPCB)"
+   ],
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "& BBT(electrical testing) on substrate of Glass Epoxy FR4 / CEM1 & MCPCB in thickness ranging from 0.2mm to 3.2mm."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-015",
+   "value": 0.2,
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "of Glass Epoxy FR4 / CEM1 & MCPCB in thickness ranging from 0.2mm to 3.2mm."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-016",
+   "value": 3.2,
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "of Glass Epoxy FR4 / CEM1 & MCPCB in thickness ranging from 0.2mm to 3.2mm."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-017",
+   "selected": [
+    "3.2 mm"
+   ],
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "of Glass Epoxy FR4 / CEM1 & MCPCB in thickness ranging from 0.2mm to 3.2mm."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "HASL / leaded",
+    "HASL / lead-free",
+    "ENIG (immersion gold)"
+   ],
+   "evidence": [
+    {
+     "src": "our-facilities",
+     "quote": "ROW: 13. | SURFACE FINISHES | HASL, SMOBC, GOLD PLATING, NICKEL PLATING, CONDUCTIVE CARBON"
+    },
+    {
+     "src": "about-us",
+     "quote": "The facilities like PISM, SMOBC, ROHs, ENIG GOLD, HAL & BBT(electrical testing) on substrate of Glass Epoxy FR4"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-090",
+   "selected": [
+    "100% electrical test (flying probe or fixture)",
+    "UL 94V-0 flame rating"
+   ],
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "The facilities like PISM, SMOBC, ROHs, ENIG GOLD, HAL & BBT(electrical testing) on substrate of Glass Epoxy FR4 / CEM1 & MCPCB in thickness"
+    },
+    {
+     "src": "our-facilities",
+     "quote": "ROW: 12. | FLAMMABILITY | 94V-0"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

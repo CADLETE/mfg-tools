@@ -1,0 +1,197 @@
+{
+ "supplier": {
+  "id": "r-v-circuits",
+  "name": "R V Circuits",
+  "basis": "extracted",
+  "website": "https://rvcircuits.in",
+  "comment": null,
+  "sources": {
+   "about-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cb26a8fdf607e4d9450a5fe29ce136a378506ff105667a61f01c6d5f98ed9f9a",
+    "status": 200,
+    "textLines": 63,
+    "url": "https://rvcircuits.in/about.html"
+   },
+   "contact-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6d188e2d2ccec99ef67890a7819eca6f5341e2b333c13979c3d491fd93fcd3be",
+    "status": 200,
+    "textLines": 32,
+    "url": "https://rvcircuits.in/contact.html"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9a21b6b094114dfa31b05d8f1e1115e29f96a5af2027e2cb5bbf78c8b36d766e",
+    "status": 200,
+    "textLines": 82,
+    "url": "https://rvcircuits.in"
+   },
+   "services-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "238b13bc262efdf30826f5411506b881b5ee152a470dbe04ca46c442b806dad5",
+    "status": 200,
+    "textLines": 139,
+    "url": "https://rvcircuits.in/services.html"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-002": [
+   "SMT single-sided",
+   "SMT double-sided",
+   "Mixed SMT + THT"
+  ],
+  "ASM-029": [
+   "Lead-free process (SAC305 or similar)"
+  ],
+  "ASM-032": [
+   "Conformal coating"
+  ],
+  "CO-004": 1985,
+  "CO-021": [
+   "RoHS compliant process"
+  ],
+  "FAB-001": 1,
+  "FAB-002": 40,
+  "FAB-005": [
+   "Aluminium metal core PCB (MCPCB)",
+   "Polyimide flex PCB"
+  ],
+  "FAB-055": [
+   "HASL / lead-free",
+   "ENIG (immersion gold)",
+   "OSP"
+  ],
+  "FAB-082": [
+   "V-score (V-cut) offered"
+  ]
+ },
+ "detail": {
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services-html",
+     "quote": "ROW: Assembly Types: | Surface mount Thro-hole Mixed technology (SMD & Thru-hole) Single or double sided"
+    },
+    {
+     "src": "services-html",
+     "quote": "Surface mount Thro-hole Mixed technology (SMD & Thru-hole) Single or double sided placement Conformal coating Shield cover assembly for EMI emission"
+    },
+    {
+     "src": "services-html",
+     "quote": "ROW: Assembly Types: | Surface mount Thro-hole Mixed technology (SMD & Thru-hole) Single or double sided placement Conformal coating"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-029": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services-html",
+     "quote": "ROW: Solder Type: | Lead , ENIG & Lead-free - RoHS"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services-html",
+     "quote": "Mixed technology (SMD & Thru-hole) Single or double sided placement Conformal coating Shield cover assembly for EMI emission control"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-html",
+     "quote": "Established in the year 1985, We are known as a distinctive manufacturer and supplier of quality"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "We are the leading RoHs Lead-Free Printed Circuit Board Manufacturer ."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services-html",
+     "quote": "Unlike single sided PCBs, double sided PCBs can mount the conductive copper and"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services-html",
+     "quote": "holes and there can be more layers as we have witnessed up to 40 layers."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Metalcore PCB"
+    },
+    {
+     "src": "services-html",
+     "quote": "be panelized Max board size: 200x400 mm Board Type: Rigid PCBs, Flexible PCBs,Metal core PCBs Surface finish: lead/lead-free HASL, ENIG,"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services-html",
+     "quote": "Type: Rigid PCBs, Flexible PCBs,Metal core PCBs Surface finish: lead/lead-free HASL, ENIG, Silver,OSP"
+    },
+    {
+     "src": "services-html",
+     "quote": "Immersion Gold, HASL,ROHS"
+    },
+    {
+     "src": "services-html",
+     "quote": "core PCBs Surface finish: lead/lead-free HASL, ENIG, Silver,OSP"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-082": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services-html",
+     "quote": "Routing, punching, V-Cut"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

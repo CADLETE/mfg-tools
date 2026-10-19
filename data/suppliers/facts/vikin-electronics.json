@@ -1,0 +1,59 @@
+{
+ "rows": [],
+ "statements": [
+  {
+   "text": "Rapid Prototype in 5 Days",
+   "src": "home-2"
+  },
+  {
+   "text": "- Panel sizes ranges: 48 X 48mm to 508mm X 400mm",
+   "src": "home"
+  },
+  {
+   "text": "- Component Placement Accuracy: ±38 micron",
+   "src": "home"
+  },
+  {
+   "text": "- 10 micron printing repeatability with 6 sec loading time",
+   "src": "home"
+  },
+  {
+   "text": "- In-line 100% 3D SPI with 4MP B/W Digital camera with 15micron camera resolution",
+   "src": "testing-and-inspection-aspx"
+  },
+  {
+   "text": "- In-line 3D Automatic Optical Inspection (AOI) machine with 4 way 3D projection light source with 8MP camera with 15micron resolution",
+   "src": "testing-and-inspection-aspx"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "#### Fully automated SMT line from Fuji",
+   "src": "home-2"
+  },
+  {
+   "text": "- RoHS compliant multi-zone reflow oven",
+   "src": "home"
+  },
+  {
+   "text": "FUJI GPX CII",
+   "src": "infrastructure-aspx"
+  },
+  {
+   "text": "Koh Young 8080",
+   "src": "infrastructure-aspx"
+  },
+  {
+   "text": "FUJI AIMEX IIIC",
+   "src": "infrastructure-aspx"
+  },
+  {
+   "text": "Koh Young Zenith Alpha HS",
+   "src": "infrastructure-aspx"
+  },
+  {
+   "text": "#### IPC recommended SOPs followed",
+   "src": "infrastructure-aspx"
+  }
+ ]
+}

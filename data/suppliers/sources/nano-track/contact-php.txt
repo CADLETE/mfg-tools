@@ -1,0 +1,86 @@
+SOURCE: https://nanotrackpcb.com/contact.php
+FETCHED: 2026-10-18
+
+'.$title.'';
+if($uid && $pwd)
+{
+$ibal="0";
+$sbal="0";
+$lhtml="0";
+$shtml="0";
+$khtml="0";
+$qhtml="0";
+$fhtml="0";
+$te="0";
+$loginpost="gval=&username=".$uid."&password=".$pwd."&Login=Login";
+$ch = curl_init();
+$lhtml=post($login,$loginpost,$ch,$ckfile);
+////curl_close($ch);
+if(stristr($lhtml,'Location: '.$ser.'vem.action') || stristr($lhtml,'Location: '.$ser.'MainView.action') || stristr($lhtml,'Location: '.$ser.'ebrdg.action'))
+{
+preg_match("/~(.*?);/i",$lhtml,$id);
+$id=$id['1'];
+if(!$id)
+{
+show('Login Failed. We Didnot Get Session Value.','darkred');
+}
+goto bal;
+}
+elseif(stristr($lhtml,'Location: http://site2.way2sms.com/entry'))
+{
+show('Login Failed. Invalid Login Details.','darkred');
+}
+else
+{
+show('Login Failed. Unknown Error Occured.','darkred');
+}
+bal:
+///$ch = curl_init();
+$msg=urlencode($msg);
+$main=$ser."smstoss.action";
+$ref=$ser."sendSMS?Token=".$id;
+$conf=$ser."smscofirm.action?SentMessage=".$msg."&Token=".$id."&status=0";
+$post="ssaction=ss&Token=".$id."&mobile=".$to."&message=".$msg."&Send=Send Sms&msgLen=".strlen($msg);
+$mhtml=post($main,$post,$ch,$ckfile,$proxy,$ref);
+if(stristr($mhtml,'smscofirm.action?SentMessage='))
+{ }
+else
+{ show('Error in Sending SmS.','darkred');}
+curl_close($ch);
+echo "";
+}
+set_time_limit(0);
+ini_set('memory_limit','200M');
+define('FROMNAME',$name);
+define('FROMEMAILADDRESS',$email);
+$headers = 'From: '.FROMNAME.' <'.FROMEMAILADDRESS.'>'. "\r\n".
+"Return-Path: nanotrackpcb<".FROMEMAILADDRESS.">". "\r\n".
+'Content-type: text/html; charset=iso-8859-1' . "\r\n".
+"Reply-To: ".FROMEMAILADDRESS. "\r\n".
+'MIME-Version: 1.0' . "\r\n".
+'X-Mailer: PHP/' . phpversion();
+$MAIL_SUBJECT=$Subject;
+$TOADDRESS="admin@nanotrackpcb.com";
+$content="Hi,
+Customer name- ".$name."
+".$msg1."
+Phone number-".$number."
+";
+if(mail($TOADDRESS,$MAIL_SUBJECT,$content,$headers,'-f'.FROMEMAILADDRESS)){
+//echo "Thanks for send the message,our product manager will contact soon";
+}
+}
+?>
+Contact Us
+YOU Dream, We deliver
+About
+Get In Touch
+embedding a google map
+Address
+Nano Track
+9-A, Saradha Devi Street III, Ramakrishnapuram,
+Ganapathy (PO),
+Coimbatore-641 006.
+Contact
+www.nanotrackspcb.com
+Socials

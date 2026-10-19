@@ -1,0 +1,285 @@
+{
+ "supplier": "glonix-electronics",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 12 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "Product Development and Electronic Manufacturing Services (EMS)."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "Through-hole (THT) assembly",
+    "Mixed SMT + THT"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "High-precision SMT and THT PCB assembly with support for prototypes to high-volume"
+    },
+    {
+     "src": "home",
+     "quote": "High-precision SMT and THT PCB assembly with support for prototypes to high-volume production."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "Box build / enclosure and cable harness integration"
+   ],
+   "evidence": [
+    {
+     "src": "product-development",
+     "quote": "Enclosure & System Integration"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "RoHS compliant process",
+    "REACH compliant"
+   ],
+   "evidence": [
+    {
+     "src": "component-procurement",
+     "quote": "parts to advanced ICs, we ensure authentic, cost-effective, and RoHS-compliant components delivered on time."
+    },
+    {
+     "src": "features",
+     "quote": "♻️ RoHS/REACH Compliance"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-002",
+   "value": 24,
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "– Single, Double, and Multilayer PCBs (up to 24 Layers)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Rogers / PTFE high-frequency laminates",
+    "Aluminium metal core PCB (MCPCB)",
+    "Polyimide flex PCB",
+    "Rigid-flex PCB"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "– FR4, Aluminum (MCPCB), Rogers, Polyimide, Flex & Rigid-Flex."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-020",
+   "selected": [
+    "1 oz",
+    "3 oz"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "– Track/Spacing: 4/4 mil, Min hole size: 0.2 mm, Copper thickness: 1oz–3oz."
+    },
+    {
+     "src": "pcb-fabrication",
+     "quote": "Track/Spacing: 4/4 mil, Min hole size: 0.2 mm, Copper thickness: 1oz–3oz."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-022",
+   "value": 3.0,
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "Track/Spacing: 4/4 mil, Min hole size: 0.2 mm, Copper thickness: 1oz–3oz."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-024",
+   "selected": [
+    "Controlled impedance",
+    "Gold fingers",
+    "Plated edges"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-design",
+     "quote": "– Controlled impedance, signal integrity optimization."
+    },
+    {
+     "src": "pcb-fabrication",
+     "quote": "– Controlled impedance, gold fingers, edge plating, V-cut & slots."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-026",
+   "value": 0.102,
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "– Track/Spacing: 4/4 mil, Min hole size: 0.2 mm, Copper thickness: 1oz–3oz."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-027",
+   "value": 0.102,
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "– Track/Spacing: 4/4 mil, Min hole size: 0.2 mm, Copper thickness: 1oz–3oz."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-034",
+   "value": 0.2,
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "– Track/Spacing: 4/4 mil, Min hole size: 0.2 mm, Copper thickness: 1oz–3oz."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "HASL / lead-free",
+    "ENIG (immersion gold)",
+    "OSP",
+    "Immersion silver",
+    "Hard gold (edge connectors)"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "– HASL, Lead-Free HASL, ENIG, OSP, Immersion Silver."
+    },
+    {
+     "src": "pcb-fabrication",
+     "quote": "– Controlled impedance, gold fingers, edge plating, V-cut & slots."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-082",
+   "selected": [
+    "V-score (V-cut) offered"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "– Controlled impedance, gold fingers, edge plating, V-cut & slots."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-090",
+   "selected": [
+    "100% electrical test (flying probe or fixture)"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "✅ Strict quality control with electrical testing & inspection."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Solder paste inspection (SPI)",
+    "Automated optical inspection (AOI)",
+    "Functional test (FCT)"
+   ],
+   "evidence": [
+    {
+     "src": "firmware-development",
+     "quote": "– I²C, SPI, UART, CAN, USB, Ethernet, Bluetooth, WiFi."
+    },
+    {
+     "src": "features",
+     "quote": "AOI, functional testing, and manual QC"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-003",
+   "selected": [
+    "Serial number traceability for every board"
+   ],
+   "evidence": [
+    {
+     "src": "component-procurement",
+     "quote": "✅ 100% traceable sourcing from verified suppliers."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-001",
+   "selected": [
+    "Global distributor sourcing"
+   ],
+   "evidence": [
+    {
+     "src": "features",
+     "quote": "🌍 Global Sourcing Network"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

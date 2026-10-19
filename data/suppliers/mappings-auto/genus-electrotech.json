@@ -1,0 +1,130 @@
+{
+ "supplier": "genus-electrotech",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 26 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "about-us-i",
+     "quote": "The only EMS company in West India, boasting a"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "Wave soldering"
+   ],
+   "evidence": [
+    {
+     "src": "about-us-i",
+     "quote": "Bare Board PCB, SMT, MI Lines, Injection Molding, LCM Lines, to Final Assembly"
+    },
+    {
+     "src": "smt-mi",
+     "quote": "Wave Soldering Machine – From OLS, WS-350TOP-LF."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-015",
+   "value": "0402",
+   "evidence": [
+    {
+     "src": "smt-mi",
+     "quote": "are capable of handling very small SMD jobs having package size of 0402 etc."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-004",
+   "value": 1994,
+   "evidence": [
+    {
+     "src": "home-page-backup-b",
+     "quote": "1500+ Emplyess Since 1994"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "ISO 9001",
+    "ISO 14001 (environment)"
+   ],
+   "evidence": [
+    {
+     "src": "about-us-i",
+     "quote": "ISO 9001:2015, ISO 14001:2015, and ISO 45001:2018."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 2,
+   "evidence": [
+    {
+     "src": "home-page-backup-b",
+     "quote": "Our PCB plant team has established a new record of manufacturing double sided PCB’s in one single day."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Aluminium metal core PCB (MCPCB)"
+   ],
+   "evidence": [
+    {
+     "src": "home-page-backup-b",
+     "quote": "plant with manufacturing Capacity 15k sqm double side 3k single side/MCPCB."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Automated optical inspection (AOI)"
+   ],
+   "evidence": [
+    {
+     "src": "home-page-backup-b",
+     "quote": "AOI for better inspection system and Provision to run all Pick & Place"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-003",
+   "selected": [
+    "Serial number traceability for every board"
+   ],
+   "evidence": [
+    {
+     "src": "smt-mi",
+     "quote": "With scrutinized systems for batch production and component traceability, In-Line set-up for high volume Automotive and Industrial jobs."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

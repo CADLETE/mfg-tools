@@ -1,0 +1,233 @@
+{
+ "supplier": "shogini-technoarts",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 18 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "CO-004",
+   "value": 1979,
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "Shaping the blueprint of PCB innovation since 1979."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "ISO 9001",
+    "REACH compliant"
+   ],
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "Circuit Board manufacturing facility in Pune, India, backed by ISO 9001-2015 certification and UL approval, along with an LCSO Approval"
+    },
+    {
+     "src": "about-us",
+     "quote": "in Pune, and sales executives spread across India enable us to reach and serve our diverse clientele across India effectively."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "to create PCBs for diverse applications and industries, from simple single-layer boards to complex multi-layered designs."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-002",
+   "value": 10,
+   "evidence": [
+    {
+     "src": "product-multilayer-pcbs",
+     "quote": "ROW: Layer Count | Up to 10 Layers"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Aluminium metal core PCB (MCPCB)",
+    "Polyimide flex PCB"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "of various types, including single and double-sided, multilayer, metal-clad, and flex boards, each suited to multiple applications."
+    },
+    {
+     "src": "home",
+     "quote": "including single and double-sided, multilayer, metal-clad, and flex boards, each suited to multiple applications."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-009",
+   "value": 1000.0,
+   "evidence": [
+    {
+     "src": "product-flexible-pcbs",
+     "quote": "ROW: Maximum Board Size | 300 x 1000 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-010",
+   "value": 300.0,
+   "evidence": [
+    {
+     "src": "product-flexible-pcbs",
+     "quote": "ROW: Maximum Board Size | 300 x 1000 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-015",
+   "value": 0.2,
+   "evidence": [
+    {
+     "src": "product-metal-clad-pcbs",
+     "quote": "ROW: PCB with Thickness | 0.2 to 2.0 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-016",
+   "value": 2.0,
+   "evidence": [
+    {
+     "src": "product-metal-clad-pcbs",
+     "quote": "ROW: PCB with Thickness | 0.2 to 2.0 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-017",
+   "selected": [
+    "2.0 mm",
+    "3.2 mm"
+   ],
+   "evidence": [
+    {
+     "src": "product-metal-clad-pcbs",
+     "quote": "ROW: PCB with Thickness | 0.2 to 2.0 mm"
+    },
+    {
+     "src": "product-multilayer-pcbs",
+     "quote": "ROW: PCB Thickness | 0.4 to 3.2 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-024",
+   "selected": [
+    "Controlled impedance"
+   ],
+   "evidence": [
+    {
+     "src": "infrastructure",
+     "quote": "Impedance Control Testing Machine"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-034",
+   "value": 0.4,
+   "evidence": [
+    {
+     "src": "product-flexible-pcbs",
+     "quote": "ROW: Minimum Drill | 0.4 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-039",
+   "value": 5.0,
+   "evidence": [
+    {
+     "src": "product-multilayer-pcbs",
+     "quote": "ROW: Aspect Ratio | 5:1"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-050",
+   "selected": [
+    "Buried vias"
+   ],
+   "evidence": [
+    {
+     "src": "product-multilayer-pcbs",
+     "quote": "ROW: Via Holes | Blind / Buried / Through"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "ENIG (immersion gold)",
+    "OSP",
+    "Hard gold (edge connectors)"
+   ],
+   "evidence": [
+    {
+     "src": "product-flexible-pcbs",
+     "quote": "ROW: Finish | PCBs with ENIG, OSP"
+    },
+    {
+     "src": "product-flexible-pcbs",
+     "quote": "ROW: Selective Hard Gold Plating |"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-090",
+   "selected": [
+    "100% electrical test (flying probe or fixture)"
+   ],
+   "evidence": [
+    {
+     "src": "product-flexible-pcbs",
+     "quote": "ROW: Electrical Testing | 250 V"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

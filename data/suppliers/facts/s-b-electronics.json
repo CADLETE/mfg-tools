@@ -1,0 +1,946 @@
+{
+ "rows": [
+  {
+   "label": "Added flexible PCB fabrication",
+   "value": "serving the wearables and medical segments — along with high-Tg FR-4 (Tg 170 °C) for automotive and power electronics.",
+   "src": "about-us",
+   "line": "Added flexible PCB fabrication — serving the wearables and medical segments — along with high-Tg FR-4 (Tg 170 °C) for automotive and power electronics."
+  },
+  {
+   "label": "Our engineering team is reachable directly",
+   "value": "no call centres, no ticket queues. We respond to DFM questions, material queries, and order updates through the same team that builds your boards.",
+   "src": "about-us",
+   "line": "Our engineering team is reachable directly — no call centres, no ticket queues. We respond to DFM questions, material queries, and order updates through the same team that builds your boards."
+  },
+  {
+   "label": "Authorised distributors only",
+   "value": "certificates of conformance available",
+   "src": "products-component-sourcing",
+   "line": "Authorised distributors only — certificates of conformance available"
+  },
+  {
+   "label": "Component delivery timed to your fab completion",
+   "value": "no waiting for parts when boards are ready. Integrated with our assembly scheduling.",
+   "src": "products-component-sourcing",
+   "line": "Component delivery timed to your fab completion — no waiting for parts when boards are ready. Integrated with our assembly scheduling."
+  },
+  {
+   "label": "Base Material",
+   "value": "FR-4 (Tg 150°C / Tg 170°C), CEM-3",
+   "src": "products-double-sided-pth-non-pth",
+   "line": "ROW: Base Material | FR-4 (Tg 150°C / Tg 170°C), CEM-3"
+  },
+  {
+   "label": "Copper Layers",
+   "value": "2 (top + bottom)",
+   "src": "products-double-sided-pth-non-pth",
+   "line": "ROW: Copper Layers | 2 (top + bottom)"
+  },
+  {
+   "label": "Hole Plating",
+   "value": "Yes — copper electroplated | No — bare hole wall",
+   "src": "products-double-sided-pth-non-pth",
+   "line": "ROW: Hole Plating | Yes — copper electroplated | No — bare hole wall"
+  },
+  {
+   "label": "Inter-layer Connection",
+   "value": "Yes — vias & through-hole pads | No",
+   "src": "products-double-sided-pth-non-pth",
+   "line": "ROW: Inter-layer Connection | Yes — vias & through-hole pads | No"
+  },
+  {
+   "label": "Min. Drill Diameter",
+   "value": "0.3 mm | 0.6 mm",
+   "src": "products-double-sided-pth-non-pth",
+   "line": "ROW: Min. Drill Diameter | 0.3 mm | 0.6 mm"
+  },
+  {
+   "label": "Board Thickness",
+   "value": "0.4 mm to 3.2 mm; 1.6 mm most common",
+   "src": "products-double-sided-pth-non-pth",
+   "line": "ROW: Board Thickness | 0.4 mm to 3.2 mm; 1.6 mm most common"
+  },
+  {
+   "label": "Copper Weight",
+   "value": "1 oz (35 µm) standard; 2 oz (70 µm) available",
+   "src": "products-double-sided-pth-non-pth",
+   "line": "ROW: Copper Weight | 1 oz (35 µm) standard; 2 oz (70 µm) available"
+  },
+  {
+   "label": "Min. Trace Width / Space",
+   "value": "6 mil / 6 mil (0.15 mm / 0.15 mm)",
+   "src": "products-double-sided-pth-non-pth",
+   "line": "ROW: Min. Trace Width / Space | 6 mil / 6 mil (0.15 mm / 0.15 mm)"
+  },
+  {
+   "label": "Surface Finishes",
+   "value": "HASL, Lead-Free HASL, ENIG, OSP",
+   "src": "products-double-sided-pth-non-pth",
+   "line": "ROW: Surface Finishes | HASL, Lead-Free HASL, ENIG, OSP"
+  },
+  {
+   "label": "Solder Mask",
+   "value": "LPI both sides; Green, Red, Blue, Black, White, Yellow",
+   "src": "products-double-sided-pth-non-pth",
+   "line": "ROW: Solder Mask | LPI both sides; Green, Red, Blue, Black, White, Yellow"
+  },
+  {
+   "label": "Electrical Testing",
+   "value": "100% continuity and isolation E-test on every board",
+   "src": "products-double-sided-pth-non-pth",
+   "line": "ROW: Electrical Testing | 100% continuity and isolation E-test on every board"
+  },
+  {
+   "label": "Multilayer PCB Manufacturer India",
+   "value": "4 to 12 Layer | S.B. Electronics Gandhinagar",
+   "src": "products-multilayer-pcb",
+   "line": "Multilayer PCB Manufacturer India – 4 to 12 Layer | S.B. Electronics Gandhinagar"
+  },
+  {
+   "label": "Layer Count",
+   "value": "4 to 12 layers standard; higher layer counts on request",
+   "src": "products-multilayer-pcb",
+   "line": "ROW: Layer Count | 4 to 12 layers standard; higher layer counts on request"
+  },
+  {
+   "label": "Base Material",
+   "value": "FR-4 Tg 150°C / Tg 170°C; Rogers laminates for RF on request",
+   "src": "products-multilayer-pcb",
+   "line": "ROW: Base Material | FR-4 Tg 150°C / Tg 170°C; Rogers laminates for RF on request"
+  },
+  {
+   "label": "Board Thickness",
+   "value": "0.6 mm to 3.2 mm; 1.6 mm most common; custom available",
+   "src": "products-multilayer-pcb",
+   "line": "ROW: Board Thickness | 0.6 mm to 3.2 mm; 1.6 mm most common; custom available"
+  },
+  {
+   "label": "Copper Weight (outer)",
+   "value": "1 oz (35 µm) standard; 2 oz (70 µm) available",
+   "src": "products-multilayer-pcb",
+   "line": "ROW: Copper Weight (outer) | 1 oz (35 µm) standard; 2 oz (70 µm) available"
+  },
+  {
+   "label": "Copper Weight (inner)",
+   "value": "½ oz (17.5 µm) or 1 oz (35 µm)",
+   "src": "products-multilayer-pcb",
+   "line": "ROW: Copper Weight (inner) | ½ oz (17.5 µm) or 1 oz (35 µm)"
+  },
+  {
+   "label": "Min. Trace Width / Space",
+   "value": "4 mil / 4 mil outer layers; 5 mil / 5 mil inner layers (standard)",
+   "src": "products-multilayer-pcb",
+   "line": "ROW: Min. Trace Width / Space | 4 mil / 4 mil outer layers; 5 mil / 5 mil inner layers (standard)"
+  },
+  {
+   "label": "Min. Drill Diameter",
+   "value": "0.3 mm PTH (mechanical); 0.1 mm laser micro-via on request",
+   "src": "products-multilayer-pcb",
+   "line": "ROW: Min. Drill Diameter | 0.3 mm PTH (mechanical); 0.1 mm laser micro-via on request"
+  },
+  {
+   "label": "Impedance Control",
+   "value": "Single-ended 50Ω / 75Ω; differential 90Ω / 100Ω; ±10% tolerance standard",
+   "src": "products-multilayer-pcb",
+   "line": "ROW: Impedance Control | Single-ended 50Ω / 75Ω; differential 90Ω / 100Ω; ±10% tolerance standard"
+  },
+  {
+   "label": "Outline Tolerance",
+   "value": "±0.15 mm (CNC routed); ±0.2 mm (V-scored panels)",
+   "src": "products-multilayer-pcb",
+   "line": "ROW: Outline Tolerance | ±0.15 mm (CNC routed); ±0.2 mm (V-scored panels)"
+  },
+  {
+   "label": "Electrical Testing",
+   "value": "100% continuity and isolation E-test; AOI on inner layers during lamination",
+   "src": "products-multilayer-pcb",
+   "line": "ROW: Electrical Testing | 100% continuity and isolation E-test; AOI on inner layers during lamination"
+  },
+  {
+   "label": "Authentic parts",
+   "value": "no counterfeit or grey-market components",
+   "src": "products-pcb-assembly",
+   "line": "Authentic parts — no counterfeit or grey-market components"
+  },
+  {
+   "label": "Surface-mount technology",
+   "value": "components placed directly on board pads and reflowed. Supports 0201 passives, QFP, SOIC, BGA, and fine-pitch ICs up to 0.4 mm pitch.",
+   "src": "products-pcb-assembly",
+   "line": "Surface-mount technology — components placed directly on board pads and reflowed. Supports 0201 passives, QFP, SOIC, BGA, and fine-pitch ICs up to 0.4 mm pitch."
+  },
+  {
+   "label": "Assembly Types",
+   "value": "SMT, Through-hole (THT), Mixed SMT+THT",
+   "src": "products-pcb-assembly",
+   "line": "ROW: Assembly Types | SMT, Through-hole (THT), Mixed SMT+THT"
+  },
+  {
+   "label": "IPC Standard",
+   "value": "IPC Class 2 (commercial) and IPC Class 3 (high-reliability)",
+   "src": "products-pcb-assembly",
+   "line": "ROW: IPC Standard | IPC Class 2 (commercial) and IPC Class 3 (high-reliability)"
+  },
+  {
+   "label": "Min. SMT Component",
+   "value": "0201 (imperial) passives; 0.4 mm BGA ball pitch",
+   "src": "products-pcb-assembly",
+   "line": "ROW: Min. SMT Component | 0201 (imperial) passives; 0.4 mm BGA ball pitch"
+  },
+  {
+   "label": "Max. Board Size",
+   "value": "510 × 460 mm",
+   "src": "products-pcb-assembly",
+   "line": "ROW: Max. Board Size | 510 × 460 mm"
+  },
+  {
+   "label": "Min. Board Size",
+   "value": "50 × 50 mm",
+   "src": "products-pcb-assembly",
+   "line": "ROW: Min. Board Size | 50 × 50 mm"
+  },
+  {
+   "label": "Reflow Oven",
+   "value": "8-zone lead-free reflow; lead profiles on request",
+   "src": "products-pcb-assembly",
+   "line": "ROW: Reflow Oven | 8-zone lead-free reflow; lead profiles on request"
+  },
+  {
+   "label": "Solder Paste",
+   "value": "Lead-free SAC305 (standard); leaded Sn63/Pb37 available",
+   "src": "products-pcb-assembly",
+   "line": "ROW: Solder Paste | Lead-free SAC305 (standard); leaded Sn63/Pb37 available"
+  },
+  {
+   "label": "Component Supply",
+   "value": "Full turnkey (we source) or consigned (customer-supplied)",
+   "src": "products-pcb-assembly",
+   "line": "ROW: Component Supply | Full turnkey (we source) or consigned (customer-supplied)"
+  },
+  {
+   "label": "Component Policy",
+   "value": "Authorised distribution only — no grey-market or counterfeit parts",
+   "src": "products-pcb-assembly",
+   "line": "ROW: Component Policy | Authorised distribution only — no grey-market or counterfeit parts"
+  },
+  {
+   "label": "Inspection",
+   "value": "Visual inspection, AOI, in-circuit electrical test",
+   "src": "products-pcb-assembly",
+   "line": "ROW: Inspection | Visual inspection, AOI, in-circuit electrical test"
+  },
+  {
+   "label": "Functional Test",
+   "value": "Available on request — requires test fixture or customer-supplied test procedure",
+   "src": "products-pcb-assembly",
+   "line": "ROW: Functional Test | Available on request — requires test fixture or customer-supplied test procedure"
+  },
+  {
+   "label": "Files Required",
+   "value": "Gerber/ODB++, BOM (XLS/CSV), Centroid/CPL file, Assembly drawings",
+   "src": "products-pcb-assembly",
+   "line": "ROW: Files Required | Gerber/ODB++, BOM (XLS/CSV), Centroid/CPL file, Assembly drawings"
+  },
+  {
+   "label": "Sourced only through authorised distributors",
+   "value": "certificates of conformance available.",
+   "src": "products-pcb-assembly",
+   "line": "Sourced only through authorised distributors — certificates of conformance available."
+  },
+  {
+   "label": "Assembly and fab under one roof",
+   "value": "no misalignment between board and assembly specs.",
+   "src": "products-pcb-assembly",
+   "line": "Assembly and fab under one roof — no misalignment between board and assembly specs."
+  },
+  {
+   "label": "Gandhinagar factory",
+   "value": "faster delivery within India, direct communication, no import delays.",
+   "src": "products-pcb-assembly",
+   "line": "Gandhinagar factory — faster delivery within India, direct communication, no import delays."
+  },
+  {
+   "label": "Single-sided to multilayer",
+   "value": "high-grade FR-4 with Tg 150 °C / 170 °C options.",
+   "src": "products-pcb-fabrication",
+   "line": "Single-sided to multilayer — high-grade FR-4 with Tg 150 °C / 170 °C options."
+  },
+  {
+   "label": "Minimum order",
+   "value": "no MOQ",
+   "src": "products-pcb-fabrication",
+   "line": "Minimum order — no MOQ"
+  },
+  {
+   "label": "Layer Count",
+   "value": "1 to 12 layers (standard); higher layer counts on request",
+   "src": "products-pcb-fabrication",
+   "line": "ROW: Layer Count | 1 to 12 layers (standard); higher layer counts on request"
+  },
+  {
+   "label": "Base Materials",
+   "value": "FR-4 (Tg 150°C / Tg 170°C), FR-2, CEM-1, CEM-3, Polyimide (Flex)",
+   "src": "products-pcb-fabrication",
+   "line": "ROW: Base Materials | FR-4 (Tg 150°C / Tg 170°C), FR-2, CEM-1, CEM-3, Polyimide (Flex)"
+  },
+  {
+   "label": "Board Thickness",
+   "value": "0.4 mm to 3.2 mm (standard); 0.2 mm available for thin rigid designs",
+   "src": "products-pcb-fabrication",
+   "line": "ROW: Board Thickness | 0.4 mm to 3.2 mm (standard); 0.2 mm available for thin rigid designs"
+  },
+  {
+   "label": "Copper Weight",
+   "value": "1 oz (35 µm), 2 oz (70 µm) standard; heavier copper on request",
+   "src": "products-pcb-fabrication",
+   "line": "ROW: Copper Weight | 1 oz (35 µm), 2 oz (70 µm) standard; heavier copper on request"
+  },
+  {
+   "label": "Min. Trace Width / Space",
+   "value": "6 mil / 6 mil (standard); 4 mil / 4 mil (fine-line on request)",
+   "src": "products-pcb-fabrication",
+   "line": "ROW: Min. Trace Width / Space | 6 mil / 6 mil (standard); 4 mil / 4 mil (fine-line on request)"
+  },
+  {
+   "label": "Min. Drill Diameter",
+   "value": "0.3 mm mechanical; 0.2 mm available for fine-pitch designs",
+   "src": "products-pcb-fabrication",
+   "line": "ROW: Min. Drill Diameter | 0.3 mm mechanical; 0.2 mm available for fine-pitch designs"
+  },
+  {
+   "label": "Surface Finish",
+   "value": "HASL (leaded), HASL (lead-free), ENIG (Electroless Nickel Immersion Gold), OSP",
+   "src": "products-pcb-fabrication",
+   "line": "ROW: Surface Finish | HASL (leaded), HASL (lead-free), ENIG (Electroless Nickel Immersion Gold), OSP"
+  },
+  {
+   "label": "Solder Mask",
+   "value": "Green (standard), Red, Blue, Black, White, Yellow — both sides or single side",
+   "src": "products-pcb-fabrication",
+   "line": "ROW: Solder Mask | Green (standard), Red, Blue, Black, White, Yellow — both sides or single side"
+  },
+  {
+   "label": "Silkscreen",
+   "value": "White (standard), Yellow, Black — top side, bottom side, or both",
+   "src": "products-pcb-fabrication",
+   "line": "ROW: Silkscreen | White (standard), Yellow, Black — top side, bottom side, or both"
+  },
+  {
+   "label": "Board Outline Tolerance",
+   "value": "±0.15 mm (CNC routing); ±0.1 mm on request",
+   "src": "products-pcb-fabrication",
+   "line": "ROW: Board Outline Tolerance | ±0.15 mm (CNC routing); ±0.1 mm on request"
+  },
+  {
+   "label": "Impedance Control",
+   "value": "±10% tolerance; stack-up design support available",
+   "src": "products-pcb-fabrication",
+   "line": "ROW: Impedance Control | ±10% tolerance; stack-up design support available"
+  },
+  {
+   "label": "Board Size",
+   "value": "Min. 10 × 10 mm; Max. 500 × 600 mm (larger sizes on request)",
+   "src": "products-pcb-fabrication",
+   "line": "ROW: Board Size | Min. 10 × 10 mm; Max. 500 × 600 mm (larger sizes on request)"
+  },
+  {
+   "label": "Panelisation",
+   "value": "V-score, tab-routing, or combination; panel design support available",
+   "src": "products-pcb-fabrication",
+   "line": "ROW: Panelisation | V-score, tab-routing, or combination; panel design support available"
+  },
+  {
+   "label": "Quality Standard",
+   "value": "IPC Class 2 (standard), IPC Class 3 on request; ISO 9001:2015 certified facility",
+   "src": "products-pcb-fabrication",
+   "line": "ROW: Quality Standard | IPC Class 2 (standard), IPC Class 3 on request; ISO 9001:2015 certified facility"
+  },
+  {
+   "label": "FR-4",
+   "value": "Standard Tg (Tg 130–140°C)",
+   "src": "products-pcb-fabrication",
+   "line": "FR-4 — Standard Tg (Tg 130–140°C)"
+  },
+  {
+   "label": "FR-4",
+   "value": "Mid Tg (Tg 150°C class)",
+   "src": "products-pcb-fabrication",
+   "line": "FR-4 — Mid Tg (Tg 150°C class)"
+  },
+  {
+   "label": "FR-4",
+   "value": "High Tg (Tg 170°C class)",
+   "src": "products-pcb-fabrication",
+   "line": "FR-4 — High Tg (Tg 170°C class)"
+  },
+  {
+   "label": "Finish",
+   "value": "Best For | Shelf Life | Lead-Free | Notes",
+   "src": "products-pcb-fabrication",
+   "line": "ROW: Finish | Best For | Shelf Life | Lead-Free | Notes"
+  },
+  {
+   "label": "HASL",
+   "value": "Through-hole, wave solder | 12 months | No | Most cost-effective; uneven surface on fine-pitch pads",
+   "src": "products-pcb-fabrication",
+   "line": "ROW: HASL | Through-hole, wave solder | 12 months | No | Most cost-effective; uneven surface on fine-pitch pads"
+  },
+  {
+   "label": "Lead-Free HASL",
+   "value": "General SMT & THT | 12 months | Yes | RoHS compliant; good wettability; slightly uneven on QFP",
+   "src": "products-pcb-fabrication",
+   "line": "ROW: Lead-Free HASL | General SMT & THT | 12 months | Yes | RoHS compliant; good wettability; slightly uneven on QFP"
+  },
+  {
+   "label": "ENIG",
+   "value": "Fine-pitch SMD, BGA, RF | 12 months | Yes | Flat surface; excellent for fine-pitch; higher cost",
+   "src": "products-pcb-fabrication",
+   "line": "ROW: ENIG | Fine-pitch SMD, BGA, RF | 12 months | Yes | Flat surface; excellent for fine-pitch; higher cost"
+  },
+  {
+   "label": "OSP",
+   "value": "SMT reflow, short-run | 6 months | Yes | Flat, co-planar; not suitable for multiple reflow passes",
+   "src": "products-pcb-fabrication",
+   "line": "ROW: OSP | SMT reflow, short-run | 6 months | Yes | Flat, co-planar; not suitable for multiple reflow passes"
+  },
+  {
+   "label": "Minimum annular ring",
+   "value": "0.15 mm for drilled holes",
+   "src": "products-pcb-fabrication",
+   "line": "Minimum annular ring: 0.15 mm for drilled holes"
+  },
+  {
+   "label": "Copper-to-board-edge clearance",
+   "value": "≥ 0.3 mm",
+   "src": "products-pcb-fabrication",
+   "line": "Copper-to-board-edge clearance: ≥ 0.3 mm"
+  },
+  {
+   "label": "Solder mask expansion",
+   "value": "0.05–0.1 mm per side",
+   "src": "products-pcb-fabrication",
+   "line": "Solder mask expansion: 0.05–0.1 mm per side"
+  },
+  {
+   "label": "Text size",
+   "value": "minimum 0.8 mm height on silkscreen",
+   "src": "products-pcb-fabrication",
+   "line": "Text size: minimum 0.8 mm height on silkscreen"
+  },
+  {
+   "label": "Nickel stencil grown by electrodeposition",
+   "value": "ultra-smooth aperture walls for superior paste release, especially for micro-pitch BGA and ultra-fine apertures below 0.08 mm. Higher cost but maximum precision.",
+   "src": "products-pcb-stencil",
+   "line": "Nickel stencil grown by electrodeposition — ultra-smooth aperture walls for superior paste release, especially for micro-pitch BGA and ultra-fine apertures below 0.08 mm. Higher cost but maximum precision."
+  },
+  {
+   "label": "Material",
+   "value": "Stainless steel SUS304 (standard); Nickel (electroformed)",
+   "src": "products-pcb-stencil",
+   "line": "ROW: Material | Stainless steel SUS304 (standard); Nickel (electroformed)"
+  },
+  {
+   "label": "Thickness Options",
+   "value": "0.08 mm, 0.10 mm, 0.12 mm, 0.15 mm, 0.18 mm, 0.20 mm",
+   "src": "products-pcb-stencil",
+   "line": "ROW: Thickness Options | 0.08 mm, 0.10 mm, 0.12 mm, 0.15 mm, 0.18 mm, 0.20 mm"
+  },
+  {
+   "label": "Aperture Tolerance",
+   "value": "±0.01 mm (laser-cut); ±0.005 mm (electroformed)",
+   "src": "products-pcb-stencil",
+   "line": "ROW: Aperture Tolerance | ±0.01 mm (laser-cut); ±0.005 mm (electroformed)"
+  },
+  {
+   "label": "Min. Aperture Size",
+   "value": "0.08 mm (laser); 0.05 mm (electroformed)",
+   "src": "products-pcb-stencil",
+   "line": "ROW: Min. Aperture Size | 0.08 mm (laser); 0.05 mm (electroformed)"
+  },
+  {
+   "label": "Min. Pitch Support",
+   "value": "0.4 mm QFN / BGA; 0.5 mm QFP (laser-cut)",
+   "src": "products-pcb-stencil",
+   "line": "ROW: Min. Pitch Support | 0.4 mm QFN / BGA; 0.5 mm QFP (laser-cut)"
+  },
+  {
+   "label": "Stencil Types",
+   "value": "Framed, Frameless (foil), Stepped, Electroformed",
+   "src": "products-pcb-stencil",
+   "line": "ROW: Stencil Types | Framed, Frameless (foil), Stepped, Electroformed"
+  },
+  {
+   "label": "Frame Material",
+   "value": "Aluminium frame (standard sizes or custom)",
+   "src": "products-pcb-stencil",
+   "line": "ROW: Frame Material | Aluminium frame (standard sizes or custom)"
+  },
+  {
+   "label": "Max. Stencil Size",
+   "value": "Up to 750 × 750 mm (custom dimensions available)",
+   "src": "products-pcb-stencil",
+   "line": "ROW: Max. Stencil Size | Up to 750 × 750 mm (custom dimensions available)"
+  },
+  {
+   "label": "Aperture Wall Finish",
+   "value": "Laser-cut: standard; Electropolished finish on request for improved paste release",
+   "src": "products-pcb-stencil",
+   "line": "ROW: Aperture Wall Finish | Laser-cut: standard; Electropolished finish on request for improved paste release"
+  },
+  {
+   "label": "Accepted Files",
+   "value": "Gerber RS-274X (paste/cream layer), ODB++, DXF",
+   "src": "products-pcb-stencil",
+   "line": "ROW: Accepted Files | Gerber RS-274X (paste/cream layer), ODB++, DXF"
+  },
+  {
+   "label": "Base Materials",
+   "value": "FR-4 (Tg 150°C), FR-2, CEM-1, CEM-3",
+   "src": "products-single-sided-pcb",
+   "line": "ROW: Base Materials | FR-4 (Tg 150°C), FR-2, CEM-1, CEM-3"
+  },
+  {
+   "label": "Copper Layers",
+   "value": "1 (single sided)",
+   "src": "products-single-sided-pcb",
+   "line": "ROW: Copper Layers | 1 (single sided)"
+  },
+  {
+   "label": "Board Thickness",
+   "value": "0.4 mm to 3.2 mm standard; 1.6 mm most common",
+   "src": "products-single-sided-pcb",
+   "line": "ROW: Board Thickness | 0.4 mm to 3.2 mm standard; 1.6 mm most common"
+  },
+  {
+   "label": "Min. Drill Diameter",
+   "value": "0.6 mm (mechanical drilling)",
+   "src": "products-single-sided-pcb",
+   "line": "ROW: Min. Drill Diameter | 0.6 mm (mechanical drilling)"
+  },
+  {
+   "label": "Surface Finishes",
+   "value": "HASL, Lead-Free HASL, ENIG (gold), OSP",
+   "src": "products-single-sided-pcb",
+   "line": "ROW: Surface Finishes | HASL, Lead-Free HASL, ENIG (gold), OSP"
+  },
+  {
+   "label": "Solder Mask",
+   "value": "LPI (Liquid Photo-Imageable); Green, Red, Blue, Black, White, Yellow",
+   "src": "products-single-sided-pcb",
+   "line": "ROW: Solder Mask | LPI (Liquid Photo-Imageable); Green, Red, Blue, Black, White, Yellow"
+  },
+  {
+   "label": "Silkscreen",
+   "value": "White or Yellow; min. text height 0.8 mm",
+   "src": "products-single-sided-pcb",
+   "line": "ROW: Silkscreen | White or Yellow; min. text height 0.8 mm"
+  },
+  {
+   "label": "Max. Board Size",
+   "value": "Up to 500 × 500 mm (standard); larger on request",
+   "src": "products-single-sided-pcb",
+   "line": "ROW: Max. Board Size | Up to 500 × 500 mm (standard); larger on request"
+  },
+  {
+   "label": "Electrical Testing",
+   "value": "100% continuity and isolation test (E-test) on every board",
+   "src": "products-single-sided-pcb",
+   "line": "ROW: Electrical Testing | 100% continuity and isolation test (E-test) on every board"
+  },
+  {
+   "label": "Lead-free surface finishes",
+   "value": "ENIG, HASL (lead-free), and OSP available as standard options",
+   "src": "quality",
+   "line": "Lead-free surface finishes: ENIG, HASL (lead-free), and OSP available as standard options"
+  },
+  {
+   "label": "Clear deviation reporting",
+   "value": "no silent substitutions",
+   "src": "quality",
+   "line": "Clear deviation reporting — no silent substitutions"
+  },
+  {
+   "label": "Address",
+   "value": "Plot No. B-105, G.I.D.C. Electronics Estate, Sector-25, Gandhinagar-382024, Gujarat, India",
+   "src": "refund-cancellation-policy",
+   "line": "Address: Plot No. B-105, G.I.D.C. Electronics Estate, Sector-25, Gandhinagar-382024, Gujarat, India"
+  },
+  {
+   "label": "Response time",
+   "value": "24–48 hours.",
+   "src": "refund-cancellation-policy",
+   "line": "Response time: 24–48 hours."
+  }
+ ],
+ "statements": [
+  {
+   "text": "Single-sided to 12-layer multilayer and Flex PCBs. High-grade FR-4 with Tg 150 / 170 °C. HASL, ENIG, OSP finishes.",
+   "src": "about-us"
+  },
+  {
+   "text": "Whether you need a quick quote, have a technical question, or want to discuss a production run — our team is ready. We reply within 24 hours, every day of the year.",
+   "src": "contact-us"
+  },
+  {
+   "text": "365 days a year",
+   "src": "contact-us"
+  },
+  {
+   "text": "Replies within 24 hours · Quotes within 24 hours",
+   "src": "contact-us"
+  },
+  {
+   "text": "Fill in the form below and we'll get back to you within 24 hours.",
+   "src": "contact-us"
+  },
+  {
+   "text": "Thank you for reaching out. Our team will reply within 24 hours.",
+   "src": "contact-us"
+  },
+  {
+   "text": "Reply in 24 Hours",
+   "src": "contact-us"
+  },
+  {
+   "text": "Quote in 24 Hours",
+   "src": "contact-us"
+  },
+  {
+   "text": "365 Days Support",
+   "src": "contact-us"
+  },
+  {
+   "text": "We aim to respond to all emails within 24 hours, including weekends and holidays.",
+   "src": "contact-us"
+  },
+  {
+   "text": "Get an instant price from our online calculator, or send us your Gerber files for a custom quote — we'll turn it around within 24 hours.",
+   "src": "contact-us"
+  },
+  {
+   "text": "Tg 150 °C and Tg 170 °C",
+   "src": "home"
+  },
+  {
+   "text": "365 days 1-to-1 on-call support — replied within 5 minutes, quotes within 24 hours.",
+   "src": "home"
+  },
+  {
+   "text": "Get PCBs in as little as 24 hours! Accelerate your innovation with our express service.",
+   "src": "home"
+  },
+  {
+   "text": "Tg 150 °C / 170 °C",
+   "src": "home"
+  },
+  {
+   "text": "We typically reply within 2–4 hours",
+   "src": "login"
+  },
+  {
+   "text": "Copper traces on both sides with or without plated through-holes. FR-4 Tg 150 °C / 170 °C.",
+   "src": "products-double-sided-pth-non-pth"
+  },
+  {
+   "text": "FR-4 Tg 150 / 170 °C",
+   "src": "products-double-sided-pth-non-pth"
+  },
+  {
+   "text": "Min. Trace/Space 6/6 mil",
+   "src": "products-double-sided-pth-non-pth"
+  },
+  {
+   "text": "high-grade FR-4 with Tg 150 °C and Tg 170 °C",
+   "src": "products-double-sided-pth-non-pth"
+  },
+  {
+   "text": "Dimmer controllers, DALI/0-10V interface boards, and high-current LED driver circuits where power routing requires both sides.",
+   "src": "products-double-sided-pth-non-pth"
+  },
+  {
+   "text": "ECU sub-boards, body control modules, sensor interfaces, and in-vehicle infotainment support boards manufactured on Tg 170°C FR-4 for high-temperature under-hood environments.",
+   "src": "products-double-sided-pth-non-pth"
+  },
+  {
+   "text": "4 to 12 Layer Manufacturer",
+   "src": "products-multilayer-pcb"
+  },
+  {
+   "text": "High-density multilayer boards on FR-4 Tg 150 °C / 170 °C with impedance control, dedicated power and ground planes, and controlled stack-up design. Prototype to production.",
+   "src": "products-multilayer-pcb"
+  },
+  {
+   "text": "4, 6, 8, 10, 12 Layers",
+   "src": "products-multilayer-pcb"
+  },
+  {
+   "text": "We manufacture 4 to 12 layer boards on",
+   "src": "products-multilayer-pcb"
+  },
+  {
+   "text": "Single board computers, ARM/RISC-V compute modules, and SoC carrier boards where DDR memory, high-speed peripherals, and tight BGA routing demand 6 to 8 layer stack-ups.",
+   "src": "products-multilayer-pcb"
+  },
+  {
+   "text": "Base station processing boards, optical line terminals, and network switching blades require 8 to 12 layers with controlled differential-pair impedance for high-speed serial interfaces.",
+   "src": "products-multilayer-pcb"
+  },
+  {
+   "text": "Flight management computers, radar signal processors, and electronic warfare systems where high layer counts, Tg 170°C laminates, and impedance control are qualification requirements.",
+   "src": "products-multilayer-pcb"
+  },
+  {
+   "text": "Variable frequency drives, servo amplifiers, and motor controllers using 4 to 6 layer boards with dedicated power planes for clean isolation between control and high-current circuits.",
+   "src": "products-multilayer-pcb"
+  },
+  {
+   "text": "Gateway controllers, edge AI modules, and industrial IoT devices integrating wireless, wired connectivity, and processing — typically 4 to 6 layers with controlled impedance for RF traces.",
+   "src": "products-multilayer-pcb"
+  },
+  {
+   "text": "1–12 Layer Boards",
+   "src": "products-pcb-fabrication"
+  },
+  {
+   "text": "as our primary substrate, with Tg 150 °C and Tg 170 °C class laminates for designs that demand thermal reliability. Our engineering team guides laminate and stack-up selection so you never over-specify or under-specify.",
+   "src": "products-pcb-fabrication"
+  },
+  {
+   "text": "Avoid solder mask slivers < 0.1 mm between pads",
+   "src": "products-pcb-fabrication"
+  },
+  {
+   "text": "Round apertures with 1:1 ratio to ball diameter for BGA. For 0.4 mm pitch BGA, keep aperture at 0.30–0.35 mm diameter with 0.12 mm stencil thickness.",
+   "src": "products-pcb-stencil"
+  },
+  {
+   "text": "Use 0.12–0.15 mm for general SMT. Use 0.10 mm for 0402/0201 and fine-pitch. Use stepped stencil when you need different paste volumes on the same board.",
+   "src": "products-pcb-stencil"
+  },
+  {
+   "text": "Express single sided prototype boards available in as little as 24–48 hours for urgent development schedules.",
+   "src": "products-single-sided-pcb"
+  },
+  {
+   "text": "Gap is 2 mm between PCB",
+   "src": "quote"
+  },
+  {
+   "text": "Orders can be cancelled within 2 hours of placement without charges. Email cancellation requests to",
+   "src": "refund-cancellation-policy"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "Est. 2000 · ISO 9001:2015 Certified · Gandhinagar, Gujarat",
+   "src": "about-us"
+  },
+  {
+   "text": "ISO 9001:2015",
+   "src": "about-us"
+  },
+  {
+   "text": "ISO 9001 Certification",
+   "src": "about-us"
+  },
+  {
+   "text": "Achieved ISO 9001 quality management certification — formalising process controls, documentation, and audit trails that had been core to our operations from day one.",
+   "src": "about-us"
+  },
+  {
+   "text": "Our process discipline means we catch problems at the source — not after the product reaches you. IPC Class 2 (commercial) and Class 3 (high-reliability) workflows are both supported.",
+   "src": "about-us"
+  },
+  {
+   "text": "SMT, THT, and mixed assembly. IPC Class 2 & 3. Turnkey or consigned. AOI + electrical testing on every board.",
+   "src": "about-us"
+  },
+  {
+   "text": "ISO 9001:2015 Certified",
+   "src": "contact-us"
+  },
+  {
+   "text": "We never close — reach us any day",
+   "src": "contact-us"
+  },
+  {
+   "text": "How to Reach Us",
+   "src": "contact-us"
+  },
+  {
+   "text": "ISO 9001:2015 Certified · Gandhinagar, Gujarat · Est. 2000",
+   "src": "home"
+  },
+  {
+   "text": "Practical PCB design, no fake parts, IPC class 2/3 electronics manufacturing — always.",
+   "src": "home"
+  },
+  {
+   "text": "Work exclusively with suppliers certified to ISO 9001, ISO 14000.",
+   "src": "home"
+  },
+  {
+   "text": "Do you offer RoHS-compliant (lead-free) manufacturing?",
+   "src": "home"
+  },
+  {
+   "text": "Our assembly area handles SMT, through-hole, and mixed builds — with controlled processes aligned to IPC Class 2 and 3 workmanship standards.",
+   "src": "infrastructure"
+  },
+  {
+   "text": "Temperature-controlled stations for selective, rework, and odd-form components — operators trained to IPC workmanship standards for consistent hand-solder quality.",
+   "src": "infrastructure"
+  },
+  {
+   "text": "Authorised Distribution Only · RoHS Compliant · Gandhinagar, Gujarat",
+   "src": "products-component-sourcing"
+  },
+  {
+   "text": "RoHS & REACH Compliant",
+   "src": "products-component-sourcing"
+  },
+  {
+   "text": "RoHS Compliant",
+   "src": "products-component-sourcing"
+  },
+  {
+   "text": "RoHS / REACH compliance documentation provided",
+   "src": "products-component-sourcing"
+  },
+  {
+   "text": "RoHS & REACH",
+   "src": "products-component-sourcing"
+  },
+  {
+   "text": "Authorised distributors provide datasheet-level RoHS and REACH compliance data. Grey-market parts lack this — creating compliance gaps for export markets.",
+   "src": "products-component-sourcing"
+  },
+  {
+   "text": "ISO 9001:2015 Certified · Gandhinagar, Gujarat",
+   "src": "products-double-sided-pth-non-pth"
+  },
+  {
+   "text": "PCB Assembly India – SMT, THT & Mixed | IPC Class 2/3 | S.B. Electronics",
+   "src": "products-pcb-assembly"
+  },
+  {
+   "text": "ISO 9001:2015 · IPC Class 2 & 3 · Gandhinagar, Gujarat",
+   "src": "products-pcb-assembly"
+  },
+  {
+   "text": "Turnkey and consigned assembly with authentic components from authorised distribution. IPC-aligned workflows from prototype to production — under the same roof as fabrication.",
+   "src": "products-pcb-assembly"
+  },
+  {
+   "text": "IPC Class 2 & Class 3",
+   "src": "products-pcb-assembly"
+  },
+  {
+   "text": "ISO 9001:2015 Certified facility",
+   "src": "products-pcb-assembly"
+  },
+  {
+   "text": "IPC Class 2 (commercial) & Class 3 (high-reliability)",
+   "src": "products-pcb-assembly"
+  },
+  {
+   "text": "Max. IPC standard",
+   "src": "products-pcb-assembly"
+  },
+  {
+   "text": "IPC Class 2 vs Class 3 — which do you need?",
+   "src": "products-pcb-assembly"
+  },
+  {
+   "text": "We support both IPC classes. The right choice depends on your end application and reliability requirements.",
+   "src": "products-pcb-assembly"
+  },
+  {
+   "text": "Our default recommendation for most designs. Better dimensional stability during soldering, suitable for lead-free assembly processes (ROHS compliant builds).",
+   "src": "products-pcb-fabrication"
+  },
+  {
+   "text": "High-temperature-resistant flexible substrate. Excellent for dynamic flex applications (repeated bending cycles), wearables, and medical devices where thin, light, and flexible circuits are required.",
+   "src": "products-pcb-fabrication"
+  },
+  {
+   "text": "PCB Quality Standards – ISO 9001:2015 IPC Class 2/3 | S.B. Electronics",
+   "src": "quality"
+  },
+  {
+   "text": "IPC-oriented manufacturing, statistical process control, and a certified supply chain —",
+   "src": "quality"
+  },
+  {
+   "text": "We target practical PCB design for manufacturability, authentic components on assembly programs, and IPC Class 2 / Class 3 oriented electronics manufacturing where your product demands it.",
+   "src": "quality"
+  },
+  {
+   "text": "ISO 9001:2015 governed processes with documented controls at every stage of fabrication and assembly.",
+   "src": "quality"
+  },
+  {
+   "text": "IPC Class 2 & 3 Compliance",
+   "src": "quality"
+  },
+  {
+   "text": "IPC & Industry Compliance",
+   "src": "quality"
+  },
+  {
+   "text": "Our processes are aligned with internationally recognised IPC standards across fabrication and assembly.",
+   "src": "quality"
+  },
+  {
+   "text": "IPC-A-600 — Acceptability of Printed Boards",
+   "src": "quality"
+  },
+  {
+   "text": "Our in-process and outgoing visual checks use IPC-A-600 as the reference standard for bare board acceptance",
+   "src": "quality"
+  },
+  {
+   "text": "IPC-6012 — Rigid Printed Board Performance",
+   "src": "quality"
+  },
+  {
+   "text": "IPC-A-610 — Acceptability of Electronic Assemblies",
+   "src": "quality"
+  },
+  {
+   "text": "IPC-2221 — Generic Standard on PCB Design",
+   "src": "quality"
+  },
+  {
+   "text": "DFM review checks trace/space, drill-to-copper, annular ring, and solder mask expansion against IPC-2221 guidelines",
+   "src": "quality"
+  },
+  {
+   "text": "RoHS — Lead-Free & Hazardous Substance Compliance",
+   "src": "quality"
+  },
+  {
+   "text": "Lead-free soldering processes on assembly programs with RoHS-compliant solder paste and flux",
+   "src": "quality"
+  },
+  {
+   "text": "Material documentation available to support customer RoHS and environmental compliance audits",
+   "src": "quality"
+  },
+  {
+   "text": "Supplier qualification process requires ISO 9001 certification or equivalent quality system evidence",
+   "src": "quality"
+  },
+  {
+   "text": "We work with suppliers aligned to recognised standards — including partners certified to ISO 9001 and ISO 14001 — so materials and services meet defined expectations before they reach your board.",
+   "src": "quality"
+  },
+  {
+   "text": "ISO 9001:2015 & ISO 14001 aligned supplier network",
+   "src": "quality"
+  },
+  {
+   "text": "Share your IPC class targets, test expectations, and traceability requirements — we'll align our process plan to your specification.",
+   "src": "quality"
+  }
+ ]
+}

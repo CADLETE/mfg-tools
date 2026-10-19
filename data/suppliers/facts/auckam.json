@@ -1,0 +1,392 @@
+{
+ "rows": [
+  {
+   "label": "Component Type",
+   "value": "Purpose | Key Considerations",
+   "src": "avoid-mistakes-7-steps-before-iot-prototype",
+   "line": "ROW: Component Type | Purpose | Key Considerations"
+  },
+  {
+   "label": "Microcontroller",
+   "value": "Acts as the device “brain” | Processing power, power efficiency, cost",
+   "src": "avoid-mistakes-7-steps-before-iot-prototype",
+   "line": "ROW: Microcontroller | Acts as the device “brain” | Processing power, power efficiency, cost"
+  },
+  {
+   "label": "Sensors",
+   "value": "Collects environmental or user data | Accuracy, range, size, power consumption",
+   "src": "avoid-mistakes-7-steps-before-iot-prototype",
+   "line": "ROW: Sensors | Collects environmental or user data | Accuracy, range, size, power consumption"
+  },
+  {
+   "label": "Actuators",
+   "value": "Performs actions | Response time, durability, integration",
+   "src": "avoid-mistakes-7-steps-before-iot-prototype",
+   "line": "ROW: Actuators | Performs actions | Response time, durability, integration"
+  },
+  {
+   "label": "Power Source",
+   "value": "Powers the device | Battery life, recharge cycles, form factor",
+   "src": "avoid-mistakes-7-steps-before-iot-prototype",
+   "line": "ROW: Power Source | Powers the device | Battery life, recharge cycles, form factor"
+  },
+  {
+   "label": "Traditional Engineering Software",
+   "value": "Generative AI",
+   "src": "generative-ai-hardware-product-development",
+   "line": "ROW: Traditional Engineering Software | Generative AI"
+  },
+  {
+   "label": "Executes predefined commands",
+   "value": "Generates multiple engineering options",
+   "src": "generative-ai-hardware-product-development",
+   "line": "ROW: Executes predefined commands | Generates multiple engineering options"
+  },
+  {
+   "label": "Requires manual workflows",
+   "value": "Automates knowledge-intensive tasks",
+   "src": "generative-ai-hardware-product-development",
+   "line": "ROW: Requires manual workflows | Automates knowledge-intensive tasks"
+  },
+  {
+   "label": "Focuses on modeling",
+   "value": "Assists decision-making",
+   "src": "generative-ai-hardware-product-development",
+   "line": "ROW: Focuses on modeling | Assists decision-making"
+  },
+  {
+   "label": "Limited creativity",
+   "value": "Explores multiple alternatives",
+   "src": "generative-ai-hardware-product-development",
+   "line": "ROW: Limited creativity | Explores multiple alternatives"
+  },
+  {
+   "label": "Depends on user inputs",
+   "value": "Learns from engineering context",
+   "src": "generative-ai-hardware-product-development",
+   "line": "ROW: Depends on user inputs | Learns from engineering context"
+  },
+  {
+   "label": "Produces deterministic outputs",
+   "value": "Produces adaptable recommendations",
+   "src": "generative-ai-hardware-product-development",
+   "line": "ROW: Produces deterministic outputs | Produces adaptable recommendations"
+  },
+  {
+   "label": "Verification Method",
+   "value": "Detects Visible Defects | Detects Hidden Defects | Verifies Function",
+   "src": "inspection-methods-for-pcb-rework-pcb-rework",
+   "line": "ROW: Verification Method | Detects Visible Defects | Detects Hidden Defects | Verifies Function"
+  },
+  {
+   "label": "Visual Inspection",
+   "value": "Yes | No | No",
+   "src": "inspection-methods-for-pcb-rework-pcb-rework",
+   "line": "ROW: Visual Inspection | Yes | No | No"
+  },
+  {
+   "label": "Microscopic Inspection",
+   "value": "Yes | Limited | No",
+   "src": "inspection-methods-for-pcb-rework-pcb-rework",
+   "line": "ROW: Microscopic Inspection | Yes | Limited | No"
+  },
+  {
+   "label": "AOI",
+   "value": "Yes | No | No",
+   "src": "inspection-methods-for-pcb-rework-pcb-rework",
+   "line": "ROW: AOI | Yes | No | No"
+  },
+  {
+   "label": "X-Ray Inspection",
+   "value": "Limited | Yes | No",
+   "src": "inspection-methods-for-pcb-rework-pcb-rework",
+   "line": "ROW: X-Ray Inspection | Limited | Yes | No"
+  },
+  {
+   "label": "Electrical Testing",
+   "value": "No | Yes | Partial",
+   "src": "inspection-methods-for-pcb-rework-pcb-rework",
+   "line": "ROW: Electrical Testing | No | Yes | Partial"
+  },
+  {
+   "label": "ICT",
+   "value": "Partial | Yes | Partial",
+   "src": "inspection-methods-for-pcb-rework-pcb-rework",
+   "line": "ROW: ICT | Partial | Yes | Partial"
+  },
+  {
+   "label": "Functional Testing",
+   "value": "No | No | Yes",
+   "src": "inspection-methods-for-pcb-rework-pcb-rework",
+   "line": "ROW: Functional Testing | No | No | Yes"
+  },
+  {
+   "label": "Cost",
+   "value": "Lower | Higher",
+   "src": "multilayer-vs-single-layer-pcb",
+   "line": "ROW: Cost | Lower | Higher"
+  },
+  {
+   "label": "Routing Space",
+   "value": "Limited | Extensive",
+   "src": "multilayer-vs-single-layer-pcb",
+   "line": "ROW: Routing Space | Limited | Extensive"
+  },
+  {
+   "label": "Signal Integrity",
+   "value": "Basic | Excellent",
+   "src": "multilayer-vs-single-layer-pcb",
+   "line": "ROW: Signal Integrity | Basic | Excellent"
+  },
+  {
+   "label": "EMI Performance",
+   "value": "Lower | Better",
+   "src": "multilayer-vs-single-layer-pcb",
+   "line": "ROW: EMI Performance | Lower | Better"
+  },
+  {
+   "label": "Board Size",
+   "value": "Larger | More Compact",
+   "src": "multilayer-vs-single-layer-pcb",
+   "line": "ROW: Board Size | Larger | More Compact"
+  },
+  {
+   "label": "Manufacturing Complexity",
+   "value": "Low | High",
+   "src": "multilayer-vs-single-layer-pcb",
+   "line": "ROW: Manufacturing Complexity | Low | High"
+  },
+  {
+   "label": "Component Density",
+   "value": "Low | High",
+   "src": "multilayer-vs-single-layer-pcb",
+   "line": "ROW: Component Density | Low | High"
+  },
+  {
+   "label": "Product Scalability",
+   "value": "Limited | Excellent",
+   "src": "multilayer-vs-single-layer-pcb",
+   "line": "ROW: Product Scalability | Limited | Excellent"
+  },
+  {
+   "label": "Who designs the product?",
+   "value": "Manufacturer | You | You",
+   "src": "odm-vs-oem-vs-cm-best-manufacturer",
+   "line": "ROW: Who designs the product? | Manufacturer | You | You"
+  },
+  {
+   "label": "Cost",
+   "value": "Low | Medium | Medium/High",
+   "src": "odm-vs-oem-vs-cm-best-manufacturer",
+   "line": "ROW: Cost | Low | Medium | Medium/High"
+  },
+  {
+   "label": "Speed",
+   "value": "Fast | Moderate | High once designed",
+   "src": "odm-vs-oem-vs-cm-best-manufacturer",
+   "line": "ROW: Speed | Fast | Moderate | High once designed"
+  },
+  {
+   "label": "IP Ownership",
+   "value": "Shared/Limited | Full | Full",
+   "src": "odm-vs-oem-vs-cm-best-manufacturer",
+   "line": "ROW: IP Ownership | Shared/Limited | Full | Full"
+  },
+  {
+   "label": "Best for",
+   "value": "Startups, fast launches | Custom products | Scaling and mass production",
+   "src": "odm-vs-oem-vs-cm-best-manufacturer",
+   "line": "ROW: Best for | Startups, fast launches | Custom products | Scaling and mass production"
+  },
+  {
+   "label": "Component",
+   "value": "Function | Technical Note",
+   "src": "outsourcing-pcb-design-india",
+   "line": "ROW: Component | Function | Technical Note"
+  },
+  {
+   "label": "Resistor",
+   "value": "Controls current | Measured in ohms (Ω), can affect voltage drop",
+   "src": "outsourcing-pcb-design-india",
+   "line": "ROW: Resistor | Controls current | Measured in ohms (Ω), can affect voltage drop"
+  },
+  {
+   "label": "Capacitor",
+   "value": "Stores/releases energy | Used for filtering, decoupling, and timing",
+   "src": "outsourcing-pcb-design-india",
+   "line": "ROW: Capacitor | Stores/releases energy | Used for filtering, decoupling, and timing"
+  },
+  {
+   "label": "Inductor",
+   "value": "Stores energy in magnetic field | Used in power circuits, filters, and EMI suppression",
+   "src": "outsourcing-pcb-design-india",
+   "line": "ROW: Inductor | Stores energy in magnetic field | Used in power circuits, filters, and EMI suppression"
+  },
+  {
+   "label": "IC (Integrated Circuit)",
+   "value": "Performs complex functions | Can include microcontrollers, amplifiers, sensors",
+   "src": "outsourcing-pcb-design-india",
+   "line": "ROW: IC (Integrated Circuit) | Performs complex functions | Can include microcontrollers, amplifiers, sensors"
+  },
+  {
+   "label": "Trace",
+   "value": "Conductive path | Width and thickness determine current capacity",
+   "src": "outsourcing-pcb-design-india",
+   "line": "ROW: Trace | Conductive path | Width and thickness determine current capacity"
+  },
+  {
+   "label": "Via",
+   "value": "Connects different layers | Can be through-hole, blind, or buried",
+   "src": "outsourcing-pcb-design-india",
+   "line": "ROW: Via | Connects different layers | Can be through-hole, blind, or buried"
+  },
+  {
+   "label": "PCB Layers",
+   "value": "Multiple conductive layers | Multi-layer boards support complex circuitry",
+   "src": "outsourcing-pcb-design-india",
+   "line": "ROW: PCB Layers | Multiple conductive layers | Multi-layer boards support complex circuitry"
+  },
+  {
+   "label": "Challenge",
+   "value": "How to Overcome",
+   "src": "outsourcing-pcb-design-india",
+   "line": "ROW: Challenge | How to Overcome"
+  },
+  {
+   "label": "Communication Gaps",
+   "value": "Use video calls, detailed specs, and frequent updates",
+   "src": "outsourcing-pcb-design-india",
+   "line": "ROW: Communication Gaps | Use video calls, detailed specs, and frequent updates"
+  },
+  {
+   "label": "Time Zone Differences",
+   "value": "Overlap working hours for key meetings",
+   "src": "outsourcing-pcb-design-india",
+   "line": "ROW: Time Zone Differences | Overlap working hours for key meetings"
+  },
+  {
+   "label": "IP Security",
+   "value": "Sign NDAs and legal contracts to protect intellectual property",
+   "src": "outsourcing-pcb-design-india",
+   "line": "ROW: IP Security | Sign NDAs and legal contracts to protect intellectual property"
+  },
+  {
+   "label": "Quality Variation",
+   "value": "Choose verified service providers with proven track records",
+   "src": "outsourcing-pcb-design-india",
+   "line": "ROW: Quality Variation | Choose verified service providers with proven track records"
+  }
+ ],
+ "statements": [
+  {
+   "text": "No.26A, Ground Floor, Anna Street",
+   "src": "about-us"
+  },
+  {
+   "text": "detailed quote within 48 hours",
+   "src": "get-accurate-electronics-manufacturing"
+  },
+  {
+   "text": "No. 26A, Ground Floor",
+   "src": "home"
+  },
+  {
+   "text": "No.26A, Ground Floor",
+   "src": "pcb-prototyping-no-moq"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "ISO 9001, IPC, and industry-specific certifications",
+   "src": "box-build-assembly-manufacturer"
+  },
+  {
+   "text": "RoHS and CE compliance",
+   "src": "box-build-assembly-manufacturer"
+  },
+  {
+   "text": "Reach Out to",
+   "src": "contact-us"
+  },
+  {
+   "text": "functional testing, compliance validation (like CE, RoHS, or ISO),",
+   "src": "contract-electronic-product-development-process"
+  },
+  {
+   "text": "ISO 9001, ISO 13485, or IPC-A-610",
+   "src": "contract-electronic-product-development-process"
+  },
+  {
+   "text": "Developing a medical-grade wearable requires strict adherence to ISO 13485 and CE standards. This EMS company ensures compliance, safety, and reliability, which are crucial for regulatory approvals.",
+   "src": "electronic-manufacturing-companies-in-chennai"
+  },
+  {
+   "text": "ISO 9001, ISO 13485, IPC standards",
+   "src": "electronic-manufacturing-companies-in-chennai"
+  },
+  {
+   "text": "RoHS, CE, and other regulatory compliance",
+   "src": "electronic-manufacturing-companies-in-chennai"
+  },
+  {
+   "text": "Certifications needed (ISO, CE, RoHS)",
+   "src": "get-accurate-electronics-manufacturing"
+  },
+  {
+   "text": "CE, FCC, RoHS, ISO, or other regulatory requirements.",
+   "src": "hardware-design-timeline"
+  },
+  {
+   "text": "ISO 9001 & ISO 13485",
+   "src": "indias-top-electronics-design-manufacturing-hub"
+  },
+  {
+   "text": "CE, FCC, and RoHS",
+   "src": "indias-top-electronics-design-manufacturing-hub"
+  },
+  {
+   "text": "REACH and safety standards",
+   "src": "indias-top-electronics-design-manufacturing-hub"
+  },
+  {
+   "text": "ISO 13485 for medical devices",
+   "src": "odm-vs-oem-vs-cm-best-manufacturer"
+  },
+  {
+   "text": "IPC standards",
+   "src": "odm-vs-oem-vs-cm-best-manufacturer"
+  },
+  {
+   "text": "RoHS & CE compliance",
+   "src": "odm-vs-oem-vs-cm-best-manufacturer"
+  },
+  {
+   "text": "IPC, ISO, CE, and RoHS compliance",
+   "src": "outsourcing-pcb-design-india"
+  },
+  {
+   "text": "Missing regulatory standards like ISO, CE, or RoHS can delay market entry.",
+   "src": "prevent-costly-contract-manufacturing-errors"
+  },
+  {
+   "text": "We support regulatory compliance with BIS, RoHS, and EMC certifications, guiding your product through testing and approvals for safe, global market readiness.",
+   "src": "product-consulting"
+  },
+  {
+   "text": ", enabling your products to reach the market faster and more reliably.",
+   "src": "services-contract-manufacturing"
+  },
+  {
+   "text": "Higher failure risks in dynamic operating conditions",
+   "src": "smart-sensors-modern-electronics"
+  },
+  {
+   "text": "Real value appears in dynamic or data-heavy environments",
+   "src": "smart-sensors-modern-electronics"
+  },
+  {
+   "text": "Compliance with ISO, IPC, RoHS, and CE ensures reliability.",
+   "src": "turnkey-manufacturing-guide"
+  }
+ ]
+}

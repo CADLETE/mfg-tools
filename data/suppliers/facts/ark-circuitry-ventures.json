@@ -1,0 +1,22 @@
+{
+ "rows": [],
+ "statements": [
+  {
+   "text": "We manufacture PCBs ranging from 0.4mm to 1.6mm in thickness with custom size length and width.",
+   "src": "about-us"
+  },
+  {
+   "text": "We manufacture PCBs ranging from 0.4mm to 1.6mm in thickness with custom size, length and width.",
+   "src": "about-us"
+  },
+  {
+   "text": "1200mm PCB Length Assembly Capability",
+   "src": "electronic-contract-manufacturing"
+  },
+  {
+   "text": "Fine Pitch Down To 0.3mm (BGA, QFN, QFP)",
+   "src": "electronic-contract-manufacturing"
+  }
+ ],
+ "equipment": []
+}

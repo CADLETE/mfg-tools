@@ -1,0 +1,681 @@
+{
+ "supplier": {
+  "id": "fine-trak",
+  "name": "Fine Trak Systems",
+  "basis": "extracted",
+  "website": "https://www.finetraksystems.com",
+  "comment": null,
+  "sources": {
+   "about-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "15911fabf30f8ab34e1236f801f3331865ab48281f4675a6a51977a66f7dffa6",
+    "status": 200,
+    "textLines": 51,
+    "url": "https://finetraksystems.com/about-us/"
+   },
+   "careers": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "67e2e2fa40ad8c199e4df1b19a7f63269ea8774fb1949fb0011cd79c9c3a7ef9",
+    "status": 200,
+    "textLines": 58,
+    "url": "https://finetraksystems.com/careers/"
+   },
+   "contact-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "612b95e38bb3afec59bf7e3fc1ca4876eecbb8166a24284d3f989b8ef954922e",
+    "status": 200,
+    "textLines": 26,
+    "url": "https://finetraksystems.com/contact-us/"
+   },
+   "export": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d6545b14c25b98f994f7150071b0baf34c5bd56d840c3e2ebe3663d283b358b7",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://finetraksystems.com/export/"
+   },
+   "footer-footer-main": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b2b14057b2da6eab319e5b068c7b5c69d2a05d7e57f77c9006b1d64db119b607",
+    "status": 200,
+    "textLines": 33,
+    "url": "https://finetraksystems.com/footer/footer-main/"
+   },
+   "footer": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "aacab47d68820f4ed79dfd6ffb96d075108c9212efbec9af01263eeb4c8f0c6f",
+    "status": 200,
+    "textLines": 21,
+    "url": "https://finetraksystems.com/footer/"
+   },
+   "gallery": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1e63fb752edf5effdc74214904548c83e251f0289b04c6db54b4f1d956dedaa4",
+    "status": 200,
+    "textLines": 7,
+    "url": "https://finetraksystems.com/gallery/"
+   },
+   "get-in-touch": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cb823381385155387973b8b0701adf8f0d1bc13e24890d14227521c00618b0d3",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://finetraksystems.com/get-in-touch/"
+   },
+   "help-faqs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "61ddf939de741a87b53817fc53a40dd20ebd5fcb6fa9cb7dbaeaeb55a40d9ced",
+    "status": 200,
+    "textLines": 31,
+    "url": "https://finetraksystems.com/help-faqs/"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fc9f92a4af40d04f22a5a043b142bc0aca5aeab3a8ee8bb941ac2e94cd6d06e6",
+    "status": 200,
+    "textLines": 86,
+    "url": "https://finetraksystems.com/pcb-a-technical-capabilities"
+   },
+   "infrastructure": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "752269b96b003e9e26d6e468efe104ec21235a417e7569f9dc9fa83003a01612",
+    "status": 200,
+    "textLines": 18,
+    "url": "https://finetraksystems.com/infrastructure/"
+   },
+   "our-machineries": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a055e92dcc1d0c256452f1ea5d6da2ca4decda37f8d02439c4ccbbb6a6b2ad3c",
+    "status": 200,
+    "textLines": 29,
+    "url": "https://finetraksystems.com/our-machineries/"
+   },
+   "our-services": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b17d9699060cd6180094eefc60f9eec5e9814ebc7a3fa656471256bca718cc1a",
+    "status": 200,
+    "textLines": 28,
+    "url": "https://finetraksystems.com/our-services/"
+   },
+   "our-team": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3ac6972467d8d5e0f96c89554c0d34208c0fdb9aa84cd2f68e634ac0b866d2cc",
+    "status": 200,
+    "textLines": 18,
+    "url": "https://finetraksystems.com/our-team/"
+   },
+   "pcb-assembly-service-in-gandhinagar": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "148b12908362dbbb14db81c99ea71dd639ed63b1e2454168a595a46f4141d837",
+    "status": 200,
+    "textLines": 30,
+    "url": "https://finetraksystems.com/pcb-assembly-service-in-gandhinagar/"
+   },
+   "pcb-stencil-technical-capabilities": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "31e646f698ba98e62a56605bd651af01954d57d4de3e3f01ca94655ede8d24f4",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://finetraksystems.com/pcb-stencil-technical-capabilities/"
+   },
+   "pcb-technical-capabilities": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5393b03d99460d044aa549c86c07b3080f8f267d3fd0879e4888b9f6919bfc47",
+    "status": 200,
+    "textLines": 131,
+    "url": "https://finetraksystems.com/pcb-technical-capabilities/"
+   },
+   "pdf-wp-content-uploads-2021-12-iso-certificate-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "de3a97a70f1b3ed884c4b87813940cb5a3202aeda752be6d7971f3e87ad2f345",
+    "status": 200,
+    "textLines": 26,
+    "url": "https://finetraksystems.com/wp-content/uploads/2021/12/iso-certificate.pdf"
+   },
+   "pdf-wp-content-uploads-2021-12-tuv-certificate-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d4241cedb84067e1100710991754808324fb19277b35f9dd663c9979865d1d2e",
+    "status": 200,
+    "textLines": 91,
+    "url": "https://finetraksystems.com/wp-content/uploads/2021/12/tuv-certificate.pdf"
+   },
+   "quality": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4fd86441fd22a7f67912558cca95c1eedafe7587da902b946e3230b1cbf96818",
+    "status": 200,
+    "textLines": 32,
+    "url": "https://finetraksystems.com/quality/"
+   },
+   "service-pcb-assembly-service-in-ahmedabad": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3e2547c279cbd714608781414c09e5cfbd35f36ddbe0d136f715d6e4d2084dc7",
+    "status": 200,
+    "textLines": 50,
+    "url": "https://finetraksystems.com/service/pcb-assembly-service-in-ahmedabad/"
+   },
+   "service-pcb-assembly-service-in-gandhinagar": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5696297d971bee6f6f60a61f8c024210dd0f63541b4004b092ef437969a67f32",
+    "status": 200,
+    "textLines": 32,
+    "url": "https://finetraksystems.com/service/pcb-assembly-service-in-gandhinagar/"
+   },
+   "service-pcb-assembly-service": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "37c6a35e4fa732b3ef944d22bd77901d8ea9839e574961a3b85deef8761dbf40",
+    "status": 200,
+    "textLines": 43,
+    "url": "https://finetraksystems.com/service/pcb-assembly-service/"
+   },
+   "service-pcb-fabrication-service-in-ahmedabad": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cdddf1d48948b85fef3797781157234c390fffc7ca36be2bd8158e1e19f4a0bb",
+    "status": 200,
+    "textLines": 30,
+    "url": "https://finetraksystems.com/service/pcb-fabrication-service-in-ahmedabad/"
+   },
+   "service-pcb-fabrication-service-in-gandhinagar": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8c3d194fca720401d2140e746cc0c5c74115468c2d2e343e2f4e273518208c70",
+    "status": 200,
+    "textLines": 28,
+    "url": "https://finetraksystems.com/service/pcb-fabrication-service-in-gandhinagar/"
+   },
+   "service-pcb-fabrication-service": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "54e168597a0d1d98cf2c8a342f583b6c792b7d0aa83e3850aae7bec098b8e4d7",
+    "status": 200,
+    "textLines": 36,
+    "url": "https://finetraksystems.com/service/pcb-fabrication-service/"
+   },
+   "service-stencil-fabrication-service-in-ahmedabad": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "34ceaf1ae414b4835c67595583c3eae776792ee92b2784c8a15b0d7116fc724c",
+    "status": 200,
+    "textLines": 52,
+    "url": "https://finetraksystems.com/service/stencil-fabrication-service-in-ahmedabad/"
+   },
+   "service-stencil-fabrication-service-in-gandhinagar": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8c4d40d901e8848c0b80060043a9aff2d2dbfaa2c19bbcae35b2f60f48509cdf",
+    "status": 200,
+    "textLines": 37,
+    "url": "https://finetraksystems.com/service/stencil-fabrication-service-in-gandhinagar/"
+   },
+   "service-stencil-fabrication-service": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "21d7e3c5b59f5f5e9924704f4da515535996a225e307a61dac01997c7903ddf2",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://finetraksystems.com/service/stencil-fabrication-service/"
+   },
+   "service": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4ba0793e110f57391376fa33c11d37d7fcd5111fee365e14e9b7b404e650a98d",
+    "status": 200,
+    "textLines": 74,
+    "url": "https://finetraksystems.com/service/"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "SMT double-sided",
+   "Through-hole (THT) assembly",
+   "Mixed SMT + THT",
+   "Hand soldering / manual wire soldering",
+   "BGA assembly"
+  ],
+  "ASM-016": [
+   "QFN / DFN"
+  ],
+  "ASM-029": [
+   "Lead-free process (SAC305 or similar)",
+   "Leaded process (Sn63/Pb37)"
+  ],
+  "ASM-032": [
+   "Box build / enclosure and cable harness integration"
+  ],
+  "CO-004": 1985,
+  "CO-021": [
+   "ISO 9001",
+   "UL certified PCB (UL file number in Notes)",
+   "RoHS compliant process",
+   "REACH compliant"
+  ],
+  "FAB-001": 1,
+  "FAB-002": 6,
+  "FAB-005": [
+   "Rogers / PTFE high-frequency laminates",
+   "Aluminium metal core PCB (MCPCB)",
+   "Polyimide flex PCB"
+  ],
+  "FAB-017": [
+   "0.8 mm",
+   "1.0 mm"
+  ],
+  "FAB-020": [
+   "0.5 oz",
+   "1 oz",
+   "2 oz"
+  ],
+  "FAB-022": 2.0,
+  "FAB-024": [
+   "Controlled impedance",
+   "Carbon ink / carbon contacts"
+  ],
+  "FAB-050": [
+   "Blind vias",
+   "Buried vias"
+  ],
+  "FAB-055": [
+   "HASL / lead-free",
+   "ENIG (immersion gold)",
+   "Immersion tin",
+   "Hard gold (edge connectors)"
+  ],
+  "FAB-082": [
+   "V-score (V-cut) offered"
+  ],
+  "FAB-090": [
+   "UL 94V-0 flame rating"
+  ],
+  "NRE-012": [
+   "Laser-cut stainless steel stencil",
+   "Framed stencil",
+   "Frameless stencil"
+  ],
+  "QA-001": [
+   "Bow and twist measurement"
+  ],
+  "QA-002": [
+   "Solder paste inspection (SPI)",
+   "Automated optical inspection (AOI)",
+   "2D X-ray inspection",
+   "In-circuit test (ICT)",
+   "Functional test (FCT)",
+   "Manual visual inspection under magnification"
+  ],
+  "QA-003": [
+   "Test report supplied with shipment"
+  ],
+  "SRC-001": [
+   "Turnkey (you buy all components)",
+   "Partial turnkey (you buy some / customer supplies some)",
+   "Consigned / kitted (customer supplies all parts)"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "footer-footer-main",
+     "quote": "PCB Assembly Service in Ahmedabad"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-assembly-service-in-gandhinagar",
+     "quote": "assembly machines, ensuring high-speed, precise assembly for both surface mount technology (SMT) and through-hole technology (THT)."
+    },
+    {
+     "src": "pcb-stencil-technical-capabilities",
+     "quote": "Single or double-sided placement"
+    },
+    {
+     "src": "pcb-assembly-service-in-gandhinagar",
+     "quote": "precise assembly for both surface mount technology (SMT) and through-hole technology (THT)."
+    },
+    {
+     "src": "pcb-stencil-technical-capabilities",
+     "quote": "Mixed Technology (SMT / Through hole)"
+    },
+    {
+     "src": "service-stencil-fabrication-service-in-ahmedabad",
+     "quote": "Lasered through is for hand solder or semi-automated stencil machines"
+    },
+    {
+     "src": "service-pcb-assembly-service",
+     "quote": "We are also skilled in assembling BGA, Micro-BGA, QFN, and other leadless package parts"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "service-pcb-assembly-service",
+     "quote": "We are also skilled in assembling BGA, Micro-BGA, QFN, and other leadless package parts"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-029": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "service-pcb-assembly-service",
+     "quote": "Leaded Assembly, Lead-free or RoHS Compliant Assembly and No-clean Process Assembly"
+    },
+    {
+     "src": "service-pcb-assembly-service",
+     "quote": "Leaded Assembly, Lead-free or RoHS Compliant Assembly and No-clean Process"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Comprehensive Component Sourcing Service | Box Build Assembly | Quick turn PCB"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "Incorporated in the year 1985, Fine Trak System started its journey with a small unit of 5000"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pdf-wp-content-uploads-2021-12-iso-certificate-pdf",
+     "quote": "| ISO 9001:2008"
+    },
+    {
+     "src": "service-pcb-fabrication-service",
+     "quote": "like FR-1, FR-2, FR-4, CEM-1, CEM-3, ALCCL , Polyamide (all UL94V-0-rated)"
+    },
+    {
+     "src": "pcb-technical-capabilities",
+     "quote": "ROW: RoHS Compliances finishes | Non-RoHS Finish"
+    },
+    {
+     "src": "quality",
+     "quote": "plan, all these guarantee that semi-products and final products, all reach the requirements of customers' spec."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "infrastructure",
+     "quote": "Our offerings are not only limited to these single sided and double sided PCBS."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-technical-capabilities",
+     "quote": "ROW: Drill to Track Clearance For Inner Layers (upto 6 layer) | 0.25"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "service-pcb-fabrication-service-in-ahmedabad",
+     "quote": "Specials Materials for RF & Defense applications like Rogers, Arlon, Tectonic, and Polyimide Pyralux"
+    },
+    {
+     "src": "service-pcb-fabrication-service",
+     "quote": "METAL CORE"
+    },
+    {
+     "src": "service-pcb-fabrication-service-in-ahmedabad",
+     "quote": "for RF & Defense applications like Rogers, Arlon, Tectonic, and Polyimide Pyralux"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-017": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-technical-capabilities",
+     "quote": "ROW: +/- 0.20 mm | +/- 20% (Up to 0.8 mm thickness) | +/- 0.20 % | >= 0.0002 | +/- 1%"
+    },
+    {
+     "src": "pcb-technical-capabilities",
+     "quote": "ROW: | +/- 10% (Above 1.0 mm thickness) | | |"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-020": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-technical-capabilities",
+     "quote": "ROW: For Start Copper Thickness of 0.5 Oz. |"
+    },
+    {
+     "src": "pcb-technical-capabilities",
+     "quote": "ROW: For Start Copper Thickness of 1.0 Oz. |"
+    },
+    {
+     "src": "pcb-technical-capabilities",
+     "quote": "ROW: For Start Copper Thickness of 2.0 Oz. |"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-022": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-technical-capabilities",
+     "quote": "ROW: For Start Copper Thickness of 2.0 Oz. |"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-technical-capabilities",
+     "quote": "Layer construction Impedance Design (All values are in mm)"
+    },
+    {
+     "src": "pcb-technical-capabilities",
+     "quote": "ROW: Carbon Printing | Yes"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-050": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-technical-capabilities",
+     "quote": "ROW: Blind & Buried vias Manufacturable | Yes"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-technical-capabilities",
+     "quote": "ROW: HASL (Lead free & PB/Sn both) | Yes"
+    },
+    {
+     "src": "pcb-technical-capabilities",
+     "quote": "ROW: Electroless Nickel Immerssion Gold (0.075-0.1 um AU + 3-5 um Ni) | -"
+    },
+    {
+     "src": "pcb-technical-capabilities",
+     "quote": "ROW: Immersion Tin | Yes"
+    },
+    {
+     "src": "pcb-technical-capabilities",
+     "quote": "ROW: Electrolytic Gold | Yes"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-082": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-technical-capabilities",
+     "quote": "ROW: Angle For v-cut | 30 degree"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "service-pcb-fabrication-service",
+     "quote": "like FR-1, FR-2, FR-4, CEM-1, CEM-3, ALCCL , Polyamide (all UL94V-0-rated)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "NRE-012": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "We are equipped with all modern technologies like Laser-cut stencils & chemically etched stencils."
+    },
+    {
+     "src": "pcb-stencil-technical-capabilities",
+     "quote": "Framed Stencil"
+    },
+    {
+     "src": "pcb-stencil-technical-capabilities",
+     "quote": "Frameless Stencil"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-technical-capabilities",
+     "quote": "Thickness | Trace Width / Spacing | Copper Thickness Inside Hole | Bow & twist tolerance"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "quality",
+     "quote": "advanced test equipments including AOI Testing, 3D AOI Testing, 3D SPI Testing, X-ray inspection and In-Circuit Testing for finished PCB"
+    },
+    {
+     "src": "quality",
+     "quote": "Various precise inspection equipments including the AOI inspection system as well as perfect WIP inspection instructions and"
+    },
+    {
+     "src": "quality",
+     "quote": "equipments including AOI Testing, 3D AOI Testing, 3D SPI Testing, X-ray inspection and In-Circuit Testing for finished PCB assembly."
+    },
+    {
+     "src": "quality",
+     "quote": "AOI Testing, 3D AOI Testing, 3D SPI Testing, X-ray inspection and In-Circuit Testing for finished PCB assembly."
+    },
+    {
+     "src": "service-pcb-assembly-service",
+     "quote": "Functional Testing"
+    },
+    {
+     "src": "service-pcb-assembly-service",
+     "quote": "Visual inspection after SMD"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-003": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pdf-wp-content-uploads-2021-12-tuv-certificate-pdf",
+     "quote": "| Test Report"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "We are provide turnkey PCB assembling service for prototype quantities."
+    },
+    {
+     "src": "service-pcb-assembly-service",
+     "quote": "SMT Assembly, Thru-hole Assembly, and Combo of SMT and Thru-hole Assembly"
+    },
+    {
+     "src": "service-pcb-assembly-service",
+     "quote": "Consigned PCB Assembly, Partial consigned PCB Assembly and Full turnkey PCB"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

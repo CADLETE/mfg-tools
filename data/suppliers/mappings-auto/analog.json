@@ -1,0 +1,208 @@
+{
+ "supplier": "analog",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 10 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-029",
+   "selected": [
+    "Lead-free process (SAC305 or similar)"
+   ],
+   "evidence": [
+    {
+     "src": "r-multi-layer-pcb-manufacturing-html",
+     "quote": "Surface finish of Solder levelling / Lead free hot air levelling / Chemical Tin / Chemical Gold"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "- Single layer PCB"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-002",
+   "value": 8,
+   "evidence": [
+    {
+     "src": "r-multi-layer-pcb-manufacturing-html",
+     "quote": "Multi-layer PCB manufacturing (up to 8 Layers)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Aluminium metal core PCB (MCPCB)"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "- Aluminium metal core PCB"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-015",
+   "value": 0.4,
+   "evidence": [
+    {
+     "src": "r-double-layer-pcb-manufacturing-html",
+     "quote": "Thickness of 0.4 to 3.2mm (with finish copper of 3 oz)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-016",
+   "value": 5.0,
+   "evidence": [
+    {
+     "src": "r-aluminium-metal-core-pcb-manufacturing-html",
+     "quote": "Thickness of 0.9 to 5mm (with finish copper of 3oz)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-017",
+   "selected": [
+    "3.2 mm"
+   ],
+   "evidence": [
+    {
+     "src": "r-double-layer-pcb-manufacturing-html",
+     "quote": "Thickness of 0.4 to 3.2mm (with finish copper of 3 oz)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-020",
+   "selected": [
+    "2 oz",
+    "3 oz"
+   ],
+   "evidence": [
+    {
+     "src": "r-single-layer-pcb-manufacturing-html",
+     "quote": "Thickness of 0.8 to 3.2mm, with finish copper of 2oz"
+    },
+    {
+     "src": "r-aluminium-metal-core-pcb-manufacturing-html",
+     "quote": "Thickness of 0.9 to 5mm (with finish copper of 3oz)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-021",
+   "selected": [
+    "2 oz"
+   ],
+   "evidence": [
+    {
+     "src": "r-multi-layer-pcb-manufacturing-html",
+     "quote": "of 0.8 to 3.2mm (with finished copper of 3oz for outer layers and 2oz for inner layers)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-022",
+   "value": 3.0,
+   "evidence": [
+    {
+     "src": "r-aluminium-metal-core-pcb-manufacturing-html",
+     "quote": "Thickness of 0.9 to 5mm (with finish copper of 3oz)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-023",
+   "value": 3.0,
+   "evidence": [
+    {
+     "src": "r-multi-layer-pcb-manufacturing-html",
+     "quote": "Thickness of 0.8 to 3.2mm (with finished copper of 3oz for outer layers and 2oz for inner layers)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-026",
+   "value": 0.127,
+   "evidence": [
+    {
+     "src": "r-double-layer-pcb-manufacturing-html",
+     "quote": "Line width and spacing of 6/6 mils (sample lots 5/5mils)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-027",
+   "value": 0.127,
+   "evidence": [
+    {
+     "src": "r-double-layer-pcb-manufacturing-html",
+     "quote": "Line width and spacing of 6/6 mils (sample lots 5/5mils)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-034",
+   "value": 0.3,
+   "evidence": [
+    {
+     "src": "r-double-layer-pcb-manufacturing-html",
+     "quote": "Minimum finished hole size of 0.3mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "HASL / lead-free",
+    "ENIG (immersion gold)"
+   ],
+   "evidence": [
+    {
+     "src": "r-multi-layer-pcb-manufacturing-html",
+     "quote": "Surface finish of Solder levelling / Lead free hot air levelling / Chemical Tin / Chemical Gold"
+    },
+    {
+     "src": "r-double-layer-pcb-manufacturing-html",
+     "quote": "Surface finish of hot air levelling(HAL), ENIG Finish, Lead Free HAL"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

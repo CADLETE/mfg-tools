@@ -1,0 +1,2728 @@
+{
+ "rows": [
+  {
+   "label": "Dimension (L x W x H)",
+   "value": "280 x 355 x 55.1 mm",
+   "src": "panel-pc-d150-b-html",
+   "line": "Dimension (L x W x H): 280 x 355 x 55.1 mm"
+  },
+  {
+   "label": "Weight",
+   "value": "~5kg",
+   "src": "panel-pc-d150-b-html",
+   "line": "Weight: ~5kg"
+  },
+  {
+   "label": "LCD Display",
+   "value": "LCD size | 15\" TFT-LCD | ✓ | ✓ | ✓ | ✓",
+   "src": "panel-pc-d150-b-html",
+   "line": "ROW: LCD Display | LCD size | 15\" TFT-LCD | ✓ | ✓ | ✓ | ✓"
+  },
+  {
+   "label": "Brightness",
+   "value": "250nits | ✓ | ✓ | ✓ | ✓",
+   "src": "panel-pc-d150-b-html",
+   "line": "ROW: Brightness | 250nits | ✓ | ✓ | ✓ | ✓"
+  },
+  {
+   "label": "Resolution",
+   "value": "1024 x 768 | ✓ | ✓ | ✓ | ✓",
+   "src": "panel-pc-d150-b-html",
+   "line": "ROW: Resolution | 1024 x 768 | ✓ | ✓ | ✓ | ✓"
+  },
+  {
+   "label": "Viewing Angle",
+   "value": "70° ( L/R ), 65° ( U/L ) | ✓ | ✓ | ✓ | ✓",
+   "src": "panel-pc-d150-b-html",
+   "line": "ROW: Viewing Angle | 70° ( L/R ), 65° ( U/L ) | ✓ | ✓ | ✓ | ✓"
+  },
+  {
+   "label": "Mechanical",
+   "value": "Size (W x D x H) | 280mm x 355mm x 55.1mm | ✓ | ✓ | ✓ | ✓",
+   "src": "panel-pc-d150-b-html",
+   "line": "ROW: Mechanical | Size (W x D x H) | 280mm x 355mm x 55.1mm | ✓ | ✓ | ✓ | ✓"
+  },
+  {
+   "label": "Weight",
+   "value": "5 kg | ✓ | ✓ | ✓ | ✓",
+   "src": "panel-pc-d150-b-html",
+   "line": "ROW: Weight | 5 kg | ✓ | ✓ | ✓ | ✓"
+  },
+  {
+   "label": "Fixture",
+   "value": "VESA 75mm x 75mm / 100mm x 100mm, Panel Mount | ✓ | ✓ | ✓ | ✓",
+   "src": "panel-pc-d150-b-html",
+   "line": "ROW: Fixture | VESA 75mm x 75mm / 100mm x 100mm, Panel Mount | ✓ | ✓ | ✓ | ✓"
+  },
+  {
+   "label": "Button",
+   "value": "Power Button | ✓ | ✓ | ✓ | ✓",
+   "src": "panel-pc-d150-b-html",
+   "line": "ROW: Button | Power Button | ✓ | ✓ | ✓ | ✓"
+  },
+  {
+   "label": "Audio",
+   "value": "2W*2 Speakers | ✓ | ✓ | ✓ | ✓",
+   "src": "panel-pc-d150-b-html",
+   "line": "ROW: Audio | 2W*2 Speakers | ✓ | ✓ | ✓ | ✓"
+  },
+  {
+   "label": "Power",
+   "value": "Power Consumption | 12V 84W adaptor | ✓ | ✓ | ✓ | ✓",
+   "src": "panel-pc-d150-b-html",
+   "line": "ROW: Power | Power Consumption | 12V 84W adaptor | ✓ | ✓ | ✓ | ✓"
+  },
+  {
+   "label": "Protection",
+   "value": "IP Rating | IP65 Compliant in front | ✓ | ✓ | ✓ | ✓",
+   "src": "panel-pc-d150-b-html",
+   "line": "ROW: Protection | IP Rating | IP65 Compliant in front | ✓ | ✓ | ✓ | ✓"
+  },
+  {
+   "label": "System Cooling",
+   "value": "Passive | Fanless | ✓ | ✓",
+   "src": "panel-pc-d150-b-html",
+   "line": "ROW: System Cooling | Passive | Fanless | ✓ | ✓ | |"
+  },
+  {
+   "label": "Active",
+   "value": "With Fan | ✓ | ✓",
+   "src": "panel-pc-d150-b-html",
+   "line": "ROW: Active | With Fan | | | ✓ | ✓"
+  },
+  {
+   "label": "Touch Screen",
+   "value": "Single touch | 5 wires resistive touch | ✓ | ✓",
+   "src": "panel-pc-d150-b-html",
+   "line": "ROW: Touch Screen | Single touch | 5 wires resistive touch | ✓ | | ✓ |"
+  },
+  {
+   "label": "Multi touch",
+   "value": "Projective Capacitive touch | ✓ | ✓",
+   "src": "panel-pc-d150-b-html",
+   "line": "ROW: Multi touch | Projective Capacitive touch | | ✓ | | ✓"
+  },
+  {
+   "label": "D150-B",
+   "value": "Form Factor | Mini-iTX, 170 x 170mm | ✓ | ✓",
+   "src": "panel-pc-d150-b-html",
+   "line": "ROW: D150-B | Form Factor | Mini-iTX, 170 x 170mm | ✓ | ✓ | |"
+  },
+  {
+   "label": "CPU",
+   "value": "Intel Bay Trail-D J1900, QC,10W | ✓ | ✓",
+   "src": "panel-pc-d150-b-html",
+   "line": "ROW: CPU | Intel Bay Trail-D J1900, QC,10W | ✓ | ✓ | |"
+  },
+  {
+   "label": "Memory",
+   "value": "2 x DDR3L-1333 SO-DIMM (up to 8GB) | ✓ | ✓",
+   "src": "panel-pc-d150-b-html",
+   "line": "ROW: Memory | 2 x DDR3L-1333 SO-DIMM (up to 8GB) | ✓ | ✓ | |"
+  },
+  {
+   "label": "Storage",
+   "value": "1 x SATA2 for 2.5\" HDD | ✓ | ✓",
+   "src": "panel-pc-d150-b-html",
+   "line": "ROW: Storage | 1 x SATA2 for 2.5\" HDD | ✓ | ✓ | |"
+  },
+  {
+   "label": "Expansion",
+   "value": "x 1 PCI Express x 1 slot | ✓ | ✓",
+   "src": "panel-pc-d150-b-html",
+   "line": "ROW: Expansion | x 1 PCI Express x 1 slot | ✓ | ✓ | |"
+  },
+  {
+   "label": "x 1 PCIe Full-/Half-Mini Card slot",
+   "value": "✓ | ✓",
+   "src": "panel-pc-d150-b-html",
+   "line": "ROW: x 1 PCIe Full-/Half-Mini Card slot | ✓ | ✓ | |"
+  },
+  {
+   "label": "x 1 PCIe Half-Mini Card slot",
+   "value": "✓ | ✓",
+   "src": "panel-pc-d150-b-html",
+   "line": "ROW: x 1 PCIe Half-Mini Card slot | ✓ | ✓ | |"
+  },
+  {
+   "label": "Rear I/O",
+   "value": "2 x RJ-45; 2 x USB 3.0, 2 x USB2.0, 1 x Line-Out,1 x Line-In, 1 x Mic-In, 1 x VGA-out, 1 x DVI, 4 x RS-232 (2 on board, 2 by fly cable) | ✓ | ✓",
+   "src": "panel-pc-d150-b-html",
+   "line": "ROW: Rear I/O | 2 x RJ-45; 2 x USB 3.0, 2 x USB2.0, 1 x Line-Out,1 x Line-In, 1 x Mic-In, 1 x VGA-out, 1 x DVI, 4 x RS-232 (2 on board, 2 by fly cable) | ✓ | ✓ | |"
+  },
+  {
+   "label": "D150-L",
+   "value": "Form Factor | Thin Mini-iTX, 170 x 170mm | ✓ | ✓",
+   "src": "panel-pc-d150-b-html",
+   "line": "ROW: D150-L | Form Factor | Thin Mini-iTX, 170 x 170mm | | | ✓ | ✓"
+  },
+  {
+   "label": "CPU",
+   "value": "Intel Haswell LGA1150 CPU Socket H3 (up to 35W) | ✓ | ✓",
+   "src": "panel-pc-d150-b-html",
+   "line": "ROW: CPU | Intel Haswell LGA1150 CPU Socket H3 (up to 35W) | | | ✓ | ✓"
+  },
+  {
+   "label": "Chipset",
+   "value": "Intel Lynx Point Q87 Chipset | ✓ | ✓",
+   "src": "panel-pc-d150-b-html",
+   "line": "ROW: Chipset | Intel Lynx Point Q87 Chipset | | | ✓ | ✓"
+  },
+  {
+   "label": "Memory",
+   "value": "2 x DDR3-1600 SO-DIMM (up to 16GB) | ✓ | ✓",
+   "src": "panel-pc-d150-b-html",
+   "line": "ROW: Memory | 2 x DDR3-1600 SO-DIMM (up to 16GB) | | | ✓ | ✓"
+  },
+  {
+   "label": "Storage",
+   "value": "1 x SATA3 for 2.5\" HDD | ✓ | ✓",
+   "src": "panel-pc-d150-b-html",
+   "line": "ROW: Storage | 1 x SATA3 for 2.5\" HDD | | | ✓ | ✓"
+  },
+  {
+   "label": "Expansion",
+   "value": "x 1 PCI Express x 4 slot | ✓ | ✓",
+   "src": "panel-pc-d150-b-html",
+   "line": "ROW: Expansion | x 1 PCI Express x 4 slot | | | ✓ | ✓"
+  },
+  {
+   "label": "x 1 PCIe Full-/Half-Mini Card slot",
+   "value": "✓ | ✓",
+   "src": "panel-pc-d150-b-html",
+   "line": "ROW: x 1 PCIe Full-/Half-Mini Card slot | | | ✓ | ✓"
+  },
+  {
+   "label": "x 1 PCIe Half-Mini Card slot",
+   "value": "✓ | ✓",
+   "src": "panel-pc-d150-b-html",
+   "line": "ROW: x 1 PCIe Half-Mini Card slot | | | ✓ | ✓"
+  },
+  {
+   "label": "Rear I/O",
+   "value": "2 x RJ-45; 2 x USB 3.0, 2 x USB2.0, 1 x Mic-In, 1 x HD-out, 1 x DP-out, 2 x RS-232 (by fly cable) | ✓ | ✓",
+   "src": "panel-pc-d150-b-html",
+   "line": "ROW: Rear I/O | 2 x RJ-45; 2 x USB 3.0, 2 x USB2.0, 1 x Mic-In, 1 x HD-out, 1 x DP-out, 2 x RS-232 (by fly cable) | | | ✓ | ✓"
+  },
+  {
+   "label": "OS",
+   "value": "Operating System | Win 7 Pro, Win 7 Embedded & Win 10 loT | ✓ | ✓ | ✓ | ✓",
+   "src": "panel-pc-d150-b-html",
+   "line": "ROW: OS | Operating System | Win 7 Pro, Win 7 Embedded & Win 10 loT | ✓ | ✓ | ✓ | ✓"
+  },
+  {
+   "label": "Linux ( Fedora, Ubuntu, SuSE, RehHat )",
+   "value": "✓ | ✓ | ✓ | ✓",
+   "src": "panel-pc-d150-b-html",
+   "line": "ROW: Linux ( Fedora, Ubuntu, SuSE, RehHat ) | ✓ | ✓ | ✓ | ✓"
+  },
+  {
+   "label": "Environmental",
+   "value": "Operating Temp | ‐20°C ~ +50°C | ✓ | ✓ | ✓ | ✓",
+   "src": "panel-pc-d150-b-html",
+   "line": "ROW: Environmental | Operating Temp | ‐20°C ~ +50°C | ✓ | ✓ | ✓ | ✓"
+  },
+  {
+   "label": "Storage Temp.",
+   "value": "‐20°C ~ +70°C | ✓ | ✓ | ✓ | ✓",
+   "src": "panel-pc-d150-b-html",
+   "line": "ROW: Storage Temp. | ‐20°C ~ +70°C | ✓ | ✓ | ✓ | ✓"
+  },
+  {
+   "label": "Operating Humidity",
+   "value": "10% ~ 90% (relative, n-condensing) | ✓ | ✓ | ✓ | ✓",
+   "src": "panel-pc-d150-b-html",
+   "line": "ROW: Operating Humidity | 10% ~ 90% (relative, n-condensing) | ✓ | ✓ | ✓ | ✓"
+  },
+  {
+   "label": "Certification",
+   "value": "CE/FCC Class A | ✓ | ✓ | ✓ | ✓",
+   "src": "panel-pc-d150-b-html",
+   "line": "ROW: Certification | CE/FCC Class A | ✓ | ✓ | ✓ | ✓"
+  },
+  {
+   "label": "Operating System",
+   "value": "Windows 7 32bit / 64bit, Windows 8.1 32bit / 64bit, Linux ( support by request )",
+   "src": "panel-pc-d150-b-html",
+   "line": "ROW: Operating System | Windows 7 32bit / 64bit, Windows 8.1 32bit / 64bit, Linux ( support by request )"
+  },
+  {
+   "label": "Display Type",
+   "value": "15\" TFT-LCD",
+   "src": "panel-pc-d150-s-html",
+   "line": "ROW: Display Type | 15\" TFT-LCD |"
+  },
+  {
+   "label": "Max. Resolution",
+   "value": "1024 x 768",
+   "src": "panel-pc-d150-s-html",
+   "line": "ROW: Max. Resolution | 1024 x 768 |"
+  },
+  {
+   "label": "Max. Colors",
+   "value": "16M (8 bit/color)",
+   "src": "panel-pc-d150-s-html",
+   "line": "ROW: Max. Colors | 16M (8 bit/color) |"
+  },
+  {
+   "label": "Luminance",
+   "value": "350 cd/m 2",
+   "src": "panel-pc-d150-s-html",
+   "line": "ROW: Luminance | 350 cd/m 2 |"
+  },
+  {
+   "label": "Viewing Angle",
+   "value": "160°(H), 145°( V)",
+   "src": "panel-pc-d150-s-html",
+   "line": "ROW: Viewing Angle | 160°(H), 145°( V) |"
+  },
+  {
+   "label": "LED Backlight (Hours)",
+   "value": "50,000",
+   "src": "panel-pc-d150-s-html",
+   "line": "ROW: LED Backlight (Hours) | 50,000 |"
+  },
+  {
+   "label": "Type",
+   "value": "P-CAP / resistive",
+   "src": "panel-pc-d150-s-html",
+   "line": "ROW: Type | P-CAP / resistive |"
+  },
+  {
+   "label": "Touch Screen",
+   "value": "True-flat 10 points",
+   "src": "panel-pc-d150-s-html",
+   "line": "ROW: Touch Screen | True-flat 10 points |"
+  },
+  {
+   "label": "PH12SI",
+   "value": "Processor | 6&7th Generation Intel ® Core ™ i Series LGA1151 Socket Processor, TDP",
+   "src": "panel-pc-d150-s-html",
+   "line": "ROW: PH12SI | Processor | 6&7th Generation Intel ® Core ™ i Series LGA1151 Socket Processor, TDP"
+  },
+  {
+   "label": "Chipset",
+   "value": "Q170",
+   "src": "panel-pc-d150-s-html",
+   "line": "ROW: Chipset | Q170"
+  },
+  {
+   "label": "System Memory",
+   "value": "DDR4 2133MHz, 260-pin SO-DIMM x 2, Max. 32GB (Non-ECC)",
+   "src": "panel-pc-d150-s-html",
+   "line": "ROW: System Memory | DDR4 2133MHz, 260-pin SO-DIMM x 2, Max. 32GB (Non-ECC)"
+  },
+  {
+   "label": "Ethernet",
+   "value": "Intel ® I219-LM Giga LAN + Intel® I211-AT Giga LAN",
+   "src": "panel-pc-d150-s-html",
+   "line": "ROW: Ethernet | Intel ® I219-LM Giga LAN + Intel® I211-AT Giga LAN"
+  },
+  {
+   "label": "I/O Port",
+   "value": "DC Jack x 1",
+   "src": "panel-pc-d150-s-html",
+   "line": "ROW: I/O Port | DC Jack x 1"
+  },
+  {
+   "label": "Watchdog Timer",
+   "value": "1~255 steps by software program",
+   "src": "panel-pc-d150-s-html",
+   "line": "ROW: Watchdog Timer | 1~255 steps by software program"
+  },
+  {
+   "label": "Storage Disk Drive",
+   "value": "SATA 2.5” HDD/SSD bay x 1",
+   "src": "panel-pc-d150-s-html",
+   "line": "ROW: Storage Disk Drive | SATA 2.5” HDD/SSD bay x 1"
+  },
+  {
+   "label": "Expansion Slot",
+   "value": "1 x PCI Express Full Mini Card slot",
+   "src": "panel-pc-d150-s-html",
+   "line": "ROW: Expansion Slot | 1 x PCI Express Full Mini Card slot"
+  },
+  {
+   "label": "Stereo Speaker",
+   "value": "2W x 2",
+   "src": "panel-pc-d150-s-html",
+   "line": "ROW: Stereo Speaker | 2W x 2"
+  },
+  {
+   "label": "OS Support",
+   "value": "KBL: Windows 10 64bit, Linux (support by request)",
+   "src": "panel-pc-d150-s-html",
+   "line": "ROW: OS Support | KBL: Windows 10 64bit, Linux (support by request)"
+  },
+  {
+   "label": "Power Input",
+   "value": "DC 12V",
+   "src": "panel-pc-d150-s-html",
+   "line": "ROW: Power Input | DC 12V"
+  },
+  {
+   "label": "Power Adapter",
+   "value": "AC to DC, DC12V / 7A,84W adaptor",
+   "src": "panel-pc-d150-s-html",
+   "line": "ROW: Power Adapter | AC to DC, DC12V / 7A,84W adaptor"
+  },
+  {
+   "label": "Mounting",
+   "value": "VESA 100 / Stand",
+   "src": "panel-pc-d150-s-html",
+   "line": "ROW: Mounting | VESA 100 / Stand"
+  },
+  {
+   "label": "Dimension",
+   "value": "280 x 355 x 55 (mm)",
+   "src": "panel-pc-d150-s-html",
+   "line": "ROW: Dimension | 280 x 355 x 55 (mm)"
+  },
+  {
+   "label": "Weight",
+   "value": "5kg (11.1 lb)",
+   "src": "panel-pc-d150-s-html",
+   "line": "ROW: Weight | 5kg (11.1 lb)"
+  },
+  {
+   "label": "Operating Temperature",
+   "value": "-20°C ~ 50°C",
+   "src": "panel-pc-d150-s-html",
+   "line": "ROW: Operating Temperature | -20°C ~ 50°C"
+  },
+  {
+   "label": "Storage Temperature",
+   "value": "-20°C ~ 70°C",
+   "src": "panel-pc-d150-s-html",
+   "line": "ROW: Storage Temperature | -20°C ~ 70°C"
+  },
+  {
+   "label": "Vibration Resistance",
+   "value": "TBD",
+   "src": "panel-pc-d150-s-html",
+   "line": "ROW: Vibration Resistance | TBD"
+  },
+  {
+   "label": "Shock Resistance",
+   "value": "TBD",
+   "src": "panel-pc-d150-s-html",
+   "line": "ROW: Shock Resistance | TBD"
+  },
+  {
+   "label": "EMC",
+   "value": "CE, FCC Class A",
+   "src": "panel-pc-d150-s-html",
+   "line": "ROW: EMC | CE, FCC Class A"
+  },
+  {
+   "label": "Front Panel Protection",
+   "value": "IP65 Compliant",
+   "src": "panel-pc-d150-s-html",
+   "line": "ROW: Front Panel Protection | IP65 Compliant"
+  },
+  {
+   "label": "SKU NAME",
+   "value": "Chipset | Touch | VGA/DVI | DP/HDMI | USB 3.0 / 2.0 | Line in/ Line out / Mic-in | PS/2 | RS-232 | LAN | Wifi/BT | POWER",
+   "src": "panel-pc-d150-s-html",
+   "line": "ROW: SKU NAME | Chipset | Touch | VGA/DVI | DP/HDMI | USB 3.0 / 2.0 | Line in/ Line out / Mic-in | PS/2 | RS-232 | LAN | Wifi/BT | POWER"
+  },
+  {
+   "label": "D150-SR",
+   "value": "Q170 | Resistive | 0/0 | 1/1 | 4/0 | 0/1/1 | 0 | 2 | 2 | Optional | DC-in 12V(2.5mm/ ID, 5.5mm/ OD)",
+   "src": "panel-pc-d150-s-html",
+   "line": "ROW: D150-SR | Q170 | Resistive | 0/0 | 1/1 | 4/0 | 0/1/1 | 0 | 2 | 2 | Optional | DC-in 12V(2.5mm/ ID, 5.5mm/ OD)"
+  },
+  {
+   "label": "D150-SP",
+   "value": "Q170 | Pcap | 0/0 | 1/1 | 4/0 | 0/1/1 | 0 | 2 | 2 | Optional | DC-in 12V(2.5mm/ ID, 5.5mm/ OD)",
+   "src": "panel-pc-d150-s-html",
+   "line": "ROW: D150-SP | Q170 | Pcap | 0/0 | 1/1 | 4/0 | 0/1/1 | 0 | 2 | 2 | Optional | DC-in 12V(2.5mm/ ID, 5.5mm/ OD)"
+  },
+  {
+   "label": "Interface",
+   "value": "USB",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: Interface | USB"
+  },
+  {
+   "label": "Track Configuration",
+   "value": "Three tracks support",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: Track Configuration | Three tracks support"
+  },
+  {
+   "label": "Media Formats",
+   "value": "ISO 7811, AAMVA, and other F2F formats",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: Media Formats | ISO 7811, AAMVA, and other F2F formats"
+  },
+  {
+   "label": "Read Speed",
+   "value": "5 to 65 ips (7.6 to 165 cm/s)",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: Read Speed | 5 to 65 ips (7.6 to 165 cm/s)"
+  },
+  {
+   "label": "Magnetic Head Life",
+   "value": "1,000,000 times",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: Magnetic Head Life | 1,000,000 times"
+  },
+  {
+   "label": "OS Support",
+   "value": "Windows 7/10",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: OS Support | Windows 7/10"
+  },
+  {
+   "label": "Dimensions",
+   "value": "90 x 52 x 35mm",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: Dimensions | 90 x 52 x 35mm"
+  },
+  {
+   "label": "Operating Temperature",
+   "value": "0 ~ 40°C",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: Operating Temperature | 0 ~ 40°C"
+  },
+  {
+   "label": "EMV Card Reader / Reliability",
+   "value": "500,000 cycles",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: EMV Card Reader / Reliability | 500,000 cycles"
+  },
+  {
+   "label": "Media Formats",
+   "value": "MSR: ISO 7811, AAMVA",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: Media Formats | MSR: ISO 7811, AAMVA"
+  },
+  {
+   "label": "MSR Read Speed",
+   "value": "3 to 60 inches per second, bidirectional",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: MSR Read Speed | 3 to 60 inches per second, bidirectional"
+  },
+  {
+   "label": "Dimensions",
+   "value": "128 x 54 x 50mm",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: Dimensions | 128 x 54 x 50mm"
+  },
+  {
+   "label": "Frequency",
+   "value": "13.56MHz",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: Frequency | 13.56MHz"
+  },
+  {
+   "label": "NFC R/W Mode",
+   "value": "NFCIP-1 (ISO/IEC 18092) /",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: NFC R/W Mode | NFCIP-1 (ISO/IEC 18092) /"
+  },
+  {
+   "label": "HF RFID R/W",
+   "value": "ISO15693, ISO14443A/B, Felica, Mifare, Tag-it,",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: HF RFID R/W | ISO15693, ISO14443A/B, Felica, Mifare, Tag-it,"
+  },
+  {
+   "label": "Reading Range",
+   "value": "4cm ± 1cm",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: Reading Range | 4cm ± 1cm"
+  },
+  {
+   "label": "Dimensions",
+   "value": "119 x 48 x 40mm",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: Dimensions | 119 x 48 x 40mm"
+  },
+  {
+   "label": "Image Resolution",
+   "value": "2592 (H) x 1944 (V)",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: Image Resolution | 2592 (H) x 1944 (V)"
+  },
+  {
+   "label": "Focusing Range",
+   "value": "10 cm ~ ∞ ; support auto focus",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: Focusing Range | 10 cm ~ ∞ ; support auto focus"
+  },
+  {
+   "label": "Video Format",
+   "value": "MJPEG",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: Video Format | MJPEG"
+  },
+  {
+   "label": "Scanning Performance",
+   "value": "Scan angle: 42.0° (horizontal), 28.0° (vertical)",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: Scanning Performance | Scan angle: 42.0° (horizontal), 28.0° (vertical)"
+  },
+  {
+   "label": "Typical Reading Distances Standard",
+   "value": "Symbology | Density | Min.Dist. | Max.Dist.",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: Typical Reading Distances Standard | Symbology | Density | Min.Dist. | Max.Dist."
+  },
+  {
+   "label": "Code 39",
+   "value": "5.0 mil | 2.0 in / 5.1 cm | 6.4 in / 16.2 cm",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: Code 39 | 5.0 mil | 2.0 in / 5.1 cm | 6.4 in / 16.2 cm"
+  },
+  {
+   "label": "PDF417",
+   "value": "6.6 mil | 2.5 in / 6.3 cm | 6.3 in / 16.0 cm",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: PDF417 | 6.6 mil | 2.5 in / 6.3 cm | 6.3 in / 16.0 cm"
+  },
+  {
+   "label": "UPC",
+   "value": "13 mil | 2.0 in / 5.0 cm* | 12.5 in / 31.7 cm",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: UPC | 13 mil | 2.0 in / 5.0 cm* | 12.5 in / 31.7 cm"
+  },
+  {
+   "label": "Data Matrix",
+   "value": "20 mil | 1.5 in / 3.8 cm | 13.5 in / 34.3 cm",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: Data Matrix | 20 mil | 1.5 in / 3.8 cm | 13.5 in / 34.3 cm"
+  },
+  {
+   "label": "QR Code",
+   "value": "20 mil | 1.5 in / 3.8 cm | 11.0 in / 27.9 cm",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: QR Code | 20 mil | 1.5 in / 3.8 cm | 11.0 in / 27.9 cm"
+  },
+  {
+   "label": "Symbologies",
+   "value": "1D Symbologies: UPC-A; UPC-E; EAN-8/JAN 8;",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: Symbologies | 1D Symbologies: UPC-A; UPC-E; EAN-8/JAN 8;"
+  },
+  {
+   "label": "Model Name",
+   "value": "D151-11KS",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: Model Name | D151-11KS"
+  },
+  {
+   "label": "Motherboard",
+   "value": "PD11KS",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: Motherboard | PD11KS"
+  },
+  {
+   "label": "Processor",
+   "value": "Intel Kaby Lake-U i3-7100U with integrated graphics (Compatible with Skylake 3955U / i3-6100U / i5-6300U / i7-6600U and Kabylake 3965U / i5-7300U / i7-7600U)",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: Processor | Intel Kaby Lake-U i3-7100U with integrated graphics (Compatible with Skylake 3955U / i3-6100U / i5-6300U / i7-6600U and Kabylake 3965U / i5-7300U / i7-7600U)"
+  },
+  {
+   "label": "System Memory",
+   "value": "2 x DDR4 SO-DIMM, support up to 32GB",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: System Memory | 2 x DDR4 SO-DIMM, support up to 32GB"
+  },
+  {
+   "label": "Processor Graphic",
+   "value": "Intel® HD Graphics 620 (Graphics Burst Frequency 1.10GHz)",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: Processor Graphic | Intel® HD Graphics 620 (Graphics Burst Frequency 1.10GHz)"
+  },
+  {
+   "label": "LCD Size",
+   "value": "15.6\" TFT LCD with LED Backlight 50000 lifetime",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: LCD Size | 15.6\" TFT LCD with LED Backlight 50000 lifetime"
+  },
+  {
+   "label": "Brightness",
+   "value": "500nits",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: Brightness | 500nits"
+  },
+  {
+   "label": "Resolution",
+   "value": "1366 x 768",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: Resolution | 1366 x 768"
+  },
+  {
+   "label": "Viewing Angle",
+   "value": "170°/160°",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: Viewing Angle | 170°/160°"
+  },
+  {
+   "label": "Touch Screen",
+   "value": "True-flat 10 points projective capacitive touch",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: Touch Screen | True-flat 10 points projective capacitive touch"
+  },
+  {
+   "label": "HDD/SSD",
+   "value": "1 x 2.5 internal HDD/SSD bay",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: HDD/SSD | 1 x 2.5 internal HDD/SSD bay"
+  },
+  {
+   "label": "M.2 (2230)",
+   "value": "1 x M.2 E key for wireless network",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: M.2 (2230) | 1 x M.2 E key for wireless network"
+  },
+  {
+   "label": "mPCIe",
+   "value": "1 x full length mPCIe supporting mSATA",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: mPCIe | 1 x full length mPCIe supporting mSATA"
+  },
+  {
+   "label": "DC Jack",
+   "value": "1 (8V to 24V wide-range voltage input)",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: DC Jack | 1 (8V to 24V wide-range voltage input)"
+  },
+  {
+   "label": "GigaLAN (10/100/1000)",
+   "value": "2",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: GigaLAN (10/100/1000) | 2"
+  },
+  {
+   "label": "Display-Port (support 4K 3840x2160)",
+   "value": "1",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: Display-Port (support 4K 3840x2160) | 1"
+  },
+  {
+   "label": "Audio Jack",
+   "value": "1 x combo jack w/mic-in and line-out",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: Audio Jack | 1 x combo jack w/mic-in and line-out"
+  },
+  {
+   "label": "HDMI-out",
+   "value": "1",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: HDMI-out | 1"
+  },
+  {
+   "label": "Serial Port",
+   "value": "1 x RS-232, 1 x RS-232/422/485",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: Serial Port | 1 x RS-232, 1 x RS-232/422/485"
+  },
+  {
+   "label": "Thermal Solution",
+   "value": "Fanless",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: Thermal Solution | Fanless"
+  },
+  {
+   "label": "Power Supply",
+   "value": "65W/19V",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: Power Supply | 65W/19V"
+  },
+  {
+   "label": "EMC & Safety",
+   "value": "CE/FCC Class A",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: EMC & Safety | CE/FCC Class A"
+  },
+  {
+   "label": "Operating Temperature",
+   "value": "0°C ~ 40°C (32°F~104°F)",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: Operating Temperature | 0°C ~ 40°C (32°F~104°F)"
+  },
+  {
+   "label": "Storage Temperature",
+   "value": "-20°C ~ 60°C(-4°F~140°F)",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: Storage Temperature | -20°C ~ 60°C(-4°F~140°F)"
+  },
+  {
+   "label": "Dimension",
+   "value": "400 x 250 x 44 (mm)",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: Dimension | 400 x 250 x 44 (mm)"
+  },
+  {
+   "label": "Weight",
+   "value": "4.8kg (10.58 lb)",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: Weight | 4.8kg (10.58 lb)"
+  },
+  {
+   "label": "Mounting",
+   "value": "100mm x 100mm VESA",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: Mounting | 100mm x 100mm VESA"
+  },
+  {
+   "label": "Operating System",
+   "value": "Skylake: win7, win8.1, win10, linux support by request",
+   "src": "panel-pc-d151-11ks-html",
+   "line": "ROW: Operating System | Skylake: win7, win8.1, win10, linux support by request"
+  },
+  {
+   "label": "Display Type",
+   "value": "21.5\" TFT-LCD",
+   "src": "panel-pc-d210-10ri-html",
+   "line": "ROW: Display Type | 21.5\" TFT-LCD"
+  },
+  {
+   "label": "Max. Resolution",
+   "value": "1920 x 1080",
+   "src": "panel-pc-d210-10ri-html",
+   "line": "ROW: Max. Resolution | 1920 x 1080"
+  },
+  {
+   "label": "Max. Colors",
+   "value": "16.7M (8 bit/color)",
+   "src": "panel-pc-d210-10ri-html",
+   "line": "ROW: Max. Colors | 16.7M (8 bit/color)"
+  },
+  {
+   "label": "Luminance",
+   "value": "250 cd/m 2",
+   "src": "panel-pc-d210-10ri-html",
+   "line": "ROW: Luminance | 250 cd/m 2"
+  },
+  {
+   "label": "Viewing Angle",
+   "value": "178°(H), 178°( V)",
+   "src": "panel-pc-d210-10ri-html",
+   "line": "ROW: Viewing Angle | 178°(H), 178°( V)"
+  },
+  {
+   "label": "Led Backlight (Hours)",
+   "value": "40,000",
+   "src": "panel-pc-d210-10ri-html",
+   "line": "ROW: Led Backlight (Hours) | 40,000"
+  },
+  {
+   "label": "Type",
+   "value": "P-CAP",
+   "src": "panel-pc-d210-10ri-html",
+   "line": "ROW: Type | P-CAP"
+  },
+  {
+   "label": "Touch Screen",
+   "value": "True-flat 10 points",
+   "src": "panel-pc-d210-10ri-html",
+   "line": "ROW: Touch Screen | True-flat 10 points"
+  },
+  {
+   "label": "PD10RI",
+   "value": "Processor | Intel ® Celeron ® Processor N3160 (Quad Core, 2M Cache, up to 2.24GHz)",
+   "src": "panel-pc-d210-10ri-html",
+   "line": "ROW: PD10RI | Processor | Intel ® Celeron ® Processor N3160 (Quad Core, 2M Cache, up to 2.24GHz)"
+  },
+  {
+   "label": "Chipset",
+   "value": "Integrated",
+   "src": "panel-pc-d210-10ri-html",
+   "line": "ROW: Chipset | Integrated"
+  },
+  {
+   "label": "System Memory",
+   "value": "DDR3L 1866MHz, 204-pin SO-DIMM x 2, Max. 8GB (Non-ECC)",
+   "src": "panel-pc-d210-10ri-html",
+   "line": "ROW: System Memory | DDR3L 1866MHz, 204-pin SO-DIMM x 2, Max. 8GB (Non-ECC)"
+  },
+  {
+   "label": "Ethernet",
+   "value": "Realtek RTL8111G Giga LAN",
+   "src": "panel-pc-d210-10ri-html",
+   "line": "ROW: Ethernet | Realtek RTL8111G Giga LAN"
+  },
+  {
+   "label": "Storage Disk Drive",
+   "value": "SATA 2.5” HDD / SSD bay x 1",
+   "src": "panel-pc-d210-10ri-html",
+   "line": "ROW: Storage Disk Drive | SATA 2.5” HDD / SSD bay x 1"
+  },
+  {
+   "label": "Expansion Slot",
+   "value": "1 x PCI Express Full-/Half-Mini Card slot",
+   "src": "panel-pc-d210-10ri-html",
+   "line": "ROW: Expansion Slot | 1 x PCI Express Full-/Half-Mini Card slot"
+  },
+  {
+   "label": "Stereo Speaker",
+   "value": "3W x 2",
+   "src": "panel-pc-d210-10ri-html",
+   "line": "ROW: Stereo Speaker | 3W x 2"
+  },
+  {
+   "label": "OS Support",
+   "value": "Windows ® 7 32/64bit, Windows ® 10 64bit, Linux (support by request)",
+   "src": "panel-pc-d210-10ri-html",
+   "line": "ROW: OS Support | Windows ® 7 32/64bit, Windows ® 10 64bit, Linux (support by request)"
+  },
+  {
+   "label": "Power Input",
+   "value": "DC 8 ~ 24V",
+   "src": "panel-pc-d210-10ri-html",
+   "line": "ROW: Power Input | DC 8 ~ 24V"
+  },
+  {
+   "label": "Power Adapter",
+   "value": "AC to DC,DC19V / 3.4A, 65W adaptor",
+   "src": "panel-pc-d210-10ri-html",
+   "line": "ROW: Power Adapter | AC to DC,DC19V / 3.4A, 65W adaptor"
+  },
+  {
+   "label": "Mounting",
+   "value": "VESA 100/Stand",
+   "src": "panel-pc-d210-10ri-html",
+   "line": "ROW: Mounting | VESA 100/Stand"
+  },
+  {
+   "label": "Dimension",
+   "value": "520 x 315 x 42 (mm)",
+   "src": "panel-pc-d210-10ri-html",
+   "line": "ROW: Dimension | 520 x 315 x 42 (mm)"
+  },
+  {
+   "label": "Weight",
+   "value": "10kg (22.04 lb)",
+   "src": "panel-pc-d210-10ri-html",
+   "line": "ROW: Weight | 10kg (22.04 lb)"
+  },
+  {
+   "label": "Operating Temperature",
+   "value": "0°C ~ 40°C (32°F ~ 104°F)",
+   "src": "panel-pc-d210-10ri-html",
+   "line": "ROW: Operating Temperature | 0°C ~ 40°C (32°F ~ 104°F)"
+  },
+  {
+   "label": "Storage Temperature",
+   "value": "-20°C ~ 60°C (-4°F ~ 140°F)",
+   "src": "panel-pc-d210-10ri-html",
+   "line": "ROW: Storage Temperature | -20°C ~ 60°C (-4°F ~ 140°F)"
+  },
+  {
+   "label": "Shock Resistance",
+   "value": "Operating 50 G peak (3 ms duration)",
+   "src": "panel-pc-d210-10ri-html",
+   "line": "ROW: Shock Resistance | Operating 50 G peak (3 ms duration)"
+  },
+  {
+   "label": "Front Panel Protection",
+   "value": "IP6 Compliant",
+   "src": "panel-pc-d210-10ri-html",
+   "line": "ROW: Front Panel Protection | IP6 Compliant"
+  },
+  {
+   "label": "SKU NAME",
+   "value": "CPU | VGA | DP | HDMI | USB 3.0 / 2.0 | Line out / Mic-in | RS-232 | LAN | Wifi/BT | POWER",
+   "src": "panel-pc-d210-10ri-html",
+   "line": "ROW: SKU NAME | CPU | VGA | DP | HDMI | USB 3.0 / 2.0 | Line out / Mic-in | RS-232 | LAN | Wifi/BT | POWER"
+  },
+  {
+   "label": "D210-10RI",
+   "value": "Celeron N3160 | 1 | 0 | 1 | 4 / 0 | 1 / 1 | 2 | 2 | optional | DC-in 8~24V(2.5mm/ID, 5.5mm/OD)",
+   "src": "panel-pc-d210-10ri-html",
+   "line": "ROW: D210-10RI | Celeron N3160 | 1 | 0 | 1 | 4 / 0 | 1 / 1 | 2 | 2 | optional | DC-in 8~24V(2.5mm/ID, 5.5mm/OD)"
+  },
+  {
+   "label": "PD11KS",
+   "value": "Processor | Intel®Kaby Lake-U i3-7100U (Dual Core,3MB Cache,2.40GHz)",
+   "src": "panel-pc-d210-11ks-html",
+   "line": "ROW: PD11KS | Processor | Intel®Kaby Lake-U i3-7100U (Dual Core,3MB Cache,2.40GHz)"
+  },
+  {
+   "label": "Ethernet",
+   "value": "Intel ® I219-LM Giga LAN + Intel®1211-AT Giga LAN",
+   "src": "panel-pc-d210-11ks-html",
+   "line": "ROW: Ethernet | Intel ® I219-LM Giga LAN + Intel®1211-AT Giga LAN"
+  },
+  {
+   "label": "OS Support",
+   "value": "KBL:Windows ® 10 64bit, Linux (support by request)",
+   "src": "panel-pc-d210-11ks-html",
+   "line": "ROW: OS Support | KBL:Windows ® 10 64bit, Linux (support by request)"
+  },
+  {
+   "label": "D210-11KS",
+   "value": "Core i3-7100U | 0 | 1 | 1 | 4 / 0 | 1 combo jack | 2 | 2 | optional | DC-in 8~24V(2.5mm/ID, 5.5mm/OD)",
+   "src": "panel-pc-d210-11ks-html",
+   "line": "ROW: D210-11KS | Core i3-7100U | 0 | 1 | 1 | 4 / 0 | 1 combo jack | 2 | 2 | optional | DC-in 8~24V(2.5mm/ID, 5.5mm/OD)"
+  },
+  {
+   "label": "1. ODD",
+   "value": "2. Card Reader",
+   "src": "panel-pc-maestro1070-html",
+   "line": "ROW: 1. ODD | 2. Card Reader"
+  },
+  {
+   "label": "3. USB 2.0 x 2",
+   "value": "4. RJ-45",
+   "src": "panel-pc-maestro1070-html",
+   "line": "ROW: 3. USB 2.0 x 2 | 4. RJ-45"
+  },
+  {
+   "label": "5. DC-IN",
+   "value": "6. USB 3.0 x 4",
+   "src": "panel-pc-maestro1070-html",
+   "line": "ROW: 5. DC-IN | 6. USB 3.0 x 4"
+  },
+  {
+   "label": "7. VGA",
+   "value": "8. HDMI-IN",
+   "src": "panel-pc-maestro1070-html",
+   "line": "ROW: 7. VGA | 8. HDMI-IN"
+  },
+  {
+   "label": "9. Headphone",
+   "value": "10. MIC",
+   "src": "panel-pc-maestro1070-html",
+   "line": "ROW: 9. Headphone | 10. MIC"
+  },
+  {
+   "label": "11. ODD",
+   "value": "12. Card Reader",
+   "src": "panel-pc-maestro1070-html",
+   "line": "ROW: 11. ODD | 12. Card Reader"
+  },
+  {
+   "label": "13. USB 2.0 x 2",
+   "value": "14. DC-IN",
+   "src": "panel-pc-maestro1070-html",
+   "line": "ROW: 13. USB 2.0 x 2 | 14. DC-IN"
+  },
+  {
+   "label": "15. USB 3.0 x 2",
+   "value": "16. DP",
+   "src": "panel-pc-maestro1070-html",
+   "line": "ROW: 15. USB 3.0 x 2 | 16. DP"
+  },
+  {
+   "label": "17. HDMI",
+   "value": "18. RJ-45 x 2",
+   "src": "panel-pc-maestro1070-html",
+   "line": "ROW: 17. HDMI | 18. RJ-45 x 2"
+  },
+  {
+   "label": "19. USB 3.0 x 2",
+   "value": "20. Headphone",
+   "src": "panel-pc-maestro1070-html",
+   "line": "ROW: 19. USB 3.0 x 2 | 20. Headphone"
+  },
+  {
+   "label": "Panel",
+   "value": "16:9, 1920 x 1080, full HD support | 21.5\" (for M1070) | 21.5\" (for M1070) | 21.5\" (for M1070) | 21.5\" (for M1070)",
+   "src": "panel-pc-maestro1070-html",
+   "line": "ROW: Panel | 16:9, 1920 x 1080, full HD support | 21.5\" (for M1070) | 21.5\" (for M1070) | 21.5\" (for M1070) | 21.5\" (for M1070)"
+  },
+  {
+   "label": "23.6\" (for M1080)",
+   "value": "23.6\" (for M1080) | 23.6\" (for M1080) | 23.6\" (for M1080)",
+   "src": "panel-pc-maestro1070-html",
+   "line": "ROW: 23.6\" (for M1080) | 23.6\" (for M1080) | 23.6\" (for M1080) | 23.6\" (for M1080)"
+  },
+  {
+   "label": "CPU",
+   "value": "65W Skylake/Kabylake CPU support | ✓ | ✓ | ✓ | ✓",
+   "src": "panel-pc-maestro1070-html",
+   "line": "ROW: CPU | 65W Skylake/Kabylake CPU support | ✓ | ✓ | ✓ | ✓"
+  },
+  {
+   "label": "Main board form factor",
+   "value": "Thin Mini-ITX | ✓ | ✓ | ✓ | ✓",
+   "src": "panel-pc-maestro1070-html",
+   "line": "ROW: Main board form factor | Thin Mini-ITX | ✓ | ✓ | ✓ | ✓"
+  },
+  {
+   "label": "Chipset",
+   "value": "Skylake/Kabylake H110 (MB: PH11SI) | ✓ | ✓",
+   "src": "panel-pc-maestro1070-html",
+   "line": "ROW: Chipset | Skylake/Kabylake H110 (MB: PH11SI) | ✓ | ✓ | |"
+  },
+  {
+   "label": "Skylake/Kabylake H110 (MB: PH12SI sku B)",
+   "value": "✓",
+   "src": "panel-pc-maestro1070-html",
+   "line": "ROW: Skylake/Kabylake H110 (MB: PH12SI sku B) | | | ✓ |"
+  },
+  {
+   "label": "Skylake/Kabylake Q170 (MB: PH12SI sku D)",
+   "value": "✓",
+   "src": "panel-pc-maestro1070-html",
+   "line": "ROW: Skylake/Kabylake Q170 (MB: PH12SI sku D) | | | | ✓"
+  },
+  {
+   "label": "Memory",
+   "value": "x2 SO-DIMM slots, DDR4, 2133, up to 32GB | ✓ | ✓ | ✓ | ✓",
+   "src": "panel-pc-maestro1070-html",
+   "line": "ROW: Memory | x2 SO-DIMM slots, DDR4, 2133, up to 32GB | ✓ | ✓ | ✓ | ✓"
+  },
+  {
+   "label": "Audio",
+   "value": "High definition audio codec | ✓ | ✓ | ✓ | ✓",
+   "src": "panel-pc-maestro1070-html",
+   "line": "ROW: Audio | High definition audio codec | ✓ | ✓ | ✓ | ✓"
+  },
+  {
+   "label": "SATA HDD",
+   "value": "2.5\" / 3.5\", SATA3, (HDD/SDD type support) | ✓ | ✓ | ✓ | ✓",
+   "src": "panel-pc-maestro1070-html",
+   "line": "ROW: SATA HDD | 2.5\" / 3.5\", SATA3, (HDD/SDD type support) | ✓ | ✓ | ✓ | ✓"
+  },
+  {
+   "label": "SATA ODD",
+   "value": "Slim 9.5mm, tray type | ✓ | ✓ | ✓ | ✓",
+   "src": "panel-pc-maestro1070-html",
+   "line": "ROW: SATA ODD | Slim 9.5mm, tray type | ✓ | ✓ | ✓ | ✓"
+  },
+  {
+   "label": "Mini card",
+   "value": "Half-length slot x 1, support wireless card | ✓ | ✓ | ✓",
+   "src": "panel-pc-maestro1070-html",
+   "line": "ROW: Mini card | Half-length slot x 1, support wireless card | ✓ | | ✓ | ✓"
+  },
+  {
+   "label": "Full-length slot x 1, support mSATA",
+   "value": "✓ | ✓ | ✓",
+   "src": "panel-pc-maestro1070-html",
+   "line": "ROW: Full-length slot x 1, support mSATA | ✓ | | ✓ | ✓"
+  },
+  {
+   "label": "M.2(optional)",
+   "value": "2230 E key slot x1, support wireless card | ✓",
+   "src": "panel-pc-maestro1070-html",
+   "line": "ROW: M.2(optional) | 2230 E key slot x1, support wireless card | | ✓ | |"
+  },
+  {
+   "label": "2242 M key slot x1, support storage",
+   "value": "✓",
+   "src": "panel-pc-maestro1070-html",
+   "line": "ROW: 2242 M key slot x1, support storage | | ✓ | |"
+  },
+  {
+   "label": "LAN Speed",
+   "value": "10/100/1000 Ethernet | ✓ | ✓ | ✓ | ✓",
+   "src": "panel-pc-maestro1070-html",
+   "line": "ROW: LAN Speed | 10/100/1000 Ethernet | ✓ | ✓ | ✓ | ✓"
+  },
+  {
+   "label": "Webcam",
+   "value": "1.0 HD mega pixel, HD 720p 16:9 lens with array digital microphone | ✓ | ✓",
+   "src": "panel-pc-maestro1070-html",
+   "line": "ROW: Webcam | 1.0 HD mega pixel, HD 720p 16:9 lens with array digital microphone | ✓ | ✓ | |"
+  },
+  {
+   "label": "Speaker",
+   "value": "High quality speaker 5W x 2 | ✓ | ✓ | ✓ | ✓",
+   "src": "panel-pc-maestro1070-html",
+   "line": "ROW: Speaker | High quality speaker 5W x 2 | ✓ | ✓ | ✓ | ✓"
+  },
+  {
+   "label": "Stand type",
+   "value": "Alumium L-stand | ✓ | ✓ | ✓ | ✓",
+   "src": "panel-pc-maestro1070-html",
+   "line": "ROW: Stand type | Alumium L-stand | ✓ | ✓ | ✓ | ✓"
+  },
+  {
+   "label": "System I/O ports",
+   "value": "USB3.0 x 4, HD-in, VGA-out, RJ45 x 1, Mic-in, Head phone out, DC inlet | ✓ | ✓",
+   "src": "panel-pc-maestro1070-html",
+   "line": "ROW: System I/O ports | USB3.0 x 4, HD-in, VGA-out, RJ45 x 1, Mic-in, Head phone out, DC inlet | ✓ | ✓ | |"
+  },
+  {
+   "label": "USB3.0 x 4, HD-out, DP-out, RJ45 x2, Mic-in, Head phone out, DC inlet",
+   "value": "✓ | ✓",
+   "src": "panel-pc-maestro1070-html",
+   "line": "ROW: USB3.0 x 4, HD-out, DP-out, RJ45 x2, Mic-in, Head phone out, DC inlet | | | ✓ | ✓"
+  },
+  {
+   "label": "Side I/O ports",
+   "value": "USB2.0 x 2, 4-in-1 card reader | ✓ | ✓ | ✓ | ✓",
+   "src": "panel-pc-maestro1070-html",
+   "line": "ROW: Side I/O ports | USB2.0 x 2, 4-in-1 card reader | ✓ | ✓ | ✓ | ✓"
+  },
+  {
+   "label": "System control button",
+   "value": "Power button, HD-in button, Brightness control | ✓ | ✓",
+   "src": "panel-pc-maestro1070-html",
+   "line": "ROW: System control button | Power button, HD-in button, Brightness control | ✓ | ✓ | |"
+  },
+  {
+   "label": "Power button, Brightness control",
+   "value": "✓ | ✓",
+   "src": "panel-pc-maestro1070-html",
+   "line": "ROW: Power button, Brightness control | | | ✓ | ✓"
+  },
+  {
+   "label": "L6 / L10 System Antenna",
+   "value": "Dual Band for PCI-E Wireless Card (default) | ✓ | ✓ | ✓",
+   "src": "panel-pc-maestro1070-html",
+   "line": "ROW: L6 / L10 System Antenna | Dual Band for PCI-E Wireless Card (default) | ✓ | | ✓ | ✓"
+  },
+  {
+   "label": "L5 System Antenna",
+   "value": "Dual Band for M.2 Wireless Card (default) | ✓ | ✓ | ✓ | ✓",
+   "src": "panel-pc-maestro1070-html",
+   "line": "ROW: L5 System Antenna | Dual Band for M.2 Wireless Card (default) | ✓ | ✓ | ✓ | ✓"
+  },
+  {
+   "label": "TPM (Hardware TPM)",
+   "value": "Trusted Platform Module 2.0 (optional) | ✓ | ✓",
+   "src": "panel-pc-maestro1070-html",
+   "line": "ROW: TPM (Hardware TPM) | Trusted Platform Module 2.0 (optional) | | | ✓ | ✓"
+  },
+  {
+   "label": "Power Adapter",
+   "value": "19V 135W | ✓ | ✓ | ✓ | ✓",
+   "src": "panel-pc-maestro1070-html",
+   "line": "ROW: Power Adapter | 19V 135W | ✓ | ✓ | ✓ | ✓"
+  },
+  {
+   "label": "Touch panel",
+   "value": "Projective Capacitive Touch, edge-to-edge design (optional)",
+   "src": "panel-pc-maestro1070-html",
+   "line": "ROW: Touch panel | Projective Capacitive Touch, edge-to-edge design (optional)"
+  },
+  {
+   "label": "VESA mount",
+   "value": "VESA mount support 100mmx100mm (optional)",
+   "src": "panel-pc-maestro1070-html",
+   "line": "ROW: VESA mount | VESA mount support 100mmx100mm (optional)"
+  },
+  {
+   "label": "ODD Type",
+   "value": "DVD super-multi double layer (optional), Blu-ray ODD support (optional)",
+   "src": "panel-pc-maestro1070-html",
+   "line": "ROW: ODD Type | DVD super-multi double layer (optional), Blu-ray ODD support (optional)"
+  },
+  {
+   "label": "Wireless",
+   "value": "Mini PCI-E card, 802.11 b/g/n + BT (optional)",
+   "src": "panel-pc-maestro1070-html",
+   "line": "ROW: Wireless | Mini PCI-E card, 802.11 b/g/n + BT (optional)"
+  },
+  {
+   "label": "Weight",
+   "value": "8.9kg (21.5”)",
+   "src": "panel-pc-maestro1070-html",
+   "line": "ROW: Weight | 8.9kg (21.5”)"
+  },
+  {
+   "label": "Dimension",
+   "value": "L539.5mm x W419.7mm x D199.5 (21.5” with stand)",
+   "src": "panel-pc-maestro1070-html",
+   "line": "ROW: Dimension | L539.5mm x W419.7mm x D199.5 (21.5” with stand)"
+  },
+  {
+   "label": "Operating System",
+   "value": "SKL: Windows 7 32bit/64bit, Windows 10 64bit, Linux (support by request)",
+   "src": "panel-pc-maestro1070-html",
+   "line": "ROW: Operating System | SKL: Windows 7 32bit/64bit, Windows 10 64bit, Linux (support by request)"
+  },
+  {
+   "label": "Dimension (L x W x H)",
+   "value": "499.5 x 301.9 x 29mm",
+   "src": "panel-pc-maestro200-html",
+   "line": "Dimension (L x W x H): 499.5 x 301.9 x 29mm"
+  },
+  {
+   "label": "Weight",
+   "value": "3.2kg~3.8kg",
+   "src": "panel-pc-maestro200-html",
+   "line": "Weight: 3.2kg~3.8kg"
+  },
+  {
+   "label": "1. Card Reader",
+   "value": "2. Audio Jack",
+   "src": "panel-pc-maestro200-html",
+   "line": "ROW: 1. Card Reader | 2. Audio Jack"
+  },
+  {
+   "label": "3. USB 2 x 1",
+   "value": "4. USB 3 x 1",
+   "src": "panel-pc-maestro200-html",
+   "line": "ROW: 3. USB 2 x 1 | 4. USB 3 x 1"
+  },
+  {
+   "label": "5. HD-in x 1",
+   "value": "6. GLAN x 1",
+   "src": "panel-pc-maestro200-html",
+   "line": "ROW: 5. HD-in x 1 | 6. GLAN x 1"
+  },
+  {
+   "label": "7. DC-in Jack",
+   "value": "8. K-lock",
+   "src": "panel-pc-maestro200-html",
+   "line": "ROW: 7. DC-in Jack | 8. K-lock"
+  },
+  {
+   "label": "9. USB2 x 4",
+   "value": "10. RS232 x 2",
+   "src": "panel-pc-maestro200-html",
+   "line": "ROW: 9. USB2 x 4 | 10. RS232 x 2"
+  },
+  {
+   "label": "11. GLAN x 1",
+   "value": "12. DC-in Jack",
+   "src": "panel-pc-maestro200-html",
+   "line": "ROW: 11. GLAN x 1 | 12. DC-in Jack"
+  },
+  {
+   "label": "Side I/O Edition",
+   "value": "Rear I/O Edition",
+   "src": "panel-pc-maestro200-html",
+   "line": "ROW: Side I/O Edition | Rear I/O Edition"
+  },
+  {
+   "label": "Chassis",
+   "value": "White / Black | White or Black | White or Black",
+   "src": "panel-pc-maestro200-html",
+   "line": "ROW: Chassis | White / Black | White or Black | White or Black"
+  },
+  {
+   "label": "Panel",
+   "value": "19.5” TFT LCD with LED Backlight 30,000hrs | ✓ | ✓",
+   "src": "panel-pc-maestro200-html",
+   "line": "ROW: Panel | 19.5” TFT LCD with LED Backlight 30,000hrs | ✓ | ✓"
+  },
+  {
+   "label": "Touch Panel",
+   "value": "Projective Capacitive Touch (10 Point) | (Optional) | (Optional)",
+   "src": "panel-pc-maestro200-html",
+   "line": "ROW: Touch Panel | Projective Capacitive Touch (10 Point) | (Optional) | (Optional)"
+  },
+  {
+   "label": "Chassis",
+   "value": "Plastic Enclosure | ✓ | ✓",
+   "src": "panel-pc-maestro200-html",
+   "line": "ROW: Chassis | Plastic Enclosure | ✓ | ✓"
+  },
+  {
+   "label": "Wall Mount",
+   "value": "VESA Mount (100mm x 100mm) | (Optional) | ✓",
+   "src": "panel-pc-maestro200-html",
+   "line": "ROW: Wall Mount | VESA Mount (100mm x 100mm) | (Optional) | ✓"
+  },
+  {
+   "label": "Stand Type",
+   "value": "Photo Frame Stand | ✓ | ✓",
+   "src": "panel-pc-maestro200-html",
+   "line": "ROW: Stand Type | Photo Frame Stand | ✓ | ✓"
+  },
+  {
+   "label": "Security Lock",
+   "value": "Kensington Lock | ✓ | ✓",
+   "src": "panel-pc-maestro200-html",
+   "line": "ROW: Security Lock | Kensington Lock | ✓ | ✓"
+  },
+  {
+   "label": "Speaker",
+   "value": "2W+2W L/R speakers | ✓ | ✓",
+   "src": "panel-pc-maestro200-html",
+   "line": "ROW: Speaker | 2W+2W L/R speakers | ✓ | ✓"
+  },
+  {
+   "label": "Webcam",
+   "value": "1.0M HD (720p) 16:9 Lens with two digital microphone | ✓ | ✓",
+   "src": "panel-pc-maestro200-html",
+   "line": "ROW: Webcam | 1.0M HD (720p) 16:9 Lens with two digital microphone | ✓ | ✓"
+  },
+  {
+   "label": "Function Buttons",
+   "value": "Home button | ✓ | ✓",
+   "src": "panel-pc-maestro200-html",
+   "line": "ROW: Function Buttons | Home button | ✓ | ✓"
+  },
+  {
+   "label": "Power button",
+   "value": "✓ | ✓",
+   "src": "panel-pc-maestro200-html",
+   "line": "ROW: Power button | ✓ | ✓"
+  },
+  {
+   "label": "HD-in button",
+   "value": "✓",
+   "src": "panel-pc-maestro200-html",
+   "line": "ROW: HD-in button | ✓ |"
+  },
+  {
+   "label": "Volume up/down",
+   "value": "✓",
+   "src": "panel-pc-maestro200-html",
+   "line": "ROW: Volume up/down | ✓ |"
+  },
+  {
+   "label": "Rotation lock",
+   "value": "✓",
+   "src": "panel-pc-maestro200-html",
+   "line": "ROW: Rotation lock | ✓ |"
+  },
+  {
+   "label": "Main Board Function",
+   "value": "CPU/Chipset: Intel Bay Trail-M SOC, N2930 | ✓ | ✓",
+   "src": "panel-pc-maestro200-html",
+   "line": "ROW: Main Board Function | CPU/Chipset: Intel Bay Trail-M SOC, N2930 | ✓ | ✓"
+  },
+  {
+   "label": "DDR3L So-Dimm Slot x 1 (up to 8GB)",
+   "value": "✓ | ✓",
+   "src": "panel-pc-maestro200-html",
+   "line": "ROW: DDR3L So-Dimm Slot x 1 (up to 8GB) | ✓ | ✓"
+  },
+  {
+   "label": "Full-length Mini PCIe slot x 1",
+   "value": "✓",
+   "src": "panel-pc-maestro200-html",
+   "line": "ROW: Full-length Mini PCIe slot x 1 | ✓ |"
+  },
+  {
+   "label": "Half-length MiniPCIe slot x 1",
+   "value": "✓ | ✓",
+   "src": "panel-pc-maestro200-html",
+   "line": "ROW: Half-length MiniPCIe slot x 1 | ✓ | ✓"
+  },
+  {
+   "label": "External I/O",
+   "value": "DC Inlet x 1 | ✓ | ✓",
+   "src": "panel-pc-maestro200-html",
+   "line": "ROW: External I/O | DC Inlet x 1 | ✓ | ✓"
+  },
+  {
+   "label": "USB 2.0",
+   "value": "✓ x 1 | ✓ x 4",
+   "src": "panel-pc-maestro200-html",
+   "line": "ROW: USB 2.0 | ✓ x 1 | ✓ x 4"
+  },
+  {
+   "label": "RS232 x 2",
+   "value": "✓ x 2",
+   "src": "panel-pc-maestro200-html",
+   "line": "ROW: RS232 x 2 | | ✓ x 2"
+  },
+  {
+   "label": "GLAN x 1",
+   "value": "✓ | ✓",
+   "src": "panel-pc-maestro200-html",
+   "line": "ROW: GLAN x 1 | ✓ | ✓"
+  },
+  {
+   "label": "USB3.0 x 1",
+   "value": "✓",
+   "src": "panel-pc-maestro200-html",
+   "line": "ROW: USB3.0 x 1 | ✓ |"
+  },
+  {
+   "label": "HD-in x 1",
+   "value": "✓",
+   "src": "panel-pc-maestro200-html",
+   "line": "ROW: HD-in x 1 | ✓ |"
+  },
+  {
+   "label": "Audio combo jack x 1",
+   "value": "✓",
+   "src": "panel-pc-maestro200-html",
+   "line": "ROW: Audio combo jack x 1 | ✓ |"
+  },
+  {
+   "label": "SD card reader x 1",
+   "value": "✓",
+   "src": "panel-pc-maestro200-html",
+   "line": "ROW: SD card reader x 1 | ✓ |"
+  },
+  {
+   "label": "OS",
+   "value": "Windows 7/8.1/10 | ✓ | ✓",
+   "src": "panel-pc-maestro200-html",
+   "line": "ROW: OS | Windows 7/8.1/10 | ✓ | ✓"
+  },
+  {
+   "label": "Wireless LAN",
+   "value": "Mini. Card, 802.11 b/g/n, with BT (optional) | ✓ | ✓",
+   "src": "panel-pc-maestro200-html",
+   "line": "ROW: Wireless LAN | Mini. Card, 802.11 b/g/n, with BT (optional) | ✓ | ✓"
+  },
+  {
+   "label": "Weight",
+   "value": "3kg | ✓ | ✓",
+   "src": "panel-pc-maestro200-html",
+   "line": "ROW: Weight | 3kg | ✓ | ✓"
+  },
+  {
+   "label": "Dimension",
+   "value": "L501.7mm*W309.41mm*D29mm | ✓ | ✓",
+   "src": "panel-pc-maestro200-html",
+   "line": "ROW: Dimension | L501.7mm*W309.41mm*D29mm | ✓ | ✓"
+  },
+  {
+   "label": "Power Adapter",
+   "value": "19V, 65W | ✓ | ✓",
+   "src": "panel-pc-maestro200-html",
+   "line": "ROW: Power Adapter | 19V, 65W | ✓ | ✓"
+  },
+  {
+   "label": "STORAGE DISK DRIVE",
+   "value": "SATA 2.5\" HDD/SSD bay x 1 | ✓",
+   "src": "panel-pc-maestro200-html",
+   "line": "ROW: STORAGE DISK DRIVE | SATA 2.5\" HDD/SSD bay x 1 | ✓ |"
+  },
+  {
+   "label": "3. USB 2.0 x 2",
+   "value": "4. DC-IN",
+   "src": "panel-pc-maestro3070-html",
+   "line": "ROW: 3. USB 2.0 x 2 | 4. DC-IN"
+  },
+  {
+   "label": "5. USB 3.0 x 2",
+   "value": "6. DP",
+   "src": "panel-pc-maestro3070-html",
+   "line": "ROW: 5. USB 3.0 x 2 | 6. DP"
+  },
+  {
+   "label": "7. HDMI",
+   "value": "8. RJ-45",
+   "src": "panel-pc-maestro3070-html",
+   "line": "ROW: 7. HDMI | 8. RJ-45"
+  },
+  {
+   "label": "9. USB 3.0 x 2",
+   "value": "10. Headphone",
+   "src": "panel-pc-maestro3070-html",
+   "line": "ROW: 9. USB 3.0 x 2 | 10. Headphone"
+  },
+  {
+   "label": "Display Type",
+   "value": "21.5\" TFT-LCD",
+   "src": "panel-pc-maestro3070-html",
+   "line": "ROW: Display Type | 21.5\" TFT-LCD |"
+  },
+  {
+   "label": "Max. Resolution",
+   "value": "1920 x 1080",
+   "src": "panel-pc-maestro3070-html",
+   "line": "ROW: Max. Resolution | 1920 x 1080 |"
+  },
+  {
+   "label": "Max. Colors",
+   "value": "16.7M (6bit)",
+   "src": "panel-pc-maestro3070-html",
+   "line": "ROW: Max. Colors | 16.7M (6bit) |"
+  },
+  {
+   "label": "Luminance",
+   "value": "300 cd/m 2",
+   "src": "panel-pc-maestro3070-html",
+   "line": "ROW: Luminance | 300 cd/m 2 |"
+  },
+  {
+   "label": "Viewing Angle",
+   "value": "170°(H), 160°(V)",
+   "src": "panel-pc-maestro3070-html",
+   "line": "ROW: Viewing Angle | 170°(H), 160°(V) |"
+  },
+  {
+   "label": "LED Backlight (Hours)",
+   "value": "30,000",
+   "src": "panel-pc-maestro3070-html",
+   "line": "ROW: LED Backlight (Hours) | 30,000 |"
+  },
+  {
+   "label": "Type",
+   "value": "P-CAP",
+   "src": "panel-pc-maestro3070-html",
+   "line": "ROW: Type | P-CAP |"
+  },
+  {
+   "label": "PH12FEI",
+   "value": "Processor | 8th Generation Intel ® Core™ i Series LGA1151 Socket Processor, TDP Max. 65W",
+   "src": "panel-pc-maestro3070-html",
+   "line": "ROW: PH12FEI | Processor | 8th Generation Intel ® Core™ i Series LGA1151 Socket Processor, TDP Max. 65W"
+  },
+  {
+   "label": "Chipset",
+   "value": "H310",
+   "src": "panel-pc-maestro3070-html",
+   "line": "ROW: Chipset | H310"
+  },
+  {
+   "label": "System Memory",
+   "value": "DDR4 2666MHz, 260-pin SO-DIMM x 2, Max. 32GB (Non-ECC)",
+   "src": "panel-pc-maestro3070-html",
+   "line": "ROW: System Memory | DDR4 2666MHz, 260-pin SO-DIMM x 2, Max. 32GB (Non-ECC)"
+  },
+  {
+   "label": "Ethernet",
+   "value": "Intel ® I219-LM Giga LAN",
+   "src": "panel-pc-maestro3070-html",
+   "line": "ROW: Ethernet | Intel ® I219-LM Giga LAN"
+  },
+  {
+   "label": "Storage Disk Drive",
+   "value": "SATA 2.5”/3.5\" HDD/SSD bay x 1",
+   "src": "panel-pc-maestro3070-html",
+   "line": "ROW: Storage Disk Drive | SATA 2.5”/3.5\" HDD/SSD bay x 1"
+  },
+  {
+   "label": "Expansion Slot",
+   "value": "1 x M.2 2230 E key slot",
+   "src": "panel-pc-maestro3070-html",
+   "line": "ROW: Expansion Slot | 1 x M.2 2230 E key slot"
+  },
+  {
+   "label": "Stereo Speaker",
+   "value": "5W x 2",
+   "src": "panel-pc-maestro3070-html",
+   "line": "ROW: Stereo Speaker | 5W x 2"
+  },
+  {
+   "label": "OS Support",
+   "value": "Windows 10 64bit, Linux (support by request)",
+   "src": "panel-pc-maestro3070-html",
+   "line": "ROW: OS Support | Windows 10 64bit, Linux (support by request)"
+  },
+  {
+   "label": "USB 2.0",
+   "value": "2",
+   "src": "panel-pc-maestro3070-html",
+   "line": "ROW: USB 2.0 | 2"
+  },
+  {
+   "label": "4-in-1 Card Reader",
+   "value": "1",
+   "src": "panel-pc-maestro3070-html",
+   "line": "ROW: 4-in-1 Card Reader | 1"
+  },
+  {
+   "label": "ODD",
+   "value": "DVD super-multi double layer (optional), Blu-ray ODD support (optional)",
+   "src": "panel-pc-maestro3070-html",
+   "line": "ROW: ODD | DVD super-multi double layer (optional), Blu-ray ODD support (optional)"
+  },
+  {
+   "label": "Webcam",
+   "value": "1.0 HD mega pixel, HD 720p 16:9 lens with array digital microphone",
+   "src": "panel-pc-maestro3070-html",
+   "line": "ROW: Webcam | 1.0 HD mega pixel, HD 720p 16:9 lens with array digital microphone"
+  },
+  {
+   "label": "System Button",
+   "value": "Power, Brightness control",
+   "src": "panel-pc-maestro3070-html",
+   "line": "ROW: System Button | Power, Brightness control"
+  },
+  {
+   "label": "Power Input",
+   "value": "DC 19V",
+   "src": "panel-pc-maestro3070-html",
+   "line": "ROW: Power Input | DC 19V"
+  },
+  {
+   "label": "Power Adapter",
+   "value": "AC to DC adapter",
+   "src": "panel-pc-maestro3070-html",
+   "line": "ROW: Power Adapter | AC to DC adapter"
+  },
+  {
+   "label": "Mounting",
+   "value": "VESA mount support 100mm x 100mm (optional)",
+   "src": "panel-pc-maestro3070-html",
+   "line": "ROW: Mounting | VESA mount support 100mm x 100mm (optional)"
+  },
+  {
+   "label": "Dimension",
+   "value": "539.5mm x 419.7mm x 199.5mm (w/ Stand)",
+   "src": "panel-pc-maestro3070-html",
+   "line": "ROW: Dimension | 539.5mm x 419.7mm x 199.5mm (w/ Stand)"
+  },
+  {
+   "label": "Weight",
+   "value": "8.9kg (19.58 lb)",
+   "src": "panel-pc-maestro3070-html",
+   "line": "ROW: Weight | 8.9kg (19.58 lb)"
+  },
+  {
+   "label": "Operating Temperature",
+   "value": "0°C ~ 40°C",
+   "src": "panel-pc-maestro3070-html",
+   "line": "ROW: Operating Temperature | 0°C ~ 40°C"
+  },
+  {
+   "label": "Storage Temperature",
+   "value": "-20°C ~ 60°C",
+   "src": "panel-pc-maestro3070-html",
+   "line": "ROW: Storage Temperature | -20°C ~ 60°C"
+  },
+  {
+   "label": "Shock Resistance",
+   "value": "Operating 50G peak (3 ms duration)",
+   "src": "panel-pc-maestro3070-html",
+   "line": "ROW: Shock Resistance | Operating 50G peak (3 ms duration)"
+  },
+  {
+   "label": "EMC",
+   "value": "CE, FCC Class B",
+   "src": "panel-pc-maestro3070-html",
+   "line": "ROW: EMC | CE, FCC Class B"
+  },
+  {
+   "label": "SKU NAME",
+   "value": "Chipset | DP | HDMI | USB 3.0 / 2.0 / CardReader | Line-out / Mic-in | M.2 2230 E key / M.2 2280 M key | LAN | Wifi/BT | Power",
+   "src": "panel-pc-maestro3070-html",
+   "line": "ROW: SKU NAME | Chipset | DP | HDMI | USB 3.0 / 2.0 / CardReader | Line-out / Mic-in | M.2 2230 E key / M.2 2280 M key | LAN | Wifi/BT | Power"
+  },
+  {
+   "label": "SKU C",
+   "value": "H310 | 1 | 1 | 4 / 2 / 1 | 1 / 1 | 1 / 0 | 0 | optional | DC-in 19V(5.1mm/ ID, 7.4mm/ OD)",
+   "src": "panel-pc-maestro3070-html",
+   "line": "ROW: SKU C | H310 | 1 | 1 | 4 / 2 / 1 | 1 / 1 | 1 / 0 | 0 | optional | DC-in 19V(5.1mm/ ID, 7.4mm/ OD)"
+  },
+  {
+   "label": "Display Type",
+   "value": "23.6\" TFT-LCD",
+   "src": "panel-pc-maestro3080-html",
+   "line": "ROW: Display Type | 23.6\" TFT-LCD |"
+  },
+  {
+   "label": "Dimension",
+   "value": "588.2mm x 444.4mm x 199.5mm (w/Stand)",
+   "src": "panel-pc-maestro3080-html",
+   "line": "ROW: Dimension | 588.2mm x 444.4mm x 199.5mm (w/Stand)"
+  },
+  {
+   "label": "Weight",
+   "value": "9.5kg (20.9 lb)",
+   "src": "panel-pc-maestro3080-html",
+   "line": "ROW: Weight | 9.5kg (20.9 lb)"
+  },
+  {
+   "label": "SKU C",
+   "value": "H310 | 1 | 1 | 4 / 2 / 1 | 1 / 1 | 1 / 0 | 1 | optional | DC-in 19V(5.1mm/ ID, 7.4mm/ OD)",
+   "src": "panel-pc-maestro3080-html",
+   "line": "ROW: SKU C | H310 | 1 | 1 | 4 / 2 / 1 | 1 / 1 | 1 / 0 | 1 | optional | DC-in 19V(5.1mm/ ID, 7.4mm/ OD)"
+  },
+  {
+   "label": "1. K-lock",
+   "value": "2. ODD",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: 1. K-lock | 2. ODD"
+  },
+  {
+   "label": "3. Card Reader",
+   "value": "4. USB 2.0 x 2",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: 3. Card Reader | 4. USB 2.0 x 2"
+  },
+  {
+   "label": "5. Power Key",
+   "value": "6. HDMI-IN",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: 5. Power Key | 6. HDMI-IN"
+  },
+  {
+   "label": "7. RJ-45",
+   "value": "8. DC-IN",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: 7. RJ-45 | 8. DC-IN"
+  },
+  {
+   "label": "9. USB 3.0 x 4",
+   "value": "10. VGA",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: 9. USB 3.0 x 4 | 10. VGA"
+  },
+  {
+   "label": "11. HDMI-IN",
+   "value": "12. Headphone",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: 11. HDMI-IN | 12. Headphone"
+  },
+  {
+   "label": "13. MIC",
+   "value": "14. K-lock",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: 13. MIC | 14. K-lock"
+  },
+  {
+   "label": "15. COM x 4",
+   "value": "16. ODD",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: 15. COM x 4 | 16. ODD"
+  },
+  {
+   "label": "17. Card Reader",
+   "value": "18. USB 2.0 x 2",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: 17. Card Reader | 18. USB 2.0 x 2"
+  },
+  {
+   "label": "19. Power Key",
+   "value": "20. DC-IN",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: 19. Power Key | 20. DC-IN"
+  },
+  {
+   "label": "21. USB 3.0 x 2",
+   "value": "22. DP",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: 21. USB 3.0 x 2 | 22. DP"
+  },
+  {
+   "label": "23. HDMI",
+   "value": "24. RJ-45 x 2",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: 23. HDMI | 24. RJ-45 x 2"
+  },
+  {
+   "label": "25. USB 3.0 x 2",
+   "value": "26. Headphone",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: 25. USB 3.0 x 2 | 26. Headphone"
+  },
+  {
+   "label": "LCD Size",
+   "value": "21.5\" TFT LCD with LED Backlight 40,000hrs",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: LCD Size | 21.5\" TFT LCD with LED Backlight 40,000hrs"
+  },
+  {
+   "label": "Brightness",
+   "value": "250 nits",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: Brightness | 250 nits"
+  },
+  {
+   "label": "Contrast Ratio",
+   "value": "3000",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: Contrast Ratio | 3000"
+  },
+  {
+   "label": "Resolution",
+   "value": "1920 x 1080",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: Resolution | 1920 x 1080"
+  },
+  {
+   "label": "Viewing Angle",
+   "value": "178° / 178°",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: Viewing Angle | 178° / 178°"
+  },
+  {
+   "label": "Touch Screen",
+   "value": "Projective Capacitive Touch, edge-to-edge design (optional)",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: Touch Screen | Projective Capacitive Touch, edge-to-edge design (optional)"
+  },
+  {
+   "label": "CPU",
+   "value": "65W Skylake/Kabylake CPU support | ✓ | ✓ | ✓",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: CPU | 65W Skylake/Kabylake CPU support | ✓ | ✓ | ✓"
+  },
+  {
+   "label": "Main board form factor",
+   "value": "Thin Mini-ITX | ✓ | ✓ | ✓",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: Main board form factor | Thin Mini-ITX | ✓ | ✓ | ✓"
+  },
+  {
+   "label": "Chipset",
+   "value": "Skylake/Kabylake H110 (MB: PH11SI) | ✓ | ✓",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: Chipset | Skylake/Kabylake H110 (MB: PH11SI) | ✓ | ✓ |"
+  },
+  {
+   "label": "Skylake/Kabylake H110 (MB: PH12SI sku B)",
+   "value": "✓",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: Skylake/Kabylake H110 (MB: PH12SI sku B) | | | ✓"
+  },
+  {
+   "label": "Memory",
+   "value": "SO-DIMM slots, DDR4, 2133, up to 32GB | 2 | 2 | 2",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: Memory | SO-DIMM slots, DDR4, 2133, up to 32GB | 2 | 2 | 2"
+  },
+  {
+   "label": "Audio",
+   "value": "High definition audio codec | ✓ | ✓ | ✓",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: Audio | High definition audio codec | ✓ | ✓ | ✓"
+  },
+  {
+   "label": "SATA HDD",
+   "value": "2.5\" / 3.5\", SATA3, (HDD/SDD type support) | ✓ | ✓ | ✓",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: SATA HDD | 2.5\" / 3.5\", SATA3, (HDD/SDD type support) | ✓ | ✓ | ✓"
+  },
+  {
+   "label": "SATA ODD",
+   "value": "Slim 9.5mm, tray type | ✓ | ✓ | ✓",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: SATA ODD | Slim 9.5mm, tray type | ✓ | ✓ | ✓"
+  },
+  {
+   "label": "Mini card",
+   "value": "Half-length slot x 1, support wireless card | ✓ | ✓",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: Mini card | Half-length slot x 1, support wireless card | ✓ | | ✓"
+  },
+  {
+   "label": "Full-length slot x 1, support mSATA",
+   "value": "✓ | ✓",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: Full-length slot x 1, support mSATA | ✓ | | ✓"
+  },
+  {
+   "label": "M.2 (optional)",
+   "value": "2230 E key slot x 1, support wireless card | ✓",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: M.2 (optional) | 2230 E key slot x 1, support wireless card | | ✓ |"
+  },
+  {
+   "label": "2242 M key slot x 1, support storage",
+   "value": "✓",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: 2242 M key slot x 1, support storage | | ✓ |"
+  },
+  {
+   "label": "LAN Speed",
+   "value": "10/100/1000 Ethernet | ✓ | ✓ | ✓",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: LAN Speed | 10/100/1000 Ethernet | ✓ | ✓ | ✓"
+  },
+  {
+   "label": "Webcam",
+   "value": "1.0 HD mega pixel, HD 720p 16:9 lens with array digital microphone | ✓ | ✓",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: Webcam | 1.0 HD mega pixel, HD 720p 16:9 lens with array digital microphone | ✓ | ✓ |"
+  },
+  {
+   "label": "Speaker",
+   "value": "High quality speaker 5W x 2 | ✓ | ✓ | ✓",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: Speaker | High quality speaker 5W x 2 | ✓ | ✓ | ✓"
+  },
+  {
+   "label": "Stand type",
+   "value": "1) Without Stand | ✓ | ✓",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: Stand type | 1) Without Stand | ✓ | ✓ |"
+  },
+  {
+   "label": "System I/O ports",
+   "value": "USB3.0 x 4, HD-in, VGA-out, RJ45 x 1, Mic-in, Head phone out, DC inlet, | ✓ | ✓",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: System I/O ports | USB3.0 x 4, HD-in, VGA-out, RJ45 x 1, Mic-in, Head phone out, DC inlet, | ✓ | ✓ |"
+  },
+  {
+   "label": "USB3.0 x 4, HD-out, DP-out, RJ45 x 2, Mic-in, Head phone out, DC inlet,",
+   "value": "✓",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: USB3.0 x 4, HD-out, DP-out, RJ45 x 2, Mic-in, Head phone out, DC inlet, | | | ✓"
+  },
+  {
+   "label": "Side I/O & Rear I/O ports",
+   "value": "USB2.0 x 2 | ✓ | ✓ | ✓",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: Side I/O & Rear I/O ports | USB2.0 x 2 | ✓ | ✓ | ✓"
+  },
+  {
+   "label": "4-in-1 card reader",
+   "value": "✓ | ✓",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: 4-in-1 card reader | ✓ | ✓ |"
+  },
+  {
+   "label": "COM (RS-232) x 4",
+   "value": "✓",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: COM (RS-232) x 4 | | | ✓"
+  },
+  {
+   "label": "System control button",
+   "value": "Power button, HD-in button | ✓ | ✓",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: System control button | Power button, HD-in button | ✓ | ✓ |"
+  },
+  {
+   "label": "Power Button",
+   "value": "✓",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: Power Button | | | ✓"
+  },
+  {
+   "label": "L6 / L10 System Antenna",
+   "value": "Dual Band for PCI-E Wireless Card (default) | ✓ | ✓",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: L6 / L10 System Antenna | Dual Band for PCI-E Wireless Card (default) | ✓ | | ✓"
+  },
+  {
+   "label": "L5 System Antenna",
+   "value": "Dual Band for M.2 Wireless Card (default) | ✓",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: L5 System Antenna | Dual Band for M.2 Wireless Card (default) | | ✓ |"
+  },
+  {
+   "label": "Power Adapter",
+   "value": "19V 135W | ✓ | ✓ | ✓",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: Power Adapter | 19V 135W | ✓ | ✓ | ✓"
+  },
+  {
+   "label": "VESA mount",
+   "value": "VESA mount support 100mm x 100mm (optional)",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: VESA mount | VESA mount support 100mm x 100mm (optional)"
+  },
+  {
+   "label": "ODD type",
+   "value": "DVD super-multi double layer (optional), Blu-ray ODD support (optional)",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: ODD type | DVD super-multi double layer (optional), Blu-ray ODD support (optional)"
+  },
+  {
+   "label": "Weight",
+   "value": "8.3kg (with desk stand)",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: Weight | 8.3kg (with desk stand)"
+  },
+  {
+   "label": "Dimension",
+   "value": "L538 mm x W429mm x D213mm (with desk stand)",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: Dimension | L538 mm x W429mm x D213mm (with desk stand)"
+  },
+  {
+   "label": "Operating System",
+   "value": "SKL: Windows 7 32bit / 64bit, Windows 10 64bit, Linux (support by request)",
+   "src": "panel-pc-maestro830-html",
+   "line": "ROW: Operating System | SKL: Windows 7 32bit / 64bit, Windows 10 64bit, Linux (support by request)"
+  },
+  {
+   "label": "7. K-lock",
+   "value": "8. COM x 4",
+   "src": "panel-pc-maestro840-html",
+   "line": "ROW: 7. K-lock | 8. COM x 4"
+  },
+  {
+   "label": "9. ODD",
+   "value": "10. Card Reader",
+   "src": "panel-pc-maestro840-html",
+   "line": "ROW: 9. ODD | 10. Card Reader"
+  },
+  {
+   "label": "11. USB 2.0 x 2",
+   "value": "12. Power Key",
+   "src": "panel-pc-maestro840-html",
+   "line": "ROW: 11. USB 2.0 x 2 | 12. Power Key"
+  },
+  {
+   "label": "13. DC-IN",
+   "value": "14. USB 3.0 x 2",
+   "src": "panel-pc-maestro840-html",
+   "line": "ROW: 13. DC-IN | 14. USB 3.0 x 2"
+  },
+  {
+   "label": "15. DP",
+   "value": "16. HDMI",
+   "src": "panel-pc-maestro840-html",
+   "line": "ROW: 15. DP | 16. HDMI"
+  },
+  {
+   "label": "17. RJ-45 x 2",
+   "value": "18. USB 3.0 x 2",
+   "src": "panel-pc-maestro840-html",
+   "line": "ROW: 17. RJ-45 x 2 | 18. USB 3.0 x 2"
+  },
+  {
+   "label": "19. Headerphone",
+   "value": "20. MIC",
+   "src": "panel-pc-maestro840-html",
+   "line": "ROW: 19. Headerphone | 20. MIC"
+  },
+  {
+   "label": "Luminance",
+   "value": "250 cd/m 2",
+   "src": "panel-pc-maestro840-html",
+   "line": "ROW: Luminance | 250 cd/m 2 |"
+  },
+  {
+   "label": "System Button",
+   "value": "Power",
+   "src": "panel-pc-maestro840-html",
+   "line": "ROW: System Button | Power"
+  },
+  {
+   "label": "Power Input",
+   "value": "DC 19V / 12V",
+   "src": "panel-pc-maestro840-html",
+   "line": "ROW: Power Input | DC 19V / 12V"
+  },
+  {
+   "label": "Dimension",
+   "value": "538mm x 429mm x 213mm (w/Stand)",
+   "src": "panel-pc-maestro840-html",
+   "line": "ROW: Dimension | 538mm x 429mm x 213mm (w/Stand)"
+  },
+  {
+   "label": "Weight",
+   "value": "8.3kg (18.26 lb)",
+   "src": "panel-pc-maestro840-html",
+   "line": "ROW: Weight | 8.3kg (18.26 lb)"
+  },
+  {
+   "label": "SKU NAME",
+   "value": "Chipset | DP | HDMI | USB 3.0 / 2.0 / CardReader | Line out / Mic-in | M.2 2230 E key / M.2 2280 M key | LAN | RS232 | Wifi/BT | POWER",
+   "src": "panel-pc-maestro840-html",
+   "line": "ROW: SKU NAME | Chipset | DP | HDMI | USB 3.0 / 2.0 / CardReader | Line out / Mic-in | M.2 2230 E key / M.2 2280 M key | LAN | RS232 | Wifi/BT | POWER"
+  },
+  {
+   "label": "SKU C",
+   "value": "H310 | 1 | 1 | 4/2/1 | 1/q | 1/1 | 2 | 0 | optional | DC-in 19V(5.1mm/ ID, 7.4mm/ OD)",
+   "src": "panel-pc-maestro840-html",
+   "line": "ROW: SKU C | H310 | 1 | 1 | 4/2/1 | 1/q | 1/1 | 2 | 0 | optional | DC-in 19V(5.1mm/ ID, 7.4mm/ OD)"
+  },
+  {
+   "label": "SKU I",
+   "value": "H310 | 1 | 1 | 4/2/1 | 1/q | 1/1 | 2 | 4 | optional | DC-in 19V(5.1mm/ ID, 7.4mm/ OD)",
+   "src": "panel-pc-maestro840-html",
+   "line": "ROW: SKU I | H310 | 1 | 1 | 4/2/1 | 1/q | 1/1 | 2 | 4 | optional | DC-in 19V(5.1mm/ ID, 7.4mm/ OD)"
+  },
+  {
+   "label": "Display Type",
+   "value": "10.1\" TFT-LCD",
+   "src": "panel-pc-p100-10as-html",
+   "line": "ROW: Display Type | 10.1\" TFT-LCD"
+  },
+  {
+   "label": "Max. Resolution",
+   "value": "1280 x 800",
+   "src": "panel-pc-p100-10as-html",
+   "line": "ROW: Max. Resolution | 1280 x 800"
+  },
+  {
+   "label": "Luminance",
+   "value": "400 cd/m 2",
+   "src": "panel-pc-p100-10as-html",
+   "line": "ROW: Luminance | 400 cd/m 2"
+  },
+  {
+   "label": "Viewing Angle",
+   "value": "170°(H), 170°( V)",
+   "src": "panel-pc-p100-10as-html",
+   "line": "ROW: Viewing Angle | 170°(H), 170°( V)"
+  },
+  {
+   "label": "Led Backlight (Hours)",
+   "value": "30,000",
+   "src": "panel-pc-p100-10as-html",
+   "line": "ROW: Led Backlight (Hours) | 30,000"
+  },
+  {
+   "label": "Type",
+   "value": "P-CAP / resistive",
+   "src": "panel-pc-p100-10as-html",
+   "line": "ROW: Type | P-CAP / resistive"
+  },
+  {
+   "label": "Touch Screen",
+   "value": "True-flat 10 points / single point",
+   "src": "panel-pc-p100-10as-html",
+   "line": "ROW: Touch Screen | True-flat 10 points / single point"
+  },
+  {
+   "label": "PD11KS",
+   "value": "Processor | Intel ® Apollo Lake N3350 Processor",
+   "src": "panel-pc-p100-10as-html",
+   "line": "ROW: PD11KS | Processor | Intel ® Apollo Lake N3350 Processor"
+  },
+  {
+   "label": "Chipset",
+   "value": "Intel ® SoC integrated",
+   "src": "panel-pc-p100-10as-html",
+   "line": "ROW: Chipset | Intel ® SoC integrated"
+  },
+  {
+   "label": "System Memory",
+   "value": "DDR3L 1866, 204-pin SO-DIMM x 1, Max. 8 GB (Non-ECC)",
+   "src": "panel-pc-p100-10as-html",
+   "line": "ROW: System Memory | DDR3L 1866, 204-pin SO-DIMM x 1, Max. 8 GB (Non-ECC)"
+  },
+  {
+   "label": "Ethernet",
+   "value": "Intel ® I210 Giga LAN + I210 Giga LAN",
+   "src": "panel-pc-p100-10as-html",
+   "line": "ROW: Ethernet | Intel ® I210 Giga LAN + I210 Giga LAN"
+  },
+  {
+   "label": "I/O Port",
+   "value": "DC in terminal block x 1",
+   "src": "panel-pc-p100-10as-html",
+   "line": "ROW: I/O Port | DC in terminal block x 1"
+  },
+  {
+   "label": "Expansion Slot",
+   "value": "1 x PCI Express Full Mini Card slot (USB / PCIe / SATA) 1 x M.2 2230 E key(PCIe / USB)",
+   "src": "panel-pc-p100-10as-html",
+   "line": "ROW: Expansion Slot | 1 x PCI Express Full Mini Card slot (USB / PCIe / SATA) 1 x M.2 2230 E key(PCIe / USB)"
+  },
+  {
+   "label": "Power Adapter",
+   "value": "AC to DC, DC19V 65W adaptor",
+   "src": "panel-pc-p100-10as-html",
+   "line": "ROW: Power Adapter | AC to DC, DC19V 65W adaptor"
+  },
+  {
+   "label": "Mounting",
+   "value": "VESA 75/Stand",
+   "src": "panel-pc-p100-10as-html",
+   "line": "ROW: Mounting | VESA 75/Stand"
+  },
+  {
+   "label": "Dimension",
+   "value": "178 x 260 x 46.5 (mm)",
+   "src": "panel-pc-p100-10as-html",
+   "line": "ROW: Dimension | 178 x 260 x 46.5 (mm)"
+  },
+  {
+   "label": "Weight",
+   "value": "TBD",
+   "src": "panel-pc-p100-10as-html",
+   "line": "ROW: Weight | TBD"
+  },
+  {
+   "label": "Operating Temperature",
+   "value": "-10°C ~ 50°C",
+   "src": "panel-pc-p100-10as-html",
+   "line": "ROW: Operating Temperature | -10°C ~ 50°C"
+  },
+  {
+   "label": "SKU NAME",
+   "value": "Chipset | VGA/DVI | DP/HDMI | USB 3.0 / 2.0 | GPIO | LAN | RS-232 | Wifi/BT | POWER",
+   "src": "panel-pc-p100-10as-html",
+   "line": "ROW: SKU NAME | Chipset | VGA/DVI | DP/HDMI | USB 3.0 / 2.0 | GPIO | LAN | RS-232 | Wifi/BT | POWER"
+  },
+  {
+   "label": "P100-10AS",
+   "value": "Integrated | 1/0 | 0/1 | 4/0 | 1 | 2 | 2 | optional | 8-24V terminal block",
+   "src": "panel-pc-p100-10as-html",
+   "line": "ROW: P100-10AS | Integrated | 1/0 | 0/1 | 4/0 | 1 | 2 | 2 | optional | 8-24V terminal block"
+  }
+ ],
+ "statements": [
+  {
+   "text": "0~50 °C operating temperature",
+   "src": "box-pc-html"
+  },
+  {
+   "text": "Up to Intel 65W QC support",
+   "src": "panel-pc-maestro1070-html"
+  },
+  {
+   "text": "Full HD Display(1920x1080)",
+   "src": "panel-pc-maestro1070-html"
+  },
+  {
+   "text": "USB2.0 w/ quick charge",
+   "src": "panel-pc-maestro200-html"
+  },
+  {
+   "text": "1280 x 800 Industrial panel",
+   "src": "panel-pc-p100-10as-html"
+  },
+  {
+   "text": "9 | Mrs. Hema Nathan 6A, Everest, Anu Shakti | 500 | 5000 | 0.00%",
+   "src": "pdf-attachment-annual-20return-20-f-y-202020-21-pdf"
+  },
+  {
+   "text": "12 Mr. P Vasantha | C-4A/128, Janakpuri, | 1200 | 12000 | 0.01%",
+   "src": "pdf-attachment-annual-20return-20-f-y-202020-21-pdf"
+  },
+  {
+   "text": "14 V.N. Kabadi HUF | E-44, Masjid Moth, | 5000 | 50000 | 0.02%",
+   "src": "pdf-attachment-annual-20return-20-f-y-202020-21-pdf"
+  },
+  {
+   "text": "Max. Resolution | 1024 x 768, HD",
+   "src": "pdf-attachment-datasheet-d150-b-pdf"
+  },
+  {
+   "text": "| Processor | Intel Bay Trail J1900 Processor (Quad Core, 2M Cache, up to 2.24 GHz)",
+   "src": "pdf-attachment-datasheet-d150-b-pdf"
+  },
+  {
+   "text": "| System Memory | DDR3L 1333 MHz, 2 x 204-pin SO-DIMM, Max. 8GB (Non-ECC)",
+   "src": "pdf-attachment-datasheet-d150-b-pdf"
+  },
+  {
+   "text": "| Stereo Speaker | 2 x 2W",
+   "src": "pdf-attachment-datasheet-d150-b-pdf"
+  },
+  {
+   "text": "Power Input | DC 12V",
+   "src": "pdf-attachment-datasheet-d150-b-pdf"
+  },
+  {
+   "text": "Power Adapter | AC to DC, DC12V / 7A, 84W adapter",
+   "src": "pdf-attachment-datasheet-d150-b-pdf"
+  },
+  {
+   "text": "Dimension | 280 x 355 x 55 (mm)",
+   "src": "pdf-attachment-datasheet-d150-b-pdf"
+  },
+  {
+   "text": "Weight | 5kg (11.1 lb)",
+   "src": "pdf-attachment-datasheet-d150-b-pdf"
+  },
+  {
+   "text": "Operating Temperature | -20°C ~ 50°C",
+   "src": "pdf-attachment-datasheet-d150-b-pdf"
+  },
+  {
+   "text": "Storage Temperature | -20°C ~ 70°C",
+   "src": "pdf-attachment-datasheet-d150-b-pdf"
+  },
+  {
+   "text": "| D150-BR | Resistive | 1 | 1 | 2/2 | 1 / 1 /1 | 1 | 4 | 2 | Optional | DC-in 12V",
+   "src": "pdf-attachment-datasheet-d150-b-pdf"
+  },
+  {
+   "text": "| D150-BP | Pcap | 1 | 1 | 2/2 | 1/1/1 | 1 | 4 | 2 | Optional | DC-in 12V",
+   "src": "pdf-attachment-datasheet-d150-b-pdf"
+  },
+  {
+   "text": "| ● Embedded Device Dashboard | 2 | COM | 6 | HDMI | 10 Line-out",
+   "src": "pdf-attachment-datasheet-d150-l-pdf"
+  },
+  {
+   "text": "| Processor | 4th Gen Intel Haswell LGA1150 Socket Processor, TDP Max. 35W",
+   "src": "pdf-attachment-datasheet-d150-l-pdf"
+  },
+  {
+   "text": "| System Memory | DDR3 1600MHz, 2 x 204-pin SO-DIMM, Max. 16GB (Non-ECC)",
+   "src": "pdf-attachment-datasheet-d150-l-pdf"
+  },
+  {
+   "text": "Power Adapter | AC to DC, DC12V/ 7A, 84W adapter",
+   "src": "pdf-attachment-datasheet-d150-l-pdf"
+  },
+  {
+   "text": "| D150-LR | Resistive | 0/0 | 1/1 | 4/0 | 0/1/1 | 0 | 2 | 2 | Optional | DC-in 12V",
+   "src": "pdf-attachment-datasheet-d150-l-pdf"
+  },
+  {
+   "text": "| D150-LP | Pcap | 0/0 | 1/1 | 4/0 | 0/1/1 | 0 | 2 | 2 | Optional | DC-in 12V",
+   "src": "pdf-attachment-datasheet-d150-l-pdf"
+  },
+  {
+   "text": "● Industrial-grade 15\" TFT LCD with 50,000 hrs backlight lifetime",
+   "src": "pdf-attachment-datasheet-d150-s-pdf"
+  },
+  {
+   "text": "| ● Embedded Device Dashboard | 2 COM | 6 HDMI | 10 Line-out",
+   "src": "pdf-attachment-datasheet-d150-s-pdf"
+  },
+  {
+   "text": "Max. Resolution | 1024 x 768",
+   "src": "pdf-attachment-datasheet-d150-s-pdf"
+  },
+  {
+   "text": "| Processor | 6/7th Gen Intel® Kaby Lake/Skylake LGA1151 Socket Processor, TDP Max. 35W",
+   "src": "pdf-attachment-datasheet-d150-s-pdf"
+  },
+  {
+   "text": "| System Memory | DDR4 2133MHz, 2 x 260-pin SO-DIMM, Max. 32GB (Non-ECC)",
+   "src": "pdf-attachment-datasheet-d150-s-pdf"
+  },
+  {
+   "text": "| D150-SR | Q170 | Resistive | 0/0 | 1/1 | 4/0 | 0/1/1 | 0 | 2 | 2 | Optional | DC-in 12V",
+   "src": "pdf-attachment-datasheet-d150-s-pdf"
+  },
+  {
+   "text": "| D150-SP | Q170 | Pcap | 0/0 | 1/1 | 4/0 | 0/1/1 | 0 | 2 | 2 | Optional | DC-in 12V",
+   "src": "pdf-attachment-datasheet-d150-s-pdf"
+  },
+  {
+   "text": "● Industrial-grade 15.6\" Full HD TFT LCD with 40,000 hrs backlight lifetime",
+   "src": "pdf-attachment-datasheet-d151-11ks-pdf"
+  },
+  {
+   "text": "Max. Resolution | 1366 x 768",
+   "src": "pdf-attachment-datasheet-d151-11ks-pdf"
+  },
+  {
+   "text": "| Processor | Intel Kaby Lake-U i3-7100U(Dual Core, 3MB Cache, 2.40 GHz)",
+   "src": "pdf-attachment-datasheet-d151-11ks-pdf"
+  },
+  {
+   "text": "Power Input | DC 8 ~ 24V",
+   "src": "pdf-attachment-datasheet-d151-11ks-pdf"
+  },
+  {
+   "text": "Power Adapter | AC to DC, DC19V/ 3.4A, 65W adapter",
+   "src": "pdf-attachment-datasheet-d151-11ks-pdf"
+  },
+  {
+   "text": "Dimension | 400 x 250 x 44 (mm)",
+   "src": "pdf-attachment-datasheet-d151-11ks-pdf"
+  },
+  {
+   "text": "Weight | 4.8kg (10.58 lb)",
+   "src": "pdf-attachment-datasheet-d151-11ks-pdf"
+  },
+  {
+   "text": "Operating Temperature | 0°C ~ 40°C (32°F ~ 104°F)",
+   "src": "pdf-attachment-datasheet-d151-11ks-pdf"
+  },
+  {
+   "text": "Storage Temperature | -20°C ~ 60°C (-4°F ~ 140°F)",
+   "src": "pdf-attachment-datasheet-d151-11ks-pdf"
+  },
+  {
+   "text": "D151-11KS-7100U | Core i3-7100U | 0 | 1 | 1 | 4/0 | 1 combo jack | 2 | 2 | Optional | DC-in 8~24V",
+   "src": "pdf-attachment-datasheet-d151-11ks-pdf"
+  },
+  {
+   "text": "| NRFID151210-R10 | 5412D7680006 | HF RFID / 13.56MHz NFC reader",
+   "src": "pdf-attachment-datasheet-d151-11ks-pdf"
+  },
+  {
+   "text": "Max. Resolution | 1920 x 1080",
+   "src": "pdf-attachment-datasheet-d210-10ri-pdf"
+  },
+  {
+   "text": "| Processor | Intel Celeron Processor N3160 (Quad Core, 2M Cache, up to 2.24GHz)",
+   "src": "pdf-attachment-datasheet-d210-10ri-pdf"
+  },
+  {
+   "text": "| System Memory | DDR3L 1866MHz, 2 x 204-pin SO-DIMM, Max. 8GB (Non-ECC)",
+   "src": "pdf-attachment-datasheet-d210-10ri-pdf"
+  },
+  {
+   "text": "| Stereo Speaker | 2 x 3W",
+   "src": "pdf-attachment-datasheet-d210-10ri-pdf"
+  },
+  {
+   "text": "Dimension | 520 x 315 x 42 (mm)",
+   "src": "pdf-attachment-datasheet-d210-10ri-pdf"
+  },
+  {
+   "text": "Weight | 10kg (22.04 lb)",
+   "src": "pdf-attachment-datasheet-d210-10ri-pdf"
+  },
+  {
+   "text": "D210-10RI-N3160 | Celeron N3160 | 1 | 0 | 1 | 1/1 | 4/0 | 2 | 1 | Optional | DC-in 8~24V",
+   "src": "pdf-attachment-datasheet-d210-10ri-pdf"
+  },
+  {
+   "text": "Max. Resolution | 1920 x 1080, FHD",
+   "src": "pdf-attachment-datasheet-d210-11ks-pdf"
+  },
+  {
+   "text": "| Processor | 7th Gen Intel Kaby Lake-U i3-7100U(Dual Core, 3MB Cache, 2.40 GHz)",
+   "src": "pdf-attachment-datasheet-d210-11ks-pdf"
+  },
+  {
+   "text": "| System Memory | 2 x DDR4 2133MHz, 260-pin SO-DIMM, Max. 32GB (Non-ECC)",
+   "src": "pdf-attachment-datasheet-d210-11ks-pdf"
+  },
+  {
+   "text": "| D210-11KS | Core i3-7100U | 0 | 1 | 1 | 4/0 | 1 combo jack | 2 | 2 | Optional | DC-in 8~24V",
+   "src": "pdf-attachment-datasheet-d210-11ks-pdf"
+  },
+  {
+   "text": "● 21.5\" Full HD TFT LCD with 30,000 hrs backlight lifetime",
+   "src": "pdf-attachment-datasheet-m1070-pdf"
+  },
+  {
+   "text": "| 2 Card Reader | 6 USB 3.0 | 10 Line-out",
+   "src": "pdf-attachment-datasheet-m1070-pdf"
+  },
+  {
+   "text": "| Processor | 7/6th Gen Intel Kaby Lake/Skylake LGA1151 Socket Processor, TDP Max. 65W",
+   "src": "pdf-attachment-datasheet-m1070-pdf"
+  },
+  {
+   "text": "| Stereo Speaker | 2 x 5W",
+   "src": "pdf-attachment-datasheet-m1070-pdf"
+  },
+  {
+   "text": "Power Input | DC 19V /12V",
+   "src": "pdf-attachment-datasheet-m1070-pdf"
+  },
+  {
+   "text": "Mounting | VESA mount support 100mm x 100mm (optional)",
+   "src": "pdf-attachment-datasheet-m1070-pdf"
+  },
+  {
+   "text": "Dimension | 539.5mm x 419.7mm x 199.5mm (w/ Stand)",
+   "src": "pdf-attachment-datasheet-m1070-pdf"
+  },
+  {
+   "text": "Weight | 8.9kg (19.58 lb)",
+   "src": "pdf-attachment-datasheet-m1070-pdf"
+  },
+  {
+   "text": "Operating Temperature | 0°C ~ 40°C",
+   "src": "pdf-attachment-datasheet-m1070-pdf"
+  },
+  {
+   "text": "Storage Temperature | -20°C ~ 60°C",
+   "src": "pdf-attachment-datasheet-m1070-pdf"
+  },
+  {
+   "text": "M1070-11SI-H110-PE | H110 | 1 | 0 | 1 | 4/2/1 | 1/1 | 1/1 | 0/0 | 1 | optional | DC-in 19V",
+   "src": "pdf-attachment-datasheet-m1070-pdf"
+  },
+  {
+   "text": "M1070-11SI-H110-M2 | H110 | 1 | 0 | 1 | 4/2/1 | 1/1 | 0/0 | 1/1 | 1 | optional | DC-in 19V",
+   "src": "pdf-attachment-datasheet-m1070-pdf"
+  },
+  {
+   "text": "● 23.6\" Full HD TFT LCD with 30,000 hrs backlight lifetime",
+   "src": "pdf-attachment-datasheet-m1080-pdf"
+  },
+  {
+   "text": "Power Input | DC 19V",
+   "src": "pdf-attachment-datasheet-m1080-pdf"
+  },
+  {
+   "text": "Dimension | 588.2mm x 444.4mm x 199.5mm (w/ Stand)",
+   "src": "pdf-attachment-datasheet-m1080-pdf"
+  },
+  {
+   "text": "Weight | 9.5kg (20.9 lb)",
+   "src": "pdf-attachment-datasheet-m1080-pdf"
+  },
+  {
+   "text": "M1080-11SI-H110-M2 | H110 | 1 | 1 | 4/2/1 | 1/1 | 1/1 | 1 | optional | DC-in 19V",
+   "src": "pdf-attachment-datasheet-m1080-pdf"
+  },
+  {
+   "text": "● 19.5\" HD TFT LCD with 30,000 hrs backlight lifetime",
+   "src": "pdf-attachment-datasheet-m200-pdf"
+  },
+  {
+   "text": "Max. Resolution | 1600 x 900",
+   "src": "pdf-attachment-datasheet-m200-pdf"
+  },
+  {
+   "text": "| Processor | Intel Celeron Processor N2930 (2M Cache, up to 2.16 GHz)",
+   "src": "pdf-attachment-datasheet-m200-pdf"
+  },
+  {
+   "text": "| System Memory | DDR3L 1333MHz, 1 x 204-pin SO-DIMM, Max. 8GB (Non-ECC)",
+   "src": "pdf-attachment-datasheet-m200-pdf"
+  },
+  {
+   "text": "Power Adapter | AC to DC 65W adapter",
+   "src": "pdf-attachment-datasheet-m200-pdf"
+  },
+  {
+   "text": "Dimension | 501.7mm x 309.41mm x 29mm",
+   "src": "pdf-attachment-datasheet-m200-pdf"
+  },
+  {
+   "text": "Weight | 3kg (6.6 lb)",
+   "src": "pdf-attachment-datasheet-m200-pdf"
+  },
+  {
+   "text": "Operating Temperature | 0°C ~ 35°C",
+   "src": "pdf-attachment-datasheet-m200-pdf"
+  },
+  {
+   "text": "| M200 | N2930 | 1 | 1/1/1 | 1(combo jack) | 1/1 | 0 | 1 | optional | DC-in 19V",
+   "src": "pdf-attachment-datasheet-m200-pdf"
+  },
+  {
+   "text": "| Processor | 8th Gen Intel Coffee Lake LGA1151 Socket Processor, TDP Max. 65W",
+   "src": "pdf-attachment-datasheet-m3070-pdf"
+  },
+  {
+   "text": "| System Memory | DDR4 2666MHz, 2 x 260-pin SO-DIMM, Max. 32GB (Non-ECC)",
+   "src": "pdf-attachment-datasheet-m3070-pdf"
+  },
+  {
+   "text": "M3070-12FEI-H310-M2 | H310 | 1 | 1 | 4/2/1 | 1/1 | 1/1 | 1 | optional | DC-in 19V",
+   "src": "pdf-attachment-datasheet-m3070-pdf"
+  },
+  {
+   "text": "| 2 | Card Reader | 6 | DisplayPort | 10 Line-out",
+   "src": "pdf-attachment-datasheet-m3080-pdf"
+  },
+  {
+   "text": "M3080-12FEI-H310-M2 | H310 | 1 | 1 | 4/2/1 | 1/1 | 1/0 | 1 | optional | DC-in 19V",
+   "src": "pdf-attachment-datasheet-m3080-pdf"
+  },
+  {
+   "text": "| 3 Card Reader | 8 DC-in | 13 Line-out",
+   "src": "pdf-attachment-datasheet-m830-pdf"
+  },
+  {
+   "text": "Power Input | DC 19V / 12V",
+   "src": "pdf-attachment-datasheet-m830-pdf"
+  },
+  {
+   "text": "Dimension | 538mm x 429mm x 213mm (w/ Stand)",
+   "src": "pdf-attachment-datasheet-m830-pdf"
+  },
+  {
+   "text": "Weight | 8.3kg (18.26 lb)",
+   "src": "pdf-attachment-datasheet-m830-pdf"
+  },
+  {
+   "text": "| M830-11SI-H110-PE | H110 | 1 | 1 | 4/2/1 | 1/1 | 1/1 | 0/0 | 1 | optional | DC-in 19V",
+   "src": "pdf-attachment-datasheet-m830-pdf"
+  },
+  {
+   "text": "| M830-11SI-H110-M2 | H110 | 1 | 1 | 4/2/1 | 1/1 | 0/0 | 1/1 | 1 | optional | DC-in 19V",
+   "src": "pdf-attachment-datasheet-m830-pdf"
+  },
+  {
+   "text": "| 3 | Card Reader | 8 | USB 3.0 | 13 Line-out",
+   "src": "pdf-attachment-datasheet-m840-pdf"
+  },
+  {
+   "text": "| Processor | 8th GenIntel Coffee Lake LGA1151 Socket Processor, TDP Max. 65W",
+   "src": "pdf-attachment-datasheet-m840-pdf"
+  },
+  {
+   "text": "M840-12FEI-H310-M2 | H310 | 1 | 1 | 4/2/1 | 1/1 | 1/1 | 1 | 0 | optional | DC-in 19V",
+   "src": "pdf-attachment-datasheet-m840-pdf"
+  },
+  {
+   "text": "| Intel | Dual LAN | 2 COM port | 1280 x 800 | P-cap Touch",
+   "src": "pdf-attachment-datasheet-p100-10as-pdf"
+  },
+  {
+   "text": "● 10.1\" TFT LCD with 30,000 hrs backlight lifetime",
+   "src": "pdf-attachment-datasheet-p100-10as-pdf"
+  },
+  {
+   "text": "Max. Resolution | 1280 x 800",
+   "src": "pdf-attachment-datasheet-p100-10as-pdf"
+  },
+  {
+   "text": "| System Memory | DDR3L 1866 MHz, 204-pin SO-DIMM x 1, Max. 8GB (Non-ECC)",
+   "src": "pdf-attachment-datasheet-p100-10as-pdf"
+  },
+  {
+   "text": "| 1 x 3-pin Phoenix type terminal block DC input",
+   "src": "pdf-attachment-datasheet-p100-10as-pdf"
+  },
+  {
+   "text": "| 1 x 8bit GPIO terminal block",
+   "src": "pdf-attachment-datasheet-p100-10as-pdf"
+  },
+  {
+   "text": "Power Adapter | AC to DC, DC19V 65W adapter",
+   "src": "pdf-attachment-datasheet-p100-10as-pdf"
+  },
+  {
+   "text": "Dimension | 178 mm x 260 mm x 46.5 mm",
+   "src": "pdf-attachment-datasheet-p100-10as-pdf"
+  },
+  {
+   "text": "Weight | 1.65kg",
+   "src": "pdf-attachment-datasheet-p100-10as-pdf"
+  },
+  {
+   "text": "Operating Temperature | -10°C ~ 50°C",
+   "src": "pdf-attachment-datasheet-p100-10as-pdf"
+  },
+  {
+   "text": "P100-10AS-N3350 | N3350 | 1 | 1 | 4/0 | 1 | 2 | 2 | Optional | 8~24V",
+   "src": "pdf-attachment-datasheet-p100-10as-pdf"
+  },
+  {
+   "text": "P100-10AS-N4200 | N4200 | 1 | 1 | 4/0 | 1 | 2 | 2 | Optional | 8~24V",
+   "src": "pdf-attachment-datasheet-p100-10as-pdf"
+  },
+  {
+   "text": "| Power Supply | (3+1) 4,800W RPSU",
+   "src": "pdf-attachment-tyan-2018-nvidia-catalog-pdf"
+  },
+  {
+   "text": "| Power Supply | (1+1) 2,000W RPSU",
+   "src": "pdf-attachment-tyan-2018-nvidia-catalog-pdf"
+  },
+  {
+   "text": "| Power Supply | (1+1) 1,200W RPSU",
+   "src": "pdf-attachment-tyan-2018-nvidia-catalog-pdf"
+  },
+  {
+   "text": "| Power Supply | (2+1) 3,200W RPSU",
+   "src": "pdf-attachment-tyan-2018-nvidia-catalog-pdf"
+  },
+  {
+   "text": "| Power Supply | (2+2) 4,400W RPSU",
+   "src": "pdf-attachment-tyan-2018-nvidia-catalog-pdf"
+  },
+  {
+   "text": "| Power Supply | (1+1) 1,600W RPSU",
+   "src": "pdf-attachment-tyan-2018-nvidia-catalog-pdf"
+  },
+  {
+   "text": "| (4) double-width PCI-E Gen3 x16 + (1) single-width PCI-E Gen3 x16 +",
+   "src": "pdf-attachment-tyan-2018-nvidia-catalog-pdf"
+  },
+  {
+   "text": "6. Digital Power Supplies 0-300V",
+   "src": "testing-programming-html"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "IATF 16949:2016 Certification",
+   "src": "certifications-html"
+  },
+  {
+   "text": "ISO 9001:2015 Certification",
+   "src": "certifications-html"
+  },
+  {
+   "text": "IPC Member Certification",
+   "src": "certifications-html"
+  },
+  {
+   "text": "UL Certificate of Conformity",
+   "src": "certifications-html"
+  },
+  {
+   "text": "We provide bare Printed Circuit Boards to other EMS players as well as OEM's and ODM's and are an extremely flexible set up. PCB's are manufactured to IPC Class II Standards and all boards are UL approved.",
+   "src": "pcb-manufacturing-html"
+  },
+  {
+   "text": "become RoHS & REACH compliant and achieve maximum possible",
+   "src": "pdf-layout-infopower-20sustainability-20report-pdf"
+  },
+  {
+   "text": "|  Most of our products and processes are RoHS compliant.",
+   "src": "pdf-layout-infopower-20sustainability-20report-pdf"
+  },
+  {
+   "text": "|  Our products are REACH compliant.",
+   "src": "pdf-layout-infopower-20sustainability-20report-pdf"
+  },
+  {
+   "text": "|  We always try to procure only RoHS compliant parts.",
+   "src": "pdf-layout-infopower-20sustainability-20report-pdf"
+  },
+  {
+   "text": "Sahasra is an ISO9001-2008 certified company by TUV Rheinland. We",
+   "src": "pdf-layout-infopower-20sustainability-20report-pdf"
+  }
+ ]
+}

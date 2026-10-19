@@ -1,0 +1,391 @@
+{
+ "supplier": "ark-circuitry-ventures",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 103 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "2022-10-27",
+     "quote": "Well, a printed circuit board assembly or PCBA is essential to an electronic device’s functioning."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "SMT double-sided",
+    "Through-hole (THT) assembly",
+    "Mixed SMT + THT",
+    "Hand soldering / manual wire soldering",
+    "Flex PCB assembly"
+   ],
+   "evidence": [
+    {
+     "src": "2022-10-27",
+     "quote": "The process of a small run SMT Production"
+    },
+    {
+     "src": "about-us",
+     "quote": "Whether it is SMT or through hole or mixed technology for single or double-sided boards, tailor-make boards to meet client requirements."
+    },
+    {
+     "src": "2022-11-12",
+     "quote": "through a volley of discussions, we decided to use a combination of through-hole and surface-mount components that were to be manually soldered on"
+    },
+    {
+     "src": "2023-02-09",
+     "quote": "Using both SMT and through-hole technology we manufactured the PCBs."
+    },
+    {
+     "src": "2022-10-27",
+     "quote": "Stencils eliminate any inconsistencies that may arise from a hand-soldering SMD (surface mount device)."
+    },
+    {
+     "src": "smt-pcb-assembly",
+     "quote": "density on a single board, Surface Mount Technology is the most flexible assembly process would be the best choice."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-015",
+   "value": "01005",
+   "evidence": [
+    {
+     "src": "electro-mechanical-assembly",
+     "quote": "high-speed, precision machines, we can process components down to 01005 and fine pitch down to 0.3mm (BGA, QFN, QFP)."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-016",
+   "selected": [
+    "01005 package supported",
+    "QFN / DFN",
+    "QFP / TQFP / LQFP"
+   ],
+   "evidence": [
+    {
+     "src": "electro-mechanical-assembly",
+     "quote": "high-speed, precision machines, we can process components down to 01005 and fine pitch down to 0.3mm (BGA, QFN, QFP)."
+    },
+    {
+     "src": "electro-mechanical-assembly",
+     "quote": "process components down to 01005 and fine pitch down to 0.3mm (BGA, QFN, QFP)."
+    },
+    {
+     "src": "electro-mechanical-assembly",
+     "quote": "components down to 01005 and fine pitch down to 0.3mm (BGA, QFN, QFP)."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-018",
+   "value": 0.3,
+   "evidence": [
+    {
+     "src": "electro-mechanical-assembly",
+     "quote": "precision machines, we can process components down to 01005 and fine pitch down to 0.3mm (BGA, QFN, QFP)."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-031",
+   "selected": [
+    "ESD-controlled production area"
+   ],
+   "evidence": [
+    {
+     "src": "2022-10-27",
+     "quote": "of the boards.Finally, the PCBs are individually packed in ESD-safe packaging covers along with a small pack of desiccant to keep"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "MCU programming / firmware flashing",
+    "Serial number / label marking",
+    "Box build / enclosure and cable harness integration"
+   ],
+   "evidence": [
+    {
+     "src": "2023-02-09",
+     "quote": "Moreover, prototypes can project costs, technical specifications and programming glitches."
+    },
+    {
+     "src": "2022-11-24",
+     "quote": "they can put out in the market, sell to a buyer(s) or as a white label product (a product sold under names of several buyers)."
+    },
+    {
+     "src": "2022-11-12",
+     "quote": "step-by-step guide to manufacturing small batches of box builds."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-035",
+   "selected": [
+    "Cable and wire harness assembly"
+   ],
+   "evidence": [
+    {
+     "src": "electro-mechanical-assembly",
+     "quote": "displacement, and other complex electrical systems and routing cable and wire harness assemblies into a single box build enclosure."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "RoHS compliant process",
+    "REACH compliant"
+   ],
+   "evidence": [
+    {
+     "src": "2023-05-31",
+     "quote": "CE and ROHS certified or not?"
+    },
+    {
+     "src": "2024-02-15",
+     "quote": "Affordable, miniaturized diagnostic tools powered by PCBs can reach remote areas with limited medical infrastructure."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Rogers / PTFE high-frequency laminates",
+    "Aluminium metal core PCB (MCPCB)",
+    "Polyimide flex PCB",
+    "Rigid-flex PCB"
+   ],
+   "evidence": [
+    {
+     "src": "2024-08-08",
+     "quote": "Overcoming Challenges in High-Frequency PCB Manufacturing"
+    },
+    {
+     "src": "2024-08-28",
+     "quote": "Materials such as FR-4 (flame-retardant) and metal-core PCBs provide the necessary mechanical strength to withstand these"
+    },
+    {
+     "src": "2024-08-28",
+     "quote": "Advanced materials like PTFE (Teflon) and polyimide are used in PCBs for their excellent moisture resistance, preventing"
+    },
+    {
+     "src": "2025-01-18",
+     "quote": "Flexible and Rigid-Flex PCBsFlexible and rigid-flex PCBs are transforming design"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-015",
+   "value": 0.4,
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "We manufacture PCBs ranging from 0.4mm to 1.6mm in thickness with custom size length and width."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-016",
+   "value": 1.6,
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "We manufacture PCBs ranging from 0.4mm to 1.6mm in thickness with custom size length and width."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-017",
+   "selected": [
+    "0.4 mm",
+    "1.6 mm"
+   ],
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "We manufacture PCBs ranging from 0.4mm to 1.6mm in thickness with custom size length and width."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-024",
+   "selected": [
+    "Controlled impedance"
+   ],
+   "evidence": [
+    {
+     "src": "2024-08-08",
+     "quote": "Implement precise impedance control during the design phase and employ techniques like"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-050",
+   "selected": [
+    "Blind vias",
+    "Laser microvias"
+   ],
+   "evidence": [
+    {
+     "src": "2024-01-12",
+     "quote": "Understanding PCB Vias: Blind Vias vs."
+    },
+    {
+     "src": "2024-07-23",
+     "quote": "Unlocking the Potential of High-Density Interconnects (HDI) in PCB Design"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "ENIG (immersion gold)"
+   ],
+   "evidence": [
+    {
+     "src": "2023-06-18",
+     "quote": "Is ENIG the Game-Changer for PCB Boards?"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-001",
+   "selected": [
+    "Impedance test (TDR)"
+   ],
+   "evidence": [
+    {
+     "src": "2024-08-08",
+     "quote": "testing protocols, including time-domain reflectometry (TDR), vector network analysis (VNA), and thermal imaging."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Automated optical inspection (AOI)",
+    "2D X-ray inspection",
+    "Functional test (FCT)",
+    "Burn-in / thermal cycling",
+    "Manual visual inspection under magnification"
+   ],
+   "evidence": [
+    {
+     "src": "2022-11-04",
+     "quote": "to check the functionality, durability and accuracy of the system : automated optical inspection, X-ray Inspection and burn-in test."
+    },
+    {
+     "src": "2022-10-27",
+     "quote": "Once the PCB is ready, it undergoes multiple inspections (microscope, X-ray and burn-in tests) to maintain the quality, durability and"
+    },
+    {
+     "src": "2023-02-17",
+     "quote": "How to Effectively run a Functional Test on a PCB?"
+    },
+    {
+     "src": "2022-10-27",
+     "quote": "is ready, it undergoes multiple inspections (microscope, X-ray and burn-in tests) to maintain the quality, durability and functionality of the"
+    },
+    {
+     "src": "2024-10-18",
+     "quote": "It combines high-speed, high-precision visual inspection to identify defects, ensuring that PCBs meet stringent quality"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-003",
+   "selected": [
+    "Serial number traceability for every board"
+   ],
+   "evidence": [
+    {
+     "src": "2025-01-08",
+     "quote": "Traceability in production."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-001",
+   "selected": [
+    "Turnkey (you buy all components)",
+    "Partial turnkey (you buy some / customer supplies some)"
+   ],
+   "evidence": [
+    {
+     "src": "2024-12-19",
+     "quote": "How Turnkey Solutions Accelerate Product Time-to-Market"
+    },
+    {
+     "src": "turnkey-manufacturing",
+     "quote": "We are flexible in providing full or partial turnkey services."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-007",
+   "selected": [
+    "Digi-Key",
+    "Mouser"
+   ],
+   "evidence": [
+    {
+     "src": "2023-05-31",
+     "quote": "raw materials or components from trusted sources like Mouser and DigiKey."
+    },
+    {
+     "src": "2023-05-31",
+     "quote": "we procure raw materials or components from trusted sources like Mouser and DigiKey."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

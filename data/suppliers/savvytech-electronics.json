@@ -1,0 +1,64 @@
+{
+ "supplier": {
+  "id": "savvytech-electronics",
+  "name": "Savvytech Electronics",
+  "basis": "extracted",
+  "website": "https://www.savvytechpcbs.com",
+  "comment": null,
+  "sources": {
+   "blank-2": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "17d0b9452ff0e36032cce1b91fbeca9f11c5cfcdb713f2ce1548a2a31b056314",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://www.savvytechpcbs.com/blank-2"
+   },
+   "contact-8": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "66ca828d23d74007b86b44a3f39df9f74ac012ea5ceb3d823e621bfe6dfee610",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://www.savvytechpcbs.com/contact-8"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fe7e267a914feb7c179f87627e3140edebfb2814df296faadbbd75dad17aca39",
+    "status": 200,
+    "textLines": 34,
+    "url": "https://www.savvytechpcbs.com/blank-1"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "FAB-001": 1,
+  "FAB-005": [
+   "Aluminium metal core PCB (MCPCB)"
+  ]
+ },
+ "detail": {
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "blank-2",
+     "quote": "## SINGLE SIDED PCBs"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "blank-2",
+     "quote": "## METAL CORE PCBs"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

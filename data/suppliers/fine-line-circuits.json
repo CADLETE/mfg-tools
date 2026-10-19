@@ -1,0 +1,984 @@
+{
+ "supplier": {
+  "id": "fine-line-circuits",
+  "name": "Fine-Line Circuits Ltd",
+  "basis": "extracted",
+  "website": "https://finelineindia.com",
+  "comment": null,
+  "sources": {
+   "about-us-aspirations": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b6f38ad0b18913554831e109bec521b721d0662aa6974ec2b3002bf89c4c84bf",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://www.finelineindia.com/about-us/aspirations/"
+   },
+   "about-us-awards-recognitions": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ca7c829dee3fa67025a308be6562c053081832fc40d2f9ea46c385417e784daa",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://www.finelineindia.com/about-us/awards-recognitions/"
+   },
+   "about-us-board-of-directors": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "254e59dd7b10ccf9a2ee1e9fb4cfbcf40bd5f5865ca774aff381a0eaf94bf7d2",
+    "status": 200,
+    "textLines": 70,
+    "url": "https://www.finelineindia.com/about-us/board-of-directors/"
+   },
+   "about-us-certifications-2": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "86e206f8529758c5e6f0537a729f6eb562331910deb55c565122aacff17ee8b8",
+    "status": 200,
+    "textLines": 206,
+    "url": "http://www.finelineindia.com/about-us/certifications/"
+   },
+   "about-us-certifications": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "54e6e37b8f226f074d878225befe3b5c5944a9abc5eb7b7a09935757494f493b",
+    "status": 200,
+    "textLines": 5,
+    "url": "https://www.finelineindia.com/about-us/certifications/"
+   },
+   "about-us-company-policies-legal-notice": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a0ef73f995fff7bcd6c96d30a2d435994d5e199eb8589aacb091d9ed78a95a79",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://www.finelineindia.com/about-us/company-policies/legal-notice/"
+   },
+   "about-us-company-policies-quality-policy": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "08a69fe2c35f90746a9c76730a312f9a7c6d1aa6406197ff7ae124de158af869",
+    "status": 200,
+    "textLines": 7,
+    "url": "https://www.finelineindia.com/about-us/company-policies/quality-policy/"
+   },
+   "about-us-company-policies": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e3b83b4e1f6fa3cf2c8a5119b3d94549b9ba7f72977134c251deb8c8d5f390f8",
+    "status": 200,
+    "textLines": 5,
+    "url": "https://www.finelineindia.com/about-us/company-policies/"
+   },
+   "about-us-corporate-social-responsibility-csr": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "edc6bfb0aed7967f339307c7e496816f5a402d1ebf9e4d870331bd263e0c2750",
+    "status": 200,
+    "textLines": 6,
+    "url": "https://www.finelineindia.com/about-us/corporate-social-responsibility-csr/"
+   },
+   "about-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c899ee3c51ad0348842b657b2cb6eafc3e759dd246449de84c9132b00b14e578",
+    "status": 200,
+    "textLines": 30,
+    "url": "https://www.finelineindia.com/about-us/"
+   },
+   "capabilities-finishes": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5810c500665bf009d4d5bc5f3a9e6e38bdecfacfac0f9ffc52c7425619276080",
+    "status": 200,
+    "textLines": 103,
+    "url": "https://www.finelineindia.com/capabilities/finishes/"
+   },
+   "capabilities-product-capabilities": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c191b8df1dabb104a2151408cf21cde21e77a9c547a21c3ffd3550b6d2e75c22",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://www.finelineindia.com/capabilities/product-capabilities/"
+   },
+   "capabilities": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1eeb0a2573dd18dbddaf3431b7f2e495f1d79be3b142eab9599662a7cbeec41f",
+    "status": 200,
+    "textLines": 17,
+    "url": "https://www.finelineindia.com/capabilities/"
+   },
+   "contact-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7f62b50fa7c78eafbc164c7e378d9c1330a78ca0ffc92daa5d8d1aaf116a7c32",
+    "status": 200,
+    "textLines": 33,
+    "url": "https://www.finelineindia.com/contact-us/"
+   },
+   "equipments-automated-optical-inspection": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9e77fd7af9c30e08f145fef6e767eabd9748679be38d52587995ec4d93a90b92",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://www.finelineindia.com/equipments/automated-optical-inspection/"
+   },
+   "equipments-b-b-t-2": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "730809efd44f8954a0758fa58b47fc92c439ce5f59f73dc7e6319ee0d8c5154c",
+    "status": 200,
+    "textLines": 220,
+    "url": "http://www.finelineindia.com/equipments/b-b-t/"
+   },
+   "equipments-b-b-t": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a5ddda596dd4c5b10a946ef8e400140905ef4c1740fec9e647230c4d9bbd7d10",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://www.finelineindia.com/equipments/b-b-t/"
+   },
+   "equipments-bonding-2": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "e5d68100d32e766785653d4987e7f4324c3ad7383437da15140e29d1dfe066ce",
+    "status": 200,
+    "textLines": 220,
+    "url": "http://www.finelineindia.com/equipments/bonding/"
+   },
+   "equipments-bonding": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "abcfeff1e4a17ae0bdf21a849b0d9c07734b6cf7162b57ebf295a122d473983a",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://www.finelineindia.com/equipments/bonding/"
+   },
+   "equipments-cnc-equipments": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e64c86c8a88734c3c600135031e800fa12fc6c65d007b9f94ad32c4c1fe92f0d",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://www.finelineindia.com/equipments/cnc-equipments/"
+   },
+   "equipments-direct-metallisation": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "85a4d4627c71c892c82f38f4e5e2ec80ac15ab7d3c863583dcbeb1cf34e8e93d",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://www.finelineindia.com/equipments/direct-metallisation/"
+   },
+   "equipments-etching": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2cb400e4957749d9d6115e404a1e5263ac913388cd3aaba92e2c836eb2a1c92b",
+    "status": 200,
+    "textLines": 18,
+    "url": "https://www.finelineindia.com/equipments/etching/"
+   },
+   "equipments-imaging-2": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "b6c827909ebd874f3dcb64874aeeb31b14782c09b9505b8f00a6cd0fe3e2b3a6",
+    "status": 200,
+    "textLines": 222,
+    "url": "http://www.finelineindia.com/equipments/imaging/"
+   },
+   "equipments-imaging": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f9e4fadb70e10a0613bc6306b6150736505e3faec8908c3eaf39fa3dabd8dfb7",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://www.finelineindia.com/equipments/imaging/"
+   },
+   "equipments-p-i-s-m": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d72d8c8d4ad7ae7b743187afa4912e7251cc4e2eca8b5aec3708dc6f3d977dfc",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://www.finelineindia.com/equipments/p-i-s-m/"
+   },
+   "equipments-plasma": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0df332ad3b475bf10b79c0cd09b174ecc6ecc2707ba6716d8ceb4db796d5a882",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://www.finelineindia.com/equipments/plasma/"
+   },
+   "equipments": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "027c9f64706af6c8a65778c01f2b8ef3c81dd3dc54e254b30295cb6946d182d1",
+    "status": 200,
+    "textLines": 15,
+    "url": "https://www.finelineindia.com/equipments/"
+   },
+   "home-financials": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "980a1e8c497b18eea42fc58aa2999334d1190dfca9050e709a9434e7ad3955ae",
+    "status": 200,
+    "textLines": 95,
+    "url": "https://www.finelineindia.com/home/financials/"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "curl",
+    "rawSha256": "e4c1f28332908cc6f0e3734fd27c0a4efc33a7f0c0df78413b3497094948f137",
+    "status": 200,
+    "textLines": 77,
+    "url": "https://www.finelineindia.com/capabilities/product-capabilities"
+   },
+   "investors-relations-nominationbyphysicalsecurities": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d1d07fbc63c46eff321855c9eb70b11ba427dbcb6ae54c3f1187271aa330d11c",
+    "status": 200,
+    "textLines": 14,
+    "url": "https://www.finelineindia.com/investors-relations/nominationbyphysicalsecurities/"
+   },
+   "investors-relations-policies-annual-return": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "99482eab09e7b7a80c3f12b23e13f5b069244434d6181dcdbc33851bbc516b5b",
+    "status": 200,
+    "textLines": 6,
+    "url": "https://www.finelineindia.com/investors-relations/policies/annual-return/"
+   },
+   "investors-relations-policies-code-of-fair-disclosure": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3156598719a195a68ce0ae141c5280e5a4cad2dda5040c2fd12921dc0b9bf2ef",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://www.finelineindia.com/investors-relations/policies/code-of-fair-disclosure/"
+   },
+   "investors-relations-policies-criteria-for-selection-of-candidates-for-": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a3490c87741beb5a99df75759211cf8768d508ea49394aeb008297287b920601",
+    "status": 200,
+    "textLines": 22,
+    "url": "https://www.finelineindia.com/investors-relations/policies/criteria-for-selection-of-candidates-for-senior-management-and-members-on-the-board-of-directors/"
+   },
+   "investors-relations-policies-evaluation-of-director": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "57a2fde5b632a5355b25296adefb913123f11f0387a598304252d7a9f05f32fb",
+    "status": 200,
+    "textLines": 24,
+    "url": "https://www.finelineindia.com/investors-relations/policies/evaluation-of-director/"
+   },
+   "investors-relations-policies-familiarisation-programme-for-independent": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6e55fff5eec5545568360c7bbb8556fb4071714de51fde8389ccb841c20ec367",
+    "status": 200,
+    "textLines": 7,
+    "url": "https://www.finelineindia.com/investors-relations/policies/familiarisation-programme-for-independent-directors/"
+   },
+   "investors-relations-policies-policy-on-board-diversity-of-the-company": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f4bf48a5c75880606a51feef5dfcb4818c07d1fa7ca0c60a4158722df6212c3c",
+    "status": 200,
+    "textLines": 14,
+    "url": "https://www.finelineindia.com/investors-relations/policies/policy-on-board-diversity-of-the-company/"
+   },
+   "investors-relations-policies-remuneration-policy": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "387dae18658d9cbb695ed75348aa446e082733b04498926e11b2767473ca1233",
+    "status": 200,
+    "textLines": 53,
+    "url": "https://www.finelineindia.com/investors-relations/policies/remuneration-policy/"
+   },
+   "investors-relations-policies": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c48163d9770eee4643570c0d973904fe2c57357c7713cc01898eabff8f47cb02",
+    "status": 200,
+    "textLines": 19,
+    "url": "https://www.finelineindia.com/investors-relations/policies/"
+   },
+   "investors-relations-structure-guiding-principles": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "94814c9f27cac91e380448d642ca7533d4a15d63ff1c1dfc383b51cdba70da4f",
+    "status": 200,
+    "textLines": 53,
+    "url": "https://www.finelineindia.com/investors-relations/structure-guiding-principles/"
+   },
+   "investors-relations": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "767d6585ffd3f12b623086b9b56bdf9dab6db25b6ee68c56dedd93189c73bc7c",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://www.finelineindia.com/investors-relations/"
+   },
+   "pdf-wp-content-uploads-2019-05-annual-report-2015-16-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f24b62f199232c6d9db37f80e9d114143eb7ec7a9ef37f6a40ebda53725fb7a9",
+    "status": 200,
+    "textLines": 2876,
+    "url": "http://www.finelineindia.com/wp-content/uploads/2019/05/Annual-Report-2015-16.pdf"
+   },
+   "pdf-wp-content-uploads-2019-05-annual-report-2016-17-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0f0699842416cde7a99071408202649283c47d4984a6c15a4a3a095bb3dde5ed",
+    "status": 200,
+    "textLines": 2749,
+    "url": "http://www.finelineindia.com/wp-content/uploads/2019/05/Annual-Report-2016-17.pdf"
+   },
+   "pdf-wp-content-uploads-2019-05-annual-report-2017-18-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8a13f24a8940ce28bb34a1496821af5b758290f65847dfeb3ddfa076b814f942",
+    "status": 200,
+    "textLines": 3142,
+    "url": "http://www.finelineindia.com/wp-content/uploads/2019/05/Annual-Report-2017-18.pdf"
+   },
+   "pdf-wp-content-uploads-2019-05-form-5-inv-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "37508623ecee917b6d03561fc8e91b58d8974217d7ddae8acebd3812ff30fed4",
+    "status": 200,
+    "textLines": 4530,
+    "url": "http://www.finelineindia.com/wp-content/uploads/2019/05/FORM_5_INV.pdf"
+   },
+   "pdf-wp-content-uploads-2019-05-notice-of-resignation-vk-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e4b4dd9c085cd906a29eff9b5052c4737ca769d37da4cc8082aa2586b6d518de",
+    "status": 200,
+    "textLines": 20,
+    "url": "http://www.finelineindia.com/wp-content/uploads/2019/05/Notice_of_Resignation-VK.pdf"
+   },
+   "pdf-wp-content-uploads-2019-05-resignation-rvg-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3ed2e245ae934a485fa815137eb82134595581506015e5609605528b37bfe3f6",
+    "status": 200,
+    "textLines": 26,
+    "url": "http://www.finelineindia.com/wp-content/uploads/2019/05/Resignation-RVG.pdf"
+   },
+   "pdf-wp-content-uploads-2019-10-annual-report-2018-19-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e8ee427d126960f5d057d0986593bc1ef20af52c28edab63e9bcdd4ce08577d6",
+    "status": 200,
+    "textLines": 3868,
+    "url": "http://www.finelineindia.com/wp-content/uploads/2019/10/Annual-Report-2018-19.pdf"
+   },
+   "pdf-wp-content-uploads-2020-09-annual-report-2019-20-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0e491900e38757446d42555ca5a9d243530cf8bab7dec5d9e623e3c8845f5036",
+    "status": 200,
+    "textLines": 3487,
+    "url": "https://www.finelineindia.com/wp-content/uploads/2020/09/Annual-Report-2019-20.pdf"
+   },
+   "pdf-wp-content-uploads-2020-09-equipment-2020-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0d1524addc793947d2ddf2637fff95b39d2a26b4955d3dfd6aff39eb921d2be1",
+    "status": 200,
+    "textLines": 119,
+    "url": "https://www.finelineindia.com/wp-content/uploads/2020/09/Equipment-2020.pdf"
+   },
+   "pdf-wp-content-uploads-2021-04-fine-line-circuits-limited-dun-bradstreet-r": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cf7a5185d7a145d02cd481740c43c9d3cb77ba98f61beb1baae58a66f3d8e745",
+    "status": 200,
+    "textLines": 721,
+    "url": "https://www.finelineindia.com/wp-content/uploads/2021/04/Fine-Line-Circuits-Limited-Dun-Bradstreet-Rating-Report.pdf"
+   },
+   "pdf-wp-content-uploads-2021-06-nomination-of-nodal-officer-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "73fb0faca3115f2b2426dbc099636405e9eb905117394f03a1df6339f73e24cf",
+    "status": 200,
+    "textLines": 33,
+    "url": "https://www.finelineindia.com/wp-content/uploads/2021/06/Nomination-of-Nodal-Officer.pdf"
+   },
+   "pdf-wp-content-uploads-2021-08-annual-report-2020-21-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "86722e203fe0610ca42e9a2971b679fc9ada70ab9fcae879bb407b997eb79f6e",
+    "status": 200,
+    "textLines": 3499,
+    "url": "https://www.finelineindia.com/wp-content/uploads/2021/08/Annual-Report-2020-21.pdf"
+   },
+   "pdf-wp-content-uploads-2021-11-unaudited-financial-results-q2-2021-22-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "966b6be0bbed0841625b98a3dfdf754fb1d9ed2dad735e03128b78fc11fc362c",
+    "status": 200,
+    "textLines": 187,
+    "url": "https://www.finelineindia.com/wp-content/uploads/2021/11/Unaudited-Financial-Results-Q2-2021-22.pdf"
+   },
+   "pdf-wp-content-uploads-2022-02-quarterly-results-q3-2021-22-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7bed3274fb79653d7500eb1d1b715bded481fc43f00cc3285307c8137f5a8640",
+    "status": 200,
+    "textLines": 83,
+    "url": "https://www.finelineindia.com/wp-content/uploads/2022/02/Quarterly-Results-Q3-2021-22.pdf"
+   },
+   "pdf-wp-content-uploads-2022-03-form-isr-2-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fe92b2eb2c911162211abe4ab0daf6eecfb343ca7495e06622e051c88abde7a5",
+    "status": 200,
+    "textLines": 32,
+    "url": "https://www.finelineindia.com/wp-content/uploads/2022/03/Form-ISR-2.pdf"
+   },
+   "pdf-wp-content-uploads-2022-03-form-isr-3-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "dfdca61afde7387930c99a16701c190efe7b9d5b6d883db13d1d668d144a2ebf",
+    "status": 200,
+    "textLines": 31,
+    "url": "https://www.finelineindia.com/wp-content/uploads/2022/03/Form-ISR-3.pdf"
+   },
+   "pdf-wp-content-uploads-2022-03-form-sh-14-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1483103e365c8c7a6101a2e19df1db92bc90fdf5fe1640a158e57239a19b9197",
+    "status": 200,
+    "textLines": 38,
+    "url": "https://www.finelineindia.com/wp-content/uploads/2022/03/Form-SH-14.pdf"
+   },
+   "pdf-wp-content-uploads-2022-05-audited-results-31-03-22-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1af99c9041eb026bc82a6138caaf1991d5f6a6fc10c2555e899b19d322758d23",
+    "status": 200,
+    "textLines": 160,
+    "url": "https://www.finelineindia.com/wp-content/uploads/2022/05/Audited-Results-31.03.22.pdf"
+   },
+   "pdf-wp-content-uploads-2022-08-annual-report-2021-22-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "52b1dfde176ce5425f47d621bc5f140b2901623ed5f17bf0495f98467e77e430",
+    "status": 200,
+    "textLines": 3471,
+    "url": "https://www.finelineindia.com/wp-content/uploads/2022/08/Annual-Report-2021-22.pdf"
+   },
+   "pdf-wp-content-uploads-2022-08-quarterly-results-q1-2022-23-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "61073fed642d1aa95f797d801e744bec05f49bf933d9be81b7cffbecf6449540",
+    "status": 200,
+    "textLines": 110,
+    "url": "https://www.finelineindia.com/wp-content/uploads/2022/08/Quarterly-Results-Q1-2022-23.pdf"
+   },
+   "pdf-wp-content-uploads-2022-11-quarterly-results-q2-2022-23-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "933d9339160400db56f38b307a46880f782e8f8b61596391bcd4a67db3127851",
+    "status": 200,
+    "textLines": 163,
+    "url": "https://www.finelineindia.com/wp-content/uploads/2022/11/Quarterly-Results-Q2-2022-23.pdf"
+   },
+   "pdf-wp-content-uploads-2023-02-draft-letter-of-appointment-for-independent": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "59d47a56f0f30b081e26e63fe8a92122667b5cb4cec9d3a5f6aac976077e687c",
+    "status": 200,
+    "textLines": 209,
+    "url": "https://www.finelineindia.com/wp-content/uploads/2023/02/Draft-Letter-of-Appointment-for-Independent-Director.pdf"
+   },
+   "pdf-wp-content-uploads-2023-02-quarterly-results-q3-2022-23-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1fe90b35dae29ff2992ed6f7d7078b3b7b6c631495049b82a557fedb80598393",
+    "status": 200,
+    "textLines": 75,
+    "url": "https://www.finelineindia.com/wp-content/uploads/2023/02/Quarterly-Results-Q3-2022-23.pdf"
+   },
+   "pdf-wp-content-uploads-2023-05-audited-financial-results-2022-23-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4205a1847e2c9e98de65636d49792ce4b8d0d19208e28ac70fa01135cd2f0b50",
+    "status": 200,
+    "textLines": 107,
+    "url": "https://www.finelineindia.com/wp-content/uploads/2023/05/Audited-Financial-Results-2022-23.pdf"
+   },
+   "products-backplane-pcbs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d4a8e0dbd777ec674cc2bf73cc376fe5e35d9af00a8c6e6654b869cd3f6b14c1",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://www.finelineindia.com/products/backplane-pcbs/"
+   },
+   "products-cavity-pcbs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a34ea6c7d3813687b3ee73b06aced324d9055e08972e091db84bf5627967efac",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.finelineindia.com/products/cavity-pcbs/"
+   },
+   "products-flex-rigid-pcbs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9ea25b032e686127177114fe5e207f4e89b54e98a700e5e0fb4e3a231ba62a7f",
+    "status": 200,
+    "textLines": 15,
+    "url": "https://www.finelineindia.com/products/flex-rigid-pcbs/"
+   },
+   "products-high-copper-pcbs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0157973c11768a515e075f9daa8d5bf0920041b0cca5cc1690e94aeda5ed9527",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://www.finelineindia.com/products/high-copper-pcbs/"
+   },
+   "products-high-frequency-microwave-pcbs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8fb4403fbcd8e6270a470e69beb9b9966e73294de0f7f719e1f1e7a85b169915",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://www.finelineindia.com/products/high-frequency-microwave-pcbs/"
+   },
+   "products-impedance-controlled-pcbs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cdc7d235546a0cdbeeca593a8f91861590620bb7819218f454bf272a26b2fa0f",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://www.finelineindia.com/products/impedance-controlled-pcbs/"
+   },
+   "products-multilayer-pcbs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e4a3016eac354bcfae4e898ed9ba1ebf9ebfc966c30156917bd2c744faf60235",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://www.finelineindia.com/products/multilayer-pcbs/"
+   },
+   "products-on-board-pcbs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "17108e41b246f026768eeec99c1c9e9065ee05ccad29ff23fb7a6f50bc5fd53a",
+    "status": 200,
+    "textLines": 14,
+    "url": "https://www.finelineindia.com/products/on-board-pcbs/"
+   },
+   "products-single-double-sided-pcbs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c637fdd68913370de17dd9c3d06e5ce1fd42a0656e1dbc9c9ea4f65d9efd7adb",
+    "status": 200,
+    "textLines": 7,
+    "url": "https://www.finelineindia.com/products/single-double-sided-pcbs/"
+   },
+   "products": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c57ee177c2f8b379bd194ee66384c0c37526ef248d9d70cec6df073fa6e74e5b",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://www.finelineindia.com/products/"
+   },
+   "quality-rf-performance": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8d378506d65317c2a511dd8136a35776e40f7add5fe9d6f24d12275a0765cb18",
+    "status": 200,
+    "textLines": 6,
+    "url": "https://www.finelineindia.com/quality/rf-performance/"
+   },
+   "quality-standards": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5597ca6bac9147ceaa15d92d73cabbe159690dc18192bace50fd9b6de6879c84",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://www.finelineindia.com/quality/standards/"
+   },
+   "quality-warranty": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9bf00d0a814819b12308d821dc967d1965d4a9f406116c07e69d982be0e19efe",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.finelineindia.com/quality/warranty/"
+   },
+   "quality": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5cf55cbb78461c7a26419bda954a68c5178389ec635db0d66f23847babc6c5a7",
+    "status": 200,
+    "textLines": 18,
+    "url": "https://www.finelineindia.com/quality/"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "SMT double-sided"
+  ],
+  "ASM-032": [
+   "Conformal coating",
+   "Serial number / label marking"
+  ],
+  "CO-004": 1990,
+  "CO-021": [
+   "ISO 9001",
+   "ISO 13485 (medical)",
+   "AS9100 (aerospace)",
+   "ISO / IEC 27001 (information security)",
+   "REACH compliant"
+  ],
+  "FAB-001": 2,
+  "FAB-002": 24,
+  "FAB-004": [
+   "FR4 high Tg (170 C or above)",
+   "Halogen-free FR4"
+  ],
+  "FAB-005": [
+   "Rogers / PTFE high-frequency laminates",
+   "Aluminium metal core PCB (MCPCB)",
+   "Polyimide flex PCB",
+   "Rigid-flex PCB"
+  ],
+  "FAB-023": 6.0,
+  "FAB-024": [
+   "Controlled impedance",
+   "Press-fit holes",
+   "Heavy copper (3 oz and above) boards"
+  ],
+  "FAB-034": 0.2,
+  "FAB-049": [
+   "Via-in-pad"
+  ],
+  "FAB-050": [
+   "Blind vias",
+   "Buried vias",
+   "Laser microvias"
+  ],
+  "FAB-055": [
+   "HASL / leaded",
+   "HASL / lead-free",
+   "ENIG (immersion gold)",
+   "Immersion silver",
+   "Immersion tin",
+   "Hard gold (edge connectors)"
+  ],
+  "FAB-067": 5,
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)",
+   "Ionic contamination (cleanliness) testing"
+  ],
+  "FAB-096": [
+   "ISO 13485"
+  ],
+  "QA-001": [
+   "Flying probe electrical test",
+   "Ionic contamination test"
+  ],
+  "QA-002": [
+   "Automated optical inspection (AOI)"
+  ],
+  "QA-003": [
+   "Statistical process control used"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pdf-wp-content-uploads-2019-05-annual-report-2016-17-pdf",
+     "quote": "| Support the Electronics manufacturing has formulated & announced the National Policy on Electronics having"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us-board-of-directors",
+     "quote": "Smt."
+    },
+    {
+     "src": "capabilities-finishes",
+     "quote": "ROW: Applications | SMT(Double Sided) Computer, Computer Products"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "equipments-automated-optical-inspection",
+     "quote": "Build-up Layers : Laservias (Conformal & Non-Conformal Masks)"
+    },
+    {
+     "src": "pdf-wp-content-uploads-2019-05-annual-report-2016-17-pdf",
+     "quote": "| number which is mentioned in address label as sr no affixed on Annual Report, in the"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us-board-of-directors",
+     "quote": "Doshi aged about 55 years is on the Board of the Company since 1990."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us-aspirations",
+     "quote": "To achieve true & sustainable AS9100C, TS16949, MIL Approval ISO 9001:2008."
+    },
+    {
+     "src": "about-us",
+     "quote": "MEDICAL ISO 13485:2012 accredited"
+    },
+    {
+     "src": "pdf-wp-content-uploads-2019-05-form-5-inv-pdf",
+     "quote": "| NOT AVAILABLE | C/O BANK OF BARODINDIA | Rajasthan | Banswara | 327001 | C004343 | Amount for unclaimed an | 50.00 30‐SEP‐2014"
+    },
+    {
+     "src": "investors-relations-structure-guiding-principles",
+     "quote": "“Golden” products and new finishes & move up the PCB layer count to reach a 60% Gross Margin."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-single-double-sided-pcbs",
+     "quote": "Single & Double Sided PCBs – Fine-Line Circuits Limited"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "High Count Multilayer upto 24 Layers"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pdf-wp-content-uploads-2019-05-annual-report-2016-17-pdf",
+     "quote": "|  | Superior hole preparation on High Tg Materials."
+    },
+    {
+     "src": "pdf-wp-content-uploads-2019-05-annual-report-2015-16-pdf",
+     "quote": "|  | Processing of Halogen free materials of higher Tg"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "capabilities-product-capabilities",
+     "quote": "Production Capabilities for RF / Microwave PCBs"
+    },
+    {
+     "src": "pdf-wp-content-uploads-2019-05-annual-report-2015-16-pdf",
+     "quote": "|  | Metal backed (Thick Copper plane/core) pcbs"
+    },
+    {
+     "src": "about-us-aspirations",
+     "quote": "customer 100%” in the complex High Count Multilayer Rigid & Rigid-Flex PCB."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-023": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Multilayer PCBs upto 6 Oz Outer Layer Copper Finish 4 Oz Inner Layer Finish"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us-certifications-2",
+     "quote": "- Multilayer Impedance Controlled Blind / Buried Via PCBs"
+    },
+    {
+     "src": "capabilities-finishes",
+     "quote": "ROW: Press Fit Technology | + –"
+    },
+    {
+     "src": "pdf-wp-content-uploads-2019-05-annual-report-2015-16-pdf",
+     "quote": "|  | Metal backed (Thick Copper plane/core) pcbs"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-034": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pdf-wp-content-uploads-2019-05-annual-report-2015-16-pdf",
+     "quote": "|  | Minimum finished hole size 0.20 mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-049": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "BGA with Via-in-Pad Technology with Cap Plating"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-050": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us-certifications-2",
+     "quote": "- Multilayer Impedance Controlled Blind / Buried Via PCBs"
+    },
+    {
+     "src": "equipments-cnc-equipments",
+     "quote": "Micro Via Capability"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "capabilities-finishes",
+     "quote": "HASL"
+    },
+    {
+     "src": "capabilities-finishes",
+     "quote": "Immersion Gold"
+    },
+    {
+     "src": "home",
+     "quote": "Surface Finish include 1 to 4 um Gold of Copper, ENIG, Immersion Tin, Immersion Silver, Electro-Deposited Tin"
+    },
+    {
+     "src": "capabilities-finishes",
+     "quote": "Electrolytic Gold on Copper"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-067": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Variety of Impedance (Single & Differential) with -/+ 5%"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "equipments-b-b-t-2",
+     "quote": "- A3 Flying Probe Testers"
+    },
+    {
+     "src": "equipments-p-i-s-m",
+     "quote": "Ultra Ionic Contamination"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-096": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "MEDICAL ISO 13485:2012 accredited"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "equipments-b-b-t-2",
+     "quote": "- A3 Flying Probe Testers"
+    },
+    {
+     "src": "equipments-p-i-s-m",
+     "quote": "Ultra Ionic Contamination"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us-certifications-2",
+     "quote": "- Automated Optical Inspection (AOI)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-003": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "quality",
+     "quote": "SPC methods"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

@@ -1,0 +1,258 @@
+{
+ "supplier": "vishva-tech",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 15 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "pcb-assembly-html",
+     "quote": "Pcb Assembly - Pcb Assembly Service Manufacturer from Gandhinagar"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "RoHS compliant process",
+    "REACH compliant"
+   ],
+   "evidence": [
+    {
+     "src": "metal-core-pcb-html",
+     "quote": "RoHS Compliant"
+    },
+    {
+     "src": "home",
+     "quote": "Reach Us"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "double-sided-pcb-html",
+     "quote": "ROW: Board Type | Single-Sided PCB"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-002",
+   "value": 2,
+   "evidence": [
+    {
+     "src": "double-sided-pcb-html",
+     "quote": "ROW: No. of Layers | 2"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Aluminium metal core PCB (MCPCB)"
+   ],
+   "evidence": [
+    {
+     "src": "aluminum-pcb-html",
+     "quote": "Aluminum PCB - Aluminum Clad PCB Manufacturer from Gandhinagar"
+    },
+    {
+     "src": "aluminum-pcb-html",
+     "quote": "ROW: Base Material | Aluminum Base"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-009",
+   "value": 585.0,
+   "evidence": [
+    {
+     "src": "aluminum-pcb-html",
+     "quote": "ROW: Maximum Board Size | 585mm x 450mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-010",
+   "value": 450.0,
+   "evidence": [
+    {
+     "src": "aluminum-pcb-html",
+     "quote": "ROW: Maximum Board Size | 585mm x 450mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-017",
+   "selected": [
+    "0.6 mm",
+    "1.0 mm",
+    "1.2 mm",
+    "1.6 mm",
+    "2.4 mm",
+    "3.2 mm"
+   ],
+   "evidence": [
+    {
+     "src": "printed-circuit-board-html",
+     "quote": "ROW: Copper Thickness | 0.6 mm"
+    },
+    {
+     "src": "metal-core-pcb-html",
+     "quote": "ROW: Thickness | 1.0mm"
+    },
+    {
+     "src": "printed-circuit-board-html",
+     "quote": "ROW: Thickness | 1.2 mm"
+    },
+    {
+     "src": "aluminum-pcb-html",
+     "quote": "ROW: Thickness | 1.6mm"
+    },
+    {
+     "src": "pcb-circuit-html",
+     "quote": "ROW: Thickness | 2.4 mm"
+    },
+    {
+     "src": "single-sided-pcb-html",
+     "quote": "ROW: Board thickness | 3.2mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-020",
+   "selected": [
+    "1 oz"
+   ],
+   "evidence": [
+    {
+     "src": "double-sided-pcb-html",
+     "quote": "ROW: Copper Thickness | 1 oz"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-022",
+   "value": 1.0,
+   "evidence": [
+    {
+     "src": "double-sided-pcb-html",
+     "quote": "ROW: Copper Thickness | 1 oz"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-034",
+   "value": 1.0,
+   "evidence": [
+    {
+     "src": "aluminum-pcb-html",
+     "quote": "ROW: Minimum finished hole size | 1.0 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "HASL / lead-free",
+    "OSP"
+   ],
+   "evidence": [
+    {
+     "src": "double-sided-pcb-html",
+     "quote": "ROW: Surface Finish | HASL Lead Free"
+    },
+    {
+     "src": "led-pcb-html",
+     "quote": "ROW: Surface Finishing | HASL, Osp"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-058",
+   "selected": [
+    "green",
+    "white"
+   ],
+   "evidence": [
+    {
+     "src": "double-sided-pcb-html",
+     "quote": "ROW: Mask color | Green"
+    },
+    {
+     "src": "led-pcb-html",
+     "quote": "ROW: Solder Mask | White"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-082",
+   "selected": [
+    "V-score (V-cut) offered"
+   ],
+   "evidence": [
+    {
+     "src": "led-pcb-html",
+     "quote": "ROW: Panel Format | V-CUT with routing"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-091",
+   "value": 5000,
+   "evidence": [
+    {
+     "src": "aluminum-pcb-html",
+     "quote": "ROW: Minimum Order Quantity | 5000 Piece"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-001",
+   "selected": [
+    "Consigned / kitted (customer supplies all parts)"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-assembly-html",
+     "quote": "ROW: Service Type | Consignment"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

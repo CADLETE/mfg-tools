@@ -1,0 +1,18 @@
+{
+ "supplier": "dms-technologies-pvt-ltd",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 5 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "FAB-002",
+   "value": 24,
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "client’s demands like Single-side, Double-sided and Multi-layers (up to 24 layers)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

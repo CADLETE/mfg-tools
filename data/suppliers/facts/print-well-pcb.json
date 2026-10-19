@@ -1,0 +1,365 @@
+{
+ "rows": [
+  {
+   "label": "Minimum conductor width",
+   "value": "5 mils( 0.127 mm) | 5 mils( 0.127 mm)",
+   "src": "capability-html",
+   "line": "ROW: Minimum conductor width | 5 mils( 0.127 mm) | 5 mils( 0.127 mm)"
+  },
+  {
+   "label": "Minimum conductor Spacing",
+   "value": "5 mils( 0.127 mm) | 5 mils( 0.127 mm)",
+   "src": "capability-html",
+   "line": "ROW: Minimum conductor Spacing | 5 mils( 0.127 mm) | 5 mils( 0.127 mm)"
+  },
+  {
+   "label": "Mimimum Plated hole size",
+   "value": "10 mils( 0.254mm) | 10 mils( 0.254mm)",
+   "src": "capability-html",
+   "line": "ROW: Mimimum Plated hole size | 10 mils( 0.254mm) | 10 mils( 0.254mm)"
+  },
+  {
+   "label": "Maximum board size",
+   "value": "450 mm x 550 mm | 450 mm x 550 mm",
+   "src": "capability-html",
+   "line": "ROW: Maximum board size | 450 mm x 550 mm | 450 mm x 550 mm"
+  },
+  {
+   "label": "Maximum number of layers",
+   "value": "1 | 2",
+   "src": "capability-html",
+   "line": "ROW: Maximum number of layers | 1 | 2"
+  },
+  {
+   "label": "Maximum outer layer copper thickness",
+   "value": "4Oz (100 microns) | 4Oz (100 microrns)",
+   "src": "capability-html",
+   "line": "ROW: Maximum outer layer copper thickness | 4Oz (100 microns) | 4Oz (100 microrns)"
+  },
+  {
+   "label": "maximum inner layer copper thickness",
+   "value": "2Oz (35 MICRONS) | 2Oz (35 microrns)",
+   "src": "capability-html",
+   "line": "ROW: maximum inner layer copper thickness | 2Oz (35 MICRONS) | 2Oz (35 microrns)"
+  },
+  {
+   "label": "Board Thickness tolerence",
+   "value": "10%",
+   "src": "capability-html",
+   "line": "ROW: Board Thickness tolerence | 10%"
+  },
+  {
+   "label": "SMD testing",
+   "value": "20 mils( 0.5 mm) | 12 Mils ( 0.3 mm)",
+   "src": "capability-html",
+   "line": "ROW: SMD testing | 20 mils( 0.5 mm) | 12 Mils ( 0.3 mm)"
+  },
+  {
+   "label": "Aspect Ratio",
+   "value": "1:8",
+   "src": "capability-html",
+   "line": "ROW: Aspect Ratio | 1:8"
+  },
+  {
+   "label": "0.5-2.5 mm",
+   "value": "(+/-) 0.05 mm",
+   "src": "capability-html",
+   "line": "ROW: 0.5-2.5 mm | (+/-) 0.05 mm"
+  },
+  {
+   "label": "> 2.5 mm",
+   "value": "(+/-) 0.10mm",
+   "src": "capability-html",
+   "line": "ROW: > 2.5 mm | (+/-) 0.10mm"
+  },
+  {
+   "label": ">150 mm",
+   "value": "(+/_)0.20mm",
+   "src": "capability-html",
+   "line": "ROW: >150 mm | (+/_)0.20mm"
+  },
+  {
+   "label": "PCB thickness",
+   "value": "(+/-) 10%",
+   "src": "capability-html",
+   "line": "ROW: PCB thickness | (+/-) 10%"
+  },
+  {
+   "label": "track width and spacing",
+   "value": "(+/-) 10%",
+   "src": "capability-html",
+   "line": "ROW: track width and spacing | (+/-) 10%"
+  },
+  {
+   "label": "Minimum PTH thickness",
+   "value": "> 20 microns",
+   "src": "capability-html",
+   "line": "ROW: Minimum PTH thickness | > 20 microns"
+  },
+  {
+   "label": "Single side",
+   "value": "HAL, Lead Free HAL, ENIG, Lacquer",
+   "src": "capability-html",
+   "line": "ROW: Single side | HAL, Lead Free HAL, ENIG, Lacquer"
+  },
+  {
+   "label": "Double Sided",
+   "value": "HAL, Lead Free HAL, ENIG, TIN, Electroplated Gold & Nickel",
+   "src": "capability-html",
+   "line": "ROW: Double Sided | HAL, Lead Free HAL, ENIG, TIN, Electroplated Gold & Nickel"
+  },
+  {
+   "label": "Solder Mask Finish",
+   "value": "PISM, Liquid Solder Mask",
+   "src": "capability-html",
+   "line": "ROW: Solder Mask Finish | PISM, Liquid Solder Mask"
+  },
+  {
+   "label": "Solder Mask colour",
+   "value": "Green, White, Black, Blue ,Red",
+   "src": "capability-html",
+   "line": "ROW: Solder Mask colour | Green, White, Black, Blue ,Red"
+  },
+  {
+   "label": "Ident colour",
+   "value": "White, Black, yellow,Green",
+   "src": "capability-html",
+   "line": "ROW: Ident colour | White, Black, yellow,Green"
+  },
+  {
+   "label": "Single Side",
+   "value": "FR4, CEM1",
+   "src": "capability-html",
+   "line": "ROW: Single Side | FR4, CEM1"
+  },
+  {
+   "label": "Double Side",
+   "value": "FR4,",
+   "src": "capability-html",
+   "line": "ROW: Double Side | FR4,"
+  },
+  {
+   "label": "Max. Board Width",
+   "value": ": | 450 mm",
+   "src": "facility-tour-html",
+   "line": "ROW: Max. Board Width | : | 450 mm"
+  },
+  {
+   "label": "Brushes",
+   "value": ": | o. d. 125 mm x 450 mm",
+   "src": "facility-tour-html",
+   "line": "ROW: Brushes | : | o. d. 125 mm x 450 mm"
+  },
+  {
+   "label": "Brush Revolutions",
+   "value": ": | 2100 rpm",
+   "src": "facility-tour-html",
+   "line": "ROW: Brush Revolutions | : | 2100 rpm"
+  },
+  {
+   "label": "Transport Speed",
+   "value": ": | 0.25 m/min to 5 m/min",
+   "src": "facility-tour-html",
+   "line": "ROW: Transport Speed | : | 0.25 m/min to 5 m/min"
+  },
+  {
+   "label": "Board Thickness",
+   "value": ": | 0.2 mm to 5 mm",
+   "src": "facility-tour-html",
+   "line": "ROW: Board Thickness | : | 0.2 mm to 5 mm"
+  },
+  {
+   "label": "Electrical Supply",
+   "value": ": | Single / Three Phase",
+   "src": "facility-tour-html",
+   "line": "ROW: Electrical Supply | : | Single / Three Phase"
+  },
+  {
+   "label": "Floor space",
+   "value": ": | 1000 mm x 1200 mm x 650 mm",
+   "src": "facility-tour-html",
+   "line": "ROW: Floor space | : | 1000 mm x 1200 mm x 650 mm"
+  },
+  {
+   "label": "Gear motor",
+   "value": ": | 0 to 90 rpm. A. C. Universal",
+   "src": "facility-tour-html",
+   "line": "ROW: Gear motor | : | 0 to 90 rpm. A. C. Universal"
+  },
+  {
+   "label": "Overall Dimensions",
+   "value": ": | 470mm x 600mm L x 600mm H",
+   "src": "facility-tour-html",
+   "line": "ROW: Overall Dimensions | : | 470mm x 600mm L x 600mm H"
+  },
+  {
+   "label": "Weight Capacity",
+   "value": ": | 50 kg.",
+   "src": "facility-tour-html",
+   "line": "ROW: Weight Capacity | : | 50 kg."
+  },
+  {
+   "label": "Heater Capacity",
+   "value": ": | 2000 W (Teflon Coats)",
+   "src": "facility-tour-html",
+   "line": "ROW: Heater Capacity | : | 2000 W (Teflon Coats)"
+  },
+  {
+   "label": "Max. Lamination Width",
+   "value": ": | 400 mm",
+   "src": "facility-tour-html",
+   "line": "ROW: Max. Lamination Width | : | 400 mm"
+  },
+  {
+   "label": "Max. Panel Thickness",
+   "value": ": | 0.2 to 5 mm",
+   "src": "facility-tour-html",
+   "line": "ROW: Max. Panel Thickness | : | 0.2 to 5 mm"
+  },
+  {
+   "label": "Electrical Supply",
+   "value": ": | Single Phase 240 V. 16 Amp.",
+   "src": "facility-tour-html",
+   "line": "ROW: Electrical Supply | : | Single Phase 240 V. 16 Amp."
+  },
+  {
+   "label": "Temp . Indi. Controller",
+   "value": ": | Digital 0 to 150°C",
+   "src": "facility-tour-html",
+   "line": "ROW: Temp . Indi. Controller | : | Digital 0 to 150°C"
+  },
+  {
+   "label": "Total fabrication of PVC",
+   "value": ": | 10 mm and 6 mm",
+   "src": "facility-tour-html",
+   "line": "ROW: Total fabrication of PVC | : | 10 mm and 6 mm"
+  },
+  {
+   "label": "Types of gears",
+   "value": ": | Worm Gears and other gears of P.P.",
+   "src": "facility-tour-html",
+   "line": "ROW: Types of gears | : | Worm Gears and other gears of P.P."
+  },
+  {
+   "label": "Material",
+   "value": ": | Motor shifts made out of Titanium material",
+   "src": "facility-tour-html",
+   "line": "ROW: Material | : | Motor shifts made out of Titanium material"
+  },
+  {
+   "label": "Type of pump",
+   "value": ": | Chemical pump polypropylene",
+   "src": "facility-tour-html",
+   "line": "ROW: Type of pump | : | Chemical pump polypropylene"
+  },
+  {
+   "label": "Design",
+   "value": ": | Special Nozzle design",
+   "src": "facility-tour-html",
+   "line": "ROW: Design | : | Special Nozzle design"
+  },
+  {
+   "label": "Variable speed conveyor",
+   "value": ": | 0 to 300 RPM.",
+   "src": "facility-tour-html",
+   "line": "ROW: Variable speed conveyor | : | 0 to 300 RPM."
+  },
+  {
+   "label": "Gear motor D. C. universal",
+   "value": ": | 200 to 300 RPM.",
+   "src": "facility-tour-html",
+   "line": "ROW: Gear motor D. C. universal | : | 200 to 300 RPM."
+  },
+  {
+   "label": "Electrical supply",
+   "value": ": | 3 phase 15 Amp.",
+   "src": "facility-tour-html",
+   "line": "ROW: Electrical supply | : | 3 phase 15 Amp."
+  },
+  {
+   "label": "Tank Capacity",
+   "value": ": | 200 litre.",
+   "src": "facility-tour-html",
+   "line": "ROW: Tank Capacity | : | 200 litre."
+  },
+  {
+   "label": "Max. frame exposing area",
+   "value": ": | 600 mm x 750 mm",
+   "src": "facility-tour-html",
+   "line": "ROW: Max. frame exposing area | : | 600 mm x 750 mm"
+  },
+  {
+   "label": "U. V. Tubes",
+   "value": ": | 2000 watts each (Total 2 nos.) or as per requirement.",
+   "src": "facility-tour-html",
+   "line": "ROW: U. V. Tubes | : | 2000 watts each (Total 2 nos.) or as per requirement."
+  },
+  {
+   "label": "Cooling",
+   "value": ": | Air Exhaust",
+   "src": "facility-tour-html",
+   "line": "ROW: Cooling | : | Air Exhaust"
+  },
+  {
+   "label": "Cabinet Dimension",
+   "value": ": | 100 mm(L) x 180 mm",
+   "src": "facility-tour-html",
+   "line": "ROW: Cabinet Dimension | : | 100 mm(L) x 180 mm"
+  },
+  {
+   "label": "Totel Fabrication",
+   "value": ": | M.S Sheet & Stainless Steel",
+   "src": "facility-tour-html",
+   "line": "ROW: Totel Fabrication | : | M.S Sheet & Stainless Steel"
+  },
+  {
+   "label": "Input Load",
+   "value": ": | 10 Amp. 440 Volt.",
+   "src": "facility-tour-html",
+   "line": "ROW: Input Load | : | 10 Amp. 440 Volt."
+  },
+  {
+   "label": "Motor",
+   "value": ": | 1 H.P. 1440 RPM -2 Nos.",
+   "src": "facility-tour-html",
+   "line": "ROW: Motor | : | 1 H.P. 1440 RPM -2 Nos."
+  },
+  {
+   "label": "Dimension",
+   "value": ": | 305 mm(D) x800 mm (w) x 1050 mm (H)",
+   "src": "facility-tour-html",
+   "line": "ROW: Dimension | : | 305 mm(D) x800 mm (w) x 1050 mm (H)"
+  },
+  {
+   "label": "Weight",
+   "value": ": | 105 kg.",
+   "src": "facility-tour-html",
+   "line": "ROW: Weight | : | 105 kg."
+  },
+  {
+   "label": "Conveyour Speed",
+   "value": ": | 0.5 m to 2 m/min",
+   "src": "facility-tour-html",
+   "line": "ROW: Conveyour Speed | : | 0.5 m to 2 m/min"
+  },
+  {
+   "label": "Maximum Grooving Width",
+   "value": ": | 375 mm",
+   "src": "facility-tour-html",
+   "line": "ROW: Maximum Grooving Width | : | 375 mm"
+  },
+  {
+   "label": "Maximum Panel Thickness",
+   "value": ": | 0.3 to 5 mm",
+   "src": "facility-tour-html",
+   "line": "ROW: Maximum Panel Thickness | : | 0.3 to 5 mm"
+  }
+ ],
+ "statements": [],
+ "equipment": [
+  {
+   "text": "Our products undergo strict quality control and multi-level testing to ensure they meet international standards such as IPC-A-600, IPC-A-610, and RoHS compliance. We never compromise on quality, no matter the size or scale of the order.",
+   "src": "about-us-html"
+  }
+ ]
+}

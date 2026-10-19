@@ -1,0 +1,27 @@
+{
+ "rows": [],
+ "statements": [
+  {
+   "text": "⦁ 10 Zone Reflow",
+   "src": "infrastructure"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "## Reach out to us",
+   "src": "contact-us"
+  },
+  {
+   "text": "⦁ GKG Automatic Solder Paste Printer",
+   "src": "infrastructure"
+  },
+  {
+   "text": "⦁ Fuji Aimex Pick & Place Machine",
+   "src": "infrastructure"
+  },
+  {
+   "text": "Fuji Pick and Place machine",
+   "src": "infrastructure"
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "supplier": "sakthi-cadd",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 6 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "embedded",
+     "quote": "PCBA"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided"
+   ],
+   "evidence": [
+    {
+     "src": "pcb",
+     "quote": "- Assembly Type (Surface mount, Thru-hole, or Hybrid)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "MCU programming / firmware flashing",
+    "Box build / enclosure and cable harness integration"
+   ],
+   "evidence": [
+    {
+     "src": "embedded",
+     "quote": "PROGRAMMING"
+    },
+    {
+     "src": "embedded",
+     "quote": "Get your perfect enclosure designs for your PCBs."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "RoHS compliant process"
+   ],
+   "evidence": [
+    {
+     "src": "pcb",
+     "quote": "- RoHS Compliant"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "pcb",
+     "quote": "We support single-layer, multi-layer rigid, and flex PCB fabrication up-to 22 layers."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-002",
+   "value": 22,
+   "evidence": [
+    {
+     "src": "pcb",
+     "quote": "support single-layer, multi-layer rigid, and flex PCB fabrication up-to 22 layers."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Aluminium metal core PCB (MCPCB)",
+    "Polyimide flex PCB",
+    "Rigid-flex PCB"
+   ],
+   "evidence": [
+    {
+     "src": "pcb",
+     "quote": "- Metal Core"
+    },
+    {
+     "src": "pcb",
+     "quote": "From a simple double-sided bareboard to complex rigid flex PCB applications,"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "HASL / leaded",
+    "HASL / lead-free"
+   ],
+   "evidence": [
+    {
+     "src": "pcb",
+     "quote": "- FR-4 Grade, Tin / Lead Solder (HASL)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

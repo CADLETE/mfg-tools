@@ -1,0 +1,322 @@
+{
+ "rows": [
+  {
+   "label": "LED bulbs",
+   "value": "energy-efficient replacement for conventional bulbs, available in a range of sizes and shapes",
+   "src": "industries-led-lighting",
+   "line": "LED bulbs — energy-efficient replacement for conventional bulbs, available in a range of sizes and shapes"
+  },
+  {
+   "label": "Positional High Accuracy",
+   "value": "± 0.012mm 6α",
+   "src": "infrastructure-equipment",
+   "line": "Positional High Accuracy: ± 0.012mm 6α"
+  },
+  {
+   "label": "Snap off",
+   "value": "up to 4mm, Speed: 0.1 to 40mm/Sec",
+   "src": "infrastructure-equipment",
+   "line": "Snap off: up to 4mm, Speed: 0.1 to 40mm/Sec"
+  },
+  {
+   "label": "Alignment Accuracy",
+   "value": "± 0.020mm 6α",
+   "src": "infrastructure-equipment",
+   "line": "Alignment Accuracy: ± 0.020mm 6α"
+  },
+  {
+   "label": "Variable pitch, Electrically Driven feeders",
+   "value": "Common for Paper and Emboss, 0402mm to 3225mm parts",
+   "src": "infrastructure-equipment",
+   "line": "Variable pitch, Electrically Driven feeders — Common for Paper and Emboss, 0402mm to 3225mm parts"
+  },
+  {
+   "label": "Conveyor height adjustable",
+   "value": "Maximum 900mm ±20mm",
+   "src": "infrastructure-equipment",
+   "line": "Conveyor height adjustable: Maximum 900mm ±20mm"
+  },
+  {
+   "label": "PCB Size",
+   "value": "Min: 50mm X 50mm, Max: 508mm X 400mm",
+   "src": "services-pcb-assembly",
+   "line": "PCB Size - Min: 50mm X 50mm, Max: 508mm X 400mm"
+  },
+  {
+   "label": "SMT Component Size",
+   "value": "0201 to 74mm X 74mm and 32 x 180mm",
+   "src": "services-pcb-assembly",
+   "line": "SMT Component Size: 0201 to 74mm X 74mm and 32 x 180mm"
+  },
+  {
+   "label": "Component Height",
+   "value": "25mm",
+   "src": "services-pcb-assembly",
+   "line": "Component Height: 25mm"
+  },
+  {
+   "label": "BGA Pitch",
+   "value": "0.25mm",
+   "src": "services-pcb-assembly",
+   "line": "BGA Pitch: 0.25mm"
+  },
+  {
+   "label": "Rapid Prototyping",
+   "value": "24 Hours Quick Turn",
+   "src": "services-plastic-injection-molding",
+   "line": "Rapid Prototyping - 24 Hours Quick Turn"
+  },
+  {
+   "label": "Machining Accuracy",
+   "value": "5um",
+   "src": "services-tool-room-services",
+   "line": "Machining Accuracy: 5um"
+  },
+  {
+   "label": "Maximum Tool Size",
+   "value": "1500mm x 800mm x 850mm",
+   "src": "services-tool-room-services",
+   "line": "Maximum Tool Size: 1500mm x 800mm x 850mm"
+  }
+ ],
+ "statements": [
+  {
+   "text": "Fill out the form and our team will get back to you within 24 hours with a detailed response.",
+   "src": "contact"
+  },
+  {
+   "text": "Prototypes within 24-48 Hours",
+   "src": "electronic-manufacturing-services"
+  },
+  {
+   "text": "Under side clearance of 25.4mm (Using back-up pins)",
+   "src": "infrastructure-equipment"
+  },
+  {
+   "text": "The AIMEX IIIC is designed especially for component flexibility, PCB flexibility and production flexibility. The AIMEX IIIC can support large panels up 50 x 50mm to 508 x 400mm, PCB Thickness 0.4 to 6.0mm size.",
+   "src": "infrastructure-equipment"
+  },
+  {
+   "text": "Rated Speed 54,000 CPH",
+   "src": "infrastructure-equipment"
+  },
+  {
+   "text": "350°C maximum operating temperature (Lead-Free Approved Reflow)",
+   "src": "infrastructure-equipment"
+  },
+  {
+   "text": "Belt 20\" Belt Conveyor (19\" [483mm] usable width and 0.5\" [12.5mm] pitch)",
+   "src": "infrastructure-equipment"
+  },
+  {
+   "text": "Our facility operates within clean environment standards, featuring a temperature range of 25+/- 3°C, humidity range of 50% +/- 20%, and positive air circulation at 20%, ensuring optimal working conditions for our skilled workforce.",
+   "src": "infrastructure-manufacturing-facilities"
+  },
+  {
+   "text": "Multi-layer flex-rigid PCB assembly with precision optical sensor alignment (±0.1mm)",
+   "src": "projects-biometric-hardware-assembly"
+  },
+  {
+   "text": "Bring your PCB designs to life with rapid prototyping. 24 hours quick turn PCB assembly. Test, try, and fix before mass production.",
+   "src": "services-circuit-design"
+  },
+  {
+   "text": "Pre-wired raceways for light switches and 110v outlets, ensuring seamless integration with cleanroom infrastructure.",
+   "src": "services-clean-room-assembly"
+  },
+  {
+   "text": "Pre-wired raceways for light switches and 110v outlets",
+   "src": "services-clean-room-assembly"
+  },
+  {
+   "text": "150,000 CPH placement speed",
+   "src": "services-pcb-assembly"
+  },
+  {
+   "text": "24 hours quick turn prototyping. FDM, SLA, SLS, MJF, & DMLS prototyping services to validate concepts and identify design flaws before mass production.",
+   "src": "services-plastic-injection-molding"
+  },
+  {
+   "text": "24 Hours - Quick Turn PCB Assembly",
+   "src": "services-rapid-prototyping"
+  },
+  {
+   "text": "High accuracy of 5um with state-of-the-art CNC machines and skilled engineers.",
+   "src": "services-tool-room-services"
+  },
+  {
+   "text": "We're available for 8 hours a day!",
+   "src": "startup-program"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "ISO 9001:2015 Certified",
+   "src": "about"
+  },
+  {
+   "text": "ISO 9001:2015",
+   "src": "about"
+  },
+  {
+   "text": "ISO 13485:2016",
+   "src": "about"
+  },
+  {
+   "text": "ISO 14001:2015",
+   "src": "about"
+  },
+  {
+   "text": "IATF 16949:2016",
+   "src": "about"
+  },
+  {
+   "text": "ISO 45001:2018",
+   "src": "about"
+  },
+  {
+   "text": "We'd love to hear from you. Reach out for inquiries, quotes, or partnership opportunities.",
+   "src": "contact"
+  },
+  {
+   "text": "Lead-Free, RoHS Compliant",
+   "src": "electronic-manufacturing-services"
+  },
+  {
+   "text": "Quality that exceeds client expectations — backed by PPAP compliance, IMDS registration, and IPC craftsmanship standards.",
+   "src": "industries-automotive"
+  },
+  {
+   "text": "IPC-A-610 & IPC/WHMA-A-620",
+   "src": "industries-automotive"
+  },
+  {
+   "text": "Electronics produced exclusively to IPC-A-610 acceptability standards for PCBs and IPC/WHMA-A-620 standards for cable and harness assemblies.",
+   "src": "industries-automotive"
+  },
+  {
+   "text": "IPC-7711/7721",
+   "src": "industries-automotive"
+  },
+  {
+   "text": "Yes, we assist our customers in obtaining key certifications and compliances such as BIS, WPC ETA, CE, UL, and others — enabling them to sell their products internationally.",
+   "src": "industries-consumer-electronics"
+  },
+  {
+   "text": "AOI scans every PCB assembly for missing components, improper positioning, and soldering defects — catching visual flaws before they reach the field.",
+   "src": "industries-defence-military"
+  },
+  {
+   "text": "RoHS Directive",
+   "src": "industries-electric-vehicle"
+  },
+  {
+   "text": "Full compliance with the EU's Restriction of Hazardous Substances (RoHS) Directive, eliminating harmful chemicals from all EV electronic manufacturing.",
+   "src": "industries-electric-vehicle"
+  },
+  {
+   "text": "Contains Red, Green, and Blue chips capable of mixing to produce a full colour spectrum — ideal for dynamic colour-changing and decorative applications.",
+   "src": "industries-led-lighting"
+  },
+  {
+   "text": "Lead-Free & RoHS Compliant",
+   "src": "industries-toys-games"
+  },
+  {
+   "text": "Strict compliance with RoHS requirements eliminates lead and harmful substances. Our molding process produces smooth curves and bodies that are safe for children.",
+   "src": "industries-toys-games"
+  },
+  {
+   "text": "High-Precision Screen Printer | FUJI",
+   "src": "infrastructure-equipment"
+  },
+  {
+   "text": "Hi-Speed Pick & Place | FUJI",
+   "src": "infrastructure-equipment"
+  },
+  {
+   "text": "Configured with FUJI intelligent feeder — supports component traceability, feeder maintenance function & component exhaust warning",
+   "src": "infrastructure-equipment"
+  },
+  {
+   "text": "RoHS Compliance",
+   "src": "infrastructure-manufacturing-facilities"
+  },
+  {
+   "text": "Our plant strictly adheres to RoHS (Restriction of Hazardous Substances) standards, ensuring the safety and environmental sustainability of our products.",
+   "src": "infrastructure-manufacturing-facilities"
+  },
+  {
+   "text": "We employ cutting-edge equipment, including automatic axial machines, a 10-zone RoHS compliant reflow and wave soldering machine, inline SPI & AOI with reject PCBA conveyor movement, and offline X-ray inspection, to maintain precision and quality.",
+   "src": "infrastructure-manufacturing-facilities"
+  },
+  {
+   "text": "Step into Mefron Technologies' dynamic office facility, where innovation thrives, and creativity knows no bounds. Our workspace is meticulously designed to foster collaboration and drive the creation of cutting-edge technology solutions.",
+   "src": "infrastructure-offices"
+  },
+  {
+   "text": "Rapid prototyping reduces development time, allowing your electronic products to reach the market faster.",
+   "src": "infrastructure-prototyping-lab"
+  },
+  {
+   "text": "We identify and rectify defects, ensuring that only top-quality products reach the market.",
+   "src": "infrastructure-testing-lab"
+  },
+  {
+   "text": "Our streamlined processes guarantee accurate and efficient order processing, packing, and shipping, ensuring your products reach their destinations without delay.",
+   "src": "infrastructure-warehousing"
+  },
+  {
+   "text": "Step into Mefron Technologies' dynamic office facility, where innovation thrives, and creativity knows no bounds.",
+   "src": "infrastructure-warehousing"
+  },
+  {
+   "text": "High-reliability PCB assembly for automotive engine control units with IATF-grade quality control and conformal coating.",
+   "src": "projects-automotive-ecu-assembly"
+  },
+  {
+   "text": "IATF 16949 quality standards compliance across all processes",
+   "src": "projects-automotive-ecu-assembly"
+  },
+  {
+   "text": "Controlled ESD environment with IPC-A-610 Class 3 workmanship",
+   "src": "projects-automotive-ecu-assembly"
+  },
+  {
+   "text": "IPC/WHMA-A-620",
+   "src": "projects-medical-device-harness"
+  },
+  {
+   "text": "UL and IEC 60601 standard adherence for medical electrical equipment",
+   "src": "projects-medical-device-harness"
+  },
+  {
+   "text": "Zero field failures recorded across 12,000 harnesses deployed in hospital environments. Full compliance achieved for ISO 13485 medical quality management system audit.",
+   "src": "projects-medical-device-harness"
+  },
+  {
+   "text": "Precision-engineered connectivity for dynamic applications using top-quality components adhering to stringent international safety standards.",
+   "src": "services-cable-wire-harness"
+  },
+  {
+   "text": "Yes, we have been accredited as an ESC member by the government of India. Apart from this, we have ISO 9001:2015, ISO 14001:2015, IATF 16949:2016, and ISO 13485:2016 certifications.",
+   "src": "services-pcb-assembly"
+  },
+  {
+   "text": "Gerber files typically use the .gbr or .ger file extension. Additionally, it is common to provide drill files (e.g., Excellon format) which specify hole locations and sizes. Combining these files helps ensure accurate PCB production.",
+   "src": "services-pcb-assembly"
+  },
+  {
+   "text": "RoHS Compliant",
+   "src": "services-plastic-injection-molding"
+  },
+  {
+   "text": "Identifying issues early before products reach the field, preventing costly recalls.",
+   "src": "services-product-testing"
+  },
+  {
+   "text": "Reach out now!",
+   "src": "startup-program"
+  }
+ ]
+}

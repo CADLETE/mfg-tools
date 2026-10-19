@@ -1,0 +1,566 @@
+{
+ "supplier": {
+  "id": "vinrox",
+  "name": "Vinrox Technologies LLP",
+  "basis": "extracted",
+  "website": "https://vinrox.com",
+  "comment": null,
+  "sources": {
+   "about-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bea2fa480191bdb9bbeeac7c633ca3781c1e9fce8923fc6b8de50bd8d6805383",
+    "status": 200,
+    "textLines": 94,
+    "url": "https://vinrox.com/about-us"
+   },
+   "careers": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6a3a09dd34bcd3cf0455738d1178e462f7471b3c261a4d56b5a5efd8f066de3e",
+    "status": 200,
+    "textLines": 115,
+    "url": "https://vinrox.com/careers"
+   },
+   "case-studies": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4f127a4ef04a43706bf7514d56777031923f214dbf7baf68de95d631055aefb9",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://vinrox.com/case_studies"
+   },
+   "components-detail-electronics-components": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "67a951d417c8c77ca54e2be9192e0dfbdd9715a78d235b3b5d0bbd286bbaad16",
+    "status": 200,
+    "textLines": 24,
+    "url": "https://vinrox.com/components/detail/electronics-components"
+   },
+   "components-detail-keypads-overlay": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "36e7d39c15800b3c6b3c7b14d824539875d3e87c639d6942227e5db3b410c370",
+    "status": 200,
+    "textLines": 24,
+    "url": "https://vinrox.com/components/detail/keypads-overlay"
+   },
+   "components-detail-packaging": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9781216dde5c2e84c8d532f49932cff139b86d3aacbb86af326de09012a54bf5",
+    "status": 200,
+    "textLines": 24,
+    "url": "https://vinrox.com/components/detail/packaging"
+   },
+   "components-detail-plastic-injection-molds-molding": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f1517b6bae120cf1717ff829dae1dba14e5f2a16e7e8655b2ba384d8f84559b5",
+    "status": 200,
+    "textLines": 29,
+    "url": "https://vinrox.com/components/detail/plastic-injection-molds-molding"
+   },
+   "components-detail-printed-circuit-boards": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b239c7f11ce4140c2a8e2aa8f6f87d8cc8fd049ddd0061dafb44ed1f50a9fa5c",
+    "status": 200,
+    "textLines": 37,
+    "url": "https://vinrox.com/components/detail/printed-circuit-boards"
+   },
+   "components-detail-sheet-metal-fabrication": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "74f5761eff7a73f02831c32aa54127de836338b9f01ce57ee5ddfa47d463b9ed",
+    "status": 200,
+    "textLines": 29,
+    "url": "https://vinrox.com/components/detail/sheet-metal-fabrication"
+   },
+   "components-detail-wire-cable-harness": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "00f18c609e5c4bc13b706aabe15c0af7658f960a7884ac9eb166cf8af574ece6",
+    "status": 200,
+    "textLines": 31,
+    "url": "https://vinrox.com/components/detail/wire-cable-harness"
+   },
+   "components": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cf5048e5355be62a492d323c8b842fb385465a08c34735330302fd4bf924ac69",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://vinrox.com/components"
+   },
+   "contact-us": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "2cb85f60210d22a0e5a274d2e8dbebf36aeafc9eef7ce0e48089cab98dd02fd1",
+    "status": 200,
+    "textLines": 339,
+    "url": "https://vinrox.com/contact-us"
+   },
+   "download": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "9263acc4e407219079aad0d7ab5b31ec11fb84f8c7d59a4f005a74ee7b015afe",
+    "status": 200,
+    "textLines": 310,
+    "url": "https://vinrox.com/download"
+   },
+   "gallery": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "ffbceae6c740a9eab4399c3a28efb7cd7c46485df9880675b41a84d00a1b9ae5",
+    "status": 200,
+    "textLines": 290,
+    "url": "https://vinrox.com/gallery"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3100ba09ce147e55436cab700a8d64c915dcd47fac3ade3f8ace0ade4d0d4663",
+    "status": 200,
+    "textLines": 134,
+    "url": "https://vinrox.com/service_and_solution/detail/electronic-manufacturing"
+   },
+   "industries-we-serve-automotive": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5da2fa87d3c9286eae373fccc214baab0d46c9603d8d89b895e24526ea56eaa2",
+    "status": 200,
+    "textLines": 23,
+    "url": "https://vinrox.com/industries_we_serve/automotive"
+   },
+   "industries-we-serve-communication": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "dcce7f11063c8499ab0e8f3bfe6945738693c012c585eb84e47206a299a00a0a",
+    "status": 200,
+    "textLines": 23,
+    "url": "https://vinrox.com/industries_we_serve/communication"
+   },
+   "industries-we-serve-defense-aerospace": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "41e88a0d2b8c2d298062d50ac237824117d3d13d6e8c288f2c49701314849019",
+    "status": 200,
+    "textLines": 19,
+    "url": "https://vinrox.com/industries_we_serve/defense-aerospace"
+   },
+   "industries-we-serve-healthcare": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bc518790755fc9640fc304129221b6f586ea23138c531452f45038b8d4ed3997",
+    "status": 200,
+    "textLines": 18,
+    "url": "https://vinrox.com/industries_we_serve/healthcare"
+   },
+   "industries-we-serve-industrial-control": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "62e85483e6f8fc84477ea9169b51b900723f06f061e66509e3d3abf58970ca49",
+    "status": 200,
+    "textLines": 18,
+    "url": "https://vinrox.com/industries_we_serve/industrial-control"
+   },
+   "industries-we-serve-iot": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5141a5ad22e3e81a51b97c57077a0cde18e4fde0f4b93221156527c1e634c547",
+    "status": 200,
+    "textLines": 20,
+    "url": "https://vinrox.com/industries_we_serve/iot"
+   },
+   "industries-we-serve-power-energy": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ee1d75e959b184076a62349f6d692fec72ee2f8aa70f41217f4d2f1a562083d8",
+    "status": 200,
+    "textLines": 20,
+    "url": "https://vinrox.com/industries_we_serve/power-energy"
+   },
+   "industries-we-serve-surveillance": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fa89718a56598284963d9f8141715fbe5e86c781e45a3741bebd8f4407521095",
+    "status": 200,
+    "textLines": 17,
+    "url": "https://vinrox.com/industries_we_serve/surveillance"
+   },
+   "news-events-detail-productronica-india": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1db26fc84ba636e41e5cbf8fba87496f2e10e574cc6bd4306e6f87e7d82bc753",
+    "status": 200,
+    "textLines": 18,
+    "url": "https://vinrox.com/news_events/detail/productronica-india"
+   },
+   "news-events": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "ff21467de807ec617467d923ff911754da5bf64a6e98b5c7130f215a755a3d8f",
+    "status": 200,
+    "textLines": 276,
+    "url": "https://vinrox.com/news_events"
+   },
+   "service-and-solution-detail-design-engineering": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "83a540b325071607985abd6c8cbc0934c59556b857e9f92ed0b0948a5965d2e1",
+    "status": 200,
+    "textLines": 43,
+    "url": "https://vinrox.com/service_and_solution/detail/design-engineering"
+   },
+   "service-and-solution-detail-eol-testing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bf2d998405e39faa6641d73696e65f871ba38577863a10df0dab81e5b6119c65",
+    "status": 200,
+    "textLines": 23,
+    "url": "https://vinrox.com/service_and_solution/detail/eol-testing"
+   },
+   "service-and-solution-detail-new-product-introduction": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6af3a5566c7cc8912bb0cd46fc792aedeec3781acf1ddba267ee05708d965cbf",
+    "status": 200,
+    "textLines": 31,
+    "url": "https://vinrox.com/service_and_solution/detail/new-product-introduction"
+   },
+   "service-and-solution-detail-pcba-testing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cfd7fe298394fac7ccc288c0764697faed379138be45a388b3ffc94ee255f98c",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://vinrox.com/service_and_solution/detail/pcba-testing"
+   },
+   "service-and-solution-detail-rapid-prototyping": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c60488db4a2846fb440baaf2e185b32e0a585b2b3d2c21c13fcacc5bea0a42c5",
+    "status": 200,
+    "textLines": 26,
+    "url": "https://vinrox.com/service_and_solution/detail/rapid-prototyping"
+   },
+   "service-and-solution-detail-supply-chain-management": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6bf8bafd6971136812702a1c8898636bad5ece349f4d78b1cc8e03df4caae057",
+    "status": 200,
+    "textLines": 26,
+    "url": "https://vinrox.com/service_and_solution/detail/supply-chain-management"
+   },
+   "service-and-solution-detail-turnkey-box-build": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "be7a105ba853a7ddbd7c557bb3d685bbd73a348479509f19c75cbf3246be38b7",
+    "status": 200,
+    "textLines": 22,
+    "url": "https://vinrox.com/service_and_solution/detail/turnkey-box-build"
+   },
+   "service-and-solution-detail-value-engineering": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e649a858e571479829b656c03039b7e338beb034b9a3f59b1f3870d3317dae05",
+    "status": 200,
+    "textLines": 30,
+    "url": "https://vinrox.com/service_and_solution/detail/value-engineering"
+   },
+   "service-and-solution": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "88c65f1d0b3787e5f833faf49cfc885c4012b8b7c00eb1ac5a86fadc0c1fba3d",
+    "status": 200,
+    "textLines": 306,
+    "url": "https://vinrox.com/service_and_solution"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "Through-hole (THT) assembly",
+   "Mixed SMT + THT"
+  ],
+  "ASM-031": [
+   "ESD-controlled production area"
+  ],
+  "ASM-032": [
+   "Conformal coating",
+   "MCU programming / firmware flashing",
+   "Serial number / label marking",
+   "Box build / enclosure and cable harness integration"
+  ],
+  "ASM-035": [
+   "Cable and wire harness assembly",
+   "Custom / branded packaging"
+  ],
+  "CO-021": [
+   "ISO 9001",
+   "ISO 13485 (medical)",
+   "RoHS compliant process",
+   "REACH compliant"
+  ],
+  "FAB-005": [
+   "Rigid-flex PCB"
+  ],
+  "FAB-024": [
+   "Controlled impedance"
+  ],
+  "FAB-026": 0.051,
+  "FAB-027": 0.051,
+  "FAB-034": 0.2,
+  "FAB-050": [
+   "Blind vias",
+   "Buried vias"
+  ],
+  "FAB-055": [
+   "HASL / leaded",
+   "HASL / lead-free",
+   "OSP"
+  ],
+  "FAB-096": [
+   "ISO 13485"
+  ],
+  "QA-002": [
+   "Automated optical inspection (AOI)",
+   "2D X-ray inspection",
+   "In-circuit test (ICT)",
+   "Functional test (FCT)",
+   "Manual visual inspection under magnification"
+  ],
+  "QA-003": [
+   "Serial number traceability for every board"
+  ],
+  "SRC-001": [
+   "Turnkey (you buy all components)",
+   "Global distributor sourcing"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "saw a clear gap in India’s EMS landscape."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "components-detail-printed-circuit-boards",
+     "quote": "Surface-mount and through-hole compatibility"
+    },
+    {
+     "src": "service-and-solution-detail-pcba-testing",
+     "quote": "Using advanced SMT and THT technologies, we assemble high-density circuit boards with accuracy"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-031": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "components-detail-packaging",
+     "quote": "ESD-safe packaging for sensitive electronic components"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Cable Harnessing, Conformal Coating, and Environmental Testing."
+    },
+    {
+     "src": "case-studies",
+     "quote": "of the key components of the glucometer's manufacturing process is programming, which plays an integral role in ensuring its optimal functionality."
+    },
+    {
+     "src": "case-studies",
+     "quote": "This eliminates the need for manual addition of hexadecimal serial numbers and minimizes the risk of human errors."
+    },
+    {
+     "src": "case-studies",
+     "quote": "Vinrox Technologies offers a range of turnkey box building services to Square Off, encompassing procurement, component"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-035": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "components-detail-wire-cable-harness",
+     "quote": "delivers high-quality, custom-built harnesses, including Automotive Cable Assemblies, Medical Cable Assemblies, and Industrial Cable Assemblies,"
+    },
+    {
+     "src": "components-detail-packaging",
+     "quote": "At Vinrox, we design and deliver custom packaging solutions that ensure every component, including Box Build and"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "components-detail-plastic-injection-molds-molding",
+     "quote": "Compliance with ISO 9001 standards"
+    },
+    {
+     "src": "download",
+     "quote": "ISO 13485"
+    },
+    {
+     "src": "components-detail-electronics-components",
+     "quote": "RoHS and REACH compliant parts"
+    },
+    {
+     "src": "about-us",
+     "quote": "that for many, the leap from prototype to production can feel out of reach."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "components-detail-printed-circuit-boards",
+     "quote": "Rigid, flex, and rigid-flex options"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "components-detail-printed-circuit-boards",
+     "quote": "Impedance Control"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-026": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "components-detail-printed-circuit-boards",
+     "quote": "Line and Spaces (Volume 3/3mils, Prototype 2/2mils)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-027": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "components-detail-printed-circuit-boards",
+     "quote": "Line and Spaces (Volume 3/3mils, Prototype 2/2mils)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-034": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "components-detail-printed-circuit-boards",
+     "quote": "Minimum Drill > 0.2mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-050": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "components-detail-printed-circuit-boards",
+     "quote": "Blind and Buried Vias"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "components-detail-printed-circuit-boards",
+     "quote": "Custom finishes: HASL, OSP, and more"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-096": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "download",
+     "quote": "ISO 13485"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "components-detail-printed-circuit-boards",
+     "quote": "Automated Optical Inspection (AOI) and X-ray testing"
+    },
+    {
+     "src": "service-and-solution-detail-pcba-testing",
+     "quote": "Functional and In-Circuit Testing"
+    },
+    {
+     "src": "industries-we-serve-defense-aerospace",
+     "quote": "Functional testing for harsh environment readiness"
+    },
+    {
+     "src": "components-detail-sheet-metal-fabrication",
+     "quote": "Rigorous quality control through dimensional and visual inspection"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-003": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "components-detail-electronics-components",
+     "quote": "parts to complex semiconductors, Vinrox ensures reliable sourcing, traceability, and performance with every component that goes into your build."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "case-studies",
+     "quote": "Vinrox Technologies offers a range of turnkey box building services to Square Off, encompassing procurement,"
+    },
+    {
+     "src": "components-detail-electronics-components",
+     "quote": "Global sourcing with verified vendors for consistency and reliability"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

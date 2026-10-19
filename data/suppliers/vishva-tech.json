@@ -1,0 +1,324 @@
+{
+ "supplier": {
+  "id": "vishva-tech",
+  "name": "Vishva Tech",
+  "basis": "extracted",
+  "website": "https://vishvapcb.com",
+  "comment": null,
+  "sources": {
+   "aluminum-pcb-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "885988d716da8264e66eeb812202268885c62a61fd8920b0736eef81dd175c30",
+    "status": 200,
+    "textLines": 80,
+    "url": "https://www.vishvapcb.com/aluminum-pcb.html"
+   },
+   "double-sided-pcb-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "16f7e5be86326d41ae87cfd5cbccf6efb4ad60fc882086c20313a10a81d90001",
+    "status": 200,
+    "textLines": 169,
+    "url": "https://www.vishvapcb.com/double-sided-pcb.html"
+   },
+   "enquiry-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0d398aa4e5870322937613c4af556f19afa1b84cee5d9a0fee58ae430af47ec4",
+    "status": 200,
+    "textLines": 6,
+    "url": "https://www.vishvapcb.com/enquiry.html"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d458779adb0c421dd3d3db92125bbda6d9c9d5b52151ea0fa55544629d5307ee",
+    "status": 200,
+    "textLines": 86,
+    "url": "https://www.vishvapcb.com/aluminum-led-pcb.html"
+   },
+   "led-pcb-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "55236826cdea201d165a705d2c5a83253c4dc9121747c6802352a07f606c251c",
+    "status": 200,
+    "textLines": 190,
+    "url": "https://www.vishvapcb.com/led-pcb.html"
+   },
+   "metal-core-pcb-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "565259bdf6424a36e44fb9dfceb0771448b998c1e8eda322432bcac67ea18cac",
+    "status": 200,
+    "textLines": 177,
+    "url": "https://www.vishvapcb.com/metal-core-pcb.html"
+   },
+   "pcb-assembling-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1ab0b600a877278b71b9196762cf98db2a1d6a0106772eae657990da33948a74",
+    "status": 200,
+    "textLines": 51,
+    "url": "https://www.vishvapcb.com/pcb-assembling.html"
+   },
+   "pcb-assembly-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6a30d7d49214126863f343a314214e4e2f61a5bde3c23c54622641f69900147c",
+    "status": 200,
+    "textLines": 20,
+    "url": "https://www.vishvapcb.com/pcb-assembly.html"
+   },
+   "pcb-circuit-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "76db1f8dee931567d16077f3ba6b0aebad8403fb19645aec77af6019e29f09af",
+    "status": 200,
+    "textLines": 203,
+    "url": "https://www.vishvapcb.com/pcb-circuit.html"
+   },
+   "photos-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9d1addd51c2759cb88c737a7e64a5355f6c9a0898768140c1a33000456439158",
+    "status": 200,
+    "textLines": 129,
+    "url": "https://www.vishvapcb.com/photos.html"
+   },
+   "printed-circuit-board-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2c3c8b83fad194522b4c9a3008b273511ef222c0dff7d6f23f69fad556a8b932",
+    "status": 200,
+    "textLines": 43,
+    "url": "https://www.vishvapcb.com/printed-circuit-board.html"
+   },
+   "profile-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bb8e4a1c012ce7aabcf477a36c34b57ec86d33e56a4d1e92e8ba4f43a9708865",
+    "status": 200,
+    "textLines": 67,
+    "url": "https://www.vishvapcb.com/profile.html"
+   },
+   "single-sided-pcb-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1deed92c34dd74fdc39d2da2f2cc144c49e05327d6d7a4e54fb767e6d18d9752",
+    "status": 200,
+    "textLines": 177,
+    "url": "https://www.vishvapcb.com/single-sided-pcb.html"
+   },
+   "sitemap-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "765876218a59d5b0d9398908e57d5aa9bd2662e6d7e9230a02d14d18788ad922",
+    "status": 200,
+    "textLines": 91,
+    "url": "https://www.vishvapcb.com/sitemap.html"
+   },
+   "testimonial-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ec6b793cb7754a13b80972a5887e135f61d6d98fbb4dd612b80a0b2ae465ef5e",
+    "status": 200,
+    "textLines": 206,
+    "url": "https://www.vishvapcb.com/testimonial.html"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "CO-021": [
+   "RoHS compliant process",
+   "REACH compliant"
+  ],
+  "FAB-001": 1,
+  "FAB-005": [
+   "Aluminium metal core PCB (MCPCB)"
+  ],
+  "FAB-017": [
+   "0.6 mm",
+   "1.0 mm",
+   "1.2 mm",
+   "1.6 mm",
+   "2.4 mm",
+   "3.2 mm"
+  ],
+  "FAB-020": [
+   "1 oz"
+  ],
+  "FAB-022": 1.0,
+  "FAB-034": 0.3,
+  "FAB-055": [
+   "HASL / lead-free",
+   "OSP"
+  ],
+  "FAB-058": [
+   "green",
+   "white"
+  ],
+  "FAB-082": [
+   "V-score (V-cut) offered"
+  ],
+  "SRC-001": [
+   "Consigned / kitted (customer supplies all parts)"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-assembly-html",
+     "quote": "Pcb Assembly - Pcb Assembly Service Manufacturer from Gandhinagar"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "metal-core-pcb-html",
+     "quote": "RoHS Compliant"
+    },
+    {
+     "src": "home",
+     "quote": "Reach Us"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "double-sided-pcb-html",
+     "quote": "ROW: Board Type | Single-Sided PCB"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "aluminum-pcb-html",
+     "quote": "Aluminum PCB - Aluminum Clad PCB Manufacturer from Gandhinagar"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-017": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "printed-circuit-board-html",
+     "quote": "ROW: Copper Thickness | 0.6 mm"
+    },
+    {
+     "src": "metal-core-pcb-html",
+     "quote": "ROW: Thickness | 1.0mm"
+    },
+    {
+     "src": "printed-circuit-board-html",
+     "quote": "ROW: Thickness | 1.2 mm"
+    },
+    {
+     "src": "aluminum-pcb-html",
+     "quote": "ROW: Thickness | 1.6mm"
+    },
+    {
+     "src": "pcb-circuit-html",
+     "quote": "ROW: Thickness | 2.4 mm"
+    },
+    {
+     "src": "single-sided-pcb-html",
+     "quote": "ROW: Board thickness | 3.2mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-020": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "double-sided-pcb-html",
+     "quote": "ROW: Copper Thickness | 1 oz"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-022": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "double-sided-pcb-html",
+     "quote": "ROW: Copper Thickness | 1 oz"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-034": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "double-sided-pcb-html",
+     "quote": "ROW: Min Hole Size | 0.3 mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "double-sided-pcb-html",
+     "quote": "ROW: Surface Finish | HASL Lead Free"
+    },
+    {
+     "src": "led-pcb-html",
+     "quote": "ROW: Surface Finishing | HASL, Osp"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-058": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "double-sided-pcb-html",
+     "quote": "ROW: Mask color | Green"
+    },
+    {
+     "src": "led-pcb-html",
+     "quote": "ROW: Solder Mask | White"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-082": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "led-pcb-html",
+     "quote": "ROW: Panel Format | V-CUT with routing"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-assembly-html",
+     "quote": "ROW: Service Type | Consignment"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

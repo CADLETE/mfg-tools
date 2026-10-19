@@ -1,0 +1,68 @@
+{
+ "supplier": "aptel-circuit",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 25 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "electronic-pcb-assembly-10561563-html",
+     "quote": "Electronic PCB Assembly - Electronic PCB Assembly Manufacturer & Supplier, Surat, India"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-002",
+   "value": 3,
+   "evidence": [
+    {
+     "src": "amplifier-pcb-circuit-10561537-html",
+     "quote": "Number Of Layers : 3 Layer"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Aluminium metal core PCB (MCPCB)"
+   ],
+   "evidence": [
+    {
+     "src": "amplifier-pcb-circuit-10561537-html",
+     "quote": "circuit board with 3 layers, customized panel size, and a durable aluminum base material."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-015",
+   "value": 1.0,
+   "evidence": [
+    {
+     "src": "single-side-pcb-circuit-10561536-html",
+     "quote": "Affordable Price Single Side PCB Circuit, High-Quality Board with 1-3mm Thickness"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-016",
+   "value": 3.0,
+   "evidence": [
+    {
+     "src": "single-side-pcb-circuit-10561536-html",
+     "quote": "Affordable Price Single Side PCB Circuit, High-Quality Board with 1-3mm Thickness"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

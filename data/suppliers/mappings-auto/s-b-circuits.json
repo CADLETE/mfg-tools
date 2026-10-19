@@ -1,0 +1,118 @@
+{
+ "supplier": "s-b-circuits",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 8 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "CO-021",
+   "selected": [
+    "UL certified PCB (UL file number in Notes)",
+    "REACH compliant"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "ROW: UL approved | Yes | No"
+    },
+    {
+     "src": "pcb-fabrication",
+     "quote": "Reach us at info@sbcircuit.com for support."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 4,
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "ROW: Layer Count | 2/4/6 Layers | 4-22 Layers"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-002",
+   "value": 22,
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "ROW: Layer Count | 2/4/6 Layers | 4-22 Layers"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Polyimide flex PCB"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "Flexible PCB"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-024",
+   "selected": [
+    "Controlled impedance"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "ROW: Impedance | Yes | Yes"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-034",
+   "value": 0.15,
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "ROW: Minimum drill diameter | 0.3mm | 0.15mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-050",
+   "selected": [
+    "Blind vias",
+    "Buried vias"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "ROW: Blind and buried vias | Not supported | Sequential build up supported"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-082",
+   "selected": [
+    "V-score (V-cut) offered"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "ROW: V-Groove | No | Yes | No"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

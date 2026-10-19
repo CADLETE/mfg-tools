@@ -1,0 +1,341 @@
+{
+ "supplier": {
+  "id": "print-well-pcb",
+  "name": "Print Well PCB",
+  "basis": "extracted",
+  "website": "https://www.printwellpcb.com",
+  "comment": null,
+  "sources": {
+   "about-us-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9c9eaafc28ffbfc5c37a76d0779b3c2438302c1da5b0a43d44bef7c0a5acd95f",
+    "status": 200,
+    "textLines": 39,
+    "url": "https://www.printwellpcb.com/about-us.html"
+   },
+   "authentication-forgotpassword-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "762a34bfad3ceb92afdebdcae52c055dd335fa8fa2a99ff1fab8d77917bda4e8",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://www.printwellpcb.com/authentication/forgotpassword.html"
+   },
+   "authentication-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1d4621ef1c2e4bd3efcdff4dec23dc7725c54337e898dea9f9085b83fef80888",
+    "status": 200,
+    "textLines": 6,
+    "url": "https://www.printwellpcb.com/authentication.html"
+   },
+   "capability-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e8413521f6a9047423e5a8d69eafe3469b6b1dc418092e387a2986d9f85c4afe",
+    "status": 200,
+    "textLines": 35,
+    "url": "https://www.printwellpcb.com/capability.html"
+   },
+   "contact-us-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "515112844d4a49e3bc057ad9f1b9a62e284d464213d109f55e5855b4fa24e9a3",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://www.printwellpcb.com/contact-us.html"
+   },
+   "facility-tour-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "92b9a44f9b94f627c611913cd361fd17140a7309409be8c23b2abf41f5309881",
+    "status": 200,
+    "textLines": 55,
+    "url": "https://www.printwellpcb.com/facility-tour.html"
+   },
+   "home-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9b93fa5912cacea780980a26a5c40d9b2fe420c499cc46868631298b33a24660",
+    "status": 200,
+    "textLines": 7,
+    "url": "https://www.printwellpcb.com/home.html"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "dcbfb9356bc2d41c81f8c36a835b7a8b1d8db852a93b2118c1abe5ae4ffaa5e5",
+    "status": 200,
+    "textLines": 107,
+    "url": "https://www.printwellpcb.com"
+   },
+   "pcb-quality-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3e66f91af9cddc029420ccad1d819214dda91acc11220f68ccb3233afb0425e5",
+    "status": 200,
+    "textLines": 7,
+    "url": "https://www.printwellpcb.com/pcb-quality.html"
+   },
+   "privacypolicy-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "414b0dc4bee1c1fbb6a11e846963677e13b34e41e95d0d2083e00cdbb2861746",
+    "status": 200,
+    "textLines": 26,
+    "url": "https://www.printwellpcb.com/privacypolicy.html"
+   },
+   "products-double-sided-pth-pcb-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6069e9d00e3cb9f6e3bc3c1e4787d558b23173875d061e37e67b12a524fdb0d5",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://www.printwellpcb.com/products/double-sided-pth-pcb.html"
+   },
+   "products-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7d4a368d0c38c3fdcae944204e55d727a6acae859febc01cdbf14c3d08f650c9",
+    "status": 200,
+    "textLines": 6,
+    "url": "https://www.printwellpcb.com/products.html"
+   },
+   "products-nonpth-pcb-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8a2d6eb74bdd0a6db7a08d1bf6724d228a6a7a69286f2b9979e3efbb6609e8bd",
+    "status": 200,
+    "textLines": 6,
+    "url": "https://www.printwellpcb.com/products/nonpth-pcb.html"
+   },
+   "products-pcb-designing-and-art-work-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4802f1c8d4c00efe65ba963e51f4629e4c29ffedd0bbd268b45f25fbde18241b",
+    "status": 200,
+    "textLines": 6,
+    "url": "https://www.printwellpcb.com/products/pcb-designing-and-art-work.html"
+   },
+   "products-single-sided-pcb-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c8aea5bdb92cc9df15fbe232da040390c17e1ccd244ff89c70115aee7ce3acd7",
+    "status": 200,
+    "textLines": 21,
+    "url": "https://www.printwellpcb.com/products/single-sided-pcb.html"
+   },
+   "why-printwell-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7ab56d58dddc0dd07e4b1deab59cc43b5e6c9de40a72abf807525f29cf8d4d35",
+    "status": 200,
+    "textLines": 30,
+    "url": "https://www.printwellpcb.com/why-printwell.html"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-002": [
+   "SMT single-sided",
+   "SMT double-sided"
+  ],
+  "CO-004": 2008,
+  "CO-021": [
+   "RoHS compliant process"
+  ],
+  "FAB-001": 1,
+  "FAB-005": [
+   "Rogers / PTFE high-frequency laminates",
+   "Polyimide flex PCB"
+  ],
+  "FAB-015": 0.2,
+  "FAB-016": 5.0,
+  "FAB-020": [
+   "4 oz"
+  ],
+  "FAB-021": [
+   "2 oz"
+  ],
+  "FAB-022": 4.0,
+  "FAB-023": 2.0,
+  "FAB-050": [
+   "Laser microvias"
+  ],
+  "FAB-055": [
+   "ENIG (immersion gold)"
+  ],
+  "FAB-058": [
+   "green",
+   "black",
+   "blue",
+   "red",
+   "white"
+  ],
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)"
+  ]
+ },
+ "detail": {
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Surface Mount Technology (SMT) Assembly"
+    },
+    {
+     "src": "products-double-sided-pth-pcb-html",
+     "quote": "Today the double sided printed circuit board technology remains the workhorse of the"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us-html",
+     "quote": "Printwell PCB Established in the year 2008 at Gandhinagar, Gujarat, India."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us-html",
+     "quote": "they meet international standards such as IPC-A-600, IPC-A-610, and RoHS compliance."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home-html",
+     "quote": "development, and manufacturing of a wide range of PCBs, from simple single-sided boards to complex high-density interconnect (HDI) boards."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "facility-tour-html",
+     "quote": "ROW: Heater Capacity | : | 2000 W (Teflon Coats)"
+    },
+    {
+     "src": "about-us-html",
+     "quote": "PCB, Double Side PCB, PTH and NON-PTH PCB, FR2/FR4/CEM material PCB, Flexible circuits, PCB Designing & Art work."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "facility-tour-html",
+     "quote": "ROW: Board Thickness | : | 0.2 mm to 5 mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "facility-tour-html",
+     "quote": "ROW: Board Thickness | : | 0.2 mm to 5 mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-020": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "capability-html",
+     "quote": "ROW: Maximum outer layer copper thickness | 4Oz (100 microns) | 4Oz (100 microrns)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "capability-html",
+     "quote": "ROW: maximum inner layer copper thickness | 2Oz (35 MICRONS) | 2Oz (35 microrns)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-022": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "capability-html",
+     "quote": "ROW: Maximum outer layer copper thickness | 4Oz (100 microns) | 4Oz (100 microrns)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-023": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "capability-html",
+     "quote": "ROW: maximum inner layer copper thickness | 2Oz (35 MICRONS) | 2Oz (35 microrns)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-050": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us-html",
+     "quote": "boards, Flexible Circuits, and High-Density Interconnect (HDI) boards, we offer a diverse product portfolio to meet varied"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "capability-html",
+     "quote": "ROW: Single side | HAL, Lead Free HAL, ENIG, Lacquer"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-058": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "capability-html",
+     "quote": "ROW: Solder Mask colour | Green, White, Black, Blue ,Red"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Advanced Electrical Testing"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

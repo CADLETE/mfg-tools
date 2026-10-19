@@ -1,0 +1,1522 @@
+{
+ "rows": [
+  {
+   "label": "Requirement",
+   "value": "IPC Class 2 | IPC Class 3",
+   "src": "2026-07-20-ipc-class-2-annular-ring-requirements-the-complete-pcb-desi",
+   "line": "ROW: Requirement | IPC Class 2 | IPC Class 3"
+  },
+  {
+   "label": "External layer minimum annular ring",
+   "value": "2 mil (50 µm) | 2 mil (50 µm)",
+   "src": "2026-07-20-ipc-class-2-annular-ring-requirements-the-complete-pcb-desi",
+   "line": "ROW: External layer minimum annular ring | 2 mil (50 µm) | 2 mil (50 µm)"
+  },
+  {
+   "label": "Internal layer breakout",
+   "value": "Up to 90° permitted | Not permitted",
+   "src": "2026-07-20-ipc-class-2-annular-ring-requirements-the-complete-pcb-desi",
+   "line": "ROW: Internal layer breakout | Up to 90° permitted | Not permitted"
+  },
+  {
+   "label": "Lifted or fractured rings",
+   "value": "Limited allowance | Not allowed",
+   "src": "2026-07-20-ipc-class-2-annular-ring-requirements-the-complete-pcb-desi",
+   "line": "ROW: Lifted or fractured rings | Limited allowance | Not allowed"
+  },
+  {
+   "label": "Typical application",
+   "value": "Commercial, industrial, telecom | Aerospace, military, medical, life-support",
+   "src": "2026-07-20-ipc-class-2-annular-ring-requirements-the-complete-pcb-desi",
+   "line": "ROW: Typical application | Commercial, industrial, telecom | Aerospace, military, medical, life-support"
+  },
+  {
+   "label": "Design margin needed",
+   "value": "Moderate | High",
+   "src": "2026-07-20-ipc-class-2-annular-ring-requirements-the-complete-pcb-desi",
+   "line": "ROW: Design margin needed | Moderate | High"
+  },
+  {
+   "label": "Defect",
+   "value": "Why It Matters",
+   "src": "2026-07-22-pth-microsection-analysis-plated-through-hole-quality-guide",
+   "line": "ROW: Defect | Why It Matters"
+  },
+  {
+   "label": "Thin or uneven copper plating",
+   "value": "Weakens current-carrying capacity and long-term durability",
+   "src": "2026-07-22-pth-microsection-analysis-plated-through-hole-quality-guide",
+   "line": "ROW: Thin or uneven copper plating | Weakens current-carrying capacity and long-term durability"
+  },
+  {
+   "label": "Plating voids",
+   "value": "Creates open circuits or intermittent connections",
+   "src": "2026-07-22-pth-microsection-analysis-plated-through-hole-quality-guide",
+   "line": "ROW: Plating voids | Creates open circuits or intermittent connections"
+  },
+  {
+   "label": "Barrel cracks",
+   "value": "Fails under thermal cycling stress",
+   "src": "2026-07-22-pth-microsection-analysis-plated-through-hole-quality-guide",
+   "line": "ROW: Barrel cracks | Fails under thermal cycling stress"
+  },
+  {
+   "label": "Resin smear",
+   "value": "Blocks proper copper-to-copper connection between layers",
+   "src": "2026-07-22-pth-microsection-analysis-plated-through-hole-quality-guide",
+   "line": "ROW: Resin smear | Blocks proper copper-to-copper connection between layers"
+  },
+  {
+   "label": "Delamination",
+   "value": "Layers separate, compromising structural integrity",
+   "src": "2026-07-22-pth-microsection-analysis-plated-through-hole-quality-guide",
+   "line": "ROW: Delamination | Layers separate, compromising structural integrity"
+  },
+  {
+   "label": "Poor copper adhesion",
+   "value": "Plating lifts away from the hole wall over time",
+   "src": "2026-07-22-pth-microsection-analysis-plated-through-hole-quality-guide",
+   "line": "ROW: Poor copper adhesion | Plating lifts away from the hole wall over time"
+  },
+  {
+   "label": "Internal layer misalignment",
+   "value": "Reduces annular ring and risks broken connections",
+   "src": "2026-07-22-pth-microsection-analysis-plated-through-hole-quality-guide",
+   "line": "ROW: Internal layer misalignment | Reduces annular ring and risks broken connections"
+  },
+  {
+   "label": "Stage",
+   "value": "Applied to PCB fabrication",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-",
+   "line": "ROW: Stage | Applied to PCB fabrication"
+  },
+  {
+   "label": "Plan",
+   "value": "Define process parameters — etch time, lamination pressure, solder mask cure profile, drill feed and speed rates.",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-",
+   "line": "ROW: Plan | Define process parameters — etch time, lamination pressure, solder mask cure profile, drill feed and speed rates."
+  },
+  {
+   "label": "Do",
+   "value": "Execute production against documented work instructions at every station.",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-",
+   "line": "ROW: Do | Execute production against documented work instructions at every station."
+  },
+  {
+   "label": "Check",
+   "value": "Inspect and measure via AOI, electrical test, X-ray, and cross-section sampling.",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-",
+   "line": "ROW: Check | Inspect and measure via AOI, electrical test, X-ray, and cross-section sampling."
+  },
+  {
+   "label": "Act",
+   "value": "Feed deviations back into process planning through a documented corrective and preventive action (CAPA) record.",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-",
+   "line": "ROW: Act | Feed deviations back into process planning through a documented corrective and preventive action (CAPA) record."
+  },
+  {
+   "label": "Method",
+   "value": "What it detects",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-",
+   "line": "ROW: Method | What it detects"
+  },
+  {
+   "label": "Automated optical inspection (AOI)",
+   "value": "Open and short circuits, missing copper, spacing violations on outer and inner layers.",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-",
+   "line": "ROW: Automated optical inspection (AOI) | Open and short circuits, missing copper, spacing violations on outer and inner layers."
+  },
+  {
+   "label": "Electrical test (flying probe / bed-of-nails)",
+   "value": "Net-to-net continuity and isolation across the finished board, 100% coverage on most production runs.",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-",
+   "line": "ROW: Electrical test (flying probe / bed-of-nails) | Net-to-net continuity and isolation across the finished board, 100% coverage on most production runs."
+  },
+  {
+   "label": "X-ray inspection",
+   "value": "Inner-layer registration, buried via alignment, and BGA solder joint voiding on assembled boards.",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-",
+   "line": "ROW: X-ray inspection | Inner-layer registration, buried via alignment, and BGA solder joint voiding on assembled boards."
+  },
+  {
+   "label": "Cross-section (micro-section) analysis",
+   "value": "Copper plating thickness, drill wall quality, and lamination voids — a destructive, sample-based check.",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-",
+   "line": "ROW: Cross-section (micro-section) analysis | Copper plating thickness, drill wall quality, and lamination voids — a destructive, sample-based check."
+  },
+  {
+   "label": "Standard",
+   "value": "What it governs",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-",
+   "line": "ROW: Standard | What it governs"
+  },
+  {
+   "label": "ISO 9001",
+   "value": "The management system: documentation, calibration, corrective action, and audit process.",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-",
+   "line": "ROW: ISO 9001 | The management system: documentation, calibration, corrective action, and audit process."
+  },
+  {
+   "label": "IPC-6012",
+   "value": "Qualification and performance requirements for rigid printed boards (plating thickness, annular ring, laminate voids).",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-",
+   "line": "ROW: IPC-6012 | Qualification and performance requirements for rigid printed boards (plating thickness, annular ring, laminate voids)."
+  },
+  {
+   "label": "IPC-A-600",
+   "value": "Acceptability criteria for visual inspection — what counts as a pass or reject on a given defect.",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-",
+   "line": "ROW: IPC-A-600 | Acceptability criteria for visual inspection — what counts as a pass or reject on a given defect."
+  },
+  {
+   "label": "IPC-2221",
+   "value": "Generic standard for PCB design — trace spacing, conductor width, and thermal considerations.",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-",
+   "line": "ROW: IPC-2221 | Generic standard for PCB design — trace spacing, conductor width, and thermal considerations."
+  },
+  {
+   "label": "Certification",
+   "value": "Relevant for",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-",
+   "line": "ROW: Certification | Relevant for"
+  },
+  {
+   "label": "IATF 16949",
+   "value": "Automotive supply chains — Honda, Bajaj, TVS, and other automotive OEMs require this before qualifying a board supplier.",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-",
+   "line": "ROW: IATF 16949 | Automotive supply chains — Honda, Bajaj, TVS, and other automotive OEMs require this before qualifying a board supplier."
+  },
+  {
+   "label": "UL certification",
+   "value": "Flammability and safety rating of the base laminate material, required for many consumer and industrial electronics.",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-",
+   "line": "ROW: UL certification | Flammability and safety rating of the base laminate material, required for many consumer and industrial electronics."
+  },
+  {
+   "label": "RoHS compliance",
+   "value": "Restriction of hazardous substances (lead, cadmium, mercury) — required for boards sold into EU and most global markets.",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-",
+   "line": "ROW: RoHS compliance | Restriction of hazardous substances (lead, cadmium, mercury) — required for boards sold into EU and most global markets."
+  },
+  {
+   "label": "DRDO / LCSO approval",
+   "value": "Approval from the Lab-Level Component Selection Organisation, a DRDO division, for boards used in Indian defence applications.",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-",
+   "line": "ROW: DRDO / LCSO approval | Approval from the Lab-Level Component Selection Organisation, a DRDO division, for boards used in Indian defence applications."
+  },
+  {
+   "label": "AS9100",
+   "value": "Aerospace-specific extension of ISO 9001, required for aviation and space-grade board suppliers.",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-",
+   "line": "ROW: AS9100 | Aerospace-specific extension of ISO 9001, required for aviation and space-grade board suppliers."
+  },
+  {
+   "label": "Surface Finish",
+   "value": "What It Is | Typical Use",
+   "src": "2026-08-10-pcb-surface-finishes-hasl-vs-enig-vs-osp-2026-guide",
+   "line": "ROW: Surface Finish | What It Is | Typical Use"
+  },
+  {
+   "label": "HASL (Leaded)",
+   "value": "Board is dipped in molten tin-lead solder, then levelled with hot air knives | Low-cost, general-purpose boards where fine pitch and RoHS aren't required",
+   "src": "2026-08-10-pcb-surface-finishes-hasl-vs-enig-vs-osp-2026-guide",
+   "line": "ROW: HASL (Leaded) | Board is dipped in molten tin-lead solder, then levelled with hot air knives | Low-cost, general-purpose boards where fine pitch and RoHS aren't required"
+  },
+  {
+   "label": "Lead-Free HASL",
+   "value": "Same process using a tin-copper-nickel or similar lead-free alloy | RoHS-compliant boards needing a budget finish with wider pad spacing",
+   "src": "2026-08-10-pcb-surface-finishes-hasl-vs-enig-vs-osp-2026-guide",
+   "line": "ROW: Lead-Free HASL | Same process using a tin-copper-nickel or similar lead-free alloy | RoHS-compliant boards needing a budget finish with wider pad spacing"
+  },
+  {
+   "label": "ENIG",
+   "value": "Electroless nickel layer plated with a thin immersion gold layer over it | Fine-pitch BGAs, gold fingers, boards needing a flat surface and long shelf life",
+   "src": "2026-08-10-pcb-surface-finishes-hasl-vs-enig-vs-osp-2026-guide",
+   "line": "ROW: ENIG | Electroless nickel layer plated with a thin immersion gold layer over it | Fine-pitch BGAs, gold fingers, boards needing a flat surface and long shelf life"
+  },
+  {
+   "label": "OSP",
+   "value": "A thin organic (azole-based) coating applied directly on bare copper | High-volume, flat SMT boards assembled soon after fabrication",
+   "src": "2026-08-10-pcb-surface-finishes-hasl-vs-enig-vs-osp-2026-guide",
+   "line": "ROW: OSP | A thin organic (azole-based) coating applied directly on bare copper | High-volume, flat SMT boards assembled soon after fabrication"
+  },
+  {
+   "label": "Factor",
+   "value": "HASL | ENIG | OSP",
+   "src": "2026-08-10-pcb-surface-finishes-hasl-vs-enig-vs-osp-2026-guide",
+   "line": "ROW: Factor | HASL | ENIG | OSP"
+  },
+  {
+   "label": "Cost",
+   "value": "Lowest | Highest | Low-Moderate",
+   "src": "2026-08-10-pcb-surface-finishes-hasl-vs-enig-vs-osp-2026-guide",
+   "line": "ROW: Cost | Lowest | Highest | Low-Moderate"
+  },
+  {
+   "label": "Surface Flatness",
+   "value": "Uneven, not ideal for fine pitch | Very flat, excellent for fine pitch and BGA | Very flat",
+   "src": "2026-08-10-pcb-surface-finishes-hasl-vs-enig-vs-osp-2026-guide",
+   "line": "ROW: Surface Flatness | Uneven, not ideal for fine pitch | Very flat, excellent for fine pitch and BGA | Very flat"
+  },
+  {
+   "label": "Shelf Life",
+   "value": "6–12 months | 12+ months | 3–6 months",
+   "src": "2026-08-10-pcb-surface-finishes-hasl-vs-enig-vs-osp-2026-guide",
+   "line": "ROW: Shelf Life | 6–12 months | 12+ months | 3–6 months"
+  },
+  {
+   "label": "RoHS Compliant",
+   "value": "Only lead-free version | Yes | Yes",
+   "src": "2026-08-10-pcb-surface-finishes-hasl-vs-enig-vs-osp-2026-guide",
+   "line": "ROW: RoHS Compliant | Only lead-free version | Yes | Yes"
+  },
+  {
+   "label": "Rework / Multiple Reflows",
+   "value": "Good | Very good | Degrades after repeated reflow cycles",
+   "src": "2026-08-10-pcb-surface-finishes-hasl-vs-enig-vs-osp-2026-guide",
+   "line": "ROW: Rework / Multiple Reflows | Good | Very good | Degrades after repeated reflow cycles"
+  },
+  {
+   "label": "Fine-Pitch / BGA Suitability",
+   "value": "Poor | Excellent | Good",
+   "src": "2026-08-10-pcb-surface-finishes-hasl-vs-enig-vs-osp-2026-guide",
+   "line": "ROW: Fine-Pitch / BGA Suitability | Poor | Excellent | Good"
+  },
+  {
+   "label": "Laminate sheet size",
+   "value": "49 × 41 inch",
+   "src": "2026-08-12-pcb-laminate-price-consumption-in-2026-fr-4-cost-material-u",
+   "line": "ROW: Laminate sheet size | 49 × 41 inch"
+  },
+  {
+   "label": "Sheet area",
+   "value": "2,009 in² (≈1.30 m²)",
+   "src": "2026-08-12-pcb-laminate-price-consumption-in-2026-fr-4-cost-material-u",
+   "line": "ROW: Sheet area | 2,009 in² (≈1.30 m²)"
+  },
+  {
+   "label": "PCB dimensions (example)",
+   "value": "4 × 3 inch",
+   "src": "2026-08-12-pcb-laminate-price-consumption-in-2026-fr-4-cost-material-u",
+   "line": "ROW: PCB dimensions (example) | 4 × 3 inch"
+  },
+  {
+   "label": "Usable PCBs per panel",
+   "value": "Depends on panelization and border/routing allowance",
+   "src": "2026-08-12-pcb-laminate-price-consumption-in-2026-fr-4-cost-material-u",
+   "line": "ROW: Usable PCBs per panel | Depends on panelization and border/routing allowance"
+  },
+  {
+   "label": "Effective PCB area",
+   "value": "Number of PCBs × PCB area",
+   "src": "2026-08-12-pcb-laminate-price-consumption-in-2026-fr-4-cost-material-u",
+   "line": "ROW: Effective PCB area | Number of PCBs × PCB area"
+  },
+  {
+   "label": "Material utilization %",
+   "value": "Effective PCB area ÷ 2,009 in² × 100",
+   "src": "2026-08-12-pcb-laminate-price-consumption-in-2026-fr-4-cost-material-u",
+   "line": "ROW: Material utilization % | Effective PCB area ÷ 2,009 in² × 100"
+  },
+  {
+   "label": "Waste area",
+   "value": "Sheet area − Effective PCB area",
+   "src": "2026-08-12-pcb-laminate-price-consumption-in-2026-fr-4-cost-material-u",
+   "line": "ROW: Waste area | Sheet area − Effective PCB area"
+  },
+  {
+   "label": "Layer Count",
+   "value": "Typical Layer Function | Common Applications",
+   "src": "2026-08-25-multilayer-pcb-manufacturing-process-stack-up-materials-202",
+   "line": "ROW: Layer Count | Typical Layer Function | Common Applications"
+  },
+  {
+   "label": "4-Layer",
+   "value": "Signal / Ground / Power / Signal | General electronics, IoT devices, consumer products",
+   "src": "2026-08-25-multilayer-pcb-manufacturing-process-stack-up-materials-202",
+   "line": "ROW: 4-Layer | Signal / Ground / Power / Signal | General electronics, IoT devices, consumer products"
+  },
+  {
+   "label": "6-Layer",
+   "value": "Signal / Ground / Signal / Signal / Power / Signal | Denser designs needing extra routing layers with shielding",
+   "src": "2026-08-25-multilayer-pcb-manufacturing-process-stack-up-materials-202",
+   "line": "ROW: 6-Layer | Signal / Ground / Signal / Signal / Power / Signal | Denser designs needing extra routing layers with shielding"
+  },
+  {
+   "label": "8-Layer",
+   "value": "Multiple signal layers with dedicated ground/power pairs | Industrial controllers, automotive ECUs, networking hardware",
+   "src": "2026-08-25-multilayer-pcb-manufacturing-process-stack-up-materials-202",
+   "line": "ROW: 8-Layer | Multiple signal layers with dedicated ground/power pairs | Industrial controllers, automotive ECUs, networking hardware"
+  },
+  {
+   "label": "10–20+ Layer",
+   "value": "Multiple signal, ground, and power planes, often symmetric | High-speed servers, telecom infrastructure, RF and aerospace boards",
+   "src": "2026-08-25-multilayer-pcb-manufacturing-process-stack-up-materials-202",
+   "line": "ROW: 10–20+ Layer | Multiple signal, ground, and power planes, often symmetric | High-speed servers, telecom infrastructure, RF and aerospace boards"
+  },
+  {
+   "label": "Layer",
+   "value": "Function | Purpose",
+   "src": "2026-08-25-multilayer-pcb-manufacturing-process-stack-up-materials-202",
+   "line": "ROW: Layer | Function | Purpose"
+  },
+  {
+   "label": "Layer 1 (Top)",
+   "value": "Signal | Component placement and top-side routing",
+   "src": "2026-08-25-multilayer-pcb-manufacturing-process-stack-up-materials-202",
+   "line": "ROW: Layer 1 (Top) | Signal | Component placement and top-side routing"
+  },
+  {
+   "label": "Layer 2",
+   "value": "Ground Plane | Return path for signals, EMI shielding, reference plane",
+   "src": "2026-08-25-multilayer-pcb-manufacturing-process-stack-up-materials-202",
+   "line": "ROW: Layer 2 | Ground Plane | Return path for signals, EMI shielding, reference plane"
+  },
+  {
+   "label": "Layer 3",
+   "value": "Power Plane | Distributes supply voltage, works with Layer 2 as a low-inductance pair",
+   "src": "2026-08-25-multilayer-pcb-manufacturing-process-stack-up-materials-202",
+   "line": "ROW: Layer 3 | Power Plane | Distributes supply voltage, works with Layer 2 as a low-inductance pair"
+  },
+  {
+   "label": "Layer 4 (Bottom)",
+   "value": "Signal | Bottom-side routing and additional component placement",
+   "src": "2026-08-25-multilayer-pcb-manufacturing-process-stack-up-materials-202",
+   "line": "ROW: Layer 4 (Bottom) | Signal | Bottom-side routing and additional component placement"
+  },
+  {
+   "label": "Material",
+   "value": "What It Is | Typical Role",
+   "src": "2026-08-25-multilayer-pcb-manufacturing-process-stack-up-materials-202",
+   "line": "ROW: Material | What It Is | Typical Role"
+  },
+  {
+   "label": "FR4 Core Laminate",
+   "value": "Pre-cured, copper-clad fibreglass-epoxy sheet — rigid and dimensionally stable | Forms the base structural layers of the stack-up",
+   "src": "2026-08-25-multilayer-pcb-manufacturing-process-stack-up-materials-202",
+   "line": "ROW: FR4 Core Laminate | Pre-cured, copper-clad fibreglass-epoxy sheet — rigid and dimensionally stable | Forms the base structural layers of the stack-up"
+  },
+  {
+   "label": "High-Tg FR4",
+   "value": "FR4 formulated for a higher glass transition temperature | Boards facing higher thermal loads, lead-free assembly, or multiple reflow cycles",
+   "src": "2026-08-25-multilayer-pcb-manufacturing-process-stack-up-materials-202",
+   "line": "ROW: High-Tg FR4 | FR4 formulated for a higher glass transition temperature | Boards facing higher thermal loads, lead-free assembly, or multiple reflow cycles"
+  },
+  {
+   "label": "Prepreg",
+   "value": "Uncured fibreglass sheet impregnated with resin — flows and bonds under heat and pressure | Bonds cores and copper foil together during lamination",
+   "src": "2026-08-25-multilayer-pcb-manufacturing-process-stack-up-materials-202",
+   "line": "ROW: Prepreg | Uncured fibreglass sheet impregnated with resin — flows and bonds under heat and pressure | Bonds cores and copper foil together during lamination"
+  },
+  {
+   "label": "Copper Foil",
+   "value": "Rolled or electrodeposited copper, specified by weight (oz/ft²) | Forms the conductive circuitry on each layer",
+   "src": "2026-08-25-multilayer-pcb-manufacturing-process-stack-up-materials-202",
+   "line": "ROW: Copper Foil | Rolled or electrodeposited copper, specified by weight (oz/ft²) | Forms the conductive circuitry on each layer"
+  },
+  {
+   "label": "Rogers / PTFE Laminates",
+   "value": "Low-loss, controlled-dielectric-constant materials | RF, microwave, and high-frequency signal layers where FR4 losses are too high",
+   "src": "2026-08-25-multilayer-pcb-manufacturing-process-stack-up-materials-202",
+   "line": "ROW: Rogers / PTFE Laminates | Low-loss, controlled-dielectric-constant materials | RF, microwave, and high-frequency signal layers where FR4 losses are too high"
+  },
+  {
+   "label": "Fig. 2",
+   "value": "Electroless deposition seeds the hole wall with no current; electrolytic plating then uses a DC current to move copper ions from the anode onto the board (cathode).",
+   "src": "2026-08-27-pcb-plating-process-copper-plating-electroplating-thickness",
+   "line": "Fig. 2 — Electroless deposition seeds the hole wall with no current; electrolytic plating then uses a DC current to move copper ions from the anode onto the board (cathode)."
+  },
+  {
+   "label": "Stage",
+   "value": "How it works | Purpose",
+   "src": "2026-08-27-pcb-plating-process-copper-plating-electroplating-thickness",
+   "line": "ROW: Stage | How it works | Purpose"
+  },
+  {
+   "label": "Electroless copper",
+   "value": "Chemical reduction reaction deposits a thin copper film with no electric current | Makes the drilled hole walls conductive so plating current can flow",
+   "src": "2026-08-27-pcb-plating-process-copper-plating-electroplating-thickness",
+   "line": "ROW: Electroless copper | Chemical reduction reaction deposits a thin copper film with no electric current | Makes the drilled hole walls conductive so plating current can flow"
+  },
+  {
+   "label": "Electrolytic copper",
+   "value": "The board is immersed in a copper sulphate bath and a DC current drives copper ions onto the conductive surface | Builds copper up to the required thickness on the surface and barrel",
+   "src": "2026-08-27-pcb-plating-process-copper-plating-electroplating-thickness",
+   "line": "ROW: Electrolytic copper | The board is immersed in a copper sulphate bath and a DC current drives copper ions onto the conductive surface | Builds copper up to the required thickness on the surface and barrel"
+  },
+  {
+   "label": "IPC-6012 sets minimum copper thickness by class",
+   "value": "Class 2 and Class 3 boards typically require at least 20–25 microns (0.8–1 mil) in the through-hole barrel, with Class 3 often specified tighter.",
+   "src": "2026-08-27-pcb-plating-process-copper-plating-electroplating-thickness",
+   "line": "IPC-6012 sets minimum copper thickness by class — Class 2 and Class 3 boards typically require at least 20–25 microns (0.8–1 mil) in the through-hole barrel, with Class 3 often specified tighter."
+  },
+  {
+   "label": "Factor",
+   "value": "Why it affects plating",
+   "src": "2026-08-27-pcb-plating-process-copper-plating-electroplating-thickness",
+   "line": "ROW: Factor | Why it affects plating"
+  },
+  {
+   "label": "Aspect ratio",
+   "value": "Current density drops toward the centre of deep, narrow holes — low \"throwing power\" leaves the middle of the barrel thinner than the ends",
+   "src": "2026-08-27-pcb-plating-process-copper-plating-electroplating-thickness",
+   "line": "ROW: Aspect ratio | Current density drops toward the centre of deep, narrow holes — low \"throwing power\" leaves the middle of the barrel thinner than the ends"
+  },
+  {
+   "label": "Current distribution",
+   "value": "Uneven current density across a panel plates some areas thicker than others",
+   "src": "2026-08-27-pcb-plating-process-copper-plating-electroplating-thickness",
+   "line": "ROW: Current distribution | Uneven current density across a panel plates some areas thicker than others"
+  },
+  {
+   "label": "Bath chemistry",
+   "value": "Brighteners, levellers, and suppressors control deposit uniformity — an out-of-balance bath plates unevenly",
+   "src": "2026-08-27-pcb-plating-process-copper-plating-electroplating-thickness",
+   "line": "ROW: Bath chemistry | Brighteners, levellers, and suppressors control deposit uniformity — an out-of-balance bath plates unevenly"
+  },
+  {
+   "label": "Plating time & density",
+   "value": "Insufficient time under-builds thickness; excessive current density causes burning or brittle deposits",
+   "src": "2026-08-27-pcb-plating-process-copper-plating-electroplating-thickness",
+   "line": "ROW: Plating time & density | Insufficient time under-builds thickness; excessive current density causes burning or brittle deposits"
+  },
+  {
+   "label": "Board Type",
+   "value": "Typical Fabrication Time",
+   "src": "2026-08-29-pcb-manufacturing-lead-time-sulakshana-circuits",
+   "line": "ROW: Board Type | Typical Fabrication Time"
+  },
+  {
+   "label": "Simple 1-2 layer, standard FR-4",
+   "value": "24 hours – 3 working days",
+   "src": "2026-08-29-pcb-manufacturing-lead-time-sulakshana-circuits",
+   "line": "ROW: Simple 1-2 layer, standard FR-4 | 24 hours – 3 working days"
+  },
+  {
+   "label": "Standard 4-6 layer multilayer",
+   "value": "5 – 10 working days",
+   "src": "2026-08-29-pcb-manufacturing-lead-time-sulakshana-circuits",
+   "line": "ROW: Standard 4-6 layer multilayer | 5 – 10 working days"
+  },
+  {
+   "label": "Complex HDI / high layer count / controlled impedance",
+   "value": "10 – 15+ working days",
+   "src": "2026-08-29-pcb-manufacturing-lead-time-sulakshana-circuits",
+   "line": "ROW: Complex HDI / high layer count / controlled impedance | 10 – 15+ working days"
+  },
+  {
+   "label": "Standard baseline (no expedite requested)",
+   "value": "~15 – 20 working days",
+   "src": "2026-08-29-pcb-manufacturing-lead-time-sulakshana-circuits",
+   "line": "ROW: Standard baseline (no expedite requested) | ~15 – 20 working days"
+  },
+  {
+   "label": "Product Category",
+   "value": "Copper-Clad Laminate | Prepreg",
+   "src": "2026-09-01-pcb-raw-material-price-increases-2026-why-ccl-and-prepreg-c",
+   "line": "ROW: Product Category | Copper-Clad Laminate | Prepreg"
+  },
+  {
+   "label": "General multilayer substrate (halogen-free glass-epoxy)",
+   "value": "+30% | +30%",
+   "src": "2026-09-01-pcb-raw-material-price-increases-2026-why-ccl-and-prepreg-c",
+   "line": "ROW: General multilayer substrate (halogen-free glass-epoxy) | +30% | +30%"
+  },
+  {
+   "label": "Low-transmission-loss multilayer (MEGTRON / XPEDION)",
+   "value": "+15% | +15%",
+   "src": "2026-09-01-pcb-raw-material-price-increases-2026-why-ccl-and-prepreg-c",
+   "line": "ROW: Low-transmission-loss multilayer (MEGTRON / XPEDION) | +15% | +15%"
+  },
+  {
+   "label": "Semiconductor package substrate (LEXCM GX)",
+   "value": "+30% | +30%",
+   "src": "2026-09-01-pcb-raw-material-price-increases-2026-why-ccl-and-prepreg-c",
+   "line": "ROW: Semiconductor package substrate (LEXCM GX) | +30% | +30%"
+  },
+  {
+   "label": "Glass-composite substrate (CEM-3)",
+   "value": "+30% | —",
+   "src": "2026-09-01-pcb-raw-material-price-increases-2026-why-ccl-and-prepreg-c",
+   "line": "ROW: Glass-composite substrate (CEM-3) | +30% | —"
+  },
+  {
+   "label": "Flexible circuit materials (FCCL)",
+   "value": "+15% | —",
+   "src": "2026-09-01-pcb-raw-material-price-increases-2026-why-ccl-and-prepreg-c",
+   "line": "ROW: Flexible circuit materials (FCCL) | +15% | —"
+  },
+  {
+   "label": "Slightly more brittle material",
+   "value": "designers should hold minimum trace/space to 0.1/0.1 mm and annular ring ≥0.15 mm, and avoid acute copper angles that concentrate stress",
+   "src": "2026-09-17-sustainable-eco-friendly-pcb-materials-in-2026-halogen-free",
+   "line": "Slightly more brittle material — designers should hold minimum trace/space to 0.1/0.1 mm and annular ring ≥0.15 mm, and avoid acute copper angles that concentrate stress"
+  },
+  {
+   "label": "Factor",
+   "value": "Standard FR-4 | Halogen-Free FR-4",
+   "src": "2026-09-17-sustainable-eco-friendly-pcb-materials-in-2026-halogen-free",
+   "line": "ROW: Factor | Standard FR-4 | Halogen-Free FR-4"
+  },
+  {
+   "label": "Flame retardant",
+   "value": "Brominated (TBBPA) | Phosphorus/nitrogen-based",
+   "src": "2026-09-17-sustainable-eco-friendly-pcb-materials-in-2026-halogen-free",
+   "line": "ROW: Flame retardant | Brominated (TBBPA) | Phosphorus/nitrogen-based"
+  },
+  {
+   "label": "Combustion by-products",
+   "value": "Toxic dioxins, corrosive gases | Significantly reduced toxicity",
+   "src": "2026-09-17-sustainable-eco-friendly-pcb-materials-in-2026-halogen-free",
+   "line": "ROW: Combustion by-products | Toxic dioxins, corrosive gases | Significantly reduced toxicity"
+  },
+  {
+   "label": "Decomposition temp (Td)",
+   "value": "Lower | Higher, better reflow tolerance",
+   "src": "2026-09-17-sustainable-eco-friendly-pcb-materials-in-2026-halogen-free",
+   "line": "ROW: Decomposition temp (Td) | Lower | Higher, better reflow tolerance"
+  },
+  {
+   "label": "Material cost",
+   "value": "Baseline | Higher",
+   "src": "2026-09-17-sustainable-eco-friendly-pcb-materials-in-2026-halogen-free",
+   "line": "ROW: Material cost | Baseline | Higher"
+  },
+  {
+   "label": "Brittleness",
+   "value": "Standard | Slightly more brittle",
+   "src": "2026-09-17-sustainable-eco-friendly-pcb-materials-in-2026-halogen-free",
+   "line": "ROW: Brittleness | Standard | Slightly more brittle"
+  },
+  {
+   "label": "EU market access",
+   "value": "Restricted for some applications | Compliant",
+   "src": "2026-09-17-sustainable-eco-friendly-pcb-materials-in-2026-halogen-free",
+   "line": "ROW: EU market access | Restricted for some applications | Compliant"
+  },
+  {
+   "label": "Fill out the form below, call us, or write in",
+   "value": "most quotes go out within 24 hours. Want to",
+   "src": "contact",
+   "line": "Fill out the form below, call us, or write in — most quotes go out within 24 hours. Want to"
+  },
+  {
+   "label": "before it ships",
+   "value": "no shortcuts on traceability.",
+   "src": "equipment",
+   "line": "before it ships — no shortcuts on traceability."
+  }
+ ],
+ "statements": [
+  {
+   "text": "20 µm (0.0008″)",
+   "src": "2026-07-10-copper-plating-thickness-report-what-every-pcb-designer-sho"
+  },
+  {
+   "text": "Outer layer copper is specified separately by weight — commonly 0.5 oz (~17 µm), 1 oz (~35 µm), or 2 oz (~70 µm) — depending on the current-carrying requirements of the design.",
+   "src": "2026-07-10-copper-plating-thickness-report-what-every-pcb-designer-sho"
+  },
+  {
+   "text": "Email Quote (Within 24 Hours):",
+   "src": "2026-07-18-achieving-iatf-16949-certification-driving-zero-defect-reli"
+  },
+  {
+   "text": ". You will receive a formal quotation within 24 hours.",
+   "src": "2026-07-18-achieving-iatf-16949-certification-driving-zero-defect-reli"
+  },
+  {
+   "text": "17 to 105 µm (1/2 to 3 oz)",
+   "src": "2026-07-18-achieving-iatf-16949-certification-driving-zero-defect-reli"
+  },
+  {
+   "text": "Class 2 boards require a minimum annular ring of 2 mil (0.05 mm / 50 µm) on external layers",
+   "src": "2026-07-20-ipc-class-2-annular-ring-requirements-the-complete-pcb-desi"
+  },
+  {
+   "text": "— extra margin added to account for drill wander, panel registration error, and layer misregistration during lamination; this typically ranges from 4–8 mil depending on layer count and lamination complexity",
+   "src": "2026-07-20-ipc-class-2-annular-ring-requirements-the-complete-pcb-desi"
+  },
+  {
+   "text": "Email Quote (within 24 hours):",
+   "src": "2026-08-03-ul-certified-pcb-manufacturer-india-ul-94-ul-796-scl"
+  },
+  {
+   "text": "1oz vs 2oz vs heavier copper changes material cost directly",
+   "src": "2026-08-12-pcb-laminate-price-consumption-in-2026-fr-4-cost-material-u"
+  },
+  {
+   "text": "Choose 4 layers",
+   "src": "2026-08-25-multilayer-pcb-manufacturing-process-stack-up-materials-202"
+  },
+  {
+   "text": "Choose 6–8 layers",
+   "src": "2026-08-25-multilayer-pcb-manufacturing-process-stack-up-materials-202"
+  },
+  {
+   "text": "It varies widely by design complexity, but many consumer and IoT boards use 4 to 8 layers, balancing routing density, EMI performance, and manufacturing cost.",
+   "src": "2026-08-25-multilayer-pcb-manufacturing-process-stack-up-materials-202"
+  },
+  {
+   "text": "Yes. Sulakshana Circuits fabricates multilayer PCBs from 4 layers upward, with in-house lamination, AOI, X-ray, and micro-section verification on every qualifying order. Upload your Gerbers for a free stack-up and DFM review at",
+   "src": "2026-08-25-multilayer-pcb-manufacturing-process-stack-up-materials-202"
+  },
+  {
+   "text": "Simple 1-2 layer boards on standard FR-4 with a common finish can be fabricated in as little as 24-48 hours through a quick-turn service. Multilayer and HDI boards take longer because lamination press cycles cannot be skipped.",
+   "src": "2026-08-29-pcb-manufacturing-lead-time-sulakshana-circuits"
+  },
+  {
+   "text": "Sulakshana Circuits offers prototype turnaround as fast as 24 hours and quick-turn PCBs in 4-5 days, backed by in-house DFM review so file issues are caught before they cost you production days. Upload your Gerbers at",
+   "src": "2026-08-29-pcb-manufacturing-lead-time-sulakshana-circuits"
+  },
+  {
+   "text": "Upload your Gerbers for a free DFM review and confirmed lead time — prototypes as fast as 24 hours, quick-turn PCBs in 4-5 days.",
+   "src": "2026-08-29-pcb-manufacturing-lead-time-sulakshana-circuits"
+  },
+  {
+   "text": "The adjustment applies to shipments from 1 September 2026 on an ex-factory basis. Notably, R-1515V and R-G635 are excluded — a detail worth checking if your bill of materials specifies either grade.",
+   "src": "2026-09-01-pcb-raw-material-price-increases-2026-why-ccl-and-prepreg-c"
+  },
+  {
+   "text": "Is CEM-3 a cheaper alternative to avoid these price increases?",
+   "src": "2026-09-01-pcb-raw-material-price-increases-2026-why-ccl-and-prepreg-c"
+  },
+  {
+   "text": "Once you send us your specifications, including any fabrication drawings or schematics, our experts will analyse them and provide you with a comprehensive quote within 24 hours.",
+   "src": "about-us"
+  },
+  {
+   "text": "typically within 24 hours.",
+   "src": "contact"
+  },
+  {
+   "text": "Within 24 hours",
+   "src": "contact"
+  },
+  {
+   "text": "0.20 mm (8 mil)",
+   "src": "equipment"
+  },
+  {
+   "text": "CNC drilling to 0.20 mm and automated plating hold registration and thickness consistent, panel to panel.",
+   "src": "equipment"
+  },
+  {
+   "text": "It handles holes as small as 0.30 mm, which matters if your design is compact and densely packed. You get faster turnaround on single-sided, double-sided and multilayer boards, with holes that line up properly at plating and assembly.",
+   "src": "equipment"
+  },
+  {
+   "text": "Single-sided, double-sided and multilayer boards up to 8 layers, with lead-free HASL and other finishes. The details are on our",
+   "src": "equipment"
+  },
+  {
+   "text": "1 up to 8 layers",
+   "src": "faqs"
+  },
+  {
+   "text": "0.152/0.152 mm (6 mil)",
+   "src": "faqs"
+  },
+  {
+   "text": "0.10 mm (4 mil)",
+   "src": "faqs"
+  },
+  {
+   "text": "17 µm (1/2 oz) to 105 µm (3 oz)",
+   "src": "faqs"
+  },
+  {
+   "text": "0.5 mm to 3.2 mm",
+   "src": "faqs"
+  },
+  {
+   "text": "±0.075 mm (3 mil)",
+   "src": "faqs"
+  },
+  {
+   "text": "As quick as 4 days",
+   "src": "home"
+  },
+  {
+   "text": "17–105 µm (1/2–3 oz)",
+   "src": "products-capabilities"
+  },
+  {
+   "text": "0.152 / 0.152 mm (6 mil)",
+   "src": "products-capabilities"
+  },
+  {
+   "text": "0.25 mm (8 mil)",
+   "src": "products-capabilities"
+  },
+  {
+   "text": "± 0.075 mm (3 mil)",
+   "src": "products-capabilities"
+  },
+  {
+   "text": "0.10 / 0.10 mm (4 mil) — inner layer",
+   "src": "products-capabilities"
+  },
+  {
+   "text": "0.5–1.0 µm gold over 3–5 µm nickel (per spec)",
+   "src": "products-capabilities"
+  },
+  {
+   "text": "Base copper up to 3 oz for power electronics, EV chargers, and boards carrying high current loads.",
+   "src": "products-capabilities"
+  },
+  {
+   "text": "Send us your specifications, fabrication drawings, or Gerber files through our contact page or the quote portal. Our team typically responds with a comprehensive quote within 24 hours.",
+   "src": "strengths"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "ROHS-compliant boards",
+   "src": "2025-09-26-indias-pcb-renaissance-how-govt-policy-pli-onshoring-are-fu"
+  },
+  {
+   "text": "ENIG finishes, HDI, and exotic substrates like Rogers",
+   "src": "2025-09-26-indias-pcb-renaissance-how-govt-policy-pli-onshoring-are-fu"
+  },
+  {
+   "text": "– Alternatives to conventional FR4 that meet RoHS standards and reduce the use of harmful flame retardants.",
+   "src": "2025-09-26-sustainability-the-next-gen-pcb-recyclable-renewable-reconf"
+  },
+  {
+   "text": "RoHS-compliant finishes",
+   "src": "2025-09-26-sustainability-the-next-gen-pcb-recyclable-renewable-reconf"
+  },
+  {
+   "text": "RoHS compliance, ENIG finishes, and reliable quick-turn production",
+   "src": "2025-09-26-sustainability-the-next-gen-pcb-recyclable-renewable-reconf"
+  },
+  {
+   "text": "Non-compliance with IPC-6012",
+   "src": "2026-07-10-copper-plating-thickness-report-what-every-pcb-designer-sho"
+  },
+  {
+   "text": "— where IPC-6012 Class 3 compliance is a contractual requirement, and a microsection report is standard qualification documentation, not an extra.",
+   "src": "2026-07-10-copper-plating-thickness-report-what-every-pcb-designer-sho"
+  },
+  {
+   "text": "For IPC-6012 Class 2 or Class 3 work, a report on file is exactly what auditors and end customers expect to see.",
+   "src": "2026-07-10-copper-plating-thickness-report-what-every-pcb-designer-sho"
+  },
+  {
+   "text": "IPC-TM-650 Method 2.1.1",
+   "src": "2026-07-10-copper-plating-thickness-report-what-every-pcb-designer-sho"
+  },
+  {
+   "text": "IPC-6012 Copper Plating Thickness Standards",
+   "src": "2026-07-10-copper-plating-thickness-report-what-every-pcb-designer-sho"
+  },
+  {
+   "text": "IPC-6012 Class",
+   "src": "2026-07-10-copper-plating-thickness-report-what-every-pcb-designer-sho"
+  },
+  {
+   "text": "— coupon location, date, panel/lot reference, and the IPC Class it was measured against.",
+   "src": "2026-07-10-copper-plating-thickness-report-what-every-pcb-designer-sho"
+  },
+  {
+   "text": "PCB copper plating thickness report with microsection analysis for IPC-6012 quality verification.",
+   "src": "2026-07-10-copper-plating-thickness-report-what-every-pcb-designer-sho"
+  },
+  {
+   "text": "What IPC-6012 Class do you build and test to?",
+   "src": "2026-07-10-copper-plating-thickness-report-what-every-pcb-designer-sho"
+  },
+  {
+   "text": "Under IPC-6012, Class 2 typically requires roughly 20 µm minimum in the hole wall, and Class 3 requires roughly 25 µm — always confirm the exact figure for your specific application and class.",
+   "src": "2026-07-10-copper-plating-thickness-report-what-every-pcb-designer-sho"
+  },
+  {
+   "text": "Yes. Cross-section and copper plating thickness verification is performed in-house and can be provided with qualification builds — reach out to our engineering team to include it with your next order.",
+   "src": "2026-07-10-copper-plating-thickness-report-what-every-pcb-designer-sho"
+  },
+  {
+   "text": "performs in-house microsectioning and copper plating thickness verification on every qualification build, backed by ISO-certified fabrication and IPC-6012 compliant processes.",
+   "src": "2026-07-10-copper-plating-thickness-report-what-every-pcb-designer-sho"
+  },
+  {
+   "text": "Reach our engineering team directly at",
+   "src": "2026-07-10-copper-plating-thickness-report-what-every-pcb-designer-sho"
+  },
+  {
+   "text": "IATF 16949 Certification for PCB Manufacturing | SCL",
+   "src": "2026-07-18-achieving-iatf-16949-certification-driving-zero-defect-reli"
+  },
+  {
+   "text": "Today, Tier-1 automotive manufacturers mandate IATF 16949 certification as a baseline prerequisite for PCB suppliers, strictly enforcing these rigorous requirements throughout the global supply chain.",
+   "src": "2026-07-18-achieving-iatf-16949-certification-driving-zero-defect-reli"
+  },
+  {
+   "text": "What is IATF 16949?",
+   "src": "2026-07-18-achieving-iatf-16949-certification-driving-zero-defect-reli"
+  },
+  {
+   "text": "IATF 16949 is the highest global Quality Management System (QMS) standard for the automotive manufacturing industry. For a PCB manufacturer, it guarantees strict process controls, comprehensive material traceability, and proactive risk mitigation.",
+   "src": "2026-07-18-achieving-iatf-16949-certification-driving-zero-defect-reli"
+  },
+  {
+   "text": "To achieve this, the IATF 16949 framework relies on five mandatory Core Tools:",
+   "src": "2026-07-18-achieving-iatf-16949-certification-driving-zero-defect-reli"
+  },
+  {
+   "text": "Understanding, managing, and following structured IATF process workflows.",
+   "src": "2026-07-18-achieving-iatf-16949-certification-driving-zero-defect-reli"
+  },
+  {
+   "text": "Using checklists strictly aligned with IATF 16949 clauses, our team conducted a thorough gap analysis to identify and upgrade areas needing improvement.",
+   "src": "2026-07-18-achieving-iatf-16949-certification-driving-zero-defect-reli"
+  },
+  {
+   "text": "True quality requires a relentless commitment to continual improvement. By strictly adhering to the rigorous requirements of the IATF 16949 quality management system, SCL focuses on achieving the lowest possible in-process defect rates.",
+   "src": "2026-07-18-achieving-iatf-16949-certification-driving-zero-defect-reli"
+  },
+  {
+   "text": "HASL, RoHS-compliant Lead-Free HASL, Electrolytic Gold over Nickel, and ENIG (Electroless Nickel Immersion Gold).",
+   "src": "2026-07-18-achieving-iatf-16949-certification-driving-zero-defect-reli"
+  },
+  {
+   "text": "IPC 6012 Class 2 Annular Ring Requirements: The Complete PCB Designer's Guide (2026)",
+   "src": "2026-07-20-ipc-class-2-annular-ring-requirements-the-complete-pcb-desi"
+  },
+  {
+   "text": "IPC 6012 Class 2 annular ring requirements",
+   "src": "2026-07-20-ipc-class-2-annular-ring-requirements-the-complete-pcb-desi"
+  },
+  {
+   "text": "under the IPC-6012 standard — what annular ring actually means, how much is required, how breakout is handled, how to calculate pad sizes correctly, and the practical mistakes that trip up even experienced PCB designers.",
+   "src": "2026-07-20-ipc-class-2-annular-ring-requirements-the-complete-pcb-desi"
+  },
+  {
+   "text": "This is why IPC — the global standards body for the electronics industry (now the Global Electronics Association) — defines strict annular ring requirements inside",
+   "src": "2026-07-20-ipc-class-2-annular-ring-requirements-the-complete-pcb-desi"
+  },
+  {
+   "text": "Understanding IPC Classes: Where Class 2 Fits",
+   "src": "2026-07-20-ipc-class-2-annular-ring-requirements-the-complete-pcb-desi"
+  },
+  {
+   "text": "IPC-6012 organizes PCB reliability requirements into three product classes:",
+   "src": "2026-07-20-ipc-class-2-annular-ring-requirements-the-complete-pcb-desi"
+  },
+  {
+   "text": "IPC 6012 Class 2 Annular Ring Requirements Explained",
+   "src": "2026-07-20-ipc-class-2-annular-ring-requirements-the-complete-pcb-desi"
+  },
+  {
+   "text": "Under IPC-6012, annular ring is measured differently depending on whether you're looking at external (outer) layers or internal layers of the board.",
+   "src": "2026-07-20-ipc-class-2-annular-ring-requirements-the-complete-pcb-desi"
+  },
+  {
+   "text": "On external layers, the annular ring is measured from the edge of the plated hole wall to the edge of the copper pad. Per IPC-6012,",
+   "src": "2026-07-20-ipc-class-2-annular-ring-requirements-the-complete-pcb-desi"
+  },
+  {
+   "text": "How to Calculate Pad Size for IPC Class 2 Annular Ring",
+   "src": "2026-07-20-ipc-class-2-annular-ring-requirements-the-complete-pcb-desi"
+  },
+  {
+   "text": "The industry-standard formula, referenced in both IPC-6012 and IPC-2221, for calculating the minimum required pad (land) size is:",
+   "src": "2026-07-20-ipc-class-2-annular-ring-requirements-the-complete-pcb-desi"
+  },
+  {
+   "text": "— the IPC Class 2 requirement (2 mil / 50 µm on external layers, as discussed above)",
+   "src": "2026-07-20-ipc-class-2-annular-ring-requirements-the-complete-pcb-desi"
+  },
+  {
+   "text": "Higher layer counts mean more opportunity for layer-to-layer misregistration, which eats into your annular ring margin — IPC-2221 recommends increasing annular ring allowance for boards with more than 8 layers.",
+   "src": "2026-07-20-ipc-class-2-annular-ring-requirements-the-complete-pcb-desi"
+  },
+  {
+   "text": "Meeting the bare IPC Class 2 minimum annular ring might pass on paper, but it leaves no cushion for normal drill wander — a recipe for first-article rejections and re-spins.",
+   "src": "2026-07-20-ipc-class-2-annular-ring-requirements-the-complete-pcb-desi"
+  },
+  {
+   "text": "Every fab shop has its own process capability. Some can reliably hold tighter tolerances than the IPC minimums; others need more margin. Sharing your stack-up and via structure with your manufacturer before finalizing pad sizes avoids costly surprises.",
+   "src": "2026-07-20-ipc-class-2-annular-ring-requirements-the-complete-pcb-desi"
+  },
+  {
+   "text": "Add extra annular ring margin beyond the bare IPC-6012 minimum, especially for high layer-count boards or designs using multiple lamination cycles.",
+   "src": "2026-07-20-ipc-class-2-annular-ring-requirements-the-complete-pcb-desi"
+  },
+  {
+   "text": "Always verify your annular ring assumptions against your specific fabricator's design rules — IPC-6012 sets the floor, not necessarily what every shop can achieve economically. At",
+   "src": "2026-07-20-ipc-class-2-annular-ring-requirements-the-complete-pcb-desi"
+  },
+  {
+   "text": "1. What is the minimum annular ring for IPC Class 2?",
+   "src": "2026-07-20-ipc-class-2-annular-ring-requirements-the-complete-pcb-desi"
+  },
+  {
+   "text": "IPC-6012 specifies a minimum of 2 mil (50 µm) on external layers, with up to 90° breakout permitted on internal layers, provided the electrical connection to the trace remains intact.",
+   "src": "2026-07-20-ipc-class-2-annular-ring-requirements-the-complete-pcb-desi"
+  },
+  {
+   "text": "2. Does IPC Class 2 allow breakout?",
+   "src": "2026-07-20-ipc-class-2-annular-ring-requirements-the-complete-pcb-desi"
+  },
+  {
+   "text": "5. Does Sulakshana Circuits manufacture IPC Class 2 compliant PCBs?",
+   "src": "2026-07-20-ipc-class-2-annular-ring-requirements-the-complete-pcb-desi"
+  },
+  {
+   "text": "Ready to Fabricate Your IPC Class 2 PCB?",
+   "src": "2026-07-20-ipc-class-2-annular-ring-requirements-the-complete-pcb-desi"
+  },
+  {
+   "text": "Sulakshana Circuits builds IPC Class 2 and Class 3 compliant rigid PCBs with in-house CAM review, so your annular ring, pad size, and drill data are checked before production — not after rejection.",
+   "src": "2026-07-20-ipc-class-2-annular-ring-requirements-the-complete-pcb-desi"
+  },
+  {
+   "text": "IPC quality standards",
+   "src": "2026-07-22-pth-microsection-analysis-plated-through-hole-quality-guide"
+  },
+  {
+   "text": "and IPC-6012 acceptance criteria",
+   "src": "2026-07-22-pth-microsection-analysis-plated-through-hole-quality-guide"
+  },
+  {
+   "text": "When evaluating a PCB manufacturing partner, ask directly about their microsection testing frequency, their IPC class certifications, and whether they provide microsection reports on request. At",
+   "src": "2026-07-22-pth-microsection-analysis-plated-through-hole-quality-guide"
+  },
+  {
+   "text": "facility, builds IPC Class 2 and Class 3 compliant boards with routine microsection analysis, in-house AOI, electrical testing, and a free DFM review on every order — whether you’re prototyping or scaling production.",
+   "src": "2026-07-22-pth-microsection-analysis-plated-through-hole-quality-guide"
+  },
+  {
+   "text": "ISO 9001 Certified PCB Manufacturer in India | What It Means for Quality",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-"
+  },
+  {
+   "text": "— ISO 9001, IATF 16949, UL & RoHS certified PCB manufacturer, India.",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-"
+  },
+  {
+   "text": "ISO 9001 Certified PCB Manufacturer in India: What Certification Actually Means for Quality",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-"
+  },
+  {
+   "text": "ISO 9001:2015",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-"
+  },
+  {
+   "text": "UL Certified",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-"
+  },
+  {
+   "text": "RoHS Compliant",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-"
+  },
+  {
+   "text": "ISO 9001 certification",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-"
+  },
+  {
+   "text": "This guide explains what ISO 9001 certifies, why it matters specifically for",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-"
+  },
+  {
+   "text": "ISO 9001 certified PCB manufacturer",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-"
+  },
+  {
+   "text": "What ISO 9001 Actually Certifies",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-"
+  },
+  {
+   "text": "ISO 9001 answers one question for a customer who has never set foot in the fab: if something goes wrong, will it be caught — and will it be prevented from happening again?",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-"
+  },
+  {
+   "text": "ISO 9001 is structured around Plan–Do–Check–Act (PDCA), a continuous cycle rather than a one-time checklist. In PCB fabrication, that cycle governs everything from incoming copper-clad laminate to final electrical test.",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-"
+  },
+  {
+   "text": "Why ISO 9001 Matters Specifically for PCB Manufacturing",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-"
+  },
+  {
+   "text": "— copper foil lots, prepreg batches, laminate (FR4, high-Tg, Rogers) certificates, and solder mask chemistry are logged against the finished panel, so a supplier-side issue can be traced to the specific boards affected.",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-"
+  },
+  {
+   "text": "— OEMs in automotive, medical, telecom, and aerospace supply chains routinely require ISO 9001 as a prerequisite before evaluating a bare-board supplier at all.",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-"
+  },
+  {
+   "text": "ISO 9001 vs IPC Standards: How They Work Together",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-"
+  },
+  {
+   "text": "A common point of confusion is treating ISO 9001 and IPC standards as competitors. They are not — they operate at different layers of the same system.",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-"
+  },
+  {
+   "text": "Beyond ISO 9001: Sector-Specific Certifications",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-"
+  },
+  {
+   "text": "For customers in automotive, defence, and export-regulated markets, ISO 9001 is typically the entry requirement, not the final one. Several sector-specific certifications build directly on top of it.",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-"
+  },
+  {
+   "text": "SCL's certification stack: ISO 9001 as the quality management foundation, with IATF 16949, UL, RoHS, and DRDO / LCSO approval built on top for sector-specific supply chains.",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-"
+  },
+  {
+   "text": "What to Ask an ISO 9001 Certified PCB Supplier",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-"
+  },
+  {
+   "text": "Which sector-specific certifications (IATF 16949, AS9100, UL, RoHS) apply on top of the base ISO 9001 certificate.",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-"
+  },
+  {
+   "text": "1. Does ISO 9001 certify the PCB itself, or the manufacturer?",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-"
+  },
+  {
+   "text": "ISO 9001 certifies the manufacturer's quality management system, not any individual board. It confirms that a documented, auditable process is followed consistently — which is what allows a specific board's quality to be repeatable across every production run.",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-"
+  },
+  {
+   "text": "2. Is ISO 9001 the same as IPC-6012 or IPC-A-600?",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-"
+  },
+  {
+   "text": "No. IPC-6012 and IPC-A-600 define acceptable workmanship and performance criteria for the board itself. ISO 9001 sits above those standards, governing the process controls that ensure workmanship standards are actually met consistently, order after order.",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-"
+  },
+  {
+   "text": "3. How long does ISO 9001 certification take to obtain?",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-"
+  },
+  {
+   "text": "Timelines vary by facility size and existing process maturity, but most manufacturers building a QMS from scratch take between six months and a year to reach a certification audit, followed by periodic surveillance audits to maintain it.",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-"
+  },
+  {
+   "text": "4. Does ISO 9001 guarantee a defect-free board?",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-"
+  },
+  {
+   "text": "No standard guarantees zero defects. ISO 9001 guarantees that when a defect occurs, it is detected, documented, root-caused, and addressed so it does not recur — which is a stronger long-term reliability signal than a single passing inspection.",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-"
+  },
+  {
+   "text": "5. Should I still ask for IATF 16949 or AS9100 if my supplier has ISO 9001?",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-"
+  },
+  {
+   "text": "If your product is destined for automotive or aerospace supply chains, yes. IATF 16949 and AS9100 are sector-specific extensions built on top of ISO 9001's foundation, adding requirements particular to those industries.",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-"
+  },
+  {
+   "text": "6. What is the difference between ISO 9001 and IATF 16949 for a PCB supplier?",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-"
+  },
+  {
+   "text": "7. Is Sulakshana Circuits Limited ISO 9001 certified?",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-"
+  },
+  {
+   "text": "Yes. SCL is an ISO 9001 certified PCB manufacturer, alongside IATF 16949, UL, and RoHS certifications, and is DRDO / LCSO approved for defence-grade boards. Certification documentation is available on request for supplier qualification.",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-"
+  },
+  {
+   "text": "9. What documents should a PCB manufacturer provide as proof of ISO 9001 certification?",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-"
+  },
+  {
+   "text": "10. Can a PCB manufacturer lose its ISO 9001 certification?",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-"
+  },
+  {
+   "text": "11. Does ISO 9001 also cover environmental or workplace safety standards?",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-"
+  },
+  {
+   "text": "No. ISO 9001 is specific to quality management. Environmental management is covered separately under ISO 14001, and occupational health and safety under ISO 45001. A manufacturer may hold one, several, or none of these alongside ISO 9001.",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-"
+  },
+  {
+   "text": "Sulakshana Circuits Limited — ISO 9001 Certificate",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-"
+  },
+  {
+   "text": "ISO 9001 quality",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-"
+  },
+  {
+   "text": "ISO 9001 certified PCB manufacturer in India",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-"
+  },
+  {
+   "text": ", builds IPC Class 2 and Class 3 compliant boards with routine cross-section analysis, in-house AOI, electrical testing, and a free DFM review on every order — whether you're prototyping or scaling production.",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-"
+  },
+  {
+   "text": "SCLPCB — PCB Manufacturer in India | ISO 9001 Certified PCB Manufacturer | Multilayer PCB Manufacturer | Quick Turn PCB India | PCB Fabrication Services",
+   "src": "2026-07-28-iso-9001-certified-pcb-manufacturer-in-india-what-it-means-"
+  },
+  {
+   "text": "UL Certified PCB Manufacturer India — UL 94 & UL 796 | SCL - Sulakshana Circuits Limited",
+   "src": "2026-08-03-ul-certified-pcb-manufacturer-india-ul-94-ul-796-scl"
+  },
+  {
+   "text": "UL Certified PCB Manufacturer in India: What UL Certification Means for Safety & Quality",
+   "src": "2026-08-03-ul-certified-pcb-manufacturer-india-ul-94-ul-796-scl"
+  },
+  {
+   "text": "UL certified PCB manufacturer",
+   "src": "2026-08-03-ul-certified-pcb-manufacturer-india-ul-94-ul-796-scl"
+  },
+  {
+   "text": "What is UL Certification?",
+   "src": "2026-08-03-ul-certified-pcb-manufacturer-india-ul-94-ul-796-scl"
+  },
+  {
+   "text": "UL 94 flammability rating",
+   "src": "2026-08-03-ul-certified-pcb-manufacturer-india-ul-94-ul-796-scl"
+  },
+  {
+   "text": "(such as UL 94V-0) and",
+   "src": "2026-08-03-ul-certified-pcb-manufacturer-india-ul-94-ul-796-scl"
+  },
+  {
+   "text": "Whether it is consumer electronics, industrial control systems, automotive electronics, or medical equipment, any PCB entering these applications must be manufactured using UL-recognized materials and processes.",
+   "src": "2026-08-03-ul-certified-pcb-manufacturer-india-ul-94-ul-796-scl"
+  },
+  {
+   "text": "What UL Certification Covers for PCB Manufacturing",
+   "src": "2026-08-03-ul-certified-pcb-manufacturer-india-ul-94-ul-796-scl"
+  },
+  {
+   "text": "Flammability Rating (UL 94)",
+   "src": "2026-08-03-ul-certified-pcb-manufacturer-india-ul-94-ul-796-scl"
+  },
+  {
+   "text": "— Confirms only UL-recognized base materials, copper foils, and solder masks are used in production.",
+   "src": "2026-08-03-ul-certified-pcb-manufacturer-india-ul-94-ul-796-scl"
+  },
+  {
+   "text": "UL Marking Authorization",
+   "src": "2026-08-03-ul-certified-pcb-manufacturer-india-ul-94-ul-796-scl"
+  },
+  {
+   "text": "— Grants authorization to mark qualifying boards with the UL symbol, file number, and flammability rating.",
+   "src": "2026-08-03-ul-certified-pcb-manufacturer-india-ul-94-ul-796-scl"
+  },
+  {
+   "text": "— UL conducts periodic follow-up inspections so certified manufacturers keep meeting the standard on every production run, not just at initial certification.",
+   "src": "2026-08-03-ul-certified-pcb-manufacturer-india-ul-94-ul-796-scl"
+  },
+  {
+   "text": "Beyond Fire Safety: Why Global Buyers Look for UL Listed Manufacturers",
+   "src": "2026-08-03-ul-certified-pcb-manufacturer-india-ul-94-ul-796-scl"
+  },
+  {
+   "text": "Global market access, since many countries require UL or UL-equivalent marks for import",
+   "src": "2026-08-03-ul-certified-pcb-manufacturer-india-ul-94-ul-796-scl"
+  },
+  {
+   "text": "Official UL Certificate — Sulakshana Circuits Limited (SCL)",
+   "src": "2026-08-03-ul-certified-pcb-manufacturer-india-ul-94-ul-796-scl"
+  },
+  {
+   "text": "Our Approach to UL-Compliant Manufacturing",
+   "src": "2026-08-03-ul-certified-pcb-manufacturer-india-ul-94-ul-796-scl"
+  },
+  {
+   "text": "Using only UL-recognized laminates, copper foils, and solder masks with verified flammability ratings.",
+   "src": "2026-08-03-ul-certified-pcb-manufacturer-india-ul-94-ul-796-scl"
+  },
+  {
+   "text": "Staying prepared for periodic UL follow-up inspections through consistent internal audits.",
+   "src": "2026-08-03-ul-certified-pcb-manufacturer-india-ul-94-ul-796-scl"
+  },
+  {
+   "text": "Providing UL documentation and certification proof to customers on request.",
+   "src": "2026-08-03-ul-certified-pcb-manufacturer-india-ul-94-ul-796-scl"
+  },
+  {
+   "text": "UL Certification documentation on file with Sulakshana Circuits Limited",
+   "src": "2026-08-03-ul-certified-pcb-manufacturer-india-ul-94-ul-796-scl"
+  },
+  {
+   "text": "Sulakshana Circuits Limited (SCL): Your UL Certified PCB Partner",
+   "src": "2026-08-03-ul-certified-pcb-manufacturer-india-ul-94-ul-796-scl"
+  },
+  {
+   "text": "Ready to source PCBs from a UL certified manufacturer?",
+   "src": "2026-08-03-ul-certified-pcb-manufacturer-india-ul-94-ul-796-scl"
+  },
+  {
+   "text": "What does UL Certification mean for a PCB manufacturer?",
+   "src": "2026-08-03-ul-certified-pcb-manufacturer-india-ul-94-ul-796-scl"
+  },
+  {
+   "text": "UL Certification confirms that a manufacturer’s PCB materials and processes have been independently tested and verified by Underwriters Laboratories to meet flammability and electrical safety standards, such as UL 94 and UL 796.",
+   "src": "2026-08-03-ul-certified-pcb-manufacturer-india-ul-94-ul-796-scl"
+  },
+  {
+   "text": "Does UL Certification increase PCB cost or lead time?",
+   "src": "2026-08-03-ul-certified-pcb-manufacturer-india-ul-94-ul-796-scl"
+  },
+  {
+   "text": "No. Since UL-recognized materials and process controls are already built into SCL’s standard manufacturing line, ordering UL certified PCBs does not add extra cost or lead time compared to our regular prototype and production turnaround.",
+   "src": "2026-08-03-ul-certified-pcb-manufacturer-india-ul-94-ul-796-scl"
+  },
+  {
+   "text": "How can I verify SCL’s UL Certification?",
+   "src": "2026-08-03-ul-certified-pcb-manufacturer-india-ul-94-ul-796-scl"
+  },
+  {
+   "text": "Which industries require UL certified PCBs?",
+   "src": "2026-08-03-ul-certified-pcb-manufacturer-india-ul-94-ul-796-scl"
+  },
+  {
+   "text": "Does SCL hold any other quality certifications besides UL?",
+   "src": "2026-08-03-ul-certified-pcb-manufacturer-india-ul-94-ul-796-scl"
+  },
+  {
+   "text": "ISO 9001 Certified PCB Manufacturer in India — What It Means for Quality",
+   "src": "2026-08-03-ul-certified-pcb-manufacturer-india-ul-94-ul-796-scl"
+  },
+  {
+   "text": "IPC Class Compliance",
+   "src": "2026-08-10-pcb-surface-finishes-hasl-vs-enig-vs-osp-2026-guide"
+  },
+  {
+   "text": "— finish thickness and coverage checked against IPC-4552 (ENIG), IPC-4553 (OSP), and IPC-4550 (HASL) as applicable",
+   "src": "2026-08-10-pcb-surface-finishes-hasl-vs-enig-vs-osp-2026-guide"
+  },
+  {
+   "text": "if the board has wide pad spacing, cost is the priority, and you don't need RoHS or fine-pitch capability",
+   "src": "2026-08-10-pcb-surface-finishes-hasl-vs-enig-vs-osp-2026-guide"
+  },
+  {
+   "text": "if the board is flat SMT with no fine-pitch challenges, will be assembled soon after fabrication, and needs a cost-effective RoHS-compliant finish",
+   "src": "2026-08-10-pcb-surface-finishes-hasl-vs-enig-vs-osp-2026-guide"
+  },
+  {
+   "text": "Is HASL RoHS compliant?",
+   "src": "2026-08-10-pcb-surface-finishes-hasl-vs-enig-vs-osp-2026-guide"
+  },
+  {
+   "text": "Standard HASL uses a tin-lead alloy and is not RoHS compliant. Lead-free HASL uses an alternative alloy (commonly tin-copper-nickel) to meet RoHS requirements.",
+   "src": "2026-08-10-pcb-surface-finishes-hasl-vs-enig-vs-osp-2026-guide"
+  },
+  {
+   "text": "Matching the finish to your component mix, storage timeline, and RoHS requirements up front avoids solderability issues that are far more expensive to fix once boards reach assembly.",
+   "src": "2026-08-10-pcb-surface-finishes-hasl-vs-enig-vs-osp-2026-guide"
+  },
+  {
+   "text": "Tighten routing clearance and border allowance to IPC-acceptable minimums rather than oversized defaults.",
+   "src": "2026-08-12-pcb-laminate-price-consumption-in-2026-fr-4-cost-material-u"
+  },
+  {
+   "text": "Mechanical or laser drilling creates the holes that will become plated through-holes and vias, cutting through the now-solid multilayer structure to reach the exact internal layers each connection requires.",
+   "src": "2026-08-25-multilayer-pcb-manufacturing-process-stack-up-materials-202"
+  },
+  {
+   "text": "IPC compliance.",
+   "src": "2026-08-27-pcb-plating-process-copper-plating-electroplating-thickness"
+  },
+  {
+   "text": "What minimum copper thickness do they guarantee in the through-hole barrel, and for which IPC class?",
+   "src": "2026-08-27-pcb-plating-process-copper-plating-electroplating-thickness"
+  },
+  {
+   "text": "IPC-6012 specifies minimum plated copper thickness in the through-hole barrel by class, typically around 20–25 microns (0.8–1 mil) for Class 2 and Class 3 boards, with high-reliability applications often specified tighter.",
+   "src": "2026-08-27-pcb-plating-process-copper-plating-electroplating-thickness"
+  },
+  {
+   "text": "Plating thickness verification is part of standard process control, alongside IPC Class 2 and Class 3 compliant fabrication. Request a plating report or upload your Gerbers for a free design review at",
+   "src": "2026-08-27-pcb-plating-process-copper-plating-electroplating-thickness"
+  },
+  {
+   "text": "facility, builds IPC Class 2 and Class 3 compliant boards with routine plating thickness verification, in-house AOI, electrical testing, and a free DFM review on every order — whether you're prototyping or scaling production.",
+   "src": "2026-08-27-pcb-plating-process-copper-plating-electroplating-thickness"
+  },
+  {
+   "text": "Kingboard (KB)",
+   "src": "2026-09-01-pcb-raw-material-price-increases-2026-why-ccl-and-prepreg-c"
+  },
+  {
+   "text": "Nanya Plastics",
+   "src": "2026-09-01-pcb-raw-material-price-increases-2026-why-ccl-and-prepreg-c"
+  },
+  {
+   "text": "Shengyi and Taiwan Union Technology have also implemented multiple PP price adjustments through the year — with cumulative increases for thin-glass-fabric PP reportedly exceeding 200% since the pressure began.",
+   "src": "2026-09-01-pcb-raw-material-price-increases-2026-why-ccl-and-prepreg-c"
+  },
+  {
+   "text": "Panasonic's August 2026 Price Adjustment, In Detail",
+   "src": "2026-09-01-pcb-raw-material-price-increases-2026-why-ccl-and-prepreg-c"
+  },
+  {
+   "text": "Panasonic's notice specifically covers six plants — Koriyama, Yokkaichi South, Guangzhou, Suzhou, Taiwan, and Oseong South — and lays out increases by product category:",
+   "src": "2026-09-01-pcb-raw-material-price-increases-2026-why-ccl-and-prepreg-c"
+  },
+  {
+   "text": "Not really. CEM-3 still uses glass fibre and glass fabric in its manufacturing bill of materials, so it's exposed to the same upstream pressures as FR-4 and other laminates. Panasonic's August 2026 notice includes a 30% increase on CEM-3 specifically.",
+   "src": "2026-09-01-pcb-raw-material-price-increases-2026-why-ccl-and-prepreg-c"
+  },
+  {
+   "text": "Panasonic, Kingboard (KB), Nanya Plastics, Shengyi, and Taiwan Union Technology have all issued formal price-increase notices during 2026, with Panasonic and KB both announcing further increases in August.",
+   "src": "2026-09-01-pcb-raw-material-price-increases-2026-why-ccl-and-prepreg-c"
+  },
+  {
+   "text": "\"Halogen-Free PCB Materials Guide 2026 | RoHS Compliant\"",
+   "src": "2026-09-17-sustainable-eco-friendly-pcb-materials-in-2026-halogen-free"
+  },
+  {
+   "text": "RoHS / REACH compliance",
+   "src": "2026-09-17-sustainable-eco-friendly-pcb-materials-in-2026-halogen-free"
+  },
+  {
+   "text": "RoHS and REACH: What's Actually Restricted",
+   "src": "2026-09-17-sustainable-eco-friendly-pcb-materials-in-2026-halogen-free"
+  },
+  {
+   "text": "Halogen-free and RoHS requirements affect laminate selection, which affects lead time — flag it at the DFM stage, not after tooling starts.",
+   "src": "2026-09-17-sustainable-eco-friendly-pcb-materials-in-2026-halogen-free"
+  },
+  {
+   "text": "RoHS/REACH certificates and material declarations should come with the quote, not be chased down after the order ships.",
+   "src": "2026-09-17-sustainable-eco-friendly-pcb-materials-in-2026-halogen-free"
+  },
+  {
+   "text": "Is halogen-free the same as RoHS-compliant?",
+   "src": "2026-09-17-sustainable-eco-friendly-pcb-materials-in-2026-halogen-free"
+  },
+  {
+   "text": "Planning a RoHS or Halogen-Free PCB Order?",
+   "src": "2026-09-17-sustainable-eco-friendly-pcb-materials-in-2026-halogen-free"
+  },
+  {
+   "text": "SCLPCB — PCB Manufacturing India | Halogen-Free PCB | RoHS Compliant PCB | Sustainable PCB Materials | Eco-Friendly PCB Manufacturing Hyderabad",
+   "src": "2026-09-17-sustainable-eco-friendly-pcb-materials-in-2026-halogen-free"
+  },
+  {
+   "text": "ISO 9001:2015 Certified",
+   "src": "about-us"
+  },
+  {
+   "text": "IATF 16949:2016 Certified",
+   "src": "about-us"
+  },
+  {
+   "text": "We work in FR4, high-temperature laminates, and materials like Rogers, with finishes",
+   "src": "contact"
+  },
+  {
+   "text": "ISO 9001:2015 · IATF 16949",
+   "src": "contact"
+  },
+  {
+   "text": "Posalux (Switzerland) and Pluritec (Italy) systems drill holes as small as",
+   "src": "equipment"
+  },
+  {
+   "text": "RoHS-compliant lead-free",
+   "src": "equipment"
+  },
+  {
+   "text": "100% bare-board test coverage, logged under our ISO 9001 / IATF 16949 quality system, on every order.",
+   "src": "equipment"
+  },
+  {
+   "text": "Dedicated lead-free HASL lines keep RoHS-compliant builds separate and consistent from day one.",
+   "src": "equipment"
+  },
+  {
+   "text": ", in line with IPC Class 2 requirements for compact, high-density designs. If you're unsure what annular ring your design needs, our team can review your via and pad structure during DFM.",
+   "src": "faqs"
+  },
+  {
+   "text": "We offer standard HASL, RoHS-compliant Lead-free HASL, Electrolytic Gold over Nickel (0.5–1.0 µm gold over 2–5 µm nickel), ENIG (Electroless Nickel Immersion Gold), and Peelable Solder Mask.",
+   "src": "faqs"
+  },
+  {
+   "text": "Does SCLPCB offer lead-free (RoHS) PCB manufacturing?",
+   "src": "faqs"
+  },
+  {
+   "text": "Yes. We run dedicated CEMCO (UK) Hot Air Leveling machines for RoHS-compliant lead-free finishing, separate from our tin-lead line, so there's no cross-contamination risk between lead and lead-free processes.",
+   "src": "faqs"
+  },
+  {
+   "text": "ISO 9001:2015 certified",
+   "src": "faqs"
+  },
+  {
+   "text": ", and holds C-DOT, CACT, LCSO, RDSO, JSS, and other major Indian government approvals. Our boards conform to IPC-A-600, UL 796, JSS 52300, and PERFAG standards — the combination that lets us supply regulated sectors like defence and railways.",
+   "src": "faqs"
+  },
+  {
+   "text": "What does ISO 9001:2015 certification mean in practice?",
+   "src": "faqs"
+  },
+  {
+   "text": "UL & RoHS certified",
+   "src": "home"
+  },
+  {
+   "text": "UL Certification & PILSM Upgrade",
+   "src": "our-journey"
+  },
+  {
+   "text": "Achieved UL Certification and upgraded to PILSM.",
+   "src": "our-journey"
+  },
+  {
+   "text": "IATF 16949:2016 Certification",
+   "src": "our-journey"
+  },
+  {
+   "text": "Certified by Indian Register Quality Systems (IRQS) for IATF 16949:2016, reaffirming SCL's commitment to automotive-grade quality management for the manufacture of Single Sided, Double Sided, and Multi-Layer PCBs.",
+   "src": "our-journey"
+  },
+  {
+   "text": "PCB Products & Capabilities | Multilayer, ENIG, Rogers",
+   "src": "products-capabilities"
+  },
+  {
+   "text": "HASL / RoHS (lead-free)",
+   "src": "products-capabilities"
+  },
+  {
+   "text": "on Rogers laminate, SCL is a full-capability",
+   "src": "products-capabilities"
+  },
+  {
+   "text": "Rogers, RT/duroid and Teflon laminates for antenna, radar, and high-frequency signal applications.",
+   "src": "products-capabilities"
+  },
+  {
+   "text": "ISO 9001:2015 and IATF 16949 certified PCB manufacturer in Hyderabad",
+   "src": "strengths"
+  },
+  {
+   "text": "— against IPC-A-600, UL 796,UL 94,IATF or the exact standard you specify. If it doesn't meet spec, it doesn't ship.",
+   "src": "strengths"
+  },
+  {
+   "text": "ISO 9001:2015, IATF 16949, RoHS & UL certified, plus major Indian government approvals",
+   "src": "strengths"
+  },
+  {
+   "text": "covers standard FR4, high-Tg FR4, and exotic materials like Rogers and RT/duroid for RF and microwave applications",
+   "src": "strengths"
+  },
+  {
+   "text": "We manufacture PCBs for automotive, industrial controls, railways, telecommunications, defence, space, power electronics, and mobile electronics. We're certified to ISO 9001:2015 and IATF 16949, and our processes align with RoHS and UL standards.",
+   "src": "strengths"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "supplier": {
+  "id": "easy-ems",
+  "name": "Easy EMS India",
+  "basis": "extracted",
+  "website": "https://easyemsindia.com",
+  "comment": null,
+  "sources": {
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "51080eae448f4f52ac860fd3a289f359a98d159a469de8b6b256f10a1e22ea99",
+    "status": 200,
+    "textLines": 176,
+    "url": "https://easyemsindia.com"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "# Easy Ems India"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "- SMT PCB Assembly"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

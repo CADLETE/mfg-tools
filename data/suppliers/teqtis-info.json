@@ -1,0 +1,583 @@
+{
+ "supplier": {
+  "id": "teqtis-info",
+  "name": "Teqtis Info Pvt Ltd",
+  "basis": "extracted",
+  "website": "https://teqtisinfo.com",
+  "comment": null,
+  "sources": {
+   "about-us-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0704f9c4c53f6169bcd1755e80be28e5f4a21dcb6528a3603b0720186e44de6e",
+    "status": 200,
+    "textLines": 43,
+    "url": "https://teqtisinfo.com/about-us.html"
+   },
+   "ai-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "dd2f91265a94bfa8ff1d2a4dd43ce96f989aa82a6aa4bd9abc7f21e3b88ac439",
+    "status": 200,
+    "textLines": 7,
+    "url": "https://teqtisinfo.com/ai.html"
+   },
+   "blog-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bc79085033a74219088cb7895efedf21a6f4f3b3453534f1c947802fd9857d2c",
+    "status": 200,
+    "textLines": 22,
+    "url": "https://teqtisinfo.com/blog.html"
+   },
+   "contact-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e8b25d55b4684b389c4acd501bab64a932075794f2e503f6b742d4ff5e04c46d",
+    "status": 200,
+    "textLines": 22,
+    "url": "https://teqtisinfo.com/contact.html"
+   },
+   "electronic-components-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "61f932aa63a123ca8a2d5304287a3784929e1d799c993245c04f6cb1aa608a99",
+    "status": 200,
+    "textLines": 66,
+    "url": "https://teqtisinfo.com/electronic-components.html"
+   },
+   "faq-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b39bede7e9ba0319eda9b308f1bbc879c49446f6257810016be30091b8547015",
+    "status": 200,
+    "textLines": 80,
+    "url": "https://teqtisinfo.com/faq.html"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d4a254686fa23f5e59cac8dceb8495ca5f20c456ba6dc9341c3cc85aed0c01ac",
+    "status": 200,
+    "textLines": 51,
+    "url": "http://teqtisinfo.com/pcb-assembly.html"
+   },
+   "industrial-supply-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "acdc0542a70a323ad7018c855cc2e9341063c59e307eecb6d3b651229ba01c78",
+    "status": 200,
+    "textLines": 91,
+    "url": "https://teqtisinfo.com/industrial-supply.html"
+   },
+   "pcb-assembly-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3b4e057d7d461160b5c80a93eb5fc0e1992ddd0bd1c68e5c0c47d20ef3267d11",
+    "status": 200,
+    "textLines": 76,
+    "url": "https://teqtisinfo.com/pcb-assembly.html"
+   },
+   "pcb-board-design-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "041de0f25957de4ca9798442f5d5ebdecd79b6ca393e120e03b4a42c50589561",
+    "status": 200,
+    "textLines": 82,
+    "url": "https://teqtisinfo.com/pcb-board-design.html"
+   },
+   "pcb-cam-tool-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e1023186c3f2cdf526e4ca32690f550bdace71bd79a50eb8baf96fef6fb8cc67",
+    "status": 200,
+    "textLines": 64,
+    "url": "https://teqtisinfo.com/pcb-cam-tool.html"
+   },
+   "pcb-enclosure-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8b6130019b5c78ba9e160ef7dc1d4f32e985bfe0a5340b9d0795da9c8a477c72",
+    "status": 200,
+    "textLines": 7,
+    "url": "https://teqtisinfo.com/pcb-enclosure.html"
+   },
+   "pcb-fabrication-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d8a49f3fa3146000bc9350ce9eb7b8a3740290948b54224a1999b65585504643",
+    "status": 200,
+    "textLines": 101,
+    "url": "https://teqtisinfo.com/pcb-fabrication.html"
+   },
+   "website-design-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "daed9f57e7999e0a99fcbac20457814e77c08af8c73bd7a231178610c8e9dd2b",
+    "status": 200,
+    "textLines": 54,
+    "url": "https://teqtisinfo.com/website-design.html"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "Through-hole (THT) assembly",
+   "Mixed SMT + THT",
+   "Wave soldering",
+   "Selective soldering",
+   "BGA assembly"
+  ],
+  "ASM-015": "0201",
+  "ASM-016": [
+   "0201 package supported",
+   "QFN / DFN",
+   "QFP / TQFP / LQFP"
+  ],
+  "ASM-029": [
+   "Nitrogen reflow available",
+   "Lead-free process (SAC305 or similar)"
+  ],
+  "ASM-032": [
+   "Conformal coating",
+   "MCU programming / firmware flashing",
+   "Box build / enclosure and cable harness integration"
+  ],
+  "CO-004": 2013,
+  "CO-021": [
+   "ISO 9001",
+   "RoHS compliant process",
+   "REACH compliant"
+  ],
+  "FAB-001": 1,
+  "FAB-002": 60,
+  "FAB-004": [
+   "FR4 high Tg (170 C or above)"
+  ],
+  "FAB-005": [
+   "Rogers / PTFE high-frequency laminates",
+   "Aluminium metal core PCB (MCPCB)",
+   "Polyimide flex PCB",
+   "Rigid-flex PCB"
+  ],
+  "FAB-015": 0.6,
+  "FAB-016": 4.5,
+  "FAB-017": [
+   "3.2 mm"
+  ],
+  "FAB-023": 4.0,
+  "FAB-024": [
+   "Controlled impedance",
+   "Castellated holes (plated half-holes)",
+   "Plated edges"
+  ],
+  "FAB-034": 0.1,
+  "FAB-049": [
+   "Via-in-pad"
+  ],
+  "FAB-050": [
+   "Blind vias",
+   "Buried vias",
+   "Laser microvias",
+   "Back-drilling"
+  ],
+  "FAB-055": [
+   "ENIG (immersion gold)",
+   "OSP"
+  ],
+  "FAB-058": [
+   "green",
+   "black",
+   "blue",
+   "red",
+   "white"
+  ],
+  "FAB-067": 10,
+  "FAB-082": [
+   "V-score (V-cut) offered",
+   "Tab-route with mouse bites offered"
+  ],
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)"
+  ],
+  "QA-002": [
+   "Solder paste inspection (SPI)",
+   "Automated optical inspection (AOI)",
+   "2D X-ray inspection",
+   "Functional test (FCT)"
+  ],
+  "SRC-001": [
+   "Turnkey (you buy all components)",
+   "Consigned / kitted (customer supplies all parts)"
+  ],
+  "SRC-007": [
+   "Digi-Key",
+   "Mouser"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "blog-html",
+     "quote": "Teqtis PCB Design, PCB Manufacturing, PCB Assembly, Electronic Components, PCB Enclosure and Software Development"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "faq-html",
+     "quote": "ROW: Do you provide stencil manufacturing for SMT assembly? | Yes, both plastic and stainless steel stencils."
+    },
+    {
+     "src": "faq-html",
+     "quote": "device, mounted directly onto PCB surface. Usually smaller than through-hole components."
+    },
+    {
+     "src": "pcb-assembly-html",
+     "quote": "Mixed Technology"
+    },
+    {
+     "src": "pcb-assembly-html",
+     "quote": "Optimized production flow combining reflow soldering, wave soldering, and selective soldering"
+    },
+    {
+     "src": "pcb-assembly-html",
+     "quote": "Wave and selective soldering processes"
+    },
+    {
+     "src": "faq-html",
+     "quote": "ROW: What is a BGA Package? | Ball-Grid Array, a surface-mount packaging system for ICs"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-assembly-html",
+     "quote": "Capable of handling 0201, 0402, and micro-BGA/QFN packages"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-assembly-html",
+     "quote": "Capable of handling 0201, 0402, and micro-BGA/QFN packages"
+    },
+    {
+     "src": "faq-html",
+     "quote": "ROW: What is a TQFP Package? | Thin Quad Flat Package, a standardized package with"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-029": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-assembly-html",
+     "quote": "Controlled reflow ovens with nitrogen atmosphere"
+    },
+    {
+     "src": "pcb-assembly-html",
+     "quote": "Lead-free (RoHS) and lead-based solder process compatibility"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "faq-html",
+     "quote": "ROW: What is conformal coating? | Polymeric film applied to boards for protection against"
+    },
+    {
+     "src": "pcb-board-design-html",
+     "quote": "RTOS and bare-metal programming"
+    },
+    {
+     "src": "about-us-html",
+     "quote": "electronic product development — from concept and prototyping to box build — enabling clients to bring products to market efficiently and"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us-html",
+     "quote": "is also the founder of Aptis Group, a New York-based investment firm established in 2013, focused on technology sectors including AI, blockchain, and fintech."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "faq-html",
+     "quote": "ROW: Do you have any certifications or licenses? | ISO 9001:2015, MSME, Startup India."
+    },
+    {
+     "src": "electronic-components-html",
+     "quote": "RoHS and regulatory compliance"
+    },
+    {
+     "src": "pcb-board-design-html",
+     "quote": "Regulatory and environmental compliance (RoHS, REACH)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "blog-html",
+     "quote": "The manufacturing line supports single-sided, double-sided, and multilayer PCBs, depending on how complex the"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-cam-tool-html",
+     "quote": "- Handling up to 60 layers"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "faq-html",
+     "quote": "ROW: Materials & Surface Finishes | FR4 (Std, Medium & High TG), 370HR, Iteq 180A, Rogers, etc."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "faq-html",
+     "quote": "& Surface Finishes | FR4 (Std, Medium & High TG), 370HR, Iteq 180A, Rogers, etc."
+    },
+    {
+     "src": "faq-html",
+     "quote": "ROW: Can you handle HDI, rigid-flex, or aluminium-core PCBs? | Yes."
+    },
+    {
+     "src": "pcb-cam-tool-html",
+     "quote": "RIGID / RIGID-FLEX / FPC"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-fabrication-html",
+     "quote": "Board Thickness: 0.6 to 4.5 mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-fabrication-html",
+     "quote": "Board Thickness: 0.6 to 4.5 mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-017": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-fabrication-html",
+     "quote": "Board Thickness: 0.8 to 3.2 mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-023": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "faq-html",
+     "quote": "ROW: Max copper thickness inner/outer layers? | Max 4oz."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "faq-html",
+     "quote": "ROW: Controlled impedance? Tolerance? | Yes, tolerance ±10% (critical ±5%)."
+    },
+    {
+     "src": "pcb-cam-tool-html",
+     "quote": "- Special Process - (HDI, Edge Plating, Edge Castellation, Milling)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-034": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-fabrication-html",
+     "quote": "Min Hole Size : 0.1 mm*"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-049": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "faq-html",
+     "quote": "ROW: Support blind, buried, via-in-pad? | Yes, 1 + N + 1; internal layers connectivity leaving top & bottom"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-050": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-fabrication-html",
+     "quote": "Microvia and blind/buried via technology"
+    },
+    {
+     "src": "faq-html",
+     "quote": "ROW: Can you handle HDI, rigid-flex, or aluminium-core PCBs? | Yes."
+    },
+    {
+     "src": "pcb-cam-tool-html",
+     "quote": "- Sub Back Drills"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "faq-html",
+     "quote": "ROW: Available surface finishes? | HAL, Leadfree HAL, ENIG, OSP."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-058": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-fabrication-html",
+     "quote": "Solder Mask Colour : Green, Blue, Red, Black, White"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-067": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "faq-html",
+     "quote": "ROW: Controlled impedance? Tolerance? | Yes, tolerance ±10% (critical ±5%)."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-082": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-cam-tool-html",
+     "quote": "- Customer Panel (tab rout / Vscore)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "faq-html",
+     "quote": "ROW: Testing provided? | Electrical testing, AOI, and functional testing."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-assembly-html",
+     "quote": "Stencil solder paste printing with SPI inspection"
+    },
+    {
+     "src": "faq-html",
+     "quote": "ROW: Testing provided? | Electrical testing, AOI, and functional testing."
+    },
+    {
+     "src": "pcb-assembly-html",
+     "quote": "and X-ray inspection."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "faq-html",
+     "quote": "ROW: Do you offer turnkey, consigned, or kitted assembly? | Yes, we support fabrication,"
+    },
+    {
+     "src": "faq-html",
+     "quote": "ROW: Do you offer turnkey, consigned, or kitted assembly? | Yes, we support fabrication, component"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-007": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "faq-html",
+     "quote": "components? | Industry-known suppliers like Mouser, Element-14, Digi-Key, and others."
+    },
+    {
+     "src": "faq-html",
+     "quote": "ROW: Where do you source components? | Industry-known suppliers like Mouser, Element-14, Digi-Key, and others."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

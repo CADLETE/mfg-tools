@@ -1,0 +1,22 @@
+{
+ "supplier": {
+  "id": "circuitwala",
+  "name": "Circuitwala",
+  "basis": "extracted",
+  "website": "https://circuitwala.com",
+  "comment": null,
+  "sources": {
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6de33d91e24eb6d9f916a41485d5284120054f5c46105507884793d4298ac871",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://jpcpcb.com/software-solutions"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {},
+ "detail": {}
+}

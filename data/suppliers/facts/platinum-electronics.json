@@ -1,0 +1,299 @@
+{
+ "rows": [
+  {
+   "label": "Color",
+   "value": "Green",
+   "src": "platinum-electronics-double-html",
+   "line": "ROW: Color | Green"
+  },
+  {
+   "label": "No. of Layers",
+   "value": "Double",
+   "src": "platinum-electronics-double-html",
+   "line": "ROW: No. of Layers | Double"
+  },
+  {
+   "label": "Board Thickness",
+   "value": "1.2mm",
+   "src": "platinum-electronics-double-html",
+   "line": "ROW: Board Thickness | 1.2mm"
+  },
+  {
+   "label": "SMD Board",
+   "value": "Yes",
+   "src": "platinum-electronics-double-html",
+   "line": "ROW: SMD Board | Yes"
+  },
+  {
+   "label": "Brand",
+   "value": "Platinum",
+   "src": "platinum-electronics-double-html",
+   "line": "ROW: Brand | Platinum"
+  },
+  {
+   "label": "Width Spacing",
+   "value": "5/5 mils",
+   "src": "platinum-electronics-double-html",
+   "line": "ROW: Width Spacing | 5/5 mils"
+  },
+  {
+   "label": "Thickness",
+   "value": "2.5mm",
+   "src": "platinum-electronics-double-html",
+   "line": "ROW: Thickness | 2.5mm"
+  },
+  {
+   "label": "Maximum board size",
+   "value": "900 mm * 500 mm",
+   "src": "platinum-electronics-double-html",
+   "line": "ROW: Maximum board size | 900 mm * 500 mm"
+  },
+  {
+   "label": "Board Thickness",
+   "value": "1.6mm",
+   "src": "platinum-electronics-double-html",
+   "line": "ROW: Board Thickness | 1.6mm"
+  },
+  {
+   "label": "Power",
+   "value": "5 W",
+   "src": "platinum-electronics-led-html",
+   "line": "ROW: Power | 5 W"
+  },
+  {
+   "label": "Copper Thickness",
+   "value": "1mm",
+   "src": "platinum-electronics-led-html",
+   "line": "ROW: Copper Thickness | 1mm"
+  },
+  {
+   "label": "No. of Led in PCB",
+   "value": "40",
+   "src": "platinum-electronics-led-html",
+   "line": "ROW: No. of Led in PCB | 40"
+  },
+  {
+   "label": "Board Thickness",
+   "value": "0.3 mm",
+   "src": "platinum-electronics-led-html",
+   "line": "ROW: Board Thickness | 0.3 mm"
+  },
+  {
+   "label": "Board Thickness",
+   "value": "0.8 mm",
+   "src": "platinum-electronics-pc-html",
+   "line": "ROW: Board Thickness | 0.8 mm"
+  },
+  {
+   "label": "Copper Thickness",
+   "value": "6.1 mm",
+   "src": "platinum-electronics-pcb-circuit-html",
+   "line": "ROW: Copper Thickness | 6.1 mm"
+  },
+  {
+   "label": "Surface Finish",
+   "value": "ENIG",
+   "src": "platinum-electronics-pcb-circuit-html",
+   "line": "ROW: Surface Finish | ENIG"
+  },
+  {
+   "label": "Board Thickness",
+   "value": "0.3mm",
+   "src": "platinum-electronics-pcb-circuit-html",
+   "line": "ROW: Board Thickness | 0.3mm"
+  },
+  {
+   "label": "Shape",
+   "value": "Round",
+   "src": "platinum-electronics-pcb-circuit-html",
+   "line": "ROW: Shape | Round"
+  },
+  {
+   "label": "Material",
+   "value": "Aluminum",
+   "src": "platinum-electronics-pcb-circuit-html",
+   "line": "ROW: Material | Aluminum"
+  },
+  {
+   "label": "Color",
+   "value": "Browm",
+   "src": "platinum-electronics-pcb-circuit-html",
+   "line": "ROW: Color | Browm"
+  },
+  {
+   "label": "Copper Thickness",
+   "value": "1.6 mm",
+   "src": "platinum-electronics-pcb-circuit-html",
+   "line": "ROW: Copper Thickness | 1.6 mm"
+  },
+  {
+   "label": "Color",
+   "value": "Flexan Yellow",
+   "src": "platinum-electronics-pcb-circuit-html",
+   "line": "ROW: Color | Flexan Yellow"
+  },
+  {
+   "label": "No. of Layers",
+   "value": "Single Layer",
+   "src": "platinum-electronics-pcb-circuit-html",
+   "line": "ROW: No. of Layers | Single Layer"
+  },
+  {
+   "label": "Masking Color",
+   "value": "Mustard",
+   "src": "platinum-electronics-pcb-circuit-html",
+   "line": "ROW: Masking Color | Mustard"
+  },
+  {
+   "label": "Board Thickness",
+   "value": "10 mm",
+   "src": "platinum-electronics-pcb-circuit-html",
+   "line": "ROW: Board Thickness | 10 mm"
+  },
+  {
+   "label": "Usage",
+   "value": "Electronics",
+   "src": "platinum-electronics-pcb-circuit-html",
+   "line": "ROW: Usage | Electronics"
+  },
+  {
+   "label": "Board Thickness",
+   "value": "1 mm",
+   "src": "platinum-electronics-pcb-circuit-html",
+   "line": "ROW: Board Thickness | 1 mm"
+  },
+  {
+   "label": "Usage/Application",
+   "value": "Circuit Board",
+   "src": "platinum-electronics-pcb-html",
+   "line": "ROW: Usage/Application | Circuit Board"
+  },
+  {
+   "label": "Client Type",
+   "value": "Manufacturer",
+   "src": "platinum-electronics-pcb-html",
+   "line": "ROW: Client Type | Manufacturer"
+  },
+  {
+   "label": "Shape",
+   "value": "Rectangle, Square, etc.",
+   "src": "platinum-electronics-pcb-html",
+   "line": "ROW: Shape | Rectangle, Square, etc."
+  },
+  {
+   "label": "Board Thickness",
+   "value": "8 mm",
+   "src": "platinum-electronics-pcb-html",
+   "line": "ROW: Board Thickness | 8 mm"
+  },
+  {
+   "label": "Power",
+   "value": "DC",
+   "src": "platinum-electronics-pcb-html",
+   "line": "ROW: Power | DC"
+  },
+  {
+   "label": "No. of Layers",
+   "value": "4",
+   "src": "platinum-electronics-pth-html",
+   "line": "ROW: No. of Layers | 4"
+  },
+  {
+   "label": "Board Thickness",
+   "value": "0.6mm",
+   "src": "platinum-electronics-pth-html",
+   "line": "ROW: Board Thickness | 0.6mm"
+  },
+  {
+   "label": "Board Thickness",
+   "value": "0.4mm",
+   "src": "platinum-electronics-pth-html",
+   "line": "ROW: Board Thickness | 0.4mm"
+  },
+  {
+   "label": "Current",
+   "value": "DC",
+   "src": "platinum-electronics-pth-html",
+   "line": "ROW: Current | DC"
+  },
+  {
+   "label": "Copper Thickness",
+   "value": "0.5mm",
+   "src": "platinum-electronics-pth-html",
+   "line": "ROW: Copper Thickness | 0.5mm"
+  },
+  {
+   "label": "Board Thickness",
+   "value": "0.6 mm",
+   "src": "platinum-electronics-single-html",
+   "line": "ROW: Board Thickness | 0.6 mm"
+  },
+  {
+   "label": "Board Thickness",
+   "value": "1.2 mm",
+   "src": "platinum-electronics-single-html",
+   "line": "ROW: Board Thickness | 1.2 mm"
+  },
+  {
+   "label": "Power",
+   "value": "1 W",
+   "src": "platinum-electronics-singlesided-html",
+   "line": "ROW: Power | 1 W"
+  },
+  {
+   "label": "Minimum Line Spacing",
+   "value": "8 Mil",
+   "src": "platinum-electronics-singlesided-html",
+   "line": "ROW: Minimum Line Spacing | 8 Mil"
+  },
+  {
+   "label": "Maximum Text Area",
+   "value": "18 inch * 24 inch",
+   "src": "platinum-electronics-singlesided-html",
+   "line": "ROW: Maximum Text Area | 18 inch * 24 inch"
+  },
+  {
+   "label": "Country of Origin",
+   "value": "Made in India",
+   "src": "platinum-electronics-singlesided-html",
+   "line": "ROW: Country of Origin | Made in India"
+  },
+  {
+   "label": "No. of Layers",
+   "value": "2",
+   "src": "platinum-electronics-singlesided-html",
+   "line": "ROW: No. of Layers | 2"
+  }
+ ],
+ "statements": [
+  {
+   "text": "We provide quality multi-layered printed circuit boards ranging from 1 to 24 layers as per our client’s requirement.",
+   "src": "home"
+  },
+  {
+   "text": "1.2mm Double Sided PTH PCB",
+   "src": "home"
+  },
+  {
+   "text": "4 Layer PTH PCB",
+   "src": "home"
+  },
+  {
+   "text": "0.8mm Single Sided PCB Board",
+   "src": "home"
+  },
+  {
+   "text": "1.2mm Single Sided PCB Board",
+   "src": "home"
+  },
+  {
+   "text": "Pioneers in the industry, we offer 0.8mm PC Board, Pc Board Manufacturers, Led Printed Circuit Board and Metal Core Printed Circuit Board from India.",
+   "src": "platinum-electronics-pc-html"
+  },
+  {
+   "text": "10mm Unclad PCB",
+   "src": "platinum-electronics-pcb-circuit-html"
+  }
+ ],
+ "equipment": []
+}

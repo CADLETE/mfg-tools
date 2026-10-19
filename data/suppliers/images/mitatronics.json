@@ -1,0 +1,653 @@
+[
+ {
+  "url": "https://mitatronics.com/assets/images/about-banner-mitatronics.png",
+  "page": "https://mitatronics.com/about-us",
+  "alt": "home-banner-mitatronics",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/video-banner.png",
+  "page": "https://mitatronics.com/about-us",
+  "alt": "img",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/about-element.png",
+  "page": "https://mitatronics.com/about-us",
+  "alt": "element",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/footer-patch-mitatronics.png",
+  "page": "https://mitatronics.com/about-us",
+  "alt": "home-services",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/gallery-banner-mitatronics.png",
+  "page": "https://mitatronics.com/awards",
+  "alt": "team-banner",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/certificate1.jpg",
+  "page": "https://mitatronics.com/awards",
+  "alt": "certificate",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/certificate2.jpg",
+  "page": "https://mitatronics.com/awards",
+  "alt": "certificate",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/certificate3.jpg",
+  "page": "https://mitatronics.com/awards",
+  "alt": "certificate",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/footer-patch-mitatronics.png",
+  "page": "https://mitatronics.com/awards",
+  "alt": "home-services",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/case-study-banner.png",
+  "page": "https://mitatronics.com/blogs",
+  "alt": "about-breadcum",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/./uploads/blogs/mitatronics_thumbnail_522x748.png",
+  "page": "https://mitatronics.com/blogs",
+  "alt": "image",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/./uploads/blogs/newsletter5.png",
+  "page": "https://mitatronics.com/blogs",
+  "alt": "nesletter",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/./uploads/blogs/New_Project_(1).jpg",
+  "page": "https://mitatronics.com/blogs",
+  "alt": "",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/./uploads/blogs/1.oct-news.png",
+  "page": "https://mitatronics.com/blogs",
+  "alt": "Company Newsletter volume 3  - october",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/./uploads/blogs/2.New_Project.png",
+  "page": "https://mitatronics.com/blogs",
+  "alt": "Company newsletter volume- 2 September",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/./uploads/blogs/3.news-letter.png",
+  "page": "https://mitatronics.com/blogs",
+  "alt": "Company newsletter volume- 1 August",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/./uploads/blogs/article-2.png",
+  "page": "https://mitatronics.com/blogs",
+  "alt": "image",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/./uploads/blogs/Screenshot_2025-03-12_134757.png",
+  "page": "https://mitatronics.com/blogs",
+  "alt": "CEO Magazine",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/footer-patch-mitatronics.png",
+  "page": "https://mitatronics.com/blogs",
+  "alt": "home-services",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/career-banner-mitatronics.png",
+  "page": "https://mitatronics.com/career",
+  "alt": "team-banner",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/footer-patch-mitatronics.png",
+  "page": "https://mitatronics.com/career",
+  "alt": "home-services",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/contact-banner-mitatronics.png",
+  "page": "https://mitatronics.com/contact-us",
+  "alt": "team-banner",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/footer-patch-mitatronics.png",
+  "page": "https://mitatronics.com/contact-us",
+  "alt": "home-services",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/services-banner-mitatronics.png",
+  "page": "https://mitatronics.com/contract-manufacturing",
+  "alt": "team-banner",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/floor.png",
+  "page": "https://mitatronics.com/contract-manufacturing",
+  "alt": "service",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/Printed Circuit Board copy.png",
+  "page": "https://mitatronics.com/contract-manufacturing",
+  "alt": "service",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/component.png",
+  "page": "https://mitatronics.com/contract-manufacturing",
+  "alt": "service",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/box-build-wire.jpg",
+  "page": "https://mitatronics.com/contract-manufacturing",
+  "alt": "service",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/service3.png",
+  "page": "https://mitatronics.com/contract-manufacturing",
+  "alt": "service",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/testing.png",
+  "page": "https://mitatronics.com/contract-manufacturing",
+  "alt": "service",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/footer-patch-mitatronics.png",
+  "page": "https://mitatronics.com/contract-manufacturing",
+  "alt": "home-services",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/disclaimer-mitatronics.png",
+  "page": "https://mitatronics.com/disclaimer",
+  "alt": "about-breadcum",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/footer-patch-mitatronics.png",
+  "page": "https://mitatronics.com/disclaimer",
+  "alt": "home-services",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/services-banner-mitatronics.png",
+  "page": "https://mitatronics.com/engineering-design-services",
+  "alt": "team-banner",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/eds-1.jpg",
+  "page": "https://mitatronics.com/engineering-design-services",
+  "alt": "engineering design service",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/service22.png",
+  "page": "https://mitatronics.com/engineering-design-services",
+  "alt": "engineering design service",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/footer-patch-mitatronics.png",
+  "page": "https://mitatronics.com/engineering-design-services",
+  "alt": "home-services",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/gallery-banner-mitatronics.png",
+  "page": "https://mitatronics.com/gallery",
+  "alt": "team-banner",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/./uploads/gallery/1_(1)_(1)-min.png",
+  "page": "https://mitatronics.com/gallery",
+  "alt": "gallery",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/./uploads/gallery/3_(1)-min.png",
+  "page": "https://mitatronics.com/gallery",
+  "alt": "gallery",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/./uploads/gallery/4_(1)-min.png",
+  "page": "https://mitatronics.com/gallery",
+  "alt": "gallery",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/./uploads/gallery/gallery_5.png",
+  "page": "https://mitatronics.com/gallery",
+  "alt": "gallery",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/./uploads/gallery/6_(1)-min.png",
+  "page": "https://mitatronics.com/gallery",
+  "alt": "gallery",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/./uploads/gallery/DSC04845-min.jpg",
+  "page": "https://mitatronics.com/gallery",
+  "alt": "gallery",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/./uploads/gallery/DSC04840-min.jpg",
+  "page": "https://mitatronics.com/gallery",
+  "alt": "gallery",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/./uploads/gallery/DSC04786-min.jpg",
+  "page": "https://mitatronics.com/gallery",
+  "alt": "gallery",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/./uploads/gallery/DSC04734-min.jpg",
+  "page": "https://mitatronics.com/gallery",
+  "alt": "gallery",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/./uploads/gallery/DSC048401.png",
+  "page": "https://mitatronics.com/gallery",
+  "alt": "gallery",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/./uploads/gallery/DSC048291.png",
+  "page": "https://mitatronics.com/gallery",
+  "alt": "gallery",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/./uploads/gallery/DSC04627.png",
+  "page": "https://mitatronics.com/gallery",
+  "alt": "gallery",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/./uploads/gallery/gallery5.png",
+  "page": "https://mitatronics.com/gallery",
+  "alt": "gallery",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/./uploads/gallery/gallery3.png",
+  "page": "https://mitatronics.com/gallery",
+  "alt": "gallery",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/./uploads/gallery/gallery2.png",
+  "page": "https://mitatronics.com/gallery",
+  "alt": "gallery",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/./uploads/gallery/gallery1.png",
+  "page": "https://mitatronics.com/gallery",
+  "alt": "gallery",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/footer-patch-mitatronics.png",
+  "page": "https://mitatronics.com/gallery",
+  "alt": "home-services",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/home-banner3-mitatronics.png",
+  "page": "https://mitatronics.com",
+  "alt": "home-banner-mitatronics",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/home-banner2-mitatronics.png",
+  "page": "https://mitatronics.com",
+  "alt": "home-banner-mitatronics",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/video-banner.png",
+  "page": "https://mitatronics.com",
+  "alt": "img",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/home-services-mitatronics.png",
+  "page": "https://mitatronics.com",
+  "alt": "home-services",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/home-services.png",
+  "page": "https://mitatronics.com",
+  "alt": "home-services",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/./uploads/infrastructure/mirtec.jpg",
+  "page": "https://mitatronics.com",
+  "alt": "Mirtec - Automatic Optical Inspection Machine",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/./uploads/infrastructure/my_300.jpg",
+  "page": "https://mitatronics.com",
+  "alt": "Mycronic - MY300",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/./uploads/infrastructure/convections.jpg",
+  "page": "https://mitatronics.com",
+  "alt": "Convection Banking Machine",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/./uploads/infrastructure/ultrasonic_testing_machine_copy.jpg",
+  "page": "https://mitatronics.com",
+  "alt": "Ultrasonic Cleaning Machine",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/./uploads/infrastructure/home-infra1_copy.png",
+  "page": "https://mitatronics.com",
+  "alt": "Mycronic- MY12",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/./uploads/infrastructure/home-infra2.png",
+  "page": "https://mitatronics.com",
+  "alt": "Mycronic - MY200",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/./uploads/infrastructure/mita-infra_(3)_copy.png",
+  "page": "https://mitatronics.com",
+  "alt": "KP100 - Stencil Printing Machine",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/./uploads/infrastructure/mita-infra_(8).png",
+  "page": "https://mitatronics.com",
+  "alt": "XPRT - 2 Stencil Printing Machine",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/./uploads/infrastructure/thinky_copy.jpg",
+  "page": "https://mitatronics.com",
+  "alt": "Thinky - Solder Paste thawing Machine",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/footer-patch-mitatronics.png",
+  "page": "https://mitatronics.com",
+  "alt": "home-services",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/gallery-banner.png",
+  "page": "https://mitatronics.com/infrastructure",
+  "alt": "about-breadcum",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/./uploads/infrastructure/mirtec.jpg",
+  "page": "https://mitatronics.com/infrastructure",
+  "alt": "Mirtec - Automatic Optical Inspection Machine",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/./uploads/infrastructure/my_300.jpg",
+  "page": "https://mitatronics.com/infrastructure",
+  "alt": "Mycronic - MY300",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/./uploads/infrastructure/convections.jpg",
+  "page": "https://mitatronics.com/infrastructure",
+  "alt": "Convection Banking Machine",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/./uploads/infrastructure/ultrasonic_testing_machine_copy.jpg",
+  "page": "https://mitatronics.com/infrastructure",
+  "alt": "Ultrasonic Cleaning Machine",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/./uploads/infrastructure/home-infra1_copy.png",
+  "page": "https://mitatronics.com/infrastructure",
+  "alt": "Mycronic- MY12",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/./uploads/infrastructure/home-infra2.png",
+  "page": "https://mitatronics.com/infrastructure",
+  "alt": "Mycronic - MY200",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/./uploads/infrastructure/mita-infra_(3)_copy.png",
+  "page": "https://mitatronics.com/infrastructure",
+  "alt": "KP100 - Stencil Printing Machine",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/./uploads/infrastructure/mita-infra_(8).png",
+  "page": "https://mitatronics.com/infrastructure",
+  "alt": "XPRT - 2 Stencil Printing Machine",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/./uploads/infrastructure/thinky_copy.jpg",
+  "page": "https://mitatronics.com/infrastructure",
+  "alt": "Thinky - Solder Paste thawing Machine",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/footer-patch-mitatronics.png",
+  "page": "https://mitatronics.com/infrastructure",
+  "alt": "home-services",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/footer-patch-mitatronics.png",
+  "page": "https://mitatronics.com/internship",
+  "alt": "home-services",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/sitemap-lead-mitatronics.png",
+  "page": "https://mitatronics.com/sitemap",
+  "alt": "about-breadcum",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/footer-patch-mitatronics.png",
+  "page": "https://mitatronics.com/sitemap",
+  "alt": "home-services",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/team-banner-mitatronics.png",
+  "page": "https://mitatronics.com/team",
+  "alt": "team-banner",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/amit.png",
+  "page": "https://mitatronics.com/team",
+  "alt": "",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/Sumish Shah.jpg",
+  "page": "https://mitatronics.com/team",
+  "alt": "",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/Sandip Lawand.jpg",
+  "page": "https://mitatronics.com/team",
+  "alt": "team",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/Sushil Ghatge.jpg",
+  "page": "https://mitatronics.com/team",
+  "alt": "team",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/Ajaish Sehgal.jpg",
+  "page": "https://mitatronics.com/team",
+  "alt": "team",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/vaishali.jpg",
+  "page": "https://mitatronics.com/team",
+  "alt": "team",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/Sunanda Mohite.jpg",
+  "page": "https://mitatronics.com/team",
+  "alt": "team",
+  "w": 0,
+  "h": 0
+ },
+ {
+  "url": "https://mitatronics.com/assets/images/footer-patch-mitatronics.png",
+  "page": "https://mitatronics.com/team",
+  "alt": "home-services",
+  "w": 0,
+  "h": 0
+ }
+]

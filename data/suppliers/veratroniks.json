@@ -1,0 +1,265 @@
+{
+ "supplier": {
+  "id": "veratroniks",
+  "name": "Veratroniks",
+  "basis": "extracted",
+  "website": "https://veratroniks.com",
+  "comment": null,
+  "sources": {
+   "aboutus-htm": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "035846e85c199b6f6030405e60675dbcc65a88f42feb301b71384146a79bd038",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://veratroniks.com/aboutus.htm"
+   },
+   "careers-htm": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1f601de87eb5d97c39a69a04ce512bcb5ebd5f73cc6cf4a1051d7e569fbf3a3e",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://veratroniks.com/careers.htm"
+   },
+   "contactus-htm": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "97c67fed43164e8d3a493c2b9b85694fcd803cae9a1acda766a31119a6e76c52",
+    "status": 200,
+    "textLines": 20,
+    "url": "https://veratroniks.com/contactus.htm"
+   },
+   "custom-built-products-htm": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "751f62e736835351da31c0a33ab9009123d09f94c1b88a58d9dab8d2545ba45d",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://veratroniks.com/custom-built-products.htm"
+   },
+   "elec-mech-cable-assembly-htm": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "627a7b116f2fe87a6ae3ba878cf73760a1cfd397550000205b81112c714023f6",
+    "status": 200,
+    "textLines": 20,
+    "url": "https://veratroniks.com/elec-mech-cable-assembly.htm"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5d9afaad0caba42c3b197d3fba11ea6453ac8e5db4a2e0914aa0a0081594b960",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://veratroniks.com"
+   },
+   "ourservices-htm": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ecea22eb24a135155cf52752a9a54af8ff1cc3538aefa4b47cae25a3de8a2323",
+    "status": 200,
+    "textLines": 60,
+    "url": "https://veratroniks.com/ourservices.htm"
+   },
+   "pcb-cad-htm": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8cb62900b50cbfee88f187656dd74d4902196def228ab7f70512edabdb984de4",
+    "status": 200,
+    "textLines": 19,
+    "url": "https://veratroniks.com/pcb-cad.htm"
+   },
+   "products-htm": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e85e0a35dc776e1af4e11a67b4e6f26e6a3c330955b67c4e653bb9fd5946b321",
+    "status": 200,
+    "textLines": 78,
+    "url": "https://veratroniks.com/products.htm"
+   },
+   "repair-services-htm": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1eba3c4ddcc5df7f6b3d4da64576c2dcc573ae4b4e2b8f2e3f9c182f7964ce37",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://veratroniks.com/repair-services.htm"
+   },
+   "training-htm": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3ac44d7cbaf0f0ff9a57a92a8c0e7b031f2bcda8aa64067307850d8dd865c7c5",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://veratroniks.com/training.htm"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-002": [
+   "SMT single-sided",
+   "Through-hole (THT) assembly",
+   "Mixed SMT + THT",
+   "Wave soldering",
+   "BGA assembly"
+  ],
+  "ASM-016": [
+   "QFN / DFN"
+  ],
+  "ASM-032": [
+   "MCU programming / firmware flashing",
+   "Box build / enclosure and cable harness integration"
+  ],
+  "ASM-035": [
+   "Cable and wire harness assembly"
+  ],
+  "CO-021": [
+   "ISO 9001"
+  ],
+  "FAB-024": [
+   "Controlled impedance"
+  ],
+  "FAB-049": [
+   "Via-in-pad"
+  ],
+  "FAB-050": [
+   "Laser microvias"
+  ],
+  "QA-002": [
+   "Burn-in / thermal cycling",
+   "Manual visual inspection under magnification"
+  ],
+  "SRC-001": [
+   "Turnkey (you buy all components)",
+   "Consigned / kitted (customer supplies all parts)"
+  ]
+ },
+ "detail": {
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "aboutus-htm",
+     "quote": "We are in the process of improving our infrastructure with automated SMT & through Hole Assemblies, Rapid Prototyping Machinery."
+    },
+    {
+     "src": "aboutus-htm",
+     "quote": "in the process of improving our infrastructure with automated SMT & through Hole Assemblies, Rapid Prototyping Machinery."
+    },
+    {
+     "src": "elec-mech-cable-assembly-htm",
+     "quote": "Through Hole Assembly (Manual, Wave Soldering)"
+    },
+    {
+     "src": "elec-mech-cable-assembly-htm",
+     "quote": "Surface Mount Assembly-SMT (BGA, Micro BGA, FPGA)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "ourservices-htm",
+     "quote": "Design for Surface mount, through-hole & mixed technology with QFN, BGA, PGA & fine pitch components"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "ourservices-htm",
+     "quote": "PCB Assembling - SMT Programming"
+    },
+    {
+     "src": "elec-mech-cable-assembly-htm",
+     "quote": "Box Build"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-035": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "elec-mech-cable-assembly-htm",
+     "quote": "Electro-Mechanical / PCB / Cable Assembly"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "aboutus-htm",
+     "quote": "As an ISO 9001:2008 Certified organization, we are being a customer centric"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "ourservices-htm",
+     "quote": "PCB Layer management for signal integrity and impedance control DDR, DDR2, DDR3, SAS and differential pair routing expertise"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-049": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "ourservices-htm",
+     "quote": "HDI Designs with micro vias and advanced materials - Via-in-Pad, Laser micro vias, ALIVH technology Component Library creation"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-050": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "ourservices-htm",
+     "quote": "HDI Designs with micro vias and advanced materials - Via-in-Pad, Laser"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "custom-built-products-htm",
+     "quote": "PCB design and manufacturing, Full test and inspection including burn-in Component Procurement, Design and product improvement assistance,"
+    },
+    {
+     "src": "ourservices-htm",
+     "quote": "Visual Inspection of the equipment."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "aboutus-htm",
+     "quote": "welcome the opportunity to provide a quote for any of your kitted or turnkey requirements."
+    },
+    {
+     "src": "aboutus-htm",
+     "quote": "We would welcome the opportunity to provide a quote for any of your kitted or turnkey requirements."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

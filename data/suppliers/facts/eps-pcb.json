@@ -1,0 +1,30 @@
+{
+ "rows": [
+  {
+   "label": "Prototype PCB",
+   "value": "Delivery from 24 hours to 3 days, 5 days & 7 days.",
+   "src": "services",
+   "line": "Prototype PCB – Delivery from 24 hours to 3 days, 5 days & 7 days."
+  }
+ ],
+ "statements": [
+  {
+   "text": "Plot No.C-39 A, T.T.C Industrial Area, Pawane MIDC, Navi Mumbai-400 705",
+   "src": "contact-us"
+  },
+  {
+   "text": "EPS PCB Technologies, Unit No. 59 3rd Floor, A1 Building Gami Industrial Park, Plot No.C-39 A, T.T.C Industrial Area, Pawane MIDC , Navi Mumbai-400 705",
+   "src": "home-uicore-tb-footer"
+  },
+  {
+   "text": "Automatic Collimated UV exposure -2kw-5kw.",
+   "src": "our-facilities"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "PCB manufacturing field can offer you a total PCB manufacturing facility to meet your every need. We have been certified with ISO 9001:2015",
+   "src": "about-us"
+  }
+ ]
+}

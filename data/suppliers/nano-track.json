@@ -1,0 +1,132 @@
+{
+ "supplier": {
+  "id": "nano-track",
+  "name": "Nano Track",
+  "basis": "extracted",
+  "website": "https://nanotrackpcb.com",
+  "comment": null,
+  "sources": {
+   "about-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "336bb5439bc665a17163824ed10f47a1fd9d98cf73c36ed54f66c791fd69cd7d",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://nanotrackpcb.com/about.html"
+   },
+   "contact-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "519abb61b4c67d86104b327fc2475deaf6be8e864d4030a0adda60cd412bf26e",
+    "status": 200,
+    "textLines": 15,
+    "url": "https://nanotrackpcb.com/contact.html"
+   },
+   "contact-php": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b8967697a4411ec3ab9cb2f59816f929a1b71bb0fc5df9851c6e696a03c13a25",
+    "status": 200,
+    "textLines": 86,
+    "url": "https://nanotrackpcb.com/contact.php"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "33e854f2d13c73525dad66fe6263e1643e94fef14fb14c822961a8d9d280bd95",
+    "status": 200,
+    "textLines": 44,
+    "url": "https://nanotrackpcb.com"
+   },
+   "products-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "eec431e1f18f61cc60a829fa18be3c79977276eb6dc369986ba20d5916941dd6",
+    "status": 200,
+    "textLines": 47,
+    "url": "https://nanotrackpcb.com/products.html"
+   },
+   "services-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9df1cc9c6bc8caa91791cd81552ed80bb345235e26d15d956e3c1414899035b2",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://nanotrackpcb.com/services.html"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-032": [
+   "Box build / enclosure and cable harness integration"
+  ],
+  "ASM-035": [
+   "Cable and wire harness assembly"
+  ],
+  "FAB-001": 1,
+  "FAB-005": [
+   "Aluminium metal core PCB (MCPCB)",
+   "Polyimide flex PCB"
+  ],
+  "FAB-024": [
+   "Controlled impedance"
+  ]
+ },
+ "detail": {
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-html",
+     "quote": "Electrical connections between sub-assemblies to replace wire harnesses, which are heavier and bulkier, such as in cars, rockets and"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-035": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-html",
+     "quote": "Electrical connections between sub-assemblies to replace wire harnesses, which are heavier and bulkier, such as in cars, rockets and"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Single-sided PCB means that wiring is available only on one side of the"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Flexible and Metal Core"
+    },
+    {
+     "src": "home",
+     "quote": "Flexible electronics, also known as flex circuits, is a technology for assembling electronic circuits by mounting"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-html",
+     "quote": "or where there are other reasons such as accurate control of line impedances or for earth screening."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

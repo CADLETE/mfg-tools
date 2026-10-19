@@ -1,0 +1,154 @@
+SOURCE: https://sclpcb.com/2026/07/10/copper-plating-thickness-report-what-every-pcb-designer-should-ask-for/
+FETCHED: 2026-10-18
+
+Copper Plating Thickness Report: What Every PCB Designer Should Ask For
+1 Comment
+Published by
+Sulakshana Circuits
+— PCB Fabrication Services & Engineering Support.
+Every fabricator’s datasheet says the copper thickness meets spec. Very few can hand you a lab report that
+proves
+it. If you design or source boards for products that can’t afford a field failure, that gap is exactly where
+micro sectioning
+and a documented
+copper plating thickness report
+come in.
+This guide covers what a copper plating thickness report actually shows, who should be asking for one, why it directly protects your product’s reliability, and how the underlying micro sectioning process works — so you know precisely what to request from your
+PCB manufacturer in India
+on your next build.
+A microsection reveals copper plating thickness inside the via barrel, at the knee, and at the annular ring — the three points that matter most for reliability.
+Why Copper Plating Thickness Decides Whether Your Board Survives
+Copper plating inside a via or plated through-hole carries both current and mechanical stress between layers. When it’s thinner than spec, the failure modes are predictable and expensive:
+Reduced current-carrying capacity
+— thin copper heats up faster under load and can fail prematurely in the field.
+Barrel cracking under thermal cycling
+— repeated expansion and contraction from reflow soldering or field temperature swings fatigues thin copper far faster than copper built to spec.
+Assembly-stage solderability issues
+— thin or uneven plating at the knee (the corner where the wall meets the surface pad) is the most common failure point during soldering.
+Non-compliance with IPC-6012
+— meaning the board should never have shipped in the first place.
+None of this shows up on a flying probe test, AOI, or a visual inspection. A
+copper plating thickness report
+generated through microsectioning is the only objective, measurable proof that the copper actually built up to spec during plating — not just on paper.
+Who Actually Needs a Microsection Copper Plating Thickness Report?
+Not every order needs one — but for the people below, it’s not optional, it’s due diligence:
+PCB design engineers qualifying a new fabricator
+— before committing volume production to a new supplier, a microsection report on the first article confirms the vendor can actually hit the copper spec they quoted, not just claim it.
+Hardware and reliability engineers on high-current or power designs
+— where under-spec plating in a via directly translates to hotspots, voltage drop, or premature failure under load.
+Quality and NPI teams in medical, automotive, aerospace, and defence
+— where IPC-6012 Class 3 compliance is a contractual requirement, and a microsection report is standard qualification documentation, not an extra.
+Procurement teams investigating a field failure
+— a microsection on a returned unit is often the fastest way to confirm or rule out plating thickness as the root cause.
+Anyone moving from a prototype fab to a production fab
+— process capability differs between shops; a report on the production run confirms the two aren’t the same board with different results.
+If you fall into any of these groups, requesting a microsection report before you scale production is one of the cheapest reliability checks you can run.
+The Advantages of Getting a Documented Copper Plating Thickness Report
+Objective proof, not a promise.
+A datasheet number is a claim. A microsection report with micrographs and measurements is evidence — signed off, traceable, and defensible if a customer or auditor ever asks for it.
+Catches defects before a full production run ships.
+Voids, thin knees, and nodulation show up clearly on a coupon, long before they show up as a field return.
+De-risks fabricator qualification.
+Comparing microsection reports across two or three candidate fabricators is one of the fastest ways to separate real process capability from marketing claims.
+Speeds up root-cause analysis.
+If a board fails in the field, a microsection on a returned unit narrows the investigation down in hours instead of weeks.
+Supports compliance and audits.
+For IPC-6012 Class 2 or Class 3 work, a report on file is exactly what auditors and end customers expect to see.
+Builds long-term supplier trust.
+A fabricator that hands you a report without being asked twice is telling you something about how they run their whole quality process, not just this one order.
+What Is Micro Sectioning? (The Process Behind the Report)
+Micro sectioning — also called cross-sectioning — is a destructive lab technique that cuts a PCB sample in half, polishes the cut face to a mirror finish, and examines it under a microscope
+to measure internal features, most importantly copper plating thickness in plated through-holes, vias, and outer copper layers.
+It’s governed by
+IPC-TM-650 Method 2.1.1
+and remains the most reliable way to verify a board was actually manufactured to spec, rather than just inspected from the outside.
+1. Coupon Selection
+A representative test coupon is cut from the panel — typically one built specifically for destructive testing, so production boards themselves aren’t sacrificed.
+2. Mould Mounting
+The coupon is encapsulated in epoxy resin and cured, giving the technician a rigid block that can be ground and polished without the sample crumbling or the hole edges rounding over.
+3. Grinding
+The mounted block is ground down in stages, using progressively finer abrasive paper (320, 400, 600 grit), until the cross-section reaches the target plane — usually the center of the via or hole being inspected.
+4. Polishing
+Fine polishing compounds bring the surface to a mirror finish. This step is critical: any scratches or smearing here will distort the measurement taken later.
+PCB microsection grinding and polishing machine.
+5. Micro-Etching
+A mild chemical etch (commonly an ammonium and hydrogen peroxide solution) is applied briefly to reveal the copper grain structure, making the boundary between plated copper and base laminate clearly visible under magnification.
+6. Measurement Under Microscope
+Using a calibrated microscope — typically at 100x to 200x magnification — the technician measures copper plating thickness at the defined points: the hole wall (barrel), the knee, and the annular ring, then documents the results in the microsection report.
+IPC-6012 Copper Plating Thickness Standards
+Acceptance criteria depend on the
+IPC-6012 Class
+your product is built to:
+Class 1
+(general consumer electronics) — the most lenient minimum copper thickness requirements.
+Class 2
+(industrial and most commercial electronics) — commonly requires a minimum of average
+20 µm (0.0008″)
+of copper in the plated through-hole wall.
+Class 3
+(high-reliability: aerospace, medical, defence) — typically requires a minimum of average
+25 µm (0.001″)
+, with tighter uniformity requirements around the knee and annular ring.
+Outer layer copper is specified separately by weight — commonly 0.5 oz (~17 µm), 1 oz (~35 µm), or 2 oz (~70 µm) — depending on the current-carrying requirements of the design.
+Always confirm which Class your fabricator builds to
+, and ask for a microsection report as objective proof — not just a claim on a datasheet.
+What a Proper Copper Plating Thickness Report Should Include
+Before you accept a “quality report” from any fabricator, check that it actually contains:
+Barrel (hole wall) copper thickness
+— measured at multiple points along the hole depth, not just one.
+Knee thickness
+— the corner where the barrel meets the surface pad, historically the thinnest and most failure-prone point.
+Annular ring width
+— the copper pad remaining around the hole after drilling, confirming registration accuracy.
+Micrograph images
+— actual photos of the cross-section at magnification, not just numbers on a spreadsheet.
+Traceability
+— coupon location, date, panel/lot reference, and the IPC Class it was measured against.
+PCB copper plating thickness report with microsection analysis for IPC-6012 quality verification.
+Common Defects Micro Sectioning Reveals
+Voids in plating
+— small gaps or bubbles in the copper, weakening the electrical and mechanical connection.
+Nodulation
+— uneven, lumpy copper growth caused by contaminated or poorly controlled plating baths.
+Thin knee plating
+— copper thinning disproportionately at the hole corner, a leading cause of field failures under thermal stress.
+Resin smear or resin recession
+— drilling debris or over-etching that interferes with the copper-to-copper connection between layers.
+Delamination or glass fiber protrusion
+— signs of an unstable lamination process or drilling parameters that need correction.
+Catching these defects on a coupon — before a full production run ships — is exactly what micro sectioning is for.
+Choosing a PCB Manufacturer: The Questions That Actually Separate Vendors
+Any
+PCB manufacturing company in India
+can claim a copper thickness on a spec sheet. Far fewer can produce an actual microsection report proving it. When evaluating a
+PCB fabrication services
+partner for a qualification build or high-reliability application, ask directly:
+Do you perform microsectioning in-house, or is it outsourced?
+Can you provide a copper plating thickness report with every qualification build?
+What IPC-6012 Class do you build and test to?
+Will the report include micrographs, or only summary numbers?
+Sulakshana Circuits
+trusted by design teams across India for quality-verified PCB manufacturing.SCL performs in-house cross-section and copper plating thickness verification as a standard part of quality control — not an optional add-on — giving PCB designers and engineers documented proof, not just a promise.
+FAQs: Copper Plating Thickness & Microsectioning
+Q1: Is microsectioning a destructive test?
+Yes. The sample is permanently cut, mounted, and polished, so it can’t be used afterward. That’s why it’s performed on a dedicated test coupon rather than a customer’s production board.
+Q2: What’s the minimum copper thickness for a plated through-hole?
+Under IPC-6012, Class 2 typically requires roughly 20 µm minimum in the hole wall, and Class 3 requires roughly 25 µm — always confirm the exact figure for your specific application and class.
+Q3: How is microsectioning different from an X-ray inspection?
+X-ray inspection is non-destructive and shows internal alignment and voids in general shapes, but it cannot precisely measure copper plating thickness. Microsectioning is destructive but gives an exact, measurable, magnified view of the copper layer itself.
+Q4: Should I request a copper plating thickness report for every order?
+For prototypes and low-volume runs, it may not be cost-effective every time. For qualification builds, and for medical, automotive, or aerospace applications, a microsection report should be considered mandatory.
+Q5: Does Sulakshana Circuits provide microsection reports?
+Yes. Cross-section and copper plating thickness verification is performed in-house and can be provided with qualification builds — reach out to our engineering team to include it with your next order.
+Conclusion: Ask for Proof, Not Just a Spec Sheet
+Copper plating thickness is one of the most important — and least visible — indicators of PCB reliability. A microsection-based copper plating thickness report is the only way to confirm it directly, rather than assuming it from a datasheet. Whether you’re qualifying a new supplier, running a high-reliability build, or troubleshooting a field failure, asking for this report is how experienced PCB designers and engineers protect their product before it ships.
+Sulakshana Circuits
+performs in-house microsectioning and copper plating thickness verification on every qualification build, backed by ISO-certified fabrication and IPC-6012 compliant processes.
+Have a high-reliability project that needs documented proof, not just a spec sheet?
+Request a Quick Quote →
+Reach our engineering team directly at
+to request a copper plating thickness report with your next build.
+SCLPCB — PCB Manufacturing India | Copper Plating Thickness Report | Microsection Analysis | PCB Quality Control | PCB Manufacturing Hyderabad
+One Comment
+Pingback:
+PCB Surface Finishes: HASL vs ENIG vs OSP (2026 Guide) - Sulakshana Circuits Limited

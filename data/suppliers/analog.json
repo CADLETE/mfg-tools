@@ -1,0 +1,48 @@
+{
+ "supplier": {
+  "id": "analog",
+  "name": "Analog Technologies",
+  "basis": "extracted",
+  "website": "https://analog-technologies.com",
+  "comment": null,
+  "sources": {
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "60d1521b37fe0d7225403c1c647ca3bea99dd6b7732ec9866844f4c2515eb5d0",
+    "status": 200,
+    "textLines": 53,
+    "url": "https://analog-technologies.com"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "FAB-001": 1,
+  "FAB-005": [
+   "Aluminium metal core PCB (MCPCB)"
+  ]
+ },
+ "detail": {
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "- Single layer PCB"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "- Aluminium metal core PCB"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

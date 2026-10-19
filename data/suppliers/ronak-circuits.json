@@ -1,0 +1,798 @@
+{
+ "supplier": {
+  "id": "ronak-circuits",
+  "name": "Ronak Circuits Private Limited",
+  "basis": "extracted",
+  "website": "https://ronakcircuits.com",
+  "comment": null,
+  "sources": {
+   "about-us-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d69c34bc161f3d791b9f5bd879049165d9a6f66232eee5d52ef82c8b7b64562e",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://ronakcircuits.com/about-us"
+   },
+   "about-us": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "d69c34bc161f3d791b9f5bd879049165d9a6f66232eee5d52ef82c8b7b64562e",
+    "status": 200,
+    "textLines": 33,
+    "url": "https://www.ronakcircuits.com/about-us"
+   },
+   "blog-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "40fe1d404543774ef00c783f0c379fd7575b29e95ff8ef7f284ac7a4393cc64c",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://ronakcircuits.com/blog"
+   },
+   "blog-best-pcb-manufacturer-in-india-ronak-circuits-2-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3a98338d5f51e574c4a25797b7da4b505238dc71aaf3b6c427d4cb95038c7217",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://ronakcircuits.com/blog/best-pcb-manufacturer-in-india-ronak-circuits/2"
+   },
+   "blog-best-pcb-manufacturer-in-india-ronak-circuits-2": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "37416a6dee4c79d5f5d8153ce52188af5ff6abbdb9c0ea4be1a2af130a334673",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://www.ronakcircuits.com/blog/best-pcb-manufacturer-in-india-ronak-circuits/2"
+   },
+   "blog-understanding-pcb-manufacturing-in-india-a-comprehensive-guide-1-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "de2e1aab0b8e27535cfeb06e2a94106233621ee63f2d1b6554d29e65f9907beb",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://ronakcircuits.com/blog/understanding-pcb-manufacturing-in-india-a-comprehensive-guide/1"
+   },
+   "blog-understanding-pcb-manufacturing-in-india-a-comprehensive-guide-1": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "fefee8860f3d39a964db95fdf7fb537325c286149103fb742994b170ee3e64de",
+    "status": 200,
+    "textLines": 58,
+    "url": "https://www.ronakcircuits.com/blog/understanding-pcb-manufacturing-in-india-a-comprehensive-guide/1"
+   },
+   "blog": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "40fe1d404543774ef00c783f0c379fd7575b29e95ff8ef7f284ac7a4393cc64c",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://www.ronakcircuits.com/blog"
+   },
+   "capabilities": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0bdc1893a9157e13bc657e5b897a543e39235ccd058c7743b7fd7a6a4133cf1d",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://ronakcircuits.com/capabilities"
+   },
+   "career-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b4f36df7ade6bd0d73dd24f7fb8657a01976a39430e8ec0d3ffe3a9bf0963e4b",
+    "status": 200,
+    "textLines": 5,
+    "url": "https://ronakcircuits.com/career"
+   },
+   "career": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "b4f36df7ade6bd0d73dd24f7fb8657a01976a39430e8ec0d3ffe3a9bf0963e4b",
+    "status": 200,
+    "textLines": 36,
+    "url": "https://www.ronakcircuits.com/career"
+   },
+   "ceramic-pcb-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "af9a30fe098c5ef42a8857433dd64c0959caa30a22b04db16dac2fdba1c1830f",
+    "status": 200,
+    "textLines": 5,
+    "url": "https://ronakcircuits.com/ceramic-pcb"
+   },
+   "ceramic-pcb": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "af9a30fe098c5ef42a8857433dd64c0959caa30a22b04db16dac2fdba1c1830f",
+    "status": 200,
+    "textLines": 34,
+    "url": "https://www.ronakcircuits.com/ceramic-pcb"
+   },
+   "contact-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "74592ba176d6cdfe2a5fcc014cfe6e0fda9116cda40b75c672a8b9837203410c",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://www.ronakcircuits.com/contact-us"
+   },
+   "double-layer-pcb-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9434a81e44a19bde2038d1bd7b757eb8a0f54f428bf79af27ebc862a6988e448",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://ronakcircuits.com/double-layer-pcb"
+   },
+   "double-layer-pcb": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "9434a81e44a19bde2038d1bd7b757eb8a0f54f428bf79af27ebc862a6988e448",
+    "status": 200,
+    "textLines": 31,
+    "url": "https://www.ronakcircuits.com/double-layer-pcb"
+   },
+   "flex-rigid-pcb-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "80088b0aefe2c35bfc922ad8bbadc59044c86a3eef61a91822b7b70151ff04a2",
+    "status": 200,
+    "textLines": 5,
+    "url": "https://ronakcircuits.com/flex-rigid-pcb"
+   },
+   "flex-rigid-pcb": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "80088b0aefe2c35bfc922ad8bbadc59044c86a3eef61a91822b7b70151ff04a2",
+    "status": 200,
+    "textLines": 32,
+    "url": "https://www.ronakcircuits.com/flex-rigid-pcb"
+   },
+   "flexible-pcb-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "99c19fe8536aa8d6b86e8a45e9197286d4b23c7227d9412993d621e5592e3785",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://ronakcircuits.com/flexible-pcb"
+   },
+   "flexible-pcb": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "99c19fe8536aa8d6b86e8a45e9197286d4b23c7227d9412993d621e5592e3785",
+    "status": 200,
+    "textLines": 35,
+    "url": "https://www.ronakcircuits.com/flexible-pcb"
+   },
+   "home-2": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "94a28305aa59b515401ea1267bf38892b81956b1e55e9fd3a5d70052dc9a2483",
+    "status": 200,
+    "textLines": 136,
+    "url": "https://www.ronakcircuits.com/"
+   },
+   "home-3": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "94a28305aa59b515401ea1267bf38892b81956b1e55e9fd3a5d70052dc9a2483",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://ronakcircuits.com"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "94a28305aa59b515401ea1267bf38892b81956b1e55e9fd3a5d70052dc9a2483",
+    "status": 200,
+    "textLines": 289,
+    "url": "https://www.ronakcircuits.com/capabilities"
+   },
+   "metal-core-pcb-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9d0316334993b13ab85034b4c33442b780caac77299a46abc280e2f398449eea",
+    "status": 200,
+    "textLines": 5,
+    "url": "https://ronakcircuits.com/metal-core-pcb"
+   },
+   "metal-core-pcb": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "9d0316334993b13ab85034b4c33442b780caac77299a46abc280e2f398449eea",
+    "status": 200,
+    "textLines": 35,
+    "url": "https://www.ronakcircuits.com/metal-core-pcb"
+   },
+   "multi-layer-pcb-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "97a5f84dee8b93cf2c8c4478ac2fef3440909aaaa31d927470516340b6855721",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://ronakcircuits.com/multi-layer-pcb"
+   },
+   "multi-layer-pcb": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "97a5f84dee8b93cf2c8c4478ac2fef3440909aaaa31d927470516340b6855721",
+    "status": 200,
+    "textLines": 31,
+    "url": "https://www.ronakcircuits.com/multi-layer-pcb"
+   },
+   "our-management-team": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "63c740e6d5490c17d41767cb3648bc347dc42c170c85ee6e98dca12ec1a06c50",
+    "status": 200,
+    "textLines": 5,
+    "url": "https://www.ronakcircuits.com/our-management-team"
+   },
+   "single-layer-pcb-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "dd19ac49c96305cd15ab7232bb8eeb5169ceea5aca91ad768194469728e90208",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://ronakcircuits.com/single-layer-pcb"
+   },
+   "single-layer-pcb": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "dd19ac49c96305cd15ab7232bb8eeb5169ceea5aca91ad768194469728e90208",
+    "status": 200,
+    "textLines": 32,
+    "url": "https://www.ronakcircuits.com/single-layer-pcb"
+   },
+   "special-pcb-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a17dfe0a787f97870f4cea76b7c9b6b9b428408b9f2f8e0560fbcf6cbd46c44c",
+    "status": 200,
+    "textLines": 5,
+    "url": "https://ronakcircuits.com/special-pcb"
+   },
+   "special-pcb": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "a17dfe0a787f97870f4cea76b7c9b6b9b428408b9f2f8e0560fbcf6cbd46c44c",
+    "status": 200,
+    "textLines": 55,
+    "url": "https://www.ronakcircuits.com/special-pcb"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "Through-hole (THT) assembly",
+   "Mixed SMT + THT"
+  ],
+  "ASM-015": "0201",
+  "ASM-016": [
+   "0201 package supported"
+  ],
+  "ASM-029": [
+   "Lead-free process (SAC305 or similar)"
+  ],
+  "ASM-032": [
+   "Box build / enclosure and cable harness integration"
+  ],
+  "CO-004": 2012,
+  "CO-021": [
+   "ISO 9001",
+   "UL certified PCB (UL file number in Notes)",
+   "RoHS compliant process",
+   "IPC trained / certified inspectors (CIS/CIT) on staff"
+  ],
+  "FAB-001": 1,
+  "FAB-002": 56,
+  "FAB-004": [
+   "FR4 standard Tg (130 to 140 C)",
+   "FR4 high Tg (170 C or above)",
+   "Halogen-free FR4"
+  ],
+  "FAB-005": [
+   "Rogers / PTFE high-frequency laminates",
+   "Aluminium metal core PCB (MCPCB)",
+   "Polyimide flex PCB",
+   "Rigid-flex PCB",
+   "Ceramic PCB"
+  ],
+  "FAB-015": 0.2,
+  "FAB-016": 0.4,
+  "FAB-017": [
+   "0.4 mm",
+   "1.6 mm"
+  ],
+  "FAB-020": [
+   "0.5 oz",
+   "1 oz",
+   "2 oz",
+   "3 oz",
+   "4 oz",
+   "8 oz"
+  ],
+  "FAB-021": [
+   "2 oz"
+  ],
+  "FAB-022": 10.0,
+  "FAB-023": 3.0,
+  "FAB-024": [
+   "Controlled impedance",
+   "Gold fingers",
+   "Countersink / counterbore",
+   "Blind slots / controlled-depth routing",
+   "Heavy copper (3 oz and above) boards"
+  ],
+  "FAB-026": 0.152,
+  "FAB-027": 0.152,
+  "FAB-034": 0.2,
+  "FAB-050": [
+   "Blind vias",
+   "Buried vias",
+   "Laser microvias"
+  ],
+  "FAB-055": [
+   "HASL / lead-free",
+   "ENIG (immersion gold)",
+   "OSP",
+   "Immersion silver",
+   "Immersion tin",
+   "Hard gold (edge connectors)"
+  ],
+  "FAB-058": [
+   "green",
+   "black",
+   "blue",
+   "red",
+   "white"
+  ],
+  "FAB-082": [
+   "V-score (V-cut) offered"
+  ],
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)",
+   "Microsection report on request"
+  ],
+  "QA-001": [
+   "Microsection analysis"
+  ],
+  "QA-002": [
+   "Automated optical inspection (AOI)",
+   "Burn-in / thermal cycling",
+   "Manual visual inspection under magnification"
+  ],
+  "SRC-001": [
+   "Turnkey (you buy all components)"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "##### PCBA SMT Assembly"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "##### PCBA SMT Assembly"
+    },
+    {
+     "src": "about-us",
+     "quote": "Surface Mount & Through-Hole Component assembly with precision inspection."
+    },
+    {
+     "src": "flexible-pcb",
+     "quote": "Complete SMT and Through-Hole assembly services handling component package sizes down to 0201"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "flexible-pcb",
+     "quote": "assembly services handling component package sizes down to 0201 and 0.4mm pitch."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "flexible-pcb",
+     "quote": "assembly services handling component package sizes down to 0201 and 0.4mm pitch."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-029": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "double-layer-pcb",
+     "quote": "Solder Leveling / Lead-Free HASL / Chemical Tin / Chemical Gold (ENIG)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "flex-rigid-pcb",
+     "quote": "services enable engineers to simultaneously validate 3D mechanical enclosure fit and high-speed signal integrity, reducing time-to-market and"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "Established 2012"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home-2",
+     "quote": "ISO 9001:2015 Certified"
+    },
+    {
+     "src": "special-pcb",
+     "quote": "As flammability of printed circuit board (PCB) is V-0 (UL 94-V0), so if the temperature exceeds designated Tg value, the board"
+    },
+    {
+     "src": "home-2",
+     "quote": "we deliver high-precision with various surface finishes including ROHS compliance with ISO 9001:2015 certification and international IPC"
+    },
+    {
+     "src": "home-2",
+     "quote": "##### IPC-Certified Quality"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "double-layer-pcb",
+     "quote": "for designs where circuit density exceeds the capacity of single-layer PCBs."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "multi-layer-pcb",
+     "quote": "specializes in manufacturing advanced Multi-layer PCBs ranging from 12 to 56 layers with high-performance surface finishes including ENIG, Immersion"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "metal-core-pcb",
+     "quote": "0.02\" - 0.18\" (0.5mm - 4.6mm) | TG130° - TG170°"
+    },
+    {
+     "src": "flex-rigid-pcb",
+     "quote": "Flex-Rigid PCB production using specialized Polyimide film and high-TG FR4 laminates."
+    },
+    {
+     "src": "special-pcb",
+     "quote": "Every RoHS PCB manufactured in India uses eco-friendly procedures, halogen-free materials, and lead-free surface treatments to comply with both"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "FR-4, High TG FR-4, PTFE (Teflon), Polyimide (PI), High Frequency RF Materials"
+    },
+    {
+     "src": "about-us",
+     "quote": "portfolio spans from conventional FR4, Multi-Layers, HDI PCB, Aluminum PCB, FPC, Rigid-Flex PCB, heavy copper, long board, thin board, and"
+    },
+    {
+     "src": "about-us",
+     "quote": "spans from conventional FR4, Multi-Layers, HDI PCB, Aluminum PCB, FPC, Rigid-Flex PCB, heavy copper, long board, thin board, and other"
+    },
+    {
+     "src": "about-us",
+     "quote": "from conventional FR4, Multi-Layers, HDI PCB, Aluminum PCB, FPC, Rigid-Flex PCB, heavy copper, long board, thin board, and other exotic PCBs in"
+    },
+    {
+     "src": "ceramic-pcb-2",
+     "quote": "Ceramic PCB Manufacturer India | High Temperature PCBs | Ronak Circuits"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "special-pcb",
+     "quote": "reduction, our ability to decrease conventional 1.6mm boards to 0.2-0.4mm without sacrificing mechanical integrity is essential."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "special-pcb",
+     "quote": "reduction, our ability to decrease conventional 1.6mm boards to 0.2-0.4mm without sacrificing mechanical integrity is essential."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-017": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "special-pcb",
+     "quote": "For most of FR4 PCB, Min thickness is 0.3mm or 0.4mm, whatever it is 1L or 2L."
+    },
+    {
+     "src": "special-pcb",
+     "quote": "needing weight reduction, our ability to decrease conventional 1.6mm boards to 0.2-0.4mm without sacrificing mechanical integrity is"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-020": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "special-pcb",
+     "quote": "- Copper thickness: 0.5 OZ, 1.0 OZ"
+    },
+    {
+     "src": "home",
+     "quote": "1 oz to 8 oz (Heavy Copper)"
+    },
+    {
+     "src": "metal-core-pcb",
+     "quote": "aluminum base options as well as heavy copper variants ranging from 2 oz to 10 oz copper thickness for high-current industrial systems."
+    },
+    {
+     "src": "double-layer-pcb",
+     "quote": "0.2mm to 3.2mm (finished copper up to 3 oz)"
+    },
+    {
+     "src": "special-pcb",
+     "quote": "- Copper thickness: 4 OZ~10 OZ"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "multi-layer-pcb",
+     "quote": "0.2mm to 3.2mm (Finished copper: 3 oz outer layers, 2 oz inner layers)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-022": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "metal-core-pcb",
+     "quote": "base options as well as heavy copper variants ranging from 2 oz to 10 oz copper thickness for high-current industrial systems."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-023": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "multi-layer-pcb",
+     "quote": "0.2mm to 3.2mm (Finished copper: 3 oz outer layers, 2 oz inner layers)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "double-layer-pcb",
+     "quote": "facility uses automated laser drilling, electroplating lines, and impedance control procedures to maintain signal integrity in high-speed"
+    },
+    {
+     "src": "single-layer-pcb",
+     "quote": "dealing in single sided Nickel tab PCBs, Conductive carbon PCBs, Gold finger PCBs, and Impedance Control boards."
+    },
+    {
+     "src": "special-pcb",
+     "quote": "Ronak Circuits uses specialist reverse-treat foil and countersink techniques to achieve the 2 oz to 10 oz copper thickness needed for"
+    },
+    {
+     "src": "flex-rigid-pcb",
+     "quote": "across specialized steps: selective copper plating, mechanical depth routing for bend-zone preparation, tension-controlled lamination"
+    },
+    {
+     "src": "about-us",
+     "quote": "FR4, Multi-Layers, HDI PCB, Aluminum PCB, FPC, Rigid-Flex PCB, heavy copper, long board, thin board, and other exotic PCBs in standard delivery"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-026": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "single-layer-pcb",
+     "quote": "Minimum line width and spacing of 6 / 6 mils"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-027": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "single-layer-pcb",
+     "quote": "Minimum line width and spacing of 6 / 6 mils"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-034": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "multi-layer-pcb",
+     "quote": "With micro-drilling precision down to a minimum 0.2 mm hole size, our multilayer boards satisfy the most demanding"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-050": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "double-layer-pcb",
+     "quote": "Ronak Circuits incorporates blind and buried via options when designs demand tighter layouts approaching multilayer"
+    },
+    {
+     "src": "double-layer-pcb",
+     "quote": "Ronak Circuits incorporates blind and buried via options when designs demand tighter layouts approaching"
+    },
+    {
+     "src": "about-us",
+     "quote": "PCB product portfolio spans from conventional FR4, Multi-Layers, HDI PCB, Aluminum PCB, FPC, Rigid-Flex PCB, heavy copper, long board,"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "double-layer-pcb",
+     "quote": "Solder Leveling / Lead-Free HASL / Chemical Tin / Chemical Gold (ENIG)"
+    },
+    {
+     "src": "flex-rigid-pcb",
+     "quote": "#### Organic Solderability Preservatives (OSP)"
+    },
+    {
+     "src": "flex-rigid-pcb",
+     "quote": "#### Immersion Silver & Immersion Tin"
+    },
+    {
+     "src": "flex-rigid-pcb",
+     "quote": "#### Hard Gold & Tin Plating"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-058": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "special-pcb",
+     "quote": "- Soldermask: Bare/White/Black/Blue/Green/Red Oil"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-082": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "special-pcb",
+     "quote": "- Outline: Routing, punching, V-Cut"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "100% Electrical Inspection"
+    },
+    {
+     "src": "multi-layer-pcb",
+     "quote": "Every prototype undergoes comprehensive microsectioning analysis, electrical testing, and mechanical stress evaluations."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "multi-layer-pcb",
+     "quote": "Every prototype undergoes comprehensive microsectioning analysis, electrical testing, and mechanical stress evaluations."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "flex-rigid-pcb",
+     "quote": "electrical continuity verification across flexible spans, and automated optical inspection (AOI) to guarantee perfect layer registration."
+    },
+    {
+     "src": "ceramic-pcb",
+     "quote": "radar sub-assemblies, power converters subjected to aggressive thermal cycling, and satellite electronics."
+    },
+    {
+     "src": "double-layer-pcb",
+     "quote": "testing—including insulation resistance, electrical continuity, and visual inspection per IPC-6012 standards."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "Supported by a highly skilled technical team providing complete turn-key solutions."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

@@ -1,0 +1,245 @@
+{
+ "supplier": {
+  "id": "voidron-co",
+  "name": "Voidron Co.",
+  "basis": "extracted",
+  "website": "https://www.voidron.com",
+  "comment": null,
+  "sources": {
+   "about": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "63d6972e380a91bf9eaa0079d1dd9976f45ab56e4a132d5d354bc1166c532f26",
+    "status": 200,
+    "textLines": 21,
+    "url": "https://www.voidron.com/about"
+   },
+   "careers": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "79d3dbfa0bb7fab64a4a8fdc79624b43b75e6381c41919f9cff20d4fc2568512",
+    "status": 200,
+    "textLines": 96,
+    "url": "https://www.voidron.com/careers"
+   },
+   "contact": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "6d70ce764a1e35120aaff308c03a0552f43a36c4f98f15329a518a7f5fb7d553",
+    "status": 200,
+    "textLines": 94,
+    "url": "https://www.voidron.com/contact"
+   },
+   "electronics": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "532d51a2a171ed9ae94a7cee09ba7c0e7bde36f4bade2a741265cbf3ca802057",
+    "status": 200,
+    "textLines": 233,
+    "url": "https://www.voidron.com/electronics"
+   },
+   "ess": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "794655d48f3c86c778caf12084d611dc0afe6ea10c013ef67a95c9a81bcc84ce",
+    "status": 200,
+    "textLines": 51,
+    "url": "https://www.voidron.com/ess"
+   },
+   "hmi": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "895f0af1b345d0fda44b96cc813e8275baa0e41e47eb6e2a7717799f108427b8",
+    "status": 200,
+    "textLines": 82,
+    "url": "https://www.voidron.com/hmi"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2d700202101a104ccc7c0d4c92a2246534e0d6666cb224a852cf8ff3591ef1f9",
+    "status": 200,
+    "textLines": 228,
+    "url": "https://www.voidron.com/pcbassembly"
+   },
+   "members": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "16d4b3ab3f40e015bcbbb66068c018e8abbc831cd7f5c924d0daa334e590d4e7",
+    "status": 200,
+    "textLines": 64,
+    "url": "https://www.voidron.com/members"
+   },
+   "moody-faq": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8cc0495cd0fe5ef8f5abbc188111d9f400a676b5d2203784d6a6aca9d217f6d6",
+    "status": 200,
+    "textLines": 21,
+    "url": "https://www.voidron.com/moody-faq"
+   },
+   "moody-remote-privacy": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "33b3f991505d4ed53d281a260c9f4175b91dae05c5c9e5d7978f352336f02383",
+    "status": 200,
+    "textLines": 24,
+    "url": "https://www.voidron.com/moody-remote-privacy"
+   },
+   "pdf-files-ugd-263e8a-1d419dd96eb54531916b313480fa4bdd-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a97666a4d06bfe0c06b053bfdf02279f827149624bf1ea11fb58fd5134b2dfdf",
+    "status": 200,
+    "textLines": 59,
+    "url": "https://www.voidron.com/_files/ugd/263e8a_1d419dd96eb54531916b313480fa4bdd.pdf"
+   },
+   "pdf-files-ugd-263e8a-1f49c30bcb62441b86c7ef14e55b1930-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "51c1686455069585f751279ccb722863a88336469de231bddeabc06ef06135bd",
+    "status": 200,
+    "textLines": 133,
+    "url": "https://www.voidron.com/_files/ugd/263e8a_1f49c30bcb62441b86c7ef14e55b1930.pdf"
+   },
+   "rs485-converter": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b35d552a584ff441883bf3c733f05494a253d3715fb4f3d8723f23caa98ba84c",
+    "status": 200,
+    "textLines": 68,
+    "url": "https://www.voidron.com/rs485-converter"
+   },
+   "sep": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c1cf564347bcb5dee094f9fb78480d62f8d2fe4bd7ba36301120c6675e807685",
+    "status": 200,
+    "textLines": 50,
+    "url": "https://www.voidron.com/sep"
+   },
+   "software": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "34d5c3ef5a69f3e355cfeeb3776a27418e41a070e18b50110d2e19a24df25441",
+    "status": 200,
+    "textLines": 127,
+    "url": "https://www.voidron.com/software"
+   },
+   "store": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "736b4894e316033faf95d74238f433fcf397ec183f22daa7c52c813337b50b21",
+    "status": 200,
+    "textLines": 49,
+    "url": "https://www.voidron.com/store"
+   },
+   "training": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3f936db098e782986ba0b9c3b31d88d1d6a3de799c90b59821aaee7464a0fbc0",
+    "status": 200,
+    "textLines": 127,
+    "url": "https://www.voidron.com/training"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-032": [
+   "MCU programming / firmware flashing",
+   "Box build / enclosure and cable harness integration"
+  ],
+  "FAB-005": [
+   "Rogers / PTFE high-frequency laminates",
+   "Aluminium metal core PCB (MCPCB)"
+  ],
+  "FAB-024": [
+   "Controlled impedance"
+  ],
+  "FAB-055": [
+   "ENIG (immersion gold)"
+  ],
+  "QA-002": [
+   "Solder paste inspection (SPI)",
+   "Boundary scan / JTAG test"
+  ],
+  "SRC-001": [
+   "Turnkey (you buy all components)"
+  ]
+ },
+ "detail": {
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "contact",
+     "quote": "- Device Programming"
+    },
+    {
+     "src": "home",
+     "quote": "BOX BUILD"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronics",
+     "quote": "High-Frequency PCB with ENIG Surface Finish"
+    },
+    {
+     "src": "home",
+     "quote": "RIGID / FLEX / METAL CORE"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "ess",
+     "quote": "With proper acoustic impedance matching, the engine sound generated is clearly audible even in loud"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronics",
+     "quote": "High-Frequency PCB with ENIG Surface Finish"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "I2C / SPI"
+    },
+    {
+     "src": "sep",
+     "quote": "SWD, JTAG"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "TURNKEY"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

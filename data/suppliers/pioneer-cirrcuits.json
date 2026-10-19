@@ -1,0 +1,330 @@
+{
+ "supplier": {
+  "id": "pioneer-cirrcuits",
+  "name": "Pioneer Cirrcuits",
+  "basis": "extracted",
+  "website": "https://pioneercirrcuits.com",
+  "comment": null,
+  "sources": {
+   "company-profile-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "19b167e5aa7d942f9fc801861db37e495a48f5ce097f3c662824a620da3ed49c",
+    "status": 200,
+    "textLines": 14,
+    "url": "https://www.pioneercirrcuits.com/company-profile.html"
+   },
+   "contact-us-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "dc7fdfa79bd8e0a3ee212d8294df6bf0160655e9ce1174f42adfa5fd9babd610",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://www.pioneercirrcuits.com/contact-us.html"
+   },
+   "double-side-pth-11896124-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1562d6950c85a1d2c4f3a63622c44eb4075ba7b00d75249d4245f0b623a36406",
+    "status": 200,
+    "textLines": 39,
+    "url": "https://www.pioneercirrcuits.com/double-side-pth-11896124.html"
+   },
+   "double-side-pth-pcb-11687550-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "df3a222af5f407bce5cd7841f6ff4e325af64d64bac947604184c08c72aa9210",
+    "status": 200,
+    "textLines": 46,
+    "url": "https://www.pioneercirrcuits.com/double-side-pth-pcb-11687550.html"
+   },
+   "double-side-pth-pcb-11896126-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "511066ff631e45e14581b02b91397177706d5eb6750841c45b2fbcacde8e5544",
+    "status": 200,
+    "textLines": 38,
+    "url": "https://www.pioneercirrcuits.com/double-side-pth-pcb-11896126.html"
+   },
+   "double-side-pth-pcb-11896135-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ce0f140d796feac9d0b91e22e83e7c0d40ae2679f3cafc50bfb3d44197f0b29b",
+    "status": 200,
+    "textLines": 38,
+    "url": "https://www.pioneercirrcuits.com/double-side-pth-pcb-11896135.html"
+   },
+   "double-side-pth-pcb-11896136-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "009d96466b462f5705bb31425fa57f3531f00b46fd76fd5830ad30bc1ea201bb",
+    "status": 200,
+    "textLines": 39,
+    "url": "https://www.pioneercirrcuits.com/double-side-pth-pcb-11896136.html"
+   },
+   "double-sided-pcb-11021604-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3ab118a7a477c086a3d347f0c862a32857e661ed1fa0bb7f688eb40e775af7dd",
+    "status": 200,
+    "textLines": 37,
+    "url": "https://www.pioneercirrcuits.com/double-sided-pcb-11021604.html"
+   },
+   "electric-pcb-assembly-11021599-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "934d1741dd0e5f376ff5374fd34bb3abdef2a12b10889f5efae838224ddd8154",
+    "status": 200,
+    "textLines": 47,
+    "url": "https://www.pioneercirrcuits.com/electric-pcb-assembly-11021599.html"
+   },
+   "glass-epoxy-single-sided-pcb-11896123-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9bab3ca1bbd204a038d6b063b50e8dbb4dd8c527c1e22e1cd1479f8a6c3e74dc",
+    "status": 200,
+    "textLines": 41,
+    "url": "https://www.pioneercirrcuits.com/glass-epoxy-single-sided-pcb-11896123.html"
+   },
+   "glass-epoxy-single-sided-pcb-11896133-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c04a009acd3682499a7290c2eea5dead96064b69571dd2faafa67dcfdc8480bd",
+    "status": 200,
+    "textLines": 41,
+    "url": "https://www.pioneercirrcuits.com/glass-epoxy-single-sided-pcb-11896133.html"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "05354600a06c92308e67f211928415ca461e4ed89d7f493a904249d6b727fbdb",
+    "status": 200,
+    "textLines": 144,
+    "url": "https://www.pioneercirrcuits.com/double-side-pth-pcb-11687540.html"
+   },
+   "led-display-11091714-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "eb1adb924c41432fa6c97639b44602438bead8c44b0ce70dec041e02a577485d",
+    "status": 200,
+    "textLines": 51,
+    "url": "https://www.pioneercirrcuits.com/led-display-11091714.html"
+   },
+   "metal-core-pcb-11896125-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0ae7aaba5252c5aa82b1afbf6da902c3daad14d2206465cda510588bf041ad3a",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://www.pioneercirrcuits.com/metal-core-pcb-11896125.html"
+   },
+   "pcb-assembly-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b9981487f3edca345e2f54c27fbef3f8fd7092a7001ff2cbfa459e0b8c247585",
+    "status": 200,
+    "textLines": 5,
+    "url": "https://www.pioneercirrcuits.com/pcb-assembly.html"
+   },
+   "printed-circuit-board-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b06c8db3aa528459f5d4d6c8ae048299333d620b235492cf39cbceaa0fccc01b",
+    "status": 200,
+    "textLines": 5,
+    "url": "https://www.pioneercirrcuits.com/printed-circuit-board.html"
+   },
+   "products-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1614c687cb044e86401537345f9ac243de03ea3d2aa72f3dd4245ddf3810cb8e",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://www.pioneercirrcuits.com/products.html"
+   },
+   "single-sided-pcb-11021602-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9c5f565c0ab974a03598196fb3d0753996a0fdbb3f4690f31d8cfff79dab5d92",
+    "status": 200,
+    "textLines": 37,
+    "url": "https://www.pioneercirrcuits.com/single-sided-pcb-11021602.html"
+   },
+   "sitemap-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6249a794648a1738025e1ea46e187a38aa14f17899b7fe19666be87cfc35903b",
+    "status": 200,
+    "textLines": 5,
+    "url": "https://www.pioneercirrcuits.com/sitemap.html"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "SMT double-sided"
+  ],
+  "CO-004": 1994,
+  "CO-021": [
+   "REACH compliant"
+  ],
+  "FAB-001": 1,
+  "FAB-005": [
+   "Aluminium metal core PCB (MCPCB)"
+  ],
+  "FAB-015": 1.6,
+  "FAB-016": 2.0,
+  "FAB-017": [
+   "1.6 mm",
+   "2.0 mm"
+  ],
+  "FAB-055": [
+   "HASL / leaded",
+   "HASL / lead-free",
+   "ENIG (immersion gold)"
+  ],
+  "FAB-058": [
+   "green"
+  ],
+  "FAB-082": [
+   "V-score (V-cut) offered"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "double-side-pth-pcb-11687550-html",
+     "quote": "More Products in PCB Assembly Category"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "tools, surface-mount technology (SMT) lines, and quality inspection"
+    },
+    {
+     "src": "home",
+     "quote": "Affordable Double Sided PCB and PCB Assembly Manufacturer and Supplier from Coimbatore"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Established in 1994 and headquartered in Coimbatore, Tamil Nadu, Pioneer"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "double-side-pth-11896124-html",
+     "quote": "Certifications and Market Reach"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "double-side-pth-pcb-11896126-html",
+     "quote": "Product Type : Glass Epoxy Single Sided PCB 160MM With SMOBC LP With V Groove Finish"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Metal Core PCB"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "double-sided-pcb-11021604-html",
+     "quote": "With a board thickness ranging from 1.6mm to 2.0mm, the product balances sturdiness and flexibility for various design"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "double-sided-pcb-11021604-html",
+     "quote": "With a board thickness ranging from 1.6mm to 2.0mm, the product balances sturdiness and flexibility for various design"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-017": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "double-sided-pcb-11021604-html",
+     "quote": "With a board thickness ranging from 1.6mm to 2.0mm, the product balances sturdiness and flexibility for"
+    },
+    {
+     "src": "double-sided-pcb-11021604-html",
+     "quote": "With a board thickness ranging from 1.6mm to 2.0mm, the product balances sturdiness and flexibility for various design"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "glass-epoxy-single-sided-pcb-11896133-html",
+     "quote": "Glass Epoxy Single Sided PCB 1.60MM 35 MICRON WITH SMOBC GREEN HASL LP CNC ROUTING FINISH"
+    },
+    {
+     "src": "double-side-pth-pcb-11896126-html",
+     "quote": "Double Side PTH PCB 1.60MM 35 MICRON With SMOBC White GOLD ENIG Routing Finish"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-058": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "double-side-pth-pcb-11687550-html",
+     "quote": "board is crafted with high-grade plastic, boasting a silk-screened green soldermask for durability."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-082": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "double-side-pth-pcb-11896126-html",
+     "quote": "Product Type : Glass Epoxy Single Sided PCB 160MM With SMOBC LP With V Groove Finish"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

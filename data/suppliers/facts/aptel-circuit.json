@@ -1,0 +1,97 @@
+{
+ "rows": [
+  {
+   "label": "Number Of Layers",
+   "value": "3 Layer",
+   "src": "amplifier-pcb-circuit-10561537-html",
+   "line": "Number Of Layers : 3 Layer"
+  },
+  {
+   "label": "The Cam",
+   "value": "1 PCB Circuit has 3 layers.",
+   "src": "cam-1-pcb-circuit-10561539-html",
+   "line": "The Cam - 1 PCB Circuit has 3 layers."
+  },
+  {
+   "label": "Nature of Business",
+   "value": "Manufacturer, Supplier",
+   "src": "company-profile-html",
+   "line": "ROW: Nature of Business | Manufacturer, Supplier"
+  },
+  {
+   "label": "Location",
+   "value": "Surat, Gujarat, India",
+   "src": "company-profile-html",
+   "line": "ROW: Location | Surat, Gujarat, India"
+  },
+  {
+   "label": "Year of Establishment",
+   "value": "2018",
+   "src": "company-profile-html",
+   "line": "ROW: Year of Establishment | 2018"
+  },
+  {
+   "label": "No. of Employees",
+   "value": "05",
+   "src": "company-profile-html",
+   "line": "ROW: No. of Employees | 05"
+  },
+  {
+   "label": "GST Number",
+   "value": "24CNYPK7996J1ZS",
+   "src": "company-profile-html",
+   "line": "ROW: GST Number | 24CNYPK7996J1ZS"
+  }
+ ],
+ "statements": [
+  {
+   "text": "24 V 2.5A RO SMPS Specification",
+   "src": "24-v-2-5a-ro-smps-10561584-html"
+  },
+  {
+   "text": "24 V 2.5A RO SMPS Trade Information",
+   "src": "24-v-2-5a-ro-smps-10561584-html"
+  },
+  {
+   "text": "24 V 2.5A RO SMPS About",
+   "src": "24-v-2-5a-ro-smps-10561584-html"
+  },
+  {
+   "text": "FAQs of 24 V 2.5A RO SMPS:",
+   "src": "24-v-2-5a-ro-smps-10561584-html"
+  },
+  {
+   "text": "The Amplifier PCB Circuit has 3 layers.",
+   "src": "amplifier-pcb-circuit-10561537-html"
+  },
+  {
+   "text": "The Electronic PCB Circuit has 3 layers.",
+   "src": "electronic-pcb-circuit-10561535-html"
+  },
+  {
+   "text": "The PCB has 3 layers.",
+   "src": "high-bay-light-pcb-10561552-html"
+  },
+  {
+   "text": "24 V 2.5A RO SMPS",
+   "src": "home"
+  },
+  {
+   "text": "The LED Drive PCB has 3 layers.",
+   "src": "led-drive-pcb-10561554-html"
+  },
+  {
+   "text": "The Round LED PCB comes with 3 layers for enhanced functionality and performance.",
+   "src": "round-led-pcb-10561550-html"
+  },
+  {
+   "text": "Tubelight Chowk PCB has 3 layers.",
+   "src": "tubelight-chowk-pcb-10561551-html"
+  },
+  {
+   "text": "The UV LED light operates on a 24V input voltage.",
+   "src": "uv-led-light-10561583-html"
+  }
+ ],
+ "equipment": []
+}

@@ -1,0 +1,85 @@
+{
+ "supplier": {
+  "id": "nigama-circuits",
+  "name": "Nigama Circuits",
+  "basis": "extracted",
+  "website": "https://nigamacircuits.com",
+  "comment": null,
+  "sources": {
+   "contact-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c45a8548ac654afea48838bbd8a952e97a1eb62da1de5159c7d0daeb2efd9a9d",
+    "status": 200,
+    "textLines": 38,
+    "url": "https://nigamacircuits.com/contact-us/"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "516ce54204a9d604ef8eb6a1ceb9ac33e9f979fce9c3c003f57ca0363922ade6",
+    "status": 200,
+    "textLines": 77,
+    "url": "https://nigamacircuits.com/about-us"
+   },
+   "industries": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "81356550b38ba34352a38839683c0e1a92a772b2581bb9232131a39806a7d3c5",
+    "status": 200,
+    "textLines": 30,
+    "url": "https://nigamacircuits.com/industries/"
+   },
+   "products": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "333f7d1914958b28f95760e5548123eb99b740ffcac470aab277bd8ffbc45466",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://nigamacircuits.com/products/"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "CO-021": [
+   "ISO 9001"
+  ],
+  "FAB-001": 1,
+  "FAB-005": [
+   "Aluminium metal core PCB (MCPCB)"
+  ]
+ },
+ "detail": {
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "All of our PCB’s are made in ISO-9001 certified facilities Nigama circuits offers competitive pricing"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Prototype to production of Single Sided to Double Sided PCB’s and Metal Clad with Excellent service."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Prototype to production of Single Sided to Double Sided PCB’s and Metal Clad with Excellent service."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

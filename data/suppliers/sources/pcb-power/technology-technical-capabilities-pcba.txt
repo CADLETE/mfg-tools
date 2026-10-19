@@ -1,0 +1,98 @@
+SOURCE: https://www.pcbpower.com/technology/technical-capabilities-pcba
+FETCHED: 2026-10-18
+
+PCB Assembly Technical Capabilities & Specifications | PCB Power
+PCBA Technical Capabilities & Assembly Specifications
+Technical Capablities PCB A
+Supported
+Variants
+Surface Mount technology (SMT)
+Through-hole technology (THT)
+Mixed technology (SMT/Through Hole)
+Single or double-sided placement
+Types of
+Solder paste
+for Assembly
+Leaded
+Lead-free (RoHS-compliant)
+PCB
+Stencils
+Type
+Framed stencil
+Frameless stencil
+Minimum
+Order
+We do not have any minimum order quantity constraints.
+Types of
+Components
+Passive components
+(as small as 01005, 0201, 0402)
+Fine-pitch parts
+(QFN, QFP)
+Small chip packages
+(SOIC, PLCC, TSOP, BGA)
+THT, CSP, CCGA, DPAK, Al cap, Tantalum
+(Maximum Size: 56 X 56 X 15 mm)
+Via on
+Solder
+Pad
+The solder pad vias are available based on the compatibility of the
+requirement with the design. Since the solder passes through the via, it is not
+prominently visible. If this is acceptable to your design standards our team
+can work on the solder pad vias.
+However, the functionality is not available for BGA.
+Minimum
+Pad Size
+for BGA
+0.20 mm
+BGA/QFN Pad Edge-to-Edge
+Clearance Conditions for
+Feasibility
+The following conditions must be met in order to make edge-to-edge
+clearance viable:
+1. Clearance > 0.17 mm (without a dam)
+2. Clearance is between 0.15 mm and 0.17 mm (viable only with a dam)
+3. Clearance < 0.15 mm is not feasible or recommended
+Component
+Package Format that we accept
+Reels
+Cut Tape (Please note: The cut tape must be continuous and a minimum of 12 inches long.)
+Tube & Tray
+Loose Parts
+Clearance from the
+Board’s Edge
+to the Component
+3.00 mm (Less than 3.00 mm is acceptable for less than 6 pads towards edge
+and only for passive components)
+PCB
+Board Shapes
+We can assemble boards in Rectangular, Circular and any other Unusual
+shapes (for shapes other than rectangle, the boards must be panelized in an
+array, and a panel border needs to be added at the two longer paralleled
+edges of the panelized boards to ensure that the boards can be assembled by
+the machine)
+PCB
+Materials
+For Rigid PCBs, our offerings are FR4,Rogers and MCPCB.
+For Flexible PCBs please connect with our technical sales support team at
+[email protected]
+for availability and feasibility.
+Quality
+Inspection
+We conduct inspection using:
+Visual Examination Processes
+X-Ray
+Automated Optical Inspection
+Supported
+File Formats
+BOM: .xls, .csv, .xlsx
+Gerber: RS-274X
+Centroid: XY, pick-and-place
+Board
+Dimensions
+ROW: PCB Thickness | Minimum 0.40, Maximum: 3.2
+ROW: Components Pitch > 0.5mm | 430 x 585 (Effective Printing Area 430 x 460)
+ROW: For Component Pitch = 0.50 mm | 250 x 250
+ROW: For Component Pitch < 0.50 mm | 200 x 200 (Solder dam is preferable)
+ROW: PCB Board Thickness: (0.8 mm - 3.2 mm) | 430 x 585 (Effective Printing Area 430 x 460)
+ROW: PCB Board Thickness: (0.40 mm - 0.80 mm) | 200 x 200

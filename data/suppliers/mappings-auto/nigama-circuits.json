@@ -1,0 +1,46 @@
+{
+ "supplier": "nigama-circuits",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 4 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "CO-021",
+   "selected": [
+    "ISO 9001"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "All of our PCB’s are made in ISO-9001 certified facilities Nigama circuits offers competitive pricing"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Prototype to production of Single Sided to Double Sided PCB’s and Metal Clad with Excellent service."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Aluminium metal core PCB (MCPCB)"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Prototype to production of Single Sided to Double Sided PCB’s and Metal Clad with Excellent service."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

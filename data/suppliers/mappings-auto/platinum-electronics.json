@@ -1,0 +1,186 @@
+{
+ "supplier": "platinum-electronics",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 9 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-029",
+   "selected": [
+    "Lead-free process (SAC305 or similar)"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Immersion Gold is a PCB surface finish that provides a durable, lead-free, and solderable surface."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "RoHS compliant process"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "ROHS PCBs"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "We provide quality multi-layered printed circuit boards ranging from 1 to 24 layers as per our client’s requirement."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-002",
+   "value": 4,
+   "evidence": [
+    {
+     "src": "platinum-electronics-pth-html",
+     "quote": "ROW: No. of Layers | 4"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Aluminium metal core PCB (MCPCB)"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Aluminium PCB Board"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-009",
+   "value": 900.0,
+   "evidence": [
+    {
+     "src": "platinum-electronics-double-html",
+     "quote": "ROW: Maximum board size | 900 mm * 500 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-010",
+   "value": 500.0,
+   "evidence": [
+    {
+     "src": "platinum-electronics-double-html",
+     "quote": "ROW: Maximum board size | 900 mm * 500 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-017",
+   "selected": [
+    "0.4 mm",
+    "0.6 mm",
+    "0.8 mm",
+    "1.2 mm",
+    "1.6 mm"
+   ],
+   "evidence": [
+    {
+     "src": "platinum-electronics-pth-html",
+     "quote": "ROW: Board Thickness | 0.4mm"
+    },
+    {
+     "src": "platinum-electronics-pth-html",
+     "quote": "ROW: Board Thickness | 0.6mm"
+    },
+    {
+     "src": "platinum-electronics-pc-html",
+     "quote": "ROW: Board Thickness | 0.8 mm"
+    },
+    {
+     "src": "platinum-electronics-double-html",
+     "quote": "ROW: Board Thickness | 1.2mm"
+    },
+    {
+     "src": "platinum-electronics-double-html",
+     "quote": "ROW: Board Thickness | 1.6mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-024",
+   "selected": [
+    "Carbon ink / carbon contacts"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "PCB with Carbon Printing"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-026",
+   "value": 0.127,
+   "evidence": [
+    {
+     "src": "platinum-electronics-double-html",
+     "quote": "ROW: Width Spacing | 5/5 mils"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-027",
+   "value": 0.127,
+   "evidence": [
+    {
+     "src": "platinum-electronics-double-html",
+     "quote": "ROW: Width Spacing | 5/5 mils"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "ENIG (immersion gold)"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "ENIG Finish PCBs"
+    },
+    {
+     "src": "platinum-electronics-pcb-circuit-html",
+     "quote": "ROW: Surface Finish | ENIG"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

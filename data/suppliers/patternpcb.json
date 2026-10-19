@@ -1,0 +1,223 @@
+{
+ "supplier": {
+  "id": "patternpcb",
+  "name": "Patternpcb",
+  "basis": "extracted",
+  "website": "https://patternpcb.com",
+  "comment": null,
+  "sources": {
+   "about-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a14354d072f8eec55608b6ca83bca4f92970380013277c07b8b62204290dd6cc",
+    "status": 200,
+    "textLines": 20,
+    "url": "https://patternpcb.com/about-us"
+   },
+   "ate-solution": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "000cd6c975c69a27a30bd86a90796167cdf2203c83957af48c774e738f7572ce",
+    "status": 200,
+    "textLines": 26,
+    "url": "https://patternpcb.com/ate-solution"
+   },
+   "classic-cap": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "070126756e5e21c0a51aa299528b10cba971299855deb68937e41c5a92dd89a1",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://patternpcb.com/classic-cap"
+   },
+   "contact-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9ab7b970bea085ef9a821d545c295ed876362a47bca73962c4adf2ddf4c6883d",
+    "status": 200,
+    "textLines": 18,
+    "url": "https://patternpcb.com/contact-us"
+   },
+   "creative-course-session": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6486b763afcf54d90797137d581453e27f5ea12aa57b7a5ffa98e54aa644d436",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://patternpcb.com/creative-course-session"
+   },
+   "design-development": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6714b98e759e00d1b058c5a83edff72d82bc646c073feb9fe9d580dc78116272",
+    "status": 200,
+    "textLines": 18,
+    "url": "https://patternpcb.com/design-development"
+   },
+   "face-serum": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "eb85e775f7975c911eff5cd9b23403c50e9f353848b13f930243416b09b708ee",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://patternpcb.com/face-serum"
+   },
+   "group-fitness-class": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "561d9f29c09595d5015d3ca7e767412086ad05676773dcb53aca722c9b14ee54",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://patternpcb.com/group-fitness-class"
+   },
+   "hand-soap": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a0c1779f2f898b617dbdfb8b2bcd30adb2e7c9ddd442cba7506e7f9d9c2d7302",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://patternpcb.com/hand-soap"
+   },
+   "handmade-vase": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7bec85e09427a3a1f1ebc94348d9bb03bbb21e232c8bd1bb26109ea4ca7bceb1",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://patternpcb.com/handmade-vase"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a8baf880909a372d2aef6078ae3ba5d70d5f041ec6aff9e0198c892290e1b564",
+    "status": 200,
+    "textLines": 14,
+    "url": "https://patternpcb.com/contract-manufacturing"
+   },
+   "individual-coaching-session": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "56d1eb8eec9494abfa7c27ed3e17bd076fa8f525613be1f2f15a3f36d07fc6cc",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://patternpcb.com/individual-coaching-session"
+   },
+   "intro-language-tutoring-session": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ac6aa2d4f25104f1ebf0fbb09244723302853856f3bb9d9eb29a339ec3824e31",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://patternpcb.com/intro-language-tutoring-session"
+   },
+   "odm-solutions": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b32bf4f56970d4bdbb32fdd6897d3af4ea507e1745687c78bb5f0e9369aa7781",
+    "status": 200,
+    "textLines": 7,
+    "url": "https://patternpcb.com/odm-solutions"
+   },
+   "reliability-engineering": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6362b4641bdfac42adf57edd118f322e3f539dfa62fef4e4a3f634094876fba3",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://patternpcb.com/reliability-engineering"
+   },
+   "set-of-plates": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "aef3e87cdfdccdb8f88b6f103e5a2ae6fc464f978d33bea4692d570bf1c31630",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://patternpcb.com/set-of-plates"
+   },
+   "sunglasses": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "28407028c32c73280d6f2aa1ad8e732bfe0dfa8fa242c52674854f1ca3834587",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://patternpcb.com/sunglasses"
+   },
+   "system-engineering": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6847ac546d29f123b574c5f89283c03cfe84739b3f3ce737b6ec547e79d766a3",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://patternpcb.com/system-engineering"
+   },
+   "the-future-of-board-level-solutions": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cd5259a2ebf4be54787ce2d3d1f8f8715dbd95e3b63f89d1528e477186ab6101",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://patternpcb.com/the-future-of-board-level-solutions"
+   },
+   "the-importance-of-board-level-solutions-in-the-semiconductor-industry": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "41c32a5a7b57bca087cf2bd62fbc16cae91f6770db4433d096ab90107ee4feb5",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://patternpcb.com/the-importance-of-board-level-solutions-in-the-semiconductor-industry"
+   },
+   "wooden-chair": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "923a504a19b46441c5e4232293b52e888f562578728b4466c110c1b71ea20016",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://patternpcb.com/wooden-chair"
+   },
+   "wool-sweater": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "04d5ed5de9a6a1fb5cc594fb22055852610c99907d96e653aaa96f4db652446a",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://patternpcb.com/wool-sweater"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "QA-002": [
+   "Functional test (FCT)",
+   "Burn-in / thermal cycling"
+  ],
+  "SRC-001": [
+   "Turnkey (you buy all components)"
+  ]
+ },
+ "detail": {
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "design-development",
+     "quote": "Turnkey Board Assembly, Board Bring-up and Functional Testing"
+    },
+    {
+     "src": "about-us",
+     "quote": "reference boards, evaluation boards, ATE test interface boards, and burn-in boards, designed and manufactured to meet the needs of the"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "design-development",
+     "quote": "Turnkey Board Assembly, Board Bring-up and Functional Testing"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

@@ -1,0 +1,164 @@
+{
+ "rows": [
+  {
+   "label": "Copper Thickness",
+   "value": "Max to 6 oz inner copper, 12 oz outer copper",
+   "src": "4-layer-pcb-assembly",
+   "line": "ROW: Copper Thickness | Max to 6 oz inner copper, 12 oz outer copper"
+  },
+  {
+   "label": "Min Hole",
+   "value": "0.15mm by mechanical drilling, 0.1mm by laser",
+   "src": "4-layer-pcb-assembly",
+   "line": "ROW: Min Hole | 0.15mm by mechanical drilling, 0.1mm by laser"
+  },
+  {
+   "label": "Board Thickness",
+   "value": "0.4mm – 6.5mm",
+   "src": "4-layer-pcb-assembly",
+   "line": "ROW: Board Thickness | 0.4mm – 6.5mm"
+  },
+  {
+   "label": "Surface Finish",
+   "value": "Immersion gold, Immersion Silver, Immersion Tin, Hard Gold, OSP",
+   "src": "4-layer-pcb-assembly",
+   "line": "ROW: Surface Finish | Immersion gold, Immersion Silver, Immersion Tin, Hard Gold, OSP"
+  },
+  {
+   "label": "Soler Mask",
+   "value": "Green/Yellow/White/Black/Custom",
+   "src": "4-layer-pcb-assembly",
+   "line": "ROW: Soler Mask | Green/Yellow/White/Black/Custom"
+  },
+  {
+   "label": "Silkscreen",
+   "value": "White/Black/Yellow/Custom",
+   "src": "4-layer-pcb-assembly",
+   "line": "ROW: Silkscreen | White/Black/Yellow/Custom"
+  },
+  {
+   "label": "Types of BGA PCB",
+   "value": "Micro Ball Grid Array (µBGA) Thin Chip Array Ball Grid Array (CTBGA) Chip Array Ball Grid Array (CABGA) Very Thin Chip Array Ball Grid Array (CVBGA) Very Fine Pitch Ball Grid Array (VFBGA) Land Grid Array (LGA) Chip scale Package (CSP) Wafer level chip scale packaging (WLCSP)",
+   "src": "bga-pcb-assembly",
+   "line": "ROW: Types of BGA PCB | Micro Ball Grid Array (µBGA) Thin Chip Array Ball Grid Array (CTBGA) Chip Array Ball Grid Array (CABGA) Very Thin Chip Array Ball Grid Array (CVBGA) Very Fine Pitch Ball Grid Array (VFBGA) Land Grid Array (LGA) Chip scale Package (CSP) Wafer level chip scale packaging (WLCSP)"
+  },
+  {
+   "label": "Size:",
+   "value": "Available in custom size.",
+   "src": "bga-pcb-assembly",
+   "line": "ROW: Size: | Available in custom size."
+  },
+  {
+   "label": "PCB Testing Protocols",
+   "value": "X-ray inspection Functional Testing Automated Optical Inspection",
+   "src": "bga-pcb-assembly",
+   "line": "ROW: PCB Testing Protocols | X-ray inspection Functional Testing Automated Optical Inspection"
+  },
+  {
+   "label": "BGA rework",
+   "value": "PCB Reballing Pad and Track Repair BGA Site Modification Correcting Damaged or Missing BGA pads Component removal and replacement",
+   "src": "bga-pcb-assembly",
+   "line": "ROW: BGA rework | PCB Reballing Pad and Track Repair BGA Site Modification Correcting Damaged or Missing BGA pads Component removal and replacement"
+  },
+  {
+   "label": "Layer Count",
+   "value": "2-6 layers, Other as per custom specification.",
+   "src": "rapid-prototyping-pcb-assembly",
+   "line": "ROW: Layer Count | 2-6 layers, Other as per custom specification."
+  },
+  {
+   "label": "Standard",
+   "value": "Industry standard 0.062\" FR-4 laminate. Standard 1oz. finished copper weight. Minimum trace & space to guarantee manufacturability .006 Inch.",
+   "src": "rapid-prototyping-pcb-assembly",
+   "line": "ROW: Standard | Industry standard 0.062\" FR-4 laminate. Standard 1oz. finished copper weight. Minimum trace & space to guarantee manufacturability .006 Inch."
+  },
+  {
+   "label": "Dimension",
+   "value": "Smallest board dimension .35 inch in one direction; (square board = .64 x .64.) Maximum board size is 12 x 14 (to 168 sq-inches)",
+   "src": "rapid-prototyping-pcb-assembly",
+   "line": "ROW: Dimension | Smallest board dimension .35 inch in one direction; (square board = .64 x .64.) Maximum board size is 12 x 14 (to 168 sq-inches)"
+  },
+  {
+   "label": "Robust Testing Protocols",
+   "value": "Design & Bill of Material validation Standard electrical validation test (EVT) via flying probe Visual inspection",
+   "src": "rapid-prototyping-pcb-assembly",
+   "line": "ROW: Robust Testing Protocols | Design & Bill of Material validation Standard electrical validation test (EVT) via flying probe Visual inspection"
+  },
+  {
+   "label": "RoHS Compliant",
+   "value": "Lead-Free RoHS Compliant Board option available on every service type with no added lead-time or added costs!",
+   "src": "rapid-prototyping-pcb-assembly",
+   "line": "ROW: RoHS Compliant | Lead-Free RoHS Compliant Board option available on every service type with no added lead-time or added costs!"
+  },
+  {
+   "label": "Other",
+   "value": "Automated and manual part loading BGAs and fine pitch components",
+   "src": "rapid-prototyping-pcb-assembly",
+   "line": "ROW: Other | Automated and manual part loading BGAs and fine pitch components"
+  }
+ ],
+ "statements": [
+  {
+   "text": "4 Layer PCB Assembly - Ocean Electro Assemble Services",
+   "src": "4-layer-pcb-assembly"
+  },
+  {
+   "text": "4 Layer PCB Capability",
+   "src": "4-layer-pcb-assembly"
+  },
+  {
+   "text": "4 Layer PCB Fabrication Capability",
+   "src": "4-layer-pcb-assembly"
+  },
+  {
+   "text": "4 Layer PCB Advantages",
+   "src": "4-layer-pcb-assembly"
+  },
+  {
+   "text": "Advantages of 4 Layer PCB",
+   "src": "4-layer-pcb-assembly"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "OEAS offer UL-approved circuit boards that comply with RoHS",
+   "src": "4-layer-pcb-assembly"
+  },
+  {
+   "text": "We create opportunity to reach customers",
+   "src": "about-us"
+  },
+  {
+   "text": "If you have any questions, concerns, or need assistance, our team is ready to assist you. Please don’t hesitate to reach out. We look forward to connecting with you!",
+   "src": "contact-us"
+  },
+  {
+   "text": "ROHS PCB Assembly",
+   "src": "pcb-assembly"
+  },
+  {
+   "text": "Our RoHS-compliant PCB assemblies help reduce environmental impact and carbon footprint.",
+   "src": "pcb-assembly"
+  },
+  {
+   "text": "Advantages of Choosing a RoHS Compliant PCB Assembly Services Provider",
+   "src": "rosh-pcb-assembly"
+  },
+  {
+   "text": "ROHS Compliant Circuit Boards Capabilities",
+   "src": "rosh-pcb-assembly"
+  },
+  {
+   "text": "Utilizes lead-free solder materials to ensure compliance with RoHS standards.",
+   "src": "rosh-pcb-assembly"
+  },
+  {
+   "text": "Sources and employs high-quality, RoHS-certified materials for all circuit board",
+   "src": "rosh-pcb-assembly"
+  },
+  {
+   "text": "Conducts rigorous testing to verify compliance with RoHS regulations, ensuring reliability and safety.",
+   "src": "rosh-pcb-assembly"
+  }
+ ]
+}

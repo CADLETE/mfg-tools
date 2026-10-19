@@ -1,0 +1,192 @@
+{
+ "supplier": "pioneer-cirrcuits",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 19 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "double-side-pth-pcb-11687550-html",
+     "quote": "More Products in PCB Assembly Category"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "SMT double-sided"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "tools, surface-mount technology (SMT) lines, and quality inspection"
+    },
+    {
+     "src": "home",
+     "quote": "Affordable Double Sided PCB and PCB Assembly Manufacturer and Supplier from Coimbatore"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-004",
+   "value": 1994,
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Established in 1994 and headquartered in Coimbatore, Tamil Nadu, Pioneer"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "REACH compliant"
+   ],
+   "evidence": [
+    {
+     "src": "double-side-pth-11896124-html",
+     "quote": "Certifications and Market Reach"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "double-side-pth-pcb-11896126-html",
+     "quote": "Product Type : Glass Epoxy Single Sided PCB 160MM With SMOBC LP With V Groove Finish"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Aluminium metal core PCB (MCPCB)"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Metal Core PCB"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-015",
+   "value": 1.6,
+   "evidence": [
+    {
+     "src": "double-sided-pcb-11021604-html",
+     "quote": "With a board thickness ranging from 1.6mm to 2.0mm, the product balances sturdiness and flexibility for various design"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-016",
+   "value": 2.0,
+   "evidence": [
+    {
+     "src": "double-sided-pcb-11021604-html",
+     "quote": "With a board thickness ranging from 1.6mm to 2.0mm, the product balances sturdiness and flexibility for various design"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-017",
+   "selected": [
+    "1.6 mm",
+    "2.0 mm"
+   ],
+   "evidence": [
+    {
+     "src": "double-sided-pcb-11021604-html",
+     "quote": "With a board thickness ranging from 1.6mm to 2.0mm, the product balances sturdiness and flexibility for"
+    },
+    {
+     "src": "double-sided-pcb-11021604-html",
+     "quote": "With a board thickness ranging from 1.6mm to 2.0mm, the product balances sturdiness and flexibility for various design"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "HASL / leaded",
+    "HASL / lead-free",
+    "ENIG (immersion gold)"
+   ],
+   "evidence": [
+    {
+     "src": "glass-epoxy-single-sided-pcb-11896133-html",
+     "quote": "Glass Epoxy Single Sided PCB 1.60MM 35 MICRON WITH SMOBC GREEN HASL LP CNC ROUTING FINISH"
+    },
+    {
+     "src": "double-side-pth-pcb-11896126-html",
+     "quote": "Double Side PTH PCB 1.60MM 35 MICRON With SMOBC White GOLD ENIG Routing Finish"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-058",
+   "selected": [
+    "green"
+   ],
+   "evidence": [
+    {
+     "src": "double-side-pth-pcb-11687550-html",
+     "quote": "board is crafted with high-grade plastic, boasting a silk-screened green soldermask for durability."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-082",
+   "selected": [
+    "V-score (V-cut) offered"
+   ],
+   "evidence": [
+    {
+     "src": "double-side-pth-pcb-11896126-html",
+     "quote": "Product Type : Glass Epoxy Single Sided PCB 160MM With SMOBC LP With V Groove Finish"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-091",
+   "value": 100,
+   "evidence": [
+    {
+     "src": "double-side-pth-pcb-11687550-html",
+     "quote": "Minimum Order Quantity : 100 Pieces"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

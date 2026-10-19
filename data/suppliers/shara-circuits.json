@@ -1,0 +1,190 @@
+{
+ "supplier": {
+  "id": "shara-circuits",
+  "name": "Shara Circuits Pvt Ltd",
+  "basis": "extracted",
+  "website": "https://sharacircuits.com",
+  "comment": null,
+  "sources": {
+   "blog-component-sourcing-guide": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2ca6199d3e3340d0e3b2084689cbf945b7c2357abb434917161824a52c45d875",
+    "status": 200,
+    "textLines": 34,
+    "url": "https://sharacircuits.com/blog/component-sourcing-guide"
+   },
+   "blog-gerber-file-checklist": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1ddc5c266e3f863ca5768823217d83ce1059d986a2450b37bdf61af299b97c49",
+    "status": 200,
+    "textLines": 35,
+    "url": "https://sharacircuits.com/blog/gerber-file-checklist"
+   },
+   "blog-prototype-to-production": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "db978bf7d875865a03496551c08b56851258e8b8bcda87df9dd685fde9f6776d",
+    "status": 200,
+    "textLines": 37,
+    "url": "https://sharacircuits.com/blog/prototype-to-production"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cea926586c031a8e6dd52d0383083375e528b5929cbe73ef263af8e475deda5b",
+    "status": 200,
+    "textLines": 216,
+    "url": "https://sharacircuits.com"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "Through-hole (THT) assembly",
+   "Mixed SMT + THT"
+  ],
+  "FAB-001": 1,
+  "FAB-005": [
+   "Aluminium metal core PCB (MCPCB)",
+   "Rigid-flex PCB"
+  ],
+  "FAB-055": [
+   "HASL / leaded",
+   "HASL / lead-free"
+  ],
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)"
+  ],
+  "QA-002": [
+   "Automated optical inspection (AOI)"
+  ],
+  "QA-003": [
+   "Serial number traceability for every board"
+  ],
+  "SRC-001": [
+   "Turnkey (you buy all components)"
+  ],
+  "SRC-007": [
+   "Buys only from authorised distributors or manufacturers"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "PCB Assembly"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "SMT, through-hole and mixed assembly on modern pick-and-place lines,"
+    },
+    {
+     "src": "home",
+     "quote": "SMT, through-hole and mixed assembly on modern pick-and-place lines, with AOI and"
+    },
+    {
+     "src": "home",
+     "quote": "SMT, through-hole and mixed assembly on modern pick-and-place lines, with AOI and rigorous quality"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "and metal-core PCBs — both standard and fully custom designs, single layer to multilayer."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Rigid, flexible, rigid-flex and metal-core boards — single layer to multilayer, prototype to production volumes."
+    },
+    {
+     "src": "home",
+     "quote": "Rigid, flexible, rigid-flex and metal-core boards — single layer to multilayer, prototype to"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "blog-gerber-file-checklist",
+     "quote": "layer count, board thickness, copper weight, surface finish (HASL/ENIG), mask and silk colours, and any special instructions."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Electrical testing and inspection on every board before dispatch — zero untested"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "through-hole and mixed assembly on modern pick-and-place lines, with AOI and rigorous quality control."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-003": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Genuine, traceable components sourced at fair prices — no grey-market surprises."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Turnkey orders save 20–40%"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-007": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Genuine parts from authorised channels, BOM optimisation, and alternatives for hard-to-find or end-of-life"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

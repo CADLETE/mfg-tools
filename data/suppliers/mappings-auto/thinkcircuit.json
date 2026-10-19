@@ -1,0 +1,197 @@
+{
+ "supplier": "thinkcircuit",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 6 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "about-html",
+     "quote": "Firmware, Board bring up, Software, PCB-CAD, CAM and Manufacture, PCB Assembly and Testing."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "Through-hole (THT) assembly",
+    "BGA assembly"
+   ],
+   "evidence": [
+    {
+     "src": "services-html",
+     "quote": "Provide through hole to surface mount assembly"
+    },
+    {
+     "src": "services-html",
+     "quote": "BGA rework and rebelling"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-015",
+   "value": "0201",
+   "evidence": [
+    {
+     "src": "services-html",
+     "quote": "And can handle 0201 and fine pitch components"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-016",
+   "selected": [
+    "0201 package supported"
+   ],
+   "evidence": [
+    {
+     "src": "services-html",
+     "quote": "And can handle 0201 and fine pitch components"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-029",
+   "selected": [
+    "Lead-free process (SAC305 or similar)"
+   ],
+   "evidence": [
+    {
+     "src": "services-html",
+     "quote": "Lead free PCB assembly"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-031",
+   "selected": [
+    "ESD-controlled production area"
+   ],
+   "evidence": [
+    {
+     "src": "services-html",
+     "quote": "Test plans would also take in to account of the ESD certifications and FCC/CE certifications."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "MCU programming / firmware flashing",
+    "BGA rework and reballing",
+    "Box build / enclosure and cable harness integration"
+   ],
+   "evidence": [
+    {
+     "src": "services-html",
+     "quote": "FPGA and EPROM programming"
+    },
+    {
+     "src": "services-html",
+     "quote": "BGA rework and rebelling"
+    },
+    {
+     "src": "services-html",
+     "quote": "issues can be like the printer cutter does not align with the outer enclosure and has to be aligned etc."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "ISO 9001"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "An ISO 9001:2008 Certified Company"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-024",
+   "selected": [
+    "Controlled impedance"
+   ],
+   "evidence": [
+    {
+     "src": "services-html",
+     "quote": "Impedance controlled stack up build"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-090",
+   "selected": [
+    "100% electrical test (flying probe or fixture)"
+   ],
+   "evidence": [
+    {
+     "src": "services-html",
+     "quote": "Flying probe test service"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-001",
+   "selected": [
+    "Flying probe electrical test",
+    "Impedance test (TDR)"
+   ],
+   "evidence": [
+    {
+     "src": "services-html",
+     "quote": "Flying probe test service"
+    },
+    {
+     "src": "services-html",
+     "quote": "100 percent Netlist and TDR testing"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Automated optical inspection (AOI)",
+    "2D X-ray inspection",
+    "Functional test (FCT)"
+   ],
+   "evidence": [
+    {
+     "src": "services-html",
+     "quote": "Automated optical and X-ray inspection"
+    },
+    {
+     "src": "services-html",
+     "quote": "Analog, digital and RF functional test development"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

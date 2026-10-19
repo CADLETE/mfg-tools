@@ -1,0 +1,32 @@
+{
+ "supplier": "jumps-tronic",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 12 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "jumpstronic-group",
+     "quote": "Jumps Tronic has competencies in PCB Assembly Manufacturing, Electronics & PCB Design, Thermal Engineering and"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided"
+   ],
+   "evidence": [
+    {
+     "src": "charging-solutions-2",
+     "quote": "Our state-of-the-art SMT lines, equipped with German, Taiwanese and Japanese machines, enable"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

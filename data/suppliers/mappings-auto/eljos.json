@@ -1,0 +1,67 @@
+{
+ "supplier": "eljos",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 10 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-032",
+   "selected": [
+    "MCU programming / firmware flashing"
+   ],
+   "evidence": [
+    {
+     "src": "services",
+     "quote": "Microcontroller Programming for Industrial Problems"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "RoHS compliant process"
+   ],
+   "evidence": [
+    {
+     "src": "products",
+     "quote": "RoHS Compliant PCBs"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Rogers / PTFE high-frequency laminates",
+    "Polyimide flex PCB"
+   ],
+   "evidence": [
+    {
+     "src": "products",
+     "quote": "High Frequency PCBs"
+    },
+    {
+     "src": "products",
+     "quote": "Flexible PCBs"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-050",
+   "selected": [
+    "Laser microvias"
+   ],
+   "evidence": [
+    {
+     "src": "products",
+     "quote": "HDI PCBs"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

@@ -1,0 +1,440 @@
+{
+ "rows": [
+  {
+   "label": "Passes",
+   "value": "Error | Clearances | Layers to Test | Annular Ring | Pad Mask | Drill Mask | Drill Pad Check | FILTEAS All Check",
+   "src": "about-php",
+   "line": "ROW: Passes | Error | Clearances | Layers to Test | Annular Ring | Pad Mask | Drill Mask | Drill Pad Check | FILTEAS All Check"
+  },
+  {
+   "label": "Max No of layer",
+   "value": "12",
+   "src": "capabilities-php",
+   "line": "ROW: Max No of layer | 12"
+  },
+  {
+   "label": "Max Board Size(mm)",
+   "value": "415mm x 585mm",
+   "src": "capabilities-php",
+   "line": "ROW: Max Board Size(mm) | 415mm x 585mm"
+  },
+  {
+   "label": "Board Thickness(mm)",
+   "value": "0.4 mm to 3.20 mm",
+   "src": "capabilities-php",
+   "line": "ROW: Board Thickness(mm) | 0.4 mm to 3.20 mm"
+  },
+  {
+   "label": "Base Material",
+   "value": "FR4, High TG (on Demand)",
+   "src": "capabilities-php",
+   "line": "ROW: Base Material | FR4, High TG (on Demand)"
+  },
+  {
+   "label": "Inner Layer Copper Cladding",
+   "value": "Max. Cu wt. for Planes 70μ Max. Cu wt. for Signals 70μ Min. Cu wt. 18μ | Max. Cu wt. for Planes | 70μ | Max. Cu wt. for Signals | 70μ | Min. Cu wt. | 18μ",
+   "src": "capabilities-php",
+   "line": "ROW: Inner Layer Copper Cladding | Max. Cu wt. for Planes 70μ Max. Cu wt. for Signals 70μ Min. Cu wt. 18μ | Max. Cu wt. for Planes | 70μ | Max. Cu wt. for Signals | 70μ | Min. Cu wt. | 18μ"
+  },
+  {
+   "label": "Max. Cu wt. for Planes",
+   "value": "70μ",
+   "src": "capabilities-php",
+   "line": "ROW: Max. Cu wt. for Planes | 70μ"
+  },
+  {
+   "label": "Max. Cu wt. for Signals",
+   "value": "70μ",
+   "src": "capabilities-php",
+   "line": "ROW: Max. Cu wt. for Signals | 70μ"
+  },
+  {
+   "label": "Min. Cu wt.",
+   "value": "18μ",
+   "src": "capabilities-php",
+   "line": "ROW: Min. Cu wt. | 18μ"
+  },
+  {
+   "label": "For start copper thickness of 18μ",
+   "value": "min Track Width - 0.15mm (6 mil) min track spacing - 0.15mm (6 mil)",
+   "src": "capabilities-php",
+   "line": "ROW: For start copper thickness of 18μ | min Track Width - 0.15mm (6 mil) min track spacing - 0.15mm (6 mil)"
+  },
+  {
+   "label": "For start copper thickness of 35μ",
+   "value": "min Track Width - 0.20mm min track spacing - 0.20mm",
+   "src": "capabilities-php",
+   "line": "ROW: For start copper thickness of 35μ | min Track Width - 0.20mm min track spacing - 0.20mm"
+  },
+  {
+   "label": "For start copper thickness of 70μ",
+   "value": "min Track Width - 0.25mm min track spacing - 0.25mm",
+   "src": "capabilities-php",
+   "line": "ROW: For start copper thickness of 70μ | min Track Width - 0.25mm min track spacing - 0.25mm"
+  },
+  {
+   "label": "Blind and Buired vias manufacturable",
+   "value": "Yes",
+   "src": "capabilities-php",
+   "line": "ROW: Blind and Buired vias manufacturable | Yes"
+  },
+  {
+   "label": "Drill to track Clearance for inner layer (upto 6 Layers)",
+   "value": "0.30 mm",
+   "src": "capabilities-php",
+   "line": "ROW: Drill to track Clearance for inner layer (upto 6 Layers) | 0.30 mm"
+  },
+  {
+   "label": "Drill to Track clearance for inner layer ( > 6 Layers)",
+   "value": "0.40 mm",
+   "src": "capabilities-php",
+   "line": "ROW: Drill to Track clearance for inner layer ( > 6 Layers) | 0.40 mm"
+  },
+  {
+   "label": "Min. Core Thickness 0.15 mm Min. Dielectric thickness 0.15 mm",
+   "value": "Min. Core Thickness | 0.15 mm | Min. Dielectric thickness | 0.15 mm",
+   "src": "capabilities-php",
+   "line": "ROW: Min. Core Thickness 0.15 mm Min. Dielectric thickness 0.15 mm | Min. Core Thickness | 0.15 mm | Min. Dielectric thickness | 0.15 mm"
+  },
+  {
+   "label": "Min. Core Thickness",
+   "value": "0.15 mm",
+   "src": "capabilities-php",
+   "line": "ROW: Min. Core Thickness | 0.15 mm"
+  },
+  {
+   "label": "Min. Dielectric thickness",
+   "value": "0.15 mm",
+   "src": "capabilities-php",
+   "line": "ROW: Min. Dielectric thickness | 0.15 mm"
+  },
+  {
+   "label": "Max. Copper thickness 140μ Min. Copper thickness 35μ",
+   "value": "Max. Copper thickness | 140μ | Min. Copper thickness | 35μ",
+   "src": "capabilities-php",
+   "line": "ROW: Max. Copper thickness 140μ Min. Copper thickness 35μ | Max. Copper thickness | 140μ | Min. Copper thickness | 35μ"
+  },
+  {
+   "label": "Max. Copper thickness",
+   "value": "140μ",
+   "src": "capabilities-php",
+   "line": "ROW: Max. Copper thickness | 140μ"
+  },
+  {
+   "label": "Min. Copper thickness",
+   "value": "35μ",
+   "src": "capabilities-php",
+   "line": "ROW: Min. Copper thickness | 35μ"
+  },
+  {
+   "label": "Max Board Size(mm)",
+   "value": "600mm x 1200mm",
+   "src": "capabilities-php",
+   "line": "ROW: Max Board Size(mm) | 600mm x 1200mm"
+  },
+  {
+   "label": "Board Thickness(mm)",
+   "value": "0.20 , 0.4 , 0.6 , 0.8 , 1.00 , 1.6 , 2.4 , 3.2",
+   "src": "capabilities-php",
+   "line": "ROW: Board Thickness(mm) | 0.20 , 0.4 , 0.6 , 0.8 , 1.00 , 1.6 , 2.4 , 3.2"
+  },
+  {
+   "label": "Min Finished Board",
+   "value": "0.20mm",
+   "src": "capabilities-php",
+   "line": "ROW: Min Finished Board | 0.20mm"
+  },
+  {
+   "label": "Base Material",
+   "value": "FR4, High TG and Rogers (on Demand)",
+   "src": "capabilities-php",
+   "line": "ROW: Base Material | FR4, High TG and Rogers (on Demand)"
+  },
+  {
+   "label": "Sr",
+   "value": "Specification",
+   "src": "capabilities-php",
+   "line": "ROW: Sr | Specification |"
+  },
+  {
+   "label": "a)",
+   "value": "Min. finished via hole size | 0.20mm",
+   "src": "capabilities-php",
+   "line": "ROW: a) | Min. finished via hole size | 0.20mm"
+  },
+  {
+   "label": "b)",
+   "value": "Min. finished via pad size | 0.50mm",
+   "src": "capabilities-php",
+   "line": "ROW: b) | Min. finished via pad size | 0.50mm"
+  },
+  {
+   "label": "c)",
+   "value": "Min. annular ring | 0.15mm",
+   "src": "capabilities-php",
+   "line": "ROW: c) | Min. annular ring | 0.15mm"
+  },
+  {
+   "label": "d)",
+   "value": "Drill to drill clearance | 0.20mm",
+   "src": "capabilities-php",
+   "line": "ROW: d) | Drill to drill clearance | 0.20mm"
+  },
+  {
+   "label": "e)",
+   "value": "Min. slot size for PTH slots (Tool size) | 0.70mm",
+   "src": "capabilities-php",
+   "line": "ROW: e) | Min. slot size for PTH slots (Tool size) | 0.70mm"
+  },
+  {
+   "label": "g)",
+   "value": "Min. drill size for plated holes on board edge | 0.80mm",
+   "src": "capabilities-php",
+   "line": "ROW: g) | Min. drill size for plated holes on board edge | 0.80mm"
+  },
+  {
+   "label": "h)",
+   "value": "Min. drill to drill clearance for plated holes on board edge | 0.80mm",
+   "src": "capabilities-php",
+   "line": "ROW: h) | Min. drill to drill clearance for plated holes on board edge | 0.80mm"
+  },
+  {
+   "label": "Sr",
+   "value": "Specification | Availability",
+   "src": "capabilities-php",
+   "line": "ROW: Sr | Specification | Availability"
+  },
+  {
+   "label": "a)",
+   "value": "HAL (Leaded & Lead free) | YES",
+   "src": "capabilities-php",
+   "line": "ROW: a) | HAL (Leaded & Lead free) | YES"
+  },
+  {
+   "label": "b)",
+   "value": "Electrolytic Gold / Nickel | YES",
+   "src": "capabilities-php",
+   "line": "ROW: b) | Electrolytic Gold / Nickel | YES"
+  },
+  {
+   "label": "c)",
+   "value": "Electroless Nickle / Gold | YES",
+   "src": "capabilities-php",
+   "line": "ROW: c) | Electroless Nickle / Gold | YES"
+  },
+  {
+   "label": "d)",
+   "value": "Immersion Silver | YES",
+   "src": "capabilities-php",
+   "line": "ROW: d) | Immersion Silver | YES"
+  },
+  {
+   "label": "e)",
+   "value": "Immersion Tin | YES",
+   "src": "capabilities-php",
+   "line": "ROW: e) | Immersion Tin | YES"
+  },
+  {
+   "label": "f)",
+   "value": "SMOBC with OSP | YES",
+   "src": "capabilities-php",
+   "line": "ROW: f) | SMOBC with OSP | YES"
+  },
+  {
+   "label": "a)",
+   "value": "Mask opening | 0.2 mm",
+   "src": "capabilities-php",
+   "line": "ROW: a) | Mask opening | 0.2 mm"
+  },
+  {
+   "label": "b)",
+   "value": "Min. soldermask web width between pads | 0.2 mm",
+   "src": "capabilities-php",
+   "line": "ROW: b) | Min. soldermask web width between pads | 0.2 mm"
+  },
+  {
+   "label": "e)",
+   "value": "SM to trace clearance | 0.10 mm",
+   "src": "capabilities-php",
+   "line": "ROW: e) | SM to trace clearance | 0.10 mm"
+  },
+  {
+   "label": "f)",
+   "value": "Via fill max drill size | 0.40 mm",
+   "src": "capabilities-php",
+   "line": "ROW: f) | Via fill max drill size | 0.40 mm"
+  },
+  {
+   "label": "g)",
+   "value": "Mask Color availability | Green, Black, White, Blue, Red",
+   "src": "capabilities-php",
+   "line": "ROW: g) | Mask Color availability | Green, Black, White, Blue, Red"
+  },
+  {
+   "label": "Sr",
+   "value": "Specification | Value",
+   "src": "capabilities-php",
+   "line": "ROW: Sr | Specification | Value"
+  },
+  {
+   "label": "a)",
+   "value": "Legend line width | 0.15 mm to 0.20 mm",
+   "src": "capabilities-php",
+   "line": "ROW: a) | Legend line width | 0.15 mm to 0.20 mm"
+  },
+  {
+   "label": "b)",
+   "value": "Min. character height | 1.00 mm",
+   "src": "capabilities-php",
+   "line": "ROW: b) | Min. character height | 1.00 mm"
+  },
+  {
+   "label": "a)",
+   "value": "Angle for v-cut | 30 degree",
+   "src": "capabilities-php",
+   "line": "ROW: a) | Angle for v-cut | 30 degree"
+  },
+  {
+   "label": "b)",
+   "value": "Jump scoring | Yes",
+   "src": "capabilities-php",
+   "line": "ROW: b) | Jump scoring | Yes"
+  },
+  {
+   "label": "a)",
+   "value": "Min. router size | 0.80 mm",
+   "src": "capabilities-php",
+   "line": "ROW: a) | Min. router size | 0.80 mm"
+  },
+  {
+   "label": "a)",
+   "value": "For routing | 0.4 mm",
+   "src": "capabilities-php",
+   "line": "ROW: a) | For routing | 0.4 mm"
+  },
+  {
+   "label": "b)",
+   "value": "For scoring | 0.5 mm",
+   "src": "capabilities-php",
+   "line": "ROW: b) | For scoring | 0.5 mm"
+  },
+  {
+   "label": "c)",
+   "value": "For inner layer | 0.5 mm",
+   "src": "capabilities-php",
+   "line": "ROW: c) | For inner layer | 0.5 mm"
+  },
+  {
+   "label": "a)",
+   "value": "Min. line width | 0.30 mm",
+   "src": "capabilities-php",
+   "line": "ROW: a) | Min. line width | 0.30 mm"
+  },
+  {
+   "label": "b)",
+   "value": "Min. carbon – carbon spacing | 0.25 mm",
+   "src": "capabilities-php",
+   "line": "ROW: b) | Min. carbon – carbon spacing | 0.25 mm"
+  },
+  {
+   "label": "a)",
+   "value": "Minimum width of any Peel-off element | 1.00 mm",
+   "src": "capabilities-php",
+   "line": "ROW: a) | Minimum width of any Peel-off element | 1.00 mm"
+  },
+  {
+   "label": "b)",
+   "value": "Maximum coverable hole ENDSIZE | 4.00 mm",
+   "src": "capabilities-php",
+   "line": "ROW: b) | Maximum coverable hole ENDSIZE | 4.00 mm"
+  },
+  {
+   "label": "PTH Hole Size",
+   "value": "PTH Tolerance | NPTH Hole Size | NPTH Tolerance",
+   "src": "capabilities-php",
+   "line": "ROW: PTH Hole Size | PTH Tolerance | NPTH Hole Size | NPTH Tolerance"
+  },
+  {
+   "label": "0.50-3.50 mm",
+   "value": "+/- 0.075 mm | <3 mm | +/- 0.05 mm",
+   "src": "capabilities-php",
+   "line": "ROW: 0.50-3.50 mm | +/- 0.075 mm | <3 mm | +/- 0.05 mm"
+  },
+  {
+   "label": ">3.50 mm",
+   "value": "+/- 0.10mm | >3 mm | +/- 0.10 mm",
+   "src": "capabilities-php",
+   "line": "ROW: >3.50 mm | +/- 0.10mm | >3 mm | +/- 0.10 mm"
+  },
+  {
+   "label": "PCB Size",
+   "value": "+/- 0.20 mm",
+   "src": "capabilities-php",
+   "line": "ROW: PCB Size | +/- 0.20 mm"
+  },
+  {
+   "label": "PCB Thickness",
+   "value": "+/- 20% (Up to 0.8 mm thickness) +/- 10% (Above 1.0 mm thickness)",
+   "src": "capabilities-php",
+   "line": "ROW: PCB Thickness | +/- 20% (Up to 0.8 mm thickness) +/- 10% (Above 1.0 mm thickness)"
+  },
+  {
+   "label": "Trace Width / Spacing",
+   "value": "+/- 10 %",
+   "src": "capabilities-php",
+   "line": "ROW: Trace Width / Spacing | +/- 10 %"
+  },
+  {
+   "label": "Copper Thickness Inside Hole",
+   "value": ">= 20 um",
+   "src": "capabilities-php",
+   "line": "ROW: Copper Thickness Inside Hole | >= 20 um"
+  },
+  {
+   "label": "Bow & twist tolerance",
+   "value": "+/- 1%",
+   "src": "capabilities-php",
+   "line": "ROW: Bow & twist tolerance | +/- 1%"
+  }
+ ],
+ "statements": [
+  {
+   "text": "We specialize in PCB designing, PCB prototyping, and bulk PCB manufacturing of MC PCBs, Single Layer, and Double Layer PCBs. Our monthly capacity reaches 15,000 sq.m for Single Layer PCBs and 5,000 sq.m for Double Layer PCBs.",
+   "src": "about-php"
+  },
+  {
+   "text": "Our quick PCB manufacturing service, 'Tatkal Sewa,' offers prototype and R&D PCBs in just 12 or 36 hours. Economic delivery options of 3, 4, and 7 working days are also available. For an instant quote, visit www.supremecircuits.in.",
+   "src": "about-php"
+  },
+  {
+   "text": "Multi Layer PCB (up to 12 Layers)",
+   "src": "product-and-service-php"
+  },
+  {
+   "text": "Advanced multi layer PCBs with up to 12 layers, providing superior performance for sophisticated electronic devices.",
+   "src": "product-and-service-php"
+  },
+  {
+   "text": "Metalcore PCB (1w/m * to 9w/m)",
+   "src": "product-and-service-php"
+  },
+  {
+   "text": "Durable metalcore PCBs ranging from 1w/m to 9w/m, ideal for high-power applications & better heat dissipation.",
+   "src": "product-and-service-php"
+  },
+  {
+   "text": "Multi Layer PCB (4/6 Layers)",
+   "src": "product-and-service-php"
+  },
+  {
+   "text": "- Utilizes 7 mil film by Laser Plotter",
+   "src": "product-and-service-php"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "ISO 9001:2015 & 14001:2004 Certified",
+   "src": "home"
+  }
+ ]
+}

@@ -1,0 +1,1844 @@
+{
+ "rows": [
+  {
+   "label": "SMD Comp.package",
+   "value": "Extra qty (1 to 50 qty) | Extra qty (51 to 100 qty) | Extra qty (101 to 1000 qty) | Extra qty (1001 to 2000 qty) | Extra qty (2001 to 5000 or above qty)",
+   "src": "components-packaging-guideline",
+   "line": "ROW: SMD Comp.package | Extra qty (1 to 50 qty) | Extra qty (51 to 100 qty) | Extra qty (101 to 1000 qty) | Extra qty (1001 to 2000 qty) | Extra qty (2001 to 5000 or above qty)"
+  },
+  {
+   "label": "Manufacturer Part Nr.",
+   "value": "RMCF0603JT39K0",
+   "src": "components-packaging-guideline",
+   "line": "ROW: Manufacturer Part Nr. | RMCF0603JT39K0"
+  },
+  {
+   "label": "Quantity Required",
+   "value": "200",
+   "src": "components-packaging-guideline",
+   "line": "ROW: Quantity Required | 200"
+  },
+  {
+   "label": "Quantity Sent",
+   "value": "250",
+   "src": "components-packaging-guideline",
+   "line": "ROW: Quantity Sent | 250"
+  },
+  {
+   "label": "Designator",
+   "value": "R15, R16, R17, R18",
+   "src": "components-packaging-guideline",
+   "line": "ROW: Designator | R15, R16, R17, R18"
+  },
+  {
+   "label": "Description / Value",
+   "value": "RES 39K OHM 1/10W 5% 0603 SMD",
+   "src": "components-packaging-guideline",
+   "line": "ROW: Description / Value | RES 39K OHM 1/10W 5% 0603 SMD"
+  },
+  {
+   "label": "Order Nr.",
+   "value": "Box Nr. | Total Nr. of Boxes",
+   "src": "components-packaging-guideline",
+   "line": "ROW: Order Nr. | Box Nr. | Total Nr. of Boxes"
+  },
+  {
+   "label": "614151-A",
+   "value": "1 | 5",
+   "src": "components-packaging-guideline",
+   "line": "ROW: 614151-A | 1 | 5"
+  },
+  {
+   "label": "Category",
+   "value": "Dimensions",
+   "src": "design-guideline-pcba",
+   "line": "ROW: Category | Dimensions"
+  },
+  {
+   "label": "Smallest Package for Passive Components",
+   "value": "01005, 0201, 0402",
+   "src": "design-guideline-pcba",
+   "line": "ROW: Smallest Package for Passive Components | 01005, 0201, 0402"
+  },
+  {
+   "label": "BGA",
+   "value": "1. 0.65 mm Pitch for QFN 2. Maximum 0.4 mm Pitch for QFP",
+   "src": "design-guideline-pcba",
+   "line": "ROW: BGA | 1. 0.65 mm Pitch for QFN 2. Maximum 0.4 mm Pitch for QFP"
+  },
+  {
+   "label": "Maximum Component Package Size for Soldering",
+   "value": "56 x 56 x 15 mm",
+   "src": "design-guideline-pcba",
+   "line": "ROW: Maximum Component Package Size for Soldering | 56 x 56 x 15 mm"
+  },
+  {
+   "label": "Minimum Board Size",
+   "value": "90 mm x 50 mm (Smaller sizes will be panelized)",
+   "src": "design-guideline-pcba",
+   "line": "ROW: Minimum Board Size | 90 mm x 50 mm (Smaller sizes will be panelized)"
+  },
+  {
+   "label": "Maximum Board Size",
+   "value": "500 mm x 300 mm (Standard Components) 150 mm x 150 mm (for components pitch less than or equal to 0.5 mm BGA/QFP/QFN)",
+   "src": "design-guideline-pcba",
+   "line": "ROW: Maximum Board Size | 500 mm x 300 mm (Standard Components) 150 mm x 150 mm (for components pitch less than or equal to 0.5 mm BGA/QFP/QFN)"
+  },
+  {
+   "label": "Board Thickness",
+   "value": "0.5 mm to 1.00 mm (Board size up to 150 mm x 150 mm can be accommodated) (For thinner boards, confirm the panel requirements with the assembly team.)",
+   "src": "design-guideline-pcba",
+   "line": "ROW: Board Thickness | 0.5 mm to 1.00 mm (Board size up to 150 mm x 150 mm can be accommodated) (For thinner boards, confirm the panel requirements with the assembly team.)"
+  },
+  {
+   "label": "Maximum Board Thickness",
+   "value": "3.2 mm",
+   "src": "design-guideline-pcba",
+   "line": "ROW: Maximum Board Thickness | 3.2 mm"
+  },
+  {
+   "label": "The Shape of the PCB",
+   "value": "Rectangular, Circular, and Idiosyncratic Shapes (All shapes other than rectangular ones will require panelized boards in an array and panel borders on at least two longer sides.)",
+   "src": "design-guideline-pcba",
+   "line": "ROW: The Shape of the PCB | Rectangular, Circular, and Idiosyncratic Shapes (All shapes other than rectangular ones will require panelized boards in an array and panel borders on at least two longer sides.)"
+  },
+  {
+   "label": "Bank Name",
+   "value": "HDFC Bank Ltd",
+   "src": "general-faqs",
+   "line": "ROW: Bank Name | HDFC Bank Ltd"
+  },
+  {
+   "label": "SWIFT code",
+   "value": "HDFCINBB",
+   "src": "general-faqs",
+   "line": "ROW: SWIFT code | HDFCINBB"
+  },
+  {
+   "label": "Account Type",
+   "value": "Current Account",
+   "src": "general-faqs",
+   "line": "ROW: Account Type | Current Account"
+  },
+  {
+   "label": "The legal name of the company",
+   "value": "CIRCUIT SYSTEMS (INDIA) PRIVATE LIMITED",
+   "src": "general-faqs",
+   "line": "ROW: The legal name of the company | CIRCUIT SYSTEMS (INDIA) PRIVATE LIMITED"
+  },
+  {
+   "label": "GST Provisional ID Number",
+   "value": "24AAACC7706J1ZS",
+   "src": "general-faqs",
+   "line": "ROW: GST Provisional ID Number | 24AAACC7706J1ZS"
+  },
+  {
+   "label": "Location",
+   "value": "Gandhinagar, Gujarat: 382016",
+   "src": "general-faqs",
+   "line": "ROW: Location | Gandhinagar, Gujarat: 382016"
+  },
+  {
+   "label": "Refunds follow the original payment method",
+   "value": "Stripe (no charges) or HDFC Swift transfer (₹2500 or $0.20 per USD, whichever is higher).",
+   "src": "general-faqs",
+   "line": "Refunds follow the original payment method: Stripe (no charges) or HDFC Swift transfer (₹2500 or $0.20 per USD, whichever is higher)."
+  },
+  {
+   "label": "We offer two key benefits",
+   "value": "no minimum order quantity and low prices on all our services.",
+   "src": "general-faqs",
+   "line": "We offer two key benefits – no minimum order quantity and low prices on all our services."
+  },
+  {
+   "label": "PCB edge",
+   "value": "0.25 mm (routing), 0.45 mm (scoring)",
+   "src": "page-design-guideline",
+   "line": "PCB edge: 0.25 mm (routing), 0.45 mm (scoring)"
+  },
+  {
+   "label": "Exposed copper",
+   "value": "0.10 mm",
+   "src": "page-design-guideline",
+   "line": "Exposed copper: 0.10 mm"
+  },
+  {
+   "label": "Holes and cutouts",
+   "value": "0.10 mm",
+   "src": "page-design-guideline",
+   "line": "Holes and cutouts: 0.10 mm"
+  },
+  {
+   "label": "Minimum carbon line width",
+   "value": "0.30 mm (12 mils)",
+   "src": "page-design-guideline",
+   "line": "Minimum carbon line width: 0.30 mm (12 mils)"
+  },
+  {
+   "label": "Minimum carbon to carbon spacing",
+   "value": "0.254 mm (10 mils)",
+   "src": "page-design-guideline",
+   "line": "Minimum carbon to carbon spacing: 0.254 mm (10 mils)"
+  },
+  {
+   "label": "Minimum width of any Peel-off element (P)",
+   "value": "0.500 mm (20 mils)",
+   "src": "page-design-guideline",
+   "line": "Minimum width of any Peel-off element (P): 0.500 mm (20 mils)"
+  },
+  {
+   "label": "Maximum coverable hole ENDSIZE (H)",
+   "value": "6.00 mm (0.236 inches)",
+   "src": "page-design-guideline",
+   "line": "Maximum coverable hole ENDSIZE (H): 6.00 mm (0.236 inches)"
+  },
+  {
+   "label": "Minimum overlap on copper pattern (V)",
+   "value": "0.254 mm (10 mils)",
+   "src": "page-design-guideline",
+   "line": "Minimum overlap on copper pattern (V): 0.254 mm (10 mils)"
+  },
+  {
+   "label": "Minimum clearance to free copper (W)",
+   "value": "0.254 mm (10 mils)",
+   "src": "page-design-guideline",
+   "line": "Minimum clearance to free copper (W): 0.254 mm (10 mils)"
+  },
+  {
+   "label": "Minimum distance from PCB outline",
+   "value": "0.500 mm (20 mils)",
+   "src": "page-design-guideline",
+   "line": "Minimum distance from PCB outline: 0.500 mm (20 mils)"
+  },
+  {
+   "label": "Tolerance on position",
+   "value": "+/-0.300 mm (12 mils)",
+   "src": "page-design-guideline",
+   "line": "Tolerance on position: +/-0.300 mm (12 mils)"
+  },
+  {
+   "label": "Quantity",
+   "value": "PCB Fabrication LT | PCB Assembly LT | PCB Fabrication(Flex) | PCB Assembly",
+   "src": "page-flexpcb",
+   "line": "ROW: Quantity | PCB Fabrication LT | PCB Assembly LT | PCB Fabrication(Flex) | PCB Assembly"
+  },
+  {
+   "label": "15 Working Days 15 Working Days 20 Working Days 25 Working Days",
+   "value": "Unit Price Order Price",
+   "src": "page-flexpcb",
+   "line": "ROW: | 15 Working Days 15 Working Days 20 Working Days 25 Working Days | Unit Price Order Price"
+  },
+  {
+   "label": "Quantity",
+   "value": "PCB Fabrication LT | PCB Assembly LT | PCB Fabrication | PCB Assembly",
+   "src": "page-pcb-fabrication",
+   "line": "ROW: Quantity | PCB Fabrication LT | PCB Assembly LT | PCB Fabrication | PCB Assembly"
+  },
+  {
+   "label": "Image i Image",
+   "value": "MPN i MPN | Description i Description | Media i Media | Value i Value | Action",
+   "src": "page-pcb-fabrication",
+   "line": "ROW: Image i Image | MPN i MPN | Description i Description | Media i Media | Value i Value | Action"
+  },
+  {
+   "label": "Signal Integrity, EMC & EMI Compliant designs",
+   "value": "LVDS,RVDS",
+   "src": "page-pcb-layout",
+   "line": "ROW: Signal Integrity, EMC & EMI Compliant designs | LVDS,RVDS"
+  },
+  {
+   "label": "PCBs with Controlled impedance requirements",
+   "value": "HDMI, DVI, Composite Video",
+   "src": "page-pcb-layout",
+   "line": "ROW: PCBs with Controlled impedance requirements | HDMI, DVI, Composite Video"
+  },
+  {
+   "label": "PCBs for mechanical constrained designs",
+   "value": "Bluetooth",
+   "src": "page-pcb-layout",
+   "line": "ROW: PCBs for mechanical constrained designs | Bluetooth"
+  },
+  {
+   "label": "HDI designs with blind & buried vias",
+   "value": "Designs with FPGA & ASIC",
+   "src": "page-pcb-layout",
+   "line": "ROW: HDI designs with blind & buried vias | Designs with FPGA & ASIC"
+  },
+  {
+   "label": "Types of PCB Assembly",
+   "value": "Surface Mount (SMT), Through-Hole (THT), Mixed Technology (SMT / Through-Hole) Single or double-sided placement",
+   "src": "pcbassembly",
+   "line": "ROW: Types of PCB Assembly | Surface Mount (SMT), Through-Hole (THT), Mixed Technology (SMT / Through-Hole) Single or double-sided placement"
+  },
+  {
+   "label": "Types of Solder",
+   "value": "Leaded Lead-free (RoHS Compliant)",
+   "src": "pcbassembly",
+   "line": "ROW: Types of Solder | Leaded Lead-free (RoHS Compliant)"
+  },
+  {
+   "label": "Minimum Order",
+   "value": "No minimum quantity",
+   "src": "pcbassembly",
+   "line": "ROW: Minimum Order | No minimum quantity"
+  },
+  {
+   "label": "Component Types",
+   "value": "Passive Components, as small as 01005, 0201, 0402 Fine Pitch Parts (QFN, QFP) Small Chip Packages, 01005 Max. Size: 56 X 56 X 15 mm",
+   "src": "pcbassembly",
+   "line": "ROW: Component Types | Passive Components, as small as 01005, 0201, 0402 Fine Pitch Parts (QFN, QFP) Small Chip Packages, 01005 Max. Size: 56 X 56 X 15 mm"
+  },
+  {
+   "label": "Component Package",
+   "value": "Reels Cut Tape (must be continuous and 12 inches or longer) Tube & Tray Max Customer Panel Size – 270 mm x 370 mm",
+   "src": "pcbassembly",
+   "line": "ROW: Component Package | Reels Cut Tape (must be continuous and 12 inches or longer) Tube & Tray Max Customer Panel Size – 270 mm x 370 mm"
+  },
+  {
+   "label": "Board Dimension",
+   "value": "Min Board Size: 50mm x 50mm Min. Board Thickness: 0.4 mm Max. Board Thickness: 3.20 mm",
+   "src": "pcbassembly",
+   "line": "ROW: Board Dimension | Min Board Size: 50mm x 50mm Min. Board Thickness: 0.4 mm Max. Board Thickness: 3.20 mm"
+  },
+  {
+   "label": "Board Shape",
+   "value": "Rectangular, Circular and other Custom Shapes. (For shapes other than rectangle, we will panelize the boards in an array, and add panel border on at least two of the longer sides.)",
+   "src": "pcbassembly",
+   "line": "ROW: Board Shape | Rectangular, Circular and other Custom Shapes. (For shapes other than rectangle, we will panelize the boards in an array, and add panel border on at least two of the longer sides.)"
+  },
+  {
+   "label": "Board Type",
+   "value": "We work only with Rigid Boards.",
+   "src": "pcbassembly",
+   "line": "ROW: Board Type | We work only with Rigid Boards."
+  },
+  {
+   "label": "Inspection",
+   "value": "AOI and X-ray Inspection",
+   "src": "pcbassembly",
+   "line": "ROW: Inspection | AOI and X-ray Inspection"
+  },
+  {
+   "label": "Supported File Formats",
+   "value": "BOM: .xls, .csv, .xlsx Gerber (RS-274X) Centroid (XY, Pick-& -Place)",
+   "src": "pcbassembly",
+   "line": "ROW: Supported File Formats | BOM: .xls, .csv, .xlsx Gerber (RS-274X) Centroid (XY, Pick-& -Place)"
+  },
+  {
+   "label": "Quantity",
+   "value": "Reference | Value | Part Type | PCB Footprint | Manufacturer Part No | Manfacturer Name",
+   "src": "pcbcomponentsourcing",
+   "line": "ROW: Quantity | Reference | Value | Part Type | PCB Footprint | Manufacturer Part No | Manfacturer Name |"
+  },
+  {
+   "label": "Layers",
+   "value": "Single-Sided, Double-Sided, 4 Layers, 6 Layers up to 24",
+   "src": "pcbmanufacturing",
+   "line": "ROW: Layers | Single-Sided, Double-Sided, 4 Layers, 6 Layers up to 24"
+  },
+  {
+   "label": "Quantity",
+   "value": "No restriction (Minimum Order Quantity : 1)",
+   "src": "pcbmanufacturing",
+   "line": "ROW: Quantity | No restriction (Minimum Order Quantity : 1)"
+  },
+  {
+   "label": "Delivery",
+   "value": "Starting from 3 working days",
+   "src": "pcbmanufacturing",
+   "line": "ROW: Delivery | Starting from 3 working days"
+  },
+  {
+   "label": "Material",
+   "value": "FR4-135 Tg, FR4-150 Tg, FR4-170 Tg, RT-Duroid, Flexible, RF-Rogers, RF-ISOLA-ITERA, Metal core",
+   "src": "pcbmanufacturing",
+   "line": "ROW: Material | FR4-135 Tg, FR4-150 Tg, FR4-170 Tg, RT-Duroid, Flexible, RF-Rogers, RF-ISOLA-ITERA, Metal core"
+  },
+  {
+   "label": "PCB Thickness",
+   "value": "0.5 mm to 3.2 mm",
+   "src": "pcbmanufacturing",
+   "line": "ROW: PCB Thickness | 0.5 mm to 3.2 mm"
+  },
+  {
+   "label": "Inner Cu. Thickness",
+   "value": "17.5 micron to 70 micron",
+   "src": "pcbmanufacturing",
+   "line": "ROW: Inner Cu. Thickness | 17.5 micron to 70 micron"
+  },
+  {
+   "label": "Finished Cu. Thickness",
+   "value": "17.5 micron to 90 micron",
+   "src": "pcbmanufacturing",
+   "line": "ROW: Finished Cu. Thickness | 17.5 micron to 90 micron"
+  },
+  {
+   "label": "Surface Finish",
+   "value": "HASL (Lead free & PB/Sn both), Electrolytic Gold, Electroless Nickle / Gold Immersion, Silver Immersion, Immersion Tin",
+   "src": "pcbmanufacturing",
+   "line": "ROW: Surface Finish | HASL (Lead free & PB/Sn both), Electrolytic Gold, Electroless Nickle / Gold Immersion, Silver Immersion, Immersion Tin"
+  },
+  {
+   "label": "Solder Mask",
+   "value": "Green, Blue, Red, Black, White, Purple, Yellow, Orange",
+   "src": "pcbmanufacturing",
+   "line": "ROW: Solder Mask | Green, Blue, Red, Black, White, Purple, Yellow, Orange"
+  },
+  {
+   "label": "Legend",
+   "value": "White and Black",
+   "src": "pcbmanufacturing",
+   "line": "ROW: Legend | White and Black"
+  },
+  {
+   "label": "ET (Electrical Test)",
+   "value": "Yes",
+   "src": "pcbmanufacturing",
+   "line": "ROW: ET (Electrical Test) | Yes"
+  },
+  {
+   "label": "Layer Stack Up",
+   "value": "Any",
+   "src": "pcbmanufacturing",
+   "line": "ROW: Layer Stack Up | Any"
+  },
+  {
+   "label": "Customer Data Verification",
+   "value": "Yes",
+   "src": "pcbmanufacturing",
+   "line": "ROW: Customer Data Verification | Yes"
+  },
+  {
+   "label": "Controlled Impedance",
+   "value": "Available",
+   "src": "pcbmanufacturing",
+   "line": "ROW: Controlled Impedance | Available"
+  },
+  {
+   "label": "Blind- Buried Vias",
+   "value": "Available",
+   "src": "pcbmanufacturing",
+   "line": "ROW: Blind- Buried Vias | Available"
+  },
+  {
+   "label": "Gold Tabs",
+   "value": "Available",
+   "src": "pcbmanufacturing",
+   "line": "ROW: Gold Tabs | Available"
+  },
+  {
+   "label": "Carbon Contacts",
+   "value": "Available",
+   "src": "pcbmanufacturing",
+   "line": "ROW: Carbon Contacts | Available"
+  },
+  {
+   "label": "Peel able Mask",
+   "value": "Available",
+   "src": "pcbmanufacturing",
+   "line": "ROW: Peel able Mask | Available"
+  },
+  {
+   "label": "Edge Plating",
+   "value": "Available",
+   "src": "pcbmanufacturing",
+   "line": "ROW: Edge Plating | Available"
+  },
+  {
+   "label": "Bevelling",
+   "value": "Available",
+   "src": "pcbmanufacturing",
+   "line": "ROW: Bevelling | Available"
+  },
+  {
+   "label": "Serialization of PCBs",
+   "value": "Available",
+   "src": "pcbmanufacturing",
+   "line": "ROW: Serialization of PCBs | Available"
+  },
+  {
+   "label": "Countersunk",
+   "value": "Available",
+   "src": "pcbmanufacturing",
+   "line": "ROW: Countersunk | Available"
+  },
+  {
+   "label": "Laminate type",
+   "value": "Thickness (mm) | Base copper (oz)",
+   "src": "rogers-laminate-data-sheet",
+   "line": "ROW: Laminate type | Thickness (mm) | Base copper (oz) |"
+  },
+  {
+   "label": "RO4003C",
+   "value": "0.2 | 1/1 | 610 | 460",
+   "src": "rogers-laminate-data-sheet",
+   "line": "ROW: RO4003C | 0.2 | 1/1 | 610 | 460"
+  },
+  {
+   "label": "RO4003C",
+   "value": "0.3 | 1/1 | 610 | 460",
+   "src": "rogers-laminate-data-sheet",
+   "line": "ROW: RO4003C | 0.3 | 1/1 | 610 | 460"
+  },
+  {
+   "label": "RO4003C",
+   "value": "0.41 | 1/1 | 610 | 460",
+   "src": "rogers-laminate-data-sheet",
+   "line": "ROW: RO4003C | 0.41 | 1/1 | 610 | 460"
+  },
+  {
+   "label": "RO4003C",
+   "value": "0.78 | 1/1 | 610 | 460",
+   "src": "rogers-laminate-data-sheet",
+   "line": "ROW: RO4003C | 0.78 | 1/1 | 610 | 460"
+  },
+  {
+   "label": "RO4350B",
+   "value": "0.17 | 1/1 | 610 | 460",
+   "src": "rogers-laminate-data-sheet",
+   "line": "ROW: RO4350B | 0.17 | 1/1 | 610 | 460"
+  },
+  {
+   "label": "RO4350B",
+   "value": "0.25 | 1/1 | 610 | 460",
+   "src": "rogers-laminate-data-sheet",
+   "line": "ROW: RO4350B | 0.25 | 1/1 | 610 | 460"
+  },
+  {
+   "label": "RO4350B",
+   "value": "0.33 | 1/1 | 610 | 460",
+   "src": "rogers-laminate-data-sheet",
+   "line": "ROW: RO4350B | 0.33 | 1/1 | 610 | 460"
+  },
+  {
+   "label": "RO4350B",
+   "value": "0.42 | 1/1 | 610 | 460",
+   "src": "rogers-laminate-data-sheet",
+   "line": "ROW: RO4350B | 0.42 | 1/1 | 610 | 460"
+  },
+  {
+   "label": "RO4350B",
+   "value": "0.51 | 1/1 | 610 | 460",
+   "src": "rogers-laminate-data-sheet",
+   "line": "ROW: RO4350B | 0.51 | 1/1 | 610 | 460"
+  },
+  {
+   "label": "RO4350B",
+   "value": "0.76 | 1/1 | 610 | 460",
+   "src": "rogers-laminate-data-sheet",
+   "line": "ROW: RO4350B | 0.76 | 1/1 | 610 | 460"
+  },
+  {
+   "label": "RO4534",
+   "value": "0.81 | 1/1 | 460 | 305",
+   "src": "rogers-laminate-data-sheet",
+   "line": "ROW: RO4534 | 0.81 | 1/1 | 460 | 305"
+  },
+  {
+   "label": "RO3003",
+   "value": "0.76 | 1/1 | 460 | 305",
+   "src": "rogers-laminate-data-sheet",
+   "line": "ROW: RO3003 | 0.76 | 1/1 | 460 | 305"
+  },
+  {
+   "label": "RT5880",
+   "value": "0.51 | H/H | 610 | 460",
+   "src": "rogers-laminate-data-sheet",
+   "line": "ROW: RT5880 | 0.51 | H/H | 610 | 460"
+  },
+  {
+   "label": "RT5880",
+   "value": "0.51 | 1/1 | 610 | 460",
+   "src": "rogers-laminate-data-sheet",
+   "line": "ROW: RT5880 | 0.51 | 1/1 | 610 | 460"
+  },
+  {
+   "label": "RT5880",
+   "value": "0.78 | H/H | 610 | 460",
+   "src": "rogers-laminate-data-sheet",
+   "line": "ROW: RT5880 | 0.78 | H/H | 610 | 460"
+  },
+  {
+   "label": "RT5880",
+   "value": "0.78 | H/H | 460 | 305",
+   "src": "rogers-laminate-data-sheet",
+   "line": "ROW: RT5880 | 0.78 | H/H | 460 | 305"
+  },
+  {
+   "label": "RT5880",
+   "value": "0.78 | 1/1 | 610 | 460",
+   "src": "rogers-laminate-data-sheet",
+   "line": "ROW: RT5880 | 0.78 | 1/1 | 610 | 460"
+  },
+  {
+   "label": "RT5880",
+   "value": "1.58 | 1/1 | 460 | 305",
+   "src": "rogers-laminate-data-sheet",
+   "line": "ROW: RT5880 | 1.58 | 1/1 | 460 | 305"
+  },
+  {
+   "label": "RT5880",
+   "value": "3.18 | 1/1 | 460 | 305",
+   "src": "rogers-laminate-data-sheet",
+   "line": "ROW: RT5880 | 3.18 | 1/1 | 460 | 305"
+  },
+  {
+   "label": "RT5880",
+   "value": "3.18 | 1/1 | 610 | 460",
+   "src": "rogers-laminate-data-sheet",
+   "line": "ROW: RT5880 | 3.18 | 1/1 | 610 | 460"
+  },
+  {
+   "label": "RT6002",
+   "value": "0.51 | 1/1 | 460 | 305",
+   "src": "rogers-laminate-data-sheet",
+   "line": "ROW: RT6002 | 0.51 | 1/1 | 460 | 305"
+  },
+  {
+   "label": "RT6002",
+   "value": "0.76 | 1/1 | 610 | 460",
+   "src": "rogers-laminate-data-sheet",
+   "line": "ROW: RT6002 | 0.76 | 1/1 | 610 | 460"
+  },
+  {
+   "label": "RO4450F",
+   "value": "0.7 | 610 | 460",
+   "src": "rogers-laminate-data-sheet",
+   "line": "ROW: RO4450F | 0.7 | | 610 | 460"
+  },
+  {
+   "label": "Framed PCB Stencil Area",
+   "value": "Maximum area that can be used",
+   "src": "technology-pcb-stencil-capabilities",
+   "line": "ROW: Framed PCB Stencil Area | Maximum area that can be used"
+  },
+  {
+   "label": "29*29 inch",
+   "value": "475*475mm",
+   "src": "technology-pcb-stencil-capabilities",
+   "line": "ROW: 29*29 inch | 475*475mm"
+  },
+  {
+   "label": "25*25 inch",
+   "value": "460*460mm",
+   "src": "technology-pcb-stencil-capabilities",
+   "line": "ROW: 25*25 inch | 460*460mm"
+  },
+  {
+   "label": "23*23 inch",
+   "value": "370*370mm",
+   "src": "technology-pcb-stencil-capabilities",
+   "line": "ROW: 23*23 inch | 370*370mm"
+  },
+  {
+   "label": "22*22 inch",
+   "value": "350*350mm",
+   "src": "technology-pcb-stencil-capabilities",
+   "line": "ROW: 22*22 inch | 350*350mm"
+  },
+  {
+   "label": "20*20 inch",
+   "value": "300*300mm",
+   "src": "technology-pcb-stencil-capabilities",
+   "line": "ROW: 20*20 inch | 300*300mm"
+  },
+  {
+   "label": "Frame width",
+   "value": "The Frame width we offer is 39mm +- 1mm",
+   "src": "technology-pcb-stencil-capabilities",
+   "line": "ROW: Frame width | The Frame width we offer is 39mm +- 1mm"
+  },
+  {
+   "label": "Maximum No. of Layers",
+   "value": "2",
+   "src": "technology-technical-capabilities-flexible-pcb",
+   "line": "ROW: Maximum No. of Layers | 2"
+  },
+  {
+   "label": "Board Type",
+   "value": "Single PCB / Customer panel",
+   "src": "technology-technical-capabilities-flexible-pcb",
+   "line": "ROW: Board Type | Single PCB / Customer panel"
+  },
+  {
+   "label": "Maximum Board Size (L x W)",
+   "value": "260 x 415",
+   "src": "technology-technical-capabilities-flexible-pcb",
+   "line": "ROW: Maximum Board Size (L x W) | 260 x 415"
+  },
+  {
+   "label": "Maximum FPC Thickness",
+   "value": "0.18",
+   "src": "technology-technical-capabilities-flexible-pcb",
+   "line": "ROW: Maximum FPC Thickness | 0.18"
+  },
+  {
+   "label": "Minimum FPC Thickness",
+   "value": "0.06",
+   "src": "technology-technical-capabilities-flexible-pcb",
+   "line": "ROW: Minimum FPC Thickness | 0.06"
+  },
+  {
+   "label": "Base Material",
+   "value": "Polyimide",
+   "src": "technology-technical-capabilities-flexible-pcb",
+   "line": "ROW: Base Material | Polyimide"
+  },
+  {
+   "label": "*Max Cu Wt.",
+   "value": "35",
+   "src": "technology-technical-capabilities-flexible-pcb",
+   "line": "ROW: *Max Cu Wt. | 35"
+  },
+  {
+   "label": "*Min Cu Wt.",
+   "value": "12",
+   "src": "technology-technical-capabilities-flexible-pcb",
+   "line": "ROW: *Min Cu Wt. | 12"
+  },
+  {
+   "label": "Minimum Track Width",
+   "value": "0.10",
+   "src": "technology-technical-capabilities-flexible-pcb",
+   "line": "ROW: Minimum Track Width | 0.10"
+  },
+  {
+   "label": "Minimum Spacing",
+   "value": "0.10",
+   "src": "technology-technical-capabilities-flexible-pcb",
+   "line": "ROW: Minimum Spacing | 0.10"
+  },
+  {
+   "label": "Minimum Finished Via Hole Size (End Dia)",
+   "value": "0.10",
+   "src": "technology-technical-capabilities-flexible-pcb",
+   "line": "ROW: Minimum Finished Via Hole Size (End Dia) | 0.10"
+  },
+  {
+   "label": "Minimum Finished Via Pad Size",
+   "value": "0.40",
+   "src": "technology-technical-capabilities-flexible-pcb",
+   "line": "ROW: Minimum Finished Via Pad Size | 0.40"
+  },
+  {
+   "label": "Minimum Annular Ring",
+   "value": "0.10",
+   "src": "technology-technical-capabilities-flexible-pcb",
+   "line": "ROW: Minimum Annular Ring | 0.10"
+  },
+  {
+   "label": "Drill to Drill Clearance",
+   "value": "0.15",
+   "src": "technology-technical-capabilities-flexible-pcb",
+   "line": "ROW: Drill to Drill Clearance | 0.15"
+  },
+  {
+   "label": "Minimum Slot Size for PTH Slots (Tool Size)",
+   "value": "0.50",
+   "src": "technology-technical-capabilities-flexible-pcb",
+   "line": "ROW: Minimum Slot Size for PTH Slots (Tool Size) | 0.50"
+  },
+  {
+   "label": "Minimum Slot Size for NPTH Slots (Tool Size)",
+   "value": "0.50",
+   "src": "technology-technical-capabilities-flexible-pcb",
+   "line": "ROW: Minimum Slot Size for NPTH Slots (Tool Size) | 0.50"
+  },
+  {
+   "label": "Counter Sunk (NPTH)",
+   "value": "6.00/6.50/7.00/7.50 tool diameter",
+   "src": "technology-technical-capabilities-flexible-pcb",
+   "line": "ROW: Counter Sunk (NPTH) | 6.00/6.50/7.00/7.50 tool diameter"
+  },
+  {
+   "label": "PTH Hole Size < 3.5",
+   "value": "NPTH Hole Size > 3.0 | NPTH Hole Size < 3.0 | PTH Hole Size > 3.5",
+   "src": "technology-technical-capabilities-flexible-pcb",
+   "line": "ROW: PTH Hole Size < 3.5 | NPTH Hole Size > 3.0 | NPTH Hole Size < 3.0 | PTH Hole Size > 3.5"
+  },
+  {
+   "label": "Electrolytic Gold (Gold Tabs)",
+   "value": "Yes | Nickle : 3 to 5 Gold : 0.3 to 0.50",
+   "src": "technology-technical-capabilities-flexible-pcb",
+   "line": "ROW: Electrolytic Gold (Gold Tabs) | Yes | Nickle : 3 to 5 Gold : 0.3 to 0.50"
+  },
+  {
+   "label": "Electroless Nickle / Gold",
+   "value": "Yes | Nickle : 3 to 5 Gold : 0.05 to 0.075",
+   "src": "technology-technical-capabilities-flexible-pcb",
+   "line": "ROW: Electroless Nickle / Gold | Yes | Nickle : 3 to 5 Gold : 0.05 to 0.075"
+  },
+  {
+   "label": "Immersion Tin",
+   "value": "Yes",
+   "src": "technology-technical-capabilities-flexible-pcb",
+   "line": "ROW: Immersion Tin | Yes |"
+  },
+  {
+   "label": "Controlled Impedance Measurement",
+   "value": "Yes- (25 to 120) | As per requirement",
+   "src": "technology-technical-capabilities-flexible-pcb",
+   "line": "ROW: Controlled Impedance Measurement | Yes- (25 to 120) | As per requirement"
+  },
+  {
+   "label": "PCB Thickness Tolerance",
+   "value": "0.05",
+   "src": "technology-technical-capabilities-flexible-pcb",
+   "line": "ROW: PCB Thickness Tolerance | 0.05"
+  },
+  {
+   "label": "Coverlay",
+   "value": "Yellow coverlay - Without / Top / Bottom / Both sides",
+   "src": "technology-technical-capabilities-flexible-pcb",
+   "line": "ROW: Coverlay | Yellow coverlay - Without / Top / Bottom / Both sides"
+  },
+  {
+   "label": "Legend",
+   "value": "White",
+   "src": "technology-technical-capabilities-flexible-pcb",
+   "line": "ROW: Legend | White"
+  },
+  {
+   "label": "Legend Line Width",
+   "value": "0.10",
+   "src": "technology-technical-capabilities-flexible-pcb",
+   "line": "ROW: Legend Line Width | 0.10"
+  },
+  {
+   "label": "Minimum Character Height",
+   "value": "1.00",
+   "src": "technology-technical-capabilities-flexible-pcb",
+   "line": "ROW: Minimum Character Height | 1.00"
+  },
+  {
+   "label": "For Outer Layers",
+   "value": "0.20",
+   "src": "technology-technical-capabilities-flexible-pcb",
+   "line": "ROW: For Outer Layers | 0.20"
+  },
+  {
+   "label": "Minimum Router Size",
+   "value": "0.50",
+   "src": "technology-technical-capabilities-flexible-pcb",
+   "line": "ROW: Minimum Router Size | 0.50"
+  },
+  {
+   "label": "Scoring",
+   "value": "Not possible",
+   "src": "technology-technical-capabilities-flexible-pcb",
+   "line": "ROW: Scoring | Not possible"
+  },
+  {
+   "label": "Minimum Line Width",
+   "value": "0.30",
+   "src": "technology-technical-capabilities-flexible-pcb",
+   "line": "ROW: Minimum Line Width | 0.30"
+  },
+  {
+   "label": "Minimum Carbon – Carbon Spacing",
+   "value": "0.25",
+   "src": "technology-technical-capabilities-flexible-pcb",
+   "line": "ROW: Minimum Carbon – Carbon Spacing | 0.25"
+  },
+  {
+   "label": "Minimum Width of any Peel-off Element",
+   "value": "0.50",
+   "src": "technology-technical-capabilities-flexible-pcb",
+   "line": "ROW: Minimum Width of any Peel-off Element | 0.50"
+  },
+  {
+   "label": "Maximum Coverable Hole End Size",
+   "value": "6.00",
+   "src": "technology-technical-capabilities-flexible-pcb",
+   "line": "ROW: Maximum Coverable Hole End Size | 6.00"
+  },
+  {
+   "label": "Minimum Overlap on Copper Pattern",
+   "value": "0.254",
+   "src": "technology-technical-capabilities-flexible-pcb",
+   "line": "ROW: Minimum Overlap on Copper Pattern | 0.254"
+  },
+  {
+   "label": "Minimum Clearance to Free Copper",
+   "value": "0.254",
+   "src": "technology-technical-capabilities-flexible-pcb",
+   "line": "ROW: Minimum Clearance to Free Copper | 0.254"
+  },
+  {
+   "label": "Minimum Distance from PCB Outline",
+   "value": "0.50",
+   "src": "technology-technical-capabilities-flexible-pcb",
+   "line": "ROW: Minimum Distance from PCB Outline | 0.50"
+  },
+  {
+   "label": "Serialization",
+   "value": "Yes for single pcb",
+   "src": "technology-technical-capabilities-flexible-pcb",
+   "line": "ROW: Serialization | Yes for single pcb"
+  },
+  {
+   "label": "Hatch Pattern",
+   "value": "Track width : 0.15, Track to track : 0.15",
+   "src": "technology-technical-capabilities-flexible-pcb",
+   "line": "ROW: Hatch Pattern | Track width : 0.15, Track to track : 0.15"
+  },
+  {
+   "label": "Material",
+   "value": "FR-4 / Polyimide - Without / Top / Bottom / Both sides",
+   "src": "technology-technical-capabilities-flexible-pcb",
+   "line": "ROW: Material | FR-4 / Polyimide - Without / Top / Bottom / Both sides"
+  },
+  {
+   "label": "Surface Finish",
+   "value": "ENIG / Immersion tin",
+   "src": "technology-technical-capabilities-flexible-pcb",
+   "line": "ROW: Surface Finish | ENIG / Immersion tin"
+  },
+  {
+   "label": "Finish Copper",
+   "value": "12 micron / 35 micron",
+   "src": "technology-technical-capabilities-flexible-pcb",
+   "line": "ROW: Finish Copper | 12 micron / 35 micron"
+  },
+  {
+   "label": "Cut Tape (Please note",
+   "value": "The cut tape must be continuous and a minimum of 12 inches long.)",
+   "src": "technology-technical-capabilities-pcba",
+   "line": "Cut Tape (Please note: The cut tape must be continuous and a minimum of 12 inches long.)"
+  },
+  {
+   "label": "PCB Thickness",
+   "value": "Minimum 0.40, Maximum: 3.2",
+   "src": "technology-technical-capabilities-pcba",
+   "line": "ROW: PCB Thickness | Minimum 0.40, Maximum: 3.2"
+  },
+  {
+   "label": "Components Pitch > 0.5mm",
+   "value": "430 x 585 (Effective Printing Area 430 x 460)",
+   "src": "technology-technical-capabilities-pcba",
+   "line": "ROW: Components Pitch > 0.5mm | 430 x 585 (Effective Printing Area 430 x 460)"
+  },
+  {
+   "label": "For Component Pitch = 0.50 mm",
+   "value": "250 x 250",
+   "src": "technology-technical-capabilities-pcba",
+   "line": "ROW: For Component Pitch = 0.50 mm | 250 x 250"
+  },
+  {
+   "label": "For Component Pitch < 0.50 mm",
+   "value": "200 x 200 (Solder dam is preferable)",
+   "src": "technology-technical-capabilities-pcba",
+   "line": "ROW: For Component Pitch < 0.50 mm | 200 x 200 (Solder dam is preferable)"
+  },
+  {
+   "label": "PCB Board Thickness: (0.8 mm - 3.2 mm)",
+   "value": "430 x 585 (Effective Printing Area 430 x 460)",
+   "src": "technology-technical-capabilities-pcba",
+   "line": "ROW: PCB Board Thickness: (0.8 mm - 3.2 mm) | 430 x 585 (Effective Printing Area 430 x 460)"
+  },
+  {
+   "label": "PCB Board Thickness: (0.40 mm - 0.80 mm)",
+   "value": "200 x 200",
+   "src": "technology-technical-capabilities-pcba",
+   "line": "ROW: PCB Board Thickness: (0.40 mm - 0.80 mm) | 200 x 200"
+  },
+  {
+   "label": "Maximum No. of Layers",
+   "value": "24",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Maximum No. of Layers | 24"
+  },
+  {
+   "label": "Maximum Board Thickness",
+   "value": "3.20",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Maximum Board Thickness | 3.20"
+  },
+  {
+   "label": "Minimum Finished Board Thickness",
+   "value": "0.20 (No HAL / Masking)",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Minimum Finished Board Thickness | 0.20 (No HAL / Masking)"
+  },
+  {
+   "label": "Material",
+   "value": "Value",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Material | Value"
+  },
+  {
+   "label": "FR4",
+   "value": "430 x 585 (For SS & DS) 420 x 570 (For multi layers)",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: FR4 | 430 x 585 (For SS & DS) 420 x 570 (For multi layers)"
+  },
+  {
+   "label": "Rogers",
+   "value": "435 x 275",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Rogers | 435 x 275"
+  },
+  {
+   "label": "Itera",
+   "value": "430 x 585",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Itera | 430 x 585"
+  },
+  {
+   "label": "MCPCB",
+   "value": "430 x 585",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: MCPCB | 430 x 585"
+  },
+  {
+   "label": "Base Material",
+   "value": "FR4",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Base Material | FR4"
+  },
+  {
+   "label": "* Max. Cu Wt. for Planes (Oz.)",
+   "value": "2",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: * Max. Cu Wt. for Planes (Oz.) | 2"
+  },
+  {
+   "label": "* Max. Cu Wt. for Signals (Oz.)",
+   "value": "2",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: * Max. Cu Wt. for Signals (Oz.) | 2"
+  },
+  {
+   "label": "* Min. Cu Wt. (Oz.)",
+   "value": "0.5",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: * Min. Cu Wt. (Oz.) | 0.5"
+  },
+  {
+   "label": "* Max Cu Wt. (Oz.)",
+   "value": "3",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: * Max Cu Wt. (Oz.) | 3"
+  },
+  {
+   "label": "* Min Cu Wt. (Oz.)",
+   "value": "0.5",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: * Min Cu Wt. (Oz.) | 0.5"
+  },
+  {
+   "label": "For Outer Layer",
+   "value": "Minimum Track Width | 0.09",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: For Outer Layer | Minimum Track Width | 0.09"
+  },
+  {
+   "label": "For Outer Layer",
+   "value": "Minimum Spacing | 0.09",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: For Outer Layer | Minimum Spacing | 0.09"
+  },
+  {
+   "label": "For Inner Layer",
+   "value": "Minimum Track Width | 0.125",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: For Inner Layer | Minimum Track Width | 0.125"
+  },
+  {
+   "label": "For Inner Layer",
+   "value": "Minimum Spacing | 0.125",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: For Inner Layer | Minimum Spacing | 0.125"
+  },
+  {
+   "label": "Minimum Track Width",
+   "value": "0.15",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Minimum Track Width | 0.15"
+  },
+  {
+   "label": "Minimum Spacing",
+   "value": "0.15",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Minimum Spacing | 0.15"
+  },
+  {
+   "label": "Minimum Track Width",
+   "value": "0.175",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Minimum Track Width | 0.175"
+  },
+  {
+   "label": "Minimum Spacing",
+   "value": "0.20",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Minimum Spacing | 0.20"
+  },
+  {
+   "label": "Minimum Finished Via Hole Size",
+   "value": "0.10",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Minimum Finished Via Hole Size | 0.10"
+  },
+  {
+   "label": "Minimum Via Tool Size",
+   "value": "0.20",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Minimum Via Tool Size | 0.20"
+  },
+  {
+   "label": "Outer Layers",
+   "value": "0.40",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Outer Layers | 0.40"
+  },
+  {
+   "label": "Inner Layers",
+   "value": "0.45",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Inner Layers | 0.45"
+  },
+  {
+   "label": "Minimum Annular Ring for Outer Layer (Tool Sizes)",
+   "value": "0.10",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Minimum Annular Ring for Outer Layer (Tool Sizes) | 0.10"
+  },
+  {
+   "label": "Minimum Annular Ring for Inner Layer (Tool Sizes)",
+   "value": "0.125",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Minimum Annular Ring for Inner Layer (Tool Sizes) | 0.125"
+  },
+  {
+   "label": "Drill to Drill Clearance (Tool Size)",
+   "value": "0.15",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Drill to Drill Clearance (Tool Size) | 0.15"
+  },
+  {
+   "label": "Blind & Buried Vias Manufacturable",
+   "value": "Yes",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Blind & Buried Vias Manufacturable | Yes"
+  },
+  {
+   "label": "Drill to Track Clearance for Inner Layers (Upto 6 Layer)",
+   "value": "0.20",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Drill to Track Clearance for Inner Layers (Upto 6 Layer) | 0.20"
+  },
+  {
+   "label": "Drill to Track Clearance for Inner Layers (>6 Layer)",
+   "value": "0.25",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Drill to Track Clearance for Inner Layers (>6 Layer) | 0.25"
+  },
+  {
+   "label": "Minimum Drill Size for Plated Holes on Board Edge",
+   "value": "0.60",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Minimum Drill Size for Plated Holes on Board Edge | 0.60"
+  },
+  {
+   "label": "Minimum Drill to Drill Clearance for Plated Holes on Board Edge",
+   "value": "0.20",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Minimum Drill to Drill Clearance for Plated Holes on Board Edge | 0.20"
+  },
+  {
+   "label": "Maximum Supported Layers",
+   "value": "Up to 24 layers with a maximum of 3 press cycles. (Extra press cycle refers to an additional step required for drilling blind or buried vias post lamination)",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Maximum Supported Layers | Up to 24 layers with a maximum of 3 press cycles. (Extra press cycle refers to an additional step required for drilling blind or buried vias post lamination)"
+  },
+  {
+   "label": "Maximum No. of Blind Vias Supported",
+   "value": "Maximum 3 press cycles.",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Maximum No. of Blind Vias Supported | Maximum 3 press cycles."
+  },
+  {
+   "label": "Via Size and Annular Ring",
+   "value": "- Min: 0.20 mm tool, 0.10 mm finished with 0.125 mm ring. - Max: 0.30 mm finished maintaining 1:8 aspect ratio.",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Via Size and Annular Ring | - Min: 0.20 mm tool, 0.10 mm finished with 0.125 mm ring. - Max: 0.30 mm finished maintaining 1:8 aspect ratio."
+  },
+  {
+   "label": "Supported Blind Via Types",
+   "value": "We support only through drilling, no depth or laser drilling.",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Supported Blind Via Types | We support only through drilling, no depth or laser drilling."
+  },
+  {
+   "label": "HASL (Pb-Sn)",
+   "value": "1 - 25 microns.",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: HASL (Pb-Sn) | 1 - 25 microns."
+  },
+  {
+   "label": "HASL (Lead Free)",
+   "value": "NA",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: HASL (Lead Free) | NA"
+  },
+  {
+   "label": "Immersion Tin",
+   "value": "NA",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Immersion Tin | NA"
+  },
+  {
+   "label": "Electrolytic Nickel Gold (Hard Gold)",
+   "value": "Gold thickness minimum 0.5 microns. Nickel thickness 3-6 microns.",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Electrolytic Nickel Gold (Hard Gold) | Gold thickness minimum 0.5 microns. Nickel thickness 3-6 microns."
+  },
+  {
+   "label": "Electroless Nickel Immersion Gold (ENIG)",
+   "value": "Gold thickness minimum 0.04 microns. Nickel thickness 3-6 microns.",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Electroless Nickel Immersion Gold (ENIG) | Gold thickness minimum 0.04 microns. Nickel thickness 3-6 microns."
+  },
+  {
+   "label": "Any Lead Free",
+   "value": "NA",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Any Lead Free | NA"
+  },
+  {
+   "label": "No Copper",
+   "value": "NA",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: No Copper | NA"
+  },
+  {
+   "label": "Only Copper",
+   "value": "NA",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Only Copper | NA"
+  },
+  {
+   "label": "Minimum Core Thickness",
+   "value": "0.10",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Minimum Core Thickness | 0.10"
+  },
+  {
+   "label": "Minimum Possible Dielectric Thickness",
+   "value": "0.10",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Minimum Possible Dielectric Thickness | 0.10"
+  },
+  {
+   "label": "Controlled Impedance Measurement",
+   "value": "Yes",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Controlled Impedance Measurement | Yes"
+  },
+  {
+   "label": "Green & Blue Masking",
+   "value": "0.06",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Green & Blue Masking | 0.06"
+  },
+  {
+   "label": "Minimum Soldermask Web Width Between Pads",
+   "value": "0.08",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Minimum Soldermask Web Width Between Pads | 0.08"
+  },
+  {
+   "label": "Other Than Green & Blue Masking",
+   "value": "0.10",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Other Than Green & Blue Masking | 0.10"
+  },
+  {
+   "label": "Minimum Soldermask Web Width Between Pads",
+   "value": "0.120",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Minimum Soldermask Web Width Between Pads | 0.120"
+  },
+  {
+   "label": "SM to Trace Clearance",
+   "value": "0.10",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: SM to Trace Clearance | 0.10"
+  },
+  {
+   "label": "Angle for V-cut",
+   "value": "30 degree",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Angle for V-cut | 30 degree"
+  },
+  {
+   "label": "Jump Scoring",
+   "value": "Yes",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Jump Scoring | Yes"
+  },
+  {
+   "label": "For Inner Layer",
+   "value": "0.25",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: For Inner Layer | 0.25"
+  },
+  {
+   "label": "For Outer Layer",
+   "value": "0.20",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: For Outer Layer | 0.20"
+  },
+  {
+   "label": "For Inner Layer",
+   "value": "0.45",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: For Inner Layer | 0.45"
+  },
+  {
+   "label": "For Outer Layer",
+   "value": "0.40",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: For Outer Layer | 0.40"
+  },
+  {
+   "label": "Via Fill Maximum Drill Size",
+   "value": "0.35",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Via Fill Maximum Drill Size | 0.35"
+  },
+  {
+   "label": "Via Filling Method",
+   "value": "We provide via filling with non-conductive solder mask ink, suitable for HDI and BGA applications.",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Via Filling Method | We provide via filling with non-conductive solder mask ink, suitable for HDI and BGA applications."
+  },
+  {
+   "label": "Minimum Width of Any Peel-off Element",
+   "value": "0.50",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Minimum Width of Any Peel-off Element | 0.50"
+  },
+  {
+   "label": "Maximum Coverable Hole ENDSIZE",
+   "value": "6.00",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Maximum Coverable Hole ENDSIZE | 6.00"
+  },
+  {
+   "label": "PTH Hole Size",
+   "value": "PTH Tolerance | NPTH Hole Size | NPTH Tolerance",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: PTH Hole Size | PTH Tolerance | NPTH Hole Size | NPTH Tolerance"
+  },
+  {
+   "label": "PCB Size",
+   "value": "PCB Thickness | Trace Width / Spacing | Copper Thickness Inside Hole | Bow & Twist Tolerance",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: PCB Size | PCB Thickness | Trace Width / Spacing | Copper Thickness Inside Hole | Bow & Twist Tolerance"
+  },
+  {
+   "label": "+/- 0.20 mm",
+   "value": "+/- 20% (Up to 0.8 mm thickness) | +/- 20 % | >= 0.020 | +/- 1%",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: +/- 0.20 mm | +/- 20% (Up to 0.8 mm thickness) | +/- 20 % | >= 0.020 | +/- 1%"
+  },
+  {
+   "label": "RoHS Compliances Finishes",
+   "value": "Non-RoHS Finish",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: RoHS Compliances Finishes | Non-RoHS Finish"
+  },
+  {
+   "label": "Lead Free HAL",
+   "value": "HAL(sn PB)",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Lead Free HAL | HAL(sn PB)"
+  },
+  {
+   "label": "Color",
+   "value": "Value",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Color | Value"
+  },
+  {
+   "label": "White",
+   "value": "Yes",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: White | Yes"
+  },
+  {
+   "label": "Black",
+   "value": "Yes",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Black | Yes"
+  },
+  {
+   "label": "Yellow",
+   "value": "Yes",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Yellow | Yes"
+  },
+  {
+   "label": "Green",
+   "value": "Yes",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Green | Yes"
+  },
+  {
+   "label": "Blue",
+   "value": "Yes",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Blue | Yes"
+  },
+  {
+   "label": "Red",
+   "value": "Yes",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Red | Yes"
+  },
+  {
+   "label": "Purple",
+   "value": "Yes",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Purple | Yes"
+  },
+  {
+   "label": "Orange",
+   "value": "Yes",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Orange | Yes"
+  },
+  {
+   "label": "Impedance Control",
+   "value": "Yes",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Impedance Control | Yes"
+  },
+  {
+   "label": "Blind / Buried Vias",
+   "value": "Yes",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Blind / Buried Vias | Yes"
+  },
+  {
+   "label": "Carbon Printing",
+   "value": "Yes",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Carbon Printing | Yes"
+  },
+  {
+   "label": "Hard Gold Tabs",
+   "value": "Yes",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Hard Gold Tabs | Yes"
+  },
+  {
+   "label": "Peelable Solder Mask",
+   "value": "Yes",
+   "src": "technology-technical-capabilities-rigid-pcb",
+   "line": "ROW: Peelable Solder Mask | Yes"
+  }
+ ],
+ "statements": [
+  {
+   "text": "If the design does not have room for the recommended drill size in a through-hole process, ensure that the drill is 0.15 mm larger than the lead’s size.",
+   "src": "design-guideline-pcba"
+  },
+  {
+   "text": "Fine pitch SMT components should have minimum solder masking between the pads. Our team recommends 0.08 mm solder masking with 0.06 mm for green mask color, 0.12 for other colors, and 0.10",
+   "src": "design-guideline-pcba"
+  },
+  {
+   "text": "The sides of the panels and boards must have at least 3 mm of space that keeps the active circuit components away from the edges.",
+   "src": "design-guideline-pcba"
+  },
+  {
+   "text": "Our manufacturing facility is spread across 100000 sq. ft. (10,000 sq. m)",
+   "src": "general-faqs"
+  },
+  {
+   "text": "Also, the cancellation of the e-invoice must be done within 24 hours from the time of the original IRN generation.",
+   "src": "general-faqs"
+  },
+  {
+   "text": "No, the e-invoice can not be partially cancelled and needs to be fully cancelled within 24 hours from the time of its original generation.",
+   "src": "general-faqs"
+  },
+  {
+   "text": "What will happen if we fail to cancel the e-invoice within 24 Hours?",
+   "src": "general-faqs"
+  },
+  {
+   "text": "Processing takes 7–15 days.",
+   "src": "general-faqs"
+  },
+  {
+   "text": "Minimum Clearance and Trace Width = 0.15mm",
+   "src": "kicad-design-guidelines"
+  },
+  {
+   "text": "Minimum via drill = 0.25mm",
+   "src": "kicad-design-guidelines"
+  },
+  {
+   "text": "Minimum via diameter = 0.60mm",
+   "src": "kicad-design-guidelines"
+  },
+  {
+   "text": "Manufacturers drill PCBs in steps of 0.05 mm (2 mils). Therefore, wherever possible, combine all drill sizes that are within 0.05 mm (2 mils) of each other.",
+   "src": "page-design-guideline"
+  },
+  {
+   "text": "If the plane layer design has strips of copper (sliver) between isolated pads, a minimum spacing of 0.20 mm (8 mils) is necessary between the isolated pads to avoid causing shorts due to",
+   "src": "page-design-guideline"
+  },
+  {
+   "text": "with a Gap of 0.25 mm (10 mils) and a Thermal Segment Width of 0.20 mm (8 mils).",
+   "src": "page-design-guideline"
+  },
+  {
+   "text": "Typically, solder mask should have a minimum of 0.10 mm (4 mils) “growth/mask opening” around the pad to allow for any mis-registration.",
+   "src": "page-design-guideline"
+  },
+  {
+   "text": "The minimum solder mask “dam” should be 0.10 mm (4 mils) (a dam is the minimum track size of solder mask). Once the “dam” goes below 0.10 mm (4 mils),",
+   "src": "page-design-guideline"
+  },
+  {
+   "text": "To avoid such risks, always maintain a minimum clearance of 0.10 mm between pads and adjacent traces in your solder mask design.",
+   "src": "page-design-guideline"
+  },
+  {
+   "text": "For Legend printing, the main consideration is font size / height. Fonts with height less than 1 mm (40 mils) may become non-readable after printing.",
+   "src": "page-design-guideline"
+  },
+  {
+   "text": "Keep line width for font at 0.10 mm (4 mils). Remove any line thinner than 0.10 mm (4 mils).",
+   "src": "page-design-guideline"
+  },
+  {
+   "text": "Minimum text height for legend should be 1.00 mm to ensure readability after fabrication.",
+   "src": "page-design-guideline"
+  },
+  {
+   "text": "To avoid clipped legends, maintain a minimum distance of 0.20 mm (8 mils) between legend elements and the copper image.",
+   "src": "page-design-guideline"
+  },
+  {
+   "text": "Carbon pad should be 0.15 mm (6 mils) bigger than copper pad.",
+   "src": "page-design-guideline"
+  },
+  {
+   "text": "Mask pad should be 0.15 mm (6 mils) bigger than copper pads.",
+   "src": "page-design-guideline"
+  },
+  {
+   "text": "The maximum via hole end size that can be completely closed is 0.25 mm (10 mils).",
+   "src": "page-design-guideline"
+  },
+  {
+   "text": "If hole size tolerances are missing, is it acceptable to use +/- 0.075 mm (3 mils)?",
+   "src": "page-design-guideline"
+  },
+  {
+   "text": "If PCB size tolerance missing, is it acceptable to use +/- 0.25 mm (10 mils)?",
+   "src": "page-design-guideline"
+  },
+  {
+   "text": "Generally, we do recommend adding a 5 mm panel border for both",
+   "src": "panel-guidelines"
+  },
+  {
+   "text": "the result for panel ups will be 2 X 3 = 6",
+   "src": "panel-guidelines"
+  },
+  {
+   "text": "by PCB Power when the PCB size is less than 20 × 20 mm.",
+   "src": "panel-guidelines"
+  },
+  {
+   "text": "The ideal recommendation for panel borders is a minimum of 5 mm panel border on all four sides, excluding a 2 mm gap for break routing.",
+   "src": "panel-guidelines"
+  },
+  {
+   "text": "The distance between PCBs in a panel will be 0 if the V-cut separation method is used, while the minimum distance required in the case of break routing method will be 2 mm.",
+   "src": "panel-guidelines"
+  },
+  {
+   "text": "For small PCB sizes and round-shaped PCBs, we advise a 10 mm distance between PCBs in panels to provide adequate mechanical strength and better stability.",
+   "src": "panel-guidelines"
+  },
+  {
+   "text": "Commercial applications utilize high frequency bands ranging from 3 MHz to over 30 GHz. These include televisions, FM radios, radio astronomy, mobile phones..",
+   "src": "pcb-layouts-blogs"
+  },
+  {
+   "text": "Guaranteed aperture accuracy of +/- 5 um and positioning accuracy of +/- 10 um",
+   "src": "pcbstencil"
+  },
+  {
+   "text": "Minimum X20mm*Y20mm & Maximum X430mm*Y585mm",
+   "src": "technical-faqs"
+  },
+  {
+   "text": "It generally depends on the PCB’s design. But, we recommend a clearance of 5 mm to 7 mm.",
+   "src": "technical-faqs"
+  },
+  {
+   "text": "We guarantee aperture size accuracy of +-5um and positioning accuracy of +- 10um.",
+   "src": "technical-faqs"
+  },
+  {
+   "text": "We can offer maximum outline size of 520*520mm (this will be the",
+   "src": "technology-pcb-stencil-capabilities"
+  },
+  {
+   "text": "Our standard stencil thickness is 4mil ,5mil, 6mil and 8mil",
+   "src": "technology-pcb-stencil-capabilities"
+  },
+  {
+   "text": "(Maximum Size: 56 X 56 X 15 mm)",
+   "src": "technology-technical-capabilities-pcba"
+  },
+  {
+   "text": "1. Clearance > 0.17 mm (without a dam)",
+   "src": "technology-technical-capabilities-pcba"
+  },
+  {
+   "text": "2. Clearance is between 0.15 mm and 0.17 mm (viable only with a dam)",
+   "src": "technology-technical-capabilities-pcba"
+  },
+  {
+   "text": "3. Clearance < 0.15 mm is not feasible or recommended",
+   "src": "technology-technical-capabilities-pcba"
+  },
+  {
+   "text": "3.00 mm (Less than 3.00 mm is acceptable for less than 6 pads towards edge",
+   "src": "technology-technical-capabilities-pcba"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "PCB Power Certifications | ISO, IPC Standards, UL Product IQ & LCSO",
+   "src": "certificates"
+  },
+  {
+   "text": "ISO 9001:2015 and ISO 13485:2016",
+   "src": "certificates"
+  },
+  {
+   "text": "UL Product IQ Certification",
+   "src": "certificates"
+  },
+  {
+   "text": "reach out to us using any of the below-mentioned channels.",
+   "src": "contact-us"
+  },
+  {
+   "text": ": Tata, SCL, Schneider Electric, Philips, Hitachi Energy, and CG Power & Industrial Solutions Limited (TMS).",
+   "src": "general-faqs"
+  },
+  {
+   "text": "ISO 9001:2015",
+   "src": "general-faqs"
+  },
+  {
+   "text": "ISO 13485:2016",
+   "src": "general-faqs"
+  },
+  {
+   "text": "RoHS Compliance",
+   "src": "general-faqs"
+  },
+  {
+   "text": "IPC Class 2 and Class 3",
+   "src": "general-faqs"
+  },
+  {
+   "text": "IPC Membership",
+   "src": "general-faqs"
+  },
+  {
+   "text": "Yes, please reach to",
+   "src": "general-faqs"
+  },
+  {
+   "text": "Yes, you can do so if the production has not started. In such situations, make sure you reach out to us immediately.",
+   "src": "general-faqs"
+  },
+  {
+   "text": "Please reach out to our Technical Sales Support team in working hours at PCB Power immediately in such cases.",
+   "src": "general-faqs"
+  },
+  {
+   "text": "Yes, please reach out to us on",
+   "src": "general-faqs"
+  },
+  {
+   "text": "For custom or complex orders, you can reach out to our team at",
+   "src": "general-faqs"
+  },
+  {
+   "text": "Please reach out to us at",
+   "src": "general-faqs"
+  },
+  {
+   "text": "Please reach to us with the details & complete pictures at",
+   "src": "general-faqs"
+  },
+  {
+   "text": "Please reach us with the details & complete pictures at",
+   "src": "general-faqs"
+  },
+  {
+   "text": "What are the ISO 9001:2015 and ISO 13485:2016 certifications?",
+   "src": "general-faqs"
+  },
+  {
+   "text": "We have been recently a warded the ISO 13485:2016 certification that exemplifies our precision and quality assurance standards befitting the medical industry’s requirements.",
+   "src": "general-faqs"
+  },
+  {
+   "text": "What is the UL Product IQ Certification?",
+   "src": "general-faqs"
+  },
+  {
+   "text": "Our mass-laminated, multi-layered, and single-layered wiring boards certified by UL Product IQ. UL provides certification after rigorous testing to assure the safety observed across process, people, and products offered by the certified companies.",
+   "src": "general-faqs"
+  },
+  {
+   "text": "We are working with the finest educational institutions in the country to build the next generation of innovators. Please reach out to our team at",
+   "src": "general-faqs"
+  },
+  {
+   "text": "We do not have a formal research program, but we are open to finding ways for enabling research. Please reach out to us at",
+   "src": "general-faqs"
+  },
+  {
+   "text": "We will be happy to evaluate your data and give you feedback on the manufacturability or availability of your order. Please reach out to us at",
+   "src": "general-faqs"
+  },
+  {
+   "text": "We will require more data to understand the idiosyncrasy of your design. Please reach out to us at",
+   "src": "general-faqs"
+  },
+  {
+   "text": "Another Quality Benchmark Achieved with ISO 13485:2016 Certification",
+   "src": "miscellaneous-blogs"
+  },
+  {
+   "text": "Rigid PCBs, Flex PCBs, HDI,multilayer boards, RF PCBs and impedance-controlled boards — manufactured in ISO- and IPC-certified facilities to meet demanding standards across aerospace, medical, industrial, automotive, and telecom industries.",
+   "src": "page-about-us"
+  },
+  {
+   "text": "From low-volume prototypes to production-ready builds, our SMT and THT assembly services include AOI, X-ray, and RoHS-compliant processes — with no compromise on quality.",
+   "src": "page-about-us"
+  },
+  {
+   "text": "Drill file in Excellon-1 or 2 format with embedded tools list.",
+   "src": "page-design-guideline"
+  },
+  {
+   "text": "Wherever possible, check the generated output data (Gerbers & Excellon) with a Gerber viewer before sending to the supplier for PCB production. Make sure of including all instructions and/or",
+   "src": "page-design-guideline"
+  },
+  {
+   "text": "other necessary inputs needed for fabricating the boards in the Gerber and Excellon files.",
+   "src": "page-design-guideline"
+  },
+  {
+   "text": "Make sure that Gerber files do not contain any apertures with zero-size (0.00 mm, 0 mils) and that Excellon data does not have any zero-sized tools (0.00 mm, 0 mils).",
+   "src": "page-design-guideline"
+  },
+  {
+   "text": "Use the same offset for all Gerber layers and Excellon drill data. Preferably use zero offset.",
+   "src": "page-design-guideline"
+  },
+  {
+   "text": "Use the same units (mm or inch) in Gerber & Excellon output files as in the CAD PCB design software. This will eliminate conversion or rounding errors.",
+   "src": "page-design-guideline"
+  },
+  {
+   "text": "Use the same resolution (grid) for Gerber & Excellon data to allow for a perfect match.",
+   "src": "page-design-guideline"
+  },
+  {
+   "text": "A PCB test coupon may look small, but it carries a big job. It lets the factory verify plating strength, solderability, alignment and impedance before the boards ever reach assembly.",
+   "src": "pcb-fabrication-blogs"
+  },
+  {
+   "text": "Printed circuit boards (PCBs), the backbone of modern electronics, softly run everything from satellites to cellphones. Statistics(by statista) project that the demand for printed circuit boards (PCB) in India will reach about 7 billion US dollars by 2030.",
+   "src": "pcb-fabrication-blogs"
+  },
+  {
+   "text": "Demystifying Rogers 4000 Series: High-Performance Material for Your Demanding PCBs",
+   "src": "pcb-fabrication-blogs"
+  },
+  {
+   "text": "With its unparalleled flexibility and adaptability, Flex PCBs have revolutionized the electronics industry. As a PCB board manufacturer, understanding the nuances of Flex PCBs is essential for navigating the dynamic landscape of circuit board manufacturing.",
+   "src": "pcb-fabrication-blogs"
+  },
+  {
+   "text": "Rogers PCB vs FR4 PCB: Complete Comparison for High-Frequency Designs",
+   "src": "pcb-fabrication-blogs"
+  },
+  {
+   "text": "DFM barriers in India are manageable when infrastructure realities, documentation, and scaling are handled early. A disciplined DFM workflow turns unknowns into decisions and helps boards reach reliable production with fewer iterations.",
+   "src": "pcb-layouts-blogs"
+  },
+  {
+   "text": "Gerber, Excellon, and other design files are imported into our engineering system. Automated checks verify layer completeness, ensuring a solid foundation for production.",
+   "src": "pre-production-engineering-steps-for-pcb-fabrication"
+  },
+  {
+   "text": "Rogers Laminate Data Sheet – PCB Power",
+   "src": "rogers-laminate-data-sheet"
+  },
+  {
+   "text": "Rogers laminate data sheet",
+   "src": "rogers-laminate-data-sheet"
+  },
+  {
+   "text": "If you have any questions or need further assistance with your PCB stackup design, please don't hesitate to reach out to our experienced support team.",
+   "src": "standard-pcb-buildup"
+  },
+  {
+   "text": "Please reach us on E-mail",
+   "src": "technical-faqs"
+  },
+  {
+   "text": "For any assistance, kindly reach out to our support team:",
+   "src": "technical-faqs"
+  },
+  {
+   "text": "What is ROHS Compliance and is it related to surface finish?",
+   "src": "technical-faqs"
+  },
+  {
+   "text": "ROHS compliance is a product-level compliance regulation that restricts the use of specific hazardous materials. It is not directly related to surface finish.",
+   "src": "technical-faqs"
+  },
+  {
+   "text": "We follow IPC Class 2 & 3 Standards, and our facility is ISO as well as UL certified.",
+   "src": "technical-faqs"
+  },
+  {
+   "text": "These quantities allow us to meet both standard and large-scale manufacturing needs. If your project requires larger quantities, feel free to reach out, and we'll be happy to accommodate your needs.",
+   "src": "technical-faqs"
+  },
+  {
+   "text": "Yes, we can help you formulate a tentative budget for the order. Our team will require comprehensive details about the order before we can do so. Please reach out to our team at",
+   "src": "technical-faqs"
+  },
+  {
+   "text": "Lead-free (RoHS-compliant)",
+   "src": "technology-technical-capabilities-pcba"
+  },
+  {
+   "text": "For Rigid PCBs, our offerings are FR4,Rogers and MCPCB.",
+   "src": "technology-technical-capabilities-pcba"
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+SOURCE: https://www.pcprocess.in/blog/pcb-fabrication-in-bangalore/
+FETCHED: 2026-10-18
+
+How PCB Fabrication Works in Bangalore (And What to Check)
+PCB Fabrication in Bangalore: Process, Cost & PCB Manufacturers
+PCB fabrication is the process of turning a Gerber file into a tested, functional bare board: imaging the copper pattern, etching it, drilling and plating vias, laminating layers for
+multilayer boards
+, applying solder mask and a surface finish, then testing every unit before it ships. In Bangalore, this typically takes 3 to 10 working days for a prototype, longer for multilayer or
+heavy copper
+builds, with cost driven far more by layer count, copper weight, and via complexity than by board size alone.
+If you’re an OEM, EMS company, or hardware startup sourcing PCB fabrication services in India, the real decision isn’t “who’s most affordable.” It’s which PCB manufacturer’s process controls and certifications actually match what your board needs to survive in the field. This guide covers the fabrication process, what drives cost, how
+PCB manufacturing
+differs from PCB fabrication, and how to choose a manufacturer in Bangalore.
+PCB Fabrication at a Glance
+ROW: Attribute | Detail
+ROW: Typical Lead Time | 3–10 working days for prototypes; longer for multilayer/heavy copper
+ROW: Layer Range | Up to 24 layers
+ROW: Common Materials | FR4, Rogers (for RF/high-frequency)
+ROW: Surface Finish | ENIG, HASL
+ROW: Testing Methods | AOI, fly-probe electrical test, impedance measurement, copper thickness (CMI)
+ROW: Key Certifications | ISO 9001:2015, LCSO under JSS 52302
+PCB Manufacturing vs. PCB Fabrication: What’s the Difference?
+The two terms are often used interchangeably, but they are not quite the same. PCB fabrication specifically refers to producing the bare board through processes such as imaging, etching, lamination, drilling, and finishing, which transform raw laminate into a finished PCB.
+PCB manufacturing
+is often used more broadly and may refer to the overall process, from DFM review through final testing.
+For buyers, the key distinction is scope: fabrication focuses on producing the finished PCB itself. If you are sourcing custom PCB fabrication, you are looking for a PCB fabrication company with the capabilities to meet your board specifications and quality requirements. PC Process’s
+PCB manufacturing capabilities
+cover the process from DFM review through final testing.
+PCB Manufacturing Capabilities
+PCB fabrication companies serving Bangalore’s high-reliability sectors typically offer capabilities across this range, ideally handled in-house:
+Multilayer PCB fabrication
+, up to 24 layers
+Heavy Copper PCBs
+, for high-current, power-dense applications
+Controlled Impedance PCBs
+, for signal integrity in high-speed designs
+Blind and Buried Via boards
+, for high-density layouts
+Prototype PCB fabrication
+, fast-turn, supporting product development
+Quick-turn manufacturing
+, for accelerated timelines
+FR4 and Rogers
+substrates
+, the latter for RF and microwave use
+ENIG and HASL
+surface finishes
+A fragmented process, where different stages pass through different facilities, is worth questioning before you commit a production run.
+The PCB Fabrication Process, Step by Step
+Every rigid PCB, from a 2-layer prototype to a 24-layer production board, moves through the same core sequence.
+DFM Review:
+An engineer reviews the Gerber file for spacing violations, drill sizing errors, and stack-up inconsistencies before material is cut. Many manufacturability issues get caught here.
+Imaging:
+The circuit pattern transfers onto copper-clad laminate. Laser Direct Imaging (LDI) writes the pattern directly, reducing registration drift versus older film-based exposure, particularly on multilayer designs.
+Etching:
+Unwanted copper is chemically removed, leaving the defined traces and pads. Precision here affects impedance control on high-speed designs.
+Layer Lamination (multilayer boards):
+Individually etched inner layers are stacked with prepreg insulation and pressed under heat into a single rigid structure, central to producing 24-layer boards reliably.
+Drilling and Plating:
+Holes for vias and through-holes are drilled, then copper-plated to connect layers. Blind and buried vias require tighter process control since they can’t be visually verified after lamination.
+Solder Mask and Legend:
+A protective mask is applied over the copper, leaving pads exposed, followed by the silkscreen legend.
+Surface Finish:
+ENIG suits fine-pitch, high-reliability designs; HASL is more economical for boards without tight-pitch components.
+Testing and Inspection:
+AOI, fly-probe testing, impedance measurement, and copper thickness verification (CMI) confirm the board matches specifications. Whether this is applied to every board or a sampled batch matters significantly.
+Types of PCBs Manufactured
+ROW: PCB Type | Typical Application
+ROW: Multilayer PCB | Complex electronics, high routing density
+ROW: Heavy Copper PCB | Power electronics, high-current applications
+ROW: Controlled Impedance PCB | RF and high-speed digital circuits
+ROW: Blind & Buried Via PCB | High-density, space-constrained designs
+ROW: Rogers PCB | RF and microwave applications
+ROW: Prototype PCB | Product development, pre-production validation
+What Drives PCB Fabrication Cost
+Board size alone is a poor predictor. These factors move the number more:
+ROW: Cost Factor | Impact
+ROW: Layer count | High, each layer adds etching, alignment, lamination cycles
+ROW: Copper weight | Medium–High, heavier copper increases plating/etching time
+ROW: Via complexity | Medium–High, blind/buried vias need extra process steps
+ROW: Material selection | Medium–High, Rogers costs significantly more than FR4
+ROW: Surface finish | Medium, ENIG costs more than HASL
+ROW: Order volume | Medium, tooling/setup costs amortize across larger runs
+ROW: Panelisation | Lower–Medium, poor utilization wastes material
+Because pricing depends on your specific stack-up and quantity, treat generic per-board figures online as directional only. A DFM review against your actual file is always more accurate.
+How to Choose a PCB Manufacturer in Bangalore
+Certifications.
+ISO 9001:2015 is a baseline expectation. LCSO certification under JSS 52302 matters specifically for
+defence
+programs; ISO alone doesn’t guarantee defence-program eligibility.
+In-house vs. outsourced production.
+Ask whether DFM, imaging, lamination, drilling, and testing all happen under one roof. Outsourced stages introduce handoff points that can complicate traceability.
+Testing methodology.
+Whether a manufacturer applies 100% inspection or sampled testing is worth asking about explicitly.
+DFM review turnaround.
+An engineer reviewing your file directly is more likely to catch design-specific issues than an automated checklist.
+Prototype-to-production continuity.
+If prototype and production happen on different lines, you’re effectively revalidating your design twice.
+PCB Manufacturing in Peenya, Bangalore
+Peenya Industrial Estate is one of Bangalore’s largest industrial clusters and home to a concentration of electronics manufacturing companies, including PCB manufacturers serving
+defence
+, aerospace, and industrial
+automation
+customers. For buyers evaluating
+PCB manufacturing
+companies in Peenya, proximity means shorter turnaround on file corrections and easier factory visits before a production run.
+Real Manufacturing Observations
+Many DFM rejections trace back to file and drill-related issues, most often a missing or mismatched drill file.
+Prototypes often fail DFM on spacing rather than layer count. Clearance below the fabricator’s minimum comes up more frequently than stack-up issues.
+Impedance issues can often be traced to material inconsistency rather than trace geometry; a dielectric constant drifting from the stack-up model shifts impedance more than a minor width variance.
+Panelisation affects cost more than it appears to. A board shape that doesn’t tile efficiently on a standard panel wastes material across every run.
+Delivery timelines are often shaped at the file-review stage. Multiple rounds of DFM correction typically add more time than any single production step downstream.
+Industry-Specific Considerations
+Defence
+and aerospace:
+Prioritise LCSO/JSS 52302 status and in-house traceability.
+Medical electronics
+:
+Blind and buried via capability matters for miniaturised, high-density boards.
+RF applications:
+Confirm direct experience processing Rogers material, not just FR4.
+Industrial
+automation
+and power electronics:
+Heavy copper capability (2 oz and above) tends to matter more than layer count.
+Common Mistakes When Sourcing PCB Fabrication
+Comparing quotes without comparing test methodology.
+Assuming ISO 9001 covers defence-program eligibility.
+Finalising a design before a DFM review.
+Splitting prototype and production sourcing across two vendors.
+Underestimating how much via complexity affects cost.
+Key Takeaways
+PCB fabrication follows a defined sequence: DFM review, imaging, etching, lamination, drilling, plating, solder mask, finish, and testing.
+Fabrication refers specifically to bare-board production; manufacturing is sometimes used more broadly.
+Cost is driven primarily by layer count, copper weight, and via complexity, not board size.
+ISO 9001 is a baseline; LCSO/JSS 52302 matters specifically for
+defence
+work.
+100% inspection versus sampled testing is one of the most overlooked differences between manufacturers.
+Our take
+PC Process is a Bangalore-based PCB fabrication company operating since 1983, with ISO 9001:2015 and LCSO (JSS 52302) certifications and an entirely in-house DFM-to-test process. The company fabricates up to 24 layers, including heavy copper,
+controlled impedance
+,
+blind and buried via
+, and
+Rogers-material boards
+, serving
+defence
+, aerospace, medical, and industrial electronics customers including ISRO (via VSSC), HAL, and BEL.
+Learn more about PC Process
+→
+Frequently Asked Questions
+1. What is the difference between PCB manufacturing and PCB fabrication?
+Fabrication refers specifically to producing the bare, unpopulated board; manufacturing is sometimes used more broadly to include the wider production workflow.
+2. How do I choose a PCB manufacturer in Bangalore?
+Check relevant certifications, confirm in-house versus outsourced production, ask about testing methodology, and request a DFM review on a real file.
+3. What should I look for in PCB manufacturers in Peenya?
+In-house DFM-to-test capability, certifications like ISO 9001 and LCSO/JSS 52302, and proximity benefits like faster file-correction turnaround.
+4. How much does PCB fabrication cost in Bangalore?
+Cost depends primarily on layer count, copper weight, via complexity, and material; treat generic published figures as directional, not a firm quote.
+5. Can PCB manufacturers in Bangalore handle prototype and production orders?
+Yes, manufacturers running prototypes and production on the same line can move a validated design to volume without re-validating the process.
+6. What is PCB fabrication?
+PCB fabrication is the process of producing a bare printed circuit board from a Gerber file: imaging, etching, drilling, laminating, and testing it.
+7. Which PCB material is best?
+FR4 suits most standard applications; Rogers laminates are used for RF and high-frequency designs where FR4 falls short electrically.
+8. How are multilayer PCBs manufactured?
+Individual layers are etched separately, then stacked with prepreg insulation and laminated under heat and pressure before drilling.
+9. What is ENIG finish?
+Electroless Nickel Immersion Gold (ENIG) is a PCB surface finish that provides a flat, durable pad surface and is well suited for fine-pitch components.
+10. What factors affect PCB manufacturing quality?
+PCB manufacturing quality depends on factors such as material selection, layer alignment, drilling accuracy, copper thickness, impedance control, surface finish, and final testing.
+Manoj Kumar
+Director Of Business Development

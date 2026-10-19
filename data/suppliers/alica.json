@@ -1,0 +1,767 @@
+{
+ "supplier": {
+  "id": "alica",
+  "name": "Alica Technologies",
+  "basis": "extracted",
+  "website": "https://alicatechnologies.com",
+  "comment": null,
+  "sources": {
+   "about": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2a92df308ef79385afaecb4d8af75ca2ce49216c99235f00802314f3683f855b",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://alicatechnologies.com/about/"
+   },
+   "applications-pcb-electronics": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d90058eaf5eb819246ac2cb4382b8fae2b7039d05395786ed9304c13e8ab458c",
+    "status": 200,
+    "textLines": 89,
+    "url": "https://alicatechnologies.com/applications-pcb-electronics/"
+   },
+   "best-ems-providers-india": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "da74954cf15e642b14666b1da137d703921a01a300577286ba22ead4996c5650",
+    "status": 200,
+    "textLines": 63,
+    "url": "https://alicatechnologies.com/best-ems-providers-india/"
+   },
+   "blogs-page-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9b74e0502da5c1dd98ffcb104bd83d4d83a97282c812ec035a13e9a2bf038e5e",
+    "status": 200,
+    "textLines": 39,
+    "url": "https://alicatechnologies.com/blogs/page/2/"
+   },
+   "blogs-page-3": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7e9ec3b67e357802156bb7d88677fb3f5ad0fa1ee4e70fce1accc57aca7e5423",
+    "status": 200,
+    "textLines": 17,
+    "url": "https://alicatechnologies.com/blogs/page/3/"
+   },
+   "blogs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d96cebc128ac7cac67ec25e9ee3abc22b1d27771c64481d67986b7a013255d29",
+    "status": 200,
+    "textLines": 33,
+    "url": "https://alicatechnologies.com/blogs/"
+   },
+   "bms-manufacturer-india-selection-guide": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f7ce89644667583d5bfccd2d7361aacca85f2f2e4f2320d6ac4ef57d93216cc1",
+    "status": 200,
+    "textLines": 81,
+    "url": "https://alicatechnologies.com/bms-manufacturer-india-selection-guide/"
+   },
+   "bms-pcb-assembly-battery-management-system-manufacturing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "52061c6737be1baef218b1440676278b959e1bb635b0cf96d5fd20787d03b5eb",
+    "status": 200,
+    "textLines": 89,
+    "url": "https://alicatechnologies.com/bms-pcb-assembly-battery-management-system-manufacturing/"
+   },
+   "bms-pcb-assembly-process-alica-technologies": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f003ee2516258296fcf97bffdbe1c1da1f7030c307d5c0450d781903f78b2412",
+    "status": 200,
+    "textLines": 70,
+    "url": "https://alicatechnologies.com/bms-pcb-assembly-process-alica-technologies/"
+   },
+   "bms-pcb-design-for-manufacturability": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "84b1a107570de81068c81470e3c76cda39fe3fe87da11e170b28362c0dca723f",
+    "status": 200,
+    "textLines": 82,
+    "url": "https://alicatechnologies.com/bms-pcb-design-for-manufacturability/"
+   },
+   "box-build-assembly-explained": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f1f69a4d94a7081ae73c86c798e9db7b4bbf63589cd5048578f437a7be0e55b9",
+    "status": 200,
+    "textLines": 395,
+    "url": "https://alicatechnologies.com/box-build-assembly-explained/"
+   },
+   "capabilities": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "89b24a6f90fd1984e0234f507ab9f0493c0300ab7c4f65dd3b95ea770eae41f3",
+    "status": 200,
+    "textLines": 50,
+    "url": "https://alicatechnologies.com/capabilities/"
+   },
+   "choose-a-pcb-assembly-partner": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a3c5f14074cdc75f8b08b46ca37dea411438a7b8f10d8399acdd5bb8fc27bf1f",
+    "status": 200,
+    "textLines": 70,
+    "url": "https://alicatechnologies.com/choose-a-pcb-assembly-partner/"
+   },
+   "contact-us": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "f53d65589453061f458c93e3ee97a4d22e3805081a6e1bd569046380ef042a2b",
+    "status": 200,
+    "textLines": 82,
+    "url": "https://alicatechnologies.com/contact-us/"
+   },
+   "contract-manufacturer-ip-camera-pcb-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a3de3c1b4fc5ff2b3174f521807d4eca0d535202af04237e744f0a8d74aa2188",
+    "status": 200,
+    "textLines": 31,
+    "url": "https://alicatechnologies.com/contract-manufacturer-ip-camera-pcb-assembly/"
+   },
+   "contract-manufacturing-vs-ems-partner-difference": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7fda1fb743e26b414022a113dabcba39b9bf1c75857b5e7286d6d1471c5ac258",
+    "status": 200,
+    "textLines": 96,
+    "url": "https://alicatechnologies.com/contract-manufacturing-vs-ems-partner-difference/"
+   },
+   "ems-vs-oem-vs-odm-comparison": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0a4ee4e155876861a098ee9d182c589e0280f6a1befb4b88cfa7cb2ee4471afb",
+    "status": 200,
+    "textLines": 77,
+    "url": "https://alicatechnologies.com/ems-vs-oem-vs-odm-comparison/"
+   },
+   "ems": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ea4b69e98fefd934e8cbd391f0207a716136a19a16322afc01e1dbd2ce59f789",
+    "status": 200,
+    "textLines": 188,
+    "url": "https://alicatechnologies.com/ems/"
+   },
+   "end-to-end-electronic-manufacturing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9288fac6fccdf78b7aecd8eab7e86f10517dca82cf3673ec1f7f577d01114789",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://alicatechnologies.com/end-to-end-electronic-manufacturing/"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5863bc2ec074deecb1e4178296e8bf20bf96ec72a25d5ff1023327979d72f986",
+    "status": 200,
+    "textLines": 91,
+    "url": "https://alicatechnologies.com/bms-pcb-assembly-process-alica-technologies"
+   },
+   "industries": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "02a312a231802b44aa2495e5584ff6043b5f182be1b19016d8a6ca9071fdb686",
+    "status": 200,
+    "textLines": 24,
+    "url": "https://alicatechnologies.com/industries/"
+   },
+   "intrusion-detection-alarm-pcb-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0048bcad5bbc9949419320ffde3516ae8d9bd1d3ed5dce23b68eeb3e91d563eb",
+    "status": 200,
+    "textLines": 58,
+    "url": "https://alicatechnologies.com/intrusion-detection-alarm-pcb-assembly/"
+   },
+   "pcb-assembly-in-ahmedabad": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e6eb0ff8145c84d7b8e1cd67ccf790a195cda6e4d4a0aba52df2570a8cf2895b",
+    "status": 200,
+    "textLines": 138,
+    "url": "https://alicatechnologies.com/pcb-assembly-in-ahmedabad/"
+   },
+   "pcb-assembly-services-cctv-camera-manufacturers": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "18a7c0f422194aed6988b6f8dbd9bba845bf5b766ffe1760b5944680e196f80a",
+    "status": 200,
+    "textLines": 122,
+    "url": "https://alicatechnologies.com/pcb-assembly-services-cctv-camera-manufacturers/"
+   },
+   "smart-lock-pcb-assembly-access-control": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "99b324e9989651718768c02241af45276366930443a40492f476e102618b3a26",
+    "status": 200,
+    "textLines": 50,
+    "url": "https://alicatechnologies.com/smart-lock-pcb-assembly-access-control/"
+   },
+   "smart-meter-pcb-assembly-box-build-india": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8b6b351fe766539c80bbeaa53a964fe634d94b54ab67fd741330c810df26e127",
+    "status": 200,
+    "textLines": 90,
+    "url": "https://alicatechnologies.com/smart-meter-pcb-assembly-box-build-india/"
+   },
+   "smt-tht-pcb-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "effb2b7dbf2fde76139bd79021432854d49ab18d325bc5ea2a3a39d9c8e40306",
+    "status": 200,
+    "textLines": 42,
+    "url": "https://alicatechnologies.com/smt-tht-pcb-assembly/"
+   },
+   "smt-vs-tht-pcb-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5203539711fb9c6d0b034e334079d511389b367ec7bb39cc9862d6210d8abbed",
+    "status": 200,
+    "textLines": 196,
+    "url": "https://alicatechnologies.com/smt-vs-tht-pcb-assembly/"
+   },
+   "solutions-for-high-yield-pcb-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "80f3392ce53dd9f4c56e22dbf48363f65ef0da16ec0f650232ac070ef521819b",
+    "status": 200,
+    "textLines": 80,
+    "url": "https://alicatechnologies.com/solutions-for-high-yield-pcb-assembly/"
+   },
+   "surveillance-security-electronics-manufacturing-india": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ee4bbb6fe7bd634a46d7567db896a86516e2e4e5ca1d785036f9adbe7a2f9abc",
+    "status": 200,
+    "textLines": 78,
+    "url": "https://alicatechnologies.com/surveillance-security-electronics-manufacturing-india/"
+   },
+   "testing-inspection": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "06eb45b03dfa3808b55b6e8f04ddae92eb9ce298df336d598377ae3f71437a2f",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://alicatechnologies.com/testing-inspection/"
+   },
+   "turnkey-electronics-manufacturing-beyond-pcb-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ba5cd60006196f453d93e673e8588483a76e67d9e6441452b510e4d14c7cec66",
+    "status": 200,
+    "textLines": 47,
+    "url": "https://alicatechnologies.com/turnkey-electronics-manufacturing-beyond-pcb-assembly/"
+   },
+   "turnkey-pcb-assembly-benefits-process": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5f1193b87bb3e3497d88dfdcad28fd7b872e99f775ef4341ee24f53a6024f610",
+    "status": 200,
+    "textLines": 81,
+    "url": "https://alicatechnologies.com/turnkey-pcb-assembly-benefits-process/"
+   },
+   "turnkey-project-delivery": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7d4bae43f645eadcdbe70718cb69c55c18cf7a1e1018a7902fb57297b98ef612",
+    "status": 200,
+    "textLines": 42,
+    "url": "https://alicatechnologies.com/turnkey-project-delivery/"
+   },
+   "where-order-pcb-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2b7fe7bb15b7124807f7d9270f52244cd7b75ed1b768df2937240aa47256a2e0",
+    "status": 200,
+    "textLines": 72,
+    "url": "https://alicatechnologies.com/where-order-pcb-assembly/"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "SMT double-sided",
+   "Through-hole (THT) assembly",
+   "Mixed SMT + THT",
+   "Wave soldering",
+   "Selective soldering",
+   "Hand soldering / manual wire soldering",
+   "BGA assembly"
+  ],
+  "ASM-015": "01005",
+  "ASM-016": [
+   "01005 package supported",
+   "0201 package supported",
+   "QFN / DFN",
+   "LGA",
+   "QFP / TQFP / LQFP",
+   "PoP (package on package) / CSP / WLCSP",
+   "Odd-form components (large connectors / relays / transformers)"
+  ],
+  "ASM-017": 0.3,
+  "ASM-029": [
+   "Lead-free process (SAC305 or similar)",
+   "Leaded process (Sn63/Pb37)"
+  ],
+  "ASM-031": [
+   "MSD handling and baking oven",
+   "ESD-controlled production area"
+  ],
+  "ASM-032": [
+   "Conformal coating",
+   "MCU programming / firmware flashing",
+   "BGA rework and reballing",
+   "Serial number / label marking",
+   "Box build / enclosure and cable harness integration"
+  ],
+  "ASM-035": [
+   "Cable and wire harness assembly",
+   "ESD packaging"
+  ],
+  "CO-021": [
+   "ISO 9001",
+   "IATF 16949 (automotive)",
+   "ISO 13485 (medical)",
+   "RoHS compliant process",
+   "REACH compliant",
+   "IPC trained / certified inspectors (CIS/CIT) on staff"
+  ],
+  "FAB-001": 1,
+  "FAB-005": [
+   "Rogers / PTFE high-frequency laminates",
+   "Aluminium metal core PCB (MCPCB)",
+   "Polyimide flex PCB",
+   "Ceramic PCB"
+  ],
+  "FAB-024": [
+   "Controlled impedance"
+  ],
+  "FAB-050": [
+   "Laser microvias"
+  ],
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)",
+   "Microsection report on request"
+  ],
+  "FAB-096": [
+   "IATF 16949",
+   "ISO 13485"
+  ],
+  "QA-001": [
+   "Flying probe electrical test",
+   "Fixture / bed-of-nails electrical test"
+  ],
+  "QA-002": [
+   "Solder paste inspection (SPI)",
+   "Automated optical inspection (AOI)",
+   "2D X-ray inspection",
+   "In-circuit test (ICT)",
+   "Functional test (FCT)",
+   "Boundary scan / JTAG test",
+   "Burn-in / thermal cycling",
+   "Manual visual inspection under magnification"
+  ],
+  "QA-003": [
+   "First article inspection (FAI) report",
+   "Serial number traceability for every board",
+   "Statistical process control used",
+   "Test report supplied with shipment"
+  ],
+  "SRC-001": [
+   "Turnkey (you buy all components)",
+   "Partial turnkey (you buy some / customer supplies some)",
+   "Consigned / kitted (customer supplies all parts)",
+   "Customer-supplied parts accepted",
+   "Parts from our own in-stock library",
+   "Global distributor sourcing"
+  ],
+  "SRC-007": [
+   "Buys only from authorised distributors or manufacturers"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "About Alica Technologies | EMS company Ahmedabad"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "bms-manufacturer-india-selection-guide",
+     "quote": "A BMS board rarely stays purely SMT."
+    },
+    {
+     "src": "pcb-assembly-services-cctv-camera-manufacturers",
+     "quote": "of your boards: component packages, fine-pitch SMT, BGAs, double-sided assembly, through-hole components, selective soldering, and"
+    },
+    {
+     "src": "bms-manufacturer-india-selection-guide",
+     "quote": "parts, while terminals, fuses, and high-current connectors are often through-hole."
+    },
+    {
+     "src": "bms-manufacturer-india-selection-guide",
+     "quote": "Can they handle mixed technology on one board?"
+    },
+    {
+     "src": "pcb-assembly-in-ahmedabad",
+     "quote": "holes in the PCB and soldered on the opposite side, either via wave soldering or selective soldering."
+    },
+    {
+     "src": "choose-a-pcb-assembly-partner",
+     "quote": "with selective soldering."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "01005 package components"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "01005 package components"
+    },
+    {
+     "src": "pcb-assembly-in-ahmedabad",
+     "quote": "SMT supports the smallest component packages: 0201, 01005, QFN, BGA, and LGA and is the dominant process for modern"
+    },
+    {
+     "src": "bms-manufacturer-india-selection-guide",
+     "quote": "Is X-Ray available for hidden joints on BGA and QFN packages?"
+    },
+    {
+     "src": "pcb-assembly-in-ahmedabad",
+     "quote": "supports the smallest component packages: 0201, 01005, QFN, BGA, and LGA and is the dominant process for modern high-density boards."
+    },
+    {
+     "src": "smt-vs-tht-pcb-assembly",
+     "quote": "SOIC, QFP, QFN, BGA, LGA, WLCSP"
+    },
+    {
+     "src": "capabilities",
+     "quote": "BGA, QFN, CSP and fine-pitch ICs"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-017": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "smt-vs-tht-pcb-assembly",
+     "quote": "can place components as small as 01005 (0.4mm × 0.2mm) and fine-pitch ICs down to 0.3mm pitch."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-029": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "and flexible PCB assemblies using both leaded and RoHS-compliant lead-free processes."
+    },
+    {
+     "src": "home",
+     "quote": "double-sided, rigid, and flexible PCB assemblies using both leaded and RoHS-compliant lead-free processes."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-031": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-assembly-in-ahmedabad",
+     "quote": "Moisture Sensitive Device (MSD) handling per IPC/JEDEC J-STD-033"
+    },
+    {
+     "src": "box-build-assembly-explained",
+     "quote": "ESD control"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "contract-manufacturer-ip-camera-pcb-assembly",
+     "quote": "Proper handling of the image sensor, conformal coating for outdoor units, thermal management for IR arrays, the"
+    },
+    {
+     "src": "bms-manufacturer-india-selection-guide",
+     "quote": "Test procedure and any firmware loading steps"
+    },
+    {
+     "src": "contract-manufacturer-ip-camera-pcb-assembly",
+     "quote": "You want someone who’s dealt with BGA rework, high-speed signal considerations, and PoE circuitry before, not"
+    },
+    {
+     "src": "box-build-assembly-explained",
+     "quote": "mechanical assembly, hardware installation, firmware loading, labeling, and final functional testing."
+    },
+    {
+     "src": "bms-manufacturer-india-selection-guide",
+     "quote": "with box build and burn-in can hand you a unit that has already been exercised."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-035": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "box-build-assembly-explained",
+     "quote": ", enclosure fabrication, cable and wire harness installation, mechanical assembly, hardware installation, firmware"
+    },
+    {
+     "src": "turnkey-electronics-manufacturing-beyond-pcb-assembly",
+     "quote": "the shelf or the next stage of distribution, not a bare board in an anti-static bag"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "contract-manufacturing-vs-ems-partner-difference",
+     "quote": "(ISO 9001, IATF 16949, ISO 13485)"
+    },
+    {
+     "src": "applications-pcb-electronics",
+     "quote": "of these boards work under quality standards such as ISO 13485 and, in many markets, under additional regulatory approval."
+    },
+    {
+     "src": "home",
+     "quote": "rigid, and flexible PCB assemblies using both leaded and RoHS-compliant lead-free processes."
+    },
+    {
+     "src": "bms-manufacturer-india-selection-guide",
+     "quote": "voltage wrongly or fails to disconnect on a fault, the consequences reach well beyond a warranty claim."
+    },
+    {
+     "src": "ems",
+     "quote": "invested significantly in SMT equipment, quality infrastructure, and IPC-trained workforces"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "We handle single-sided, double-sided, rigid, and flexible PCB assemblies using both leaded"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "applications-pcb-electronics",
+     "quote": "ROW: High frequency materials | Required for 5G and radar applications"
+    },
+    {
+     "src": "applications-pcb-electronics",
+     "quote": "Many of these boards use an aluminium base rather than fiberglass, because metal draws heat away from the LEDs"
+    },
+    {
+     "src": "applications-pcb-electronics",
+     "quote": "ROW: Flexible boards | Allow curved and folded assemblies in wearables and phones"
+    },
+    {
+     "src": "applications-pcb-electronics",
+     "quote": "ROW: Metal core and ceramic boards | Handle higher temperatures and power levels"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "applications-pcb-electronics",
+     "quote": "geometry directly affects performance, so the boards use controlled impedance design and specialised materials that limit signal loss."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-050": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "applications-pcb-electronics",
+     "quote": "What is an HDI board?"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "box-build-assembly-explained",
+     "quote": "A PCBA can pass its own electrical test and the completed product can still have a problem caused by wiring,"
+    },
+    {
+     "src": "pcb-assembly-in-ahmedabad",
+     "quote": "2D X-ray is the minimum; 3D CT X-ray provides cross-sectional views and is required for complex BGA void analysis and rework"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-096": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "contract-manufacturing-vs-ems-partner-difference",
+     "quote": "(ISO 9001, IATF 16949, ISO 13485)"
+    },
+    {
+     "src": "applications-pcb-electronics",
+     "quote": "of these boards work under quality standards such as ISO 13485 and, in many markets, under additional regulatory approval."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "ems",
+     "quote": "Flying Probe Testing:"
+    },
+    {
+     "src": "ems",
+     "quote": "Bed-of-nails fixture testing verifying individual component values and placement"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "From solder paste inspection to final testing, our processes are designed to detect defects"
+    },
+    {
+     "src": "bms-manufacturer-india-selection-guide",
+     "quote": "Is solder paste inspection (SPI) run before placement, or only AOI after reflow?"
+    },
+    {
+     "src": "bms-manufacturer-india-selection-guide",
+     "quote": "Is X-Ray available for hidden joints on BGA and QFN packages?"
+    },
+    {
+     "src": "box-build-assembly-explained",
+     "quote": "In-circuit testing"
+    },
+    {
+     "src": "bms-manufacturer-india-selection-guide",
+     "quote": "Functional testing against your procedure, and burn-in under representative"
+    },
+    {
+     "src": "where-order-pcb-assembly",
+     "quote": "options are available: in-circuit testing, functional testing, or boundary scan?"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-003": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "bms-pcb-design-for-manufacturability",
+     "quote": "with your assembly partner and check the result with X-Ray on first articles."
+    },
+    {
+     "src": "bms-manufacturer-india-selection-guide",
+     "quote": "Is traceability built into the process?"
+    },
+    {
+     "src": "pcb-assembly-in-ahmedabad",
+     "quote": "Statistical Process Control (SPC) data for key process parameters"
+    },
+    {
+     "src": "choose-a-pcb-assembly-partner",
+     "quote": "Reluctance to share inspection reports or first-article data"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "(EMS) company specializing in PCB assembly, testing, inspection, and turnkey project delivery."
+    },
+    {
+     "src": "ems",
+     "quote": "partial turnkey"
+    },
+    {
+     "src": "bms-manufacturer-india-selection-guide",
+     "quote": "Consigned suits teams with strong supplier relationships or strict"
+    },
+    {
+     "src": "pcb-assembly-in-ahmedabad",
+     "quote": "Willingness to work with customer-supplied components"
+    },
+    {
+     "src": "bms-manufacturer-india-selection-guide",
+     "quote": "Ask what the turnaround assumes: parts in stock, files complete, and no open DFM queries."
+    },
+    {
+     "src": "turnkey-project-delivery",
+     "quote": "Yes, our procurement team sources components from certified global distributors with complete BOM traceability."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-007": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "ems",
+     "quote": "procurement as part of their service, sourcing components from authorised distributors, managing lead times, handling certificates of conformance, and"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

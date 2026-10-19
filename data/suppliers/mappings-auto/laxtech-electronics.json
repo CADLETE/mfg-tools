@@ -1,0 +1,359 @@
+{
+ "supplier": "laxtech-electronics",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 58 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "4g-modem-pcb-assembly-10218026-html",
+     "quote": "4G Modem PCB Assembly with Attractive Prices - Manufacturer & Supplier"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "SMT double-sided",
+    "Through-hole (THT) assembly",
+    "Hand soldering / manual wire soldering"
+   ],
+   "evidence": [
+    {
+     "src": "4g-modem-pcb-assembly-10218026-html",
+     "quote": "Supports Single sided, Double sided, surface mount and through-hole Assembly"
+    },
+    {
+     "src": "4g-modem-pcb-assembly-10218026-html",
+     "quote": "Machine and manual soldering Options"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-015",
+   "value": "0201",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "is equipped to handle the smallest SMD packages, such as 1005 (0201), as well as the largest SMD components measuring up to 64 mm,"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-016",
+   "selected": [
+    "0201 package supported"
+   ],
+   "evidence": [
+    {
+     "src": "electronic-pcb-assembly-services-11757325-html",
+     "quote": "0201 metric"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-029",
+   "selected": [
+    "Lead-free process (SAC305 or similar)",
+    "Leaded process (Sn63/Pb37)"
+   ],
+   "evidence": [
+    {
+     "src": "single-sided-pcb-assembly-service-11757315-html",
+     "quote": "solder mask color, and preferred surface finish including HASL, Lead Free HASL, OSP, or ENIG for truly tailored solutions."
+    },
+    {
+     "src": "4g-modem-pcb-assembly-10218026-html",
+     "quote": "PCB Assemblies (RHS, Leaded) with highest Quality and on-time delivery"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-031",
+   "selected": [
+    "ESD-controlled production area"
+   ],
+   "evidence": [
+    {
+     "src": "single-sided-pcb-assembly-service-11757315-html",
+     "quote": "ESD Safe Packaging"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "Conformal coating",
+    "MCU programming / firmware flashing",
+    "Box build / enclosure and cable harness integration"
+   ],
+   "evidence": [
+    {
+     "src": "electronic-pcb-assembly-services-11757325-html",
+     "quote": "Conformal Coating Option"
+    },
+    {
+     "src": "home",
+     "quote": "EMS solution, ranging from SMT, CKD, SKD, to in-house software programming."
+    },
+    {
+     "src": "box-build-assembly-services-11757336-html",
+     "quote": "Box Build Assembly Services at Best Price in Ghaziabad, Uttar Pradesh"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-035",
+   "selected": [
+    "Custom / branded packaging"
+   ],
+   "evidence": [
+    {
+     "src": "electronic-pcb-assembly-services-11757325-html",
+     "quote": "Custom Packaging"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-004",
+   "value": 2017,
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Our group was established in 2017 and engages itself in the manufacture of electronic with OEM"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "RoHS compliant process",
+    "REACH compliant"
+   ],
+   "evidence": [
+    {
+     "src": "display-board-10218034-html",
+     "quote": "- RoHS/Non-RoHS"
+    },
+    {
+     "src": "4g-module-10218025-html",
+     "quote": "Contact your nearest distributor or reach out for bulk orders for fast, reliable exchange of goods."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "gps-module-10218032-html",
+     "quote": "Single Sided PCB Assembly Service"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Polyimide flex PCB"
+   ],
+   "evidence": [
+    {
+     "src": "4g-modem-pcb-assembly-10218026-html",
+     "quote": "Assembly of Rigid, Semi, Rigid and Flex PCB"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-017",
+   "selected": [
+    "1.6 mm"
+   ],
+   "evidence": [
+    {
+     "src": "controller-pcb-board-10174888-html",
+     "quote": "PCB Board - Affordable Price, Specifications: HDI Base Material, 1.6mm Board Thickness, Lead-Free Surface Finish, Any Color, Warranty: 1"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-020",
+   "selected": [
+    "1 oz",
+    "2 oz"
+   ],
+   "evidence": [
+    {
+     "src": "medical-equipment-pcb-assembly-10218029-html",
+     "quote": "PCB assemblies offer flexibility in copper thickness (ranging from 1oz to 2oz), solder mask color, and connector types, catering to custom"
+    },
+    {
+     "src": "medical-equipment-pcb-assembly-10218029-html",
+     "quote": "offer flexibility in copper thickness (ranging from 1oz to 2oz), solder mask color, and connector types, catering to custom"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-022",
+   "value": 2.0,
+   "evidence": [
+    {
+     "src": "medical-equipment-pcb-assembly-10218029-html",
+     "quote": "offer flexibility in copper thickness (ranging from 1oz to 2oz), solder mask color, and connector types, catering to custom"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-024",
+   "selected": [
+    "Controlled impedance"
+   ],
+   "evidence": [
+    {
+     "src": "medical-equipment-pcb-assembly-10218029-html",
+     "quote": "Impedance Control"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-050",
+   "selected": [
+    "Laser microvias"
+   ],
+   "evidence": [
+    {
+     "src": "4g-modem-pcb-assembly-10218026-html",
+     "quote": "Base Material : HDI"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "HASL / lead-free",
+    "ENIG (immersion gold)",
+    "OSP"
+   ],
+   "evidence": [
+    {
+     "src": "single-sided-pcb-assembly-service-11757315-html",
+     "quote": "HASL / Lead Free HASL / OSP / ENIG"
+    },
+    {
+     "src": "ev-charger-pcb-assembly-10218033-html",
+     "quote": "ENIG (Electroless Nickel Immersion Gold)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-058",
+   "selected": [
+    "green"
+   ],
+   "evidence": [
+    {
+     "src": "ev-charger-pcb-assembly-10218033-html",
+     "quote": "The green solder mask offers extra protection against environmental impacts."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-090",
+   "selected": [
+    "100% electrical test (flying probe or fixture)"
+   ],
+   "evidence": [
+    {
+     "src": "lora-module-pcb-board-10174892-html",
+     "quote": "Tested with E-Test, this board is reliable and efficient, ensuring optimal performance."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-091",
+   "value": 500,
+   "evidence": [
+    {
+     "src": "4g-module-pcb-board-10174885-html",
+     "quote": "Minimum Order Quantity : 500 Pieces"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Automated optical inspection (AOI)",
+    "2D X-ray inspection",
+    "In-circuit test (ICT)",
+    "Functional test (FCT)"
+   ],
+   "evidence": [
+    {
+     "src": "electronic-pcb-assembly-services-11757325-html",
+     "quote": "AOI, X-ray, ICT, Functional Testing"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-001",
+   "selected": [
+    "Turnkey (you buy all components)",
+    "Partial turnkey (you buy some / customer supplies some)",
+    "Consigned / kitted (customer supplies all parts)"
+   ],
+   "evidence": [
+    {
+     "src": "electronic-pcb-assembly-services-11757325-html",
+     "quote": "Consignment, Turnkey, or Partial Turnkey"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

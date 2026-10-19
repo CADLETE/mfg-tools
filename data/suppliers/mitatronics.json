@@ -1,0 +1,403 @@
+{
+ "supplier": {
+  "id": "mitatronics",
+  "name": "Mitatronics",
+  "basis": "extracted",
+  "website": "https://mitatronics.com",
+  "comment": null,
+  "sources": {
+   "about-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a53ecda4c6b33935b7fa25dbf7844c7fd48563e8d730130ac676b2690ef6caf8",
+    "status": 200,
+    "textLines": 58,
+    "url": "https://mitatronics.com/about-us"
+   },
+   "awards": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "a7d350d40a202afb07dbd74cd54916b328f77e7dad9a26d978e8a57157984610",
+    "status": 200,
+    "textLines": 99,
+    "url": "https://mitatronics.com/awards"
+   },
+   "blogs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e9d7c849eb7c50e251d90f5d72950898b526fa7286376b31744ae7fb1e28b54d",
+    "status": 200,
+    "textLines": 36,
+    "url": "https://mitatronics.com/blogs"
+   },
+   "career": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "968b4a738ee5c28cd15973ee77baac955b51f848e66dcaab821c91b5213c9017",
+    "status": 200,
+    "textLines": 75,
+    "url": "https://mitatronics.com/career"
+   },
+   "contact-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9a5e7070812f0a568af428d19fb56ae819a3e3c837a1fc166f8cfe6e4729fa69",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://mitatronics.com/contact-us"
+   },
+   "contract-manufacturing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "810d48fe6a6cc835f8f24ae8ce09da4b14e6f2e88ba2e92a523129c11de98600",
+    "status": 200,
+    "textLines": 36,
+    "url": "https://mitatronics.com/contract-manufacturing"
+   },
+   "disclaimer": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "59df23a49ff7b0edfa51f9efe27eaa205da010bb19f0fc9bdad5750e485e6ed9",
+    "status": 200,
+    "textLines": 17,
+    "url": "https://mitatronics.com/disclaimer"
+   },
+   "engineering-design-services": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c81b322665bcee68181fc0aa47fdca4fb2acfb509d8bf3423458b4c914a90a2a",
+    "status": 200,
+    "textLines": 15,
+    "url": "https://mitatronics.com/engineering-design-services"
+   },
+   "gallery": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "53e30d76488e559152dbf954bb0191464bd4cbcd8d35a9fca3d5946af84c320e",
+    "status": 200,
+    "textLines": 98,
+    "url": "https://mitatronics.com/gallery"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fc71121970bfd9d246a5900b62d6e9538de9e4e5122454fbf5d6957561746a33",
+    "status": 200,
+    "textLines": 130,
+    "url": "https://mitatronics.com"
+   },
+   "infrastructure": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7892b6cc6175b642aade61a9847303750231c66ed02814d14d8832e15fb469f1",
+    "status": 200,
+    "textLines": 15,
+    "url": "https://mitatronics.com/infrastructure"
+   },
+   "internship": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cde8d0580a582d6e4118ce989901d4572430860365ae081df213662070d96fb0",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://mitatronics.com/internship"
+   },
+   "pdf-assets-mitatronics-brochure-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d0c0913e3437854b852e6ae9bfc136e34ea35378ffaab59c3022385a9d44b7d2",
+    "status": 200,
+    "textLines": 60,
+    "url": "https://mitatronics.com/assets/mitatronics-brochure.pdf"
+   },
+   "pdf-assets-vibration-test-article-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9faab4c9a29c940df39d3d1edfe39e76cd2d31bf505afb9e0198615dd42cf781",
+    "status": 200,
+    "textLines": 112,
+    "url": "https://mitatronics.com/assets/vibration-test-article.pdf"
+   },
+   "pdf-uploads-blogs-1-company-newsletter-volume-3-october-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "331a91ce63411e39edb4c0f02563cb1234b91d8d743abab221eb8f80722e54ab",
+    "status": 200,
+    "textLines": 62,
+    "url": "https://mitatronics.com/./uploads/blogs/1._Company_Newsletter_volume_3_-_october.pdf"
+   },
+   "pdf-uploads-blogs-2-company-newsletter-volume-2-september-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "84e86c4a95ec89cdd32a39960aa82ab4d7f7dae86e9672e24c3400b60b39199f",
+    "status": 200,
+    "textLines": 85,
+    "url": "https://mitatronics.com/./uploads/blogs/2.Company_newsletter_volume-_2_September.pdf"
+   },
+   "pdf-uploads-blogs-3-company-newsletter-volume-1-august-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f5a8a3bda8007541654bd4f923ea22a46c28120a90a03252c97d48fc541d2a55",
+    "status": 200,
+    "textLines": 73,
+    "url": "https://mitatronics.com/./uploads/blogs/3.Company_newsletter_volume-_1_August.pdf"
+   },
+   "pdf-uploads-blogs-ceo-magazine-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "91db582d69f2497387792b2fafb7f9781213f072861b170ac258c58afff98ea2",
+    "status": 200,
+    "textLines": 60,
+    "url": "https://mitatronics.com/./uploads/blogs/CEO-Magazine.pdf"
+   },
+   "pdf-uploads-blogs-company-newsletter-vol-5-feb-2-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "61e369d79a985dad0f8cc4c66c0d6fb275bc44e1697388d7baae65c7aea8fa7e",
+    "status": 200,
+    "textLines": 79,
+    "url": "https://mitatronics.com/./uploads/blogs/COMPANY_NEWSLETTER_vol-_5_feb_(2).pdf"
+   },
+   "pdf-uploads-blogs-company-newsletter-vol-6-march-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5915a307b1caec3addb1acaa3ec5a8c13b9490ccff2133220d76036d62e96334",
+    "status": 200,
+    "textLines": 47,
+    "url": "https://mitatronics.com/./uploads/blogs/COMPANY_NEWSLETTER_vol-_6_march.pdf"
+   },
+   "pdf-uploads-blogs-company-newsletter-volume-4-january-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "61d5aa2a98de2442d2d019b65e6cb1c9322d185db56e62fa569a565a3f96568a",
+    "status": 200,
+    "textLines": 59,
+    "url": "https://mitatronics.com/./uploads/blogs/Company_newsletter_volume-_4_January.pdf"
+   },
+   "pdf-uploads-blogs-ems-zone-mitatronics-sep-2016-4-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d743dec179f6eac2f216f24324a9ba8a58581be10f13e51f34ba502a06250023",
+    "status": 200,
+    "textLines": 130,
+    "url": "https://mitatronics.com/./uploads/blogs/EMS_Zone-Mitatronics_Sep_2016_(4).pdf"
+   },
+   "sitemap": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7d86981651c1c417e370f3672f4410e0f1467585c4f2818a256424807f72d269",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://mitatronics.com/sitemap"
+   },
+   "team": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ccb09d42f51cc6502720aab571ce26153f97f18ba1e2ef64829b39897094543f",
+    "status": 200,
+    "textLines": 31,
+    "url": "https://mitatronics.com/team"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-015": "0201",
+  "ASM-016": [
+   "0201 package supported",
+   "QFN / DFN",
+   "LGA",
+   "PoP (package on package) / CSP / WLCSP"
+  ],
+  "ASM-029": [
+   "Lead-free process (SAC305 or similar)"
+  ],
+  "ASM-031": [
+   "ESD-controlled production area",
+   "Board cleaning (ultrasonic / aqueous)"
+  ],
+  "ASM-032": [
+   "Conformal coating",
+   "Potting / encapsulation",
+   "MCU programming / firmware flashing",
+   "Box build / enclosure and cable harness integration"
+  ],
+  "ASM-035": [
+   "Cable and wire harness assembly"
+  ],
+  "CO-021": [
+   "ISO 9001",
+   "ISO 14001 (environment)",
+   "RoHS compliant process"
+  ],
+  "FAB-024": [
+   "Press-fit holes"
+  ],
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)"
+  ],
+  "QA-002": [
+   "Functional test (FCT)",
+   "Burn-in / thermal cycling"
+  ],
+  "QA-003": [
+   "Serial number traceability for every board",
+   "MSL moisture-barrier packaging with humidity card"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "We aspire to become the most preferred Electronics Manufacturing Partner for Our Customers the medium volume, high mix and high tech"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "contract-manufacturing",
+     "quote": "0201 passives 16 mil fine pitch IC’s to QFN/LGA/BGA/CSP"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "contract-manufacturing",
+     "quote": "0201 passives 16 mil fine pitch IC’s to QFN/LGA/BGA/CSP"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-029": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "team",
+     "quote": "publications in the field of Thermal Management of Electronics, Lead free Soldering and Reliability of electronics."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-031": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pdf-assets-mitatronics-brochure-pdf",
+     "quote": "| Electro Static Discharge [ESD] & Its importance in Electronics Manufacturing Facility"
+    },
+    {
+     "src": "home",
+     "quote": "Ultrasonic Cleaning Machine"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "contract-manufacturing",
+     "quote": "material, printed circuit board assemblies, wire harness, box build, conformal coating, testing, tooling, burn in and system integration."
+    },
+    {
+     "src": "contract-manufacturing",
+     "quote": "Conformal Coating and Potting:"
+    },
+    {
+     "src": "contract-manufacturing",
+     "quote": "Programming tools for all generic micro controllers"
+    },
+    {
+     "src": "contract-manufacturing",
+     "quote": "sourcing of bill of material, printed circuit board assemblies, wire harness, box build, conformal coating, testing, tooling, burn in and system"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-035": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "contract-manufacturing",
+     "quote": "sourcing of bill of material, printed circuit board assemblies, wire harness, box build, conformal coating, testing, tooling, burn in and system"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pdf-assets-mitatronics-brochure-pdf",
+     "quote": "| EN ISO 9001"
+    },
+    {
+     "src": "pdf-assets-mitatronics-brochure-pdf",
+     "quote": "| EN ISO 14001"
+    },
+    {
+     "src": "engineering-design-services",
+     "quote": "ROHS Compliant Electronics"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "contract-manufacturing",
+     "quote": "PTH to Pressfit"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pdf-assets-vibration-test-article-pdf",
+     "quote": "Pre-Test Inspection: Visual"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "contract-manufacturing",
+     "quote": "Equipped with all basic tools and testing equipments for functional testing of printed circuit board assemblies"
+    },
+    {
+     "src": "contract-manufacturing",
+     "quote": "wire harness, box build, conformal coating, testing, tooling, burn in and system integration."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-003": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "contract-manufacturing",
+     "quote": "is solid to provide 100% genuine goods and timely service and 100% traceability."
+    },
+    {
+     "src": "contract-manufacturing",
+     "quote": "Our IQC team is well trained to check for MSL, batch code and technical specifications for incoming goods."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

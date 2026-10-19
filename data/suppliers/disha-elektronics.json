@@ -1,0 +1,509 @@
+{
+ "supplier": {
+  "id": "disha-elektronics",
+  "name": "Disha Elektronics",
+  "basis": "extracted",
+  "website": "https://dishaelektronics.com",
+  "comment": null,
+  "sources": {
+   "about": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bddd51cc079df99368f6502df79efd2df62878113d62348904b804a5b56cccad",
+    "status": 200,
+    "textLines": 32,
+    "url": "https://dishaelektronics.com/about/"
+   },
+   "contact-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b9cc26c2795aa14b9ed98e2d02a2be70d1b6d4f0c18b7eea960a28a7795bc787",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://dishaelektronics.com/contact-us/"
+   },
+   "electronic-components": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f8e627efaf290c21bef3bed9610e11c3e4847ff52db49011f3f6a4ca9c916c4c",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://dishaelektronics.com/electronic-components/"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b2cee3200f86159a0db8e5f350571da10fd9d04206afbab4f4ef10dcdc9c22f5",
+    "status": 200,
+    "textLines": 42,
+    "url": "https://dishaelektronics.com"
+   },
+   "online-quote": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "6df04e60c7f1879ffba4f61c382bb3d6be3e84b6659fb9964b14547c56de6530",
+    "status": 200,
+    "textLines": 130,
+    "url": "https://dishaelektronics.com/online-quote/"
+   },
+   "pdf-wp-content-uploads-2020-09-disha-elektronics-9k-icl-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a025b37a2091e7eb552340db73125fdf77166da44c50dca1c0d718d58ffc98b8",
+    "status": 200,
+    "textLines": 24,
+    "url": "http://dishaelektronics.com/wp-content/uploads/2020/09/DISHA-ELEKTRONICS-9K-ICL.pdf"
+   },
+   "printed-circuit-boards": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "76ff2f3da23608b8d3b309a4a428e69cc25fc21c9e87581bbe0f04507865a53a",
+    "status": 200,
+    "textLines": 112,
+    "url": "https://dishaelektronics.com/printed-circuit-boards/"
+   },
+   "rapid-prototyping": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ba43b702152dd51cb5d2b40712d6f0878bdee5b852a6e174869ea9e9e6e19d0f",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://dishaelektronics.com/rapid-prototyping/"
+   },
+   "shortcodes-knowledge-base": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6b19cefaf2692c1e2a6f929ed0bfefcf6b51fab2d0fae5fd5d470445d03fa5ba",
+    "status": 200,
+    "textLines": 96,
+    "url": "https://dishaelektronics.com/shortcodes/knowledge-base/"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "CO-004": 1997,
+  "CO-021": [
+   "ISO 9001",
+   "UL certified PCB (UL file number in Notes)"
+  ],
+  "FAB-001": 1,
+  "FAB-002": 28,
+  "FAB-004": [
+   "FR4 mid Tg (150 to 170 C)",
+   "FR4 high Tg (170 C or above)"
+  ],
+  "FAB-005": [
+   "Rogers / PTFE high-frequency laminates",
+   "Aluminium metal core PCB (MCPCB)",
+   "Polyimide flex PCB"
+  ],
+  "FAB-015": 0.2,
+  "FAB-016": 7.0,
+  "FAB-017": [
+   "0.4 mm",
+   "0.8 mm",
+   "1.6 mm",
+   "2.4 mm"
+  ],
+  "FAB-020": [
+   "1 oz",
+   "2 oz",
+   "4 oz"
+  ],
+  "FAB-022": 6.0,
+  "FAB-023": 6.0,
+  "FAB-024": [
+   "Controlled impedance",
+   "Gold fingers",
+   "Heavy copper (3 oz and above) boards"
+  ],
+  "FAB-026": 0.089,
+  "FAB-027": 0.102,
+  "FAB-034": 0.1,
+  "FAB-050": [
+   "Laser microvias"
+  ],
+  "FAB-055": [
+   "HASL / lead-free",
+   "ENIG (immersion gold)",
+   "OSP",
+   "Immersion silver",
+   "Immersion tin",
+   "Hard gold (edge connectors)"
+  ],
+  "FAB-058": [
+   "green",
+   "matte green",
+   "black",
+   "matte black",
+   "blue",
+   "red",
+   "white",
+   "yellow"
+  ],
+  "FAB-082": [
+   "V-score (V-cut) offered"
+  ],
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)",
+   "Microsection report on request",
+   "Ionic contamination (cleanliness) testing",
+   "UL 94V-0 flame rating"
+  ],
+  "FAB-096": [
+   "IPC-6012 Class 2",
+   "IPC-A-600 Class 2"
+  ],
+  "QA-001": [
+   "Microsection analysis"
+  ],
+  "QA-002": [
+   "Automated optical inspection (AOI)",
+   "Functional test (FCT)",
+   "Manual visual inspection under magnification"
+  ]
+ },
+ "detail": {
+  "CO-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "Since 1997 Disha Elektronics has demonstrated an infallible commitment to"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "online-quote",
+     "quote": "ISO 9001:2015"
+    },
+    {
+     "src": "printed-circuit-boards",
+     "quote": "Our factory in China has IS0-9001:2008 and UL Certification."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Rigid PCB from 1 layer to 28 layers, FPCB from 1 layer to 4 layers."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Rigid PCB from 1 layer to 28 layers, FPCB from 1 layer to 4 layers."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Base Material: FR4(TG135,TG150,TG170,TG180), BT"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "printed-circuit-boards",
+     "quote": "ROW: Base material | FR4(Shengyi China, ITEQ KB A+, HZ), HI-TG, Fr06, Rogers, Taconic, Argon, Nalco, Isola and so on | Finished Surface |"
+    },
+    {
+     "src": "about",
+     "quote": "• Aluminium clad Laminate"
+    },
+    {
+     "src": "home",
+     "quote": "FPC"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "printed-circuit-boards",
+     "quote": "thickness: 60Z Max Production size: 600x800mm Board Thickness: D/S: 0.2-7.0mm, Multilayers: 0.40-7.0mm Min Solder Mask Bridge: >=0.08mm Aspect"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "printed-circuit-boards",
+     "quote": "thickness: 60Z Max Production size: 600x800mm Board Thickness: D/S: 0.2-7.0mm, Multilayers: 0.40-7.0mm Min Solder Mask Bridge: >=0.08mm Aspect"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-017": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Min.Board thickness: 0.4mm"
+    },
+    {
+     "src": "printed-circuit-boards",
+     "quote": "Bridge: >=0.08mm Aspect ratio: 15:1 Plugging Vias capability: 0.2-0.8mm"
+    },
+    {
+     "src": "printed-circuit-boards",
+     "quote": "board thickness: 1.6mm"
+    },
+    {
+     "src": "home",
+     "quote": "Min.Board thickness: 2.4mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-020": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Copper thickness: 1oz-6oz"
+    },
+    {
+     "src": "printed-circuit-boards",
+     "quote": "lLthick copper thickness: 2oz,"
+    },
+    {
+     "src": "printed-circuit-boards",
+     "quote": "copper thickness:4oz, immersion gold 3us ,"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-022": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Copper thickness: 1oz-6oz"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-023": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Max.Copper thickness: Outer 6OZ,Inner 4OZ"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "printed-circuit-boards",
+     "quote": "impedance control testing, micro-sectioning, thermal shock testing."
+    },
+    {
+     "src": "printed-circuit-boards",
+     "quote": "Treatment | ENIG (immersion Gold) +OSP, ENIG(immersion Gold) +Gold Finger, Flash Gold Finger, immersion Silve + Gold Finger, Immersion Tin +"
+    },
+    {
+     "src": "printed-circuit-boards",
+     "quote": "lLthick copper thickness: 2oz,"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-026": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "printed-circuit-boards",
+     "quote": "ROW: Technical Specification | Minimum line width/gap: 3.5/4mil (laser drill) Minimum hole size: 0.15 mm (mechanical drill) /4 mill"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-027": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "printed-circuit-boards",
+     "quote": "ROW: Technical Specification | Minimum line width/gap: 3.5/4mil (laser drill) Minimum hole size: 0.15 mm (mechanical drill) /4 mill"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-034": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "printed-circuit-boards",
+     "quote": "Width/Space 0.07mm ,Min via holes 0.1mm ,"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-050": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "HDI PCB"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "online-quote",
+     "quote": "Final FinishNo CopperBare CopperHASLLead free HASLImmersion GoldImmersion SilverImmersion TinOSP (Entek)Flash Gold"
+    },
+    {
+     "src": "home",
+     "quote": "Surface finished: ENIG"
+    },
+    {
+     "src": "home",
+     "quote": "Surface finished: ENIG, ImAg, ImSn, OSP, HASL, Plating gold"
+    },
+    {
+     "src": "online-quote",
+     "quote": "CopperBare CopperHASLLead free HASLImmersion GoldImmersion SilverImmersion TinOSP (Entek)Flash Gold"
+    },
+    {
+     "src": "printed-circuit-boards",
+     "quote": "ENIG (Immersion Gold) OSP (Entek), Immersion Tin, Immersion Silver, Hard Gold"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-058": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "printed-circuit-boards",
+     "quote": "& Fine Pitch board | Solder Mask | Nanya & Taiyo; LPI & Matt Red, green,yellow, white, blue, black."
+    },
+    {
+     "src": "online-quote",
+     "quote": "Mask ColorGreenMatte GreenBlackMatte BlackBlueYellowRedWhite"
+    },
+    {
+     "src": "printed-circuit-boards",
+     "quote": "Mask | Nanya & Taiyo; LPI & Matt Red, green,yellow, white, blue, black."
+    },
+    {
+     "src": "printed-circuit-boards",
+     "quote": "| Solder Mask | Nanya & Taiyo; LPI & Matt Red, green,yellow, white, blue, black."
+    },
+    {
+     "src": "printed-circuit-boards",
+     "quote": "BGA & Fine Pitch board | Solder Mask | Nanya & Taiyo; LPI & Matt Red, green,yellow, white, blue, black."
+    },
+    {
+     "src": "printed-circuit-boards",
+     "quote": "board | Solder Mask | Nanya & Taiyo; LPI & Matt Red, green,yellow, white, blue, black."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-082": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "• V cut machine"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "printed-circuit-boards",
+     "quote": "DISHA Perform: 100% visual and AOI inspection, electrical testing, High Voltage testing."
+    },
+    {
+     "src": "printed-circuit-boards",
+     "quote": "impedance control testing, micro-sectioning, thermal shock testing."
+    },
+    {
+     "src": "printed-circuit-boards",
+     "quote": "testing reliability testing, insulating resistance testing ionic cleanliness testing."
+    },
+    {
+     "src": "home",
+     "quote": "Base Material: FR4, Aluminum, CEM1, CEM-3, 94V0, 94HB"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-096": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "printed-circuit-boards",
+     "quote": "recognized workmanship standards(IPC-600G class II and IPC-60126 class II standard)."
+    },
+    {
+     "src": "printed-circuit-boards",
+     "quote": "in compliance with internationally recognized workmanship standards(IPC-600G class II and IPC-60126 class II standard)."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "printed-circuit-boards",
+     "quote": "impedance control testing, micro-sectioning, thermal shock testing."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "printed-circuit-boards",
+     "quote": "DISHA Perform: 100% visual and AOI inspection, electrical testing, High Voltage testing."
+    },
+    {
+     "src": "printed-circuit-boards",
+     "quote": "or +0.05/-0mm) Outline Tolerance: ±0.15min (min±0.10mm) Functional test: Insulating resistance: 50 ohms (normality) Peel off strength:"
+    },
+    {
+     "src": "printed-circuit-boards",
+     "quote": "100% Outgoing QC visual inspection is conducted."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

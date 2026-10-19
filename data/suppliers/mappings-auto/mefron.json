@@ -1,0 +1,507 @@
+{
+ "supplier": "mefron",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 106 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "About Mefron Technologies | Electronics Manufacturing Company"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "Through-hole (THT) assembly",
+    "Mixed SMT + THT",
+    "Wave soldering",
+    "Selective soldering",
+    "BGA assembly",
+    "Flex PCB assembly"
+   ],
+   "evidence": [
+    {
+     "src": "electronic-manufacturing-services",
+     "quote": "Most modern equipment, such as pick-and-place machines, SMT lines, wire harness techniques, high-accuracy paste printers, RoHS"
+    },
+    {
+     "src": "electronic-manufacturing-services",
+     "quote": "SMT, through-hole, and mixed technology assembly with advanced AOI and X-ray"
+    },
+    {
+     "src": "electronic-manufacturing-services",
+     "quote": "SMT, through-hole, and mixed technology assembly with advanced AOI and X-ray inspection."
+    },
+    {
+     "src": "infrastructure-manufacturing-facilities",
+     "quote": "automatic axial machines, a 10-zone RoHS compliant reflow and wave soldering machine, inline SPI & AOI with reject PCBA conveyor movement, and"
+    },
+    {
+     "src": "services-pcb-assembly",
+     "quote": "Selective soldering targets specific areas on mixed-technology boards with"
+    },
+    {
+     "src": "electronic-manufacturing-services",
+     "quote": "printers, RoHS process-approved reflow, and an in-house IR-based BGA rework station, enable us to produce products of any complexity at"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-008",
+   "value": "74 x 74",
+   "evidence": [
+    {
+     "src": "services-pcb-assembly",
+     "quote": "SMT Component Size: 0201 to 74mm X 74mm and 32 x 180mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-015",
+   "value": "01005",
+   "evidence": [
+    {
+     "src": "services-pcb-assembly",
+     "quote": "Handles a wide range of packages including 01005, BGA, and QFN."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-016",
+   "selected": [
+    "01005 package supported",
+    "0201 package supported",
+    "QFN / DFN",
+    "QFP / TQFP / LQFP",
+    "PoP (package on package) / CSP / WLCSP"
+   ],
+   "evidence": [
+    {
+     "src": "electronic-manufacturing-services",
+     "quote": "High-speed pick-and-place up to 01005 parts"
+    },
+    {
+     "src": "electronic-manufacturing-services",
+     "quote": "Fine Pitch (0201 and 01005)"
+    },
+    {
+     "src": "infrastructure-equipment",
+     "quote": "Camera/Prism based BGA/CSP QFN Alignment System"
+    },
+    {
+     "src": "projects-automotive-ecu-assembly",
+     "quote": "SMT assembly with 0201 passive components and fine-pitch QFP/BGA ICs"
+    },
+    {
+     "src": "electronic-manufacturing-services",
+     "quote": "IR-based rework station for BGA & CSP"
+    },
+    {
+     "src": "services-pcb-assembly",
+     "quote": "SMT Component Size: 0201 to 74mm X 74mm and 32 x 180mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-018",
+   "value": 0.25,
+   "evidence": [
+    {
+     "src": "services-pcb-assembly",
+     "quote": "BGA Pitch: 0.25mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-026",
+   "value": "fuji",
+   "evidence": [
+    {
+     "src": "infrastructure-equipment",
+     "quote": "Hi-Speed Pick & Place | FUJI"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-029",
+   "selected": [
+    "Nitrogen reflow available",
+    "Lead-free process (SAC305 or similar)"
+   ],
+   "evidence": [
+    {
+     "src": "services-pcb-assembly",
+     "quote": "Reflow profiles are customized per assembly with nitrogen atmosphere for sensitive assemblies."
+    },
+    {
+     "src": "infrastructure-equipment",
+     "quote": "350°C maximum operating temperature (Lead-Free Approved Reflow)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-031",
+   "selected": [
+    "MSD handling and baking oven",
+    "ESD-controlled production area"
+   ],
+   "evidence": [
+    {
+     "src": "services-industrial-spray-painting",
+     "quote": "Baking oven curing for durability"
+    },
+    {
+     "src": "infrastructure",
+     "quote": "Modern warehousing facility with inventory management systems, ESD-safe storage, and efficient logistics operations."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "Conformal coating",
+    "Potting / encapsulation",
+    "MCU programming / firmware flashing",
+    "BGA rework and reballing",
+    "Serial number / label marking",
+    "Box build / enclosure and cable harness integration"
+   ],
+   "evidence": [
+    {
+     "src": "electronic-manufacturing-services",
+     "quote": "Conformal Coating"
+    },
+    {
+     "src": "electronic-manufacturing-services",
+     "quote": "Protective conformal coating and epoxy potting for PCB and electronic assemblies."
+    },
+    {
+     "src": "industries-consumer-electronics",
+     "quote": "Firmware & Software Flashing"
+    },
+    {
+     "src": "electronic-manufacturing-services",
+     "quote": "printers, RoHS process-approved reflow, and an in-house IR-based BGA rework station, enable us to produce products of any complexity at flexible"
+    },
+    {
+     "src": "industries-consumer-electronics",
+     "quote": "Additionally, we provide private label SKD assembly services in the consumer electronics and appliances"
+    },
+    {
+     "src": "electronic-manufacturing-services",
+     "quote": "Most modern equipment, such as pick-and-place machines, SMT lines, wire harness techniques, high-accuracy paste printers, RoHS process-approved"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-035",
+   "selected": [
+    "Cable and wire harness assembly",
+    "Custom / branded packaging"
+   ],
+   "evidence": [
+    {
+     "src": "electronic-manufacturing-services",
+     "quote": "Most modern equipment, such as pick-and-place machines, SMT lines, wire harness techniques, high-accuracy paste printers, RoHS process-approved"
+    },
+    {
+     "src": "services-box-build-assembly",
+     "quote": "box-building services cater to everything you need for your custom packaging."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "ISO 9001",
+    "IATF 16949 (automotive)",
+    "ISO 13485 (medical)",
+    "AS9100 (aerospace)",
+    "ISO 14001 (environment)",
+    "RoHS compliant process",
+    "REACH compliant"
+   ],
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "ISO 9001:2015 Certified"
+    },
+    {
+     "src": "about",
+     "quote": "IATF 16949:2016"
+    },
+    {
+     "src": "about",
+     "quote": "ISO 13485:2016"
+    },
+    {
+     "src": "industries-defence-military",
+     "quote": "AS9100D"
+    },
+    {
+     "src": "about",
+     "quote": "ISO 14001:2015"
+    },
+    {
+     "src": "electronic-manufacturing-services",
+     "quote": "SMT lines, wire harness techniques, high-accuracy paste printers, RoHS process-approved reflow, and an in-house IR-based BGA rework"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Polyimide flex PCB",
+    "Rigid-flex PCB"
+   ],
+   "evidence": [
+    {
+     "src": "industries-iot",
+     "quote": "we offer a variety of PCB assembly services with flex and rigid-flex PCBs."
+    },
+    {
+     "src": "industries-iot",
+     "quote": "Rigid-Flex Assembly"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-009",
+   "value": 50.0,
+   "evidence": [
+    {
+     "src": "services-pcb-assembly",
+     "quote": "PCB Size - Min: 50mm X 50mm, Max: 508mm X 400mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-010",
+   "value": 50.0,
+   "evidence": [
+    {
+     "src": "services-pcb-assembly",
+     "quote": "PCB Size - Min: 50mm X 50mm, Max: 508mm X 400mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-015",
+   "value": 0.4,
+   "evidence": [
+    {
+     "src": "infrastructure-equipment",
+     "quote": "GPX-C can support 50 x 50mm to 610 x 610mm and PCB Thickness 0.4 to 6.0mm."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-016",
+   "value": 6.0,
+   "evidence": [
+    {
+     "src": "infrastructure-equipment",
+     "quote": "GPX-C can support 50 x 50mm to 610 x 610mm and PCB Thickness 0.4 to 6.0mm."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-024",
+   "selected": [
+    "Controlled impedance"
+   ],
+   "evidence": [
+    {
+     "src": "services-circuit-design",
+     "quote": "Expert impedance-controlled routing and power plane design for high-frequency,"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-090",
+   "selected": [
+    "100% electrical test (flying probe or fixture)"
+   ],
+   "evidence": [
+    {
+     "src": "projects-medical-device-harness",
+     "quote": "standards — biocompatible materials, clean room assembly, and 100% electrical testing for every unit."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-096",
+   "selected": [
+    "IATF 16949",
+    "ISO 13485"
+   ],
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "IATF 16949:2016"
+    },
+    {
+     "src": "about",
+     "quote": "ISO 13485:2016"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-001",
+   "selected": [
+    "Fixture / bed-of-nails electrical test"
+   ],
+   "evidence": [
+    {
+     "src": "services-box-build-assembly",
+     "quote": "Testing/test fixture"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Solder paste inspection (SPI)",
+    "Automated optical inspection (AOI)",
+    "2D X-ray inspection",
+    "In-circuit test (ICT)",
+    "Functional test (FCT)",
+    "Burn-in / thermal cycling",
+    "High-pot / safety test",
+    "Manual visual inspection under magnification"
+   ],
+   "evidence": [
+    {
+     "src": "infrastructure-manufacturing-facilities",
+     "quote": "a 10-zone RoHS compliant reflow and wave soldering machine, inline SPI & AOI with reject PCBA conveyor movement, and offline X-ray"
+    },
+    {
+     "src": "electronic-manufacturing-services",
+     "quote": "SMT, through-hole, and mixed technology assembly with advanced AOI and X-ray inspection."
+    },
+    {
+     "src": "electronic-manufacturing-services",
+     "quote": "through-hole, and mixed technology assembly with advanced AOI and X-ray inspection."
+    },
+    {
+     "src": "industries-defence-military",
+     "quote": "In-Circuit Testing (ICT)"
+    },
+    {
+     "src": "industries-communication",
+     "quote": "of testing and inspection techniques, such as visual inspection, functional testing, and environmental testing."
+    },
+    {
+     "src": "industries-defence-military",
+     "quote": "Assemblies are subjected to thermal cycling, humidity, vibration, and shock testing to confirm reliable"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-003",
+   "selected": [
+    "First article inspection (FAI) report",
+    "Serial number traceability for every board",
+    "Test report supplied with shipment",
+    "MSL moisture-barrier packaging with humidity card"
+   ],
+   "evidence": [
+    {
+     "src": "services-circuit-design",
+     "quote": "First Article Assembly"
+    },
+    {
+     "src": "infrastructure-equipment",
+     "quote": "Configured with FUJI intelligent feeder — supports component traceability, feeder maintenance function & component exhaust warning"
+    },
+    {
+     "src": "services-product-testing",
+     "quote": "Test report documentation"
+    },
+    {
+     "src": "services-electronic-packaging",
+     "quote": "Moisture barrier packaging"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-001",
+   "selected": [
+    "Turnkey (you buy all components)",
+    "Consigned / kitted (customer supplies all parts)",
+    "Customer-supplied parts accepted",
+    "Global distributor sourcing"
+   ],
+   "evidence": [
+    {
+     "src": "electronic-manufacturing-services",
+     "quote": "Our facility offers comprehensive turnkey manufacturing solutions to global players, including rapid"
+    },
+    {
+     "src": "electronic-manufacturing-services",
+     "quote": "Both Turnkey & Consigned"
+    },
+    {
+     "src": "electronic-manufacturing-services",
+     "quote": "Full procurement or client-supplied materials"
+    },
+    {
+     "src": "industries-consumer-electronics",
+     "quote": "Global Sourcing & Procurement"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

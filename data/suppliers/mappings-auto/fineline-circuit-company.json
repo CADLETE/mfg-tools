@@ -1,0 +1,203 @@
+{
+ "supplier": "fineline-circuit-company",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 16 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "As a leading PCB manufacturer in India, we offer PCB prototyping and SMT assembly, continuously innovating to enhance the manufacturing process and"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "As a leading PCB manufacturer in India, we offer PCB prototyping and SMT assembly, continuously innovating to enhance the manufacturing"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-004",
+   "value": 2001,
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "Fine Circuits and Components Private Limited, established in 2001, is a 100% Export Oriented Unit (EOU) specializing in high-quality"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "UL certified PCB (UL file number in Notes)"
+   ],
+   "evidence": [
+    {
+     "src": "ul-certified-pcb-manufacturer-ensuring-safety-quality-and-global-compl",
+     "quote": "UL Certified PCB Manufacturer Ensuring Safety, Quality, and Global Compliance"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "single-layer-board",
+     "quote": "Single-Layer PCB Manufacturer in India | FCC India"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-002",
+   "value": 6,
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "up to 6 layers"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Rogers / PTFE high-frequency laminates",
+    "Aluminium metal core PCB (MCPCB)"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Teflon PCB"
+    },
+    {
+     "src": "about",
+     "quote": "Metal Cladded"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-022",
+   "value": 6.0,
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "6 OZ copper thickness boards"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-024",
+   "selected": [
+    "Controlled impedance",
+    "Carbon ink / carbon contacts"
+   ],
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "Controlled Impedance Boards"
+    },
+    {
+     "src": "about",
+     "quote": "Carbon printing"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-049",
+   "selected": [
+    "Via-in-pad"
+   ],
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "Via in Pad capabilities"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-050",
+   "selected": [
+    "Blind vias",
+    "Buried vias",
+    "Laser microvias"
+   ],
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "Blind Vias"
+    },
+    {
+     "src": "about",
+     "quote": "buried vias"
+    },
+    {
+     "src": "hdi-pcb-manufacturer-india-powering-high-density-high-performance-elec",
+     "quote": "HDI PCB Manufacturer India Powering High-Density, High-Performance"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "ENIG (immersion gold)",
+    "Hard gold (edge connectors)"
+   ],
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "ENIG"
+    },
+    {
+     "src": "about",
+     "quote": "Hard Gold Plating"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-090",
+   "selected": [
+    "100% electrical test (flying probe or fixture)"
+   ],
+   "evidence": [
+    {
+     "src": "hdi-pcb-manufacturer-india-powering-high-density-high-performance-elec",
+     "quote": "Reliable manufacturers follow strict quality standards, including electrical testing, impedance control, and thermal reliability checks."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

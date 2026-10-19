@@ -1,0 +1,1152 @@
+{
+ "supplier": {
+  "id": "elin-electronics",
+  "name": "Elin Electronics Ltd",
+  "basis": "extracted",
+  "website": "https://elinindia.com",
+  "comment": null,
+  "sources": {
+   "assembly-belts": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d80170368a15b7bcfad618063141fcbd3ed4a56f486275d20adc4744bddf5009",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://www.elinindia.com/assembly-belts/"
+   },
+   "benefits-of-using-air-motors-in-food-beverage-industries": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e119a7922cf02ee91a0698ce781825804ef75f70f7b37c57ef6105434006e108",
+    "status": 200,
+    "textLines": 67,
+    "url": "https://www.elinindia.com/benefits-of-using-air-motors-in-food-beverage-industries/"
+   },
+   "blogs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f2643ee7de9e9c6be9d58863f9795161d352dc5c1fd37ef6b664aa5a18cd4e53",
+    "status": 200,
+    "textLines": 15,
+    "url": "https://www.elinindia.com/blogs/"
+   },
+   "careers": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3bfb284d5a2006aa9325a45f4f42913bec49ecce7e0fea22a9a34ab2fedd1ff1",
+    "status": 200,
+    "textLines": 82,
+    "url": "https://www.elinindia.com/careers/"
+   },
+   "choosing-the-right-air-motor-for-your-needs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "518d70cac060e885eb06cdd175d2f6188ad4a3424083d9570a80cae6a2299378",
+    "status": 200,
+    "textLines": 61,
+    "url": "https://www.elinindia.com/choosing-the-right-air-motor-for-your-needs/"
+   },
+   "contact-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "da76cf4aa0b15094982f30b551ee942af5da8970494ed2a5c58a9be54990ae87",
+    "status": 200,
+    "textLines": 33,
+    "url": "https://www.elinindia.com/contact-us/"
+   },
+   "development-engineering": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "be46bfdce77eacae0a6d91720a20a6113f7feebe70d9bc4d67f17b790f491228",
+    "status": 200,
+    "textLines": 35,
+    "url": "https://www.elinindia.com/development-engineering/"
+   },
+   "die-casting": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bbb2138dbd729399ade420c1968b13347b42813eae7cc45a6d69f46dc3dc19b2",
+    "status": 200,
+    "textLines": 29,
+    "url": "https://www.elinindia.com/die-casting/"
+   },
+   "e-waste-collection-point": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b621c1b9c9ce9102187a29d5484f542749e79c5f57d2e5be532cfe0e08d4de22",
+    "status": 200,
+    "textLines": 72,
+    "url": "https://www.elinindia.com/e-waste-collection-point/"
+   },
+   "electronics-manufacturing-services": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ed861a98304933a75ce5bffdd8560699652e55d25d04fff5cb9c6f9cc1717f3c",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://www.elinindia.com/electronics-manufacturing-services/"
+   },
+   "garments-care": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f84be5109e3b5d294827c6dcb4183bd81135ae8fe1a405e92de919cb690f2226",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://www.elinindia.com/garments-care/"
+   },
+   "home-comfort": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "38b026dbdd69653de02ec5e75dd29ed1d7aa691bdc00b42dc354914000106029",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://www.elinindia.com/home-comfort/"
+   },
+   "home-entertainment": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8ece961a0784b1eb08daabd3c980b3eb7dd33b6d39a67ec95f19747d2be20e8e",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://www.elinindia.com/home-entertainment/"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "74f880ab0b369913722bc7ad21d65d15b90ed378e3df1f1c409d2eda04e1c6e7",
+    "status": 200,
+    "textLines": 165,
+    "url": "https://www.elinindia.com/"
+   },
+   "how-air-motors-improve-safety-in-hazardous-work-environments": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "01b7dd498b3d1f474785892288f699de2cc97c6c366a65cf9b8c29825bf4b913",
+    "status": 200,
+    "textLines": 48,
+    "url": "https://www.elinindia.com/how-air-motors-improve-safety-in-hazardous-work-environments/"
+   },
+   "injection-moulding": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a51474879d2f90e591fcaea00b9a92fc536ab2191e00ca9e5fc2e567df47a008",
+    "status": 200,
+    "textLines": 30,
+    "url": "https://www.elinindia.com/injection-moulding/"
+   },
+   "investor": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9d1d2bb623b439c96ac8c441361f624d710a29f557c91caa997e726b16cd5901",
+    "status": 200,
+    "textLines": 759,
+    "url": "https://www.elinindia.com/investor/"
+   },
+   "investors": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c5db55916aada4a05947bd76af6b9e92a59fa285107e17ee10aee78bfb08aaf8",
+    "status": 200,
+    "textLines": 555,
+    "url": "https://www.elinindia.com/investors/"
+   },
+   "kitchen-appliances": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "be0febd49aac14c610d35d7ce94f3c5e4603dc765f34d562e293dfcac78aac91",
+    "status": 200,
+    "textLines": 17,
+    "url": "https://www.elinindia.com/kitchen-appliances/"
+   },
+   "lighting": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "35e1913a7fcfdcc26cfb2bb1f5f45d2fbd748a07bfdd3621a632b3c314209431",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://www.elinindia.com/lighting/"
+   },
+   "medical-diagnostic-devices": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4104a0b4012aba11c42c73a3c6d78fa9f2984bfe097061d4c1f24f020d296f5c",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://www.elinindia.com/medical-diagnostic-devices/"
+   },
+   "motors-manufacturing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5a43a6b18a5d8989045c2ef9890a2f911d529d6d4b40fdc23d6bffc3e2ea871c",
+    "status": 200,
+    "textLines": 38,
+    "url": "https://www.elinindia.com/motors-manufacturing/"
+   },
+   "motors": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fac38fe3f972102b3d0840d2073eccf44ee9339696edc9ff0992e215ffe30402",
+    "status": 200,
+    "textLines": 20,
+    "url": "https://www.elinindia.com/motors/"
+   },
+   "news-events": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7be8cc17f4ca1cf106ec617f93d56ef5b44e5f5eb3fc998e5846f570f5769f0d",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://www.elinindia.com/news-events/"
+   },
+   "our-capabilities": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "40229a8032b96ef344c39b5fae630e4dafadb5e30da82bacb72dc5e7922e7a8a",
+    "status": 200,
+    "textLines": 19,
+    "url": "https://www.elinindia.com/our-capabilities/"
+   },
+   "painting": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7094cb00eb5af2474c3eeb9b5e2aea95a6595c3b3083ed366ab4a85e32a415bb",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://www.elinindia.com/painting/"
+   },
+   "pdf-pdf-investors-annual-general-meeting-taxintimation-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "30dac58a97cbda1f61bf65b1ba300935714557218122342874bed71bdf183e3c",
+    "status": 200,
+    "textLines": 73,
+    "url": "https://www.elinindia.com/pdf/investors/annual_general_meeting/TaxIntimation.pdf"
+   },
+   "pdf-pdf-investors-intimation-to-stock-exchange-certificate-under-regulatio": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "36e1685f3834e30651b1e20c35f545d138acd4b3cfb039eb6b785678b2feeb9f",
+    "status": 200,
+    "textLines": 93,
+    "url": "https://www.elinindia.com/pdf/investors/Intimation_to_Stock_Exchange/Certificate_under_Regulation_74(5)_certificate_under_SEBI.pdf"
+   },
+   "pdf-pdf-investors-intimation-to-stock-exchange-certification-under-regulat": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "dcd1eeed0d886abc642401741a3865f8426ebdf36f0e2128780099502a4605c9",
+    "status": 200,
+    "textLines": 66,
+    "url": "https://www.elinindia.com/pdf/investors/Intimation_to_Stock_Exchange/Certification_Under_Regulation_40(9)_Of_The_SEBI_(LODR)_Regulations_2015.pdf"
+   },
+   "pdf-pdf-investors-intimation-to-stock-exchange-depository-compliance-08042": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "721957877a0231da53151325796195011e167039b312a036c002ff9cf10d8232",
+    "status": 200,
+    "textLines": 93,
+    "url": "https://www.elinindia.com/pdf/investors/Intimation_to_Stock_Exchange/Depository_Compliance_08042024.pdf"
+   },
+   "pdf-pdf-investors-intimation-to-stock-exchange-email-communication-deducti": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c77afc63adeba25299cab9af64938cda263222bf25c17627d0073b8e0a9e834c",
+    "status": 200,
+    "textLines": 107,
+    "url": "https://www.elinindia.com/pdf/investors/Intimation_to_Stock_Exchange/Email_Communication_Deduction_of_tax_at_source_from_dividend_for_FY_2022_23.pdf"
+   },
+   "pdf-pdf-investors-intimation-to-stock-exchange-intimation-of-partially-clo": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ea4efe77bce277034d699a01695db5613a6991b9e9c2bc1ec5c9b198f346ff82",
+    "status": 200,
+    "textLines": 42,
+    "url": "https://www.elinindia.com/pdf/investors/Intimation_to_Stock_Exchange/Intimation_of_partially_closure_of_manufacturing_plant_situated_at_Solan_12072023.pdf"
+   },
+   "pdf-pdf-investors-intimation-to-stock-exchange-intimation-of-restoration-o": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "63ed58b11e6694071e790ce8a69a71a8fae77e9f945977d80dc5532c547b9171",
+    "status": 200,
+    "textLines": 44,
+    "url": "https://www.elinindia.com/pdf/investors/Intimation_to_Stock_Exchange/Intimation_of_Restoration_of_production_activity_of_manufacturing_plant_situated_at_Solan_20072023.pdf"
+   },
+   "pdf-pdf-investors-intimation-to-stock-exchange-regulation-7-3-certificate-": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "60cf61aa1347bc8228413499500d3aa3431dbe9f2db60ff06029aebf360f48ef",
+    "status": 200,
+    "textLines": 63,
+    "url": "https://www.elinindia.com/pdf/investors/Intimation_to_Stock_Exchange/Regulation_7(3)_certificate_of_LODR_for_the_year_ended_31032024_06042024.pdf"
+   },
+   "pdf-pdf-investors-intimation-to-stock-exchange-regulation-74-5-certificate": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "22074dbb48956d88f38ea6f5010bee0857d0d3727c5e2ea274b59c06bd5b23d2",
+    "status": 200,
+    "textLines": 92,
+    "url": "https://www.elinindia.com/pdf/investors/Intimation_to_Stock_Exchange/Regulation_74_5_certificate_under_SEBI_Disclosure_and_Participants_Regulations_2018_for_the_Quarter_ended_31122025.pdf"
+   },
+   "pdf-pdf-investors-intimation-to-stock-exchange-regulation74-5-certificate-": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "27034587f3588b092b267b93778c01ae23780d549f12adf2d45ac645dfcd39b1",
+    "status": 200,
+    "textLines": 95,
+    "url": "https://www.elinindia.com/pdf/investors/Intimation_to_Stock_Exchange/Regulation74_5_certificate_under_SEBI_Disclosure_and_Participants_Regulations2018_for_the_Quarter_ended_31032025.pdf"
+   },
+   "pdf-pdf-investors-investor-grievance-cell-online-resolution-of-disputes-in": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "261c3a17d3796421197eed389b10bb0df4965f7b5eb536619e0ba9339cd19ccb",
+    "status": 200,
+    "textLines": 819,
+    "url": "https://www.elinindia.com/pdf/investors/investor_grievance_cell/Online_Resolution_of_Disputes_in_the_Indian_Securities_Market.pdf"
+   },
+   "personal-grooming": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "504b0b75a62dbfc8f95899933f0ba85098b43b563a4ef78e70c5a626420573ef",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.elinindia.com/personal-grooming/"
+   },
+   "press-shop": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "056f87e27cc14829c3a782286fc5b59d46c44a626311a552e0b33d03935cb1bf",
+    "status": 200,
+    "textLines": 34,
+    "url": "https://www.elinindia.com/press-shop/"
+   },
+   "product-1x1-light": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "535ad8d983c2ef1e8462dee17caa9c780c46fe965dcafe22d46ba59fcaecb46c",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.elinindia.com/product/1x1-light/"
+   },
+   "product-2x1-light": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "284ee0fff959a8994fbc29e63c361a751ed62b0bd2dd4cc773df7033ff31ad4b",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.elinindia.com/product/2x1-light/"
+   },
+   "product-axial-fan": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "70226e8ae820d8a6aed06ddafb10f6a59b27262dfa9103f68f6bc86e9f4a38e6",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.elinindia.com/product/axial-fan/"
+   },
+   "product-batten": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "94473a897339370b7869bbd3406cf82492b2143de8034771c4a749e78608a3bc",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.elinindia.com/product/batten/"
+   },
+   "product-bldc-fan": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3280367b98a8c88182ea1154e19b8e3619960648f249df17e2b3bdcf4b015aa6",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.elinindia.com/product/bldc-fan/"
+   },
+   "product-category-fan-motor-maxx-air": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c49cd2126d269ef8a191305ae2aca2d718f8676ba72e8a90a58f02001c9d583b",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://www.elinindia.com/product-category/fan-motor-maxx-air/"
+   },
+   "product-category-garment-care-iron-press": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "278920836447159b6742e2a353d51a95666b6e3c436a74d233734292a1e40087",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.elinindia.com/product-category/garment-care/iron-press/"
+   },
+   "product-category-garment-care-steam-iron-press": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d46dd39741167d5cf0965859698018d644f690c70defbd666dd107506182b9d1",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.elinindia.com/product-category/garment-care/steam-iron-press/"
+   },
+   "product-category-garment-care": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4ff53d9625a0b5c1c7c3cfdda4ae3e52eed0dc860e09fade0124c5db8df1492a",
+    "status": 200,
+    "textLines": 15,
+    "url": "https://www.elinindia.com/product-category/garment-care/"
+   },
+   "product-category-home-comfort-air-cooler": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0e8a84d55655681f49bd671ecc0eab1d8b04cf38552050be35df6aac942f4e8b",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://www.elinindia.com/product-category/home-comfort/air-cooler/"
+   },
+   "product-category-home-comfort-fans": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "65185b9377d4fe2a5bc2e59cecb39248fc3be8d88e52aafe98c4efa607f93e3d",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://www.elinindia.com/product-category/home-comfort/fans/"
+   },
+   "product-category-home-comfort-ofr": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "477d6b6d912c73e6306ed44e8dc08a0d25fb323f2c0361c9d83a07799c62d1b2",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.elinindia.com/product-category/home-comfort/ofr/"
+   },
+   "product-category-home-comfort": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7aabfcd3d9bf14c13215528cce93667ea3d137f5e9862918a2fa6c32cc1cbec1",
+    "status": 200,
+    "textLines": 20,
+    "url": "https://www.elinindia.com/product-category/home-comfort/"
+   },
+   "product-category-home-entertaintment-radio": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5b614ad3448e7db1840230b7a638f0b3374c138c4d2f6fe7e144d078a55aba27",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.elinindia.com/product-category/home-entertaintment/radio/"
+   },
+   "product-category-home-entertaintment-sound-box": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "972c69059139c2e2a9558de9f13b7a8af2181606bd0c7bff47d43c5d279b5bcb",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://www.elinindia.com/product-category/home-entertaintment/sound-box/"
+   },
+   "product-category-home-entertaintment": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1ce63b931607bc9f8598d4c250a0c8561b67598283c6779c192056a9dc4ea154",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://www.elinindia.com/product-category/home-entertaintment/"
+   },
+   "product-category-kitchen-appliances-air-fryer": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6ecdeba4edd0a7b280581026000d886bf03308582fd1a5336ca23a6b8c46d0b9",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://www.elinindia.com/product-category/kitchen-appliances/air-fryer/"
+   },
+   "product-category-kitchen-appliances-chimney": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6e67acabc77f1529834bc39d79874d0767ba4c6500b1f3c2c515ad8d0b2ad36e",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://www.elinindia.com/product-category/kitchen-appliances/chimney/"
+   },
+   "product-category-kitchen-appliances-hand-blenders": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "43d63e575ef73d999383ca2352b73b341d543504cf9cb977e866fbcf8c1914c4",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://www.elinindia.com/product-category/kitchen-appliances/hand-blenders/"
+   },
+   "product-category-kitchen-appliances-hand-mixer": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8acac690afbdfb3e4e7785a7c6bc23007c9a092698348f89b179feeb59996230",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://www.elinindia.com/product-category/kitchen-appliances/hand-mixer/"
+   },
+   "product-category-kitchen-appliances-kettle": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "98216bbc5a8331b5d2ef0c3db1150661a22304007befa342c74d84d93ff51261",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://www.elinindia.com/product-category/kitchen-appliances/kettle/"
+   },
+   "product-category-kitchen-appliances-mg": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6e00853fec252a2da778ddd3ec031c03c6acd1852a623b7f511fa55f621cc335",
+    "status": 200,
+    "textLines": 14,
+    "url": "https://www.elinindia.com/product-category/kitchen-appliances/mg/"
+   },
+   "product-category-kitchen-appliances-otg": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f12e33b67fccc841643c2741811d0a70af119c8fa4b765bf110ead6b75107bfd",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://www.elinindia.com/product-category/kitchen-appliances/otg/"
+   },
+   "product-category-kitchen-appliances-pop-up-toaster": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3563a36bd092109570fea9bfa5218bd3bf31eb164452476aa8b5a1e71fe1eaea",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://www.elinindia.com/product-category/kitchen-appliances/pop-up-toaster/"
+   },
+   "product-category-kitchen-appliances": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "13e8cd69010ac9c04ec8a4c2aa443a23eee3adc4c90c2e976c011ff547988649",
+    "status": 200,
+    "textLines": 47,
+    "url": "https://www.elinindia.com/product-category/kitchen-appliances/"
+   },
+   "product-category-led-lighting-consumer-led-luminaries": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bc3833683b78d5dcdf5f0073af8b5b057c4063e35d2174401f03d9806b330bd8",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://www.elinindia.com/product-category/led-lighting/consumer-led-luminaries/"
+   },
+   "product-category-led-lighting-consumer-luminaries": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cfa70601a60a00050a8478580ee8fdcac242ab539719c9665f168883d0dd8dc6",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://www.elinindia.com/product-category/led-lighting/consumer-luminaries/"
+   },
+   "product-category-led-lighting-door-bell": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "82518a138151124981715cb26d5e3c98fa3bf89e136c3bf317a8ed293374ad46",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://www.elinindia.com/product-category/led-lighting/door-bell/"
+   },
+   "product-category-led-lighting-home-decor": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9ddd2f358814c2f31e3c8854d560e292eacfedceebd12bd33c9cfe3be26f59a1",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://www.elinindia.com/product-category/led-lighting/home-decor/"
+   },
+   "product-category-led-lighting-led-lamps": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c333bf7441277868ed1e96f34cbe21ca796791b76fc5df0c937b1142a3a20e15",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://www.elinindia.com/product-category/led-lighting/led-lamps/"
+   },
+   "product-category-led-lighting-solar-street-light": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bcf685a36a465921e9cf5ebb70afcbdbb0ab64ee650a4759aa14c0a7835445d8",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://www.elinindia.com/product-category/led-lighting/solar-street-light/"
+   },
+   "product-category-led-lighting-switches": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a95e15db8856d7d8d223a3b3c8e199fd81a15c4f8df275e98f6d5aa3e92f7494",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://www.elinindia.com/product-category/led-lighting/switches/"
+   },
+   "product-category-led-lighting-torches": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e09d55b93679a19f578d24fe651288f8403a5959ac481b20501013685fd10131",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://www.elinindia.com/product-category/led-lighting/torches/"
+   },
+   "product-category-led-lighting": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8e2d41dd529a6a9179265f4a06bc2f4386587af4caadb2ca3bd6c07479c77927",
+    "status": 200,
+    "textLines": 37,
+    "url": "https://www.elinindia.com/product-category/led-lighting/"
+   },
+   "product-category-medical-diagnostic-cartridges": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "942236f3b77d5333519929b226e0e5beee49ecc1ee01252c8f211805e474f5b7",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://www.elinindia.com/product-category/medical-diagnostic-cartridges/"
+   },
+   "product-category-motors-air-conditioner-motors": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "240dc1f2efa99ec9dee88ac2b3766d927ad3fe81979f6fea730f81220132c2ad",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://www.elinindia.com/product-category/motors/air-conditioner-motors/"
+   },
+   "product-category-motors-bldc-chimney-motor": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2410a04c53d17c5eab188721a1e2a6c8b56d4896350e44a6c84eff1ca7ed7fc2",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://www.elinindia.com/product-category/motors/bldc-chimney-motor/"
+   },
+   "product-category-motors-bldc-motor": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a07d6a44dfef59bd592182ea5c70f957d574019ac520b9f73f91a49a794c3730",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://www.elinindia.com/product-category/motors/bldc-motor/"
+   },
+   "product-category-motors-fan-blower-motor": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4517ead21b0644c36ff9d50a7ba9710505234784a8af05b8329488bded878c17",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://www.elinindia.com/product-category/motors/fan-blower-motor/"
+   },
+   "product-category-motors-fan-motors": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3c035618b12c96b403dfb271b45d7687c2f40115d4e9b014bbe745ca07ccad10",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://www.elinindia.com/product-category/motors/fan-motors/"
+   },
+   "product-category-motors-hand-blender-ac": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "71d57b8fa6c01053f1cbed1885eaab30f7f768d66b86db067fa4882352ca74f1",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://www.elinindia.com/product-category/motors/hand-blender-ac/"
+   },
+   "product-category-motors-hand-blender-motor-dc": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "de447184959fb6e5ad2ddaeffc36542e023f85f67114976497abc6e26be39420",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://www.elinindia.com/product-category/motors/hand-blender-motor-dc/"
+   },
+   "product-category-motors-hand-blender-motordc": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d38953cd0c6c21e7c9f0666ca621470b8acd91caa71c75dced6eb73462ec1b33",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://www.elinindia.com/product-category/motors/hand-blender-motordc/"
+   },
+   "product-category-motors-hand-mixer-motor": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d0a436c6935fd17a7b48be5b4034bd1606b6572e923ba0c6bf2ef810d36fb8e5",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://www.elinindia.com/product-category/motors/hand-mixer-motor/"
+   },
+   "product-category-motors-induction-motor": {
+    "fetched": "2026-10-18",
+    "how": "http-noverify",
+    "rawSha256": "e3640be30981fc38df58a025b1f1c643a36b39974541b96b39a824e03d0ccd94",
+    "status": 200,
+    "textLines": 4,
+    "tlsVerified": false,
+    "url": "https://www.elinindia.com/product-category/motors/induction-motor/"
+   },
+   "product-category-motors-shaded-pole-motor": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "74c735667483d3be2869d9f95cdd328533378637ec5f74ba7235d6ca0ce99a3c",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://www.elinindia.com/product-category/motors/shaded-pole-motor/"
+   },
+   "product-category-motors-synchronous-motor": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "01f7e24499a17979e6aaf68ec32062435ad5a3589a9071054c1798419940efb2",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://www.elinindia.com/product-category/motors/synchronous-motor/"
+   },
+   "product-category-motors-tpw-motor": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "efd12de8c1687f742597d728c5a569c65f4e96ee8056259de4fc79c539c745ff",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://www.elinindia.com/product-category/motors/tpw-motor/"
+   },
+   "product-category-motors-universal-motor": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e7372adc37691c2bb88eeb88de0048e8234d736bfaf8cbda35c1939d7a99d581",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://www.elinindia.com/product-category/motors/universal-motor/"
+   },
+   "product-category-motors-wet-grinder-motors": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f02d810952e6ccf6f389da29ce59f16c723c3ac097e5c9fe551926b4d13e443f",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.elinindia.com/product-category/motors/wet-grinder-motors/"
+   },
+   "product-category-motors": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9bbbc4b9d25ad3b3e9bb691d753c50ed845c3f373404b08ba90c47bf9fe8e642",
+    "status": 200,
+    "textLines": 47,
+    "url": "https://www.elinindia.com/product-category/motors/"
+   },
+   "product-category-personal-grooming-hair-dryer": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2735716379597ca69e86738ed05d7c48c369b94b80f2f1052f7a91b3297c1c09",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://www.elinindia.com/product-category/personal-grooming/hair-dryer/"
+   },
+   "product-category-personal-grooming-hair-straightener": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b5616dd872d4c21504644c793759990f69b75eab2631cbf3ad40bc256840b3dc",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://www.elinindia.com/product-category/personal-grooming/hair-straightener/"
+   },
+   "product-category-personal-grooming-trimmer": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0004f921d157ad7dea0df220756350e8ff3e70492079cee618a84906b4b7819d",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.elinindia.com/product-category/personal-grooming/trimmer/"
+   },
+   "product-category-personal-grooming": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "484fb64cef298e3a21ee0942cfdc8eaa950e6e2282b3b04e9c78470cb02dd457",
+    "status": 200,
+    "textLines": 22,
+    "url": "https://www.elinindia.com/product-category/personal-grooming/"
+   },
+   "product-chimney-auto-clean-motor": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f3c6953b483b7c0e49bf069fbac134b01d08c443870d9f960472bdfe33516354",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.elinindia.com/product/chimney-auto-clean-motor/"
+   },
+   "product-chimney-motor": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d52e3be1d6c78d25aa455a63c178ae25d48801a4b63f46e1d5ad3bf63c468c63",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.elinindia.com/product/chimney-motor/"
+   },
+   "product-cob-downlight": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1b903332fbcc31383eb0a00c985a15af70b6b677a7c21488da0eb8bae540e111",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.elinindia.com/product/cob-downlight/"
+   },
+   "product-cooler-pump-motor": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "668cd9ca39894be0628e39523450c3c685e3cb46ddfb132b4f2d951fdc67074a",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.elinindia.com/product/cooler-pump-motor/"
+   },
+   "product-downlighter": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a71d7e077d50fae03b5eb396a7b473a30faeaab1cb5816d5e15b5a8b2d6fc488",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.elinindia.com/product/downlighter/"
+   },
+   "product-hair-dryer": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "eb1b4001f72026d4e7f9bbc1ab3ec3ea3cb4f3d341b79f9d5b84d30ef91602b2",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.elinindia.com/product/hair-dryer/"
+   },
+   "product-hair-straightener": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7aa4c4af5e432683068d9bd039f65124d0cfb3dd0fdffe6f705d1cc572a6ddfe",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.elinindia.com/product/hair-straightener/"
+   },
+   "product-hand-blender-motor": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "62a4175efdbd3da2fd3f3a7c5870dbeca1a31fe5d25030f98140c2e186c563c4",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.elinindia.com/product/hand-blender-motor/"
+   },
+   "product-hand-blender": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fcd5f5d42e62edf212501c1e8420d547b03f05ca0ccebd33392e477f6a4d534c",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.elinindia.com/product/hand-blender/"
+   },
+   "product-hand-mixer-motor": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b8a274689c34de2b41396151abbb9b575bb284db9a0bada37f19d4c3365b21d4",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.elinindia.com/product/hand-mixer-motor/"
+   },
+   "product-hand-mixer": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "82eccf4ce9f59471602b8437f7ffe0fff99adb3169ad59307e718e578460d45a",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.elinindia.com/product/hand-mixer/"
+   },
+   "product-hvdc-hand-blender-motor": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "70e868d166100fda38f6140e905e8ec957002326189f5e26348d84ae58338168",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.elinindia.com/product/hvdc-hand-blender-motor/"
+   },
+   "product-infrared-vein-finder": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "84c562ef63e5619762a9de4e7e9aeea7cf7fad0a2f6ef79b6d1842b94d45ad6c",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://www.elinindia.com/product/infrared-vein-finder/"
+   },
+   "product-iron-press": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5e36647f15c4e25c127ddd71b83fa94a3cbc307a2fca47a4fecd6da9534b1c10",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.elinindia.com/product/iron-press/"
+   },
+   "product-mixer-grinder": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d657b664a8bc33dd1b03466424f7beb854d854b9e0705f6f91a6a5e61a1c1fac",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.elinindia.com/product/mixer-grinder/"
+   },
+   "product-ofr": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "139ed2b9f2f5ef295afc4847b72367d47e2a5c666b22223a997302d92b0aa45d",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.elinindia.com/product/ofr/"
+   },
+   "product-otg-1": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7ba9610927666d675e2ac44a4d322b70d89dc8afe3f6f32858133b919e1f92fc",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.elinindia.com/product/otg-1/"
+   },
+   "product-otg-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "06d684b7b352bda1e1b6cf0146f42eabac7ad1a94f5a6e4266089c038e52dcbf",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.elinindia.com/product/otg-2/"
+   },
+   "product-radio": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c28fac18e7098e63cd1028f5f4db0c7bdce52b785363880039543b14a3922afc",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.elinindia.com/product/radio/"
+   },
+   "product-steam-iron": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "90e94977af89ae730d1d5dbeba62aa437583fc78aa9b1b3920652a637955c982",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.elinindia.com/product/steam-iron/"
+   },
+   "product-toaster": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "af672ceb4b38f11fdad158abfda2a7de81523f595516d58c2a9a0724dd749000",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.elinindia.com/product/toaster/"
+   },
+   "product-torch": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5b3dff6644fcfd2c13a5ccb3904a3514af57fae20e638b07a19838d0eff142b1",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.elinindia.com/product/torch/"
+   },
+   "product-tpw-motor": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "60a15e0423cbe856b27566802c283709216f5fcdc9d5a70bad284f993f6b8501",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.elinindia.com/product/tpw-motor/"
+   },
+   "product-trimmer": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0738a6e09a02c42b6cd59484d26038df4d0f996226db69c45687eb259765437f",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.elinindia.com/product/trimmer/"
+   },
+   "product-wet-grinder-motor": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bc9734f4b832182801edad37bc37def4d79b64dc7f0749cb807768f1bc8bcb35",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.elinindia.com/product/wet-grinder-motor/"
+   },
+   "products": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "42f9a072473ec605b8d48ce692ae4790d0e83b496e78db83787fa45214455541",
+    "status": 200,
+    "textLines": 94,
+    "url": "https://www.elinindia.com/products/"
+   },
+   "testing-and-validation": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2bd344b9bf732e83fade6a5f5c138211acf5761252250e80729428e5fba1f449",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://www.elinindia.com/testing-and-validation/"
+   },
+   "tools-manufacturing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b0eb2997ef7b784053fd6934de047a0d4f06bf219f4f481239920494f8c49d1f",
+    "status": 200,
+    "textLines": 30,
+    "url": "https://www.elinindia.com/tools-manufacturing/"
+   },
+   "who-we-are": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f080b0587e1d2a846650bedd165d23d47bb5f4bf7c305598f1dc26c7342a9ee5",
+    "status": 200,
+    "textLines": 80,
+    "url": "https://www.elinindia.com/who-we-are/"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "BGA assembly"
+  ],
+  "ASM-016": [
+   "PoP (package on package) / CSP / WLCSP"
+  ],
+  "ASM-026": "panasonic-npmw2(m1+m2),",
+  "ASM-032": [
+   "BGA rework and reballing",
+   "Serial number / label marking",
+   "Box build / enclosure and cable harness integration"
+  ],
+  "CO-004": 1969,
+  "CO-021": [
+   "ISO 9001",
+   "IATF 16949 (automotive)",
+   "ISO 14001 (environment)",
+   "REACH compliant"
+  ],
+  "FAB-096": [
+   "IATF 16949"
+  ],
+  "QA-002": [
+   "Automated optical inspection (AOI)",
+   "2D X-ray inspection"
+  ],
+  "QA-003": [
+   "Serial number traceability for every board"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "assembly-belts",
+     "quote": "Electronics Manufacturing Services"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronics-manufacturing-services",
+     "quote": "Our plant is equipped with the most modern state-of-the-art SMT Lines,"
+    },
+    {
+     "src": "electronics-manufacturing-services",
+     "quote": "• BGA Rework Station"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "product-category-kitchen-appliances-pop-up-toaster",
+     "quote": "Pop up toaster Archives - Elin Electronics Ltd"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-026": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronics-manufacturing-services",
+     "quote": "• 10 SMT Lines with 600,000 CPH capacity [PANASONIC-NPMW2(M1+M2),"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronics-manufacturing-services",
+     "quote": "• BGA Rework Station"
+    },
+    {
+     "src": "benefits-of-using-air-motors-in-food-beverage-industries",
+     "quote": "Labeling and packaging machines"
+    },
+    {
+     "src": "how-air-motors-improve-safety-in-hazardous-work-environments",
+     "quote": "Using air motors can reduce the need for explosion-proof electrical enclosures, grounding systems, or costly insulation."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Elin was established in 1969 at DELHI / NCR."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "ISO 9001, ISO 14001 & IATF 16949"
+    },
+    {
+     "src": "contact-us",
+     "quote": "Reach out and discover the quality of products you deserve."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-096": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "ISO 9001, ISO 14001 & IATF 16949"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronics-manufacturing-services",
+     "quote": "• AOI Station"
+    },
+    {
+     "src": "electronics-manufacturing-services",
+     "quote": "• x-Ray Testing [XAVIS:XSCAN-AIOOR]"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-003": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "product-infrared-vein-finder",
+     "quote": "at every production stage, Elin guarantees superior quality, traceability, and compliance with global medical standards."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

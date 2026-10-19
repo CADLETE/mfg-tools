@@ -1,0 +1,76 @@
+{
+ "rows": [
+  {
+   "label": "Optional Kinetic Defense",
+   "value": "In high-risk scenarios, physical solutions (e.g., drone nets or capture mechanisms) are available to physically neutralize the drone.",
+   "src": "compact-anti-drone-system-cads",
+   "line": "Optional Kinetic Defense: In high-risk scenarios, physical solutions (e.g., drone nets or capture mechanisms) are available to physically neutralize the drone."
+  },
+  {
+   "label": "General Vibration Tests",
+   "value": "Shock Tests | Random Test | Bump Test | Acceleration Testing",
+   "src": "environmental-testing",
+   "line": "ROW: General Vibration Tests | Shock Tests | Random Test | Bump Test | Acceleration Testing"
+  },
+  {
+   "label": "MIL-STD 167",
+   "value": "MIL-STD-810F | MIL-STD-883 Method 2026 | IS 9000-7-1:2006, Sec II and Sec IV | MIL-STD-810",
+   "src": "environmental-testing",
+   "line": "ROW: MIL-STD 167 | MIL-STD-810F | MIL-STD-883 Method 2026 | IS 9000-7-1:2006, Sec II and Sec IV | MIL-STD-810"
+  },
+  {
+   "label": "MIL-STD-750",
+   "value": "MIL-STD-883 Method 2003.3",
+   "src": "environmental-testing",
+   "line": "ROW: MIL-STD-750 | MIL-STD-883 Method 2003.3 | | |"
+  },
+  {
+   "label": "Environmental Test",
+   "value": "Standards",
+   "src": "environmental-testing",
+   "line": "ROW: Environmental Test | Standards"
+  },
+  {
+   "label": "Temperature Cycling Test",
+   "value": "MIL-STD-810 G",
+   "src": "environmental-testing",
+   "line": "ROW: Temperature Cycling Test | MIL-STD-810 G"
+  }
+ ],
+ "statements": [
+  {
+   "text": "PTH/SMT and HDI layout designs up to 32 layers with layout densities above 200 pins per sq. inch",
+   "src": "design"
+  },
+  {
+   "text": "Fine Pitch layout (0.4mm & below)",
+   "src": "design"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "We Design the PCB layouts for all types of applications and classes according to the international standards like IPC etc. Anuvega expertise includes medical, Consumer, Commercial, and many other key areas of electronics industry applications.",
+   "src": "design"
+  },
+  {
+   "text": "Environmental Testing of PCB’s and Box build enclosures using different testing methods in various dynamic, atmospheric and climatic conditions.",
+   "src": "environmental-testing"
+  },
+  {
+   "text": "Testing of PCBA’s and box build’s under dynamic & climatic conditions through various testing machines, equipments and methods.",
+   "src": "home"
+  },
+  {
+   "text": "ISO 9001:2015 & AS9100D",
+   "src": "home"
+  },
+  {
+   "text": "IPC-A-610G - Acceptability of Electronic Assemblies",
+   "src": "home"
+  },
+  {
+   "text": "IPC-WHMA-A-620 Requirements",
+   "src": "home"
+  }
+ ]
+}

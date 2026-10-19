@@ -1,0 +1,126 @@
+SOURCE: https://sclpcb.com/2026/08/27/pcb-plating-process-copper-plating-electroplating-thickness-2026-guide-sulakshana-circuits/
+FETCHED: 2026-10-18
+
+§ Process Guide — Rev. 2026
+PCB plating process: copper plating, electroplating & thickness
+How a drilled hole becomes an electrical connection — the electroless-to-electrolytic sequence, why copper thickness is specified rather than left to chance, and how to verify it.
+Fig. 1 — PCB copper plating process overview.
+Brought to you by
+Sulakshana Circuits
+— your trusted PCB manufacturer.
+Every via, trace, and plated hole on a circuit board depends on one thing: copper that was put there deliberately, in a controlled thickness, by a process most designers never see. That process is
+PCB plating
+— and getting it wrong is one of the most common, and most avoidable, causes of field failures.
+This guide covers how
+copper plating
+actually happens on a PCB, the difference between electroless and electrolytic (
+electroplating
+) copper deposition, why
+plating thickness
+is tightly specified rather than left to chance, and what to check for when evaluating a
+PCB manufacturer's
+plating process control.
+§1
+What is PCB plating?
+PCB plating is the process of depositing a metal — almost always copper — onto the surface and drilled holes of a circuit board to create electrical connections between layers and build up the conductive circuitry. Bare laminate is an insulator; plating is what turns a stack of fibreglass and drilled holes into a functioning, electrically connected board.
+Plating on a PCB happens in two broad stages:
+Electroless copper deposition
+— a thin, chemically deposited copper layer that makes the non-conductive hole walls electrically conductive for the first time
+Electrolytic copper plating (electroplating)
+— building that thin seed layer up to the final specified copper thickness using an electric current
+§2
+Electroless copper vs electroplating
+Two different mechanisms, doing two different jobs — one makes plating possible, the other makes it useful.
+Fig. 2 — Electroless deposition seeds the hole wall with no current; electrolytic plating then uses a DC current to move copper ions from the anode onto the board (cathode).
+ROW: Stage | How it works | Purpose
+ROW: Electroless copper | Chemical reduction reaction deposits a thin copper film with no electric current | Makes the drilled hole walls conductive so plating current can flow
+ROW: Electrolytic copper | The board is immersed in a copper sulphate bath and a DC current drives copper ions onto the conductive surface | Builds copper up to the required thickness on the surface and barrel
+Without the electroless step first, electroplating would have nothing conductive to plate onto inside the hole. The two stages work together in sequence.
+§3
+The plating process, step by step
+On the production floor this runs as a routed sequence — a panel travels from drill to etch, gaining copper at two distinct points along the way.
+Mechanical / imaging
+Chemical bath
+Electrolytic plating
+Fig. 3 — The panel routes left to right, then right to left: copper is built up in two passes, at panel plate and again at pattern plate.
+1. Hole drilling and desmear
+Holes are mechanically or laser drilled through the laminate. Drilling generates resin smear on the hole walls, which is removed in a desmear step so copper can bond directly to the exposed copper layers inside the hole.
+2. Electroless copper deposition
+The board passes through cleaner/conditioner, micro-etch, catalyst, and electroless copper baths. This deposits a thin film across the panel, including inside every drilled hole.
+3. Panel plating
+A base layer of electrolytic copper reinforces the thin electroless layer across the whole panel before imaging, protecting the hole walls during the steps that follow.
+4. Imaging
+A photosensitive dry film is laminated, exposed, and developed to define exactly where the final circuit pattern — and additional plating — should build up.
+5. Pattern plating
+Copper is electroplated onto the exposed pattern and through-hole barrels to the final specified thickness. This is where
+copper thickness
+control matters most.
+6. Tin plate and etch
+A thin tin layer protects the copper pattern during etching, which strips away unwanted base copper and reveals the final circuit.
+§4
+Why copper plating thickness matters
+Plating thickness isn't a cosmetic spec — it directly determines what a board can survive and carry:
+Current-carrying capacity.
+Thicker copper on traces and through-hole barrels carries more current without excessive heating.
+Mechanical durability.
+A thin barrel wall is far more likely to crack under thermal cycling stress during reflow or field operation.
+Reliability over the product's life.
+Uneven or marginal plating that passes an initial electrical test can still fail months later under thermal or mechanical stress.
+IPC compliance.
+IPC-6012 sets minimum copper thickness by class — Class 2 and Class 3 boards typically require at least 20–25 microns (0.8–1 mil) in the through-hole barrel, with Class 3 often specified tighter.
+§5
+What makes plating thickness hard to control
+Copper doesn't deposit perfectly evenly across a panel or down the length of a hole. A few factors make this genuinely difficult without process discipline:
+ROW: Factor | Why it affects plating
+ROW: Aspect ratio | Current density drops toward the centre of deep, narrow holes — low "throwing power" leaves the middle of the barrel thinner than the ends
+ROW: Current distribution | Uneven current density across a panel plates some areas thicker than others
+ROW: Bath chemistry | Brighteners, levellers, and suppressors control deposit uniformity — an out-of-balance bath plates unevenly
+ROW: Plating time & density | Insufficient time under-builds thickness; excessive current density causes burning or brittle deposits
+§6
+How plating thickness is verified
+A manufacturer that's serious about plating control doesn't just trust the recipe — they measure the result:
+Microsection cross-sectioning.
+A sample coupon is cut, polished, and examined under magnification to directly measure barrel and surface copper thickness at multiple points.
+X-ray fluorescence (XRF).
+A non-destructive method for spot-checking surface copper thickness on production panels.
+Plating thief coupons.
+Test coupons plated alongside the production panel give a representative sample without cutting into the actual board.
+Microsection analysis in particular reveals whether throwing power was adequate — thin plating at the centre of a barrel compared to its ends is one of the clearest signs of a process that needs adjustment.
+§7
+Choosing a manufacturer with strong plating control
+Not every fabricator monitors plating with the same rigor. A few questions separate genuine process control from a black box:
+What minimum copper thickness do they guarantee in the through-hole barrel, and for which IPC class?
+Do they measure plating thickness on every production run, or only when a customer asks?
+Can they provide a microsection or XRF report on request?
+What's their maximum supported aspect ratio for reliable through-hole plating?
+At Sulakshana Circuits
+, plating thickness verification is part of standard process control on qualifying jobs — through-hole barrels are checked by microsection alongside routine IPC Class 2 and Class 3 compliance checks, so thin plating is caught on a test coupon, not in a customer's field return.
+§8
+Frequently asked questions
+Q1
+What's the difference between electroless and electrolytic copper plating?
+Electroless copper deposition uses a chemical reaction, no current, to make hole walls conductive for the first time. Electrolytic copper plating then uses an electric current to build that thin layer up to the final specified thickness. Both stages are needed.
+Q2
+What's the minimum copper plating thickness required for a PCB?
+IPC-6012 specifies minimum plated copper thickness in the through-hole barrel by class, typically around 20–25 microns (0.8–1 mil) for Class 2 and Class 3 boards, with high-reliability applications often specified tighter.
+Q3
+Why is plating thickness sometimes uneven inside a hole?
+Current density naturally drops toward the middle of deep, narrow holes — low throwing power. This leaves the barrel centre thinner than the top and bottom unless the process and bath chemistry are tuned to compensate.
+Q4
+How is copper plating thickness measured?
+Through microsection cross-sectioning, X-ray fluorescence for non-destructive surface measurement, or plating thief coupons run alongside production panels.
+Q5
+Does Sulakshana Circuits verify plating thickness on every order?
+Plating thickness verification is part of standard process control, alongside IPC Class 2 and Class 3 compliant fabrication. Request a plating report or upload your Gerbers for a free design review at
+www.sclpcb.com
+§9
+Final thoughts
+Copper plating is where a PCB actually becomes a circuit — every trace, via, and through-hole barrel depends on a process that's invisible once the board is finished. Understanding the electroless-to-electrolytic sequence, what drives plating thickness, and how it's verified helps you ask sharper questions of any manufacturer building your boards.
+Sulakshana Circuits
+, a leading
+PCB manufacturing Hyderabad
+facility, builds IPC Class 2 and Class 3 compliant boards with routine plating thickness verification, in-house AOI, electrical testing, and a free DFM review on every order — whether you're prototyping or scaling production.
+Ready to get verified plating quality on your next PCB order?
+Typical DFM turnaround is within one business day.
+Request a quick quote →
+Product & capabilities

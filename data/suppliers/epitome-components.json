@@ -1,0 +1,368 @@
+{
+ "supplier": {
+  "id": "epitome-components",
+  "name": "Epitome Components Ltd",
+  "basis": "extracted",
+  "website": "https://epitomeindia.com",
+  "comment": null,
+  "sources": {
+   "about-php": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7ca27a47ed47652a464b170914a0b5fc9b641650e8216009a2cc6a1970dac7ce",
+    "status": 200,
+    "textLines": 34,
+    "url": "https://epitomeindia.com/about.php"
+   },
+   "advance-fully-automatic-solder-mask-printing-line-php": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3df1d453e74b650261c292a3d37a0272a61dc2fcc8cd5e88b424bd5c92999d52",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://epitomeindia.com/advance-fully-automatic-solder-mask-printing-line.php"
+   },
+   "blogs-php": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "46874ff82e4b3988049d63be50e32fa383f596b23ae7bac2d6acddfd7132a23d",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://epitomeindia.com/blogs.php"
+   },
+   "careers-php": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "dd4a40f8b0b067b140a3be8c1f7bc5f95ca67efaf5637b085da34158a06766ee",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://epitomeindia.com/careers.php"
+   },
+   "contact-us-php": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "81ca9d21303a883026b91cde45228f379d18c5688a2f4c988cd63512ae29966d",
+    "status": 200,
+    "textLines": 54,
+    "url": "https://epitomeindia.com/contact-us.php"
+   },
+   "dm-php": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d3d3c3b8c918d4c9892711d016cd2dd54f203b7385b90670024739389a17abd0",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://epitomeindia.com/dm.php"
+   },
+   "double-sided-printed-circuit-board-php": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b67f339369794b3ecf0cc57bc8cd8137f694ae1d757b8d76623a0bd14d6c4ce0",
+    "status": 200,
+    "textLines": 44,
+    "url": "https://epitomeindia.com/double-sided-printed-circuit-board.php"
+   },
+   "electronic-manufacturing-progression-and-status-in-india-php": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "dad2f4fb5dee0ea5764fb60081268865a4a98d5b818df3558ad42b4910a84db8",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://epitomeindia.com/electronic-manufacturing-progression-and-status-in-india.php"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "44aa72ae3e24806891796f3292e85e2030cc3a920c5a7616d21ab690df37492d",
+    "status": 200,
+    "textLines": 57,
+    "url": "https://epitomeindia.com"
+   },
+   "indian-pcb-market-and-potential-for-epitome-php": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2d795ff1982d433062857e6812ee750878eb3b32aea28f3f6d62905ca3b476ef",
+    "status": 200,
+    "textLines": 22,
+    "url": "https://epitomeindia.com/indian-pcb-market-and-potential-for-epitome.php"
+   },
+   "key-facilities-php": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bab75e4c2198a46aaca5751ae0dc4ca8368b3f4eb354cc0b8a626f0d7e81407f",
+    "status": 200,
+    "textLines": 17,
+    "url": "https://epitomeindia.com/key-facilities.php"
+   },
+   "multi-layer-php": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fd485abadc9d6dcec2d0178c2ba34b1e7a5683a322c05a9174524aae71774932",
+    "status": 200,
+    "textLines": 41,
+    "url": "https://epitomeindia.com/multi-layer.php"
+   },
+   "news-and-events-php": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "874c0021228f29bea38abcc045a18fcad328360aa9d2a9d3648e8f469f9a19ea",
+    "status": 200,
+    "textLines": 14,
+    "url": "https://epitomeindia.com/news-and-events.php"
+   },
+   "resources-php": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "05e12c23e8f60b55ad98e1a148464f066c1b462b04585d7869717381b566f948",
+    "status": 200,
+    "textLines": 153,
+    "url": "https://epitomeindia.com/resources.php"
+   },
+   "rf-printed-circuit-board-php": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "146a6dd9a417ca857c3f940041a0238184e56a26e2d5ef085883fd102c7c137d",
+    "status": 200,
+    "textLines": 33,
+    "url": "https://epitomeindia.com/rf-printed-circuit-board.php"
+   },
+   "single-sided-printed-circuit-board-php": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "947149b933bcf3a565b7758111f93e581d47646a5dbb074fa1ba8401f24d3d23",
+    "status": 200,
+    "textLines": 51,
+    "url": "https://epitomeindia.com/single-sided-printed-circuit-board.php"
+   },
+   "vertical-continuous-plating-php": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3bcbe545cc540e3c041991cf37747da1038a166bca71b4c9ae9075720fb6e8cc",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://epitomeindia.com/vertical-continuous-plating.php"
+   },
+   "why-choose-epitome-php": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "62de0026f838432084699df519ba3c3b4ae0e919d48436481714ad6c5fd39d35",
+    "status": 200,
+    "textLines": 45,
+    "url": "https://epitomeindia.com/why-choose-epitome.php"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "Wave soldering"
+  ],
+  "CO-004": 1997,
+  "FAB-001": 1,
+  "FAB-002": 8,
+  "FAB-004": [
+   "FR4 high Tg (170 C or above)"
+  ],
+  "FAB-005": [
+   "Rogers / PTFE high-frequency laminates",
+   "Aluminium metal core PCB (MCPCB)",
+   "Polyimide flex PCB"
+  ],
+  "FAB-050": [
+   "Blind vias",
+   "Buried vias"
+  ],
+  "FAB-055": [
+   "HASL / lead-free",
+   "ENIG (immersion gold)",
+   "OSP",
+   "Immersion tin",
+   "Hard gold (edge connectors)"
+  ],
+  "FAB-082": [
+   "V-score (V-cut) offered"
+  ],
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)",
+   "Ionic contamination (cleanliness) testing"
+  ],
+  "QA-001": [
+   "Flying probe electrical test",
+   "Ionic contamination test"
+  ],
+  "QA-002": [
+   "Automated optical inspection (AOI)",
+   "2D X-ray inspection",
+   "Manual visual inspection under magnification"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronic-manufacturing-progression-and-status-in-india-php",
+     "quote": "Next the government has targeted the PCB assembly in India and imposed duties on the populated PCB."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "key-facilities-php",
+     "quote": "Proto setup for reflow and wave solder"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-php",
+     "quote": "Since 1997"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-php",
+     "quote": "telecom, industrial electronics, defense, and aerospace, offering single-sided, double-sided, multi-layered, and RF PCB solutions."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "multi-layer-php",
+     "quote": "Up to 8 layers"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "double-sided-printed-circuit-board-php",
+     "quote": "FR4, High TG FR 4, PTFE, CEM3"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "double-sided-printed-circuit-board-php",
+     "quote": "FR4, High TG FR 4, PTFE, CEM3"
+    },
+    {
+     "src": "contact-us-php",
+     "quote": "Single Sided PCB & Metal Clad PCB Plant (Unit 1 & 2)"
+    },
+    {
+     "src": "careers-php",
+     "quote": "From single layer PCBs, RF PCBs, multilayer PCBs to flexible PCBs, we offer a dynamic environment where your skills can thrive, and"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-050": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "double-sided-printed-circuit-board-php",
+     "quote": "Carbon Key, Peelable, Via Filling, Blind and Buried Vias"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "key-facilities-php",
+     "quote": "Surface finishes - ENIG, immersion tin, OSP, HASL, lead free HASL, electrolytic gold"
+    },
+    {
+     "src": "double-sided-printed-circuit-board-php",
+     "quote": "HAL (Lead Free/ Tin Lead) Immersion Tin, Electrolytic Gold Plating, ENIG"
+    },
+    {
+     "src": "double-sided-printed-circuit-board-php",
+     "quote": "OSP, HAL (Lead Free/ Tin Lead) Immersion Tin, Electrolytic Gold Plating,"
+    },
+    {
+     "src": "double-sided-printed-circuit-board-php",
+     "quote": "OSP, HAL (Lead Free/ Tin Lead) Immersion Tin, Electrolytic Gold Plating, ENIG"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-082": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "single-sided-printed-circuit-board-php",
+     "quote": "Fully automatic guide hole drillers, BBTs and V-cut machine"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "double-sided-printed-circuit-board-php",
+     "quote": "Auto BBT, Universal BBT, Flying Probe Testers"
+    },
+    {
+     "src": "key-facilities-php",
+     "quote": "Ionic contamination tester"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "double-sided-printed-circuit-board-php",
+     "quote": "Auto BBT, Universal BBT, Flying Probe Testers"
+    },
+    {
+     "src": "key-facilities-php",
+     "quote": "Ionic contamination tester"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "double-sided-printed-circuit-board-php",
+     "quote": "Automatic Optical Inspection (AOI), SES, DES"
+    },
+    {
+     "src": "multi-layer-php",
+     "quote": "X-ray driller"
+    },
+    {
+     "src": "key-facilities-php",
+     "quote": "100% Automatic Optical Inspection (AOI) and Automatic Visual Inspection (AVI)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

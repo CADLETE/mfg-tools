@@ -1,0 +1,280 @@
+{
+ "supplier": "zeal-electromech",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 29 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "Zeal Electromech Pvt Ltd focuses on PCB Assembly & Rework for Prototypes and quick turnaround, small batch"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "Through-hole (THT) assembly",
+    "Wave soldering",
+    "Hand soldering / manual wire soldering"
+   ],
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "Zeal Electromech Pvt Ltd incorporated and commences SMT operations."
+    },
+    {
+     "src": "pcb-assembly",
+     "quote": "Surface mount and through hole assembly options."
+    },
+    {
+     "src": "manufacturing-capability",
+     "quote": "Wave Soldering (RoHS & Non-RoHS)"
+    },
+    {
+     "src": "about-us",
+     "quote": "4 Manual Assembly Lines and 1 Box Build Line commissioned."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-015",
+   "value": "01005",
+   "evidence": [
+    {
+     "src": "technical-capability",
+     "quote": "Minimum Package Size – 0201/01005"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-016",
+   "selected": [
+    "01005 package supported",
+    "0201 package supported",
+    "QFP / TQFP / LQFP"
+   ],
+   "evidence": [
+    {
+     "src": "technical-capability",
+     "quote": "Minimum Package Size – 0201/01005"
+    },
+    {
+     "src": "technical-capability",
+     "quote": "- Up to 15 mm Height , BGAs, µBGAs, CSPs, flip chips and fine pitch QFP devices up to 70 x 70 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-031",
+   "selected": [
+    "ESD-controlled production area"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "The PCB assembly space is ESD compliant, and the SMT area is temperature and humidity controlled."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "Conformal coating",
+    "Potting / encapsulation",
+    "MCU programming / firmware flashing",
+    "Serial number / label marking",
+    "Box build / enclosure and cable harness integration"
+   ],
+   "evidence": [
+    {
+     "src": "manufacturing-capability",
+     "quote": "Conformal Coating"
+    },
+    {
+     "src": "manufacturing-capability",
+     "quote": "Potting"
+    },
+    {
+     "src": "manufacturing-capability",
+     "quote": "IC Programming"
+    },
+    {
+     "src": "box-build-assembly",
+     "quote": "Labels and packaging"
+    },
+    {
+     "src": "about-us",
+     "quote": "4 Manual Assembly Lines and 1 Box Build Line commissioned."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-035",
+   "selected": [
+    "Cable and wire harness assembly"
+   ],
+   "evidence": [
+    {
+     "src": "npi-support",
+     "quote": "Enclosures, plastics, machining, and cable assembly"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-004",
+   "value": 2019,
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "Founded in 2019 by technopreneures, Jayesh Katkar and Snehal Jagtap."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "ISO 9001",
+    "IATF 16949 (automotive)",
+    "RoHS compliant process"
+   ],
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "We also invest in quality assurance and we have received ISO 9001:2015 and ISO 16949:2016 certificate."
+    },
+    {
+     "src": "certification",
+     "quote": "ISO 9001:2015 and IATF 16949:2016 certification by Bureau Veritas demonstrates a commitment"
+    },
+    {
+     "src": "manufacturing-capability",
+     "quote": "Wave Soldering (RoHS & Non-RoHS)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "technical-capability",
+     "quote": "Type of PCB - Single Sided, Double Sided, Multilayer PCB, Flex PCB"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Polyimide flex PCB"
+   ],
+   "evidence": [
+    {
+     "src": "technical-capability",
+     "quote": "Type of PCB - Single Sided, Double Sided, Multilayer PCB, Flex PCB"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-015",
+   "value": 0.3,
+   "evidence": [
+    {
+     "src": "technical-capability",
+     "quote": "PCB Thickness‎: ‎0.3 to 3 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-016",
+   "value": 3.0,
+   "evidence": [
+    {
+     "src": "technical-capability",
+     "quote": "PCB Thickness‎: ‎0.3 to 3 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-096",
+   "selected": [
+    "IATF 16949"
+   ],
+   "evidence": [
+    {
+     "src": "certification",
+     "quote": "ISO 9001:2015 and IATF 16949:2016 certification by Bureau Veritas demonstrates a commitment"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Solder paste inspection (SPI)",
+    "Automated optical inspection (AOI)",
+    "In-circuit test (ICT)",
+    "Functional test (FCT)",
+    "Burn-in / thermal cycling",
+    "Manual visual inspection under magnification"
+   ],
+   "evidence": [
+    {
+     "src": "manufacturing-capability",
+     "quote": "Solder Paste Inspection"
+    },
+    {
+     "src": "manufacturing-capability",
+     "quote": "AOI"
+    },
+    {
+     "src": "manufacturing-capability",
+     "quote": "ICT"
+    },
+    {
+     "src": "box-build-assembly",
+     "quote": "Functional Testing"
+    },
+    {
+     "src": "manufacturing-capability",
+     "quote": "Burn In Test"
+    },
+    {
+     "src": "manufacturing-capability",
+     "quote": "Visual Inspection"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

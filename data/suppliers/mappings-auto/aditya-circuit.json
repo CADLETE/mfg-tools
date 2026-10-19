@@ -1,0 +1,138 @@
+{
+ "supplier": "aditya-circuit",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 13 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "component-provider-services",
+     "quote": "for sourcing, supplying, and managing electronic components for your PCB assembly projects."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "SMT double-sided",
+    "Through-hole (THT) assembly"
+   ],
+   "evidence": [
+    {
+     "src": "double-sided-pcb-double-sided-printed-circuit-board",
+     "quote": "Through-Hole and Surface-Mount Components"
+    },
+    {
+     "src": "double-sided-pcb-double-sided-printed-circuit-board",
+     "quote": ": Double-sided PCBs can accommodate both through-hole and surface-mount technology"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-004",
+   "value": 1998,
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "Founded in 1998,"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "contact-us",
+     "quote": "- Single-Sided PCB (Single-Sided Printed Circuit Board)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Aluminium metal core PCB (MCPCB)",
+    "Polyimide flex PCB"
+   ],
+   "evidence": [
+    {
+     "src": "contact-us",
+     "quote": "- Metal Core PCB (MCPCB)"
+    },
+    {
+     "src": "contact-us",
+     "quote": "- Flex PCB (Flexible Printed Circuit Board)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "NRE-012",
+   "selected": [
+    "Laser-cut stainless steel stencil",
+    "Step (stepped) stencil"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-stencil-service",
+     "quote": "Laser-Cut Stainless Steel Stencils"
+    },
+    {
+     "src": "pcb-stencil-service",
+     "quote": "Step Stencils"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Functional test (FCT)"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-designing-service",
+     "quote": "PCB prototyping, ensuring that the design works as We also help with functional testing to validate the circuit before moving to full-scale production."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-001",
+   "selected": [
+    "Consigned / kitted (customer supplies all parts)",
+    "Parts from our own in-stock library",
+    "Global distributor sourcing"
+   ],
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "of our vast distribution network we are capable of delivering our consignments within a stipulated time frame to our client’s specified"
+    },
+    {
+     "src": "component-provider-services",
+     "quote": "supply chain management ensures that you have the right components in stock when you need them, reducing the risk of delays and production"
+    },
+    {
+     "src": "component-provider-services",
+     "quote": "We provide global sourcing of high-quality electronic components for your PCB assembly."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

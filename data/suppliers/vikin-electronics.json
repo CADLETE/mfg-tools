@@ -1,0 +1,280 @@
+{
+ "supplier": {
+  "id": "vikin-electronics",
+  "name": "Vikin Electronics Pvt Ltd",
+  "basis": "extracted",
+  "website": "https://vikinelectronics.com",
+  "comment": null,
+  "sources": {
+   "about-us-aspx": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "1b943c3269588b47a0a8fd6843e2ee14f026a7f16586a7bbe0b11c884d73790c",
+    "status": 200,
+    "textLines": 29,
+    "url": "https://vikinelectronics.com/about-us.aspx"
+   },
+   "box-build-services-aspx": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "8c3de5c37b9b4186ddfa60ad609ef3fd8f7eb6431edea45ef0c0d72272c9a10f",
+    "status": 200,
+    "textLines": 5,
+    "url": "https://vikinelectronics.com/box-build-services.aspx"
+   },
+   "contact-aspx": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "a8d54c2f2557b60c1e684c1a4eda131bf1f7b876aea618597cd034f975df7d42",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://vikinelectronics.com/contact.aspx"
+   },
+   "electronics-design-and-prototyping-aspx": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "e31cd4225bae18442383e943d87dd98b0e7c14d09def07a9879d6d68d33a9d8f",
+    "status": 200,
+    "textLines": 5,
+    "url": "https://vikinelectronics.com/electronics-design-and-prototyping.aspx"
+   },
+   "home-2": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "4b212bca61a41ff7858cd4ebee8952d6d495909097756ae1a8180ef024a5c0ef",
+    "status": 200,
+    "textLines": 75,
+    "url": "https://vikinelectronics.com"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "4b212bca61a41ff7858cd4ebee8952d6d495909097756ae1a8180ef024a5c0ef",
+    "status": 200,
+    "textLines": 104,
+    "url": "https://vikinelectronics.com/smt-and-mi-pcb-assembly.aspx"
+   },
+   "infrastructure-aspx": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "443480f446ee3961d75d3ef6b2d62407b1f7b78191d621292ec05f482e087d9b",
+    "status": 200,
+    "textLines": 29,
+    "url": "https://vikinelectronics.com/infrastructure.aspx"
+   },
+   "testing-and-inspection-aspx": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "3855b8be541a71315d0aeab1029201531756f129feb8021d0671ae68b0d38aab",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://vikinelectronics.com/testing-and-inspection.aspx"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "SMT double-sided",
+   "Through-hole (THT) assembly",
+   "Mixed SMT + THT",
+   "Wave soldering"
+  ],
+  "ASM-015": "01005",
+  "ASM-016": [
+   "01005 package supported"
+  ],
+  "ASM-026": "fuji",
+  "ASM-031": [
+   "ESD-controlled production area"
+  ],
+  "ASM-032": [
+   "Serial number / label marking",
+   "Box build / enclosure and cable harness integration"
+  ],
+  "CO-021": [
+   "RoHS compliant process"
+  ],
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)"
+  ],
+  "QA-001": [
+   "Flying probe electrical test"
+  ],
+  "QA-002": [
+   "Solder paste inspection (SPI)",
+   "Automated optical inspection (AOI)",
+   "2D X-ray inspection",
+   "In-circuit test (ICT)",
+   "Functional test (FCT)"
+  ],
+  "QA-003": [
+   "Serial number traceability for every board"
+  ],
+  "SRC-001": [
+   "Turnkey (you buy all components)"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us-aspx",
+     "quote": "Electronics Manufacturing Services (EMS) Company."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us-aspx",
+     "quote": "equipped with the latest SMT technology and machinery and is dedicated to"
+    },
+    {
+     "src": "home",
+     "quote": "- Single sided, double sided SMT, through hole and mixed technology assemblies"
+    },
+    {
+     "src": "home",
+     "quote": "- Wave soldering machine with skilled manual/ PTH soldering operators"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "- Capable of handling 01005” chip components, BGAs, micro BGAs, CSPs, QFNs and other lead less"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "- Capable of handling 01005” chip components, BGAs, micro BGAs, CSPs, QFNs and other lead less"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-026": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home-2",
+     "quote": "#### Fully automated SMT line from Fuji"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-031": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "infrastructure-aspx",
+     "quote": "#### SMT clean room with 100% ESD flooring"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home-2",
+     "quote": "From enclosure assembly to wiring, labelling, and final testing, we manage the entire assembly process with"
+    },
+    {
+     "src": "box-build-services-aspx",
+     "quote": "#### Box Build Services"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "- RoHS compliant multi-zone reflow oven"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "testing-and-inspection-aspx",
+     "quote": "- X-Ray, ICT and Flying probe testing can be provided on discussion with the customer"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "testing-and-inspection-aspx",
+     "quote": "- X-Ray, ICT and Flying probe testing can be provided on discussion with the customer"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "infrastructure-aspx",
+     "quote": "Solder Paste Inspection"
+    },
+    {
+     "src": "home-2",
+     "quote": "We employ automated optical inspection (AOI), in-circuit testing (ICT), and functional testing"
+    },
+    {
+     "src": "infrastructure-aspx",
+     "quote": "X-Ray Inspection"
+    },
+    {
+     "src": "home-2",
+     "quote": "We employ automated optical inspection (AOI), in-circuit testing (ICT), and functional testing to verify product functionality,"
+    },
+    {
+     "src": "home-2",
+     "quote": "automated optical inspection (AOI), in-circuit testing (ICT), and functional testing to verify product functionality, reliability, and compliance."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-003": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home-2",
+     "quote": "#### Industry 4.0 component traceability"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home-2",
+     "quote": "We have built an ecosystem of rapid prototyping of EMS job-work & turnkey projects that dramatically reduces manufacturing time and catalyses"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

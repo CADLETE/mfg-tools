@@ -1,0 +1,134 @@
+SOURCE: https://sclpcb.com/2026/07/20/ipc-class-2-annular-ring-requirements-the-complete-pcb-designers-guide-2026/
+FETCHED: 2026-10-18
+
+IPC 6012 Class 2 Annular Ring Requirements: The Complete PCB Designer's Guide (2026)
+1 Comment
+If you design printed circuit boards for a living, you've almost certainly run into a fabrication note that says "insufficient annular ring" — usually right when you're trying to hit a tight deadline. Annular ring might look like a tiny geometric detail on a Gerber file, but it's one of the most common reasons boards get rejected during fabrication or, worse, fail in the field after assembly.
+This guide breaks down everything you need to know about
+IPC 6012 Class 2 annular ring requirements
+under the IPC-6012 standard — what annular ring actually means, how much is required, how breakout is handled, how to calculate pad sizes correctly, and the practical mistakes that trip up even experienced PCB designers.
+What Is an Annular Ring in a PCB?
+The annular ring is the ring of copper that surrounds a drilled hole on a printed circuit board. Every plated through-hole (PTH) or via needs a certain amount of copper remaining around the hole after drilling — this copper ring is what makes the electrical and mechanical connection between the hole and the trace or land it's connected to.
+Without enough annular ring, three things can go wrong:
+Weak or broken electrical connection
+between the plated hole and the copper pad
+Reduced mechanical strength
+, increasing the risk of pad lifting during soldering or thermal cycling
+Reliability failures
+in the field, especially in boards that experience vibration or repeated thermal stress
+This is why IPC — the global standards body for the electronics industry (now the Global Electronics Association) — defines strict annular ring requirements inside
+IPC-6012
+, the "Qualification and Performance Specification for Rigid Printed Boards."
+How Annular Ring Is Inspected
+Fabricators don't just take pad size on trust — annular ring is verified through microsectioning (cross-sectioning a sample hole and examining it under magnification) and, increasingly, through automated optical inspection (AOI) and X-ray systems for high-volume production. IPC-A-600 provides the visual reference photographs used to judge whether a ring is acceptable, marginal, or rejectable. For a designer, understanding that annular ring is a
+measured, inspected
+criterion — not just a drawing dimension — is what separates a design that survives real production from one that only looks correct on screen.
+Understanding IPC Classes: Where Class 2 Fits
+IPC-6012 organizes PCB reliability requirements into three product classes:
+Class 1
+— General electronic products, where cosmetic imperfections are acceptable and the main requirement is basic function
+Class 2
+— Dedicated service electronic products, where extended life and reliability are required, but uninterrupted service isn't critical. This is the most common class for commercial, industrial, and telecom electronics
+Class 3
+— High-reliability electronic products, used in applications where downtime is not acceptable — aerospace, military, medical implants, and life-support systems
+Most commercial products — consumer electronics, industrial controllers, networking equipment — are built to
+IPC Class 2
+because it strikes a practical balance between reliability and manufacturing cost. Understanding the Class 2 annular ring rules is essential if you want your boards to pass fabrication on the first try without over-designing (and over-paying).
+IPC 6012 Class 2 Annular Ring Requirements Explained
+Under IPC-6012, annular ring is measured differently depending on whether you're looking at external (outer) layers or internal layers of the board.
+External Layer Annular Ring — Class 2
+On external layers, the annular ring is measured from the edge of the plated hole wall to the edge of the copper pad. Per IPC-6012,
+Class 2 boards require a minimum annular ring of 2 mil (0.05 mm / 50 µm) on external layers
+, with the added flexibility that a small amount of breakout is generally tolerated as long as the pad-to-trace connection remains intact through a teardrop, fillet, or keyhole feature.
+Internal Layer Annular Ring — Class 2
+On internal layers, the annular ring is measured from the edge of the drilled hole (not the plated hole) to the edge of the pad, since internal layers are not directly plated the way external layers are. The key difference for Class 2 compared to Class 1 is:
+Class 2 permits up to 90° of breakout
+on internal layers, meaning the drill can break through part of the internal pad's circumference, as long as there is still a continuous, functional electrical connection maintained around the rest of the pad.
+This is a major practical relief compared to Class 3, where breakout is not allowed at all on any layer.
+Why Breakout Matters for Class 2 Designers
+Breakout occurs when the drilled hole is slightly off-center relative to the pad — something that happens naturally due to CNC drill wander, panel registration tolerance, and layer-to-layer misalignment during lamination. IPC-6012 recognizes that a certain amount of drill wander is unavoidable in real manufacturing, which is exactly why Class 2 (and Class 1) allow controlled breakout on internal layers, while still requiring a minimum ring on external layers.
+For designers, the practical takeaway is:
+you don't need to over-design annular ring for Class 2 boards the way you would for Class 3.
+But you should still add margin, because relying on the bare legal minimum leaves zero room for manufacturing variation.
+The Business Cost of Getting Annular Ring Wrong
+Annular ring isn't just an engineering detail — it has a direct line to your project cost and schedule. An under-margined design that fails first-article inspection means a re-spin: new Gerbers, another lamination cycle, another drilling run, and typically
+one to two weeks of lost lead time
+, plus the tooling and material cost of the scrapped panel. On the other hand, over-designing annular ring "just to be safe" often forces larger pads than necessary, which eats into routing density and can push a design to an extra layer — adding real cost to every board you produce for the life of the product. Getting Class 2 annular ring right the first time is one of the highest-leverage design decisions you make, precisely because it sits at the intersection of reliability, yield, and unit cost.
+How to Calculate Pad Size for IPC Class 2 Annular Ring
+The industry-standard formula, referenced in both IPC-6012 and IPC-2221, for calculating the minimum required pad (land) size is:
+Pad Size = Finished Hole Diameter + 2 × (Minimum Annular Ring) + Fabrication Allowance
+Breaking this down:
+Finished hole diameter
+— the diameter of the plated hole after drilling and copper plating, not the raw drill bit size
+Minimum annular ring
+— the IPC Class 2 requirement (2 mil / 50 µm on external layers, as discussed above)
+Fabrication allowance
+— extra margin added to account for drill wander, panel registration error, and layer misregistration during lamination; this typically ranges from 4–8 mil depending on layer count and lamination complexity
+This formula matters because pad size and annular ring are often confused by designers. The pad size you draw in your CAD tool is not the same thing as the annular ring — the annular ring is what's
+left over
+after the hole is drilled through that pad, accounting for real-world manufacturing tolerance.
+Class 2 vs Class 3: Key Annular Ring Differences
+ROW: Requirement | IPC Class 2 | IPC Class 3
+ROW: External layer minimum annular ring | 2 mil (50 µm) | 2 mil (50 µm)
+ROW: Internal layer breakout | Up to 90° permitted | Not permitted
+ROW: Lifted or fractured rings | Limited allowance | Not allowed
+ROW: Typical application | Commercial, industrial, telecom | Aerospace, military, medical, life-support
+ROW: Design margin needed | Moderate | High
+The headline difference isn't the raw minimum ring number — it's how much manufacturing variation (breakout, registration error) the standard tolerates before a board is rejected. Class 3 demands a fully intact ring at every point around the hole on every layer, which is why Class 3 boards typically need larger pads, tighter drilling processes, and more expensive fabrication controls.
+Common Mistakes When Designing to Class 2 Annular Ring Rules
+Even experienced PCB layout engineers run into avoidable annular ring problems. The most frequent ones include:
+Confusing pad diameter with annular ring width.
+A pad might look generous in the CAD tool, but after accounting for the finished hole size and fabrication allowance, the
+actual
+remaining ring can be razor-thin.
+Ignoring drill-to-copper tolerance stack-up on multilayer boards.
+Higher layer counts mean more opportunity for layer-to-layer misregistration, which eats into your annular ring margin — IPC-2221 recommends increasing annular ring allowance for boards with more than 8 layers.
+Skipping teardrops.
+Teardrop fillets at the pad-to-trace junction aren't mandatory everywhere, but they significantly reduce the risk of a fractured connection when breakout does occur, and most fabricators strongly recommend them for Class 2 designs.
+Designing exactly to the legal minimum.
+Meeting the bare IPC Class 2 minimum annular ring might pass on paper, but it leaves no cushion for normal drill wander — a recipe for first-article rejections and re-spins.
+Not communicating with the fabricator early.
+Every fab shop has its own process capability. Some can reliably hold tighter tolerances than the IPC minimums; others need more margin. Sharing your stack-up and via structure with your manufacturer before finalizing pad sizes avoids costly surprises.
+How a DFM Review Catches These Issues Before Fabrication
+A proper Design for Manufacturability (DFM) check — run before a design ever reaches the drilling machine — flags annular ring violations by comparing your drill file against your pad geometry, layer by layer, and simulating worst-case registration error. This is the single most effective way to catch a marginal annular ring before it becomes a rejected panel. Any fabricator worth working with should run this check automatically on every job you submit, not just on request.
+Practical Design Tips for Class 2 Boards
+Add extra annular ring margin beyond the bare IPC-6012 minimum, especially for high layer-count boards or designs using multiple lamination cycles.
+Use teardropping on vias and pads connected to narrow traces — most modern EDA tools (Altium, Cadence Allegro, KiCad) support automatic teardrop generation.
+Double-check your finished hole diameter assumptions — plating adds thickness inside the barrel, so the finished hole is smaller than the raw drill bit diameter.
+For dense, high-pin-count designs (BGAs, fine-pitch connectors), consider whether laser-drilled microvias are a better fit than mechanically drilled through-holes, since microvias can achieve tighter positional accuracy.
+Always verify your annular ring assumptions against your specific fabricator's design rules — IPC-6012 sets the floor, not necessarily what every shop can achieve economically. At
+Sulakshana Circuits
+, our CAM engineering team reviews annular ring and pad size on every design before it enters production, so marginal designs get flagged early instead of rejected after drilling.
+Why Annular Ring Requirements Matter for Reliability
+It's tempting to treat annular ring as a checkbox requirement, but the underlying physics is real. A thin or broken annular ring is a stress concentration point. Every thermal cycle a board goes through — power-on heating, reflow soldering, seasonal temperature swings — puts mechanical stress on the copper around each plated hole. A ring that's too thin, or one that's already fractured from drill breakout, is far more likely to crack fully over time, leading to intermittent connections or complete circuit failure.
+This is exactly why IPC created differentiated requirements by class in the first place — a Class 1 novelty gadget doesn't need the same annular ring integrity as a Class 3 flight control system, but a Class 2 industrial controller still needs enough margin to survive years of real-world operating conditions.
+Choosing a Fabrication Partner That Understands Class 2 Requirements
+Not every fabricator applies IPC-6012 the same way in practice. Because the standard sets minimums, not exact targets, two shops quoting the "same" Class 2 board can hold very different process tolerances — one might comfortably achieve 3–4 mil rings on a standard multilayer stack-up, while another needs 6+ mil to guarantee yield. As a designer or buyer, this matters for three business reasons:
+Fewer re-spins.
+A fabricator with a strong CAM/DFM process catches marginal annular ring before drilling, saving you a full production cycle.
+Predictable cost.
+Knowing your fabricator's real process capability lets you design pads efficiently instead of over-building "just in case," which keeps layer count and unit cost down.
+Consistent quality across reorders.
+A fabricator with documented, repeatable drilling and registration control delivers the same annular ring performance on reorder six months later — important for products with a multi-year production life.
+When evaluating a PCB manufacturing partner for Class 2 work, ask directly about their typical annular ring capability, their DFM review process, and whether they provide microsection reports on request. These questions tell you more about real reliability than the datasheet minimums alone.
+Frequently Asked Questions
+1. What is the minimum annular ring for IPC Class 2?
+IPC-6012 specifies a minimum of 2 mil (50 µm) on external layers, with up to 90° breakout permitted on internal layers, provided the electrical connection to the trace remains intact.
+2. Does IPC Class 2 allow breakout?
+Yes. Class 2 allows partial breakout on internal layers (up to 90° of the hole circumference), unlike Class 3, which does not allow breakout on any layer.
+3. What standard governs annular ring requirements?
+IPC-6012 is the primary specification for annular ring acceptance criteria on rigid PCBs. IPC-2221 provides supporting land pattern and fabrication allowance guidance, and IPC-A-600 provides visual inspection criteria and photographic references for acceptable vs. defective annular rings.
+4. How is annular ring different between internal and external layers?
+External layer annular ring is measured from the plated hole wall to the pad edge. Internal layer annular ring is measured from the raw drilled hole to the pad edge, since internal layers aren't plated the way the barrel wall is.
+5. Does Sulakshana Circuits manufacture IPC Class 2 compliant PCBs?
+Yes. Sulakshana Circuits fabricates PCBs to IPC Class 2 (and Class 3, on request) annular ring and reliability standards, with CAM review of pad size, drill data, and annular ring on every job before production. You can upload your Gerbers for a free design review at
+www.sclpcb.com
+Final Thoughts
+IPC Class 2 annular ring requirements exist to strike a practical balance: reliable enough for dedicated-service electronics, without the cost premium of Class 3 aerospace-grade tolerances. Understanding the difference between external and internal layer requirements, applying the correct pad size formula, and building in margin beyond the bare IPC-6012 minimum will save you from fabrication rejects, re-spins, and — most importantly — field failures down the line.
+When in doubt, share your stack-up, drill schedule, and annular ring assumptions with your PCB fabricator before you finalize your design. IPC-6012 sets the industry floor, but your fabricator's actual process capability is what determines whether your board ships clean the first time.
+Ready to Fabricate Your IPC Class 2 PCB?
+Sulakshana Circuits builds IPC Class 2 and Class 3 compliant rigid PCBs with in-house CAM review, so your annular ring, pad size, and drill data are checked before production — not after rejection.
+Upload Your Gerbers & Place Your Order →
+One Comment
+Pingback:
+What Is a PCB? How Printed Circuit Boards Are Made (2026 Guide) - Sulakshana Circuits Limited

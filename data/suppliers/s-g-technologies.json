@@ -1,0 +1,431 @@
+{
+ "supplier": {
+  "id": "s-g-technologies",
+  "name": "S G Technologies",
+  "basis": "extracted",
+  "website": "https://sgtechnologiesindia.com",
+  "comment": null,
+  "sources": {
+   "color-tv-kit-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "efe6b48295dcb97f1530e11bf7481d4c1646ccf1defced1fba4fec3ccb38a545",
+    "status": 200,
+    "textLines": 37,
+    "url": "https://www.sgtechnologiesindia.com/color-tv-kit.html"
+   },
+   "electronic-components-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "caed3b57163c6bc4985f9bf02f81d6e4d4d6db64c144692569c788103b88e20c",
+    "status": 200,
+    "textLines": 50,
+    "url": "https://www.sgtechnologiesindia.com/electronic-components.html"
+   },
+   "enquiry-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8886d1d2c85e2b806e5b929578ce7a59d8e7677663dea9f78fcf8206113e4154",
+    "status": 200,
+    "textLines": 6,
+    "url": "https://www.sgtechnologiesindia.com/enquiry.html"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8b559068ff7766f981d735aa7cebb16b9589d51299a23c715b89039b279411c0",
+    "status": 200,
+    "textLines": 82,
+    "url": "https://www.sgtechnologiesindia.com/pcb-assembly.html"
+   },
+   "led-light-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8317a012a2876d547a97459d8e3f149ea62a6c444da02643229b3287baec6321",
+    "status": 200,
+    "textLines": 49,
+    "url": "https://www.sgtechnologiesindia.com/led-light.html"
+   },
+   "led-module-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "aef8a26de130f18f5b86ed5f47788bf7689c3d021154a5a99f2878e4a718696f",
+    "status": 200,
+    "textLines": 58,
+    "url": "https://www.sgtechnologiesindia.com/led-module.html"
+   },
+   "led-motherboard-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ed5e46272052c484aa33877ec79d0f8f67c01178c67266a796e9e91b0dfd70cc",
+    "status": 200,
+    "textLines": 46,
+    "url": "https://www.sgtechnologiesindia.com/led-motherboard.html"
+   },
+   "led-mount-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "393cc726f484da89d882238a02145f3961266fa900f03d7fd1be15346fcbd057",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://www.sgtechnologiesindia.com/led-mount.html"
+   },
+   "new-items-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6d48df97420f7fe3d6828db135fb8e6fa8c5c1048ddc7af331a513a62f7c12ca",
+    "status": 200,
+    "textLines": 21,
+    "url": "https://www.sgtechnologiesindia.com/new-items.html"
+   },
+   "pcb-board-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "db36969128a4584d5bf40a666c2594daa4a9055b68767a6a8eedcaf57830918b",
+    "status": 200,
+    "textLines": 29,
+    "url": "https://www.sgtechnologiesindia.com/pcb-board.html"
+   },
+   "pcb-circuit-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "667e9e91b13ce6a60ecadd1b0554d5fc2797307165fcf49bd3c19d15525fb8ad",
+    "status": 200,
+    "textLines": 70,
+    "url": "https://www.sgtechnologiesindia.com/pcb-circuit.html"
+   },
+   "photos-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "752687e3cd8d1f07e6c699b4ecb1e7b1476ca5b4b781da6c89a658fc1a8534fd",
+    "status": 200,
+    "textLines": 169,
+    "url": "https://www.sgtechnologiesindia.com/photos.html"
+   },
+   "power-supply-board-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "79696c61085b73e7b50dbfb3703ddbd176ca0f326493842d749cbb3feb3315fc",
+    "status": 200,
+    "textLines": 22,
+    "url": "https://www.sgtechnologiesindia.com/power-supply-board.html"
+   },
+   "power-supply-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9896c29cc3768afef3e1133879458de92471ff25a154a7e144e2c381e653f715",
+    "status": 200,
+    "textLines": 84,
+    "url": "https://www.sgtechnologiesindia.com/power-supply.html"
+   },
+   "products-and-services-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "61e530deabd0b6c635e392f342e418609c44a1938491f27612f6d8db8e502eb9",
+    "status": 200,
+    "textLines": 56,
+    "url": "https://www.sgtechnologiesindia.com/products-and-services.html"
+   },
+   "profile-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1d25c923a26ff458366cd7ebee32af4b1ca6c1fb585eb053a4f153ecf1dcd92d",
+    "status": 200,
+    "textLines": 45,
+    "url": "https://www.sgtechnologiesindia.com/profile.html"
+   },
+   "ro-smps-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5e27e526695d116c3181b2cf9dcb82c63e646858bd87ccee1a61fadd03777163",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://www.sgtechnologiesindia.com/ro-smps.html"
+   },
+   "single-sided-pcb-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0b69a41a95708c98f7afd89d75e22d1a2618376f4d59abf9a3f4bcbf3bcd089d",
+    "status": 200,
+    "textLines": 21,
+    "url": "https://www.sgtechnologiesindia.com/single-sided-pcb.html"
+   },
+   "sitemap-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4df1ad45732e29cb36c8cb6d16afd03595ff4a5d053ca96f6ea25342ce43ddf0",
+    "status": 200,
+    "textLines": 130,
+    "url": "https://www.sgtechnologiesindia.com/sitemap.html"
+   },
+   "smt-pcb-assembly-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "14d506cd42a80b546170f27400abd9a4c84c159dc34abb7de86d229c332e79be",
+    "status": 200,
+    "textLines": 51,
+    "url": "https://www.sgtechnologiesindia.com/smt-pcb-assembly.html"
+   },
+   "solar-inverter-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bce46d7955aeaa150cda42dd8965db40adefceb3912af9d8e11ca86acae39a76",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://www.sgtechnologiesindia.com/solar-inverter.html"
+   },
+   "testimonial-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2eec16384975db7bbea96879c69c6468e92b8855ddb5a2d0153873d9f84bdf41",
+    "status": 200,
+    "textLines": 181,
+    "url": "https://www.sgtechnologiesindia.com/testimonial.html"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "SMT double-sided",
+   "Through-hole (THT) assembly",
+   "Wave soldering",
+   "BGA assembly"
+  ],
+  "ASM-015": "0402",
+  "ASM-029": [
+   "Leaded process (Sn63/Pb37)"
+  ],
+  "CO-004": 2000,
+  "CO-021": [
+   "ISO 9001",
+   "RoHS compliant process",
+   "REACH compliant"
+  ],
+  "FAB-001": 1,
+  "FAB-005": [
+   "Aluminium metal core PCB (MCPCB)"
+  ],
+  "FAB-017": [
+   "0.6 mm",
+   "1.0 mm"
+  ],
+  "FAB-020": [
+   "1 oz"
+  ],
+  "FAB-022": 1.0,
+  "FAB-055": [
+   "HASL / leaded",
+   "HASL / lead-free",
+   "Immersion tin"
+  ],
+  "FAB-058": [
+   "green"
+  ],
+  "NRE-012": [
+   "Laser-cut stainless steel stencil"
+  ],
+  "QA-002": [
+   "Manual visual inspection under magnification"
+  ],
+  "SRC-001": [
+   "Consigned / kitted (customer supplies all parts)"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronic-components-html",
+     "quote": "Electronic Components - Smt Pcb Assembly Manufacturer from New Delhi"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronic-components-html",
+     "quote": "Electronic Components - Smt Pcb Assembly Manufacturer from New Delhi"
+    },
+    {
+     "src": "home",
+     "quote": "Double Sided Pcb Assembly"
+    },
+    {
+     "src": "led-module-html",
+     "quote": "a widely used technique in electronics manufacturing for soldering through-hole components onto printed circuit boards (PCBs)."
+    },
+    {
+     "src": "led-module-html",
+     "quote": "complete choice of products which include smd led mounting job work, wave soldering services and led tv 17 inch power supply."
+    },
+    {
+     "src": "electronic-components-html",
+     "quote": "with various components, such as SMDs (Surface Mount Devices), BGA (Ball Grid Array), and other electronic parts.4."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "smt-pcb-assembly-html",
+     "quote": "ROW: Min Component Size | 0402"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-029": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "led-light-html",
+     "quote": "ROW: Solder Type | Leaded"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Established in the year 2000, New Delhi, India, we \"S.G."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "profile-html",
+     "quote": "ISO 9001-2015 certification ..."
+    },
+    {
+     "src": "new-items-html",
+     "quote": "ROW: Lead Free | RoHS"
+    },
+    {
+     "src": "home",
+     "quote": "Reach Us"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-circuit-html",
+     "quote": "ROW: PCB Type | Single-Sided PCB"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronic-components-html",
+     "quote": "ROW: Board Material | MCPCB"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-017": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "power-supply-html",
+     "quote": "ROW: Thickness | 0.6 mm"
+    },
+    {
+     "src": "single-sided-pcb-html",
+     "quote": "ROW: Board Thickness | 1.0 mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-020": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-circuit-html",
+     "quote": "ROW: Copper Thickness | 1 oz"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-022": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-circuit-html",
+     "quote": "ROW: Copper Thickness | 1 oz"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "single-sided-pcb-html",
+     "quote": "ROW: Surface Finish | HASL Leaded"
+    },
+    {
+     "src": "pcb-circuit-html",
+     "quote": "ROW: Surface Finish | Immersion Tin"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-058": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "single-sided-pcb-html",
+     "quote": "ROW: Solder Mask | Green"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "NRE-012": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "smt-pcb-assembly-html",
+     "quote": "ROW: Stencil Type | Laser Cut"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-board-html",
+     "quote": "ROW: Testing Service | Visual Inspection, In Circuit Test"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronic-components-html",
+     "quote": "ROW: Component Sourcing | Consignment"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

@@ -1,0 +1,36 @@
+SOURCE: https://www.rutav.in/product-services/embedded-iot-solutions/smart-street-light-solutions/
+FETCHED: 2026-10-18
+
+Skip to content
+Years Warranty*
+up to
+0
+parameters*
+>
+0
+installations*
+>
+300
+Salient Features:Easy Operation, Simple configuration, Stable TransmissionSupport All GSM network Service providerSupport Modbus mapping for Slave device configuration through PC/laptop and online over the air.Over the air Firmware upgradationInbuilt Storage data logging feature to store the data if network not available.Support Multi device up to 10 nos. in single unitSupport SMS functionality for Setting up parameters & alert acknowledgment
+Applications:Solar Roof top  systemsSolar Power plants
+LoRa based Remote Monitoring Unit,
+For Smart Street light
+Description:Smart street-lighting uses wireless technologies to control and monitor the actual amount of energy consumed by these street-lights. This data is then used to initiate suitable measures to reduce energy consumption through power conditioning. The ‘smartness’ of the street-lights is derived from a micro-controller and some sensors coupled with a wireless module. This entire unit is called the controller. This, when installed on the street-light pole, would communicate data between street-lights and thus control LED street lighting depending on traffic flow. Data generated from each street-light, is then passed on to the base-station via wireless means, thus enabling a real-time monitoring of the system. The mode of operation can be chosen as either manual or auto mode. The control system can be programmed to turn-off lights as per a predetermined schedule. This system can also be programmed to vary the intensity of lighting to suit predetermined situations.Here are some of the other key benefits:Energy Monitoring Of Multiple LightsRemote Switching Of LightsA centralized control system to operate lightsDetect faulty lights in real-timeDetect light tampering
+Specifications:
+10152550100 entries per pageSearch:
+ROW: Parameters | Specifications
+ROW: Supply Voltage | 7V-24V DC/2A
+ROW: Reverse Polarity Protection | Yes
+ROW: MCU | Atmel ARM Cortex M0+ 32 bit
+ROW: LoRaWAN Module | SX1672 Chip Frequency band : 868MHz (EU) Sensitivity : -137.5 dBm @ 868MHz
+ROW: Storage | Inbuilt Flash which will store the data when Connectivity loss Use for FOTA (Online firmware update)
+ROW: Analog I/P | Support upto 5 nos. analog i/p for signal measurement (Like solar pv voltage, current, battery level etc)
+ROW: RS-485 Interface | Support Standard Modbus protocol (Optional)
+ROW: Digital I/P | 2 digital input (programmable)
+ROW: Analog O/P | 2 nos. programmable analog o/p for dimming
+ROW: Ambient Temperature | 0°C to 60°C
+ROW: Enclosure | Support TCP/IP, HTTP/HTTPS
+Showing 1 to 11 of 11 entries
+Quote Request Form
+Scroll to Top
+WhatsApp us

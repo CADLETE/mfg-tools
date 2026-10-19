@@ -1,0 +1,739 @@
+{
+ "supplier": {
+  "id": "s-b-electronics",
+  "name": "S B Electronics",
+  "basis": "extracted",
+  "website": "https://www.sbelectronics.co.in",
+  "comment": null,
+  "sources": {
+   "about-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3dbb0d16efb5f9da706fe7107a7387e297bb40bdcc56133baa24ff37d7fa4a18",
+    "status": 200,
+    "textLines": 159,
+    "url": "https://www.sbelectronics.co.in/about-us/"
+   },
+   "blog": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "be69de2a6ff86dbdf47136489b21f0eb4d1dd1505f29dafb83d0bc96782c9976",
+    "status": 200,
+    "textLines": 149,
+    "url": "https://www.sbelectronics.co.in/blog/"
+   },
+   "contact-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c9843e97dedf9f5a9f00014fc8bc759c036e8d559e83b2bfcbb4b12d958e8653",
+    "status": 200,
+    "textLines": 62,
+    "url": "https://www.sbelectronics.co.in/contact-us/"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0d9d795494bd6d0fa3bf5107d18de47a3ed6514abf9332f0420bc9d9e0e41cca",
+    "status": 200,
+    "textLines": 150,
+    "url": "https://www.sbelectronics.co.in/products/flexible-circuits"
+   },
+   "infrastructure": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "aa45f7826679b5bfeb6969fa4be7ccf184242fdc8aa85c23f4538e35453f623e",
+    "status": 200,
+    "textLines": 86,
+    "url": "https://www.sbelectronics.co.in/infrastructure/"
+   },
+   "login": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bd42cc9ce9499f20cebed235106094b9d8eaa3e21f9ba70f0e726987980a33d4",
+    "status": 200,
+    "textLines": 30,
+    "url": "https://orders.sbelectronics.co.in/login"
+   },
+   "products-component-sourcing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3958bbeba7a05e01dcbf2395c4121617b2d73bbb38e2c1d4b1fe781e107fda15",
+    "status": 200,
+    "textLines": 157,
+    "url": "https://www.sbelectronics.co.in/products/component-sourcing/"
+   },
+   "products-double-sided-pth-non-pth": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2a3596b287afe62de205f0750c02300138d266167dad82cb0f7abc06d067fa17",
+    "status": 200,
+    "textLines": 132,
+    "url": "https://www.sbelectronics.co.in/products/double-sided-pth-non-pth/"
+   },
+   "products-multilayer-pcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "77189454ba593226240e8d6b20aec384cfc0912e8aaf3b87befea885b05c778c",
+    "status": 200,
+    "textLines": 130,
+    "url": "https://www.sbelectronics.co.in/products/multilayer-pcb/"
+   },
+   "products-pcb-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ba8eff4c5a8a3a073dc633be8009f12dc21eaf1ee5df736ca6bd86d37cf00e92",
+    "status": 200,
+    "textLines": 181,
+    "url": "https://www.sbelectronics.co.in/products/pcb-assembly/"
+   },
+   "products-pcb-fabrication": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e25311baf93e12b14629355f325d89cdb79bdb93b35a80a9eab680b52d7ce2b4",
+    "status": 200,
+    "textLines": 224,
+    "url": "https://www.sbelectronics.co.in/products/pcb-fabrication/"
+   },
+   "products-pcb-stencil": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5af558f86f9c42e938c5d55cc51b59900fd795866e8005722f87f417ba011543",
+    "status": 200,
+    "textLines": 160,
+    "url": "https://www.sbelectronics.co.in/products/pcb-stencil/"
+   },
+   "products-single-sided-pcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6d63be97cd8cb70ad8a843a353886b6c5d6dd1d36bc63759c473f5860980e6cf",
+    "status": 200,
+    "textLines": 134,
+    "url": "https://www.sbelectronics.co.in/products/single-sided-pcb/"
+   },
+   "quality": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1bf5dc6b5d5eef3b5706641c077f439ada5cb22d4d841548ddc00f7a91740a45",
+    "status": 200,
+    "textLines": 135,
+    "url": "https://www.sbelectronics.co.in/quality/"
+   },
+   "quote": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "da02f2a1b0eeac2024b30ca6ea67ded38d9e1b419e4d968202bae17c9efe4815",
+    "status": 200,
+    "textLines": 59,
+    "url": "https://www.sbelectronics.co.in/quote"
+   },
+   "refund-cancellation-policy": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ee5ae6096ed9b5b577c64960ec4f3b9a9da98502d5f7cdf76fad29e80c2c0d68",
+    "status": 200,
+    "textLines": 64,
+    "url": "https://orders.sbelectronics.co.in/refund-cancellation-policy"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "Through-hole (THT) assembly",
+   "Mixed SMT + THT",
+   "Wave soldering",
+   "Selective soldering",
+   "Hand soldering / manual wire soldering",
+   "BGA assembly"
+  ],
+  "ASM-015": "0201",
+  "ASM-016": [
+   "0201 package supported",
+   "QFN / DFN",
+   "QFP / TQFP / LQFP",
+   "Odd-form components (large connectors / relays / transformers)"
+  ],
+  "ASM-018": 0.4,
+  "ASM-029": [
+   "Lead-free process (SAC305 or similar)",
+   "Leaded process (Sn63/Pb37)"
+  ],
+  "ASM-031": [
+   "Board cleaning (ultrasonic / aqueous)"
+  ],
+  "ASM-032": [
+   "Serial number / label marking"
+  ],
+  "ASM-033": 1,
+  "CO-004": 2000,
+  "CO-021": [
+   "ISO 9001",
+   "ISO 14001 (environment)",
+   "RoHS compliant process",
+   "REACH compliant"
+  ],
+  "FAB-001": 1,
+  "FAB-002": 12,
+  "FAB-004": [
+   "FR4 standard Tg (130 to 140 C)",
+   "FR4 mid Tg (150 to 170 C)",
+   "FR4 high Tg (170 C or above)"
+  ],
+  "FAB-005": [
+   "Rogers / PTFE high-frequency laminates",
+   "Polyimide flex PCB"
+  ],
+  "FAB-015": 0.3,
+  "FAB-016": 3.2,
+  "FAB-017": [
+   "0.4 mm",
+   "0.6 mm",
+   "1.6 mm",
+   "3.2 mm"
+  ],
+  "FAB-020": [
+   "1 oz",
+   "2 oz"
+  ],
+  "FAB-021": [
+   "1 oz"
+  ],
+  "FAB-022": 2.0,
+  "FAB-023": 1.0,
+  "FAB-024": [
+   "Controlled impedance"
+  ],
+  "FAB-026": 0.152,
+  "FAB-027": 0.152,
+  "FAB-055": [
+   "HASL / leaded",
+   "HASL / lead-free",
+   "ENIG (immersion gold)",
+   "OSP"
+  ],
+  "FAB-058": [
+   "green",
+   "black",
+   "blue",
+   "red",
+   "white",
+   "yellow"
+  ],
+  "FAB-067": 10,
+  "FAB-082": [
+   "V-score (V-cut) offered",
+   "Tab-route with mouse bites offered"
+  ],
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)"
+  ],
+  "NRE-012": [
+   "Laser-cut stainless steel stencil",
+   "Framed stencil",
+   "Frameless stencil"
+  ],
+  "QA-001": [
+   "Fixture / bed-of-nails electrical test",
+   "Impedance test (TDR)",
+   "Bow and twist measurement"
+  ],
+  "QA-002": [
+   "Automated optical inspection (AOI)",
+   "Functional test (FCT)",
+   "Manual visual inspection under magnification"
+  ],
+  "QA-003": [
+   "Serial number traceability for every board",
+   "Statistical process control used",
+   "Test report supplied with shipment"
+  ],
+  "SRC-001": [
+   "Turnkey (you buy all components)",
+   "Consigned / kitted (customer supplies all parts)",
+   "Customer-supplied parts accepted"
+  ],
+  "SRC-007": [
+   "Buys only from authorised distributors or manufacturers"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "the GIDC Electronics Estate, Gandhinagar — one of India's dedicated electronics manufacturing zones."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "SMT Assembly Added"
+    },
+    {
+     "src": "about-us",
+     "quote": "Introduced SMT and through-hole assembly services — becoming a one-stop partner for PCB fabrication"
+    },
+    {
+     "src": "about-us",
+     "quote": "Introduced SMT and through-hole assembly services — becoming a one-stop partner for PCB"
+    },
+    {
+     "src": "infrastructure",
+     "quote": "Wave Soldering"
+    },
+    {
+     "src": "products-pcb-assembly",
+     "quote": "Selective Soldering"
+    },
+    {
+     "src": "infrastructure",
+     "quote": "Hand Soldering"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-pcb-assembly",
+     "quote": "Supports 0201 passives, QFP, SOIC, BGA, and fine-pitch ICs up to 0.4 mm pitch."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-pcb-assembly",
+     "quote": "0201"
+    },
+    {
+     "src": "products-component-sourcing",
+     "quote": "Many ICs come in multiple packages — SOT-23, SOIC-8, QFN, etc."
+    },
+    {
+     "src": "products-pcb-assembly",
+     "quote": "Supports 0201 passives, QFP, SOIC, BGA, and fine-pitch ICs up to 0.4 mm pitch."
+    },
+    {
+     "src": "infrastructure",
+     "quote": "Temperature-controlled stations for selective, rework, and odd-form components — operators trained to IPC workmanship standards for"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-018": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-pcb-assembly",
+     "quote": "Supports 0201 passives, QFP, SOIC, BGA, and fine-pitch ICs up to 0.4 mm pitch."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-029": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "We offer lead-free surface finishes including ENIG (Electroless Nickel Immersion Gold),"
+    },
+    {
+     "src": "products-pcb-assembly",
+     "quote": "ROW: Solder Paste | Lead-free SAC305 (standard); leaded Sn63/Pb37 available"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-031": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "quality",
+     "quote": "solder joint geometry, fillet height, component orientation, and board cleanliness requirements"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-component-sourcing",
+     "quote": "You supply all components, kitted and labelled by reference designator."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-033": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "No MOQ"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "Electronics – PCB Manufacturer India Since 2000"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "2000 · ISO 9001:2015 Certified · Gandhinagar, Gujarat"
+    },
+    {
+     "src": "quality",
+     "quote": "We partner with suppliers certified to ISO 9001 and ISO 14001 where applicable, so inputs meet defined quality expectations before"
+    },
+    {
+     "src": "home",
+     "quote": "Do you offer RoHS-compliant (lead-free) manufacturing?"
+    },
+    {
+     "src": "contact-us",
+     "quote": "We never close — reach us any day"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "at GIDC Electronics Estate, Sector-25, Gandhinagar — starting with single-sided and double-sided PCB fabrication for local electronics manufacturers."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "Single-sided to 12-layer multilayer and Flex PCBs."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-pcb-fabrication",
+     "quote": "FR-4 — Standard Tg (Tg 130–140°C)"
+    },
+    {
+     "src": "about-us",
+     "quote": "High-grade FR-4 with Tg 150 / 170 °C."
+    },
+    {
+     "src": "about-us",
+     "quote": "— serving the wearables and medical segments — along with high-Tg FR-4 (Tg 170 °C) for automotive and power electronics."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-multilayer-pcb",
+     "quote": "ROW: Base Material | FR-4 Tg 150°C / Tg 170°C; Rogers laminates for RF on request"
+    },
+    {
+     "src": "about-us",
+     "quote": "Added flexible PCB fabrication — serving the wearables and medical segments — along"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-pcb-stencil",
+     "quote": "For 0.4 mm pitch BGA, keep aperture at 0.30–0.35 mm diameter with 0.12 mm stencil thickness."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-double-sided-pth-non-pth",
+     "quote": "ROW: Board Thickness | 0.4 mm to 3.2 mm; 1.6 mm most common"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-017": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-double-sided-pth-non-pth",
+     "quote": "ROW: Board Thickness | 0.4 mm to 3.2 mm; 1.6 mm most common"
+    },
+    {
+     "src": "products-multilayer-pcb",
+     "quote": "ROW: Board Thickness | 0.6 mm to 3.2 mm; 1.6 mm most common; custom available"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-020": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-double-sided-pth-non-pth",
+     "quote": "ROW: Copper Weight | 1 oz (35 µm) standard; 2 oz (70 µm) available"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-multilayer-pcb",
+     "quote": "ROW: Copper Weight (inner) | ½ oz (17.5 µm) or 1 oz (35 µm)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-022": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-double-sided-pth-non-pth",
+     "quote": "ROW: Copper Weight | 1 oz (35 µm) standard; 2 oz (70 µm) available"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-023": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-multilayer-pcb",
+     "quote": "ROW: Copper Weight (inner) | ½ oz (17.5 µm) or 1 oz (35 µm)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "From impedance-controlled multilayer stack-ups to fine-pitch BGA assembly and"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-026": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-double-sided-pth-non-pth",
+     "quote": "Trace/Space 6/6 mil"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-027": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-double-sided-pth-non-pth",
+     "quote": "Trace/Space 6/6 mil"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "infrastructure",
+     "quote": "HASL (lead and lead-free), ENIG, and OSP finishes are applied to exposed pads"
+    },
+    {
+     "src": "home",
+     "quote": "surface finishes including ENIG (Electroless Nickel Immersion Gold), lead-free HASL, and OSP (Organic Solderability Preservative)."
+    },
+    {
+     "src": "about-us",
+     "quote": "HASL, ENIG, OSP finishes."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-058": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "We offer Green, Red, Blue, Black, White, and Yellow solder mask."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-067": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-multilayer-pcb",
+     "quote": "ROW: Impedance Control | Single-ended 50Ω / 75Ω; differential 90Ω / 100Ω; ±10% tolerance standard"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-082": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-multilayer-pcb",
+     "quote": "ROW: Outline Tolerance | ±0.15 mm (CNC routed); ±0.2 mm (V-scored panels)"
+    },
+    {
+     "src": "products-pcb-fabrication",
+     "quote": "ROW: Panelisation | V-score, tab-routing, or combination; panel design support available"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "incoming material inspection, in-process checks, and final electrical testing before every board ships."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "NRE-012": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "Laser-cut stainless steel stencils from Gerber data."
+    },
+    {
+     "src": "products-pcb-stencil",
+     "quote": "Framed Stencil"
+    },
+    {
+     "src": "products-pcb-stencil",
+     "quote": "Frameless (Foil) Stencil"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-pcb-assembly",
+     "quote": "ROW: Functional Test | Available on request — requires test fixture or customer-supplied test procedure"
+    },
+    {
+     "src": "products-multilayer-pcb",
+     "quote": "Impedance control with TDR verification"
+    },
+    {
+     "src": "quality",
+     "quote": "thickness, annular ring dimensions, dielectric integrity, and bow and twist tolerances — the standard our fabrication process is aligned to."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "AOI + electrical testing on every board."
+    },
+    {
+     "src": "infrastructure",
+     "quote": "Visual inspection, AOI, and functional test options post-assembly to verify solder quality, component presence,"
+    },
+    {
+     "src": "infrastructure",
+     "quote": "In-process visual inspection post-etch and post-drill"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-003": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-component-sourcing",
+     "quote": "No counterfeit, no grey-market — with traceability documentation and schedules aligned to your fabrication and"
+    },
+    {
+     "src": "quality",
+     "quote": "IPC-oriented manufacturing, statistical process control, and a certified supply chain —"
+    },
+    {
+     "src": "products-component-sourcing",
+     "quote": "Certificate of conformance"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "Turnkey or consigned, standard or custom spec, quick-turn or standard lead"
+    },
+    {
+     "src": "about-us",
+     "quote": "Turnkey or consigned, standard or custom spec, quick-turn or standard lead time — our"
+    },
+    {
+     "src": "products-component-sourcing",
+     "quote": "Consigned (Customer-Supplied)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-007": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Genuine parts from authorised distributors."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

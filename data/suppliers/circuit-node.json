@@ -1,0 +1,22 @@
+{
+ "supplier": {
+  "id": "circuit-node",
+  "name": "Circuit Node Technologies",
+  "basis": "extracted",
+  "website": "https://www.circuitnode.com",
+  "comment": null,
+  "sources": {
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ea5c53d61cc801fdbbbc7e61628ac2243dbe1c36ae32a124eeee8367e161182d",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://www.circuitnode.com"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {},
+ "detail": {}
+}

@@ -1,0 +1,70 @@
+{
+ "supplier": "pcb-scientist",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 23 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "pcb-assembly-price-calculator-aspx",
+     "quote": "PCB Assembly Price Calculator - PCBScientist"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided"
+   ],
+   "evidence": [
+    {
+     "src": "services-aspx",
+     "quote": "low-volume high-mix assembly, high-volume assembly, and mixed SMT & Thru-hole technology."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Rogers / PTFE high-frequency laminates",
+    "Aluminium metal core PCB (MCPCB)",
+    "Polyimide flex PCB"
+   ],
+   "evidence": [
+    {
+     "src": "services-aspx",
+     "quote": "in high-speed, multi-layer digital PCB designs, high-frequency RF/Microwave PCB designs, ultra-low EMI designs, DDR memory designs, and printed"
+    },
+    {
+     "src": "services-aspx",
+     "quote": "We offer standard PCB, prototype PCB, aluminum PCB, LED PCB, HDI PCB, flexible PCB, and stencil services for various"
+    },
+    {
+     "src": "services-aspx",
+     "quote": "We offer standard PCB, prototype PCB, aluminum PCB, LED PCB, HDI PCB, flexible PCB, and stencil services for various applications."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-050",
+   "selected": [
+    "Laser microvias"
+   ],
+   "evidence": [
+    {
+     "src": "services-aspx",
+     "quote": "We offer standard PCB, prototype PCB, aluminum PCB, LED PCB, HDI PCB, flexible PCB, and stencil services for various applications."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

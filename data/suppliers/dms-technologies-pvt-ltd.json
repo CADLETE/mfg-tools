@@ -1,0 +1,67 @@
+{
+ "supplier": {
+  "id": "dms-technologies-pvt-ltd",
+  "name": "DMS Technologies Pvt Ltd",
+  "basis": "extracted",
+  "website": "https://dmstech.in",
+  "comment": null,
+  "sources": {
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "15f848f23046adfefea80bbb36922396d61cd2581edcf2b32d28562118fe6401",
+    "status": 200,
+    "textLines": 50,
+    "url": "https://dmstech.in/w/"
+   },
+   "w-about": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8834b2e17160d99d5c9f9bbd230e50b9ce949263e02f1f115e9483dbc30f0c49",
+    "status": 200,
+    "textLines": 18,
+    "url": "https://dmstech.in/w/about/"
+   },
+   "w-contact-us": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "f448cfd7299970dfd02479ee73981504677d11eaac8d70d80dd3c63fed8f6c8a",
+    "status": 200,
+    "textLines": 54,
+    "url": "https://dmstech.in/w/contact-us/"
+   },
+   "w-projects": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "ef2b334c27c26cdeea54a36acf81d32534092bd4232c97520710f66f978c7d2a",
+    "status": 200,
+    "textLines": 36,
+    "url": "https://dmstech.in/w/projects/"
+   },
+   "w-services": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "d45bf875d45d21103c1df6550a4e69ffbe3e5308b885bb274c177e6b19c1b0e0",
+    "status": 200,
+    "textLines": 42,
+    "url": "https://dmstech.in/w/services/"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "FAB-002": 24
+ },
+ "detail": {
+  "FAB-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "client’s demands like Single-side, Double-sided and Multi-layers (up to 24 layers)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

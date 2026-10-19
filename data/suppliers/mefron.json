@@ -1,0 +1,1293 @@
+{
+ "supplier": {
+  "id": "mefron",
+  "name": "Mefron Technologies (India) Pvt Ltd",
+  "basis": "extracted",
+  "website": "https://www.mefron.com",
+  "comment": null,
+  "sources": {
+   "about": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "566cec4748ce661c5e5d56d867bdd24d518daea4eaeb3c8edd6106de91c4dd70",
+    "status": 200,
+    "textLines": 71,
+    "url": "https://www.mefron.com/about"
+   },
+   "blog-10-ems-products-for-ev-bikes": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ba13458a0948c32a8fe0da643e04c4a09f88ea155ca10f08cbb42b2bac9774fe",
+    "status": 200,
+    "textLines": 167,
+    "url": "https://www.mefron.com/blog/10-ems-products-for-ev-bikes"
+   },
+   "blog-automotive-pcb-assembly-what-you-need-to-know": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7764dce52ad0beb760a9457a294035210b49c40d8fc8b21fe6391b9d3d80b413",
+    "status": 200,
+    "textLines": 85,
+    "url": "https://www.mefron.com/blog/automotive-pcb-assembly-what-you-need-to-know"
+   },
+   "blog-box-build-assembly-process-overview": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b7eac18066a5448f733e4f0843b1573c949b1b71ae37e6232537d313d76d9231",
+    "status": 200,
+    "textLines": 93,
+    "url": "https://www.mefron.com/blog/box-build-assembly-process-overview"
+   },
+   "blog-box-build-assembly-services-for-startups-turnkey-ems-solutions-to": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "348e0788cb2c3d335a64ea1b4a471449bc4d65789ae476561cfd6e4062cbc45a",
+    "status": 200,
+    "textLines": 88,
+    "url": "https://www.mefron.com/blog/box-build-assembly-services-for-startups-turnkey-ems-solutions-to-scale-fast"
+   },
+   "blog-design-files-for-pcb-assembly-service": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "03030d5a6ccb8174c1d0836c1464b24ec0b51ec6921d36cdd7e9a48821b12a7c",
+    "status": 200,
+    "textLines": 54,
+    "url": "https://www.mefron.com/blog/design-files-for-pcb-assembly-service"
+   },
+   "blog-design-files-required-for-pcb-manufacturing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c4ba71abfef46baecff559d1257a7b56bc0e6dd387ac7546194715aaa6dbfbad",
+    "status": 200,
+    "textLines": 61,
+    "url": "https://www.mefron.com/blog/Design-Files-Required-for-PCB-Manufacturing"
+   },
+   "blog-design-for-manufacturing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "649dd7e30c9bbabc4628b71b0354be58ea2f95976a89089a25b4b813eca320bc",
+    "status": 200,
+    "textLines": 67,
+    "url": "https://www.mefron.com/blog/Design-for-Manufacturing"
+   },
+   "blog-electronic-manaufacturing-services-for-oems": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b1c0e3da8d6d741e899d988e176d9d09d53fed606f44c71b7fe9e5f4cd5ab403",
+    "status": 200,
+    "textLines": 47,
+    "url": "https://www.mefron.com/blog/Electronic-manaufacturing-services-for-OEMs"
+   },
+   "blog-electronics-manufacturing-company-partnership": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "84c7da686d394e27d113ff682848dbbb7c63764ee9833081ed8be5ae336cf163",
+    "status": 200,
+    "textLines": 67,
+    "url": "https://www.mefron.com/blog/electronics-manufacturing-company-partnership"
+   },
+   "blog-famous-10-wire-harness-manufacturers-in-india": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "204de5825cdf0e15067ea27627c4feafe3d5c16166a604ba89d0d631e6bbca07",
+    "status": 200,
+    "textLines": 58,
+    "url": "https://www.mefron.com/blog/famous-10-wire-harness-manufacturers-in-india"
+   },
+   "blog-how-ems-converts-prototype-into-mass-production": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d59e783e26897813ee43ec28762e8e8c4b40fc926f0622c05218ef8efb50b585",
+    "status": 200,
+    "textLines": 83,
+    "url": "https://www.mefron.com/blog/how-ems-converts-prototype-into-mass-production"
+   },
+   "blog-how-ems-saves-cost-for-oems-through-turnkey-solutions": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d549ccd9bf7135a9a7ccf96f0356d8f732fa8103ab99adf5d3a6681cdd069c9a",
+    "status": 200,
+    "textLines": 54,
+    "url": "https://www.mefron.com/blog/how-ems-saves-cost-for-oems-through-turnkey-solutions"
+   },
+   "blog-how-oems-can-help-in-making-mould-good-to-great": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3d88cbb9258ea4af1d9bc3b37451151519f43aea102d4756b500fca480e4d175",
+    "status": 200,
+    "textLines": 70,
+    "url": "https://www.mefron.com/blog/how-oems-can-help-in-making-mould-good-to-great"
+   },
+   "blog-how-smart-lock-oems-get-benefitted-from-ems-partnership": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "36648d0e9402ea2e34939569be175ada6ac35b28f69ab7d04eb8500ece570ebc",
+    "status": 200,
+    "textLines": 67,
+    "url": "https://www.mefron.com/blog/how-smart-lock-oems-get-benefitted-from-ems-partnership"
+   },
+   "blog-how-to-choose-a-pcb-manufacturer": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "10692b2bbf5e99873c86d9908f4967db41cf4dc52623fda47e3877324768596f",
+    "status": 200,
+    "textLines": 61,
+    "url": "https://www.mefron.com/blog/how-to-choose-a-PCB-manufacturer"
+   },
+   "blog-indias-leading-ems-companies-top-10-revealed": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "90429a2ea7217229409f2d0cd43dbee940aa8a2a1cf85bf1e8927107ca586f92",
+    "status": 200,
+    "textLines": 101,
+    "url": "https://www.mefron.com/blog/indias-leading-ems-companies-top-10-revealed"
+   },
+   "blog-inside-the-wire-harness-manufacturing-process": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "324da0105d5f03bfd47682c0046992192f975cc072294c8ff01e24df7432b8b6",
+    "status": 200,
+    "textLines": 57,
+    "url": "https://www.mefron.com/blog/Inside-the-Wire-Harness-Manufacturing-Process"
+   },
+   "blog-inside-tws-earbuds-how-cable-assembly-connects-components": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f87ab18c80a0394443a58d28a4e685daeb4714f32d3c684f8bab83731602c621",
+    "status": 200,
+    "textLines": 91,
+    "url": "https://www.mefron.com/blog/inside-tws-earbuds-how-cable-assembly-connects-components"
+   },
+   "blog-mandatory-certifications-compliance-to-serve-ev-industry-guide-fo": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e8eece064c3f3a003cf55b4f9d4b696b22508039a5a040b9526953490b60d8a3",
+    "status": 200,
+    "textLines": 150,
+    "url": "https://www.mefron.com/blog/mandatory-certifications-compliance-to-serve-ev-industry-guide-for-ems-companies"
+   },
+   "blog-outsourcing-pcb-assembly-services": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "caef6f3f53384da48471e348e53b0b74e7787c7b733a72ac388d599daf0f4a4b",
+    "status": 200,
+    "textLines": 93,
+    "url": "https://www.mefron.com/blog/outsourcing-pcb-assembly-services"
+   },
+   "blog-pcb-assembly-complete-guide": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "184fdc3acb80deea426e1c3f095c670eb38b087508f2b2531db74fe54ac6965e",
+    "status": 200,
+    "textLines": 57,
+    "url": "https://www.mefron.com/blog/PCB-Assembly-Complete-Guide"
+   },
+   "blog-pcb-component-placement-assembly-services": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "06d5e89d31a3469f5290ce1e91c3d68345b987cc422cdb58826ddb4015125fab",
+    "status": 200,
+    "textLines": 64,
+    "url": "https://www.mefron.com/blog/PCB-Component-Placement-Assembly-Services"
+   },
+   "blog-pcb-testing-electronic-product-quality": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cc713506915ad8e08ceedd6ad53bc08fb52a0b1ae202a9305ed8a7e019f07c76",
+    "status": 200,
+    "textLines": 42,
+    "url": "https://www.mefron.com/blog/PCB-Testing-Electronic-Product-Quality"
+   },
+   "blog-plastic-injection-molding-for-ems-industry": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "35862937d254102673890f33536ca3e2886e332c025f86084d62eab2935310e1",
+    "status": 200,
+    "textLines": 45,
+    "url": "https://www.mefron.com/blog/plastic-injection-molding-for-ems-industry"
+   },
+   "blog-private-label-grooming-devices-ems-partnership": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "feaed1ca0a85a34a24cc17ff4ff61a4f54f62af612afe37d8aa59809a3167ba8",
+    "status": 200,
+    "textLines": 54,
+    "url": "https://www.mefron.com/blog/private-label-grooming-devices-ems-partnership"
+   },
+   "blog-role-of-electronic-contract-manufacturing-in-advancing-the-ev-sec": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7d22f7c2d375130fad19436f376ae83f457377077935d70461ef6f6753186017",
+    "status": 200,
+    "textLines": 50,
+    "url": "https://www.mefron.com/blog/role-of-electronic-contract-manufacturing-in-advancing-the-ev-sector"
+   },
+   "blog-smart-door-lock-engineering-deep-dive": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ade9801032f721e07d30b3c4a8915113510b0793d26910b2dc17f0062078515b",
+    "status": 200,
+    "textLines": 49,
+    "url": "https://www.mefron.com/blog/smart-door-lock-engineering-deep-dive"
+   },
+   "blog-smart-door-lock-odm-services": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6e4d192c160aa8fa1e6b52535cd616b90e64d6ddad6985de2aeb0d61e2975ef1",
+    "status": 200,
+    "textLines": 59,
+    "url": "https://www.mefron.com/blog/smart-door-lock-odm-services"
+   },
+   "blog-the-strategic-alliance-of-automotive-oems-and-wire-harness-manufa": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "65c1d22c7087105ebb7858edbdb19d746f27c6e3f1899096401f1f09fddf3c69",
+    "status": 200,
+    "textLines": 74,
+    "url": "https://www.mefron.com/blog/the-strategic-alliance-of-automotive-oems-and-wire-harness-manufacturers"
+   },
+   "blog-top-10-box-build-assembly-companies-in-consumer-electronics": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "334ef1f715f3f120f8df64d2404c5ca844fae9ef2ee0401b2cfa54c61df592f4",
+    "status": 200,
+    "textLines": 61,
+    "url": "https://www.mefron.com/blog/top-10-box-build-assembly-companies-in-consumer-electronics"
+   },
+   "blog-top-10-mould-manufacturers-in-india": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e0adccd50d2627b6dbe9dc47711bf3c909ce65de1aa4b772cfd3ff558071ab3d",
+    "status": 200,
+    "textLines": 54,
+    "url": "https://www.mefron.com/blog/top-10-mould-manufacturers-in-india"
+   },
+   "blog-top-10-pcb-assembly-companies-in-india-for-ev-industry": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2c0a9a2ed4e0f1635cfff77dd9a0171f1feb2ccb4aea41d5900c25ee858779e2",
+    "status": 200,
+    "textLines": 63,
+    "url": "https://www.mefron.com/blog/top-10-pcb-assembly-companies-in-india-for-ev-industry"
+   },
+   "blog-top-10-pcb-assembly-companies-in-india": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8e0278c3d67bdd9c89d0f182dd3b6b3a99a2042bb853f7a8c03acb6152dbca07",
+    "status": 200,
+    "textLines": 55,
+    "url": "https://www.mefron.com/blog/top-10-pcb-assembly-companies-in-india"
+   },
+   "blog-top-10-plastic-injection-moulding-companies-in-india": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6eab9b1fc0b767195cd2764291c5ae78dafa5ce8c4559baac9d7b94e8ceccf40",
+    "status": 200,
+    "textLines": 52,
+    "url": "https://www.mefron.com/blog/top-10-plastic-injection-moulding-companies-in-india"
+   },
+   "blog-top-10-wiring-harness-manufacturers-in-the-automotive-industry": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c7960b988e4fdc2bd47271c698658f41920f3735adf5e12a0f5406cba0bb6b81",
+    "status": 200,
+    "textLines": 53,
+    "url": "https://www.mefron.com/blog/top-10-wiring-harness-manufacturers-in-the-automotive-industry"
+   },
+   "blog-top-5-challenges-oems-and-ems-must-address-before-signing-a-contr": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d8bd584e296e8acf5ce506dbffca358dbe025f9b50461223eb6a38cd05f81dd5",
+    "status": 200,
+    "textLines": 117,
+    "url": "https://www.mefron.com/blog/top-5-challenges-oems-and-ems-must-address-before-signing-a-contract"
+   },
+   "blog-types-of-pcb-assembly-testing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1eec0b0485fc7325824223df01c3db5df62193afe815b29419168d0b7e824252",
+    "status": 200,
+    "textLines": 63,
+    "url": "https://www.mefron.com/blog/types-of-pcb-assembly-testing"
+   },
+   "blog-ultimate-guide-for-pcb-manufacturing-process-in-13-fundamental-st": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fe060fde40c0ce611167d14f624b9aac57903bce716fbcbb6e1a348cb7d106b3",
+    "status": 200,
+    "textLines": 55,
+    "url": "https://www.mefron.com/blog/Ultimate-guide-for-PCB-manufacturing-process-in-13-fundamental-steps"
+   },
+   "blog-understanding-how-battery-management-system-works": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1a6b78ae87e8b3091a23ca1ff1f234ea9da9529760a385f5b2e776848623fda5",
+    "status": 200,
+    "textLines": 72,
+    "url": "https://www.mefron.com/blog/understanding-how-battery-management-system-works"
+   },
+   "blog-unveiling-box-build-assembly-comprehensive-guide": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "27276299ed479992cf288b9cf079df4d6f69296737ac03cba03fcf1595cd10f9",
+    "status": 200,
+    "textLines": 71,
+    "url": "https://www.mefron.com/blog/Unveiling-Box-Build-Assembly-Comprehensive-Guide"
+   },
+   "blog-why-india-emerging-as-a-hub-for-electronics-manufacturing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6ddad50eba01341a9436b4040804fe5124aa2fa17945e8bb204ac0c0e4636d53",
+    "status": 200,
+    "textLines": 60,
+    "url": "https://www.mefron.com/blog/why-india-emerging-as-a-hub-for-electronics-manufacturing"
+   },
+   "blog-why-turnkey-pcb-assembly-is-better-than-job-work": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "19eea186ff2fbcfbf0830600f894c7caffd9744d3878554ea50abe8cccf8002a",
+    "status": 200,
+    "textLines": 88,
+    "url": "https://www.mefron.com/blog/why-turnkey-pcb-assembly-is-better-than-job-work"
+   },
+   "blog": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "39ba75806585dec7383f7369f0f242f3d6eb029a3c32fb00cee97d7095e7e0ac",
+    "status": 200,
+    "textLines": 180,
+    "url": "https://www.mefron.com/blog"
+   },
+   "careers": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "836e27e81b0c2457c5bb52a34cde8339c6da0aad174e83a5ec3f8822e8bc016e",
+    "status": 200,
+    "textLines": 67,
+    "url": "https://www.mefron.com/careers"
+   },
+   "case-studies-ccs2-ev-vehicle-inlet-platform": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e05a4c4364411cf88ddea4e98199a0a552e2b44de59168ee48b0cc9d647bf77e",
+    "status": 200,
+    "textLines": 61,
+    "url": "https://www.mefron.com/case-studies/ccs2-ev-vehicle-inlet-platform"
+   },
+   "case-studies-identity-kiosk-automation-platform": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f43c7a4fef785774b6362e1aa86800389bec8c3c5b4ff65fab4f20eccabc690d",
+    "status": 200,
+    "textLines": 65,
+    "url": "https://www.mefron.com/case-studies/identity-kiosk-automation-platform"
+   },
+   "case-studies-industrial-automation-flex-keypad": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1c37a7514df41537670df93617b65251b3ebe526f58908036f7f4a9095726d5f",
+    "status": 200,
+    "textLines": 64,
+    "url": "https://www.mefron.com/case-studies/industrial-automation-flex-keypad"
+   },
+   "case-studies-iot-payment-soundbox-platform": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fe2e7d2a19977b58ecd88919a3027796c642ac18a3fda86795002e00eb92faf2",
+    "status": 200,
+    "textLines": 63,
+    "url": "https://www.mefron.com/case-studies/iot-payment-soundbox-platform"
+   },
+   "case-studies-next-gen-evse-status-lighting-platform": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bd64b22035cb3921ddfc56db26b3ff8c0d0d0d8f26daa88282a58e2865ec8e8e",
+    "status": 200,
+    "textLines": 61,
+    "url": "https://www.mefron.com/case-studies/next-gen-evse-status-lighting-platform"
+   },
+   "case-studies": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c84015e61c65c2de78a81e9847908d30fdc1430fe7b69bd86ddf90c079b268a8",
+    "status": 200,
+    "textLines": 29,
+    "url": "https://www.mefron.com/case-studies"
+   },
+   "contact": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "78ed4ee84d2cde9d585a11c3b0984697ed4bc3cd0d71dc7b25b678de6444aaa6",
+    "status": 200,
+    "textLines": 29,
+    "url": "https://www.mefron.com/contact"
+   },
+   "electronic-manufacturing-services": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6c55fe054a64e46cf06623beeb28e611576c49b0e12ec0d75f96e992a215d4c5",
+    "status": 200,
+    "textLines": 94,
+    "url": "https://www.mefron.com/electronic-manufacturing-services"
+   },
+   "estimators": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "291148753ea6be18764930318c601f9464696222dd17922b6cc3fcf4feba06e6",
+    "status": 200,
+    "textLines": 69,
+    "url": "https://www.mefron.com/estimators"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a231f362755c6e4929c7758ad361c8fae7958abb29aed78c243b60f52fc69164",
+    "status": 200,
+    "textLines": 296,
+    "url": "https://www.mefron.com/blog/Design-Files-for-PCB-Assembly-Service"
+   },
+   "industries-automotive": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "11cc5ca2db728792d1f632875d7f4d956e03a2b1d61273ca48e6c117fd883bea",
+    "status": 200,
+    "textLines": 79,
+    "url": "https://www.mefron.com/industries/automotive"
+   },
+   "industries-biometrics": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "03fcbd3524bb83d5b15824d5cfa2a204032bb5203ff8dd3c83be4c11af5f7242",
+    "status": 200,
+    "textLines": 72,
+    "url": "https://www.mefron.com/industries/biometrics"
+   },
+   "industries-communication": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "92e9326d8fa46883b88e218443e7053b6f049bcb0d2d5e31055a07aff125d799",
+    "status": 200,
+    "textLines": 75,
+    "url": "https://www.mefron.com/industries/communication"
+   },
+   "industries-consumer-electronics": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "38964a5f0ec27a9f2eed314ded4cfaa98d4ee67b3d6d3b461c902e6143f0d52d",
+    "status": 200,
+    "textLines": 82,
+    "url": "https://www.mefron.com/industries/consumer-electronics"
+   },
+   "industries-defence-military": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0718984141721bec125cc38b7d3b3f3ec0c51b0fc6f13fe0a49cb09118fe590c",
+    "status": 200,
+    "textLines": 52,
+    "url": "https://www.mefron.com/industries/defence-military"
+   },
+   "industries-electric-vehicle": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "012e78d2134cb0868efccb3472e27b7d30d4a9f1d040d1c2b4c3ec068b0dd4f0",
+    "status": 200,
+    "textLines": 57,
+    "url": "https://www.mefron.com/industries/electric-vehicle"
+   },
+   "industries-energy": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "84b46cd9be3155870717ae5262b8d4e272a599f4d189bf7b5d146d1972bc6ed9",
+    "status": 200,
+    "textLines": 72,
+    "url": "https://www.mefron.com/industries/energy"
+   },
+   "industries-healthcare": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4bbb534a35f8eb58c5be0a60b08f3819a623433e53dbc042d6c42e315d4b9cc0",
+    "status": 200,
+    "textLines": 44,
+    "url": "https://www.mefron.com/industries/healthcare"
+   },
+   "industries-iot": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f6467fcd28fe9ce5fc7d0c1c84fd1736fbfad3bb7286b9f0e504aff11b5eb631",
+    "status": 200,
+    "textLines": 49,
+    "url": "https://www.mefron.com/industries/iot"
+   },
+   "industries-led-lighting": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ad0f5132f4e98701ce2d9f24e086a413d88b850b477416ceb279c9cd31f4d444",
+    "status": 200,
+    "textLines": 67,
+    "url": "https://www.mefron.com/industries/led-lighting"
+   },
+   "industries-mobility": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "59e01817ce790a31a1faf9196fd4fe27a2cad0c64665583757fcbf1ae5d065b0",
+    "status": 200,
+    "textLines": 39,
+    "url": "https://www.mefron.com/industries/mobility"
+   },
+   "industries-toys-games": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d17e06d886657a36f257d800289ad953128054e6b494c893b1975d517a969a5e",
+    "status": 200,
+    "textLines": 38,
+    "url": "https://www.mefron.com/industries/toys-games"
+   },
+   "industries": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9965227b9c431df76e614ed1443d5cf0d4d6400ecb52f5afcbbdfc48c3d67a4f",
+    "status": 200,
+    "textLines": 49,
+    "url": "https://www.mefron.com/industries"
+   },
+   "infrastructure-equipment": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4262f50ec38d0a11fadd503605d3ddacba2aab18e92742624f5b32df47436278",
+    "status": 200,
+    "textLines": 83,
+    "url": "https://www.mefron.com/infrastructure/equipment"
+   },
+   "infrastructure-manufacturing-facilities": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4506a97d03228999bbd0f07c7b12cc886274fafe49dd549dce6a5350e960fae8",
+    "status": 200,
+    "textLines": 50,
+    "url": "https://www.mefron.com/infrastructure/manufacturing-facilities"
+   },
+   "infrastructure-offices": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "14301bd614df55b06e84a19013e80acac45a3133a4305a4066a6f9452106c923",
+    "status": 200,
+    "textLines": 38,
+    "url": "https://www.mefron.com/infrastructure/offices"
+   },
+   "infrastructure-prototyping-lab": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a97ec9e7ba215563eb63b0c58189f09866d2217bfb2ffd9a01d5bc79e578deb5",
+    "status": 200,
+    "textLines": 38,
+    "url": "https://www.mefron.com/infrastructure/prototyping-lab"
+   },
+   "infrastructure-r-and-d": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6625ede4aee807eed12fef2af7aeb2f7e0ec1866abe0a99e094b7532cb1f3df5",
+    "status": 200,
+    "textLines": 38,
+    "url": "https://www.mefron.com/infrastructure/r-and-d"
+   },
+   "infrastructure-testing-lab": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "01014699894a974e2bfa0b6c042811d23ee637f894cef6e4d32428db45463970",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://www.mefron.com/infrastructure/testing-lab"
+   },
+   "infrastructure-warehousing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f522cca03ec12cbee68399c793daa16cc96ec394efd2fa7d28b6cf70ad76c4a3",
+    "status": 200,
+    "textLines": 38,
+    "url": "https://www.mefron.com/infrastructure/warehousing"
+   },
+   "infrastructure": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c175cde74c919f8008a4892ff2842f52f6681c343630e49eef17a0150d0a3bb1",
+    "status": 200,
+    "textLines": 35,
+    "url": "https://www.mefron.com/infrastructure"
+   },
+   "investors": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c4eddaec6326be5ab6a764740e86efe73bb325f78055e17210b00505bce68af9",
+    "status": 200,
+    "textLines": 17,
+    "url": "https://www.mefron.com/investors"
+   },
+   "pdf-images-investor-directors-resigned-list-of-resigned-directors-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "46e3bbb08ba146536dc4aa8861bc07384876f4f562077b21f4e25b72f6012e8f",
+    "status": 200,
+    "textLines": 17,
+    "url": "https://www.mefron.com/Images/Investor/Directors-Resigned/List-of-Resigned-Directors.pdf"
+   },
+   "projects-automotive-ecu-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ca44458fc630929fa92949bc17e52be4821030189c672df84974abea0a874bc4",
+    "status": 200,
+    "textLines": 48,
+    "url": "https://www.mefron.com/projects/automotive-ecu-assembly"
+   },
+   "projects-biometric-hardware-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4b1e00be3b783c1e09e74304b3740d8a57b76a5ad5ad45734412a579104a4862",
+    "status": 200,
+    "textLines": 47,
+    "url": "https://www.mefron.com/projects/biometric-hardware-assembly"
+   },
+   "projects-ev-charging-module": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "357d115c81da91a8f8603fba29924bc6c77bbf7e408d63332dd585d23d4fa0fd",
+    "status": 200,
+    "textLines": 47,
+    "url": "https://www.mefron.com/projects/ev-charging-module"
+   },
+   "projects-iot-gateway-device": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4aca58851d2894ff68370ebc42acbb2be59ff55eff245079df4d3a2f0490302b",
+    "status": 200,
+    "textLines": 47,
+    "url": "https://www.mefron.com/projects/iot-gateway-device"
+   },
+   "projects-medical-device-harness": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d5c1be04295d61c433253276fdf5b7dee85ff2e331888e9f4b7bbd91c252bad6",
+    "status": 200,
+    "textLines": 49,
+    "url": "https://www.mefron.com/projects/medical-device-harness"
+   },
+   "projects": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1e5af9ca5cc1c481c42bbec389c7d798bc343b3a58821bf86e75b5e2aa11ae61",
+    "status": 200,
+    "textLines": 107,
+    "url": "https://www.mefron.com/projects"
+   },
+   "services-box-build-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0dadecfc588f885248dbb368b941a96b4b2ae1728a5504dd7c0415b8d185955e",
+    "status": 200,
+    "textLines": 73,
+    "url": "https://www.mefron.com/services/box-build-assembly"
+   },
+   "services-cable-wire-harness": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cdf1a9b206bc49300433867cec8c0f70ee0c921df6f55b8df79d4214d8062961",
+    "status": 200,
+    "textLines": 80,
+    "url": "https://www.mefron.com/services/cable-wire-harness"
+   },
+   "services-circuit-design": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d8180cd824577a7c516dd61faa9d486b49db0fca407177c2ac09afec249fe7cc",
+    "status": 200,
+    "textLines": 85,
+    "url": "https://www.mefron.com/services/circuit-design"
+   },
+   "services-clean-room-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "92ec7485357f4e6fca4c7553d3effbc68eca64a6030872b1b0ec716011832581",
+    "status": 200,
+    "textLines": 68,
+    "url": "https://www.mefron.com/services/clean-room-assembly"
+   },
+   "services-dfm": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "265c1d7fdf6ab8fd5866bb291b352e1d5e104bc7064846f1a229f22bf442e012",
+    "status": 200,
+    "textLines": 71,
+    "url": "https://www.mefron.com/services/dfm"
+   },
+   "services-electronic-packaging": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2895ae629f4be8d0649835b3a86b72fcafec30ca74bd456c737901a6148777f0",
+    "status": 200,
+    "textLines": 65,
+    "url": "https://www.mefron.com/services/electronic-packaging"
+   },
+   "services-industrial-spray-painting": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d01b6208c0b7286ea59b077c3c336eacbcd2d97f7ebbcfce2d3e1a505ee7abc9",
+    "status": 200,
+    "textLines": 60,
+    "url": "https://www.mefron.com/services/industrial-spray-painting"
+   },
+   "services-mechanical-design": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f28b2ad423b4e4b77f3398890245677aa31766d2113cfa10ae5ece0fc8a31578",
+    "status": 200,
+    "textLines": 65,
+    "url": "https://www.mefron.com/services/mechanical-design"
+   },
+   "services-original-design-manufacturing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "05c4970e9ce94e3049244b443ebc7cddec14fde3fcb6453f0c89fef829f50f70",
+    "status": 200,
+    "textLines": 85,
+    "url": "https://www.mefron.com/services/original-design-manufacturing"
+   },
+   "services-pcb-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "13b2fb3cf4f0a9c046b843a1226e0c06f5bcdc88f3bfff6778e9beb0e5c129c9",
+    "status": 200,
+    "textLines": 132,
+    "url": "https://www.mefron.com/services/pcb-assembly"
+   },
+   "services-plastic-injection-molding": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3db26396229b192eb378400e2eeb8d21018095b6646ead4e90adbe5ee35ad12d",
+    "status": 200,
+    "textLines": 99,
+    "url": "https://www.mefron.com/services/plastic-injection-molding"
+   },
+   "services-product-engineering-services": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5c518c05d1e2157609535850df53ecaca7804391bd668368fc60c215127db066",
+    "status": 200,
+    "textLines": 87,
+    "url": "https://www.mefron.com/services/product-engineering-services"
+   },
+   "services-product-testing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bc433244c41b0bc75bb311f245e4b61f78b546112dc6e287bc979e4218b82e54",
+    "status": 200,
+    "textLines": 71,
+    "url": "https://www.mefron.com/services/product-testing"
+   },
+   "services-prototype-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d4820b177022909a3be29ee67101c74437cd20553b622e89f272ac8bd293f87c",
+    "status": 200,
+    "textLines": 62,
+    "url": "https://www.mefron.com/services/prototype-assembly"
+   },
+   "services-rapid-prototyping": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f21e4ae473d346624876663cd511f740578658001f58fbd2b5329ea4cf669ccb",
+    "status": 200,
+    "textLines": 72,
+    "url": "https://www.mefron.com/services/rapid-prototyping"
+   },
+   "services-sheet-metal-fabrication": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bec14ebb444896c3f1421b7233ae4445fde4f025abd8e6fb2d9503cc5c240876",
+    "status": 200,
+    "textLines": 115,
+    "url": "https://www.mefron.com/services/sheet-metal-fabrication"
+   },
+   "services-skd-ckd-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bc08df20d2cf32009aaf3e0a7420f09e4f630f4b9c001e4f4d015ac4a8b1e23a",
+    "status": 200,
+    "textLines": 77,
+    "url": "https://www.mefron.com/services/skd-ckd-assembly"
+   },
+   "services-supply-chain": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7ad966acf8127e5327d721830c812ce8d7e903e693274a70354080e4d050ed82",
+    "status": 200,
+    "textLines": 69,
+    "url": "https://www.mefron.com/services/supply-chain"
+   },
+   "services-tool-room-services": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fa0beb0c92ce53d3b3a3e82ae02f6b53f72974bf6b4d197ea587047e1d5b9b9e",
+    "status": 200,
+    "textLines": 93,
+    "url": "https://www.mefron.com/services/tool-room-services"
+   },
+   "services-turnkey-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ca0d4b9c1234573ec779bddad70f2676bd1cf2a15df9572704ed5fdabaa755d6",
+    "status": 200,
+    "textLines": 54,
+    "url": "https://www.mefron.com/services/turnkey-assembly"
+   },
+   "services": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8aa5e47de66aac96335986c503701365fdadb6481cec01aa1f4f35814fe64ac0",
+    "status": 200,
+    "textLines": 78,
+    "url": "https://www.mefron.com/services"
+   },
+   "startup-program": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a966faf01fe208677a0dbcf037e1e2c0222aac94a6d15e6a7e79f5468ba2ff82",
+    "status": 200,
+    "textLines": 60,
+    "url": "https://www.mefron.com/startup-program"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "Through-hole (THT) assembly",
+   "Mixed SMT + THT",
+   "Wave soldering",
+   "Selective soldering",
+   "BGA assembly",
+   "Flex PCB assembly"
+  ],
+  "ASM-015": "01005",
+  "ASM-016": [
+   "01005 package supported",
+   "0201 package supported",
+   "QFN / DFN",
+   "QFP / TQFP / LQFP",
+   "PoP (package on package) / CSP / WLCSP"
+  ],
+  "ASM-026": "fuji",
+  "ASM-029": [
+   "Nitrogen reflow available",
+   "Lead-free process (SAC305 or similar)"
+  ],
+  "ASM-031": [
+   "MSD handling and baking oven",
+   "ESD-controlled production area"
+  ],
+  "ASM-032": [
+   "Conformal coating",
+   "Potting / encapsulation",
+   "MCU programming / firmware flashing",
+   "BGA rework and reballing",
+   "Serial number / label marking",
+   "Box build / enclosure and cable harness integration"
+  ],
+  "ASM-035": [
+   "Cable and wire harness assembly",
+   "Custom / branded packaging"
+  ],
+  "CO-021": [
+   "ISO 9001",
+   "IATF 16949 (automotive)",
+   "ISO 13485 (medical)",
+   "AS9100 (aerospace)",
+   "ISO 14001 (environment)",
+   "RoHS compliant process",
+   "REACH compliant"
+  ],
+  "FAB-005": [
+   "Polyimide flex PCB",
+   "Rigid-flex PCB"
+  ],
+  "FAB-015": 0.4,
+  "FAB-016": 6.0,
+  "FAB-024": [
+   "Controlled impedance"
+  ],
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)"
+  ],
+  "FAB-096": [
+   "IATF 16949",
+   "ISO 13485"
+  ],
+  "QA-001": [
+   "Fixture / bed-of-nails electrical test"
+  ],
+  "QA-002": [
+   "Solder paste inspection (SPI)",
+   "Automated optical inspection (AOI)",
+   "2D X-ray inspection",
+   "In-circuit test (ICT)",
+   "Functional test (FCT)",
+   "Burn-in / thermal cycling",
+   "High-pot / safety test",
+   "Manual visual inspection under magnification"
+  ],
+  "QA-003": [
+   "First article inspection (FAI) report",
+   "Serial number traceability for every board",
+   "Test report supplied with shipment",
+   "MSL moisture-barrier packaging with humidity card"
+  ],
+  "SRC-001": [
+   "Turnkey (you buy all components)",
+   "Consigned / kitted (customer supplies all parts)",
+   "Customer-supplied parts accepted",
+   "Global distributor sourcing"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "About Mefron Technologies | Electronics Manufacturing Company"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronic-manufacturing-services",
+     "quote": "Most modern equipment, such as pick-and-place machines, SMT lines, wire harness techniques, high-accuracy paste printers, RoHS"
+    },
+    {
+     "src": "electronic-manufacturing-services",
+     "quote": "SMT, through-hole, and mixed technology assembly with advanced AOI and X-ray"
+    },
+    {
+     "src": "electronic-manufacturing-services",
+     "quote": "SMT, through-hole, and mixed technology assembly with advanced AOI and X-ray inspection."
+    },
+    {
+     "src": "infrastructure-manufacturing-facilities",
+     "quote": "automatic axial machines, a 10-zone RoHS compliant reflow and wave soldering machine, inline SPI & AOI with reject PCBA conveyor movement, and"
+    },
+    {
+     "src": "services-pcb-assembly",
+     "quote": "Selective soldering targets specific areas on mixed-technology boards with"
+    },
+    {
+     "src": "electronic-manufacturing-services",
+     "quote": "printers, RoHS process-approved reflow, and an in-house IR-based BGA rework station, enable us to produce products of any complexity at"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services-pcb-assembly",
+     "quote": "Handles a wide range of packages including 01005, BGA, and QFN."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronic-manufacturing-services",
+     "quote": "High-speed pick-and-place up to 01005 parts"
+    },
+    {
+     "src": "electronic-manufacturing-services",
+     "quote": "Fine Pitch (0201 and 01005)"
+    },
+    {
+     "src": "infrastructure-equipment",
+     "quote": "Camera/Prism based BGA/CSP QFN Alignment System"
+    },
+    {
+     "src": "projects-automotive-ecu-assembly",
+     "quote": "SMT assembly with 0201 passive components and fine-pitch QFP/BGA ICs"
+    },
+    {
+     "src": "electronic-manufacturing-services",
+     "quote": "IR-based rework station for BGA & CSP"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-026": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "infrastructure-equipment",
+     "quote": "Hi-Speed Pick & Place | FUJI"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-029": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services-pcb-assembly",
+     "quote": "Reflow profiles are customized per assembly with nitrogen atmosphere for sensitive assemblies."
+    },
+    {
+     "src": "infrastructure-equipment",
+     "quote": "350°C maximum operating temperature (Lead-Free Approved Reflow)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-031": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services-industrial-spray-painting",
+     "quote": "Baking oven curing for durability"
+    },
+    {
+     "src": "infrastructure",
+     "quote": "Modern warehousing facility with inventory management systems, ESD-safe storage, and efficient logistics operations."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronic-manufacturing-services",
+     "quote": "Conformal Coating"
+    },
+    {
+     "src": "electronic-manufacturing-services",
+     "quote": "Protective conformal coating and epoxy potting for PCB and electronic assemblies."
+    },
+    {
+     "src": "industries-consumer-electronics",
+     "quote": "Firmware & Software Flashing"
+    },
+    {
+     "src": "electronic-manufacturing-services",
+     "quote": "printers, RoHS process-approved reflow, and an in-house IR-based BGA rework station, enable us to produce products of any complexity at flexible"
+    },
+    {
+     "src": "industries-consumer-electronics",
+     "quote": "Additionally, we provide private label SKD assembly services in the consumer electronics and appliances"
+    },
+    {
+     "src": "electronic-manufacturing-services",
+     "quote": "Most modern equipment, such as pick-and-place machines, SMT lines, wire harness techniques, high-accuracy paste printers, RoHS process-approved"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-035": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronic-manufacturing-services",
+     "quote": "Most modern equipment, such as pick-and-place machines, SMT lines, wire harness techniques, high-accuracy paste printers, RoHS process-approved"
+    },
+    {
+     "src": "services-box-build-assembly",
+     "quote": "box-building services cater to everything you need for your custom packaging."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "ISO 9001:2015 Certified"
+    },
+    {
+     "src": "about",
+     "quote": "IATF 16949:2016"
+    },
+    {
+     "src": "about",
+     "quote": "ISO 13485:2016"
+    },
+    {
+     "src": "industries-defence-military",
+     "quote": "AS9100D"
+    },
+    {
+     "src": "about",
+     "quote": "ISO 14001:2015"
+    },
+    {
+     "src": "electronic-manufacturing-services",
+     "quote": "SMT lines, wire harness techniques, high-accuracy paste printers, RoHS process-approved reflow, and an in-house IR-based BGA rework"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "industries-iot",
+     "quote": "we offer a variety of PCB assembly services with flex and rigid-flex PCBs."
+    },
+    {
+     "src": "industries-iot",
+     "quote": "Rigid-Flex Assembly"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "infrastructure-equipment",
+     "quote": "GPX-C can support 50 x 50mm to 610 x 610mm and PCB Thickness 0.4 to 6.0mm."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "infrastructure-equipment",
+     "quote": "GPX-C can support 50 x 50mm to 610 x 610mm and PCB Thickness 0.4 to 6.0mm."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services-circuit-design",
+     "quote": "Expert impedance-controlled routing and power plane design for high-frequency,"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "projects-medical-device-harness",
+     "quote": "standards — biocompatible materials, clean room assembly, and 100% electrical testing for every unit."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-096": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "IATF 16949:2016"
+    },
+    {
+     "src": "about",
+     "quote": "ISO 13485:2016"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services-box-build-assembly",
+     "quote": "Testing/test fixture"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "infrastructure-manufacturing-facilities",
+     "quote": "a 10-zone RoHS compliant reflow and wave soldering machine, inline SPI & AOI with reject PCBA conveyor movement, and offline X-ray"
+    },
+    {
+     "src": "electronic-manufacturing-services",
+     "quote": "SMT, through-hole, and mixed technology assembly with advanced AOI and X-ray inspection."
+    },
+    {
+     "src": "electronic-manufacturing-services",
+     "quote": "through-hole, and mixed technology assembly with advanced AOI and X-ray inspection."
+    },
+    {
+     "src": "industries-defence-military",
+     "quote": "In-Circuit Testing (ICT)"
+    },
+    {
+     "src": "industries-communication",
+     "quote": "of testing and inspection techniques, such as visual inspection, functional testing, and environmental testing."
+    },
+    {
+     "src": "industries-defence-military",
+     "quote": "Assemblies are subjected to thermal cycling, humidity, vibration, and shock testing to confirm reliable"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-003": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services-circuit-design",
+     "quote": "First Article Assembly"
+    },
+    {
+     "src": "infrastructure-equipment",
+     "quote": "Configured with FUJI intelligent feeder — supports component traceability, feeder maintenance function & component exhaust warning"
+    },
+    {
+     "src": "services-product-testing",
+     "quote": "Test report documentation"
+    },
+    {
+     "src": "services-electronic-packaging",
+     "quote": "Moisture barrier packaging"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "electronic-manufacturing-services",
+     "quote": "Our facility offers comprehensive turnkey manufacturing solutions to global players, including rapid"
+    },
+    {
+     "src": "electronic-manufacturing-services",
+     "quote": "Both Turnkey & Consigned"
+    },
+    {
+     "src": "electronic-manufacturing-services",
+     "quote": "Full procurement or client-supplied materials"
+    },
+    {
+     "src": "industries-consumer-electronics",
+     "quote": "Global Sourcing & Procurement"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

@@ -1,0 +1,367 @@
+{
+ "supplier": {
+  "id": "enthu",
+  "name": "Enthu Technology Solutions India Pvt Ltd",
+  "basis": "extracted",
+  "website": "https://enthutech.co.in",
+  "comment": null,
+  "sources": {
+   "3d-printer-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "da5893ada5c48b368bad93273c2926886ae97179a73dd23be94c4f3742757a39",
+    "status": 200,
+    "textLines": 23,
+    "url": "https://www.enthutech.co.in/3d-printer.html"
+   },
+   "about-us-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3c3fa3d72127f2e7048f34f29b7fa69a6d106b1dff81187e7998ee3e6a0d05a1",
+    "status": 200,
+    "textLines": 46,
+    "url": "https://www.enthutech.co.in/about-us.html"
+   },
+   "ar-vr-lab-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a49e702271a55df5262dbabb913e19aba194fb2e004a62ac35d2fb562200f3a1",
+    "status": 200,
+    "textLines": 22,
+    "url": "https://www.enthutech.co.in/ar-vr-lab.html"
+   },
+   "cctv-camera-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5468b2d28d76c50e3a5dc7d5c2f5b5545701910fe7a4cab7a8f80a53993e2873",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://www.enthutech.co.in/cctv-camera.html"
+   },
+   "drilling-machine-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4b706c5e68f88e76c9f00881e51fe40ad429fa827b82369068719d434555e04a",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.enthutech.co.in/drilling-machine.html"
+   },
+   "electric-control-panel-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "365ad7dbf36d55d3caff45df5a0bc0a6920e81f1595ac2781d4684cd96025fc9",
+    "status": 200,
+    "textLines": 62,
+    "url": "https://www.enthutech.co.in/electric-control-panel.html"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "775302b3c25ce84fea1c6a2321eaad62c0d384d28635f721761b50ac680bc609",
+    "status": 200,
+    "textLines": 101,
+    "url": "https://www.enthutech.co.in/pcb-assembly-services.html"
+   },
+   "iot-solutions-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d39ad17e7602dec9463d4699c9c1951c5c4c5936a41e98c4562cfecc014f3b92",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://www.enthutech.co.in/iot-solutions.html"
+   },
+   "machine-learning-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "981ec5b184396fc94d8db5876f910ab0ea8e4e35d0d78965ee2f8f72cc54fefe",
+    "status": 200,
+    "textLines": 19,
+    "url": "https://www.enthutech.co.in/machine-learning.html"
+   },
+   "mechanical-design-services-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cace9819068801e80d292a197a70ea7933c7bfd110607df72f5e2545f3e67c73",
+    "status": 200,
+    "textLines": 14,
+    "url": "https://www.enthutech.co.in/mechanical-design-services.html"
+   },
+   "new-items-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "823acf3c845b1ffa1faef8702445a0ca2608a6b833d701aaca3122efe3a21237",
+    "status": 200,
+    "textLines": 58,
+    "url": "https://www.enthutech.co.in/new-items.html"
+   },
+   "pcb-prototyping-machine-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "23b1ff5d946290de8195dbde89708a13a60a91ba0d792bd16dab7ab6973dd863",
+    "status": 200,
+    "textLines": 54,
+    "url": "https://www.enthutech.co.in/pcb-prototyping-machine.html"
+   },
+   "pcb-prototyping-services-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "98f620d61a2b757b04e5f2f89b9c5312c25e2fccc81695f600f9081a9e00b5a3",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://www.enthutech.co.in/pcb-prototyping-services.html"
+   },
+   "photos-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "023d4d81d8ae7a9c7b4316549d50632bfb63a4fda8392b7b2e4e06956d05c6f3",
+    "status": 200,
+    "textLines": 289,
+    "url": "https://www.enthutech.co.in/photos.html"
+   },
+   "product-consultancy-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c38dc56b37172d11e5a0ef7b9f82c008205b22597665db468582ec67d4c51655",
+    "status": 200,
+    "textLines": 18,
+    "url": "https://www.enthutech.co.in/product-consultancy.html"
+   },
+   "product-groups-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "123a73de4b66739f38a487e5ae04b446063a14262976ac02834f0d7e464735af",
+    "status": 200,
+    "textLines": 103,
+    "url": "https://www.enthutech.co.in/product-groups.html"
+   },
+   "robotic-systems-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f0e68f4108c1f3f23fcd9fb2f8ca0495931ade1f78ab9cacc4e7cad9ee852aed",
+    "status": 200,
+    "textLines": 41,
+    "url": "https://www.enthutech.co.in/robotic-systems.html"
+   },
+   "smart-poultry-solutions-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5aa841bdd00893fb8b9e2fe9df9e315152b42d0445784027dc32419d5d0b6781",
+    "status": 200,
+    "textLines": 19,
+    "url": "https://www.enthutech.co.in/smart-poultry-solutions.html"
+   },
+   "smt-assembly-line-machinery-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0d41c7a8834da5d1191f7fcb74592e3a9551caeabf74e8df208e392718daf1e1",
+    "status": 200,
+    "textLines": 274,
+    "url": "https://www.enthutech.co.in/smt-assembly-line-machinery.html"
+   },
+   "smt-pick-and-place-machine-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "97e9642dddf6c44319b0a9c0a7e866cd221995623270ef0d0e0fa0c7cd52a5fd",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://www.enthutech.co.in/smt-pick-and-place-machine.html"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "BGA assembly"
+  ],
+  "ASM-015": "0201",
+  "ASM-016": [
+   "0201 package supported",
+   "QFN / DFN",
+   "QFP / TQFP / LQFP"
+  ],
+  "ASM-028": 8,
+  "ASM-032": [
+   "MCU programming / firmware flashing",
+   "BGA rework and reballing",
+   "Box build / enclosure and cable harness integration"
+  ],
+  "ASM-035": [
+   "Cable and wire harness assembly"
+  ],
+  "CO-004": 2007,
+  "CO-021": [
+   "ISO 9001"
+  ],
+  "FAB-005": [
+   "Aluminium metal core PCB (MCPCB)"
+  ],
+  "FAB-015": 0.5,
+  "FAB-016": 5.0,
+  "QA-002": [
+   "Automated optical inspection (AOI)"
+  ],
+  "SRC-001": [
+   "Turnkey (you buy all components)"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us-html",
+     "quote": "Fully SMT Line for PCB Assembly"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us-html",
+     "quote": "Major Technology Organizations like Dragino, TataTeleservices and YX SMT Manufacturer."
+    },
+    {
+     "src": "about-us-html",
+     "quote": "like IoT, LoRa, NB-IoT and also have PCB Prototype Machine, PCB - BGA Rework Machine, SMT Full line Assembly machine, PCB Design and"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "cctv-camera-html",
+     "quote": "ROW: Least Package | 0201"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "cctv-camera-html",
+     "quote": "ROW: Least Package | 0201"
+    },
+    {
+     "src": "smt-assembly-line-machinery-html",
+     "quote": "Support Min 0201 Package to Max 40*40mm Size IC, BGA, QFN, LQFP etc"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-028": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "cctv-camera-html",
+     "quote": "ROW: Reflow | 8 zone reflow"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "robotic-systems-html",
+     "quote": "Aerodynamics- IP53 Certified- Hand Launchable and Recoverable- AI PROGRAMMING COMPILER"
+    },
+    {
+     "src": "about-us-html",
+     "quote": "like IoT, LoRa, NB-IoT and also have PCB Prototype Machine, PCB - BGA Rework Machine, SMT Full line Assembly machine, PCB Design and Prototype"
+    },
+    {
+     "src": "electric-control-panel-html",
+     "quote": "led panel assembling, electronics assembly services, electronics enclosure service, electrical panel work, electrical panel assembly and led"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-035": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "new-items-html",
+     "quote": "Wire Harness Assembly & 3d Printing Services Exporter & Manufacturer from"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us-html",
+     "quote": "9001:2018 Certified Company) – An Exponential Grown Organization Since 2007 which is founded by a First Generation Entrepreneurs."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us-html",
+     "quote": "Enthu Technology Solutions India Private Limited (ISO 9001:2018 Certified Company) – An Exponential Grown Organization Since"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "smt-assembly-line-machinery-html",
+     "quote": "ROW: Object To Be Printed | Apply the Solder Paste in the PCB or MCPCB Board"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "new-items-html",
+     "quote": "ROW: Thickness | 0.5 to 5mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "new-items-html",
+     "quote": "ROW: Thickness | 0.5 to 5mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "product-groups-html",
+     "quote": "ROW: Solder Paste Mixer Machine | AOI PCB Machine"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-prototyping-services-html",
+     "quote": "Turn Key Support"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

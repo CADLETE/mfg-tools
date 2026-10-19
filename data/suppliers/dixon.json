@@ -1,0 +1,609 @@
+{
+ "supplier": {
+  "id": "dixon",
+  "name": "Dixon Technologies (India) Ltd",
+  "basis": "extracted",
+  "website": "https://dixoninfo.com",
+  "comment": null,
+  "sources": {
+   "ashish-k-dixoninfo-com": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "83819e5fe9a65b5657c0ab2ae1f9f48b058af8a816e80742f0bd28b6c3888351",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://dixoninfo.com/ashish.k@dixoninfo.com"
+   },
+   "blogs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f37b8cd9e37f0c7196c92bee79e22fc8f18a78776a8e30227baf721e405577e4",
+    "status": 200,
+    "textLines": 15,
+    "url": "https://dixoninfo.com/blogs"
+   },
+   "communities": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3de31d8c263c7ecf3dff2ff53b73c5fef34e95db6f12e084363c9536145e55ac",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://dixoninfo.com/communities"
+   },
+   "computing-devices-all-in-one-pcs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d4af28209a8bdef409caf5b505d3d960aaecbbe1a1691f6c9dc59afcf40b67a8",
+    "status": 200,
+    "textLines": 22,
+    "url": "https://dixoninfo.com/computing-devices/all-in-one-pcs"
+   },
+   "computing-devices-notebooks": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "47367733c734eb7318653d1ab0351b23fe686663bd793d61a6ad12a0903760ef",
+    "status": 200,
+    "textLines": 22,
+    "url": "https://dixoninfo.com/computing-devices/notebooks"
+   },
+   "computing-devices": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3d8f2d6875a22f8c65805360122a007989fcc78d08a39daed9cd70cab2c73f40",
+    "status": 200,
+    "textLines": 37,
+    "url": "https://dixoninfo.com/computing-devices"
+   },
+   "corporate-governance": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "2eb19437e3709fa1f1f265370bc597fcfc5f8d330ca03ff51599af7b32fde3c6",
+    "status": 200,
+    "textLines": 18,
+    "url": "https://dixoninfo.com/corporate-governance"
+   },
+   "financial-performance": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "3cf1737d41d3678c1b2f19439837dcaf2fc4b32815e2431843689d74c99c2afa",
+    "status": 200,
+    "textLines": 20,
+    "url": "https://dixoninfo.com/financial-performance"
+   },
+   "get-in-touch": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4935af5c5c4f0b1216c1fc48b2cb9e603d425b4d2f1bddb347008c950dde1a94",
+    "status": 200,
+    "textLines": 23,
+    "url": "https://dixoninfo.com/get-in-touch"
+   },
+   "hearables-true-wireless-buds": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ff36571dfa8373491708b3cd56363d148aceb14dd455e4e7f0f7f9d0e6b91bff",
+    "status": 200,
+    "textLines": 35,
+    "url": "https://dixoninfo.com/hearables/true-wireless-buds"
+   },
+   "hearables": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "142baf2f12e3195b97b1b72ba04dbec4ba499dd03604485db324b63771324f17",
+    "status": 200,
+    "textLines": 31,
+    "url": "https://dixoninfo.com/hearables"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b177f37f33ab03135141e4936052d0e9424e6a5ab9597a589b174aaa69e5ef0a",
+    "status": 200,
+    "textLines": 106,
+    "url": "https://dixoninfo.com/innovation-hub/manufacturing-and-assembly"
+   },
+   "innovation-hub-design-and-prototyping-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1b8cc79b00806ff874b4fef769ce76bd8bf021e3b14bf80f14b22d179b8af763",
+    "status": 200,
+    "textLines": 20,
+    "url": "https://dixoninfo.com/innovation-hub/design-and-prototyping"
+   },
+   "innovation-hub-design-and-prototyping": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6df7a298f20a0f18ad594760e1cbbe5003ec51df7af9fb4bcbaa407424ef8966",
+    "status": 200,
+    "textLines": 20,
+    "url": "https://dixoninfo.com/innovation-hub/design-and-prototyping"
+   },
+   "innovation-hub-digital-transformation": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "082ba56ef77bf929874365fd49ba85dca21120debc9e11786b1685b02bb92e3c",
+    "status": 200,
+    "textLines": 58,
+    "url": "https://dixoninfo.com/innovation-hub/digital-transformation"
+   },
+   "innovation-hub-manufacturing-and-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a4d0cef71dd12b9b5d5436a8baa2ce80a3de263a3d1a2f5fa9c406a09c021d44",
+    "status": 200,
+    "textLines": 24,
+    "url": "https://dixoninfo.com/innovation-hub/manufacturing-and-assembly"
+   },
+   "innovation-hub-quality-and-performance": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "73bcbd0f1591daf66c6ce0f26746855b2fc85f0fef90c883cd24fb8ec88639cd",
+    "status": 200,
+    "textLines": 38,
+    "url": "https://dixoninfo.com/innovation-hub/quality-and-performance"
+   },
+   "innovation-hub": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8ffdb83621cbd03a715afcf586d8346e376cccfc19070c45c0f93a7514aa9c37",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://dixoninfo.com/innovation-hub"
+   },
+   "investor-faqs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b54c05a66437d20ead31d0eb68d6877457d6b11c4319fac324d4733ef4cced69",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://dixoninfo.com/investor-faqs"
+   },
+   "investor-relations": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "34d07b16b2a90db1eb802def29a9a812c077ee2c85296e0e1b919d0c46bf7bb4",
+    "status": 200,
+    "textLines": 36,
+    "url": "https://dixoninfo.com/investor-relations"
+   },
+   "investor-survey": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f6b6df09fe04d1331f8d36cc59f63679737945e67f4d0015aab3bdf27893c72a",
+    "status": 200,
+    "textLines": 65,
+    "url": "https://dixoninfo.com/investor-survey"
+   },
+   "job-openings": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cb698908aac2ab362565ee3aeede465d2e1a61acd0fff11b88e851dba29400c9",
+    "status": 200,
+    "textLines": 37,
+    "url": "https://dixoninfo.com/job-openings"
+   },
+   "life-at-dixon-employee-stories": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8422048f9f0bcedc29d33e4e886e56e33df45a6a3dde4a96c1b48961720a92ce",
+    "status": 200,
+    "textLines": 23,
+    "url": "https://dixoninfo.com/life-at-dixon/employee-stories"
+   },
+   "lighting-solutions-adapters-and-drivers": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e8a960871a53d615e9549269820e506fa39e84bac737685d36ed1c032e477996",
+    "status": 200,
+    "textLines": 14,
+    "url": "https://dixoninfo.com/lighting-solutions/adapters-and-drivers"
+   },
+   "lighting-solutions-battens": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6eee548645be281bd841f118578f072021e3a746962518eb6a8f149f323aad81",
+    "status": 200,
+    "textLines": 14,
+    "url": "https://dixoninfo.com/lighting-solutions/battens"
+   },
+   "lighting-solutions-bulbs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9d6c1705e8152be22839c4e0c70d75d3aaa7b6abd6432282f06b0375accca0f5",
+    "status": 200,
+    "textLines": 14,
+    "url": "https://dixoninfo.com/lighting-solutions/bulbs"
+   },
+   "lighting-solutions-downlights": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2ea7dc82117b1d6d23af08e737cd3994b80caee116964e622d35d7292ecddce6",
+    "status": 200,
+    "textLines": 14,
+    "url": "https://dixoninfo.com/lighting-solutions/downlights"
+   },
+   "lighting-solutions-outdoor-lighting": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ecff00c12f4bdef3a7075662d22bf3a3d3baf37c5c0841717fe5b7f51842ff22",
+    "status": 200,
+    "textLines": 14,
+    "url": "https://dixoninfo.com/lighting-solutions/outdoor-lighting"
+   },
+   "lighting-solutions-smart-lights": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "dec14fd6ea88ded4a0df918d754bc154543b5e594eebec97a8e33de6466e34d2",
+    "status": 200,
+    "textLines": 15,
+    "url": "https://dixoninfo.com/lighting-solutions/smart-lights"
+   },
+   "lighting-solutions-special-lamps": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4d62029f147a0743b25fbb675a0f9d2147293b8b5f20ce0cebf2e30bc605e051",
+    "status": 200,
+    "textLines": 14,
+    "url": "https://dixoninfo.com/lighting-solutions/special-lamps"
+   },
+   "lighting-solutions-strip-and-rope-lights": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6ff1d7a2a484581902fe9c69c66721433dc7faf9541753ea86a5c9b396827e8a",
+    "status": 200,
+    "textLines": 14,
+    "url": "https://dixoninfo.com/lighting-solutions/strip-and-rope-lights"
+   },
+   "lighting-solutions": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3841503ca0557c69d41c947c7dab86feb08c817c65cd881754da77bf50713696",
+    "status": 200,
+    "textLines": 57,
+    "url": "https://dixoninfo.com/lighting-solutions"
+   },
+   "media-resources": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "462ef7a9ec0a0395e57c060b1df000cdbbb2a59284fbcdab155e822fb2c00647",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://dixoninfo.com/media-resources"
+   },
+   "our-leaders-arun-seth-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6cb2cc14353db1a348421ae07a49263895c73a7b9451a46975c36b364f5b9de1",
+    "status": 200,
+    "textLines": 54,
+    "url": "https://www.dixoninfo.com/our-leaders/arun-seth"
+   },
+   "our-leaders-arun-seth": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fe9e1ddcdbe1847fb982f31303881f5fb2d42bee0e5ca26039dc16dd8ff500a4",
+    "status": 200,
+    "textLines": 54,
+    "url": "https://dixoninfo.com/our-leaders/arun-seth"
+   },
+   "our-leaders-atul-lall-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8280d06d90995e0c12b32204af902fb0ea15cc8ab5269ceff3f213e30b8c2e81",
+    "status": 200,
+    "textLines": 49,
+    "url": "https://www.dixoninfo.com/our-leaders/atul-lall"
+   },
+   "our-leaders-atul-lall": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "20b8368841ba890bc729f633cf5e9514496c785b7634c710de57c31a527f20c2",
+    "status": 200,
+    "textLines": 49,
+    "url": "https://dixoninfo.com/our-leaders/atul-lall"
+   },
+   "our-leaders-geeta-mathur-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e0c3b95921d8e6dd82e3d5687c97ebfed609fe716d3131411e1d8a86d1901926",
+    "status": 200,
+    "textLines": 47,
+    "url": "https://www.dixoninfo.com/our-leaders/geeta-mathur"
+   },
+   "our-leaders-geeta-mathur": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "94cf8404e8aee43130df742a9b780c5bbc83c78407eecbd136e566fff5b515c4",
+    "status": 200,
+    "textLines": 47,
+    "url": "https://dixoninfo.com/our-leaders/geeta-mathur"
+   },
+   "our-leaders-keng-tsung-kuo-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "80bc7d73d2daddb03b0da35886379fdbd65b87b8684f8ce7c3d3f4ba9d2d3fb6",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://www.dixoninfo.com/our-leaders/keng-tsung-kuo"
+   },
+   "our-leaders-keng-tsung-kuo": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0fe9de535655a2bcf05fe7ac7a155d9a2cf09fdab380b7d4251e0c676524df5c",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://dixoninfo.com/our-leaders/keng-tsung-kuo"
+   },
+   "our-leaders-manoj-maheshwari": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "aa970c16c45c96c16d8dad63fb5b4a36eb8ac0dd340d6d41384830d5f59fde65",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://dixoninfo.com/our-leaders/manoj-maheshwari"
+   },
+   "our-leaders-rakesh-mohan-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fa1b94f92940539a201c981976945e58f81bb797d640120232483554db86c730",
+    "status": 200,
+    "textLines": 42,
+    "url": "https://www.dixoninfo.com/our-leaders/rakesh-mohan"
+   },
+   "our-leaders-rakesh-mohan": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1ff9865d7a49d8cec72af4eb9d80bc71a9a5fadba243daac43126fa739a4a420",
+    "status": 200,
+    "textLines": 42,
+    "url": "https://dixoninfo.com/our-leaders/rakesh-mohan"
+   },
+   "our-leaders-saurabh-gupta": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9f1860aff586b7a56c0a95023dcfa46622cea2210e7d22ead13a9a34f7f77498",
+    "status": 200,
+    "textLines": 60,
+    "url": "https://www.dixoninfo.com/our-leaders/saurabh-gupta"
+   },
+   "our-leaders": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b5f07efcaed28748eeba6b8b55b50b907ee9a5f83bdadd41d988858ac77faf8f",
+    "status": 200,
+    "textLines": 91,
+    "url": "https://dixoninfo.com/our-leaders"
+   },
+   "our-legacy": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "61e3fb81315b9280d6eb412f28e27a14f816ae5951b0b79977781eedf7bba9ab",
+    "status": 200,
+    "textLines": 28,
+    "url": "https://dixoninfo.com/our-legacy"
+   },
+   "our-presence-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "52ce58049af49964fe10d3fed9737a9f305ddbe340edf2f17a4751f082674894",
+    "status": 200,
+    "textLines": 20,
+    "url": "https://www.dixoninfo.com/our-presence"
+   },
+   "our-presence": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b1a2c0ec9ce95cd9461d5d44de244f1bc00376ce7e380914845b2384cb5e2d9a",
+    "status": 200,
+    "textLines": 20,
+    "url": "https://dixoninfo.com/our-presence"
+   },
+   "our-recognitions": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e15023b90fc0f7d49156ba90e1b6f14f25a78b3ec4455e61ac13d323149538e1",
+    "status": 200,
+    "textLines": 129,
+    "url": "https://dixoninfo.com/our-recognitions"
+   },
+   "our-story": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "707b0dceb7f799c43e9c4463c84b58430d4f6afa8586c1612a7dc2696bd76587",
+    "status": 200,
+    "textLines": 64,
+    "url": "https://dixoninfo.com/our-story"
+   },
+   "press-releases": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "94dff743b628bcec4e09c297b3c1de43e5c8899c28556a5086663b04a177d2b3",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://dixoninfo.com/press-releases"
+   },
+   "refrigerators-direct-cool-range": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3c49c42427e825b78c83f9f84858761dcf861a862b3c6078106795d0fe99a407",
+    "status": 200,
+    "textLines": 33,
+    "url": "https://dixoninfo.com/refrigerators/direct-cool-range"
+   },
+   "refrigerators": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "207243c4dc4b9448813c53b84a073b9c572361f84c157ce0c9992e5acaee863b",
+    "status": 200,
+    "textLines": 36,
+    "url": "https://dixoninfo.com/refrigerators"
+   },
+   "shareholder-information": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "cccad6c937b45d5c02c90965497d825479d58d7ac57aa6819f173ba01e7dae8a",
+    "status": 200,
+    "textLines": 20,
+    "url": "https://dixoninfo.com/shareholder-information"
+   },
+   "statutory-filings-and-disclosures": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "80caa7d22e68828162a5a972111041d1256883127e239457f4b49854c63953c9",
+    "status": 200,
+    "textLines": 20,
+    "url": "https://dixoninfo.com/statutory-filings-and-disclosures"
+   },
+   "stock-information": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6fffdd4b49425a73a507929503c5cb7fcb78a3c7bc064d85154b6027399bc724",
+    "status": 200,
+    "textLines": 49,
+    "url": "https://dixoninfo.com/stock-information"
+   },
+   "submit-resume": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "db1d2c9d47b7217a2e5c1531981c3b8a27b49d026c1028054a1157046bb44b34",
+    "status": 200,
+    "textLines": 24,
+    "url": "https://dixoninfo.com/submit-resume"
+   },
+   "sustainability": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c581358678315c2087dac51aa4fdc58f5af3f296df9f59cfac77af3e5bc5f5df",
+    "status": 200,
+    "textLines": 22,
+    "url": "https://dixoninfo.com/sustainability"
+   },
+   "washing-machines-fully-automatic-top-loader": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8e0d90e9b0bfaa92493ce1a340536bfb5fb895b9e95946fd90a9b1aac8f2a853",
+    "status": 200,
+    "textLines": 20,
+    "url": "https://dixoninfo.com/washing-machines/fully-automatic-top-loader"
+   },
+   "washing-machines-semi-automatic-top-loader": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0ded14925566115ac26bbff03d12db2fa0a138d108917052c5fde6b8762fe11b",
+    "status": 200,
+    "textLines": 20,
+    "url": "https://dixoninfo.com/washing-machines/semi-automatic-top-loader"
+   },
+   "washing-machines": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4fa45b8a3b5b1bffe1325107bb4e58bb0191320b025ea02778a2f49c45ca098b",
+    "status": 200,
+    "textLines": 61,
+    "url": "https://dixoninfo.com/washing-machines"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided"
+  ],
+  "ASM-026": "panasonic india private limited to dapl",
+  "ASM-031": [
+   "ESD-controlled production area"
+  ],
+  "ASM-032": [
+   "Serial number / label marking"
+  ],
+  "CO-021": [
+   "ISO 9001",
+   "ISO 14001 (environment)",
+   "REACH compliant"
+  ],
+  "QA-003": [
+   "Serial number traceability for every board"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Electronics Manufacturing Services | Dixon Technologies"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "hearables-true-wireless-buds",
+     "quote": "Dust-free facility and automated processes for zero-defect SMT production."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-026": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "our-recognitions",
+     "quote": "For Semi-Automatic Washing Machines from Panasonic India Private Limited to DAPL"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-031": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "computing-devices",
+     "quote": "ESD S20.20 Certified"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "innovation-hub-digital-transformation",
+     "quote": "Warehouses are now digitally mapped, integrated with barcode and scanning systems to track material flow, reduce errors, and"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "computing-devices",
+     "quote": "ISO 9001 Certified"
+    },
+    {
+     "src": "computing-devices",
+     "quote": "ISO 14001 Certified"
+    },
+    {
+     "src": "home",
+     "quote": "from product design to mass production, fill out the form and we’ll reach out to get started."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-003": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "hearables-true-wireless-buds",
+     "quote": "MES-enabled assembly with full traceability and advanced final processing."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

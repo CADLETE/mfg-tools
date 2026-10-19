@@ -20,3 +20,4 @@ __pycache__/
 .env.local
 services/analysis/data/
 .tmp/
+packages/schema/tools/ocr/ocr

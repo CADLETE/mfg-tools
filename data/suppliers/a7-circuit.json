@@ -1,0 +1,1309 @@
+{
+ "supplier": {
+  "id": "a7-circuit",
+  "name": "A7 Circuit",
+  "basis": "extracted",
+  "website": "https://a7circuit.com",
+  "comment": null,
+  "sources": {
+   "about": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a5a7d406c05b713eccc4680a28bfeac7c97e91c9b717cb9f8f4e4be727c9ac92",
+    "status": 200,
+    "textLines": 113,
+    "url": "https://a7circuit.com/about"
+   },
+   "blog-3-critical-rules-for-highspeed-pcb-routing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3a4f603290439cae3e742a4df168a8e68734a25c5ad7a66d93101a91a17c1e16",
+    "status": 200,
+    "textLines": 55,
+    "url": "https://a7circuit.com/blog/3-critical-rules-for-highspeed-pcb-routing"
+   },
+   "blog-category-manufacturing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a25793887604542c70e55ba997be06c7096e123f3aa61861ee3232d3d54a0506",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://a7circuit.com/blog?category=Manufacturing"
+   },
+   "blog-category-pcb-design": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "875b87a1c4c5e28956e4bf53bef09174f9583ad67d8f334c97e6b72ac5830932",
+    "status": 200,
+    "textLines": 19,
+    "url": "https://a7circuit.com/blog?category=PCB+Design"
+   },
+   "blog-ev-charging-solutions-pcb-manufacturing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c7d85e17085cbdb60bbaf968554f2e646be1164f6d39ac3b0ee4be35a99bb177",
+    "status": 200,
+    "textLines": 101,
+    "url": "https://a7circuit.com/blog/ev-charging-solutions-pcb-manufacturing"
+   },
+   "blog-pcb-design-guidelines-for-bulk-prototype-pcb-manufacturing-a7-cir": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cdd4f136b37d3d83cf4187f9d98c320022cb92295b9c2a5a71d5343befeb0bf9",
+    "status": 200,
+    "textLines": 138,
+    "url": "https://a7circuit.com/blog/pcb-design-guidelines-for-bulk-prototype-pcb-manufacturing-a7-circuit"
+   },
+   "blog-pcb-prototype-supplier-in-india-fast-reliable-pcb-manufacturing-s": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d8ea302c18a0cce795062d95303d1e512c1784d2dcb00380833dc498d0e12856",
+    "status": 200,
+    "textLines": 78,
+    "url": "https://a7circuit.com/blog/pcb-prototype-supplier-in-india-fast-reliable-pcb-manufacturing-services"
+   },
+   "blog-zatka-machine-pcb-manufacturer": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b530dc1a4c41da66169a7879c35bda81592651e6fbbaf507220691b272e1bbcd",
+    "status": 200,
+    "textLines": 41,
+    "url": "https://a7circuit.com/blog/zatka-machine-pcb-manufacturer"
+   },
+   "blog": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "dbb6cfe62620300e40ba2983f9e315f77e31563312feb688bbb2d6948101e293",
+    "status": 200,
+    "textLines": 37,
+    "url": "https://a7circuit.com/blog"
+   },
+   "capabilities": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6f04797ddf23e38b1ffef8a1c27e500a8a52059a0d2dcd3e4948464319cfdd88",
+    "status": 200,
+    "textLines": 78,
+    "url": "https://a7circuit.com/capabilities"
+   },
+   "certificates": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7697d01b9d2098ca37989523d689893bed4b0d7b00a3efba8ba2999b4ad26451",
+    "status": 200,
+    "textLines": 15,
+    "url": "https://a7circuit.com/certificates"
+   },
+   "contact-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a88898e87b4892a9b0eaee8162f56a736616779c24da81956ccdde251773fdd5",
+    "status": 200,
+    "textLines": 56,
+    "url": "https://a7circuit.com/contact-us"
+   },
+   "double-side-pcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "698aa282eb61c4dd90eae69641c5d6bc49fcaebabdb4d69714bc20b3167f777b",
+    "status": 200,
+    "textLines": 23,
+    "url": "https://a7circuit.com/double-side-pcb"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "17f5345ddd9cbd44388b8e26f2dc65e997f0aca47de1764c7a014e958bba5470",
+    "status": 200,
+    "textLines": 188,
+    "url": "https://a7circuit.com/Capabilities"
+   },
+   "led-pcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "718cad1e88060561ee26aceee39c5a4d217c03bbb35a28d02bb20b5a1778ae30",
+    "status": 200,
+    "textLines": 23,
+    "url": "https://a7circuit.com/led-pcb"
+   },
+   "marketplace-highprecision-pcb-fabrication-services-in-mumbai": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3c9d9bc3e5e13893a4483a65b2a69af7a05bcbcbaa6216b0b45655007eb195b1",
+    "status": 200,
+    "textLines": 20,
+    "url": "https://a7circuit.com/marketplace/highprecision-pcb-fabrication-services-in-mumbai"
+   },
+   "marketplace-location-coimbatore": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ba53ffa4bc6734424c11876e9ec28cf5ec3b50c554c0411294ca9eb2a9e08ba6",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://a7circuit.com/marketplace?location=Coimbatore"
+   },
+   "marketplace-location-gujarat": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b008968b4c5bef297ab75d4ff8105369b2946cca0bf1c93f8d00b980e413757d",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://a7circuit.com/marketplace?location=Gujarat"
+   },
+   "marketplace-location-gurugram": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c3ccb4495516c33ce5d727da8c9634c29d842dc914ef57208372260e2c533169",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://a7circuit.com/marketplace?location=+Gurugram++"
+   },
+   "marketplace-location-hubballi-dharwad": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e1d462d381020f2006504bdd3828cac1b91a4fc37ebdf872f3b758b133a7d78a",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://a7circuit.com/marketplace?location=Hubballi-Dharwad"
+   },
+   "marketplace-location-hyderabad": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f76fef35113593b5c1f596dd29df203ec0313f0bf6ef95db18fbabd54c0fd58a",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://a7circuit.com/marketplace?location=Hyderabad"
+   },
+   "marketplace-location-jodhpur": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e5b8b8ce58a95b97d656d10b1d8bbb5c04b1fd19143da90be818ddeba4faaa72",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://a7circuit.com/marketplace?location=Jodhpur"
+   },
+   "marketplace-location-mumbai": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "39760ec80cee5f7038f7db0360fb4e8e42f1e616d501d35de8309eae048f44f6",
+    "status": 200,
+    "textLines": 17,
+    "url": "https://a7circuit.com/marketplace?location=Mumbai"
+   },
+   "marketplace-location-pune": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d2ea8be4c1e690bff24ac444b2d32f334063e031c6f660249651d133d98e285e",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://a7circuit.com/marketplace?location=Pune+"
+   },
+   "marketplace-location-rajasthan": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f4169722e7e57c7defdf0084beb1a7fa390bec3ff91438112274ad5cd7506f41",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://a7circuit.com/marketplace?location=Rajasthan++++++"
+   },
+   "marketplace-location-tiruchirappalli-28trichy-29": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5363511b49e76c9912db579fac075c3b5ea8aac5f17fe677aaf517891532864d",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://a7circuit.com/marketplace?location=Tiruchirappalli+%28Trichy%29"
+   },
+   "marketplace-location-west-bengal": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bde744f0fe2d1709d7f3abd735703b29c0b4756cf23b05dc589986b53beddef7",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://a7circuit.com/marketplace?location=West+Bengal"
+   },
+   "marketplace-pcb-manufactuer-in-gujarat": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "adeaaa18e5f1fa5a92237b4b85dd17e959707323c1677773d225f3c4560ef2a4",
+    "status": 200,
+    "textLines": 187,
+    "url": "https://a7circuit.com/marketplace/pcb-manufactuer-in-gujarat"
+   },
+   "marketplace-pcb-manufacturer-in-ajmer-pcb-fabrication-and-prototype-se": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8b90f7e8c71748dfb4d0541b316340fae60d8bb7223d207710bd1913fcd4ab62",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-ajmer-pcb-fabrication-and-prototype-services"
+   },
+   "marketplace-pcb-manufacturer-in-alwar-industrial-electronics-pcb-manuf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e1cb107b3c43d509a82415f23572cccc5ea86969f9764a276dc3ae7424afabcd",
+    "status": 200,
+    "textLines": 36,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-alwar-industrial-electronics-pcb-manufacturer"
+   },
+   "marketplace-pcb-manufacturer-in-amritsar-engineering-electrical-and-in": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bc317b312bc1d7fccd4bfe30f8f578ca5281a3f7205fedeb5d579517cb48b9d5",
+    "status": 200,
+    "textLines": 39,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-amritsar-engineering-electrical-and-industrial-pcb-solutions"
+   },
+   "marketplace-pcb-manufacturer-in-andhra-pradesh-pcb-fabrication-and-ass": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0626381c96d4ee508a14c0ebe7c8ef2f4ce6e51c12486fd8830aa64086acb21c",
+    "status": 200,
+    "textLines": 24,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-andhra-pradesh-pcb-fabrication-and-assembly-services"
+   },
+   "marketplace-pcb-manufacturer-in-aurangabad": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7e136a87a1bdbced0937ae511ab5a9d4080f8b196f3fed5350f1f8889c3014d5",
+    "status": 200,
+    "textLines": 39,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-aurangabad-"
+   },
+   "marketplace-pcb-manufacturer-in-baddibarotiwala-pcb-fabrication-protot": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "65d4a7ae792cbc9ecd6883cf98e35404fcc9f7c3b695537d5ecf7599eee147fc",
+    "status": 200,
+    "textLines": 32,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-baddibarotiwala-pcb-fabrication-prototype-and-assembly-services"
+   },
+   "marketplace-pcb-manufacturer-in-bangalore": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "48e8db1ee743759221fb20ef74162c861b1c677772304232d295e20863d7c3e8",
+    "status": 200,
+    "textLines": 43,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-bangalore"
+   },
+   "marketplace-pcb-manufacturer-in-chandigarh-tricity-region-electronics-": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ffba259be3b9889dcc2ad9f1efe75996d53b9739a0d2904c0120e056d3aba937",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-chandigarh-tricity-region-electronics-it-and-industrial-pcb-solutions"
+   },
+   "marketplace-pcb-manufacturer-in-chennai-embedded-and-industrial-pcb-so": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e823b074e38315f1af05c98b0085cb3d8a785a65e541735e3dfd60b5694d1d9f",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-chennai-embedded-and-industrial-pcb-solutions"
+   },
+   "marketplace-pcb-manufacturer-in-coimbatore-industrial-pcb-fabrication-": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b9551bbd0bc7a79febe8102f3f36f2d063180ea041f7ff0cae270374e6452529",
+    "status": 200,
+    "textLines": 26,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-coimbatore-industrial-pcb-fabrication-and-prototype-services"
+   },
+   "marketplace-pcb-manufacturer-in-derabassi-industrial-automation-pcb-se": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "df58ef24601d8496da3be63ce876bc18206f511d23badb4cedba38fd19fdcc05",
+    "status": 200,
+    "textLines": 36,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-derabassi-industrial-automation-pcb-services"
+   },
+   "marketplace-pcb-manufacturer-in-ecity-hyderabad-electronics-manufactur": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "73ad7730921faea5c11d59c17ea0d1ead17064dd363b4e1a7bb7c2abb6a1a54f",
+    "status": 200,
+    "textLines": 43,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-ecity-hyderabad-electronics-manufacturing-and-pcba-pcb-solutions"
+   },
+   "marketplace-pcb-manufacturer-in-faridabad-automotive-and-industrial-pc": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b03f87069d39625b3a99363760167ed447056728ba6a3340723592c92b0260e6",
+    "status": 200,
+    "textLines": 28,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-faridabad-automotive-and-industrial-pcb-manufacturing-services"
+   },
+   "marketplace-pcb-manufacturer-in-greater-noida-electronics-manufacturin": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c196c6e45c33392d8fef7fe6d4c8ffba9b098a72530d1133a87c21e145986257",
+    "status": 200,
+    "textLines": 28,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-greater-noida-electronics-manufacturing-pcb-services"
+   },
+   "marketplace-pcb-manufacturer-in-gurugram-automotive-electronics-and-pc": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b5e5946486516c73eb80c0a39f2b1383b7d45fee7086192b2429e698e8dc488c",
+    "status": 200,
+    "textLines": 28,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-gurugram-automotive-electronics-and-pcb-solutions"
+   },
+   "marketplace-pcb-manufacturer-in-haryana-industrial-pcb-fabrication-and": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a956f7b927eddc53452e8f3e33b759aaa4841c4fd974353e2738ab743747a2b9",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-haryana-industrial-pcb-fabrication-and-assembly-services"
+   },
+   "marketplace-pcb-manufacturer-in-hosur-pcb-fabrication-and-industrial-e": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6cf7726b2aec4fb2de1354284ddd62b9ca07472d3e93c9c0101702695e9312a4",
+    "status": 200,
+    "textLines": 28,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-hosur-pcb-fabrication-and-industrial-electronics-solutions-"
+   },
+   "marketplace-pcb-manufacturer-in-hubballidharwad-engineering-automotive": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "66b3b31cc06c52e812391dce49910c7a4a8052f7bf8cd3d60edda0e54389024a",
+    "status": 200,
+    "textLines": 39,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-hubballidharwad-engineering-automotive-and-industrial-pcb-solutions"
+   },
+   "marketplace-pcb-manufacturer-in-hyderabad-electronics-embedded-systems": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "12a8046a6978991ba5c1207d528984c15920abd62c35936bb99e320e103a20cb",
+    "status": 200,
+    "textLines": 43,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-hyderabad-electronics-embedded-systems-and-industrial-pcb-solutions"
+   },
+   "marketplace-pcb-manufacturer-in-hyderabad-embedded-systems-and-pcb-pro": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cdcd43f416216c47238d3e72116a0806898a1bd7f7c54338ebc0e63dc4d22b2a",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-hyderabad-embedded-systems-and-pcb-prototype-services"
+   },
+   "marketplace-pcb-manufacturer-in-jalandhar-engineering-hand-tools-and-i": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "128d02078953fc7c44b6ade45af3b206c6b8f0e360dcec81e9b447707b4aef8f",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-jalandhar-engineering-hand-tools-and-industrial-pcb-solutions"
+   },
+   "marketplace-pcb-manufacturer-in-jodhpur-pcb-fabrication-and-prototype-": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e211bfbc5bb78d61729f8d4d8d2cb225c1dbc9670da6a78875f33ae4b75a7810",
+    "status": 200,
+    "textLines": 33,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-jodhpur-pcb-fabrication-and-prototype-services"
+   },
+   "marketplace-pcb-manufacturer-in-kadapa-pcb-fabrication-and-electronics": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "283f529bc17ed275ca63006c3dc3f8cb574f2687ac1f15e71677cb8a338fd9be",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-kadapa-pcb-fabrication-and-electronics-manufacturing-services"
+   },
+   "marketplace-pcb-manufacturer-in-karnataka-electronics-aerospace-and-in": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "af24e70a40175a2c5d98649d0c950910d49250549ffc56798151f6ca0bd1fb15",
+    "status": 200,
+    "textLines": 32,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-karnataka-electronics-aerospace-and-industrial-pcb-solutions"
+   },
+   "marketplace-pcb-manufacturer-in-kerala-electronics-embedded-systems-an": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "15b1e7c8af7fd47ec87ae824075e320ace716eadbf95831a5de2bfc47a7709af",
+    "status": 200,
+    "textLines": 42,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-kerala-electronics-embedded-systems-and-industrial-pcb-solutions"
+   },
+   "marketplace-pcb-manufacturer-in-kolar-automotive-electronics-and-aeros": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5f9708f496ab99b9bc1b9a53316ca22a1451f7b499e72492d82aa1973da67a0c",
+    "status": 200,
+    "textLines": 41,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-kolar-automotive-electronics-and-aerospace-pcb-solutions"
+   },
+   "marketplace-pcb-manufacturer-in-kolkata-electronics-engineering-and-in": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "170873fef2ec069957788fe4275c34cbc4543510a9fbb1f86645559f5f1940a1",
+    "status": 200,
+    "textLines": 41,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-kolkata-electronics-engineering-and-industrial-pcb-solutions"
+   },
+   "marketplace-pcb-manufacturer-in-ludhiana-bicycle-auto-parts-and-engine": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fac2bb96a27d1cf30642fb088486282f1e42f6dc79f7a5e10d6aedb82c61cc41",
+    "status": 200,
+    "textLines": 41,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-ludhiana-bicycle-auto-parts-and-engineering-pcb-solutions"
+   },
+   "marketplace-pcb-manufacturer-in-madhya-pradesh-electronics-industrial-": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "28491728120bc49da85662231d86beb19ae4228db8dc380602d83819d7b0cdcd",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-madhya-pradesh-electronics-industrial-and-oem-pcb-solutions"
+   },
+   "marketplace-pcb-manufacturer-in-madurai-iot-and-embedded-pcb-solutions": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0acb891ab2b5a462f41236ae6e5af8c8cbacb0ce713144a156c3b7acb04d986e",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-madurai-iot-and-embedded-pcb-solutions"
+   },
+   "marketplace-pcb-manufacturer-in-maharashtra-electronics-automotive-and": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "30e62afa649890c631a17acfa1ac771bbd555c38342ca74b9dd4cf2ecd2bf5a5",
+    "status": 200,
+    "textLines": 33,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-maharashtra-electronics-automotive-and-industrial-pcb-solutions"
+   },
+   "marketplace-pcb-manufacturer-in-maheshwaram-electronics-ems-and-pcba-m": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "68b3d8a936fb422f79c8f6ce5b68550dc217b114b3a59db9340e21349a67726a",
+    "status": 200,
+    "textLines": 42,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-maheshwaram-electronics-ems-and-pcba-manufacturing-solutions"
+   },
+   "marketplace-pcb-manufacturer-in-manesar-automotive-and-ev-pcb-manufact": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d219f464336a9cc98cd69d449134b56478ffdf588f6a619f15bb39db740f699b",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-manesar-automotive-and-ev-pcb-manufacturing"
+   },
+   "marketplace-pcb-manufacturer-in-mangaluru-marine-engineering-and-indus": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ec91f6982528e808b087dae68f7f0e4650a9ed4ebc46f5e2577ab4ecc68d02e8",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-mangaluru-marine-engineering-and-industrial-pcb-solutions"
+   },
+   "marketplace-pcb-manufacturer-in-mohali-electronics-embedded-systems-an": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7c8fb4749835115618244f06da937094453b5c1ce98067231e74e40fae90a392",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-mohali-electronics-embedded-systems-and-industrial-pcb-solutions"
+   },
+   "marketplace-pcb-manufacturer-in-mumbai": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "36e3f54178ac802aba848853214b419f1e2a7452b25fa271f58968aec98a2589",
+    "status": 200,
+    "textLines": 82,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-mumbai"
+   },
+   "marketplace-pcb-manufacturer-in-mysuru": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "97a07459a55edd598df8720d3ef374cbef743e5cfae3d87598c506a5fa124899",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-mysuru-"
+   },
+   "marketplace-pcb-manufacturer-in-nagpur-pcb-fabrication-and-prototype-s": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "769f1ed8b5d37850716529c61ac49198ee48a3762e0ababbad3d85a5c411e6f2",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-nagpur-pcb-fabrication-and-prototype-services"
+   },
+   "marketplace-pcb-manufacturer-in-nashik": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d54502b930aae78df04bb8890bdd32180cb68118d6a04b8221071b9f033511b1",
+    "status": 200,
+    "textLines": 39,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-nashik-"
+   },
+   "marketplace-pcb-manufacturer-in-navi-mumbai-pcb-fabrication-and-assemb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1286174d72a9ec9bd017e05c51c9bb8d5ce7f6eff783d24134a4ddb06a33ab36",
+    "status": 200,
+    "textLines": 28,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-navi-mumbai-pcb-fabrication-and-assembly-services"
+   },
+   "marketplace-pcb-manufacturer-in-neemrana-automotive-and-oem-pcb-manufa": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7a84559c82082d1f00e565a122a38b700e9b26843d2e8a119f71eeb0bb88d6be",
+    "status": 200,
+    "textLines": 38,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-neemrana-automotive-and-oem-pcb-manufacturing"
+   },
+   "marketplace-pcb-manufacturer-in-noida": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "41e15162f0f89730c6f23f5679e0bcf33a91a5a85f0fdf3c0e663d6499ae80c1",
+    "status": 200,
+    "textLines": 256,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-noida"
+   },
+   "marketplace-pcb-manufacturer-in-odisha-electronics-engineering-and-ind": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3fe2e46c81f95db8ce865e6a47cc86f6bbab07ec1936b03dc107c42078676ad5",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-odisha-electronics-engineering-and-industrial-pcb-solutions"
+   },
+   "marketplace-pcb-manufacturer-in-oragadam-pcb-fabrication-and-automotiv": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fc9e9bb8b8f99431af1623381d188afacb3d4d3612dfced416f77483ae2dd6d3",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-oragadam-pcb-fabrication-and-automotive-electronics-solutions"
+   },
+   "marketplace-pcb-manufacturer-in-pithampur-pcb-fabrication-prototype-se": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "161dd2a77d50ef95abefe101e857a8fb3b5ecc5dcf572b15f23a36ec3c383221",
+    "status": 200,
+    "textLines": 35,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-pithampur-pcb-fabrication-prototype-services"
+   },
+   "marketplace-pcb-manufacturer-in-punjab-electronics-automotive-and-indu": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "291d5c0b8f2a5c0c6c6596f5c6e7496ccbcd0d4c14a8d0f084c2f9d57023f3af",
+    "status": 200,
+    "textLines": 24,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-punjab-electronics-automotive-and-industrial-pcb-solutions"
+   },
+   "marketplace-pcb-manufacturer-in-rajasthan-industrial-automotive-and-el": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9a8471c5adbbddc6bb7e4e65ce423e8c5ac5a3579e5f1686e396400e0c17bb5b",
+    "status": 200,
+    "textLines": 43,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-rajasthan-industrial-automotive-and-electronics-pcb-solutions"
+   },
+   "marketplace-pcb-manufacturer-in-rajpura-engineering-and-oem-pcb-manufa": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1c113520cbd6a1008cc8ee59b58b30363992389adfc50a8d67630e05576c579f",
+    "status": 200,
+    "textLines": 37,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-rajpura-engineering-and-oem-pcb-manufacturing"
+   },
+   "marketplace-pcb-manufacturer-in-sangareddy-industrial-electronics-and-": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c909ab08c3066c06922f06ca25e79135c040ce1e7be3f28ff52ed6e738a6f78b",
+    "status": 200,
+    "textLines": 39,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-sangareddy-industrial-electronics-and-medical-device-pcb-solutions"
+   },
+   "marketplace-pcb-manufacturer-in-shivamogga-engineering-auto-components": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0e02cc7fb14c93ab9d3fb8c906dfb300d4ebe6325bb19e150aacd49a6420008d",
+    "status": 200,
+    "textLines": 39,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-shivamogga-engineering-auto-components-and-industrial-pcb-solutions"
+   },
+   "marketplace-pcb-manufacturer-in-sri-city-electronics-manufacturing-clu": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8e09e52b7f6d5356acbbea793fe44baae334a4ab7dcda56523c35e6cedd97bde",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-sri-city-electronics-manufacturing-cluster-pcb-services"
+   },
+   "marketplace-pcb-manufacturer-in-sriperumbudur-oem-electronics-pcb-manu": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3539607c126d756d7e094403455f07d6096d3f8d3225478269ba32bfed2702ca",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-sriperumbudur-oem-electronics-pcb-manufacturing"
+   },
+   "marketplace-pcb-manufacturer-in-tamil-nadu-electronics-ems-and-industr": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f0b7da8e908c2bd5bb7086f1d493a4ea92bec248dbf748823371684ee53ef55b",
+    "status": 200,
+    "textLines": 26,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-tamil-nadu-electronics-ems-and-industrial-pcb-solutions"
+   },
+   "marketplace-pcb-manufacturer-in-telangana-electronics-ems-pcba-and-ind": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "24b2c2ffe41a813172e832cb9866309cc65145dec6bb4afb3d20677f4bed517f",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-telangana-electronics-ems-pcba-and-industrial-pcb-solutions"
+   },
+   "marketplace-pcb-manufacturer-in-tiruchirappalli-trichy-pcb-fabrication": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8e9d2a3156a871c5adffd7698427e2f6cbdb061d27249ff3869e54fa06c833dc",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-tiruchirappalli-trichy-pcb-fabrication-and-industrial-electronics-services"
+   },
+   "marketplace-pcb-manufacturer-in-tirunelveli-engineering-renewable-ener": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4dc7f49d73d4370a51329642e2c966848cbd71aba36142f7a6f3eda4f7e7e249",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-tirunelveli-engineering-renewable-energy-and-industrial-pcb-solutions"
+   },
+   "marketplace-pcb-manufacturer-in-tirupati-mobile-electronics-pcb-manufa": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "496ea19d92a0d45de18f57b90d54cc240d4602d499860664a7c9848491c9c1eb",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-tirupati-mobile-electronics-pcb-manufacturing"
+   },
+   "marketplace-pcb-manufacturer-in-tumakuru-electronics-auto-components-a": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2f87e5043f4bda1611585900129af970bc2c125e4a11e282fce2e3ad3f8d47f9",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-tumakuru-electronics-auto-components-and-industrial-pcb-solutions"
+   },
+   "marketplace-pcb-manufacturer-in-udaipur-pcb-prototype-and-fabrication-": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "34a5cb6095b1df3d3fd476902fa4aaee8deda1aab295d5f012c606e4eadc65cc",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-udaipur-pcb-prototype-and-fabrication-services"
+   },
+   "marketplace-pcb-manufacturer-in-uttar-pradesh-electronics-ems-and-indu": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c7d96b859115eb39ab612edb66943bc62085bb08c915449b519ff7744fa325c0",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-uttar-pradesh-electronics-ems-and-industrial-pcb-solutions"
+   },
+   "marketplace-pcb-manufacturer-in-west-bengal-fast-pcb-prototype-and-fab": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "536f05463b306a527a06bf739fd88a8192e50f6567b2e1f55d942754a81b0268",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://a7circuit.com/marketplace/pcb-manufacturer-in-west-bengal-fast-pcb-prototype-and-fabrication-services"
+   },
+   "marketplace-pcb-prototype-manufacturer-in-india-fast-pcb-fabrication-s": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7e79f124dafc73a09cc8a1e5be0419917b3d421beb0844bb41a40036c0d40043",
+    "status": 200,
+    "textLines": 29,
+    "url": "https://a7circuit.com/marketplace/pcb-prototype-manufacturer-in-india-fast-pcb-fabrication-services"
+   },
+   "marketplace-turnkey-pcb-assembly-pcba-solutions-in-pune": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f0b1c4f85fed44f2b57498d52b74c860744fd5da86945744515b3a4938c0cea9",
+    "status": 200,
+    "textLines": 32,
+    "url": "https://a7circuit.com/marketplace/turnkey-pcb-assembly-pcba-solutions-in-pune"
+   },
+   "marketplace": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "50ab2ae59ec1faa8ca16121e859c3cd677507151cef453c3b4fcb6e9a00e3f4e",
+    "status": 200,
+    "textLines": 277,
+    "url": "https://a7circuit.com/marketplace"
+   },
+   "metal-core-pcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "85772449dbf048801db16db4b471cd31487b9f11bbfe9987bb0ee7a0351153ed",
+    "status": 200,
+    "textLines": 23,
+    "url": "https://a7circuit.com/metal-core-pcb"
+   },
+   "multilayer-pcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "391a2a52d85b2601b8c38122840f0db0ecb674d81763e91d258afffcde626a5c",
+    "status": 200,
+    "textLines": 23,
+    "url": "https://a7circuit.com/multilayer-pcb"
+   },
+   "pcb-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5d10f20c5643342c5211c6a5ea0625053f80013e4d3e259f346aba9d35ef050b",
+    "status": 200,
+    "textLines": 90,
+    "url": "https://a7circuit.com/pcb-assembly"
+   },
+   "pcb-design": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ddd935e04e488c87ef7ae9781320b67ebab6b644cd34c96d2a320d67a823d24a",
+    "status": 200,
+    "textLines": 54,
+    "url": "https://a7circuit.com/pcb-design"
+   },
+   "pcb-fabrication": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2681df9143a6f12f11ea2f1109668a302c27627d22f4c3e907a57cdc0a14ebce",
+    "status": 200,
+    "textLines": 88,
+    "url": "https://a7circuit.com/pcb-fabrication"
+   },
+   "portfolio": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a5208f44aa06bc035cdef5beea7d0ac07e276db2921e91fccea810ed94f95959",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://a7circuit.com/portfolio"
+   },
+   "prototype-pcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1cff4f5f81e63f2a97621b59ff3baf1136456d17ed7d4c36ec5ffbee074a48a9",
+    "status": 200,
+    "textLines": 23,
+    "url": "https://a7circuit.com/prototype-pcb"
+   },
+   "refund-policy": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "85fc0de5f52b75c73a63ec8e1537e15ebe04e4752799b5c280a579455640cefe",
+    "status": 200,
+    "textLines": 38,
+    "url": "https://a7circuit.com/refund-policy"
+   },
+   "shipping-policy": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3f904e5033ad103f4955348e29cf94ab70a8fe0c5a8a8425edb48668e0950d7c",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://a7circuit.com/shipping-policy"
+   },
+   "single-side-pcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "dfccb798c333576d0fe486fe04b49aecacb2c40baf9578a5ca323651645bb6e0",
+    "status": 200,
+    "textLines": 23,
+    "url": "https://a7circuit.com/single-side-pcb"
+   },
+   "stencil-fabrication": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a444e36e60a30a39cfe4c7dad0c5bbc3808bc22c664c757fccdf77320aec7751",
+    "status": 200,
+    "textLines": 88,
+    "url": "https://a7circuit.com/stencil-fabrication"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "SMT double-sided",
+   "Through-hole (THT) assembly",
+   "Mixed SMT + THT",
+   "Wave soldering",
+   "Selective soldering",
+   "Hand soldering / manual wire soldering",
+   "BGA assembly",
+   "Flex PCB assembly"
+  ],
+  "ASM-015": "01005",
+  "ASM-016": [
+   "01005 package supported",
+   "0201 package supported",
+   "QFN / DFN"
+  ],
+  "ASM-026": "fuji and yamaha pick-and-place machines, all",
+  "ASM-029": [
+   "Lead-free process (SAC305 or similar)"
+  ],
+  "ASM-031": [
+   "ESD-controlled production area"
+  ],
+  "ASM-032": [
+   "MCU programming / firmware flashing",
+   "Box build / enclosure and cable harness integration"
+  ],
+  "CO-021": [
+   "ISO 9001",
+   "RoHS compliant process",
+   "REACH compliant"
+  ],
+  "FAB-001": 1,
+  "FAB-002": 32,
+  "FAB-004": [
+   "FR4 high Tg (170 C or above)"
+  ],
+  "FAB-005": [
+   "Aluminium metal core PCB (MCPCB)",
+   "Polyimide flex PCB"
+  ],
+  "FAB-020": [
+   "1 oz",
+   "3 oz"
+  ],
+  "FAB-022": 3.0,
+  "FAB-024": [
+   "Controlled impedance",
+   "Carbon ink / carbon contacts"
+  ],
+  "FAB-026": 0.102,
+  "FAB-027": 0.102,
+  "FAB-050": [
+   "Blind vias",
+   "Buried vias",
+   "Laser microvias"
+  ],
+  "FAB-055": [
+   "HASL / lead-free",
+   "ENIG (immersion gold)",
+   "OSP"
+  ],
+  "FAB-067": 5,
+  "FAB-082": [
+   "V-score (V-cut) offered"
+  ],
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)"
+  ],
+  "NRE-012": [
+   "Laser-cut stainless steel stencil",
+   "Step (stepped) stencil",
+   "Framed stencil",
+   "Frameless stencil"
+  ],
+  "QA-001": [
+   "Flying probe electrical test"
+  ],
+  "QA-002": [
+   "Solder paste inspection (SPI)",
+   "Automated optical inspection (AOI)",
+   "2D X-ray inspection",
+   "Functional test (FCT)"
+  ],
+  "SRC-001": [
+   "Turnkey (you buy all components)",
+   "Partial turnkey (you buy some / customer supplies some)",
+   "Consigned / kitted (customer supplies all parts)"
+  ],
+  "SRC-007": [
+   "Buys only from authorised distributors or manufacturers",
+   "Digi-Key",
+   "Mouser",
+   "Arrow / Avnet"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "is your premier destination for PCB design, manufacturing, and assembly services."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "We handle global component sourcing, bare board fabrication, and SMT assembly under one roof."
+    },
+    {
+     "src": "marketplace-pcb-manufacturer-in-noida",
+     "quote": "Whether you need a prototype PCB, custom PCB, double-sided PCB, multilayer PCB, metal-clad PCB, SMT assembly, through-hole"
+    },
+    {
+     "src": "home",
+     "quote": "We handle both Surface Mount (SMT) and Through-Hole components using advanced pick-and-place lines."
+    },
+    {
+     "src": "marketplace-pcb-manufacturer-in-noida",
+     "quote": "Depending on the product design, SMT and through-hole components can also be combined on the same PCB."
+    },
+    {
+     "src": "pcb-assembly",
+     "quote": "Wave soldering and selective soldering."
+    },
+    {
+     "src": "stencil-fabrication",
+     "quote": "Custom-sized frameless stencils intended for manual solder paste application using squeegees during R&D phases."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "Ultra-small 0402, 0201, and 01005 packages."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "Ultra-small 0402, 0201, and 01005 packages."
+    },
+    {
+     "src": "pcb-assembly",
+     "quote": "Mandatory for all BGA, QFN, and leadless packages to verify hidden solder joint integrity."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-026": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "Our facility is equipped with state-of-the-art Fuji and Yamaha pick-and-place machines, allowing us to assemble the most densely populated and complex boards"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-029": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "marketplace-highprecision-pcb-fabrication-services-in-mumbai",
+     "quote": "We also offer multiple surface finishes including HASL (Lead-Free), ENIG, and OSP to suit your specific assembly needs."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-031": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "shipping-policy",
+     "quote": "Individually packed in Anti-Static (ESD) shielding bags to protect sensitive ICs from electrostatic"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "Custom jigs and firmware flashing to verify real-world operational performance."
+    },
+    {
+     "src": "pcb-design",
+     "quote": "files and a 3D STEP model of the finished PCBA for mechanical enclosure integration."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "ISO 9001 Compliance"
+    },
+    {
+     "src": "about",
+     "quote": "RoHS & IPC-A-600 Compliant"
+    },
+    {
+     "src": "about",
+     "quote": "Global Reach"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Single Layer PCBs"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "1 to 32 Layers"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "FR4, High TG & Special Materials"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "Aluminum (MCPCB), CEM1 & FR1"
+    },
+    {
+     "src": "marketplace-pcb-manufacturer-in-noida",
+     "quote": "Startups and R&D teams often require flexible PCB manufacturing support during product development."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-020": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "Standard 1oz to 3oz Copper Weight"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-022": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "Standard 1oz to 3oz Copper Weight"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "Supporting academic and corporate research with highly complex, impedance-controlled multi-layer boards for experimental technology."
+    },
+    {
+     "src": "capabilities",
+     "quote": "Carbon Printing, Selective Gold Plating on Connecting Tabs"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-026": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "Tight Trace/Space tolerances (4/4 mil)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-027": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "Tight Trace/Space tolerances (4/4 mil)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-050": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Blind/Buried Vias • HDI"
+    },
+    {
+     "src": "contact-us",
+     "quote": "Whether you need engineering support on a complex multi-layer HDI design or an immediate quote for mass production, our technical team"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "Roller Tin, HASL, Lead-Free HASL (RoHS), OSP, Lacquer"
+    },
+    {
+     "src": "marketplace-highprecision-pcb-fabrication-services-in-mumbai",
+     "quote": "We also offer multiple surface finishes including HASL (Lead-Free), ENIG, and OSP to suit your specific assembly needs."
+    },
+    {
+     "src": "about",
+     "quote": "HASL, Rollertin Finish & OSP Finish"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-067": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "Strict Impedance Control (±5%)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-082": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "CNC Routing, V-Scoring, Precision Punching"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "E-Tested Boards"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "NRE-012": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "stencil-fabrication",
+     "quote": "PCB Stencil Fabrication Services | Laser-Cut SMT Stencils | A7 Circuit"
+    },
+    {
+     "src": "stencil-fabrication",
+     "quote": "Step Stencils"
+    },
+    {
+     "src": "stencil-fabrication",
+     "quote": "Framed Stencils"
+    },
+    {
+     "src": "stencil-fabrication",
+     "quote": "Custom-sized frameless stencils intended for manual solder paste application using"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "BBT (Bare Board Test), FPT (Flying Probe Test) —"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "Automated stencil printing and SPI inspection."
+    },
+    {
+     "src": "about",
+     "quote": "From 100% E-Testing to Automated Optical Inspection (AOI) and X-Ray for BGA components."
+    },
+    {
+     "src": "marketplace-turnkey-pcb-assembly-pcba-solutions-in-pune",
+     "quote": "functionality checks, including X-Ray inspection and optional functional testing, ensuring zero-defect delivery to your Pune facility."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about",
+     "quote": "End-to-End Turnkey"
+    },
+    {
+     "src": "pcb-assembly",
+     "quote": "Partial Turnkey"
+    },
+    {
+     "src": "home",
+     "quote": "Yes, we provide full turnkey assembly, consigned assembly, and partial consigned assembly."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-007": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "supply chains to source original, authentic components directly from authorized distributors (Digi-Key, Mouser, Arrow, TI)."
+    },
+    {
+     "src": "pcb-assembly",
+     "quote": "authentic components directly from authorized distributors (Digi-Key, Mouser, Arrow, TI)."
+    },
+    {
+     "src": "pcb-assembly",
+     "quote": "components directly from authorized distributors (Digi-Key, Mouser, Arrow, TI)."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

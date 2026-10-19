@@ -1,0 +1,157 @@
+{
+ "supplier": "circuit-node",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 2 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided"
+   ],
+   "evidence": [
+    {
+     "src": "r-home",
+     "quote": "A solder paste stencil is used to precisely apply solder paste onto surface mount pads, ensuring strong solder joints between the PCB pads and"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "r-home",
+     "quote": "Single Sided PCB Single Sided PCB Price Range : 0.20 ₹ to 0.40 ₹/ Sq."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-017",
+   "selected": [
+    "0.4 mm",
+    "0.8 mm",
+    "1.0 mm",
+    "1.6 mm"
+   ],
+   "evidence": [
+    {
+     "src": "r-home",
+     "quote": "oz, 1 oz, 2 oz Minimum Conductor Width : 6 Mils Minimum Drill Size 0.4 mm Board Thickness Tolerances : 10% Finish HASL, OSP and Roller"
+    },
+    {
+     "src": "r-home",
+     "quote": "Thickness : 0.8 mm, 1.0mm, 1.6mm, 2mm Copper Thickness : 0.5 oz, 1 oz, 2 oz Minimum"
+    },
+    {
+     "src": "r-home",
+     "quote": "Thickness : 0.8 mm, 1.0mm, 1.6mm, 2mm Copper Thickness : 0.5 oz, 1 oz, 2 oz Minimum Conductor"
+    },
+    {
+     "src": "r-home",
+     "quote": "Thickness : 0.8 mm, 1.0mm, 1.6mm, 2mm Copper Thickness : 0.5 oz, 1 oz, 2 oz Minimum Conductor Width :"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-020",
+   "selected": [
+    "0.5 oz",
+    "1 oz",
+    "2 oz"
+   ],
+   "evidence": [
+    {
+     "src": "r-home",
+     "quote": "Thickness : 0.8 mm, 1.0mm, 1.6mm, 2mm Copper Thickness : 0.5 oz, 1 oz, 2 oz Minimum Conductor Width : 6 Mils Minimum Drill Size 0.4"
+    },
+    {
+     "src": "r-home",
+     "quote": "Thickness : 0.8 mm, 1.0mm, 1.6mm, 2mm Copper Thickness : 0.5 oz, 1 oz, 2 oz Minimum Conductor Width : 6 Mils Minimum Drill Size 0.4 mm"
+    },
+    {
+     "src": "r-home",
+     "quote": ": 0.8 mm, 1.0mm, 1.6mm, 2mm Copper Thickness : 0.5 oz, 1 oz, 2 oz Minimum Conductor Width : 6 Mils Minimum Drill Size 0.4 mm Board"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-022",
+   "value": 2.0,
+   "evidence": [
+    {
+     "src": "r-home",
+     "quote": ": 0.8 mm, 1.0mm, 1.6mm, 2mm Copper Thickness : 0.5 oz, 1 oz, 2 oz Minimum Conductor Width : 6 Mils Minimum Drill Size 0.4 mm Board"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-034",
+   "value": 0.4,
+   "evidence": [
+    {
+     "src": "r-home",
+     "quote": ": 0.8 mm, 1.0mm, 1.6mm, 2mm Copper Thickness : 0.5 oz, 1 oz, 2 oz Minimum Conductor Width : 6 Mils Minimum Drill Size 0.4 mm Board Thickness Tolerances : 10% Finish HASL, OSP and Roller"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "HASL / leaded",
+    "HASL / lead-free",
+    "OSP"
+   ],
+   "evidence": [
+    {
+     "src": "r-home",
+     "quote": "Minimum Drill Size 0.4 mm Board Thickness Tolerances : 10% Finish HASL, OSP and Roller TinningInquire Now Double Sided PCB Double Sided"
+    },
+    {
+     "src": "r-home",
+     "quote": "Drill Size 0.4 mm Board Thickness Tolerances : 10% Finish HASL, OSP and Roller TinningInquire Now Double Sided PCB Double Sided PCB"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-090",
+   "selected": [
+    "100% electrical test (flying probe or fixture)"
+   ],
+   "evidence": [
+    {
+     "src": "r-home",
+     "quote": "Screen Printing Machine Dry Film Laminator Alkaline Etching Line Flying Probe Testing Dry Film Stripping Machine PCB Capabilities Our PCBs are"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-001",
+   "selected": [
+    "Flying probe electrical test"
+   ],
+   "evidence": [
+    {
+     "src": "r-home",
+     "quote": "Screen Printing Machine Dry Film Laminator Alkaline Etching Line Flying Probe Testing Dry Film Stripping Machine PCB Capabilities Our PCBs are"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

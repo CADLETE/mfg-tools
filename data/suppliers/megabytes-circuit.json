@@ -1,0 +1,1417 @@
+{
+ "supplier": {
+  "id": "megabytes-circuit",
+  "name": "Megabytes Circuit Systems",
+  "basis": "extracted",
+  "website": "https://megabytecircuit.com",
+  "comment": null,
+  "sources": {
+   "about-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e66d87b811f6f13f2d53a50c254291cc4a4629beed744cb36ae99f911c88d6f8",
+    "status": 200,
+    "textLines": 94,
+    "url": "https://www.megabytecircuit.com/about-us"
+   },
+   "blog-pcb-assembly-services-bangalore": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f5e775f12c9ee7b941662cdb367d25fa305f3a81fffe74dd1a3ab8aeebbd586a",
+    "status": 200,
+    "textLines": 142,
+    "url": "https://www.megabytecircuit.com/blog/pcb-assembly-services-bangalore"
+   },
+   "blog-pcb-assembly-services-bhopal": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b8126abbf4cb0a7bd1a5a59d370da057d1ea0da29b586dff051aa9d25c312dbd",
+    "status": 200,
+    "textLines": 89,
+    "url": "https://www.megabytecircuit.com/blog/pcb-assembly-services-bhopal"
+   },
+   "blog-pcb-assembly-services-chennai": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "29e2b2dc26f0ca70492b2a899b158f0f41fc0da8118da1f8459a6487fcdcc324",
+    "status": 200,
+    "textLines": 142,
+    "url": "https://www.megabytecircuit.com/blog/pcb-assembly-services-chennai"
+   },
+   "blog-pcb-assembly-services-coimbatore": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "942da55fee4adf98f448cf727f589e070aa752dd9cfaecd5e249db8f26526df1",
+    "status": 200,
+    "textLines": 82,
+    "url": "https://www.megabytecircuit.com/blog/pcb-assembly-services-coimbatore"
+   },
+   "blog-pcb-assembly-services-gandhinagar": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ddddf00fd630aea3a4eb79ab438533302e3c90ac81032aca7a82d8f83a599793",
+    "status": 200,
+    "textLines": 124,
+    "url": "https://www.megabytecircuit.com/blog/pcb-assembly-services-gandhinagar"
+   },
+   "blog-pcb-assembly-services-hyderabad": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7ceb69bf788295ec5d305e65ab60711185fc674a2c470c7c44bab02db589d9bb",
+    "status": 200,
+    "textLines": 144,
+    "url": "https://www.megabytecircuit.com/blog/pcb-assembly-services-hyderabad"
+   },
+   "blog-pcb-assembly-services-indore": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "647eb94b228dd42e797e6496646b7afd106d8b24aafbb62d699522ff4e879f37",
+    "status": 200,
+    "textLines": 79,
+    "url": "https://www.megabytecircuit.com/blog/pcb-assembly-services-indore"
+   },
+   "blog-pcb-assembly-services-jaipur": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ea0f86f68731fad62525dc6e460d3fd797f7e144302a158c050d7efc31621ecd",
+    "status": 200,
+    "textLines": 144,
+    "url": "https://www.megabytecircuit.com/blog/pcb-assembly-services-jaipur"
+   },
+   "blog-pcb-assembly-services-kanpur": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0ad1531c29c9992b9233676abf0d5bb2b9a696f64e991c85c1d0ad8480e3cd4f",
+    "status": 200,
+    "textLines": 126,
+    "url": "https://www.megabytecircuit.com/blog/pcb-assembly-services-kanpur"
+   },
+   "blog-pcb-assembly-services-kochi": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a078516508d1e53d0281ada2d1d1aacc064a38c68e985a42b23245d223b0b512",
+    "status": 200,
+    "textLines": 88,
+    "url": "https://www.megabytecircuit.com/blog/pcb-assembly-services-kochi"
+   },
+   "blog-pcb-assembly-services-kolkata": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "de9ee8d10f0d61c670a146385a129fed663657aaea8f9fa71225b1577dbaad01",
+    "status": 200,
+    "textLines": 148,
+    "url": "https://www.megabytecircuit.com/blog/pcb-assembly-services-kolkata"
+   },
+   "blog-pcb-assembly-services-lucknow": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "606b7e08583519fb3855dda35e753bcdc2879925732c9b2ccb49e886d7ef7bd7",
+    "status": 200,
+    "textLines": 88,
+    "url": "https://www.megabytecircuit.com/blog/pcb-assembly-services-lucknow"
+   },
+   "blog-pcb-assembly-services-noida": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "80a104983d1f79da3f9daa8cde19aee58873a7f0007993520a822e364ceb6006",
+    "status": 200,
+    "textLines": 127,
+    "url": "https://www.megabytecircuit.com/blog/pcb-assembly-services-noida"
+   },
+   "blog-pcb-assembly-services-patna": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c8e9ee60d78374351c959e3551232e2546fa771807d2ad2c60b48fc6c5cb92c8",
+    "status": 200,
+    "textLines": 99,
+    "url": "https://www.megabytecircuit.com/blog/pcb-assembly-services-patna"
+   },
+   "blog-pcb-assembly-services-rajkot": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3c98df5c7b49d3fc16eb3645a887fd57a6872646656130d730e60cce707ce77d",
+    "status": 200,
+    "textLines": 123,
+    "url": "https://www.megabytecircuit.com/blog/pcb-assembly-services-rajkot"
+   },
+   "blog-pcb-assembly-services-surat": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f1fad70a9b400964b63d15f011fca14ee00c4ac94835d3cade111f48b5342cd9",
+    "status": 200,
+    "textLines": 147,
+    "url": "https://www.megabytecircuit.com/blog/pcb-assembly-services-surat"
+   },
+   "blog-pcb-assembly-vadodara": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "134cd3b555ea539322befb953b7d041e63e203eb863b35836a67a2e664e0af50",
+    "status": 200,
+    "textLines": 81,
+    "url": "https://www.megabytecircuit.com/blog/pcb-assembly-vadodara"
+   },
+   "blog-pcb-design-service-bangalore": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d7136da80307e6920d6951e9c470e3cdaf963c09278bf72b078d545fb8d8723b",
+    "status": 200,
+    "textLines": 119,
+    "url": "https://www.megabytecircuit.com/blog/pcb-design-service-bangalore"
+   },
+   "blog-pcb-design-service-bhopal": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ffdf8727b39c09c5558af9fe438028938f15b8eb324886bfb4e8787f13cacc99",
+    "status": 200,
+    "textLines": 140,
+    "url": "https://www.megabytecircuit.com/blog/pcb-design-service-bhopal"
+   },
+   "blog-pcb-design-service-chennai": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "18a58acac34701998a6cebf7528f661fd0214600e655243d3832c61c2b17e322",
+    "status": 200,
+    "textLines": 141,
+    "url": "https://www.megabytecircuit.com/blog/pcb-design-service-chennai"
+   },
+   "blog-pcb-design-service-gandhinagar": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "552d5f0c5dd19089eb20970514b2d69b6f29ca08ffaca993d5256381de1cc804",
+    "status": 200,
+    "textLines": 110,
+    "url": "https://www.megabytecircuit.com/blog/pcb-design-service-gandhinagar"
+   },
+   "blog-pcb-design-service-hyderabad": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "70a04801a9f488e532e45777e6e58a435f9e2bfd3c62e1b7cb204389b6fade25",
+    "status": 200,
+    "textLines": 138,
+    "url": "https://www.megabytecircuit.com/blog/pcb-design-service-hyderabad"
+   },
+   "blog-pcb-design-service-indore": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "92808bb5fa8b0409340aa80f21bc4c779e15e75e06eb015b6ded66c9a025c344",
+    "status": 200,
+    "textLines": 97,
+    "url": "https://www.megabytecircuit.com/blog/pcb-design-service-indore"
+   },
+   "blog-pcb-design-service-jaipur": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "137d2de20f6eabffe59e79e9d1f4f14f27a02c0765a80ab5c361584df186ddeb",
+    "status": 200,
+    "textLines": 149,
+    "url": "https://www.megabytecircuit.com/blog/pcb-design-service-jaipur"
+   },
+   "blog-pcb-design-service-kochi": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4a24748da90a036d6607cbcfc1d9f26b48f43510c16be2cdfadb7334c181f794",
+    "status": 200,
+    "textLines": 78,
+    "url": "https://www.megabytecircuit.com/blog/pcb-design-service-kochi"
+   },
+   "blog-pcb-design-service-lucknow": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "94e434910fdc7b7983e9489b3d07fceaf90985d48ea4fd58b273b94bf153008d",
+    "status": 200,
+    "textLines": 108,
+    "url": "https://www.megabytecircuit.com/blog/pcb-design-service-lucknow"
+   },
+   "blog-pcb-design-service-patna": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f0e09091545c60298e7a30fe3557f83277e9be2e30bdaedb4834d079a9aaeb12",
+    "status": 200,
+    "textLines": 103,
+    "url": "https://www.megabytecircuit.com/blog/pcb-design-service-patna"
+   },
+   "blog-pcb-design-service-pune": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d6d3032effc6fe94dc23bfba5a08f867f8ec498561a06e9e3c97e8433e5733de",
+    "status": 200,
+    "textLines": 147,
+    "url": "https://www.megabytecircuit.com/blog/pcb-design-service-pune"
+   },
+   "blog-pcb-design-service-rajkot": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2decc3b71a0082937209906b73b65e18ccd36c254141f4d21b98b94f06808f55",
+    "status": 200,
+    "textLines": 148,
+    "url": "https://www.megabytecircuit.com/blog/pcb-design-service-rajkot"
+   },
+   "blog-pcb-design-service-surat": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c743934e6e7594b3af4cc17dc441c4d218e1aca83846c43acedde3e35a06380e",
+    "status": 200,
+    "textLines": 145,
+    "url": "https://www.megabytecircuit.com/blog/pcb-design-service-surat"
+   },
+   "blog-pcb-design-service-vadodara": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "554b45e3db278e81c905cd497b0eccd61a0595c7bd5a05fe7b5de6f3fb543ee9",
+    "status": 200,
+    "textLines": 123,
+    "url": "https://www.megabytecircuit.com/blog/pcb-design-service-vadodara"
+   },
+   "blog-pcb-design-services-delhi": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bd4cb87a44e6441791d736b329c4acbd02b1adb2785b9a2ed715bc2ecdd43008",
+    "status": 200,
+    "textLines": 133,
+    "url": "https://www.megabytecircuit.com/blog/pcb-design-services-delhi"
+   },
+   "blog-pcb-design-services-in-kanpur-tailored-pcb-design-solutions-for-k": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "f983b341943a8bfd08f0078e5f4baa70aaed04299d805b66fe3aad50d0ac4324",
+    "status": 200,
+    "textLines": 71,
+    "url": "https://www.megabytecircuit.com/blog/pcb-design-services-in-kanpur-tailored-pcb-design-solutions-for-kanpurs-diverse-industries"
+   },
+   "blog-pcb-design-services-kolkata": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e2139706daa3bcd486f2a51159af6ec6dd6bd8d5e6695ae826f880e3197862c1",
+    "status": 200,
+    "textLines": 156,
+    "url": "https://www.megabytecircuit.com/blog/pcb-design-services-kolkata"
+   },
+   "blog-pcb-design-services-mumbai": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "de74e5da595b2bd77b9670f52cc26b7d6f6432a9530ee09bd95322d9b4ea9062",
+    "status": 200,
+    "textLines": 137,
+    "url": "https://www.megabytecircuit.com/blog/pcb-design-services-mumbai"
+   },
+   "blog-pcb-design-services-noida": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "49c2ba9e3e8e08f973b2393831f0771478203e6873e337c1348cbff66ce9e575",
+    "status": 200,
+    "textLines": 121,
+    "url": "https://www.megabytecircuit.com/blog/pcb-design-services-noida"
+   },
+   "blog-pcb-developing-service-delhi": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "21b4796ca80eddb54b862f5836773fa1a8ce6f9b1cdf3ad4041ed9f61e8f0d6e",
+    "status": 200,
+    "textLines": 117,
+    "url": "https://www.megabytecircuit.com/blog/pcb-developing-service-delhi"
+   },
+   "blog-pcb-developing-service-kolkata": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0602ce5d04f5add23bb25b62e18f4d3d039e71a84b121c89ebead568dab2e670",
+    "status": 200,
+    "textLines": 137,
+    "url": "https://www.megabytecircuit.com/blog/pcb-developing-service-kolkata"
+   },
+   "blog-pcb-developing-service-mumbai": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0c115a92cff2f63020bf38141a243c709e74d3e187ba70f155cfb0a51901e87e",
+    "status": 200,
+    "textLines": 125,
+    "url": "https://www.megabytecircuit.com/blog/pcb-developing-service-mumbai"
+   },
+   "blog-pcb-developing-services-bangalore": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f3f6c5d71b2735be110326d8c39e824d57395be25545e2ba6c3bead56799e4eb",
+    "status": 200,
+    "textLines": 150,
+    "url": "https://www.megabytecircuit.com/blog/pcb-developing-services-bangalore"
+   },
+   "blog-pcb-developing-services-bhopal": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b49b6a2f849880cd01897d66ecc548d43cdbdfbb6149c6226c1d156f222fcab3",
+    "status": 200,
+    "textLines": 94,
+    "url": "https://www.megabytecircuit.com/blog/pcb-developing-services-bhopal"
+   },
+   "blog-pcb-developing-services-chennai": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8ec131cd34c7c2922cf2fed3868d086fdf280100f471cb2fc2ae7086dc0f0030",
+    "status": 200,
+    "textLines": 144,
+    "url": "https://www.megabytecircuit.com/blog/pcb-developing-services-chennai"
+   },
+   "blog-pcb-developing-services-coimbatore": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0fec82f1f560b1d02f5c7947ebdc15ea23fc0c7df7e5ecbbaa7156ee3fd12f32",
+    "status": 200,
+    "textLines": 91,
+    "url": "https://www.megabytecircuit.com/blog/pcb-developing-services-coimbatore"
+   },
+   "blog-pcb-developing-services-gandhinagar": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "68a2daf03a15f517b2d79c56d3fb997f632767eb8630a58d36fd94b39d8daf0d",
+    "status": 200,
+    "textLines": 127,
+    "url": "https://www.megabytecircuit.com/blog/pcb-developing-services-gandhinagar"
+   },
+   "blog-pcb-developing-services-hyderabad": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c11b5eea50a54661ff96f7aeadcf4a29bf3189d9bf23ee91ee1ba1db23ed9810",
+    "status": 200,
+    "textLines": 148,
+    "url": "https://www.megabytecircuit.com/blog/pcb-developing-services-hyderabad"
+   },
+   "blog-pcb-developing-services-jaipur": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "90f7f8fa9b685ea9e13f00f625079f6574cedfd2b42825d2da9ec9bac5be3a24",
+    "status": 200,
+    "textLines": 147,
+    "url": "https://www.megabytecircuit.com/blog/pcb-developing-services-jaipur"
+   },
+   "blog-pcb-developing-services-kanpur": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9ca22c1b646e45804059b4961ad3ea30536f8d8f795abcb4272ece37a652cfb9",
+    "status": 200,
+    "textLines": 127,
+    "url": "https://www.megabytecircuit.com/blog/pcb-developing-services-kanpur"
+   },
+   "blog-pcb-developing-services-kochi": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "505a02b7515c3513052f621954cc1fd9aa61d75a869b4ec707efbb169b554caa",
+    "status": 200,
+    "textLines": 79,
+    "url": "https://www.megabytecircuit.com/blog/pcb-developing-services-kochi"
+   },
+   "blog-pcb-developing-services-lucknow": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "dae37005eb495c204dab7f1ebfbd4b9b002187b143490355d68071c6d6b4e905",
+    "status": 200,
+    "textLines": 91,
+    "url": "https://www.megabytecircuit.com/blog/pcb-developing-services-lucknow"
+   },
+   "blog-pcb-developing-services-noida": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "189ff3daa2fcc1a35a4cbc8e9db87065b42bcd5c29dc791519626d8145a45369",
+    "status": 200,
+    "textLines": 131,
+    "url": "https://www.megabytecircuit.com/blog/pcb-developing-services-noida"
+   },
+   "blog-pcb-developing-services-patna": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8a4a307ba6fe06386ffbb898029247fb425c2844be65af5a0c77f8ebed7690dc",
+    "status": 200,
+    "textLines": 153,
+    "url": "https://www.megabytecircuit.com/blog/pcb-developing-services-patna"
+   },
+   "blog-pcb-developing-services-pune": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "edac1a0dc11a57bbf7a1b52eb32b7f64ed019ee670cf7abd11b6eebe35b30687",
+    "status": 200,
+    "textLines": 144,
+    "url": "https://www.megabytecircuit.com/blog/pcb-developing-services-pune"
+   },
+   "blog-pcb-developing-services-rajkot": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5ad441ea3a8c8e466ddab7fe415e0bfaf9f2e9d97d391d86c01d8f161f2fca09",
+    "status": 200,
+    "textLines": 140,
+    "url": "https://www.megabytecircuit.com/blog/pcb-developing-services-rajkot"
+   },
+   "blog-pcb-developing-services-surat": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8fa45432d8e4c03d202121874d0cab4715c530f608dca42f33cece7cf45484f5",
+    "status": 200,
+    "textLines": 148,
+    "url": "https://www.megabytecircuit.com/blog/pcb-developing-services-surat"
+   },
+   "blog-pcb-developing-vadodara": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4deb4a62c0faa338891aa694b4db645d7268a5d6aa178a1e9b3e1febaeb6c629",
+    "status": 200,
+    "textLines": 105,
+    "url": "https://www.megabytecircuit.com/blog/pcb-developing-vadodara"
+   },
+   "blog-pcb-fabrication-bangalore": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "83dd809769055c4e74ecc3736da756a347376a7287558c88a1a5871cef98ea25",
+    "status": 200,
+    "textLines": 143,
+    "url": "https://www.megabytecircuit.com/blog/pcb-fabrication-bangalore"
+   },
+   "blog-pcb-fabrication-chennai": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b56ea42d7c2d9ea05777a3b007d9a760ac393b4f816342ee6854784acbcb25fe",
+    "status": 200,
+    "textLines": 141,
+    "url": "https://www.megabytecircuit.com/blog/pcb-fabrication-chennai"
+   },
+   "blog-pcb-fabrication-coimbatore": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8b7dda3bb2b89aadbfccda3009a56a06a34a5b7fe37fab295b54edd103993040",
+    "status": 200,
+    "textLines": 83,
+    "url": "https://www.megabytecircuit.com/blog/pcb-fabrication-coimbatore"
+   },
+   "blog-pcb-fabrication-delhi": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "23fd8668560623f8bd15c8bcbb3bf273bdc81468772aa9aaec4b1022dc22e8bc",
+    "status": 200,
+    "textLines": 117,
+    "url": "https://www.megabytecircuit.com/blog/pcb-fabrication-delhi"
+   },
+   "blog-pcb-fabrication-gandhinagar": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9eb040d746cfe59917c683537e9fefd14a206ee65fd6253ca0b9d170f614a537",
+    "status": 200,
+    "textLines": 124,
+    "url": "https://www.megabytecircuit.com/blog/pcb-fabrication-gandhinagar"
+   },
+   "blog-pcb-fabrication-hyderabad": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "82bbe40ff590143622790fbc23e7abda214aa7fc57ba14317709196a313d84c5",
+    "status": 200,
+    "textLines": 145,
+    "url": "https://www.megabytecircuit.com/blog/pcb-fabrication-hyderabad"
+   },
+   "blog-pcb-fabrication-indore": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e5cac018b4fd8b76d37f2005bed17db8604fef24bb276395122fc56476f1d927",
+    "status": 200,
+    "textLines": 76,
+    "url": "https://www.megabytecircuit.com/blog/pcb-fabrication-indore"
+   },
+   "blog-pcb-fabrication-jaipur": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c0674b8a09b8c8b981a8a270f3684ed281befa858a4f7ba9670fac869abd2b65",
+    "status": 200,
+    "textLines": 143,
+    "url": "https://www.megabytecircuit.com/blog/pcb-fabrication-jaipur"
+   },
+   "blog-pcb-fabrication-kanpur": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2eee27af1a113ef2465fa698c7de19def456f24c2504c0935ce501098cf1c821",
+    "status": 200,
+    "textLines": 126,
+    "url": "https://www.megabytecircuit.com/blog/pcb-fabrication-kanpur"
+   },
+   "blog-pcb-fabrication-kochi": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "702c5883e79a214e5dcdaa781c15b4c57979d86ec397b1bdf8927cd4382d4163",
+    "status": 200,
+    "textLines": 101,
+    "url": "https://www.megabytecircuit.com/blog/pcb-fabrication-kochi"
+   },
+   "blog-pcb-fabrication-kolkata": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b0690f94f2a37da86a5476feffaba688f84fafc234697527c3158c1ae8cc4062",
+    "status": 200,
+    "textLines": 145,
+    "url": "https://www.megabytecircuit.com/blog/pcb-fabrication-kolkata"
+   },
+   "blog-pcb-fabrication-lucknow": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "76d091bb86fc9955e91e51271bdfc710da03b9d41a6a9ba6d54e2627e5630614",
+    "status": 200,
+    "textLines": 93,
+    "url": "https://www.megabytecircuit.com/blog/pcb-fabrication-lucknow"
+   },
+   "blog-pcb-fabrication-mumbai": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fd2f27375925d068c0ad1d6a49d2d56f10648583f9755f6d5579e8c01f4b8971",
+    "status": 200,
+    "textLines": 140,
+    "url": "https://www.megabytecircuit.com/blog/pcb-fabrication-mumbai"
+   },
+   "blog-pcb-fabrication-noida": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c6c0caecd84dd56c18e95c1bd78221ccde5b050a7dd7c92b516bd6ea3cade6e5",
+    "status": 200,
+    "textLines": 126,
+    "url": "https://www.megabytecircuit.com/blog/pcb-fabrication-noida"
+   },
+   "blog-pcb-fabrication-patna": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1bc67d7d50f2cdeeb80a973ac6d4290336b50178c3a9b3f8d6910e672fe8a234",
+    "status": 200,
+    "textLines": 132,
+    "url": "https://www.megabytecircuit.com/blog/pcb-fabrication-patna"
+   },
+   "blog-pcb-fabrication-pune": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "12ce1cc1bcc723799e6b897a869e08bb1b85121793b09ad8c9d64591212a35d1",
+    "status": 200,
+    "textLines": 145,
+    "url": "https://www.megabytecircuit.com/blog/pcb-fabrication-pune"
+   },
+   "blog-pcb-fabrication-rajkot": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "14e45af278ffd511e4be85a0aca1d70e2b901e7256f9c8c65c4edfc6e77181ff",
+    "status": 200,
+    "textLines": 101,
+    "url": "https://www.megabytecircuit.com/blog/pcb-fabrication-rajkot"
+   },
+   "blog-pcb-fabrication-surat": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2f1482803c779798c591fcf2a6bc934b1d4a3594e2c9a94708a48d9665ad71ab",
+    "status": 200,
+    "textLines": 141,
+    "url": "https://www.megabytecircuit.com/blog/pcb-fabrication-surat"
+   },
+   "blog-pcb-fabrication-vadodara": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0ba23c84b7b309078abaef2ba562225d5da81941975aff348652763873037777",
+    "status": 200,
+    "textLines": 155,
+    "url": "https://www.megabytecircuit.com/blog/pcb-fabrication-vadodara"
+   },
+   "blog-pcb-manufacturer-indore": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "08a4e4c1ebdd73360630440dddde9554378511222ccb64a01515f7805e765d38",
+    "status": 200,
+    "textLines": 86,
+    "url": "https://www.megabytecircuit.com/blog/pcb-manufacturer-indore"
+   },
+   "blog-pcb-manufacturing-bangalore": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e1553aa14df1c0c01a4840fe9d3d8d8678c86181d768beb1e6f0ee32c0fb450f",
+    "status": 200,
+    "textLines": 138,
+    "url": "https://www.megabytecircuit.com/blog/pcb-manufacturing-bangalore"
+   },
+   "blog-pcb-manufacturing-bhopal": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c6ffd4e0a0c45237edd90850bae74f2a9b0bf49c63902d19fc2140176d729187",
+    "status": 200,
+    "textLines": 96,
+    "url": "https://www.megabytecircuit.com/blog/pcb-manufacturing-bhopal"
+   },
+   "blog-pcb-manufacturing-chennai": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a9615a93868f3f10cd5727166d6b88083b5d65a84028ef4b91fa8df6174f85c7",
+    "status": 200,
+    "textLines": 141,
+    "url": "https://www.megabytecircuit.com/blog/pcb-manufacturing-chennai"
+   },
+   "blog-pcb-manufacturing-coimbatore": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "490da071d64845b83bf234ad4b12e0dfccdc65eebc54c89b7a61177768734f73",
+    "status": 200,
+    "textLines": 78,
+    "url": "https://www.megabytecircuit.com/blog/pcb-manufacturing-coimbatore"
+   },
+   "blog-pcb-manufacturing-delhi": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "65fb5a9b62f18a2da5b0f94807b60003aee06194dd769ea52d36acd79020174a",
+    "status": 200,
+    "textLines": 137,
+    "url": "https://www.megabytecircuit.com/blog/pcb-manufacturing-delhi"
+   },
+   "blog-pcb-manufacturing-gandhinagar": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "19bc59cc9a449ee0504134448a46384373993fd72648e3e4abe491472721657a",
+    "status": 200,
+    "textLines": 117,
+    "url": "https://www.megabytecircuit.com/blog/pcb-manufacturing-gandhinagar"
+   },
+   "blog-pcb-manufacturing-hyderabad": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "00c11acc416eb6bf016873982ad57e5816022ce0491fe941b183c296a8d01504",
+    "status": 200,
+    "textLines": 145,
+    "url": "https://www.megabytecircuit.com/blog/pcb-manufacturing-hyderabad"
+   },
+   "blog-pcb-manufacturing-jaipur": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e03416635409112b29cd52f5d6691b34dfab3ae4032b4d242fb1a92fffe25e79",
+    "status": 200,
+    "textLines": 146,
+    "url": "https://www.megabytecircuit.com/blog/pcb-manufacturing-jaipur"
+   },
+   "blog-pcb-manufacturing-kanpur": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "646a0fe8247bfbb0abbdb94a604dc20501b25676b229c7fe4d5a07fa0889bf22",
+    "status": 200,
+    "textLines": 126,
+    "url": "https://www.megabytecircuit.com/blog/pcb-manufacturing-kanpur"
+   },
+   "blog-pcb-manufacturing-kochi": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "94207db3baafb8e3f6244261c8fd0967afd9db0de59f4d370134435613acf845",
+    "status": 200,
+    "textLines": 78,
+    "url": "https://www.megabytecircuit.com/blog/pcb-manufacturing-kochi"
+   },
+   "blog-pcb-manufacturing-kolkata": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d2201e68ad680bcff64150e9e2e04ba407513d29cdf51e36edede646dbacebd5",
+    "status": 200,
+    "textLines": 137,
+    "url": "https://www.megabytecircuit.com/blog/pcb-manufacturing-kolkata"
+   },
+   "blog-pcb-manufacturing-lucknow": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cdba02624d56f9c58adcfb5dc60cf81e8fb9deac1e79501bfba413cc157d017a",
+    "status": 200,
+    "textLines": 114,
+    "url": "https://www.megabytecircuit.com/blog/pcb-manufacturing-lucknow"
+   },
+   "blog-pcb-manufacturing-mumbai": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2d0eae133900fb5d7f424a9d9214aee451fec0eb10c4c5c8a855fc3551dfdcd4",
+    "status": 200,
+    "textLines": 134,
+    "url": "https://www.megabytecircuit.com/blog/pcb-manufacturing-mumbai"
+   },
+   "blog-pcb-manufacturing-noida": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "880acff4d239b944d8a0a0adea96701e434bd67451008a6fcfc3f8d24a2441b2",
+    "status": 200,
+    "textLines": 124,
+    "url": "https://www.megabytecircuit.com/blog/pcb-manufacturing-noida"
+   },
+   "blog-pcb-manufacturing-patna": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c105d465c711faa9093692a71f533308551e76b887e44c4ca2956583de75f18f",
+    "status": 200,
+    "textLines": 105,
+    "url": "https://www.megabytecircuit.com/blog/pcb-manufacturing-patna"
+   },
+   "blog-pcb-manufacturing-pune": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d00ee8dad44feb55b7cfd2dbe1de09d72cca04dee64d868bc9a650b4e442e386",
+    "status": 200,
+    "textLines": 144,
+    "url": "https://www.megabytecircuit.com/blog/pcb-manufacturing-pune"
+   },
+   "blog-pcb-manufacturing-rajkot": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3d9ef5a9ed691d5800846f88f6e0222f9b043475af9d3bc9dd36f7a3d6e52f91",
+    "status": 200,
+    "textLines": 153,
+    "url": "https://www.megabytecircuit.com/blog/pcb-manufacturing-rajkot"
+   },
+   "blog-pcb-manufacturing-surat": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6ca8c41f48a7f8fd16fe3bd5d6fcb02d330638ec6b0f395a242b924b1cb95f89",
+    "status": 200,
+    "textLines": 144,
+    "url": "https://www.megabytecircuit.com/blog/pcb-manufacturing-surat"
+   },
+   "blog-pcb-manufacturing-vadodara": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f0ec7c480b891e4d2fadd258b2fef2f7892eb42d46fbaa69e357f48a98c8e12c",
+    "status": 200,
+    "textLines": 151,
+    "url": "https://www.megabytecircuit.com/blog/pcb-manufacturing-vadodara"
+   },
+   "blog-pcbs-india-vs-china-landed-cost-customs-guide": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "07d2b7459a1ef3dd847e6b2e220b2e3aa1b108bce22c8a48be134aaffba0791f",
+    "status": 200,
+    "textLines": 83,
+    "url": "https://www.megabytecircuit.com/blog/pcbs-india-vs-china-landed-cost-customs-guide"
+   },
+   "blog": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "d785a6c98a8ed4d36d5abdd18ef98018c835c8147ba4aeb18d3d71f980b042af",
+    "status": 200,
+    "textLines": 79,
+    "url": "https://www.megabytecircuit.com/blog"
+   },
+   "contact": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "66a05cb5698668cc7cddf72267a63ec46cb3aa819c3afe6761e0521f25b432be",
+    "status": 200,
+    "textLines": 20,
+    "url": "https://www.megabytecircuit.com/contact"
+   },
+   "design-for-manufacturability-dfm-support": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ba925b32a1d310c72180f8054df225729c318d499e09eca837af8e2d74427f90",
+    "status": 200,
+    "textLines": 111,
+    "url": "https://www.megabytecircuit.com/design-for-manufacturability-dfm-support"
+   },
+   "faq": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "32efff2fe316fa37d05e6a41773ea856bc218f3549d65e0986ebc32dd94d6db3",
+    "status": 200,
+    "textLines": 26,
+    "url": "https://www.megabytecircuit.com/faq"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6449bdd7262cb803127ea20e17c56716b198bfb55e1b9af84313d9a081f4a605",
+    "status": 200,
+    "textLines": 185,
+    "url": "https://www.megabytecircuit.com/"
+   },
+   "parts": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "51902925e344bd94071946aa08d1923cfdbfe1a5b49faa767f33ef6db5bf250d",
+    "status": 200,
+    "textLines": 83,
+    "url": "https://www.megabytecircuit.com/parts"
+   },
+   "pcb-assembly-ahmedabad": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "079c764eb1d8e1b7e411a2c8c8d06d6fb713a085dd5b122edb021e237f1b16cb",
+    "status": 200,
+    "textLines": 218,
+    "url": "https://www.megabytecircuit.com/pcb-assembly-ahmedabad"
+   },
+   "pcb-calculator": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "117b00ed4bd99301cc0d59052391bc1c871a637ca2d622a05f1de2f31b3578a4",
+    "status": 200,
+    "textLines": 95,
+    "url": "https://www.megabytecircuit.com/pcb-calculator"
+   },
+   "pcb-design-ahmedabad": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "21e8458ced88ba52e26fb9d747453345e740b52d395091e9ad67e6d97a517ba2",
+    "status": 200,
+    "textLines": 198,
+    "url": "https://www.megabytecircuit.com/pcb-design-ahmedabad"
+   },
+   "pcb-developing-services-ahmedabad": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7772336c0471d104aa22463a3a151a0fbae273e02f505b997049a3ec5824aa54",
+    "status": 200,
+    "textLines": 154,
+    "url": "https://www.megabytecircuit.com/pcb-developing-services-ahmedabad"
+   },
+   "pcb-fabrication-ahmedabad": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bfa61efb759a98748604b58b02bad1f4b1c1a2ad676344739a88b340852574e7",
+    "status": 200,
+    "textLines": 120,
+    "url": "https://www.megabytecircuit.com/pcb-fabrication-ahmedabad"
+   },
+   "pcb-manufacturing-ahmedabad": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "672ec35f67be31ffd5228f3308d0e469631a2e0e94290dc8408ad2bfcbfb2d40",
+    "status": 200,
+    "textLines": 149,
+    "url": "https://www.megabytecircuit.com/pcb-manufacturing-ahmedabad"
+   },
+   "products-double-layer-pcb-ahmedabad": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ddd7b2db1443650a0fc84f9851894be30eae8eeae597e6be08667183ba52a128",
+    "status": 200,
+    "textLines": 136,
+    "url": "https://www.megabytecircuit.com/products/double-layer-pcb-ahmedabad"
+   },
+   "products-multi-layer-pcb-ahmedabad": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8ba22751a9355ae9d05632a51123c5cc4991988a5a5b2413c85be9f35c39e3c7",
+    "status": 200,
+    "textLines": 145,
+    "url": "https://www.megabytecircuit.com/products/multi-layer-pcb-ahmedabad"
+   },
+   "products-single-layer-pcb-ahmedabad": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e1f6c3a53cd14bc82b917d9f14ded76707e9f697d94c7f1d979397ed6bf6dd75",
+    "status": 200,
+    "textLines": 129,
+    "url": "https://www.megabytecircuit.com/products/single-layer-pcb-ahmedabad"
+   },
+   "products": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "82529aa696e49b37bf1602dba993fa4ba8f577999095f9102cdc2d1dde29da19",
+    "status": 200,
+    "textLines": 88,
+    "url": "https://www.megabytecircuit.com/products"
+   },
+   "prototype-pcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a236f84a4a4c37c88d459072361432cd9286c071b6f763a8344f1289b8d92932",
+    "status": 200,
+    "textLines": 84,
+    "url": "https://www.megabytecircuit.com/prototype-pcb"
+   },
+   "services": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "96fd6d3b5f0a0497aebe5cfbca6b5f143aa3d98206d7940543ed225f3958a3e7",
+    "status": 200,
+    "textLines": 30,
+    "url": "https://www.megabytecircuit.com/services"
+   },
+   "testing-and-quality-assurance": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5bfcfa562f852a3c7105940458f2734a95e4897db7d04cd0f223107871b19b75",
+    "status": 200,
+    "textLines": 86,
+    "url": "https://www.megabytecircuit.com/testing-and-quality-assurance"
+   },
+   "why-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "747419d8e6b24d4dc8b845eea68c7d1b8590d3111b6162f4fdaa2230dcc03e55",
+    "status": 200,
+    "textLines": 28,
+    "url": "https://www.megabytecircuit.com/why-us"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "SMT double-sided",
+   "Through-hole (THT) assembly",
+   "Mixed SMT + THT",
+   "Wave soldering",
+   "Hand soldering / manual wire soldering",
+   "BGA assembly"
+  ],
+  "ASM-015": "01005",
+  "ASM-016": [
+   "01005 package supported",
+   "0201 package supported"
+  ],
+  "ASM-026": "fuji and yamaha high-speed pick-and-place li",
+  "ASM-029": [
+   "Lead-free process (SAC305 or similar)",
+   "Leaded process (Sn63/Pb37)"
+  ],
+  "ASM-031": [
+   "ESD-controlled production area"
+  ],
+  "ASM-032": [
+   "Conformal coating",
+   "BGA rework and reballing"
+  ],
+  "CO-004": 2021,
+  "CO-021": [
+   "ISO 9001",
+   "UL certified PCB (UL file number in Notes)",
+   "RoHS compliant process",
+   "REACH compliant"
+  ],
+  "FAB-001": 1,
+  "FAB-002": 32,
+  "FAB-004": [
+   "FR4 high Tg (170 C or above)"
+  ],
+  "FAB-005": [
+   "Rogers / PTFE high-frequency laminates",
+   "Aluminium metal core PCB (MCPCB)",
+   "Polyimide flex PCB",
+   "Rigid-flex PCB"
+  ],
+  "FAB-015": 0.8,
+  "FAB-016": 2.4,
+  "FAB-017": [
+   "1.6 mm",
+   "2.4 mm"
+  ],
+  "FAB-024": [
+   "Controlled impedance"
+  ],
+  "FAB-026": 0.038,
+  "FAB-027": 0.038,
+  "FAB-034": 0.2,
+  "FAB-050": [
+   "Blind vias",
+   "Buried vias",
+   "Laser microvias"
+  ],
+  "FAB-055": [
+   "HASL / leaded",
+   "HASL / lead-free",
+   "ENIG (immersion gold)",
+   "ENEPIG",
+   "Immersion silver"
+  ],
+  "FAB-058": [
+   "green",
+   "blue"
+  ],
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)",
+   "Microsection report on request"
+  ],
+  "QA-001": [
+   "Flying probe electrical test",
+   "Microsection analysis"
+  ],
+  "QA-002": [
+   "Solder paste inspection (SPI)",
+   "Automated optical inspection (AOI)",
+   "2D X-ray inspection",
+   "In-circuit test (ICT)",
+   "Functional test (FCT)",
+   "Burn-in / thermal cycling",
+   "Manual visual inspection under magnification"
+  ],
+  "SRC-001": [
+   "Turnkey (you buy all components)"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "by providing seamless, high-quality, and rapid PCB manufacturing and assembly services."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Advanced SMT, through-hole, mechanical, and complete turnkey assembly services."
+    },
+    {
+     "src": "pcb-assembly-ahmedabad",
+     "quote": "Whether you require Surface Mount Assembly, Double-sided PCB Assembly, or complex multilayer prototypes, we are your trusted"
+    },
+    {
+     "src": "pcb-assembly-ahmedabad",
+     "quote": "Mixed Technology"
+    },
+    {
+     "src": "pcb-assembly-ahmedabad",
+     "quote": "We offer manual soldering for delicate assemblies and wave soldering for high-volume production, ensuring durability and strength for"
+    },
+    {
+     "src": "pcb-assembly-ahmedabad",
+     "quote": "We offer manual soldering for delicate assemblies and wave soldering for high-volume"
+    },
+    {
+     "src": "pcb-assembly-ahmedabad",
+     "quote": "X-Ray inspection for BGA and hidden joints"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-assembly-ahmedabad",
+     "quote": "Passive components (0201/01005)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-assembly-ahmedabad",
+     "quote": "Passive components (0201/01005)"
+    },
+    {
+     "src": "pcb-assembly-ahmedabad",
+     "quote": "Capable of handling 0201 packages and micro BGAs"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-026": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-assembly-ahmedabad",
+     "quote": "Fuji and Yamaha High-Speed Pick-and-Place Lines"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-029": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-assembly-ahmedabad",
+     "quote": "Lead-free wave soldering for RoHS-compliant boards"
+    },
+    {
+     "src": "pcb-assembly-ahmedabad",
+     "quote": "Lead-free and leaded assembly options"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-031": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-assembly-ahmedabad",
+     "quote": "Climate-Controlled ESD Assembly Areas"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-manufacturing-ahmedabad",
+     "quote": "From RF shielding to conformal coatings, we ensure signal integrity and resilience in critical"
+    },
+    {
+     "src": "pcb-assembly-ahmedabad",
+     "quote": "BGA Rework Stations"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "Established 2021"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-assembly-ahmedabad",
+     "quote": "We comply with IPC-A-610 Class 2 and Class 3 standards, ISO 9001:2015 QMS Certification, and RoHS and REACH Environmental Regulations."
+    },
+    {
+     "src": "about-us",
+     "quote": "UL Certified"
+    },
+    {
+     "src": "about-us",
+     "quote": "RoHS Compliant"
+    },
+    {
+     "src": "about-us",
+     "quote": "We lay great emphasis on packaging of our range, so that products reach safely to the clients end."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "manufacturer of high-quality PCB Circuits, Double Sided PCBs, and Single Sided Circuit Boards catering to global standards."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-fabrication-ahmedabad",
+     "quote": "Support for dense layer counts up to 32 layers with blind/buried vias."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-manufacturing-ahmedabad",
+     "quote": "FR4, Rogers, High-Tg, Aluminum Core, Flexible, and Polyimide materials"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-fabrication-ahmedabad",
+     "quote": "High-Frequency PCB"
+    },
+    {
+     "src": "home",
+     "quote": "Custom MCPCB and FR4 solutions for high-power LED systems."
+    },
+    {
+     "src": "pcb-design-ahmedabad",
+     "quote": "Flexible and Rigid-Flex PCB Design"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-multi-layer-pcb-ahmedabad",
+     "quote": "ROW: Board Thickness | 0.8–2.4 mm (standard 1.6 mm)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-multi-layer-pcb-ahmedabad",
+     "quote": "ROW: Board Thickness | 0.8–2.4 mm (standard 1.6 mm)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-017": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-double-layer-pcb-ahmedabad",
+     "quote": "ROW: Board Thickness | 1.6 mm"
+    },
+    {
+     "src": "products-multi-layer-pcb-ahmedabad",
+     "quote": "ROW: Board Thickness | 0.8–2.4 mm (standard 1.6 mm)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-design-ahmedabad",
+     "quote": "for high-frequency applications, focusing on signal integrity and impedance control."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-026": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-manufacturing-ahmedabad",
+     "quote": "Min trace/space down to 2.5/2.5 mil (HDI: 1.5/1.5 mil) with high-accuracy routing"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-027": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-manufacturing-ahmedabad",
+     "quote": "Min trace/space down to 2.5/2.5 mil (HDI: 1.5/1.5 mil) with high-accuracy routing"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-034": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-multi-layer-pcb-ahmedabad",
+     "quote": "With a minimum hole size of 0.2 mm and trace width/spacing of 0.15 mm, our boards support intricate"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-050": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-fabrication-ahmedabad",
+     "quote": "Support for dense layer counts up to 32 layers with blind/buried vias."
+    },
+    {
+     "src": "pcb-manufacturing-ahmedabad",
+     "quote": "Min trace/space down to 2.5/2.5 mil (HDI: 1.5/1.5 mil) with high-accuracy routing"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "blog-pcb-fabrication-bangalore",
+     "quote": ": We apply surface finishes like HASL, ENIG, or OSP to enhance solderability and durability, followed by"
+    },
+    {
+     "src": "pcb-fabrication-ahmedabad",
+     "quote": "Applying ENIG or HASL coating, cutting outer board profile contours."
+    },
+    {
+     "src": "pcb-manufacturing-ahmedabad",
+     "quote": "ENIG, ENEPIG, Immersion Silver, HASL, and Lead-Free options"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-058": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products-single-layer-pcb-ahmedabad",
+     "quote": "Green Solder Mask: Protects copper tracks from oxidation and improves"
+    },
+    {
+     "src": "products-double-layer-pcb-ahmedabad",
+     "quote": "Blue Solder Mask: Protects circuits from oxidation and improves"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "Every board ships only after passing 100% AOI and electrical testing."
+    },
+    {
+     "src": "pcb-manufacturing-ahmedabad",
+     "quote": "electrical performance tests, thermal stress evaluations, and microsection analysis."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "100% AOI, flying probe testing, electrical checks, and visual inspections."
+    },
+    {
+     "src": "pcb-manufacturing-ahmedabad",
+     "quote": "electrical performance tests, thermal stress evaluations, and microsection analysis."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-assembly-ahmedabad",
+     "quote": "Advanced solder paste inspection (SPI) to catch early defects"
+    },
+    {
+     "src": "about-us",
+     "quote": "Every board ships only after passing 100% AOI and electrical testing."
+    },
+    {
+     "src": "pcb-assembly-ahmedabad",
+     "quote": "X-Ray inspection for BGA and hidden joints"
+    },
+    {
+     "src": "pcb-assembly-ahmedabad",
+     "quote": "Functional testing and In-circuit testing (ICT)"
+    },
+    {
+     "src": "home",
+     "quote": "Visual inspections and functional tests guarantee circuit boards built to excel in demanding medical or"
+    },
+    {
+     "src": "testing-and-quality-assurance",
+     "quote": "Thorough electrical testing, optical inspections, thermal cycling, and compliance reviews in Ahmedabad, India"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Advanced SMT, through-hole, mechanical, and complete turnkey assembly services."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

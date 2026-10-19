@@ -1,0 +1,231 @@
+{
+ "supplier": {
+  "id": "orion-electrotek",
+  "name": "Orion Electrotek Pvt Ltd",
+  "basis": "extracted",
+  "website": "https://orionelectrotek.com",
+  "comment": null,
+  "sources": {
+   "blog": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "d4cfe3a2a3f6a85fa768291e2144c909b5c49b0eb042bbf90eaaaa0cf09b9b0a",
+    "status": 200,
+    "textLines": 64,
+    "url": "https://www.orionelectrotek.com/blog"
+   },
+   "challenge-page-45219f62-3a40-4d1b-bf8e-f7dbc8fe437f": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "02fa907f724c8c9d12ee28556752356f45d3414113a5e7b243bfbe2773e38cf5",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://www.orionelectrotek.com/challenge-page/45219f62-3a40-4d1b-bf8e-f7dbc8fe437f"
+   },
+   "challenge-page-517c4f10-e4f2-4024-9262-ed7b50f0c416": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "69fb9f61c31c79023453b03a77cdc62459cfb31312aefe9304a7d9159e6df34c",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://www.orionelectrotek.com/challenge-page/517c4f10-e4f2-4024-9262-ed7b50f0c416"
+   },
+   "challenge-page-7da03a3e-4b2a-401f-8df7-e9e771945dbf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "225645332badb9567113113b289b34bb9367bd966e4bd902f96f57b43efadf38",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://www.orionelectrotek.com/challenge-page/7da03a3e-4b2a-401f-8df7-e9e771945dbf"
+   },
+   "get-started": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4d2cb7023936bc374e923a37ad41c387c5c911a9c7166792f9098056689a9d1f",
+    "status": 200,
+    "textLines": 7,
+    "url": "https://www.orionelectrotek.com/get-started"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f38aef0cb029634911245428224207d2f937a11a927b82349296235e18d3e160",
+    "status": 200,
+    "textLines": 37,
+    "url": "https://www.orionelectrotek.com/about-us"
+   },
+   "product-page-i-m-a-product-1": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "454885b2bc7169667e69b01e307b289beb9b6331f20705a2ba36f4d3101ffa47",
+    "status": 200,
+    "textLines": 6,
+    "url": "https://www.orionelectrotek.com/product-page/i-m-a-product-1"
+   },
+   "product-page-i-m-a-product-10": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8afca9f894a25222833278c8fb02ea73a39d7d02fe79a58b70d71b0fde54a790",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.orionelectrotek.com/product-page/i-m-a-product-10"
+   },
+   "product-page-i-m-a-product-11": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d6eaea7d385c7a6cd52a5584d03802a4e90228c9fd33dda19920af30c498d6f9",
+    "status": 200,
+    "textLines": 7,
+    "url": "https://www.orionelectrotek.com/product-page/i-m-a-product-11"
+   },
+   "product-page-i-m-a-product-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2ce8a1c8bbbebd2ad2cebaeeeb98009e6589d5be08ac1b65ea51607b6f53f40b",
+    "status": 200,
+    "textLines": 6,
+    "url": "https://www.orionelectrotek.com/product-page/i-m-a-product-2"
+   },
+   "product-page-i-m-a-product-3": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "071ec7ad2f1b1c5fc15c8720a6a637baf1edf79a54600b0663e1e47a60c50297",
+    "status": 200,
+    "textLines": 7,
+    "url": "https://www.orionelectrotek.com/product-page/i-m-a-product-3"
+   },
+   "product-page-i-m-a-product-4": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fe6d86d52d55e1b48ae2de04415ac00697409d385adcc8a5938361d042d670c4",
+    "status": 200,
+    "textLines": 7,
+    "url": "https://www.orionelectrotek.com/product-page/i-m-a-product-4"
+   },
+   "product-page-i-m-a-product-5": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "19dd744249e5bfd3ca336d3bf502176e9487027acce4b7d91953b26ed97a5d4d",
+    "status": 200,
+    "textLines": 5,
+    "url": "https://www.orionelectrotek.com/product-page/i-m-a-product-5"
+   },
+   "product-page-i-m-a-product-6": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "dd54c0b3e28f78a0a5b57445fba99c18861db2607288ddeb45ffaf532bd7d084",
+    "status": 200,
+    "textLines": 7,
+    "url": "https://www.orionelectrotek.com/product-page/i-m-a-product-6"
+   },
+   "product-page-i-m-a-product-7": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a1c0a14dd8549d83241f0d59f82834da1309167a020eed840718ecae46767adb",
+    "status": 200,
+    "textLines": 5,
+    "url": "https://www.orionelectrotek.com/product-page/i-m-a-product-7"
+   },
+   "product-page-i-m-a-product-8": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7ddbbf1e886b7f26d22b69e2066b1b621ab929c631c9e559431ba22b5c71f45b",
+    "status": 200,
+    "textLines": 5,
+    "url": "https://www.orionelectrotek.com/product-page/i-m-a-product-8"
+   },
+   "product-page-i-m-a-product-9": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6c08dedb3815f78b4f5ebdff3b633ad21f2547fba94551dc0646a373702f831b",
+    "status": 200,
+    "textLines": 5,
+    "url": "https://www.orionelectrotek.com/product-page/i-m-a-product-9"
+   },
+   "product-page-i-m-a-product": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "aa032a6ef11c988446a408ec06893cb8114b6bfa8f2a48b3d910b12446c85663",
+    "status": 200,
+    "textLines": 5,
+    "url": "https://www.orionelectrotek.com/product-page/i-m-a-product"
+   },
+   "programs": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "010e837cb96e7c6536defd7e21655a1ffa7e2943aceca81676518d59722ef507",
+    "status": 200,
+    "textLines": 18,
+    "url": "https://www.orionelectrotek.com/programs"
+   },
+   "solutions": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6a44220379440b36e115372459db8c25d5c4fdb63666ca11be84802dc57e91bd",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://www.orionelectrotek.com/solutions"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "Through-hole (THT) assembly"
+  ],
+  "ASM-032": [
+   "Box build / enclosure and cable harness integration"
+  ],
+  "ASM-035": [
+   "Cable and wire harness assembly"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "ORION ELECTROTEK PRIVATE LIMITED | PCB Assembly"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "the leading Electronics manufacturing services companies engaged in Surface mounted technology and Through-hole manufacturing technology."
+    },
+    {
+     "src": "home",
+     "quote": "services companies engaged in Surface mounted technology and Through-hole manufacturing technology."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "solutions",
+     "quote": "Wire Harness Manufacturing"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-035": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "solutions",
+     "quote": "Wire Harness Manufacturing"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

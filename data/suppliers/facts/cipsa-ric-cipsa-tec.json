@@ -1,0 +1,44 @@
+{
+ "rows": [
+  {
+   "label": "Thickness",
+   "value": "0.8mm to 3.2mm",
+   "src": "products-services",
+   "line": "Thickness: 0.8mm to 3.2mm"
+  },
+  {
+   "label": "Copper Base",
+   "value": "18 micron to 105 micron",
+   "src": "products-services",
+   "line": "Copper Base: 18 micron to 105 micron"
+  },
+  {
+   "label": "Minimum Finished Hole Size",
+   "value": "0.3mm",
+   "src": "products-services",
+   "line": "Minimum Finished Hole Size: 0.3mm"
+  },
+  {
+   "label": "Thickness",
+   "value": "0.8mm to 3.2mm (with finished copper of 3 oz for outer layers and 2 oz for inner layers)",
+   "src": "products-services",
+   "line": "Thickness: 0.8mm to 3.2mm (with finished copper of 3 oz for outer layers and 2 oz for inner layers)"
+  }
+ ],
+ "statements": [
+  {
+   "text": "Made with FR4 or CEM3, our Double Layer PCBs range from 0.8mm to 3.2mm thick, with copper bases of 18-105 microns. Minimum hole size is 0.3mm, and surface finishes include HASL & HAL Lead-Free.",
+   "src": "home"
+  },
+  {
+   "text": "Our Multi-Layer Boards, 0.8mm to 3.2mm thick, support up to 3 oz copper outer layers and 2 oz inner layers. Minimum hole size is 0.3mm, with surface finishes like HASL & HAL Lead-Free.",
+   "src": "home"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "QMS Certifications (ISO 9001 & TS 16949) & UL Certifications.",
+   "src": "our-company"
+  }
+ ]
+}

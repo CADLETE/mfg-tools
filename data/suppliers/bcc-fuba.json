@@ -1,0 +1,22 @@
+{
+ "supplier": {
+  "id": "bcc-fuba",
+  "name": "BCC Fuba India Ltd",
+  "basis": "extracted",
+  "website": "https://bccfuba.com",
+  "comment": null,
+  "sources": {
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d9f586588741bc39576b4790e814fcf16ad794a31be90c297a7a11cc665e46cc",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://bccfuba.com/technologies"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {},
+ "detail": {}
+}

@@ -1,0 +1,207 @@
+{
+ "supplier": "tekpa-designs",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 13 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "assembly-php",
+     "quote": "Complete PCB Assembly Solutions"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "Through-hole (THT) assembly",
+    "Mixed SMT + THT",
+    "BGA assembly"
+   ],
+   "evidence": [
+    {
+     "src": "assembly-php",
+     "quote": "Using advanced SMT (Surface Mount Technology) and Through-Hole (THT) assembly"
+    },
+    {
+     "src": "assembly-php",
+     "quote": "Using advanced SMT (Surface Mount Technology) and Through-Hole (THT) assembly processes, we ensure precise component placement,"
+    },
+    {
+     "src": "assembly-php",
+     "quote": "Mixed Technology PCB Assembly"
+    },
+    {
+     "src": "assembly-php",
+     "quote": "BGA & Fine Pitch Component Assembly"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "Box build / enclosure and cable harness integration"
+   ],
+   "evidence": [
+    {
+     "src": "assembly-php",
+     "quote": "Box Build Assembly"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-035",
+   "selected": [
+    "Custom / branded packaging"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Custom Package Creation"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-004",
+   "value": 2022,
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Founded in 2022, TEKPA DESIGNS - Home for All PCB Solution has rapidly established"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "RoHS compliant process"
+   ],
+   "evidence": [
+    {
+     "src": "fabrication-php",
+     "quote": "RoHS Compliant Manufacturing"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "fabrication-php",
+     "quote": "Whether you need single-sided, double-sided, or multi-layer PCBs, our fabrication solutions are"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Polyimide flex PCB"
+   ],
+   "evidence": [
+    {
+     "src": "fabrication-php",
+     "quote": "FR-4, Aluminium & Flexible PCBs"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-050",
+   "selected": [
+    "Laser microvias"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "HDI PCB Layout"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "HASL / leaded",
+    "HASL / lead-free",
+    "ENIG (immersion gold)",
+    "OSP",
+    "Immersion tin"
+   ],
+   "evidence": [
+    {
+     "src": "fabrication-php",
+     "quote": "Surface Finish Options (HASL, ENIG, OSP, Immersion Tin)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "NRE-012",
+   "selected": [
+    "Laser-cut stainless steel stencil",
+    "Framed stencil",
+    "Frameless stencil"
+   ],
+   "evidence": [
+    {
+     "src": "stencil-php",
+     "quote": "Our laser-cut stainless steel stencils are manufactured with exceptional"
+    },
+    {
+     "src": "stencil-php",
+     "quote": "Framed & Frameless Stencils"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Functional test (FCT)"
+   ],
+   "evidence": [
+    {
+     "src": "assembly-php",
+     "quote": "Functional Testing & Inspection"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-001",
+   "selected": [
+    "Turnkey (you buy all components)"
+   ],
+   "evidence": [
+    {
+     "src": "about-php",
+     "quote": "Besides turnkey projects, we can also design and supply single conveyors, Bag"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+{
+ "supplier": {
+  "id": "sakthi-cadd",
+  "name": "Sakthi Cadd",
+  "basis": "extracted",
+  "website": "https://sakthicadd.com",
+  "comment": null,
+  "sources": {
+   "about-us": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "f4c83267c78bc324b91a4d3f23a77a6b08ab3c09ce8e6a5a6d7029fdd6075667",
+    "status": 200,
+    "textLines": 94,
+    "url": "https://sakthicadd.com/about_us"
+   },
+   "careers": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f66632fd8509e9c2205f2eeff306336440963cbda502b23e68df6e093087f0f9",
+    "status": 200,
+    "textLines": 7,
+    "url": "https://sakthicadd.com/careers"
+   },
+   "embedded": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "d043e1083b795e4b839bc4ddd9262eb9cbc18cc3b2dc282922628460017911c1",
+    "status": 200,
+    "textLines": 164,
+    "url": "https://sakthicadd.com/embedded"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ae0ad2162955139a2d0fcfe148495ae081f9b473b27625bdfbba1bc4026ff67c",
+    "status": 200,
+    "textLines": 34,
+    "url": "https://sakthicadd.com"
+   },
+   "mechanical": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c741e9b82fa0aac92f2f172269a56bcaaabb5b6d2a5e591073121a2de743fc24",
+    "status": 200,
+    "textLines": 39,
+    "url": "https://sakthicadd.com/mechanical"
+   },
+   "pcb": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "93e9ce1518aa1b466e92bd86e723d86bbebd1d32d05e2883d377e7073639629e",
+    "status": 200,
+    "textLines": 237,
+    "url": "https://sakthicadd.com/pcb"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided"
+  ],
+  "ASM-032": [
+   "MCU programming / firmware flashing",
+   "Box build / enclosure and cable harness integration"
+  ],
+  "CO-021": [
+   "RoHS compliant process"
+  ],
+  "FAB-001": 1,
+  "FAB-002": 22,
+  "FAB-005": [
+   "Aluminium metal core PCB (MCPCB)",
+   "Polyimide flex PCB",
+   "Rigid-flex PCB"
+  ],
+  "FAB-055": [
+   "HASL / leaded",
+   "HASL / lead-free"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "embedded",
+     "quote": "PCBA"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb",
+     "quote": "- Assembly Type (Surface mount, Thru-hole, or Hybrid)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "embedded",
+     "quote": "PROGRAMMING"
+    },
+    {
+     "src": "embedded",
+     "quote": "Get your perfect enclosure designs for your PCBs."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb",
+     "quote": "- RoHS Compliant"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb",
+     "quote": "We support single-layer, multi-layer rigid, and flex PCB fabrication up-to 22 layers."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb",
+     "quote": "support single-layer, multi-layer rigid, and flex PCB fabrication up-to 22 layers."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb",
+     "quote": "- Metal Core"
+    },
+    {
+     "src": "pcb",
+     "quote": "From a simple double-sided bareboard to complex rigid flex PCB applications,"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb",
+     "quote": "- FR-4 Grade, Tin / Lead Solder (HASL)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

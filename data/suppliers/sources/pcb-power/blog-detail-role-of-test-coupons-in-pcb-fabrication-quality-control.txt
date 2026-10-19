@@ -1,0 +1,54 @@
+SOURCE: https://www.pcbpower.com/blog-detail/role-of-test-coupons-in-pcb-fabrication-quality-control
+FETCHED: 2026-10-18
+
+Role Of Test Coupons In PCB Fabrication Quality Control
+Role Of “Test Coupons” In PCB Fabrication Quality Control
+Friday, 21 November 2025
+High-reliability PCBs cannot be approved solely on visual inspection. They need proof. A PCB test coupon is how a professional PCB manufacturer gets that proof.
+A coupon is a small sample section built on the same production panel as the real PCB. Same material, same copper weight, same drill size, same plating, same finish. It usually sits on the outer edge of the panel. After fabrication, the factory cuts it off and inspects it.
+Why is that useful? Simple. The team can test the coupon aggressively without cutting up a good, sellable board. The PCB coupon becomes physical evidence of how that batch was actually built.
+Why Coupons Are Placed On The Panel Edge?
+Coupons are placed around the border of the panel so they go through every real process step, drilling, plating, lamination, etching, and finishing, just like the production boards.
+Because they are on the edge, they are easy to remove for inspection. No delay, no drama. The fab can test, measure and record results while the main boards continue through the line. This keeps throughput high and still keeps quality under control.
+How Coupons Support PCB Testing?
+A coupon is not just a scrap rectangle. It is intentionally designed with features that let the manufacturer measure critical quality points during PCB testing.
+Via plating thickness and reliability
+Plated through-holes need solid copper inside the via barrel. If the plating is thin or uneven, that via may crack after thermal cycling. The coupon includes representative vias. The fab can cross-section the coupon, measure the plating thickness, check for voids, and confirm structural integrity.
+Solderability
+Poor solderability shows up later as assembly defects. That’s why solderability testing in PCB fabrication is essential. Coupons include dedicated pads for solderability checks, allowing the factory to confirm that the surface finish will wet components properly during assembly and prevent issues before they reach production.
+Impedance Control
+High-speed designs depend on impedance control in PCB layouts. If impedance drifts, signals can reflect or distort. Coupons often include controlled-impedance traces with the same geometry and layer stack as the live PCB. Measuring those traces tells the fab whether impedance is landing in spec or drifting out. This is essential for RF, telecom, automotive, and modern digital work.
+Inner Layer Registration in PCB
+Multilayer boards rely on accurate layer alignment. Misalignment can shrink clearances and create reliability risk. Coupons include registration targets, allowing internal layer alignment to be verified before boards ship.
+In all cases, the goal is the same. Do not assume. Prove.
+What Makes A Good Coupon Design?
+For a coupon to be trustworthy, it has to mirror the real PCB. That means:
+Same stack up
+Same dielectric spacing
+Same copper thickness
+Same via style (including microvias or blind/buried vias if used)
+Same surface finish
+Same impedance geometry (if the board includes controlled impedance routes)
+If your product uses fine-pitch blind vias, the coupon should include fine-pitch blind vias. If your product depends on tight impedance pairs, the coupon should consist of those pairs. Otherwise, you are testing something “similar,” not something “representative,” and the data loses value.
+How PCB Power Uses Test Coupons
+At PCB Power, test coupons are an integral part of our quality workflow, not an afterthought. They’re strategically used to validate critical or Class 3 production batches, where reliability and precision are non-negotiable.
+This approach protects customer projects in two ways: first, it prevents weak builds from reaching assembly; second, it creates a documented quality trail that demonstrates compliance over time. For customers, that means fewer returns, fewer unexplained field issues, and greater trust in production.
+By integrating coupon testing for Class 3 and high-reliability jobs used especially for Class 3 PCB quality checks. PCB Power ensures every PCB meets global quality benchmarks for consistency and precision.
+Final Word
+A PCB test coupon may look small, but it carries a big job. It lets the factory verify plating strength, solderability, alignment and impedance before the boards ever reach assembly. It turns quality from “we believe” into “we measured.” This is how serious PCB fabrication keeps output consistent, protects yield and supports audit-level requirements.
+During microsection analysis, the coupon is embedded in resin, sliced, and polished to reveal its internal structure. Under the microscope, engineers check copper thickness, layer alignment, via walls, and etch-back quality. The results are captured in an IPC-compliant report that verifies whether the batch meets defined reliability standards.
+At PCB Power, we build with discipline, measure what we make, and stand behind the results. Our reliability checks, including targeted coupon-based testing for critical and Class 3 builds, help ensure every batch meets defined performance levels with consistency you can trust.
+If you want predictable quality and documented control at scale, get an instant
+PCB fabrication quote
+and see how we manufacture every board with the same care.
+Frequently Asked Questions
+1. What is a coupon for a PCB test?
+A PCB test coupon is a tiny part of the manufacturing panel that has the same stack-up, finish, and features as the genuine PCB.
+2. Why do manufacturers use coupons instead of testing the PCB directly?
+You can cut, drill, cross-section, and measure coupons in great detail. The main boards remain intact and are ready for delivery.
+3. How do coupons help with impedance?
+Coupons come with controlled impedance traces. When you measure them, you can see that the final build meets the impedance objective, not just the anticipated design.
+4. How do you know whether a coupon is good?
+The coupon shows whether the board can withstand stress from assembly, the field, and thermal cycling by examining the plating, internal alignment, and solderable finish.
+5. How does this show that you care about quality?
+Using coupons on every build shows that the batch fulfils performance and tolerance targets. PCB Power utilises this information to maintain consistency, reduce the frequency of field failures, and provide customers with peace of mind.

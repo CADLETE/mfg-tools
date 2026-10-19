@@ -1,0 +1,136 @@
+{
+ "supplier": {
+  "id": "jumps-tronic",
+  "name": "Jumps Tronic Private Limited",
+  "basis": "extracted",
+  "website": "https://jumpstronic.com",
+  "comment": null,
+  "sources": {
+   "charging-management": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "08d61c8f76b9d1c134d27c81e872f5eeb761608cfdcee68013ee2ecbe0c618e4",
+    "status": 200,
+    "textLines": 6,
+    "url": "https://jumpstronic.com/charging-management/"
+   },
+   "charging-solutions-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5a0fa611f7eaa98fc0abed729969cb1e030721c709bbd0decdd27ce2bc3d6e06",
+    "status": 200,
+    "textLines": 82,
+    "url": "https://jumpstronic.com/charging-solutions-2/"
+   },
+   "charging-solutions-products": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "aaba0a4ac36f7a6066e42a35abe4805ba10ae2e0a782e7c238d697c84846b6c3",
+    "status": 200,
+    "textLines": 111,
+    "url": "https://jumpstronic.com/charging-solutions-products/"
+   },
+   "contact": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8a1069ba923c4653f50d5557601184703baea961987228ce13b3cc3855c4d59c",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://jumpstronic.com/contact/"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a0b7aaf1fb18d4156057b107c79730ebeccdae87dcc1fe307c0098b097743734",
+    "status": 200,
+    "textLines": 46,
+    "url": "https://jumpstronic.com/about-us"
+   },
+   "jumpstronic-group": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "05540dbcbe7c0d974e7fb61c1ad4f6148b308493d682a2de2cd7324fadb1b042",
+    "status": 200,
+    "textLines": 51,
+    "url": "https://jumpstronic.com/jumpstronic-group/"
+   },
+   "products": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9cfc3e9c49221fdd12dc6457ca6163c3228b1f2180e19ce4d1dddc9c5e8f4525",
+    "status": 200,
+    "textLines": 79,
+    "url": "https://jumpstronic.com/products/"
+   },
+   "search-videos": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "15d538b871d590f5bf332b0a243468555e9845e2abf6cd6defecabbf275820f6",
+    "status": 200,
+    "textLines": 7,
+    "url": "https://jumpstronic.com/search-videos/"
+   },
+   "sucess": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "54c1196a624cef22fae170fb87dbfe1f10503132f4cea86675d91c1f2bd6319b",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://jumpstronic.com/sucess/"
+   },
+   "user-videos": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f87d63177cd5858cd3681d189c330253bc4e0eb30a913c5acbe78bdb2d944cab",
+    "status": 200,
+    "textLines": 7,
+    "url": "https://jumpstronic.com/user-videos/"
+   },
+   "video-category": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bb6831bbc90ef071105dbb603627748f08cebd3721e3b8502fadddde2e03b991",
+    "status": 200,
+    "textLines": 7,
+    "url": "https://jumpstronic.com/video-category/"
+   },
+   "video-tag": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7fbb9fcd6469688229b8677d84216d955dd5e129ac805258accb81b06211db95",
+    "status": 200,
+    "textLines": 7,
+    "url": "https://jumpstronic.com/video-tag/"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "jumpstronic-group",
+     "quote": "Jumps Tronic has competencies in PCB Assembly Manufacturing, Electronics & PCB Design, Thermal Engineering and"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "charging-solutions-2",
+     "quote": "Our state-of-the-art SMT lines, equipped with German, Taiwanese and Japanese machines, enable"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

@@ -1,0 +1,818 @@
+{
+ "supplier": "pcb-power",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 247 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "aashayvasani",
+     "quote": "Under his leadership, PCB Power launched the PCB Layout and PCB Assembly services and expanded operations in Ahmedabad (India) and Los"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "SMT double-sided",
+    "Through-hole (THT) assembly",
+    "Mixed SMT + THT",
+    "Wave soldering",
+    "Selective soldering",
+    "Hand soldering / manual wire soldering",
+    "BGA assembly",
+    "Flex PCB assembly"
+   ],
+   "evidence": [
+    {
+     "src": "design-guideline-pcba",
+     "quote": "Surface Mount Technology:"
+    },
+    {
+     "src": "pcbassembly",
+     "quote": "Through-Hole (THT), Mixed Technology (SMT / Through-Hole) Single or double-sided placement"
+    },
+    {
+     "src": "design-guideline-pcba",
+     "quote": "This process integrates both the Through Hole Technology and Surface Mount Technology for SMD connections on the"
+    },
+    {
+     "src": "design-guideline-pcba",
+     "quote": "Mixed Technology:"
+    },
+    {
+     "src": "pcbassembly",
+     "quote": "2.5 D AOI Verification, X-Ray Inspection, and Automatic Wave Soldering Through Hole Components"
+    },
+    {
+     "src": "design-guideline-pcba",
+     "quote": "common soldering techniques include using a solder wave machine, a selective solder wave machine, a manual soldering process, or a pin-in-paste"
+    },
+    {
+     "src": "pcbassembly",
+     "quote": "ROW: Types of PCB Assembly | Surface Mount (SMT), Through-Hole (THT), Mixed Technology (SMT / Through-Hole) Single or double-sided placement"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-015",
+   "value": "01005",
+   "evidence": [
+    {
+     "src": "design-guideline-pcba",
+     "quote": "ROW: Smallest Package for Passive Components | 01005, 0201, 0402"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-016",
+   "selected": [
+    "01005 package supported",
+    "0201 package supported",
+    "QFN / DFN",
+    "QFP / TQFP / LQFP",
+    "PoP (package on package) / CSP / WLCSP"
+   ],
+   "evidence": [
+    {
+     "src": "components-packaging-guideline",
+     "quote": "ROW: 01005 | 50 Nos. | 40.00% | 25.00% | 20.00% | 15.00%"
+    },
+    {
+     "src": "components-packaging-guideline",
+     "quote": "ROW: 0201 | 25 Nos. | 30.00% | 20.00% | 15.00% | 10.00%"
+    },
+    {
+     "src": "components-packaging-guideline",
+     "quote": "Retain the original packaging for BGA, QFN, and QFP parts."
+    },
+    {
+     "src": "pcb-components-blogs",
+     "quote": "How do You Assemble PoP Components?"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-025",
+   "selected": [
+    "Tape and reel handling",
+    "Cut tape handling",
+    "Tray / tube / loose part handling"
+   ],
+   "evidence": [
+    {
+     "src": "components-packaging-guideline",
+     "quote": "Use reels for components:"
+    },
+    {
+     "src": "pcbassembly",
+     "quote": "ROW: Component Package | Reels Cut Tape (must be continuous and 12 inches or longer) Tube & Tray Max"
+    },
+    {
+     "src": "general-faqs",
+     "quote": "BGA Components: Use a tray for secure handling."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-029",
+   "selected": [
+    "Lead-free process (SAC305 or similar)",
+    "Leaded process (Sn63/Pb37)"
+   ],
+   "evidence": [
+    {
+     "src": "pcbassembly",
+     "quote": "ROW: Types of Solder | Leaded Lead-free (RoHS Compliant)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-031",
+   "selected": [
+    "MSD handling and baking oven",
+    "ESD-controlled production area"
+   ],
+   "evidence": [
+    {
+     "src": "components-packaging-guideline",
+     "quote": "Moisture-sensitive devices:"
+    },
+    {
+     "src": "components-packaging-guideline",
+     "quote": "Part Number (MPN), and quantity are clearly labeled on the ESD bag or packet."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "Conformal coating",
+    "Glue / adhesive dispensing",
+    "Serial number / label marking",
+    "Box build / enclosure and cable harness integration"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-assembly-blogs",
+     "quote": "What is Conformal Coating?"
+    },
+    {
+     "src": "pcbstencil",
+     "quote": "Unlike their contemporaries, frameless stencils are not glued onto the frame."
+    },
+    {
+     "src": "components-packaging-guideline",
+     "quote": "Designator, Manufacturer Part Number (MPN), and quantity are clearly labeled on the ESD bag or packet."
+    },
+    {
+     "src": "contact-us",
+     "quote": "ecosystem, and discover the ideal technology platforms in the form of enclosures and soldering solutions."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-033",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "pcbmanufacturing",
+     "quote": "with Minimum Order Quantity is 1 Unit"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-035",
+   "selected": [
+    "ESD packaging"
+   ],
+   "evidence": [
+    {
+     "src": "components-packaging-guideline",
+     "quote": "Part Number (MPN), and quantity are clearly labeled on the ESD bag or packet."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "ISO 9001",
+    "ISO 13485 (medical)",
+    "UL certified PCB (UL file number in Notes)",
+    "RoHS compliant process",
+    "REACH compliant",
+    "IPC trained / certified inspectors (CIS/CIT) on staff"
+   ],
+   "evidence": [
+    {
+     "src": "certificates",
+     "quote": "ISO 9001:2015 and ISO 13485:2016"
+    },
+    {
+     "src": "certificates",
+     "quote": "and single-layered wiring boards have been awarded the UL Certification, illustrating our investments in high safety standards and"
+    },
+    {
+     "src": "general-faqs",
+     "quote": "RoHS Compliance"
+    },
+    {
+     "src": "contact-us",
+     "quote": "reach out to us using any of the below-mentioned channels."
+    },
+    {
+     "src": "page-about-us",
+     "quote": "RF PCBs and impedance-controlled boards — manufactured in ISO- and IPC-certified facilities to meet demanding standards across aerospace, medical,"
+    },
+    {
+     "src": "technology-technical-capabilities-rigid-pcb",
+     "quote": "ROW: RoHS Compliances Finishes | Non-RoHS Finish"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "certificates",
+     "quote": "PCB Power’s mass-laminated, multi-layered, and single-layered wiring boards have been awarded the UL Certification, illustrating"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-002",
+   "value": 24,
+   "evidence": [
+    {
+     "src": "pcbmanufacturing",
+     "quote": "ROW: Layers | Single-Sided, Double-Sided, 4 Layers, 6 Layers up to 24"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-004",
+   "selected": [
+    "FR4 high Tg (170 C or above)"
+   ],
+   "evidence": [
+    {
+     "src": "impedance-controlled-standard-build-ups",
+     "quote": "- These impedance values are calculated based on high-Tg FR4 material with a dielectric constant (DK) of 4.3."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Rogers / PTFE high-frequency laminates",
+    "Aluminium metal core PCB (MCPCB)",
+    "Polyimide flex PCB",
+    "Rigid-flex PCB"
+   ],
+   "evidence": [
+    {
+     "src": "impedance-controlled-standard-build-ups",
+     "quote": "are crucial in maintaining signal integrity and performance in high-frequency PCB applications."
+    },
+    {
+     "src": "pcb-fabrication-blogs",
+     "quote": "How to choose the best metal core printed circuit board in India"
+    },
+    {
+     "src": "electronics-exhibitions-india-automation-expo-2026",
+     "quote": "Rigid and Flex PCB Fabrication"
+    },
+    {
+     "src": "miscellaneous-blogs",
+     "quote": "PCB design for IoT, EVs, medical, aerospace and robotics using HDI, rigid-flex and controlled stack-ups."
+    },
+    {
+     "src": "pcbmanufacturing",
+     "quote": "ROW: Material | FR4-135 Tg, FR4-150 Tg, FR4-170 Tg, RT-Duroid, Flexible, RF-Rogers, RF-ISOLA-ITERA, Metal core"
+    },
+    {
+     "src": "technology-technical-capabilities-flexible-pcb",
+     "quote": "ROW: Base Material | Polyimide"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-008",
+   "value": 50.0,
+   "evidence": [
+    {
+     "src": "design-guideline-pcba",
+     "quote": "ROW: Minimum Board Size | 90 mm x 50 mm (Smaller sizes will be panelized)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-009",
+   "value": 56.0,
+   "evidence": [
+    {
+     "src": "design-guideline-pcba",
+     "quote": "ROW: Maximum Component Package Size for Soldering | 56 x 56 x 15 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-010",
+   "value": 56.0,
+   "evidence": [
+    {
+     "src": "design-guideline-pcba",
+     "quote": "ROW: Maximum Component Package Size for Soldering | 56 x 56 x 15 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-015",
+   "value": 0.5,
+   "evidence": [
+    {
+     "src": "design-guideline-pcba",
+     "quote": "ROW: Board Thickness | 0.5 mm to 1.00 mm (Board size up to 150 mm x 150 mm can be accommodated) (For thinner boards, confirm the panel requirements with the assembly team.)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-016",
+   "value": 1.0,
+   "evidence": [
+    {
+     "src": "design-guideline-pcba",
+     "quote": "ROW: Board Thickness | 0.5 mm to 1.00 mm (Board size up to 150 mm x 150 mm can be accommodated) (For thinner boards, confirm the panel requirements with the assembly team.)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-017",
+   "selected": [
+    "0.4 mm",
+    "0.8 mm",
+    "1.0 mm",
+    "3.2 mm"
+   ],
+   "evidence": [
+    {
+     "src": "pcbassembly",
+     "quote": "Board Dimension | Min Board Size: 50mm x 50mm Min. Board Thickness: 0.4 mm Max. Board Thickness: 3.20 mm"
+    },
+    {
+     "src": "technology-technical-capabilities-pcba",
+     "quote": "ROW: PCB Board Thickness: (0.8 mm - 3.2 mm) | 430 x 585 (Effective Printing Area 430 x 460)"
+    },
+    {
+     "src": "technology-technical-capabilities-rigid-pcb",
+     "quote": "ROW: | +/- 10% (Above 1.0 mm thickness) | | |"
+    },
+    {
+     "src": "design-guideline-pcba",
+     "quote": "ROW: Maximum Board Thickness | 3.2 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-020",
+   "selected": [
+    "0.5 oz",
+    "1 oz",
+    "2 oz"
+   ],
+   "evidence": [
+    {
+     "src": "technology-technical-capabilities-rigid-pcb",
+     "quote": "ROW: For Start Copper Thickness of 0.5 Oz. |"
+    },
+    {
+     "src": "technology-technical-capabilities-rigid-pcb",
+     "quote": "ROW: For Start Copper Thickness of 1.0 Oz. |"
+    },
+    {
+     "src": "technology-technical-capabilities-rigid-pcb",
+     "quote": "ROW: For Start Copper Thickness of 2.0 Oz. |"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-022",
+   "value": 2.0,
+   "evidence": [
+    {
+     "src": "technology-technical-capabilities-rigid-pcb",
+     "quote": "ROW: For Start Copper Thickness of 2.0 Oz. |"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-024",
+   "selected": [
+    "Controlled impedance",
+    "Gold fingers",
+    "Gold finger bevelling",
+    "Plated edges",
+    "Countersink / counterbore",
+    "Press-fit holes",
+    "Carbon ink / carbon contacts"
+   ],
+   "evidence": [
+    {
+     "src": "impedance-controlled-standard-build-ups",
+     "quote": "Impedance Controlled Standard Build-ups"
+    },
+    {
+     "src": "pcb-fabrication-blogs",
+     "quote": "PCB Gold Fingers: All You Need to Know"
+    },
+    {
+     "src": "pcbmanufacturing",
+     "quote": "ROW: Bevelling | Available"
+    },
+    {
+     "src": "pcbmanufacturing",
+     "quote": "ROW: Edge Plating | Available"
+    },
+    {
+     "src": "pcb-components-blogs",
+     "quote": "The Importance of Countersink Holes in PCB Fabrication"
+    },
+    {
+     "src": "pcb-fabrication-blogs",
+     "quote": "The real issue: Their press-fit assembly process was causing layer-to-layer contact."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-034",
+   "value": 0.25,
+   "evidence": [
+    {
+     "src": "kicad-design-guidelines",
+     "quote": "Minimum via drill = 0.25mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-037",
+   "value": 0.1,
+   "evidence": [
+    {
+     "src": "technology-technical-capabilities-rigid-pcb",
+     "quote": "ROW: Via Size and Annular Ring | - Min: 0.20 mm tool, 0.10 mm finished with 0.125 mm ring. - Max: 0.30 mm finished maintaining 1:8 aspect ratio."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-050",
+   "selected": [
+    "Blind vias",
+    "Buried vias",
+    "Laser microvias"
+   ],
+   "evidence": [
+    {
+     "src": "page-pcb-layout",
+     "quote": "ROW: HDI designs with blind & buried vias | Designs with FPGA & ASIC"
+    },
+    {
+     "src": "page-pcb-layout",
+     "quote": "Blind or Buried Vias"
+    },
+    {
+     "src": "miscellaneous-blogs",
+     "quote": "adapt PCB design for IoT, EVs, medical, aerospace and robotics using HDI, rigid-flex and controlled stack-ups."
+    },
+    {
+     "src": "technology-technical-capabilities-rigid-pcb",
+     "quote": "ROW: Supported Blind Via Types | We support only through drilling, no depth or laser drilling."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "HASL / lead-free",
+    "ENIG (immersion gold)",
+    "OSP",
+    "Immersion tin",
+    "Hard gold (edge connectors)"
+   ],
+   "evidence": [
+    {
+     "src": "pcbmanufacturing",
+     "quote": "ROW: Surface Finish | HASL (Lead free & PB/Sn both), Electrolytic Gold, Electroless Nickle / Gold"
+    },
+    {
+     "src": "pcb-fabrication-blogs",
+     "quote": "Top 10 PCB Surface Finishes Compared: ENIG, HASL, OSP & More"
+    },
+    {
+     "src": "pcbmanufacturing",
+     "quote": "Gold, Electroless Nickle / Gold Immersion, Silver Immersion, Immersion Tin"
+    },
+    {
+     "src": "pcb-fabrication-blogs",
+     "quote": "PCB Gold Fingers: All You Need to Know"
+    },
+    {
+     "src": "pcbmanufacturing",
+     "quote": "ROW: Surface Finish | HASL (Lead free & PB/Sn both), Electrolytic Gold, Electroless Nickle / Gold Immersion, Silver Immersion, Immersion Tin"
+    },
+    {
+     "src": "technology-technical-capabilities-flexible-pcb",
+     "quote": "ROW: Surface Finish | ENIG / Immersion tin"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-058",
+   "selected": [
+    "green",
+    "black",
+    "blue",
+    "red",
+    "white",
+    "yellow",
+    "purple"
+   ],
+   "evidence": [
+    {
+     "src": "pcbmanufacturing",
+     "quote": "ROW: Solder Mask | Green, Blue, Red, Black, White, Purple, Yellow, Orange"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-082",
+   "selected": [
+    "V-score (V-cut) offered",
+    "Tab-route with mouse bites offered"
+   ],
+   "evidence": [
+    {
+     "src": "panel-guidelines",
+     "quote": "V-cut or break routing separation method can be used if your customers"
+    },
+    {
+     "src": "pcb-fabrication-blogs",
+     "quote": "Dive into V-Score, Tab Routing, and Solid Tab methods, each offering unique strengths."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-090",
+   "selected": [
+    "100% electrical test (flying probe or fixture)",
+    "Microsection report on request"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-manufacturing-process",
+     "quote": "Electrical Testing"
+    },
+    {
+     "src": "miscellaneous-blogs",
+     "quote": "Does your PCB Need a Microsection Analysis?"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-096",
+   "selected": [
+    "ISO 13485"
+   ],
+   "evidence": [
+    {
+     "src": "certificates",
+     "quote": "ISO 9001:2015 and ISO 13485:2016"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "NRE-012",
+   "selected": [
+    "Laser-cut stainless steel stencil",
+    "Nano-coated stencil",
+    "Framed stencil",
+    "Frameless stencil"
+   ],
+   "evidence": [
+    {
+     "src": "pcbstencil",
+     "quote": "Laser-cut solder paste stencils"
+    },
+    {
+     "src": "pcbstencil",
+     "quote": "having finer pitch-components, use the Framed Stencils with F3 Nano Coating and witness higher throughput performance."
+    },
+    {
+     "src": "pcbstencil",
+     "quote": "Framed Stencils"
+    },
+    {
+     "src": "general-faqs",
+     "quote": "🡪 PCB Stencil 🡪Select the “Stencil Side” 🡪 Enter the “Dimensions(for Frameless)” & “Stencil Thickness” 🡪 Select the required “Lead Time”🡪Upload"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-001",
+   "selected": [
+    "Fixture / bed-of-nails electrical test",
+    "Microsection analysis",
+    "Bow and twist measurement"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-manufacturing-process",
+     "quote": "Using a test fixture, which consists of a series of pins, every circuit is tested."
+    },
+    {
+     "src": "miscellaneous-blogs",
+     "quote": "Does your PCB Need a Microsection Analysis?"
+    },
+    {
+     "src": "technology-technical-capabilities-rigid-pcb",
+     "quote": "Thickness | Trace Width / Spacing | Copper Thickness Inside Hole | Bow & Twist Tolerance"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Solder paste inspection (SPI)",
+    "Automated optical inspection (AOI)",
+    "2D X-ray inspection"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-stencil-blogs",
+     "quote": "maintain cleaning discipline, and validate paste behavior with SPI and AOI are non negotiables."
+    },
+    {
+     "src": "miscellaneous-blogs",
+     "quote": "PCB assembly process using stencil modifications, hole optimization, AOI, and X-ray validation to ensure first-pass quality."
+    },
+    {
+     "src": "miscellaneous-blogs",
+     "quote": "process using stencil modifications, hole optimization, AOI, and X-ray validation to ensure first-pass quality."
+    },
+    {
+     "src": "pcbassembly",
+     "quote": "ROW: Inspection | AOI and X-ray Inspection"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-003",
+   "selected": [
+    "Serial number traceability for every board",
+    "Test report supplied with shipment",
+    "MSL moisture-barrier packaging with humidity card"
+   ],
+   "evidence": [
+    {
+     "src": "khushalpanchal",
+     "quote": "Over the years, he has evolved into a professional with traceable expertise in systems, automation, digitization, and data-driven"
+    },
+    {
+     "src": "technical-faqs",
+     "quote": "We provided a test report that showcases the quality standards of our offerings with every"
+    },
+    {
+     "src": "components-packaging-guideline",
+     "quote": "an indicator when needed.If original packaging is not available, use moisture barrier bags to prevent moisture exposure during storage."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-001",
+   "selected": [
+    "Turnkey (you buy all components)",
+    "Partial turnkey (you buy some / customer supplies some)",
+    "Consigned / kitted (customer supplies all parts)",
+    "Parts from our own in-stock library",
+    "Global distributor sourcing"
+   ],
+   "evidence": [
+    {
+     "src": "electronics-exhibitions-india-automation-expo-2026",
+     "quote": "turnkey PCB manufacturing, with companies seeking a single manufacturing"
+    },
+    {
+     "src": "generic-components",
+     "quote": "This exclusive offer is available for Turnkey or Combo component sourcing modes."
+    },
+    {
+     "src": "general-faqs",
+     "quote": "How to ship components for Consigned assembly orders?"
+    },
+    {
+     "src": "pcbcomponentsourcing",
+     "quote": "Tens of Thousands of Components in Stock"
+    },
+    {
+     "src": "page-about-us",
+     "quote": "We source electronic components from trusted global distributors like Digi-Key and Mouser, ensuring availability, traceability, and"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-007",
+   "selected": [
+    "Digi-Key",
+    "Mouser"
+   ],
+   "evidence": [
+    {
+     "src": "page-about-us",
+     "quote": "We source electronic components from trusted global distributors like Digi-Key and Mouser, ensuring availability, traceability, and verified"
+    },
+    {
+     "src": "page-about-us",
+     "quote": "components from trusted global distributors like Digi-Key and Mouser, ensuring availability, traceability, and verified alternates for"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

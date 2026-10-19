@@ -1,0 +1,202 @@
+{
+ "rows": [
+  {
+   "label": "Minimum Order Quantity",
+   "value": "500 Pieces",
+   "src": "4g-module-pcb-board-10174885-html",
+   "line": "Minimum Order Quantity : 500 Pieces"
+  },
+  {
+   "label": "Minimum Order Quantity",
+   "value": "100 Pieces",
+   "src": "box-build-assembly-services-11757336-html",
+   "line": "Minimum Order Quantity : 100 Pieces"
+  },
+  {
+   "label": "Nature of Business",
+   "value": "Manufacturer, Supplier and Service Provider",
+   "src": "company-profile-html",
+   "line": "ROW: Nature of Business | Manufacturer, Supplier and Service Provider"
+  },
+  {
+   "label": "Location",
+   "value": "Noida, Uttar Pradesh, India",
+   "src": "company-profile-html",
+   "line": "ROW: Location | Noida, Uttar Pradesh, India"
+  },
+  {
+   "label": "Year of Establishment",
+   "value": "2017",
+   "src": "company-profile-html",
+   "line": "ROW: Year of Establishment | 2017"
+  },
+  {
+   "label": "No. of Employees",
+   "value": "15",
+   "src": "company-profile-html",
+   "line": "ROW: No. of Employees | 15"
+  },
+  {
+   "label": "GST No.",
+   "value": "09AADCL6644D1ZI",
+   "src": "company-profile-html",
+   "line": "ROW: GST No. | 09AADCL6644D1ZI"
+  },
+  {
+   "label": "Shipment Mode",
+   "value": "Road Transport",
+   "src": "company-profile-html",
+   "line": "ROW: Shipment Mode | Road Transport"
+  },
+  {
+   "label": "Mode of Payment",
+   "value": "Online Payment (IMPS/RTGS/NEFT) Cheque/DD and Cash",
+   "src": "company-profile-html",
+   "line": "ROW: Mode of Payment | Online Payment (IMPS/RTGS/NEFT) Cheque/DD and Cash"
+  },
+  {
+   "label": "Controller PCB Board",
+   "value": "Affordable Price, Specifications: HDI Base Material, 1.6mm Board Thickness, Lead-Free Surface Finish, Any Color, Warranty: 1 Year",
+   "src": "controller-pcb-board-10174888-html",
+   "line": "Controller PCB Board - Affordable Price, Specifications: HDI Base Material, 1.6mm Board Thickness, Lead-Free Surface Finish, Any Color, Warranty: 1 Year"
+  },
+  {
+   "label": "Buy GPS PCB Board at an Affordable Price",
+   "value": "Surface Finish: Lead Free, Base Material: HDI, Thickness: 2.9mm, Warranty: 1 Year",
+   "src": "gps-pcb-board-10174891-html",
+   "line": "Buy GPS PCB Board at an Affordable Price - Surface Finish: Lead Free, Base Material: HDI, Thickness: 2.9mm, Warranty: 1 Year"
+  }
+ ],
+ "statements": [
+  {
+   "text": "The assembly operates within a 3.3V to 5V DC input voltage range, making it suitable for a wide array of embedded designs and power supply conditions.",
+   "src": "4g-modem-pcb-assembly-10218026-html"
+  },
+  {
+   "text": "42mm x 30mm x 4mm",
+   "src": "4g-module-10218025-html"
+  },
+  {
+   "text": "500 Pieces Per Day",
+   "src": "assembly-job-work-11757320-html"
+  },
+  {
+   "text": "Customizable (e.g. 32mm x 32mm)",
+   "src": "cctv-camera-module-10218023-html"
+  },
+  {
+   "text": "120mm x 80mm x 20mm",
+   "src": "controller-board-10218035-html"
+  },
+  {
+   "text": "1000 Pieces Per Day",
+   "src": "electronic-pcb-assembly-service-11757323-html"
+  },
+  {
+   "text": "Quick Turn Available (as fast as 24 hours)",
+   "src": "electronic-pcb-assembly-services-11757325-html"
+  },
+  {
+   "text": "Up to 500 mm x 500 mm",
+   "src": "electronic-pcb-assembly-services-11757325-html"
+  },
+  {
+   "text": "500 Pieces Per Month",
+   "src": "electronic-pcb-assembly-services-11757325-html"
+  },
+  {
+   "text": "Depending on the complexity and order size, your assembled PCB boards can be ready in as little as 24 hours, with standard service durations ranging from 1 to 4 weeks.",
+   "src": "electronic-pcb-assembly-services-11757325-html"
+  },
+  {
+   "text": "1Hz (default), up to 10Hz",
+   "src": "gps-module-10218032-html"
+  },
+  {
+   "text": "433MHz / 868MHz / 915MHz (choose available variant)",
+   "src": "lora-module-10218031-html"
+  },
+  {
+   "text": "~17 x 16 mm (varies with model)",
+   "src": "lora-module-10218031-html"
+  },
+  {
+   "text": "Up to 610mm x 510mm",
+   "src": "medical-equipment-pcb-assembly-10218029-html"
+  },
+  {
+   "text": "We support assemblies up to 610mm x 510mm, providing the capacity to accommodate complex circuit designs required by large-scale imaging or multi-modality monitoring systems, enhancing device capabilities and integration.",
+   "src": "medical-equipment-pcb-assembly-10218029-html"
+  },
+  {
+   "text": "35 µm (1 oz/ft²)",
+   "src": "modem-plate-pcb-assembly-10218030-html"
+  },
+  {
+   "text": "Yes, it supports voltages of 12-24V DC and currents up to 2A, making it well-suited for robust industrial and commercial modem integration needs.",
+   "src": "modem-plate-pcb-assembly-10218030-html"
+  },
+  {
+   "text": "0-230V AC (adjustable)",
+   "src": "power-controller-pcb-assembly-10218027-html"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "The module is available directly from manufacturers, service providers, and suppliers throughout India. Contact your nearest distributor or reach out for bulk orders for fast, reliable exchange of goods.",
+   "src": "4g-module-10218025-html"
+  },
+  {
+   "text": "- RoHS/Non-RoHS",
+   "src": "display-board-10218034-html"
+  },
+  {
+   "text": "RoHS Compliance",
+   "src": "ev-charger-pcb-assembly-10218033-html"
+  },
+  {
+   "text": "The EV Charger PCB Assembly is RoHS compliant, meaning it is manufactured without hazardous substances, contributing to environmental safety and sustainability.",
+   "src": "ev-charger-pcb-assembly-10218033-html"
+  },
+  {
+   "text": "Q: What is the process for ensuring these PCB assemblies meet RoHS compliance and high-speed requirements?",
+   "src": "medical-equipment-pcb-assembly-10218029-html"
+  },
+  {
+   "text": "RoHS Compliant",
+   "src": "modem-plate-pcb-assembly-10218030-html"
+  },
+  {
+   "text": "The assembly is manufactured to meet RoHS compliance, ensuring that no hazardous substances are used. This makes it safe for environmental handling and aligns with global regulations for electronic products.",
+   "src": "modem-plate-pcb-assembly-10218030-html"
+  },
+  {
+   "text": "Our PCB Assembly Board stands out due to its customizable dimensions, strict electrical testing, RoHS compliance, and support for both surface-mount and through-hole technology, ensuring a flexible and dependable solution for diverse projects.",
+   "src": "pcb-assembly-board-11757324-html"
+  },
+  {
+   "text": "Certifications, Samples, and Global Reach with Express Shipping",
+   "src": "pcb-smt-soldering-service-11757341-html"
+  },
+  {
+   "text": "Sample Policy, Domestic Reach, and Delivery Details",
+   "src": "pcb-soldering-service-11757342-html"
+  },
+  {
+   "text": "Q: How does the RoHS compliance of the PCB benefit users?",
+   "src": "power-controller-pcb-assembly-10218027-html"
+  },
+  {
+   "text": "RoHS compliance ensures the assembly is free from hazardous substances, making it safer for users and environmentally friendly. This commitment to quality and responsibility supports sustainable industrial operations and reduces regulatory concerns.",
+   "src": "power-controller-pcb-assembly-10218027-html"
+  },
+  {
+   "text": "IPC-A-610 Compliant",
+   "src": "single-sided-pcb-assembly-service-11757315-html"
+  },
+  {
+   "text": "Our service provides manufacturers with high-precision assembly, reliable quality compliant with IPC-A-610 standards, and flexible customization options, ensuring optimal performance for electronics, LED lighting, and industrial equipment.",
+   "src": "single-sided-pcb-assembly-service-11757315-html"
+  }
+ ]
+}

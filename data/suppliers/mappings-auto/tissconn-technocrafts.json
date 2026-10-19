@@ -1,0 +1,278 @@
+{
+ "supplier": "tissconn-technocrafts",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 14 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "medical, aerospace, defense, consumer electronics and contract electronics manufacturing."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "RoHS compliant process"
+   ],
+   "evidence": [
+    {
+     "src": "capability-equipment",
+     "quote": "from CEMCO (UK) – one machine for Tin lead and one machine for ROHS compliant Lead free PCBs."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "capability",
+     "quote": "ROW: Layers | 1-10 layers"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-002",
+   "value": 10,
+   "evidence": [
+    {
+     "src": "capability",
+     "quote": "ROW: Layers | 1-10 layers"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-004",
+   "selected": [
+    "FR4 high Tg (170 C or above)"
+   ],
+   "evidence": [
+    {
+     "src": "capability",
+     "quote": "ROW: Materials | FR4 (Tg 135, Tg 180), RT/duroid, Teflon, Aluminum core, CEM3"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Rogers / PTFE high-frequency laminates",
+    "Aluminium metal core PCB (MCPCB)"
+   ],
+   "evidence": [
+    {
+     "src": "capability",
+     "quote": "ROW: Materials | FR4 (Tg 135, Tg 180), RT/duroid, Teflon, Aluminum core, CEM3"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-015",
+   "value": 0.5,
+   "evidence": [
+    {
+     "src": "capability",
+     "quote": "ROW: Laminate Thickness | 0.5 – 3.2 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-016",
+   "value": 3.2,
+   "evidence": [
+    {
+     "src": "capability",
+     "quote": "ROW: Laminate Thickness | 0.5 – 3.2 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-017",
+   "selected": [
+    "3.2 mm"
+   ],
+   "evidence": [
+    {
+     "src": "capability",
+     "quote": "ROW: Laminate Thickness | 0.5 – 3.2 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-020",
+   "selected": [
+    "3 oz"
+   ],
+   "evidence": [
+    {
+     "src": "capability",
+     "quote": "ROW: Base Copper | 17-105 um (1/2-3 oz)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-022",
+   "value": 3.0,
+   "evidence": [
+    {
+     "src": "capability",
+     "quote": "ROW: Base Copper | 17-105 um (1/2-3 oz)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-026",
+   "value": 0.1,
+   "evidence": [
+    {
+     "src": "capability",
+     "quote": "ROW: Line/space | 0.10/0.10mm (4 mil)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-027",
+   "value": 0.1,
+   "evidence": [
+    {
+     "src": "capability",
+     "quote": "ROW: Line/space | 0.10/0.10mm (4 mil)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-034",
+   "value": 0.2,
+   "evidence": [
+    {
+     "src": "capability",
+     "quote": "ROW: Min drilled hole | 0.20 mm (8 mil)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-037",
+   "value": 0.1,
+   "evidence": [
+    {
+     "src": "capability",
+     "quote": "ROW: Min Annular Ring | 0.10 mm (4 mil)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "HASL / leaded",
+    "HASL / lead-free",
+    "ENIG (immersion gold)",
+    "Hard gold (edge connectors)"
+   ],
+   "evidence": [
+    {
+     "src": "capability-equipment",
+     "quote": "Hot Air Leveling machines from CEMCO (UK) – one machine for Tin lead and one"
+    },
+    {
+     "src": "home",
+     "quote": "for RoHS compliant boards, Electrolytic Gold over Nickel plating, ENIG, peelable solder mask, etc."
+    },
+    {
+     "src": "home",
+     "quote": "to meet your specialized requirements for RoHS compliant boards, Electrolytic Gold over Nickel plating, ENIG, peelable solder mask, etc."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-082",
+   "selected": [
+    "V-score (V-cut) offered"
+   ],
+   "evidence": [
+    {
+     "src": "capability-equipment",
+     "quote": "V-Groove (scoring) from Telmec (Italy) to allow assembly with large panels"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-090",
+   "selected": [
+    "100% electrical test (flying probe or fixture)"
+   ],
+   "evidence": [
+    {
+     "src": "capability-equipment",
+     "quote": "Flying Probe Tester from Microcraft (Japan) to test prototype and low volume"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-001",
+   "selected": [
+    "Flying probe electrical test"
+   ],
+   "evidence": [
+    {
+     "src": "capability-equipment",
+     "quote": "Flying Probe Tester from Microcraft (Japan) to test prototype and low volume"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Automated optical inspection (AOI)"
+   ],
+   "evidence": [
+    {
+     "src": "capability-equipment",
+     "quote": "Automated Optical Inspection (AOI) from Orbotech (Israel) to inspect inner layer"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

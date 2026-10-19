@@ -1,0 +1,87 @@
+{
+ "supplier": "nextwave",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 5 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "IC Suppliers, PCB Suppliers, PCB Designing, PCB Fabrication, PCB Assembly, PCB Prototyping, PCB Testing, Troubleshooting"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "Through-hole (THT) assembly",
+    "Mixed SMT + THT"
+   ],
+   "evidence": [
+    {
+     "src": "our-specialization",
+     "quote": "We offer customized Electronics SMT & THT PCB Assembly solutions."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "our-specialization",
+     "quote": "in supplying high precision customized PCB fabrication ranging from single-sided PCB fabrication to 22 layers."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-002",
+   "value": 22,
+   "evidence": [
+    {
+     "src": "our-specialization",
+     "quote": "customized PCB fabrication ranging from single-sided PCB fabrication to 22 layers."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-017",
+   "selected": [
+    "1.6 mm"
+   ],
+   "evidence": [
+    {
+     "src": "brands-we-cater",
+     "quote": "(1.6 mm Thickness, upto 100mm*100mm, 35um, HASL, 2L)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "HASL / leaded",
+    "HASL / lead-free"
+   ],
+   "evidence": [
+    {
+     "src": "brands-we-cater",
+     "quote": "(1.6 mm Thickness, upto 100mm*100mm, 35um, HASL, 2L)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

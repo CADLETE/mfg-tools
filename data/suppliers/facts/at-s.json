@@ -1,0 +1,834 @@
+{
+ "rows": [
+  {
+   "label": "Language:",
+   "value": "English",
+   "src": "en-ir-news-ats-and-marvell-technology-expand-collaboration-to-support-",
+   "line": "ROW: Language: | English"
+  },
+  {
+   "label": "Company:",
+   "value": "AT&S Austria Technologie & Systemtechnik AG",
+   "src": "en-ir-news-ats-and-marvell-technology-expand-collaboration-to-support-",
+   "line": "ROW: Company: | AT&S Austria Technologie & Systemtechnik AG"
+  },
+  {
+   "label": "Phone:",
+   "value": "+43 (1) 3842200-0",
+   "src": "en-ir-news-ats-and-marvell-technology-expand-collaboration-to-support-",
+   "line": "ROW: Phone: | +43 (1) 3842200-0"
+  },
+  {
+   "label": "Internet:",
+   "value": "www.ats.net",
+   "src": "en-ir-news-ats-and-marvell-technology-expand-collaboration-to-support-",
+   "line": "ROW: Internet: | www.ats.net"
+  },
+  {
+   "label": "WKN:",
+   "value": "922230",
+   "src": "en-ir-news-ats-and-marvell-technology-expand-collaboration-to-support-",
+   "line": "ROW: WKN: | 922230"
+  },
+  {
+   "label": "Indices:",
+   "value": "ATX",
+   "src": "en-ir-news-ats-and-marvell-technology-expand-collaboration-to-support-",
+   "line": "ROW: Indices: | ATX"
+  },
+  {
+   "label": "Listed:",
+   "value": "Regulated Unofficial Market in Dusseldorf, Frankfurt, Hamburg, Hanover, Stuttgart, Tradegate BSX; Vienna Stock Exchange (Official Market)",
+   "src": "en-ir-news-ats-and-marvell-technology-expand-collaboration-to-support-",
+   "line": "ROW: Listed: | Regulated Unofficial Market in Dusseldorf, Frankfurt, Hamburg, Hanover, Stuttgart, Tradegate BSX; Vienna Stock Exchange (Official Market)"
+  },
+  {
+   "label": "LEI Code:",
+   "value": "529900EVOKN4LCCD9321",
+   "src": "en-ir-news-ats-and-marvell-technology-expand-collaboration-to-support-",
+   "line": "ROW: LEI Code: | 529900EVOKN4LCCD9321"
+  },
+  {
+   "label": "EQS News ID:",
+   "value": "2402726",
+   "src": "en-ir-news-ats-and-marvell-technology-expand-collaboration-to-support-",
+   "line": "ROW: EQS News ID: | 2402726"
+  },
+  {
+   "label": "End of News",
+   "value": "EQS News Service",
+   "src": "en-ir-news-ats-and-marvell-technology-expand-collaboration-to-support-",
+   "line": "ROW: End of News | EQS News Service"
+  },
+  {
+   "label": "He offers this advice",
+   "value": "“The world is complex, and no one can be an expert in everything. Don’t let pride stand in your way – seek and accept help when needed.”",
+   "src": "en-patrick-lenhardt-when-down-to-earth-roots-meet-global-technology",
+   "line": "He offers this advice: “The world is complex, and no one can be an expert in everything. Don’t let pride stand in your way – seek and accept help when needed.”"
+  },
+  {
+   "label": "Product Characteristics",
+   "value": "Specifications",
+   "src": "en-products-flexible-and-rigid-flex-printed-circuit-boards-2",
+   "line": "ROW: Product Characteristics | Specifications"
+  },
+  {
+   "label": "Layer Count",
+   "value": "Single sided to 2 layers",
+   "src": "en-products-flexible-and-rigid-flex-printed-circuit-boards-2",
+   "line": "ROW: Layer Count | Single sided to 2 layers"
+  },
+  {
+   "label": "PCB Thickness",
+   "value": "70 – 2400 µm",
+   "src": "en-products-flexible-and-rigid-flex-printed-circuit-boards-2",
+   "line": "ROW: PCB Thickness | 70 – 2400 µm"
+  },
+  {
+   "label": "Copper Plating Holes",
+   "value": "standard 20 µm",
+   "src": "en-products-flexible-and-rigid-flex-printed-circuit-boards-2",
+   "line": "ROW: Copper Plating Holes | standard 20 µm"
+  },
+  {
+   "label": "Min. Line/Spacing",
+   "value": "75/75 µm",
+   "src": "en-products-flexible-and-rigid-flex-printed-circuit-boards-2",
+   "line": "ROW: Min. Line/Spacing | 75/75 µm"
+  },
+  {
+   "label": "Smallest Drill",
+   "value": "0.15 mm",
+   "src": "en-products-flexible-and-rigid-flex-printed-circuit-boards-2",
+   "line": "ROW: Smallest Drill | 0.15 mm"
+  },
+  {
+   "label": "Layer Count",
+   "value": "up to 6 layers in flex region",
+   "src": "en-products-flexible-and-rigid-flex-printed-circuit-boards-2",
+   "line": "ROW: Layer Count | up to 6 layers in flex region"
+  },
+  {
+   "label": "PCB Thickness",
+   "value": "up to 2.40 mm total thickness",
+   "src": "en-products-flexible-and-rigid-flex-printed-circuit-boards-2",
+   "line": "ROW: PCB Thickness | up to 2.40 mm total thickness"
+  },
+  {
+   "label": "Min. Line/Spacing",
+   "value": "50/50 µm",
+   "src": "en-products-flexible-and-rigid-flex-printed-circuit-boards-2",
+   "line": "ROW: Min. Line/Spacing | 50/50 µm"
+  },
+  {
+   "label": "Layer Count",
+   "value": "2 layers to 10 layers",
+   "src": "en-products-flexible-and-rigid-flex-printed-circuit-boards-2",
+   "line": "ROW: Layer Count | 2 layers to 10 layers"
+  },
+  {
+   "label": "Build-up Layers (subtractive/mSAP)",
+   "value": "2 to 16 layers",
+   "src": "en-products-modules-2",
+   "line": "ROW: Build-up Layers (subtractive/mSAP) | 2 to 16 layers"
+  },
+  {
+   "label": "Build-up Layers (coreless)",
+   "value": "2 to 15 layers",
+   "src": "en-products-modules-2",
+   "line": "ROW: Build-up Layers (coreless) | 2 to 15 layers"
+  },
+  {
+   "label": "Total Board Thickness",
+   "value": "minimum 100 µm",
+   "src": "en-products-modules-2",
+   "line": "ROW: Total Board Thickness | minimum 100 µm"
+  },
+  {
+   "label": "Min. Line/Space (subtractive)",
+   "value": "35/35 µm",
+   "src": "en-products-modules-2",
+   "line": "ROW: Min. Line/Space (subtractive) | 35/35 µm"
+  },
+  {
+   "label": "Min. Line/Space (MSAP)",
+   "value": "15/15 µm",
+   "src": "en-products-modules-2",
+   "line": "ROW: Min. Line/Space (MSAP) | 15/15 µm"
+  },
+  {
+   "label": "Product features",
+   "value": "Technical data",
+   "src": "en-products-optical-transceiver-2",
+   "line": "ROW: Product features | Technical data"
+  },
+  {
+   "label": "Data rates",
+   "value": "400G to 1.6T (roadmap beyond)",
+   "src": "en-products-optical-transceiver-2",
+   "line": "ROW: Data rates | 400G to 1.6T (roadmap beyond)"
+  },
+  {
+   "label": "Line width/spacing",
+   "value": "down to 18/22 µm (mSAP)",
+   "src": "en-products-optical-transceiver-2",
+   "line": "ROW: Line width/spacing | down to 18/22 µm (mSAP)"
+  },
+  {
+   "label": "Integration",
+   "value": "advanced HDI, 2.5D®, and SiP capabilities",
+   "src": "en-products-optical-transceiver-2",
+   "line": "ROW: Integration | advanced HDI, 2.5D®, and SiP capabilities"
+  },
+  {
+   "label": "Thermal solutions",
+   "value": "copper-filled vias, laser trenching",
+   "src": "en-products-optical-transceiver-2",
+   "line": "ROW: Thermal solutions | copper-filled vias, laser trenching"
+  },
+  {
+   "label": "Simulation",
+   "value": "thermal, mechanical, and signal integrity analysis",
+   "src": "en-products-optical-transceiver-2",
+   "line": "ROW: Simulation | thermal, mechanical, and signal integrity analysis"
+  },
+  {
+   "label": "Layer Count",
+   "value": "Aluminium: Single sided Copper: Single sided to 5 layers",
+   "src": "en-products-thermally-enhanced-printed-circuit-boards-2",
+   "line": "ROW: Layer Count | Aluminium: Single sided Copper: Single sided to 5 layers"
+  },
+  {
+   "label": "PCB Thickness",
+   "value": "Aluminium: 1 or 1.6 mm Copper: 1 mm",
+   "src": "en-products-thermally-enhanced-printed-circuit-boards-2",
+   "line": "ROW: PCB Thickness | Aluminium: 1 or 1.6 mm Copper: 1 mm"
+  },
+  {
+   "label": "Thermal Conductivity",
+   "value": "0.4 – 5 W/mK",
+   "src": "en-products-thermally-enhanced-printed-circuit-boards-2",
+   "line": "ROW: Thermal Conductivity | 0.4 – 5 W/mK"
+  },
+  {
+   "label": "Min. Line",
+   "value": "Spacing: 150/150 µm",
+   "src": "en-products-thermally-enhanced-printed-circuit-boards-2",
+   "line": "ROW: Min. Line | Spacing: 150/150 µm"
+  },
+  {
+   "label": "Smallest Drill",
+   "value": "1.50 mm",
+   "src": "en-products-thermally-enhanced-printed-circuit-boards-2",
+   "line": "ROW: Smallest Drill | 1.50 mm"
+  },
+  {
+   "label": "Layer Count",
+   "value": "4 layers and more",
+   "src": "en-products-thermally-enhanced-printed-circuit-boards-2",
+   "line": "ROW: Layer Count | 4 layers and more"
+  },
+  {
+   "label": "Thermal Conductivity of Copper Inlay",
+   "value": "360 – 390 W/mK",
+   "src": "en-products-thermally-enhanced-printed-circuit-boards-2",
+   "line": "ROW: Thermal Conductivity of Copper Inlay | 360 – 390 W/mK"
+  },
+  {
+   "label": "Inlay Thickness",
+   "value": "0.6, 0.8 or 1 mm",
+   "src": "en-products-thermally-enhanced-printed-circuit-boards-2",
+   "line": "ROW: Inlay Thickness | 0.6, 0.8 or 1 mm"
+  },
+  {
+   "label": "Inlay Dimensions",
+   "value": "min. 10 x 10 mm",
+   "src": "en-products-thermally-enhanced-printed-circuit-boards-2",
+   "line": "ROW: Inlay Dimensions | min. 10 x 10 mm"
+  },
+  {
+   "label": "Spacing between Inlays",
+   "value": "min. 6 mm",
+   "src": "en-products-thermally-enhanced-printed-circuit-boards-2",
+   "line": "ROW: Spacing between Inlays | min. 6 mm"
+  },
+  {
+   "label": "Layer count",
+   "value": "4 to 14 layers",
+   "src": "en-technologies-ecp-2",
+   "line": "ROW: Layer count | 4 to 14 layers"
+  },
+  {
+   "label": "Embedded core layer count",
+   "value": "2 or 4 layers",
+   "src": "en-technologies-ecp-2",
+   "line": "ROW: Embedded core layer count | 2 or 4 layers"
+  },
+  {
+   "label": "Copper nominal thickness",
+   "value": "PP: 12 to 35 µm",
+   "src": "en-technologies-ecp-2",
+   "line": "ROW: Copper nominal thickness | PP: 12 to 35 µm"
+  },
+  {
+   "label": "Die to package ratio",
+   "value": "standard max. 50%",
+   "src": "en-technologies-ecp-2",
+   "line": "ROW: Die to package ratio | standard max. 50%"
+  },
+  {
+   "label": "Component thickness",
+   "value": "55 to 500 µm",
+   "src": "en-technologies-ecp-2",
+   "line": "ROW: Component thickness | 55 to 500 µm"
+  },
+  {
+   "label": "Datum",
+   "value": "Institution | Analyst | Kursziel (EUR) | Analyse",
+   "src": "investoren-aktie-coverage-analystenempfehlungen",
+   "line": "ROW: Datum | Institution | Analyst | Kursziel (EUR) | Analyse"
+  },
+  {
+   "label": "Kepler Cheuvreux",
+   "value": "in transition",
+   "src": "investoren-aktie-coverage-analystenempfehlungen",
+   "line": "ROW: - | Kepler Cheuvreux | in transition | - | -"
+  },
+  {
+   "label": "Jefferies",
+   "value": "in transition",
+   "src": "investoren-aktie-coverage-analystenempfehlungen",
+   "line": "ROW: - | Jefferies | in transition | - | -"
+  },
+  {
+   "label": "Geschäftsjahr",
+   "value": "Dividende/Aktie (in EUR)",
+   "src": "investoren-aktie-dividende",
+   "line": "ROW: Geschäftsjahr | Dividende/Aktie (in EUR)"
+  },
+  {
+   "label": "Segment",
+   "value": "Wiener Börse Prime Market",
+   "src": "investoren-aktie",
+   "line": "ROW: Segment | Wiener Börse Prime Market"
+  },
+  {
+   "label": "Index",
+   "value": "ATX, WBI, VÖNIX",
+   "src": "investoren-aktie",
+   "line": "ROW: Index | ATX, WBI, VÖNIX"
+  },
+  {
+   "label": "Stückaktien",
+   "value": "38.850.000",
+   "src": "investoren-aktie",
+   "line": "ROW: Stückaktien | 38.850.000"
+  },
+  {
+   "label": "Symbol",
+   "value": "ATS",
+   "src": "investoren-aktie",
+   "line": "ROW: Symbol | ATS"
+  },
+  {
+   "label": "WP-Kennnummer",
+   "value": "969985",
+   "src": "investoren-aktie",
+   "line": "ROW: WP-Kennnummer | 969985"
+  },
+  {
+   "label": "ThomsonReuters",
+   "value": "ATSV.VI",
+   "src": "investoren-aktie",
+   "line": "ROW: ThomsonReuters | ATSV.VI"
+  },
+  {
+   "label": "Bloomberg",
+   "value": "ATS:AV",
+   "src": "investoren-aktie",
+   "line": "ROW: Bloomberg | ATS:AV"
+  },
+  {
+   "label": "Lead Manager",
+   "value": "Schroder Salamon Smith Barney",
+   "src": "investoren-aktie",
+   "line": "ROW: Lead Manager | Schroder Salamon Smith Barney"
+  },
+  {
+   "label": "Co Lead Manager",
+   "value": "Deutsche Bank, Robertson Stephens",
+   "src": "investoren-aktie",
+   "line": "ROW: Co Lead Manager | Deutsche Bank, Robertson Stephens"
+  },
+  {
+   "label": "Manager",
+   "value": "CA-IB, Raiffeisenlandesbank OÖ",
+   "src": "investoren-aktie",
+   "line": "ROW: Manager | CA-IB, Raiffeisenlandesbank OÖ"
+  },
+  {
+   "label": "Emissionsvolumen",
+   "value": "4.000.000 neue Aktien (3.520.000 Aktien zzgl. Greenshoe von 480.000 Aktien)",
+   "src": "investoren-aktie",
+   "line": "ROW: Emissionsvolumen | 4.000.000 neue Aktien (3.520.000 Aktien zzgl. Greenshoe von 480.000 Aktien)"
+  },
+  {
+   "label": "Rechnerischer Wert",
+   "value": "2,20 Euro",
+   "src": "investoren-aktie",
+   "line": "ROW: Rechnerischer Wert | 2,20 Euro"
+  },
+  {
+   "label": "Emissionspreis",
+   "value": "12,50 Euro (Split angepasst)",
+   "src": "investoren-aktie",
+   "line": "ROW: Emissionspreis | 12,50 Euro (Split angepasst)"
+  },
+  {
+   "label": "Aktiensplit",
+   "value": "10. August 2000 im Verhältnis 1:2",
+   "src": "investoren-aktie",
+   "line": "ROW: Aktiensplit | 10. August 2000 im Verhältnis 1:2"
+  },
+  {
+   "label": "Bookbuildingspanne",
+   "value": "10 - 12,50 Euro (Split angepasst)",
+   "src": "investoren-aktie",
+   "line": "ROW: Bookbuildingspanne | 10 - 12,50 Euro (Split angepasst)"
+  },
+  {
+   "label": "Erstnotiz",
+   "value": "16. Juli 1999",
+   "src": "investoren-aktie",
+   "line": "ROW: Erstnotiz | 16. Juli 1999"
+  },
+  {
+   "label": "Lock-Up",
+   "value": "12 Monate für Altaktionäre",
+   "src": "investoren-aktie",
+   "line": "ROW: Lock-Up | 12 Monate für Altaktionäre"
+  },
+  {
+   "label": "Finanzkennzahlen",
+   "value": "FY 2017/18 | FY 2018/19 | FY 2019/20 | FY 2020/21 | FY 2021/22 | FY 2022/23 | FY 2023/24 | FY 2024/25",
+   "src": "investoren-credit-relations-entwicklung-der-finanzkennzahlen",
+   "line": "ROW: Finanzkennzahlen | FY 2017/18 | FY 2018/19 | FY 2019/20 | FY 2020/21 | FY 2021/22 | FY 2022/23 | FY 2023/24 | FY 2024/25"
+  },
+  {
+   "label": "Leverage",
+   "value": "0,93 | 0,60 | 1,27 | 2,07 | 0,61 | 2,04 | 4,56 | 2,46",
+   "src": "investoren-credit-relations-entwicklung-der-finanzkennzahlen",
+   "line": "ROW: Leverage | 0,93 | 0,60 | 1,27 | 2,07 | 0,61 | 2,04 | 4,56 | 2,46"
+  },
+  {
+   "label": "EK-Quote",
+   "value": "46,5% | 45% | 41% | 33,6% | 33,4% | 27,8% | 20,7% | 23,3%",
+   "src": "investoren-credit-relations-entwicklung-der-finanzkennzahlen",
+   "line": "ROW: EK-Quote | 46,5% | 45% | 41% | 33,6% | 33,4% | 27,8% | 20,7% | 23,3%"
+  },
+  {
+   "label": "in Mio. € (sofern nicht anders angegeben)",
+   "value": "Q1 2026/27 | Q1 2025/26 | Veränderung in %",
+   "src": "investoren-kennzahlen",
+   "line": "ROW: in Mio. € (sofern nicht anders angegeben) | Q1 2026/27 | Q1 2025/26 | Veränderung in %"
+  },
+  {
+   "label": "Umsatzerlöse",
+   "value": "548,7 | 398,9 | 37,5%",
+   "src": "investoren-kennzahlen",
+   "line": "ROW: Umsatzerlöse | 548,7 | 398,9 | 37,5%"
+  },
+  {
+   "label": "EBITDA",
+   "value": "165 | 70,6 | >100 %",
+   "src": "investoren-kennzahlen",
+   "line": "ROW: EBITDA | 165 | 70,6 | >100 %"
+  },
+  {
+   "label": "EBITDA-Marge (in %)",
+   "value": "30,1% | 17,7% | –",
+   "src": "investoren-kennzahlen",
+   "line": "ROW: EBITDA-Marge (in %) | 30,1% | 17,7% | –"
+  },
+  {
+   "label": "EBIT",
+   "value": "73,4 | -16,3 | >100 %",
+   "src": "investoren-kennzahlen",
+   "line": "ROW: EBIT | 73,4 | -16,3 | >100 %"
+  },
+  {
+   "label": "EBIT-Marge (in %)",
+   "value": "13,4% | -4,1% | –",
+   "src": "investoren-kennzahlen",
+   "line": "ROW: EBIT-Marge (in %) | 13,4% | -4,1% | –"
+  },
+  {
+   "label": "Konzernergebnis",
+   "value": "40,8 | -55,9 | >100 %",
+   "src": "investoren-kennzahlen",
+   "line": "ROW: Konzernergebnis | 40,8 | -55,9 | >100 %"
+  },
+  {
+   "label": "ROCE (in %)",
+   "value": "12,0% | -2,0% | –",
+   "src": "investoren-kennzahlen",
+   "line": "ROW: ROCE (in %) | 12,0% | -2,0% | –"
+  },
+  {
+   "label": "Nettoinvestitionen",
+   "value": "-34,8 | -53,6 | 35,1%",
+   "src": "investoren-kennzahlen",
+   "line": "ROW: Nettoinvestitionen | -34,8 | -53,6 | 35,1%"
+  },
+  {
+   "label": "Cashflow aus laufender Geschäftstätigkeit",
+   "value": "39,9 | 184 | -78,3%",
+   "src": "investoren-kennzahlen",
+   "line": "ROW: Cashflow aus laufender Geschäftstätigkeit | 39,9 | 184 | -78,3%"
+  },
+  {
+   "label": "Ergebnis je Aktie (in €)",
+   "value": "0,93 | -1,55 | >100 %",
+   "src": "investoren-kennzahlen",
+   "line": "ROW: Ergebnis je Aktie (in €) | 0,93 | -1,55 | >100 %"
+  },
+  {
+   "label": "Mitarbeiterstand (Anzahl)1",
+   "value": "14.569 | 12.800 | 13,8%",
+   "src": "investoren-kennzahlen",
+   "line": "ROW: Mitarbeiterstand (Anzahl)1 | 14.569 | 12.800 | 13,8%"
+  },
+  {
+   "label": "Sprache:",
+   "value": "Deutsch",
+   "src": "ir-news-ats-kuendigt-vorzeitige-rueckzahlung-der-hybridanleihe-2022-an",
+   "line": "ROW: Sprache: | Deutsch"
+  },
+  {
+   "label": "Unternehmen:",
+   "value": "AT&S Austria Technologie & Systemtechnik AG",
+   "src": "ir-news-ats-kuendigt-vorzeitige-rueckzahlung-der-hybridanleihe-2022-an",
+   "line": "ROW: Unternehmen: | AT&S Austria Technologie & Systemtechnik AG"
+  },
+  {
+   "label": "Telefon:",
+   "value": "+43 (1) 3842200-0",
+   "src": "ir-news-ats-kuendigt-vorzeitige-rueckzahlung-der-hybridanleihe-2022-an",
+   "line": "ROW: Telefon: | +43 (1) 3842200-0"
+  },
+  {
+   "label": "Indizes:",
+   "value": "ATX",
+   "src": "ir-news-ats-kuendigt-vorzeitige-rueckzahlung-der-hybridanleihe-2022-an",
+   "line": "ROW: Indizes: | ATX"
+  },
+  {
+   "label": "Börsen:",
+   "value": "Freiverkehr in Düsseldorf, Frankfurt, Hamburg, Hannover, München, Stuttgart, Tradegate BSX; Wiener Börse (Amtlicher Handel)",
+   "src": "ir-news-ats-kuendigt-vorzeitige-rueckzahlung-der-hybridanleihe-2022-an",
+   "line": "ROW: Börsen: | Freiverkehr in Düsseldorf, Frankfurt, Hamburg, Hannover, München, Stuttgart, Tradegate BSX; Wiener Börse (Amtlicher Handel)"
+  },
+  {
+   "label": "EQS News ID:",
+   "value": "2412220",
+   "src": "ir-news-ats-kuendigt-vorzeitige-rueckzahlung-der-hybridanleihe-2022-an",
+   "line": "ROW: EQS News ID: | 2412220"
+  },
+  {
+   "label": "Ende der Mitteilung",
+   "value": "EQS News-Service",
+   "src": "ir-news-ats-kuendigt-vorzeitige-rueckzahlung-der-hybridanleihe-2022-an",
+   "line": "ROW: Ende der Mitteilung | EQS News-Service"
+  },
+  {
+   "label": "Börsen:",
+   "value": "Freiverkehr in Düsseldorf, Frankfurt, Hamburg, Hannover, Stuttgart, Tradegate BSX; Wiener Börse (Amtlicher Handel)",
+   "src": "ir-news-ats-und-marvell-technology-bauen-zusammenarbeit-bei-ki-infrast",
+   "line": "ROW: Börsen: | Freiverkehr in Düsseldorf, Frankfurt, Hamburg, Hannover, Stuttgart, Tradegate BSX; Wiener Börse (Amtlicher Handel)"
+  },
+  {
+   "label": "Prozentanteile der Stimmrechte, die zu Aktien gehören (7.A)",
+   "value": "Prozentanteile der Stimmrechte, die die Finanz-/sonstigen Instrumente repräsentieren (7.B.1 + 7.B.2) | Summe von 7.A + 7.B in % | Gesamtzahl der Stimmrechte des Emittenten",
+   "src": "ir-news-veroeffentlichung-gemaess-c2-a7-135-abs-2-boerseg-mit-dem-ziel-2",
+   "line": "ROW: | Prozentanteile der Stimmrechte, die zu Aktien gehören (7.A) | Prozentanteile der Stimmrechte, die die Finanz-/sonstigen Instrumente repräsentieren (7.B.1 + 7.B.2) | Summe von 7.A + 7.B in % | Gesamtzahl der Stimmrechte des Emittenten"
+  },
+  {
+   "label": "Situation in der vorherigen Meldung (sofern anwendbar)",
+   "value": "2,84 % | 1,17 % | 4,01 %",
+   "src": "ir-news-veroeffentlichung-gemaess-c2-a7-135-abs-2-boerseg-mit-dem-ziel-2",
+   "line": "ROW: Situation in der vorherigen Meldung (sofern anwendbar) | 2,84 % | 1,17 % | 4,01 % |"
+  },
+  {
+   "label": "ISIN der Aktien",
+   "value": "Anzahl der Stimmrechte | Prozentanteil der Stimmrechte",
+   "src": "ir-news-veroeffentlichung-gemaess-c2-a7-135-abs-2-boerseg-mit-dem-ziel-2",
+   "line": "ROW: ISIN der Aktien | Anzahl der Stimmrechte | Prozentanteil der Stimmrechte"
+  },
+  {
+   "label": "Direkt (§ 130 BörseG 2018)",
+   "value": "Indirekt (§ 133 BörseG 2018) | Direkt (§ 130 BörseG 2018) | Indirekt (§ 133 BörseG 2018)",
+   "src": "ir-news-veroeffentlichung-gemaess-c2-a7-135-abs-2-boerseg-mit-dem-ziel-2",
+   "line": "ROW: Direkt (§ 130 BörseG 2018) | Indirekt (§ 133 BörseG 2018) | Direkt (§ 130 BörseG 2018) | Indirekt (§ 133 BörseG 2018)"
+  },
+  {
+   "label": "AT0000969985",
+   "value": "1 123 299 | 2,89 %",
+   "src": "ir-news-veroeffentlichung-gemaess-c2-a7-135-abs-2-boerseg-mit-dem-ziel-2",
+   "line": "ROW: AT0000969985 | | 1 123 299 | | 2,89 %"
+  },
+  {
+   "label": "Subsumme A",
+   "value": "1 123 299 | 2,89 %",
+   "src": "ir-news-veroeffentlichung-gemaess-c2-a7-135-abs-2-boerseg-mit-dem-ziel-2",
+   "line": "ROW: Subsumme A | 1 123 299 | 2,89 %"
+  },
+  {
+   "label": "Art des Instruments",
+   "value": "Verfalldatum | Ausübungsfrist | Anzahl der Stimmrechte die erworben werden können | Prozentanteil der Stimmrechte",
+   "src": "ir-news-veroeffentlichung-gemaess-c2-a7-135-abs-2-boerseg-mit-dem-ziel-2",
+   "line": "ROW: Art des Instruments | Verfalldatum | Ausübungsfrist | Anzahl der Stimmrechte die erworben werden können | Prozentanteil der Stimmrechte"
+  },
+  {
+   "label": "Art des Instruments",
+   "value": "Verfalldatum | Ausübungsfrist | Physisches oder Cash Settlement | Anzahl der Stimmrechte | Prozentanteil der Stimmrechte",
+   "src": "ir-news-veroeffentlichung-gemaess-c2-a7-135-abs-2-boerseg-mit-dem-ziel-2",
+   "line": "ROW: Art des Instruments | Verfalldatum | Ausübungsfrist | Physisches oder Cash Settlement | Anzahl der Stimmrechte | Prozentanteil der Stimmrechte"
+  },
+  {
+   "label": "CFD",
+   "value": "n/a | n/a | Cash | 418 090 | 1,08 %",
+   "src": "ir-news-veroeffentlichung-gemaess-c2-a7-135-abs-2-boerseg-mit-dem-ziel-2",
+   "line": "ROW: CFD | n/a | n/a | Cash | 418 090 | 1,08 %"
+  },
+  {
+   "label": "SUBTOTAL B.2",
+   "value": "418 090 | 1,08 %",
+   "src": "ir-news-veroeffentlichung-gemaess-c2-a7-135-abs-2-boerseg-mit-dem-ziel-2",
+   "line": "ROW: | | | SUBTOTAL B.2 | 418 090 | 1,08 %"
+  },
+  {
+   "label": "Ziffer",
+   "value": "Name | Direkt kontrolliert durch Ziffer | Direkt gehaltene Stimmrechte in Aktien (%) | Direkt gehaltene Finanz-/sonstige Instrumente (%) | Total von beiden (%)",
+   "src": "ir-news-veroeffentlichung-gemaess-c2-a7-135-abs-2-boerseg-mit-dem-ziel-2",
+   "line": "ROW: Ziffer | Name | Direkt kontrolliert durch Ziffer | Direkt gehaltene Stimmrechte in Aktien (%) | Direkt gehaltene Finanz-/sonstige Instrumente (%) | Total von beiden (%)"
+  },
+  {
+   "label": "Situation in der vorherigen Meldung (sofern anwendbar)",
+   "value": "2,82 % | 1,13 % | 3,94 %",
+   "src": "ir-news-veroeffentlichung-gemaess-c2-a7-135-abs-2-boerseg-mit-dem-ziel",
+   "line": "ROW: Situation in der vorherigen Meldung (sofern anwendbar) | 2,82 % | 1,13 % | 3,94 % |"
+  },
+  {
+   "label": "AT0000969985",
+   "value": "1 103 059 | 2,84 %",
+   "src": "ir-news-veroeffentlichung-gemaess-c2-a7-135-abs-2-boerseg-mit-dem-ziel",
+   "line": "ROW: AT0000969985 | | 1 103 059 | | 2,84 %"
+  },
+  {
+   "label": "Subsumme A",
+   "value": "1 103 059 | 2,84 %",
+   "src": "ir-news-veroeffentlichung-gemaess-c2-a7-135-abs-2-boerseg-mit-dem-ziel",
+   "line": "ROW: Subsumme A | 1 103 059 | 2,84 %"
+  },
+  {
+   "label": "Securities Lent",
+   "value": "n/a | n/a | 11 175 | 0,03 %",
+   "src": "ir-news-veroeffentlichung-gemaess-c2-a7-135-abs-2-boerseg-mit-dem-ziel",
+   "line": "ROW: Securities Lent | n/a | n/a | 11 175 | 0,03 %"
+  },
+  {
+   "label": "SUBTOTAL B.1",
+   "value": "11 175 | 0,03 %",
+   "src": "ir-news-veroeffentlichung-gemaess-c2-a7-135-abs-2-boerseg-mit-dem-ziel",
+   "line": "ROW: | | SUBTOTAL B.1 | 11 175 | 0,03 %"
+  },
+  {
+   "label": "CFD",
+   "value": "n/a | n/a | Cash | 442 657 | 1,14 %",
+   "src": "ir-news-veroeffentlichung-gemaess-c2-a7-135-abs-2-boerseg-mit-dem-ziel",
+   "line": "ROW: CFD | n/a | n/a | Cash | 442 657 | 1,14 %"
+  },
+  {
+   "label": "SUBTOTAL B.2",
+   "value": "442 657 | 1,14 %",
+   "src": "ir-news-veroeffentlichung-gemaess-c2-a7-135-abs-2-boerseg-mit-dem-ziel",
+   "line": "ROW: | | | SUBTOTAL B.2 | 442 657 | 1,14 %"
+  },
+  {
+   "label": "China 54,9 %",
+   "value": "Österreich 16,9 %",
+   "src": "karriere",
+   "line": "ROW: China 54,9 % | Österreich 16,9 %"
+  },
+  {
+   "label": "Indien 7,4 %",
+   "value": "Malaysia 20,1 %",
+   "src": "karriere",
+   "line": "ROW: Indien 7,4 % | Malaysia 20,1 %"
+  },
+  {
+   "label": "Produkteigenschaften",
+   "value": "Technische Daten",
+   "src": "produkte-optical-transceiver",
+   "line": "ROW: Produkteigenschaften | Technische Daten"
+  },
+  {
+   "label": "Datenraten",
+   "value": "400G bis 1,6T, Roadmap darüber hinaus",
+   "src": "produkte-optical-transceiver",
+   "line": "ROW: Datenraten | 400G bis 1,6T, Roadmap darüber hinaus"
+  },
+  {
+   "label": "Leiterbahnbreite/-abstand",
+   "value": "bis 18/22 µm, mSAP",
+   "src": "produkte-optical-transceiver",
+   "line": "ROW: Leiterbahnbreite/-abstand | bis 18/22 µm, mSAP"
+  },
+  {
+   "label": "Integration",
+   "value": "hochentwickelte HDI-, 2.5D®- und SiP-Fähigkeiten",
+   "src": "produkte-optical-transceiver",
+   "line": "ROW: Integration | hochentwickelte HDI-, 2.5D®- und SiP-Fähigkeiten"
+  },
+  {
+   "label": "Thermische Lösungen",
+   "value": "kupfergefüllte Vias, Laser-Trenching",
+   "src": "produkte-optical-transceiver",
+   "line": "ROW: Thermische Lösungen | kupfergefüllte Vias, Laser-Trenching"
+  },
+  {
+   "label": "Simulation",
+   "value": "thermische, mechanische und Signalintegritätsanalyse",
+   "src": "produkte-optical-transceiver",
+   "line": "ROW: Simulation | thermische, mechanische und Signalintegritätsanalyse"
+  }
+ ],
+ "statements": [
+  {
+   "text": "drohne_hochzeit_16x9",
+   "src": "en-ats-supplies-nervous-systems-for-high-tech-drones"
+  },
+  {
+   "text": ", AT&S achieves ultra-fine line widths down to 18 µm, enabling dense routing and improved signal integrity.",
+   "src": "en-products-optical-transceiver-2"
+  },
+  {
+   "text": "Air-filled Cavity Backed 28GHz Antenna Array Implemented by 2.5D PCB Process and Network Analysis",
+   "src": "en-technologies-2-5d-technologie-2"
+  },
+  {
+   "text": "Entwicklung der Integration von RF-Komponenten für 77 GhZ & 144 GhZ Automotive Radar.",
+   "src": "innovation"
+  },
+  {
+   "text": "erreicht AT&S ultrafeine Leiterbahnbreiten bis zu 18 µm und ermöglicht damit eine dichte Verdrahtung sowie verbesserte Signalintegrität.",
+   "src": "produkte-optical-transceiver"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "All AT&S plants are ISO 9001:2015 certified.",
+   "src": "en-company-certifications-2"
+  },
+  {
+   "text": "ISO 9001:2015",
+   "src": "en-company-certifications-2"
+  },
+  {
+   "text": "IATF 16949:2016",
+   "src": "en-company-certifications-2"
+  },
+  {
+   "text": "ISO 13485:2016",
+   "src": "en-company-certifications-2"
+  },
+  {
+   "text": "EN ISO 13485:2016",
+   "src": "en-company-certifications-2"
+  },
+  {
+   "text": "NADCAP-Accreditation",
+   "src": "en-company-certifications-2"
+  },
+  {
+   "text": "NADCAP Accreditation",
+   "src": "en-company-certifications-2"
+  },
+  {
+   "text": "UL Underwrites Laboratories",
+   "src": "en-company-certifications-2"
+  },
+  {
+   "text": "All AT&S plants are ISO 14001:2015 and ISO 45001:2018 certified.",
+   "src": "en-company-certifications-2"
+  },
+  {
+   "text": "ISO 14001:2015",
+   "src": "en-company-certifications-2"
+  },
+  {
+   "text": "ISO 45001:2018",
+   "src": "en-company-certifications-2"
+  },
+  {
+   "text": "ISO 50001:2018",
+   "src": "en-company-certifications-2"
+  },
+  {
+   "text": "EN ISO 50001:2018",
+   "src": "en-company-certifications-2"
+  },
+  {
+   "text": "AT&S relies on a number of internationally recognised aerospace certifications to ensure compliance with the highest quality standards. It is ISO EN-9100-certified and has NADCAP accreditation, amongst others.",
+   "src": "en-solutions-aerospace-aviation-2"
+  },
+  {
+   "text": "Download our onepager to find out how AT&S tackles the toughest challenges of PCBs for aerospace applications, with recognized ISO EN-9100 and NADCAP production sites in Austria.",
+   "src": "en-solutions-aerospace-aviation-2"
+  },
+  {
+   "text": "Horizon Europe – Packaging of Ultra-Dynamic Photonic Switches and Transceivers (PUNCH)",
+   "src": "innovation"
+  },
+  {
+   "text": "Packaging neuartiger Ultra-dyNamiC pHotonic-Switches und Transceiver (PUNCH) für die Integration in 5G-Funkzugangsnetze und Subsysteme für Rechenzentren.",
+   "src": "innovation"
+  },
+  {
+   "text": "Einberufung und Tagesordnung (xml für ISO 20022 SWIFT)",
+   "src": "investoren-hauptversammlung"
+  },
+  {
+   "text": "Beschreibung ISO 20022 SWIFT Nachrichten",
+   "src": "investoren-hauptversammlung"
+  },
+  {
+   "text": "Gesundheits-, Sicherheits- und Umweltschutz sowie Qualitätsstandards (z.B. ISO14001, ISO900x, IATF 16949) und unseres Code of Conduct",
+   "src": "lieferanten"
+  },
+  {
+   "text": "REACH Information Letter",
+   "src": "nachhaltigkeit"
+  },
+  {
+   "text": "Um die Einhaltung höchster Qualitätsstandards zu gewährleisten, setzt AT&S auf eine Reihe international anerkannter Luft- und Raumfahrtzertifizierungen. AT&S ist unter anderem nach ISO EN-9100 zertifiziert und besitzt die NADCAP-Akkreditierung.",
+   "src": "solutions-aerospace-aviation-2"
+  },
+  {
+   "text": "Laden Sie unseren Onepager herunter und entdecken Sie, wie AT&S mit anerkannten ISO EN-9100- und NADCAP-Produktionsstandorten in Österreich die härtesten Herausforderungen bei Leiterplatten für die Luft- und Raumfahrt meistert.",
+   "src": "solutions-aerospace-aviation-2"
+  },
+  {
+   "text": "Alle AT&S Werke sind nach ISO 9001:2015 zertifiziert.",
+   "src": "unternehmen-zertifikate"
+  },
+  {
+   "text": "NADCAP-Akkreditierung",
+   "src": "unternehmen-zertifikate"
+  },
+  {
+   "text": "Alle AT&S Werke sind nach ISO 14001:2015 und ISO 45001:2018 zertifiziert.",
+   "src": "unternehmen-zertifikate"
+  }
+ ]
+}

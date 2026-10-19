@@ -1,0 +1,516 @@
+{
+ "supplier": "jabil-circuit",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 257 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "about-us-global-locations-asia-html",
+     "quote": "Wuxi (EMS)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "Through-hole (THT) assembly",
+    "Hand soldering / manual wire soldering"
+   ],
+   "evidence": [
+    {
+     "src": "about-us-jabil-history-html",
+     "quote": "After investing in newly developed surface-mount technology (SMT), Jabil begins highly automated"
+    },
+    {
+     "src": "capability-electronics-html",
+     "quote": "Through-hole technology using automated axial and radial insertion equipment"
+    },
+    {
+     "src": "industries-consumer-packaging-packaging-capabilities-html",
+     "quote": "encompassing continuous motion systems, linear index systems, and manual assembly where applicable."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-016",
+   "selected": [
+    "PoP (package on package) / CSP / WLCSP"
+   ],
+   "evidence": [
+    {
+     "src": "supplier-indirect-supplier-enablement-html",
+     "quote": "Jabil is excited to offer the Coupa Supplier Portal (CSP) as a free tool for suppliers to easily do business with Jabil."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-025",
+   "selected": [
+    "Tray / tube / loose part handling"
+   ],
+   "evidence": [
+    {
+     "src": "capability-automation-robotic-systems-integration-html",
+     "quote": "Example: Tray loader & unloader for automotive component"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-029",
+   "selected": [
+    "Lead-free process (SAC305 or similar)"
+   ],
+   "evidence": [
+    {
+     "src": "capability-electronics-html",
+     "quote": "Traditional tin/lead solder or lead-free solder, with strict controls preventing cross-contamination"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-031",
+   "selected": [
+    "ESD-controlled production area"
+   ],
+   "evidence": [
+    {
+     "src": "capability-electronics-html",
+     "quote": "Electrostatic Discharge (ESD) Test"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "Conformal coating",
+    "Potting / encapsulation",
+    "Glue / adhesive dispensing",
+    "BGA rework and reballing",
+    "Serial number / label marking",
+    "Box build / enclosure and cable harness integration"
+   ],
+   "evidence": [
+    {
+     "src": "capability-electronics-html",
+     "quote": "Conformal coatings, including UV cure, acrylic, urethane, and parylene"
+    },
+    {
+     "src": "industries-healthcare-diagnostics-html",
+     "quote": "Explore Reagent Spotting 〉"
+    },
+    {
+     "src": "capability-automation-inspection-test-html",
+     "quote": "to 10µm, to 1µm, and nano positioning, and maintain position during adhesive dispensing and UV cure; all at a rate of 60 uph."
+    },
+    {
+     "src": "industries-defense-and-aerospace-defense-html",
+     "quote": "Our in-house reballing and refinishing capabilities provide full supply chain control,"
+    },
+    {
+     "src": "capability-automation-robotic-systems-integration-html",
+     "quote": "Label Placement"
+    },
+    {
+     "src": "capability-electronics-html",
+     "quote": "Box Build Assembly and System Integration"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-035",
+   "selected": [
+    "Cable and wire harness assembly"
+   ],
+   "evidence": [
+    {
+     "src": "industries-defense-and-aerospace-commercial-air-html",
+     "quote": "High-quality manufacturing, including complex PCBA, cable assemblies, and conformal coatings."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-004",
+   "value": 2021,
+   "evidence": [
+    {
+     "src": "about-us-senior-leadership-html",
+     "quote": "of XOS, Inc., a manufacturer of electric commercial vehicles, since 2021."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "ISO 9001",
+    "IATF 16949 (automotive)",
+    "ISO 13485 (medical)",
+    "AS9100 (aerospace)",
+    "UL certified PCB (UL file number in Notes)",
+    "ISO 14001 (environment)",
+    "RoHS compliant process",
+    "REACH compliant"
+   ],
+   "evidence": [
+    {
+     "src": "industries-defense-and-aerospace-commercial-air-evtol-html",
+     "quote": "ISO 9001:2015 Certified (TUV)"
+    },
+    {
+     "src": "industries-automotive-and-transportation-automotive-electronics-html",
+     "quote": "optimization, and automated, high-volume assembly in IATF and VDA-certified facilities."
+    },
+    {
+     "src": "industries-healthcare-html",
+     "quote": "ISO 13485"
+    },
+    {
+     "src": "industries-defense-and-aerospace-commercial-air-evtol-html",
+     "quote": "capabilities, AS9100 certified sites, and aerospace expertise, we enable companies to get"
+    },
+    {
+     "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed",
+     "quote": "| 6.11.1.2 Manufacturer’s UL registered marking, as specified in the UL Recognized Component"
+    },
+    {
+     "src": "industries-healthcare-orthopedics-html",
+     "quote": "ISO 14001"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Rogers / PTFE high-frequency laminates",
+    "Aluminium metal core PCB (MCPCB)",
+    "Rigid-flex PCB"
+   ],
+   "evidence": [
+    {
+     "src": "industries-healthcare-medical-devices-catheter-html",
+     "quote": "Automated PTFE Liner Stretcher"
+    },
+    {
+     "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed",
+     "quote": "| IPC-4204 Flexible Metal-clad Dielectrics for Use in Fabrication of Flexible Printed Circuitry"
+    },
+    {
+     "src": "capability-electronics-html",
+     "quote": "substrates, including high-current, ultra-thin, flexible, rigid and rigid-flex, printed electronics, cavity placement, and high-density PCBAs of"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-024",
+   "selected": [
+    "Controlled impedance",
+    "Gold fingers",
+    "Gold finger bevelling",
+    "Press-fit holes"
+   ],
+   "evidence": [
+    {
+     "src": "capability-electronics-html",
+     "quote": "Impedance Test"
+    },
+    {
+     "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed",
+     "quote": "| 6.8.5.2 OSP-coated PCBs with gold finger connectors shall have all OSP residues removed"
+    },
+    {
+     "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed",
+     "quote": "The bevel"
+    },
+    {
+     "src": "capability-electronics-html",
+     "quote": "Press-fit components using manual and pneumatic presses"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "HASL / lead-free",
+    "ENIG (immersion gold)",
+    "OSP",
+    "Immersion silver",
+    "Hard gold (edge connectors)"
+   ],
+   "evidence": [
+    {
+     "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed",
+     "quote": "| 6.8.2.4 Lead free HASL shall meet the requirements RoHS if specified."
+    },
+    {
+     "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed",
+     "quote": "| specifications, contact fingers and immersion gold plating shall be gold plated per IPC-6012."
+    },
+    {
+     "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed",
+     "quote": "| 6.8.5 | Organic Solderability Preservative (OSP)"
+    },
+    {
+     "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed",
+     "quote": "| sulfur-bearing compounds and therefore forbidden for use on immersion silver boards."
+    },
+    {
+     "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed",
+     "quote": "| 6.8.5.2 OSP-coated PCBs with gold finger connectors shall have all OSP residues removed"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-082",
+   "selected": [
+    "V-score (V-cut) offered",
+    "Break-away rails offered"
+   ],
+   "evidence": [
+    {
+     "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed",
+     "quote": "| 6.12.3.3 Unless specified in fabrication drawing, the V-scoring angle and tolerance shall be 30"
+    },
+    {
+     "src": "industries-consumer-packaging-packaging-solutions-html",
+     "quote": "Jabil simplifies tamper-proofing with an external tamper-evidence break-away band."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-090",
+   "selected": [
+    "100% electrical test (flying probe or fixture)",
+    "Microsection report on request",
+    "Ionic contamination (cleanliness) testing",
+    "Solderability testing",
+    "UL 94V-0 flame rating"
+   ],
+   "evidence": [
+    {
+     "src": "capability-electronics-html",
+     "quote": "Flying Probe Test"
+    },
+    {
+     "src": "industries-semiconductor-equipment-wafer-fabrication-equipment-html",
+     "quote": "forward may be complex, but you can rely on Jabil’s proven cross section of capabilities to design and realize products operating at the"
+    },
+    {
+     "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed",
+     "quote": "| 6.18.2 PCBs shall have a maximum ionic contamination of 6.0 micro grams NaCl equivalent per square"
+    },
+    {
+     "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed",
+     "quote": "| J-STD-003 Solderability Tests for Printed Boards"
+    },
+    {
+     "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed",
+     "quote": "Boards – The base material for single sided printed circuit with UL- 94V-0 flame"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-096",
+   "selected": [
+    "IPC-6012 Class 2",
+    "IPC-A-600 Class 2",
+    "IATF 16949",
+    "ISO 13485"
+   ],
+   "evidence": [
+    {
+     "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed",
+     "quote": "| and follow the latest revision of IPC-6012 & IPC A- 600 specifications, Class II unless otherwise"
+    },
+    {
+     "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed",
+     "quote": "| contacts shall be fabricated in accordance with IPC-A-600, Class 2, Section 2.7.1."
+    },
+    {
+     "src": "industries-automotive-and-transportation-automotive-electronics-html",
+     "quote": "optimization, and automated, high-volume assembly in IATF and VDA-certified facilities."
+    },
+    {
+     "src": "industries-healthcare-html",
+     "quote": "ISO 13485"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-001",
+   "selected": [
+    "Flying probe electrical test",
+    "Fixture / bed-of-nails electrical test",
+    "Microsection analysis",
+    "Ionic contamination test"
+   ],
+   "evidence": [
+    {
+     "src": "capability-electronics-html",
+     "quote": "Flying Probe Test"
+    },
+    {
+     "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed",
+     "quote": "| 6.10.7.5 The electrical test program and test fixture shall be generated from either the supplied"
+    },
+    {
+     "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed",
+     "quote": "| IPC-MS-810 Guidelines for High Volume Micro-section"
+    },
+    {
+     "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed",
+     "quote": "| 6.18.2 PCBs shall have a maximum ionic contamination of 6.0 micro grams NaCl equivalent per square"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Solder paste inspection (SPI)",
+    "Automated optical inspection (AOI)",
+    "2D X-ray inspection",
+    "In-circuit test (ICT)",
+    "Functional test (FCT)",
+    "Boundary scan / JTAG test",
+    "Burn-in / thermal cycling",
+    "High-pot / safety test",
+    "Manual visual inspection under magnification"
+   ],
+   "evidence": [
+    {
+     "src": "industries-consumer-smart-home-appliance-connected-solutions-for-appli",
+     "quote": "a supporting carrier board with standard IO that includes I2S, I2C, SPI, GPIO, USB, UART and Audio Out."
+    },
+    {
+     "src": "capability-electronics-html",
+     "quote": "Automated optical inspection (AOI)"
+    },
+    {
+     "src": "capability-electronics-html",
+     "quote": "Automated X-ray inspection for leadless devices/hidden joints"
+    },
+    {
+     "src": "capability-electronics-html",
+     "quote": "In Circuit Test (ICT)"
+    },
+    {
+     "src": "capability-automation-motion-control-html",
+     "quote": "active alignment, dispense and cure as well as bezel assembly and functional test"
+    },
+    {
+     "src": "capability-electronics-html",
+     "quote": "Boundary Scan"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-003",
+   "selected": [
+    "First article inspection (FAI) report",
+    "Serial number traceability for every board",
+    "Statistical process control used",
+    "Test report supplied with shipment"
+   ],
+   "evidence": [
+    {
+     "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed",
+     "quote": "| LOT CERTIFICATION/FIRST ARTICLE"
+    },
+    {
+     "src": "capability-automation-html",
+     "quote": "seamlessly with your existing tools and technologies, enhancing traceability, data control, and overall performance."
+    },
+    {
+     "src": "industries-defense-and-aerospace-supplier-html",
+     "quote": "Basic Statistical Process Control (SPC) Training"
+    },
+    {
+     "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed",
+     "quote": "| Certificate of Conformance to the final inspection document with each shipment."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-001",
+   "selected": [
+    "Turnkey (you buy all components)",
+    "Consigned / kitted (customer supplies all parts)",
+    "Customer-supplied parts accepted",
+    "Parts from our own in-stock library"
+   ],
+   "evidence": [
+    {
+     "src": "capability-electronics-html",
+     "quote": "We provide full-turnkey software engineering for electronics-based products and systems,"
+    },
+    {
+     "src": "supplier-order-forecast-collaboration-html",
+     "quote": "Consignment Report"
+    },
+    {
+     "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed",
+     "quote": "| Surface Mount Technology & Through Hole process, with exception for customer supplied boards and"
+    },
+    {
+     "src": "about-us-global-locations-europe-and-middle-east-html",
+     "quote": "Jobs in Stockholm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-007",
+   "selected": [
+    "Arrow / Avnet"
+   ],
+   "evidence": [
+    {
+     "src": "supplier-survey-faq-html",
+     "quote": "and select the down arrow on the right to expand the information."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

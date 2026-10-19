@@ -1,0 +1,22 @@
+{
+ "supplier": {
+  "id": "eepac",
+  "name": "Eepac Solutions",
+  "basis": "extracted",
+  "website": "https://eepacsolutions.com",
+  "comment": null,
+  "sources": {
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7267ee346a8fe03c430b82dc9121cc8b249340976c2ba2eb01be2a2742fd9ced",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://eepacsolutions.com/about"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {},
+ "detail": {}
+}

@@ -1,0 +1,373 @@
+{
+ "supplier": {
+  "id": "glonix-electronics",
+  "name": "Glonix Electronics Pvt Ltd",
+  "basis": "extracted",
+  "website": "https://www.glonix.in",
+  "comment": null,
+  "sources": {
+   "about-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9a496173d2118aed9e1cd33d94d8cf3d7588018ea48d510abb1923b14f6d04e1",
+    "status": 200,
+    "textLines": 24,
+    "url": "https://www.glonix.in/about-us"
+   },
+   "component-procurement": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8a0131f7365e561421ab0f6d3dabfe9a5064e64d88d0947858122099125f78a6",
+    "status": 200,
+    "textLines": 22,
+    "url": "https://www.glonix.in/component-procurement"
+   },
+   "contact": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9dcd5104163d5b1ff219cf42a75711ac2ca5c8aff64c46e76b861455c5cd27ad",
+    "status": 200,
+    "textLines": 26,
+    "url": "https://www.glonix.in/contact"
+   },
+   "features": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "14a98438d0bf0bc3bf2ea8f0debac1a0f1b4e19237c36e30fca208c58567707b",
+    "status": 200,
+    "textLines": 38,
+    "url": "https://www.glonix.in/features"
+   },
+   "firmware-development": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "dff8e7b90e727b5c218b70e6a811c3a94597c659fe058f369d87025261bbdcab",
+    "status": 200,
+    "textLines": 28,
+    "url": "https://www.glonix.in/firmware-development"
+   },
+   "firmware-testing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ce38a6f43276e3bf29c9375b1a625ea55327bb482dca94dbc7d037351501aa2b",
+    "status": 200,
+    "textLines": 24,
+    "url": "https://www.glonix.in/firmware-testing"
+   },
+   "hardware-development": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "688075257e0f662be876fa8c440ec3c71bd1451a60a78eaf203b22139e248d23",
+    "status": 200,
+    "textLines": 24,
+    "url": "https://www.glonix.in/hardware-development"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e0164659b412742dce3be10916c6b14d11f187c50e9774f635c04c55cf86adc7",
+    "status": 200,
+    "textLines": 127,
+    "url": "https://www.glonix.in/pcb-assembly"
+   },
+   "pcb-design": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1d93273bf3cb57a97990aa221027989c1d35ea7d27859b7ab4851af811d8f4a2",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://www.glonix.in/pcb-design"
+   },
+   "pcb-fabrication": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "63e594afb37e92ae97e789c3b9d1287c91e3caa8fd5e4b89bb37f2092182350e",
+    "status": 200,
+    "textLines": 30,
+    "url": "https://www.glonix.in/pcb-fabrication"
+   },
+   "product-development": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fadd7112337f203004f1ecfa5e614f22482a2272c60dd903e0d6e3a97ac58299",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://www.glonix.in/product-development"
+   },
+   "services": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "16f343c83e0e685745f0d8b39e15ee47282c3b5aee8121695108d98a004b49b3",
+    "status": 200,
+    "textLines": 56,
+    "url": "https://www.glonix.in/services"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "Through-hole (THT) assembly",
+   "Mixed SMT + THT"
+  ],
+  "ASM-032": [
+   "Box build / enclosure and cable harness integration"
+  ],
+  "CO-021": [
+   "RoHS compliant process",
+   "REACH compliant"
+  ],
+  "FAB-002": 24,
+  "FAB-005": [
+   "Rogers / PTFE high-frequency laminates",
+   "Aluminium metal core PCB (MCPCB)",
+   "Polyimide flex PCB",
+   "Rigid-flex PCB"
+  ],
+  "FAB-020": [
+   "1 oz",
+   "3 oz"
+  ],
+  "FAB-022": 3.0,
+  "FAB-024": [
+   "Controlled impedance",
+   "Gold fingers",
+   "Plated edges"
+  ],
+  "FAB-026": 0.102,
+  "FAB-027": 0.102,
+  "FAB-034": 0.2,
+  "FAB-055": [
+   "HASL / lead-free",
+   "ENIG (immersion gold)",
+   "OSP",
+   "Immersion silver",
+   "Hard gold (edge connectors)"
+  ],
+  "FAB-082": [
+   "V-score (V-cut) offered"
+  ],
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)"
+  ],
+  "QA-002": [
+   "Solder paste inspection (SPI)",
+   "Automated optical inspection (AOI)",
+   "Functional test (FCT)"
+  ],
+  "QA-003": [
+   "Serial number traceability for every board"
+  ],
+  "SRC-001": [
+   "Global distributor sourcing"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "Product Development and Electronic Manufacturing Services (EMS)."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "High-precision SMT and THT PCB assembly with support for prototypes to high-volume"
+    },
+    {
+     "src": "home",
+     "quote": "High-precision SMT and THT PCB assembly with support for prototypes to high-volume production."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "product-development",
+     "quote": "Enclosure & System Integration"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "component-procurement",
+     "quote": "parts to advanced ICs, we ensure authentic, cost-effective, and RoHS-compliant components delivered on time."
+    },
+    {
+     "src": "features",
+     "quote": "♻️ RoHS/REACH Compliance"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "– Single, Double, and Multilayer PCBs (up to 24 Layers)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "– FR4, Aluminum (MCPCB), Rogers, Polyimide, Flex & Rigid-Flex."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-020": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "– Track/Spacing: 4/4 mil, Min hole size: 0.2 mm, Copper thickness: 1oz–3oz."
+    },
+    {
+     "src": "pcb-fabrication",
+     "quote": "Track/Spacing: 4/4 mil, Min hole size: 0.2 mm, Copper thickness: 1oz–3oz."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-022": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "Track/Spacing: 4/4 mil, Min hole size: 0.2 mm, Copper thickness: 1oz–3oz."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-design",
+     "quote": "– Controlled impedance, signal integrity optimization."
+    },
+    {
+     "src": "pcb-fabrication",
+     "quote": "– Controlled impedance, gold fingers, edge plating, V-cut & slots."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-026": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "– Track/Spacing: 4/4 mil, Min hole size: 0.2 mm, Copper thickness: 1oz–3oz."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-027": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "– Track/Spacing: 4/4 mil, Min hole size: 0.2 mm, Copper thickness: 1oz–3oz."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-034": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "– Track/Spacing: 4/4 mil, Min hole size: 0.2 mm, Copper thickness: 1oz–3oz."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "– HASL, Lead-Free HASL, ENIG, OSP, Immersion Silver."
+    },
+    {
+     "src": "pcb-fabrication",
+     "quote": "– Controlled impedance, gold fingers, edge plating, V-cut & slots."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-082": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "– Controlled impedance, gold fingers, edge plating, V-cut & slots."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-fabrication",
+     "quote": "✅ Strict quality control with electrical testing & inspection."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "firmware-development",
+     "quote": "– I²C, SPI, UART, CAN, USB, Ethernet, Bluetooth, WiFi."
+    },
+    {
+     "src": "features",
+     "quote": "AOI, functional testing, and manual QC"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-003": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "component-procurement",
+     "quote": "✅ 100% traceable sourcing from verified suppliers."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "features",
+     "quote": "🌍 Global Sourcing Network"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

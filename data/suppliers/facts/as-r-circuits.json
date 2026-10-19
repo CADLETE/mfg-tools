@@ -1,0 +1,288 @@
+{
+ "rows": [
+  {
+   "label": "Layer Counts",
+   "value": "1-12 Layers | 12-56 Layers",
+   "src": "technology-capabilities",
+   "line": "ROW: Layer Counts | 1-12 Layers | 12-56 Layers"
+  },
+  {
+   "label": "Final Board Thickness",
+   "value": "0.4-3.2 mm | 0.2-7.0 mm",
+   "src": "technology-capabilities",
+   "line": "ROW: Final Board Thickness | 0.4-3.2 mm | 0.2-7.0 mm"
+  },
+  {
+   "label": "Max. Panel Size",
+   "value": "508mm*640mm | 610mm*1400mm",
+   "src": "technology-capabilities",
+   "line": "ROW: Max. Panel Size | 508mm*640mm | 610mm*1400mm"
+  },
+  {
+   "label": "Available Laminate Material",
+   "value": "CEM-3, FR-4 (High TG,High CTI,Halogen Free,High Frequency), PET, Ceramic Base, Metal Core Flex cyanate Easter & Polyamide, All Rogers, Duroid,Arlon, Fantonic, Neltech & Special Materials",
+   "src": "technology-capabilities",
+   "line": "ROW: Available Laminate Material | CEM-3, FR-4 (High TG,High CTI,Halogen Free,High Frequency), PET, Ceramic Base, Metal Core Flex cyanate Easter & Polyamide, All Rogers, Duroid,Arlon, Fantonic, Neltech & Special Materials"
+  },
+  {
+   "label": "Surface finish",
+   "value": "HASL, LF-HASL, ENIG, Immersion Silver, Immersion Tin, OSP, Hard Gold",
+   "src": "technology-capabilities",
+   "line": "ROW: Surface finish | HASL, LF-HASL, ENIG, Immersion Silver, Immersion Tin, OSP, Hard Gold"
+  },
+  {
+   "label": "Impedance Control",
+   "value": "10% ohm | 5% ohm",
+   "src": "technology-capabilities",
+   "line": "ROW: Impedance Control | 10% ohm | 5% ohm"
+  },
+  {
+   "label": "Min. Line Width/Space",
+   "value": "3/3 mil | 3/ 2.5mil",
+   "src": "technology-capabilities",
+   "line": "ROW: Min. Line Width/Space | 3/3 mil | 3/ 2.5mil"
+  },
+  {
+   "label": "Max Aspect Ratio",
+   "value": "10:1 | 30:1",
+   "src": "technology-capabilities",
+   "line": "ROW: Max Aspect Ratio | 10:1 | 30:1"
+  },
+  {
+   "label": "Copper Thickness",
+   "value": "Standard: 18um, 35um,70um,105um | 140um(inner layer)- 280um(outer Layer)",
+   "src": "technology-capabilities",
+   "line": "ROW: Copper Thickness | Standard: 18um, 35um,70um,105um | 140um(inner layer)- 280um(outer Layer)"
+  },
+  {
+   "label": "Min. finished hole size",
+   "value": "0.2mm | 0.1mm",
+   "src": "technology-capabilities",
+   "line": "ROW: Min. finished hole size | 0.2mm | 0.1mm"
+  },
+  {
+   "label": "Material",
+   "value": "PI,PET,PEN | PI+FR4+Special Materials",
+   "src": "technology-capabilities",
+   "line": "ROW: Material | PI,PET,PEN | PI+FR4+Special Materials"
+  },
+  {
+   "label": "Layers",
+   "value": "1-18 | 2-22",
+   "src": "technology-capabilities",
+   "line": "ROW: Layers | 1-18 | 2-22"
+  },
+  {
+   "label": "Base Copper Thickness",
+   "value": "1/4 -2OZ | 1/4-2OZ for flex, 1/4-4OZ for rigid",
+   "src": "technology-capabilities",
+   "line": "ROW: Base Copper Thickness | 1/4 -2OZ | 1/4-2OZ for flex, 1/4-4OZ for rigid"
+  },
+  {
+   "label": "Board Thickness(Min)",
+   "value": "Single Sided | 0.05mm",
+   "src": "technology-capabilities",
+   "line": "ROW: Board Thickness(Min) | Single Sided | 0.05mm |"
+  },
+  {
+   "label": "Double Sided",
+   "value": "0.10mm | 0.20mm",
+   "src": "technology-capabilities",
+   "line": "ROW: Double Sided | 0.10mm | 0.20mm"
+  },
+  {
+   "label": "Board Dimension(Max)",
+   "value": "500mm x 800mm",
+   "src": "technology-capabilities",
+   "line": "ROW: Board Dimension(Max) | 500mm x 800mm |"
+  },
+  {
+   "label": "Width/Space(Min)",
+   "value": "Copper weight upto 0.5OZ | 0.06mm",
+   "src": "technology-capabilities",
+   "line": "ROW: Width/Space(Min) | Copper weight upto 0.5OZ | 0.06mm"
+  },
+  {
+   "label": "Copper weight upto 0.5-1OZ",
+   "value": "0.075mm",
+   "src": "technology-capabilities",
+   "line": "ROW: Copper weight upto 0.5-1OZ | 0.075mm"
+  },
+  {
+   "label": "Copper weight over 1OZ",
+   "value": "0.10mm",
+   "src": "technology-capabilities",
+   "line": "ROW: Copper weight over 1OZ | 0.10mm"
+  },
+  {
+   "label": "Via Type",
+   "value": "Through hole, Blind, Buried",
+   "src": "technology-capabilities",
+   "line": "ROW: Via Type | Through hole, Blind, Buried"
+  },
+  {
+   "label": "Silkscreen Width/Space(Min)",
+   "value": "0.10mm",
+   "src": "technology-capabilities",
+   "line": "ROW: Silkscreen Width/Space(Min) | 0.10mm"
+  },
+  {
+   "label": "Solder Mask Bridge(Min)",
+   "value": "0.20mm for coverly, 0.12mm for LPI",
+   "src": "technology-capabilities",
+   "line": "ROW: Solder Mask Bridge(Min) | 0.20mm for coverly, 0.12mm for LPI"
+  },
+  {
+   "label": "Hole(Min)",
+   "value": "Drill | 0.15mm",
+   "src": "technology-capabilities",
+   "line": "ROW: Hole(Min) | Drill | 0.15mm"
+  },
+  {
+   "label": "Punching",
+   "value": "0.5mm",
+   "src": "technology-capabilities",
+   "line": "ROW: Punching | 0.5mm"
+  },
+  {
+   "label": "Slot(Min)",
+   "value": "0.5mm(punching), 0.8mm(Routing)",
+   "src": "technology-capabilities",
+   "line": "ROW: Slot(Min) | 0.5mm(punching), 0.8mm(Routing)"
+  },
+  {
+   "label": "Dimension Tolerance",
+   "value": "Line Width | 0.03mm(W<=0.3mm, 10%(W>0.3mm)",
+   "src": "technology-capabilities",
+   "line": "ROW: Dimension Tolerance | Line Width | 0.03mm(W<=0.3mm, 10%(W>0.3mm)"
+  },
+  {
+   "label": "Hole",
+   "value": "+0.05mm(NPTH)",
+   "src": "technology-capabilities",
+   "line": "ROW: Hole | +0.05mm(NPTH)"
+  },
+  {
+   "label": "Outline",
+   "value": "+0.10mm, Special +0.05mm with high precise hard tool",
+   "src": "technology-capabilities",
+   "line": "ROW: Outline | +0.10mm, Special +0.05mm with high precise hard tool"
+  },
+  {
+   "label": "Conductor to Outline",
+   "value": "+0.10mm, Special +0.05mm with high precise hard tool",
+   "src": "technology-capabilities",
+   "line": "ROW: Conductor to Outline | +0.10mm, Special +0.05mm with high precise hard tool"
+  },
+  {
+   "label": "Surface Treatment",
+   "value": "Electroless Nickel Immersion Gold (ENIG) | Ni: 2-6um(80-240um”) Au:0.05-0.10um(2-4u”)",
+   "src": "technology-capabilities",
+   "line": "ROW: Surface Treatment | Electroless Nickel Immersion Gold (ENIG) | Ni: 2-6um(80-240um”) Au:0.05-0.10um(2-4u”)"
+  },
+  {
+   "label": "Ni/Au Platting",
+   "value": "Ni: 2-8um(80-320u”) Au:0.05-2um(2-80u”)",
+   "src": "technology-capabilities",
+   "line": "ROW: Ni/Au Platting | Ni: 2-8um(80-320u”) Au:0.05-2um(2-80u”)"
+  },
+  {
+   "label": "Tin Platting",
+   "value": "5-20um",
+   "src": "technology-capabilities",
+   "line": "ROW: Tin Platting | 5-20um"
+  },
+  {
+   "label": "Immersion Silver",
+   "value": "0.1-0.4um",
+   "src": "technology-capabilities",
+   "line": "ROW: Immersion Silver | 0.1-0.4um"
+  },
+  {
+   "label": "Immersion Tin",
+   "value": "0.5-1.5um",
+   "src": "technology-capabilities",
+   "line": "ROW: Immersion Tin | 0.5-1.5um"
+  },
+  {
+   "label": "OSP",
+   "value": "0.2um min",
+   "src": "technology-capabilities",
+   "line": "ROW: OSP | 0.2um min"
+  },
+  {
+   "label": "Hard gold",
+   "value": "Hardness over 150 HV",
+   "src": "technology-capabilities",
+   "line": "ROW: Hard gold | Hardness over 150 HV"
+  }
+ ],
+ "statements": [
+  {
+   "text": "FR-4,Single Layer,Double Layer and Multi Layers up to 56 Layers",
+   "src": "home"
+  },
+  {
+   "text": "1 Layer to 56 Layers",
+   "src": "home"
+  },
+  {
+   "text": "We can provide Double Sided PCB in just 48 hours.",
+   "src": "products-double-layer-pcb"
+  },
+  {
+   "text": "Thickness of 0.2 to 3.2mm (with finish copper of 3 oz)",
+   "src": "products-double-layer-pcb"
+  },
+  {
+   "text": "Line width and spacing of 6 / 6 mils (sample lots 5/5mils)",
+   "src": "products-double-layer-pcb"
+  },
+  {
+   "text": "Minimum finished hole size of 0.3mm",
+   "src": "products-double-layer-pcb"
+  },
+  {
+   "text": "SMT and thru hole assembly services. Package sizes down to 0201 & .4mm pitch.",
+   "src": "products-flexible-pcb"
+  },
+  {
+   "text": "Thickness of 0.2 to 3.2mm (with finish copper of 2 oz)",
+   "src": "products-single-layer-pcb"
+  },
+  {
+   "text": "Line width and spacing of 6 / 6 mils",
+   "src": "products-single-layer-pcb"
+  },
+  {
+   "text": "Minimum drilled hole of 0.35mm",
+   "src": "products-single-layer-pcb"
+  },
+  {
+   "text": "Minimum punched hole of 0.9mm",
+   "src": "products-single-layer-pcb"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "– FR-4, High Tg FR-4, Polyimide, Low loss / High-speed Materials. Some of our digital laminate material suppliers are Isola, Nelco, Panasonic, Shengyi and Taconic. We have the ability to manufacture these boards for Lead-free compatibility.",
+   "src": "products-digital"
+  },
+  {
+   "text": "RF Microwave PCB Design India | Taconic Microwave PCB",
+   "src": "products-rf-microwave"
+  },
+  {
+   "text": "Reach to Us - AS&R Circuits India Pvt. Ltd",
+   "src": "reach-to-us"
+  },
+  {
+   "text": "Arlon Materials",
+   "src": "technology-materials"
+  },
+  {
+   "text": "Nelco Materials",
+   "src": "technology-materials"
+  }
+ ]
+}

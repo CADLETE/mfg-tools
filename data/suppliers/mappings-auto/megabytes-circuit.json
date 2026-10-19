@@ -1,0 +1,519 @@
+{
+ "supplier": "megabytes-circuit",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 116 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "by providing seamless, high-quality, and rapid PCB manufacturing and assembly services."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "SMT double-sided",
+    "Through-hole (THT) assembly",
+    "Mixed SMT + THT",
+    "Wave soldering",
+    "Hand soldering / manual wire soldering",
+    "BGA assembly"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Advanced SMT, through-hole, mechanical, and complete turnkey assembly services."
+    },
+    {
+     "src": "pcb-assembly-ahmedabad",
+     "quote": "Whether you require Surface Mount Assembly, Double-sided PCB Assembly, or complex multilayer prototypes, we are your trusted"
+    },
+    {
+     "src": "pcb-assembly-ahmedabad",
+     "quote": "Mixed Technology"
+    },
+    {
+     "src": "pcb-assembly-ahmedabad",
+     "quote": "We offer manual soldering for delicate assemblies and wave soldering for high-volume production, ensuring durability and strength for"
+    },
+    {
+     "src": "pcb-assembly-ahmedabad",
+     "quote": "We offer manual soldering for delicate assemblies and wave soldering for high-volume"
+    },
+    {
+     "src": "pcb-assembly-ahmedabad",
+     "quote": "X-Ray inspection for BGA and hidden joints"
+    },
+    {
+     "src": "prototype-pcb",
+     "quote": "ROW: 4 . Assembly (Optional) | SMT/THT component mounting"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-015",
+   "value": "01005",
+   "evidence": [
+    {
+     "src": "pcb-assembly-ahmedabad",
+     "quote": "Passive components (0201/01005)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-016",
+   "selected": [
+    "01005 package supported",
+    "0201 package supported"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-assembly-ahmedabad",
+     "quote": "Passive components (0201/01005)"
+    },
+    {
+     "src": "pcb-assembly-ahmedabad",
+     "quote": "Capable of handling 0201 packages and micro BGAs"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-026",
+   "value": "fuji and yamaha high-speed pick-and-place li",
+   "evidence": [
+    {
+     "src": "pcb-assembly-ahmedabad",
+     "quote": "Fuji and Yamaha High-Speed Pick-and-Place Lines"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-029",
+   "selected": [
+    "Lead-free process (SAC305 or similar)",
+    "Leaded process (Sn63/Pb37)"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-assembly-ahmedabad",
+     "quote": "Lead-free wave soldering for RoHS-compliant boards"
+    },
+    {
+     "src": "pcb-assembly-ahmedabad",
+     "quote": "Lead-free and leaded assembly options"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-031",
+   "selected": [
+    "ESD-controlled production area"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-assembly-ahmedabad",
+     "quote": "Climate-Controlled ESD Assembly Areas"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "Conformal coating",
+    "BGA rework and reballing"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-manufacturing-ahmedabad",
+     "quote": "From RF shielding to conformal coatings, we ensure signal integrity and resilience in critical"
+    },
+    {
+     "src": "pcb-assembly-ahmedabad",
+     "quote": "BGA Rework Stations"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-004",
+   "value": 2021,
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "Established 2021"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "ISO 9001",
+    "UL certified PCB (UL file number in Notes)",
+    "RoHS compliant process",
+    "REACH compliant"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-assembly-ahmedabad",
+     "quote": "We comply with IPC-A-610 Class 2 and Class 3 standards, ISO 9001:2015 QMS Certification, and RoHS and REACH Environmental Regulations."
+    },
+    {
+     "src": "about-us",
+     "quote": "UL Certified"
+    },
+    {
+     "src": "about-us",
+     "quote": "RoHS Compliant"
+    },
+    {
+     "src": "about-us",
+     "quote": "We lay great emphasis on packaging of our range, so that products reach safely to the clients end."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 3,
+   "evidence": [
+    {
+     "src": "products-multi-layer-pcb-ahmedabad",
+     "quote": "ROW: Number of Layers | 3–12 (customizable)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-002",
+   "value": 2,
+   "evidence": [
+    {
+     "src": "products-double-layer-pcb-ahmedabad",
+     "quote": "ROW: Number of Layers | 2"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-004",
+   "selected": [
+    "FR4 high Tg (170 C or above)"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-manufacturing-ahmedabad",
+     "quote": "FR4, Rogers, High-Tg, Aluminum Core, Flexible, and Polyimide materials"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Rogers / PTFE high-frequency laminates",
+    "Aluminium metal core PCB (MCPCB)",
+    "Polyimide flex PCB",
+    "Rigid-flex PCB"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-fabrication-ahmedabad",
+     "quote": "High-Frequency PCB"
+    },
+    {
+     "src": "home",
+     "quote": "Custom MCPCB and FR4 solutions for high-power LED systems."
+    },
+    {
+     "src": "pcb-design-ahmedabad",
+     "quote": "Flexible and Rigid-Flex PCB Design"
+    },
+    {
+     "src": "prototype-pcb",
+     "quote": "ROW: 2 . Material Selection | FR-4, Rogers, Aluminum, Flex PCBs"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-015",
+   "value": 0.8,
+   "evidence": [
+    {
+     "src": "products-multi-layer-pcb-ahmedabad",
+     "quote": "ROW: Board Thickness | 0.8–2.4 mm (standard 1.6 mm)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-016",
+   "value": 2.4,
+   "evidence": [
+    {
+     "src": "products-multi-layer-pcb-ahmedabad",
+     "quote": "ROW: Board Thickness | 0.8–2.4 mm (standard 1.6 mm)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-017",
+   "selected": [
+    "1.6 mm",
+    "2.4 mm"
+   ],
+   "evidence": [
+    {
+     "src": "products-double-layer-pcb-ahmedabad",
+     "quote": "ROW: Board Thickness | 1.6 mm"
+    },
+    {
+     "src": "products-multi-layer-pcb-ahmedabad",
+     "quote": "ROW: Board Thickness | 0.8–2.4 mm (standard 1.6 mm)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-024",
+   "selected": [
+    "Controlled impedance"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-design-ahmedabad",
+     "quote": "for high-frequency applications, focusing on signal integrity and impedance control."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-026",
+   "value": 0.038,
+   "evidence": [
+    {
+     "src": "pcb-manufacturing-ahmedabad",
+     "quote": "Min trace/space down to 2.5/2.5 mil (HDI: 1.5/1.5 mil) with high-accuracy routing"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-027",
+   "value": 0.038,
+   "evidence": [
+    {
+     "src": "pcb-manufacturing-ahmedabad",
+     "quote": "Min trace/space down to 2.5/2.5 mil (HDI: 1.5/1.5 mil) with high-accuracy routing"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-034",
+   "value": 0.3,
+   "evidence": [
+    {
+     "src": "products-double-layer-pcb-ahmedabad",
+     "quote": "ROW: Minimum Hole Size | 0.3 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-050",
+   "selected": [
+    "Blind vias",
+    "Buried vias",
+    "Laser microvias"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-fabrication-ahmedabad",
+     "quote": "Support for dense layer counts up to 32 layers with blind/buried vias."
+    },
+    {
+     "src": "pcb-manufacturing-ahmedabad",
+     "quote": "Min trace/space down to 2.5/2.5 mil (HDI: 1.5/1.5 mil) with high-accuracy routing"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "HASL / leaded",
+    "HASL / lead-free",
+    "ENIG (immersion gold)",
+    "ENEPIG",
+    "Immersion silver"
+   ],
+   "evidence": [
+    {
+     "src": "blog-pcb-fabrication-bangalore",
+     "quote": ": We apply surface finishes like HASL, ENIG, or OSP to enhance solderability and durability, followed by"
+    },
+    {
+     "src": "pcb-fabrication-ahmedabad",
+     "quote": "Applying ENIG or HASL coating, cutting outer board profile contours."
+    },
+    {
+     "src": "pcb-manufacturing-ahmedabad",
+     "quote": "ENIG, ENEPIG, Immersion Silver, HASL, and Lead-Free options"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-058",
+   "selected": [
+    "green",
+    "blue"
+   ],
+   "evidence": [
+    {
+     "src": "products-single-layer-pcb-ahmedabad",
+     "quote": "Green Solder Mask: Protects copper tracks from oxidation and improves"
+    },
+    {
+     "src": "products-double-layer-pcb-ahmedabad",
+     "quote": "Blue Solder Mask: Protects circuits from oxidation and improves"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-090",
+   "selected": [
+    "100% electrical test (flying probe or fixture)",
+    "Microsection report on request"
+   ],
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "Every board ships only after passing 100% AOI and electrical testing."
+    },
+    {
+     "src": "pcb-manufacturing-ahmedabad",
+     "quote": "electrical performance tests, thermal stress evaluations, and microsection analysis."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-001",
+   "selected": [
+    "Flying probe electrical test",
+    "Microsection analysis"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "100% AOI, flying probe testing, electrical checks, and visual inspections."
+    },
+    {
+     "src": "pcb-manufacturing-ahmedabad",
+     "quote": "electrical performance tests, thermal stress evaluations, and microsection analysis."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Solder paste inspection (SPI)",
+    "Automated optical inspection (AOI)",
+    "2D X-ray inspection",
+    "In-circuit test (ICT)",
+    "Functional test (FCT)",
+    "Burn-in / thermal cycling",
+    "Manual visual inspection under magnification"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-assembly-ahmedabad",
+     "quote": "Advanced solder paste inspection (SPI) to catch early defects"
+    },
+    {
+     "src": "about-us",
+     "quote": "Every board ships only after passing 100% AOI and electrical testing."
+    },
+    {
+     "src": "pcb-assembly-ahmedabad",
+     "quote": "X-Ray inspection for BGA and hidden joints"
+    },
+    {
+     "src": "pcb-assembly-ahmedabad",
+     "quote": "Functional testing and In-circuit testing (ICT)"
+    },
+    {
+     "src": "home",
+     "quote": "Visual inspections and functional tests guarantee circuit boards built to excel in demanding medical or"
+    },
+    {
+     "src": "testing-and-quality-assurance",
+     "quote": "Thorough electrical testing, optical inspections, thermal cycling, and compliance reviews in Ahmedabad, India"
+    },
+    {
+     "src": "prototype-pcb",
+     "quote": "ROW: 5 . Rigorous Testing | Electrical, AOI, and functional tests"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-001",
+   "selected": [
+    "Turnkey (you buy all components)"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Advanced SMT, through-hole, mechanical, and complete turnkey assembly services."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

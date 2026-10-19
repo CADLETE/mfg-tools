@@ -1,0 +1,302 @@
+{
+ "supplier": {
+  "id": "quantum-pcb-tech",
+  "name": "Quantum PCB Tech",
+  "basis": "extracted",
+  "website": "https://quantumpcbtech.com",
+  "comment": null,
+  "sources": {
+   "about-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "faa10fc10e5db1438cf190f98e22c44b40e7c90cf1bd1a947ac1585a7ea5a6fa",
+    "status": 200,
+    "textLines": 26,
+    "url": "https://quantumpcbtech.com/about-us"
+   },
+   "contact-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "78229e723f81888789d1e1f5d208f3622edaf3a04cf4860fff7a0a4738342529",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://quantumpcbtech.com/contact-us"
+   },
+   "hello-world": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "496a24d98d8b52bb695ea41dff8f45da883fdb24d6ea1334e8e03ebca606597e",
+    "status": 200,
+    "textLines": 17,
+    "url": "https://quantumpcbtech.com/hello-world"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6612f8ceae6279ab9af7650252090bba3383c996331ed51dfc38bdc4a0898337",
+    "status": 200,
+    "textLines": 70,
+    "url": "https://quantumpcbtech.com/through-hole-assembly-process"
+   },
+   "packaging": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "01a20bf88430123d9c777b935132520a5cf5e91a16cebbea1d695da8db617629",
+    "status": 200,
+    "textLines": 21,
+    "url": "https://quantumpcbtech.com/packaging"
+   },
+   "pcb-layout-design": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "943c06ee321b3c88f42ba6c90c4d89290c16726652bbbaff271a8218f4449ca4",
+    "status": 200,
+    "textLines": 24,
+    "url": "https://quantumpcbtech.com/pcb-layout-design"
+   },
+   "services": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "171db7afc8ad954864eb64c5da7289c9d691fde2a296275970fb67cbcac6203a",
+    "status": 200,
+    "textLines": 162,
+    "url": "https://quantumpcbtech.com/services"
+   },
+   "smt": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9814f646dec4ddf556c2964b450f955a55ccb1501cbc78a6cf7126d5ced28a3a",
+    "status": 200,
+    "textLines": 21,
+    "url": "https://quantumpcbtech.com/smt"
+   },
+   "testing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6f9d57bf6844f6171559d3a8c80412dbdc990ee133de6018537c66b6e4e825cb",
+    "status": 200,
+    "textLines": 20,
+    "url": "https://quantumpcbtech.com/testing"
+   },
+   "wave-soldering": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6ffe91d65d89e069c10aa28f42a8d1b45b47a5c9b6e64027394a90222f0fe89b",
+    "status": 200,
+    "textLines": 22,
+    "url": "https://quantumpcbtech.com/wave-soldering"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "Through-hole (THT) assembly",
+   "Wave soldering"
+  ],
+  "ASM-029": [
+   "Lead-free process (SAC305 or similar)",
+   "Leaded process (Sn63/Pb37)"
+  ],
+  "ASM-031": [
+   "ESD-controlled production area"
+  ],
+  "ASM-032": [
+   "Conformal coating",
+   "MCU programming / firmware flashing",
+   "Serial number / label marking",
+   "Box build / enclosure and cable harness integration"
+  ],
+  "ASM-035": [
+   "Cable and wire harness assembly",
+   "Custom / branded packaging",
+   "ESD packaging"
+  ],
+  "CO-004": 2020,
+  "CO-021": [
+   "RoHS compliant process",
+   "REACH compliant"
+  ],
+  "FAB-001": 1,
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)"
+  ],
+  "QA-001": [
+   "Flying probe electrical test"
+  ],
+  "QA-002": [
+   "Automated optical inspection (AOI)",
+   "In-circuit test (ICT)",
+   "Functional test (FCT)",
+   "Burn-in / thermal cycling"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "region and around the globe by delivering the best and most complete PCB assembly service solutions available."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "been your one-stop solution for PCB Layout, Fabrication, Assembly, SMT Stencil Fabrication, Electronic Components, Cable Assembly, Labels,"
+    },
+    {
+     "src": "home",
+     "quote": "Through Hole Assembly Process"
+    },
+    {
+     "src": "home",
+     "quote": "Wave Soldering"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-029": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "smt",
+     "quote": "Lead-Free and Leaded Soldering"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-031": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "packaging",
+     "quote": "in an anti-static bag to protect it from electrostatic discharge (ESD)."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Assembly, Labels, Packaging, Plastic Molding, Metal Parts, Overlays, Conformal Coating, Box Build, and PCB Programming & Testing."
+    },
+    {
+     "src": "home",
+     "quote": "Metal Parts, Overlays, Conformal Coating, Box Build, and PCB Programming & Testing."
+    },
+    {
+     "src": "home",
+     "quote": "SMT Stencil Fabrication, Electronic Components, Cable Assembly, Labels, Packaging, Plastic Molding, Metal Parts, Overlays, Conformal"
+    },
+    {
+     "src": "home",
+     "quote": "Plastic Molding, Metal Parts, Overlays, Conformal Coating, Box Build, and PCB Programming & Testing."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-035": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Assembly, SMT Stencil Fabrication, Electronic Components, Cable Assembly, Labels, Packaging, Plastic Molding, Metal Parts, Overlays,"
+    },
+    {
+     "src": "packaging",
+     "quote": "Custom packaging options"
+    },
+    {
+     "src": "packaging",
+     "quote": "Each PCB is first sealed in an anti-static bag to protect it from electrostatic discharge (ESD)."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Since 2020, we’ve been your one-stop solution for PCB Layout, Fabrication,"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "smt",
+     "quote": ": We comply with RoHS standards, offering both lead-free and traditional soldering options."
+    },
+    {
+     "src": "packaging",
+     "quote": "Our packaging solutions are meticulously designed to ensure your PCBs reach you without any damage during transit."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-layout-design",
+     "quote": "Multi-layer and single-layer PCB designs"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "testing",
+     "quote": "Flying Probe Testing:"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "testing",
+     "quote": "Flying Probe Testing:"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "testing",
+     "quote": "Automated Optical Inspection (AOI):"
+    },
+    {
+     "src": "testing",
+     "quote": "In-Circuit Testing (ICT):"
+    },
+    {
+     "src": "smt",
+     "quote": ": Every assembled PCB undergoes strict quality control and functional testing to ensure performance and reliability."
+    },
+    {
+     "src": "testing",
+     "quote": "Burn-in Testing:"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

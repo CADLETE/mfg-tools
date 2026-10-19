@@ -1,0 +1,904 @@
+{
+ "supplier": "lion-circuits",
+ "comment": "Lion Circuits website (lioncircuits.com), read 2026-10-18, merged over their returned form. Website wins where they differ (owner decision). Lion sells three rigid tiers: MII (Make in India: 2 to 4 layer, 1.6 mm, 1 oz, HASL, green, 5 to 50 boards), Custom (production, 8 days) and Rush (1 board minimum, 4 days), plus a 'High Precision' column on the fabrication page. The headline value is the Custom tier (broadest orderable online); other tiers go in the note.",
+ "answers": [
+  {
+   "id": "FAB-001",
+   "owner": true,
+   "basis": "owner",
+   "note": "Owner decision 2026-10-18: Lion's returned form is correct, minimum 2 layers and maximum 32. The website is narrower (rigid 2 to 22 layers per its FAQ, 8 to 12 layers prototype-only, multilayer quoted by email) and also lists 1-layer under Custom; the owner's ruling overrides both.",
+   "value": 2
+  },
+  {
+   "id": "FAB-002",
+   "owner": true,
+   "basis": "owner",
+   "note": "Owner decision 2026-10-18: Lion's returned form is correct, minimum 2 layers and maximum 32. The website is narrower (rigid 2 to 22 layers per its FAQ, 8 to 12 layers prototype-only, multilayer quoted by email) and also lists 1-layer under Custom; the owner's ruling overrides both.",
+   "value": 32
+  },
+  {
+   "id": "FAB-003",
+   "owner": true,
+   "basis": "owner",
+   "note": "Owner decision 2026-10-18: Lion's returned form is correct, minimum 2 layers and maximum 32. The website is narrower (rigid 2 to 22 layers per its FAQ, 8 to 12 layers prototype-only, multilayer quoted by email) and also lists 1-layer under Custom; the owner's ruling overrides both.",
+   "selected": [
+    "2",
+    "4",
+    "6",
+    "8",
+    "10",
+    "12",
+    "14",
+    "16",
+    "18",
+    "20",
+    "22",
+    "24",
+    "26 to 32"
+   ]
+  },
+  {
+   "id": "FAB-004",
+   "selected": [
+    "FR4 standard Tg (130 to 140 C)",
+    "FR4 high Tg (170 C or above)"
+   ],
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "Core material: NP-140, NP-170, 185HR and 370HR grade"
+    }
+   ],
+   "basis": "derived",
+   "note": "NP-140 is standard Tg; NP-170, 185HR and 370HR are high-Tg grades. Other cores on request."
+  },
+  {
+   "id": "FAB-006",
+   "selected": [
+    "Nan Ya NP-140F / NP-155F / NP-175F",
+    "Isola 185HR",
+    "Isola 370HR"
+   ],
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "Core material: NP-140, NP-170, 185HR and 370HR grade"
+    },
+    {
+     "src": "fabrication",
+     "quote": "NP-140 2. NP-180 3. HR-370 4. HR-180"
+    }
+   ],
+   "basis": "derived",
+   "note": "Prepregs 7628, 2116, 2113, 1080, 106; other prepreg on request. NP-140 / NP-170 are Nan Ya grades; matched to the form's NP-140F..175F label by family."
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Polyimide flex PCB"
+   ],
+   "evidence": [
+    {
+     "src": "faq-general-can-i-place-order-for-flexible-pcbs",
+     "quote": "We currently have limited support for flexible PCBs"
+    }
+   ],
+   "basis": "derived",
+   "note": "Limited: send the details to confirm per job. Rigid-flex, aluminium and ceramic are not mentioned."
+  },
+  {
+   "id": "FAB-008",
+   "value": 3,
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "Minimum Board Dimension 3mm * 3mm 3mm * 3mm 3mm * 3mm"
+    }
+   ],
+   "basis": "stated",
+   "note": "All three tiers."
+  },
+  {
+   "id": "FAB-017",
+   "selected": [
+    "0.4 mm",
+    "0.8 mm",
+    "1.2 mm",
+    "1.6 mm",
+    "2.0 mm"
+   ],
+   "evidence": [
+    {
+     "src": "faq-general-what-is-custom-service",
+     "quote": "PCB Thickness - 0.4mm, 0.8mm, 1.2mm, 1.6mm, 2.0mm"
+    }
+   ],
+   "basis": "stated",
+   "note": "Custom tier. MII is 1.6 mm only. Rush has the same list as Custom."
+  },
+  {
+   "id": "FAB-018",
+   "value": 10,
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "Board Thickness Tolerance ± 10% ± 10% ± 10%"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "FAB-020",
+   "selected": [
+    "1 oz",
+    "2 oz",
+    "3 oz"
+   ],
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "1oz(35um), 2oz(70um), 3oz(105um) 1oz(35um),2oz(70um)"
+    }
+   ],
+   "basis": "stated",
+   "note": "Custom: 1, 2, 3 oz. Rush: 1, 2 oz. MII: 1 oz."
+  },
+  {
+   "id": "FAB-021",
+   "selected": [
+    "1 oz",
+    "2 oz"
+   ],
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "Inner/Outer layer copper finish can be 1oz or 2 oz."
+    }
+   ],
+   "basis": "stated",
+   "note": "Multilayer boards."
+  },
+  {
+   "id": "FAB-022",
+   "value": 3,
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "1oz(35um), 2oz(70um), 3oz(105um)"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "FAB-023",
+   "value": 2,
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "Inner/Outer layer copper finish can be 1oz or 2 oz."
+    }
+   ],
+   "basis": "stated",
+   "note": "The returned form said 3 oz; the multilayer page says 2 oz."
+  },
+  {
+   "id": "FAB-024",
+   "selected": [
+    "Controlled impedance",
+    "Castellated holes (plated half-holes)"
+   ],
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "support multilayer printed circuit boards upto 12 layers including impedance control"
+    },
+    {
+     "src": "capabilities",
+     "quote": "Edge Castellation No Yes No"
+    }
+   ],
+   "basis": "derived",
+   "note": "Castellation: Custom tier only (not MII or Rush)."
+  },
+  {
+   "id": "FAB-026",
+   "value": 0.152,
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "For 1oz: 6/6 mil For 2oz: 10/10 mil For 3oz: 12/12 mil"
+    }
+   ],
+   "basis": "stated",
+   "note": "Custom, 1 oz: 6/6 mil. MII 6/6 mil; Rush 8/8 mil. 'High Precision' column on the fabrication page: 3/3 mil (0.076 mm). The returned form said 0.1 mm."
+  },
+  {
+   "id": "FAB-027",
+   "value": 0.152,
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "For 1oz: 6/6 mil For 2oz: 10/10 mil For 3oz: 12/12 mil"
+    }
+   ],
+   "basis": "stated",
+   "note": "As FAB-026."
+  },
+  {
+   "id": "FAB-030",
+   "value": 0.254,
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "For 1oz: 6/6 mil For 2oz: 10/10 mil For 3oz: 12/12 mil"
+    }
+   ],
+   "basis": "stated",
+   "note": "2 oz: 10/10 mil, Custom and Rush."
+  },
+  {
+   "id": "FAB-031",
+   "value": 0.305,
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "For 1oz: 6/6 mil For 2oz: 10/10 mil For 3oz: 12/12 mil"
+    }
+   ],
+   "basis": "stated",
+   "note": "3 oz: 12/12 mil, Custom only."
+  },
+  {
+   "id": "FAB-033",
+   "selected": [
+    "3 / 3",
+    "6 / 6",
+    "8 / 8",
+    "Above 8 / 8"
+   ],
+   "evidence": [
+    {
+     "src": "fabrication",
+     "quote": "minimum trace width/space 6mil/6mil 3mil/3mil"
+    },
+    {
+     "src": "capabilities",
+     "quote": "For 1oz: 6/6 mil For 2oz: 10/10 mil For 3oz: 12/12 mil"
+    }
+   ],
+   "basis": "derived",
+   "note": "3/3 mil is the High Precision column (4 to 22 layers, on request); 6/6 mil standard; 8/8 mil Rush; 10 and 12 mil for 2 and 3 oz."
+  },
+  {
+   "id": "FAB-034",
+   "value": 0.25,
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "Drill Hole Diameter(Mechanical) 0.35 - 6.3mm 0.25 - 6.3mm 0.4 - 6.3mm"
+    }
+   ],
+   "basis": "stated",
+   "note": "Custom. MII 0.35, Rush 0.4; High Precision 0.15 (fabrication page). The returned form said 0.35."
+  },
+  {
+   "id": "FAB-035",
+   "value": 6.3,
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "Drill Hole Diameter(Mechanical) 0.35 - 6.3mm 0.25 - 6.3mm 0.4 - 6.3mm"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "FAB-037",
+   "value": 0.152,
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "Annular Rings 0.152mm/6mil 0.152mm/6mil 0.152mm/6mil"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "FAB-045",
+   "value": 0.8,
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "Minimum diameter for slots 0.8mm 0.8mm 0.8mm"
+    }
+   ],
+   "basis": "derived",
+   "note": "Page says 'slots' without plated or non-plated."
+  },
+  {
+   "id": "FAB-050",
+   "selected": [],
+   "evidence": [
+    {
+     "src": "fabrication",
+     "quote": "blind and buried vias not supported sequential build up supported"
+    }
+   ],
+   "basis": "stated",
+   "notOffered": [
+    "Blind vias",
+    "Buried vias"
+   ],
+   "note": "'Not supported' in the Standard column; the High Precision column says 'sequential build up supported' (so blind/buried may be possible on request)."
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "HASL / leaded",
+    "HASL / lead-free",
+    "ENIG (immersion gold)"
+   ],
+   "evidence": [
+    {
+     "src": "faq-general-what-is-custom-service",
+     "quote": "PCB Finish - HASL, Lead-free HASL, Gold Plating"
+    },
+    {
+     "src": "faq-general-what-is-rush-service",
+     "quote": "PCB Finish - HASL, Lead-free HASL"
+    }
+   ],
+   "basis": "derived",
+   "note": "Gold plating read as ENIG (the manufacturing page names HASL/ENIG). Custom tier; Rush HASL only; MII HASL only."
+  },
+  {
+   "id": "FAB-058",
+   "selected": [
+    "green",
+    "blue",
+    "black",
+    "white",
+    "red"
+   ],
+   "evidence": [
+    {
+     "src": "faq-general-what-is-custom-service",
+     "quote": "PCB Color - Green, Blue, Black, White, Red"
+    }
+   ],
+   "basis": "stated",
+   "note": "Custom and Rush. MII is green only."
+  },
+  {
+   "id": "FAB-059",
+   "value": 0.152,
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "Width of Solder Mask Dam =0.152mm/6mil =0.152mm/6mil =0.25mm/10mil"
+    }
+   ],
+   "basis": "stated",
+   "note": "MII and Custom; Rush 0.25 mm."
+  },
+  {
+   "id": "FAB-065",
+   "value": 0.152,
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "height = 0.5842mm /23mil trace width = 0.152mm /6mil"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "FAB-066",
+   "value": 0.5842,
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "height = 0.5842mm /23mil trace width = 0.152mm /6mil"
+    }
+   ],
+   "basis": "stated",
+   "note": "23 mil."
+  },
+  {
+   "id": "FAB-082",
+   "selected": [
+    "V-score (V-cut) offered",
+    "Break-route (CNC routing) separation"
+   ],
+   "evidence": [
+    {
+     "src": "faq-pcb-fab-can-you-help-panalize-the-pcb-for-bulk-orders",
+     "quote": "1. V-Groove Scoring"
+    },
+    {
+     "src": "faq-pcb-fab-can-you-help-panalize-the-pcb-for-bulk-orders",
+     "quote": "2. Routing"
+    }
+   ],
+   "basis": "derived",
+   "note": "Panelisation only in Custom and Rush; MII does not support V-groove panels. Lion panelises bulk orders for the customer (extra INR 350 / 500 per additional design)."
+  },
+  {
+   "id": "FAB-098",
+   "value": 5,
+   "evidence": [
+    {
+     "src": "faq-pcb-assembly-why-should-i-panelise-my-pcbs-for-assembly",
+     "quote": "additional 5mm ribs"
+    }
+   ],
+   "basis": "stated",
+   "note": "5 mm ribs; side rails 5 mm on the long edges for machine assembly."
+  },
+  {
+   "id": "FAB-107",
+   "value": 0.254,
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "Minimum distance between Vias (plated holes) = 12mil = 10mil = 14mil"
+    }
+   ],
+   "basis": "derived",
+   "note": "Via to via: Custom 10 mil, MII 12 mil, Rush 14 mil."
+  },
+  {
+   "id": "FAB-108",
+   "value": 0.3,
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "Circuit to edge = 0.3mm /12mil = 0.3mm /12mil = 0.3mm /12mil"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "FAB-091",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "faq-general-what-is-rush-service",
+     "quote": "You can order a minimum of 1 unit"
+    }
+   ],
+   "basis": "stated",
+   "note": "Rush. MII: 5 to 50 boards in multiples of 10; Custom has no stated minimum."
+  },
+  {
+   "id": "FAB-095",
+   "selected": [
+    "Prototype quantity of 1 board accepted"
+   ],
+   "evidence": [
+    {
+     "src": "faq-general-what-is-rush-service",
+     "quote": "You can order a minimum of 1 unit"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "FAB-090",
+   "selected": [
+    "100% electrical test (flying probe or fixture)"
+   ],
+   "evidence": [
+    {
+     "src": "faq-order-related-i-want-the-test-report-of-my-pcb-where-can-i-get-it",
+     "quote": "We perform FPT(flying probe test) on all the bare boards"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "PCB Assembly Services in India"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "SMT double-sided",
+    "Through-hole (THT) assembly",
+    "Mixed SMT + THT",
+    "Wave soldering",
+    "Hand soldering / manual wire soldering",
+    "BGA assembly"
+   ],
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "Surface mount and through hole assembly on one or both sides of the PCB."
+    },
+    {
+     "src": "assembly",
+     "quote": "We support through hole component assembly using wave soldering. Combination of SMT and TH components is possible."
+    },
+    {
+     "src": "faq-pcb-assembly-what-is-manual-assembly",
+     "quote": "The components will be hand soldered"
+    },
+    {
+     "src": "faq-pcb-assembly-do-you-support-bga-component-assembly",
+     "quote": "BGA assembling capabilities with real-time X-ray inspection"
+    }
+   ],
+   "basis": "derived"
+  },
+  {
+   "id": "ASM-003",
+   "value": "Fully automatic SMT line with wave soldering (8-zone reflow oven)",
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "Fully Automated SMT line and Wave Soldering for Through hole component assembly."
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "ASM-004",
+   "selected": [
+    "Rectangular",
+    "Irregular outline",
+    "Panelised boards",
+    "Single pieces"
+   ],
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "Non-rectangular boards must be panelized with side rails (5mm) on the longer edge for machine assembly."
+    }
+   ],
+   "basis": "derived"
+  },
+  {
+   "id": "ASM-007",
+   "value": "50 x 100",
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "50mm x 100mm for machine assembly, smaller boards need to be panelized."
+    }
+   ],
+   "basis": "stated",
+   "note": "Machine assembly. Production minimum 50 x 50; prototyping 'limitless'. The returned form said 3."
+  },
+  {
+   "id": "ASM-008",
+   "value": "510 x 460",
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "Maximum Size: 510mm x 460mm"
+    }
+   ],
+   "basis": "stated",
+   "note": "The returned form said 420."
+  },
+  {
+   "id": "ASM-013",
+   "value": 5,
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "side rails (5mm) on the longer edge"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "ASM-015",
+   "value": "0201",
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "SMT Component size 0201 to 102mm"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "ASM-016",
+   "selected": [
+    "0201 package supported",
+    "QFN / DFN",
+    "PoP (package on package) / CSP / WLCSP"
+   ],
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "Micro SMT: Micro BGA, Large BGA, CSP, Fine Pitch"
+    },
+    {
+     "src": "capabilities",
+     "quote": "BGA/QFN assemblies undergo rigorous inspection using an X-ray inspection system"
+    }
+   ],
+   "basis": "derived"
+  },
+  {
+   "id": "ASM-037",
+   "value": "up to 102 (length)",
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "SMT Component size 0201 to 102mm"
+    }
+   ],
+   "basis": "stated",
+   "note": "Only the largest dimension is stated."
+  },
+  {
+   "id": "ASM-025",
+   "selected": [
+    "Tape and reel handling",
+    "Cut tape handling",
+    "Tray / tube / loose part handling"
+   ],
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "Components in Reel, Cut-tapes, and Tray formats supported."
+    }
+   ],
+   "basis": "derived",
+   "note": "Automated assembly: reel or cut tape at least 10 cm long."
+  },
+  {
+   "id": "ASM-028",
+   "value": 8,
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "8 Zone Reflow Oven"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "ASM-029",
+   "selected": [
+    "Lead-free process (SAC305 or similar)",
+    "Leaded process (Sn63/Pb37)"
+   ],
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "Both leaded and lead-free (RoHS) assembly options available."
+    }
+   ],
+   "basis": "derived"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "Conformal coating",
+    "MCU programming / firmware flashing"
+   ],
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "Acrylic Conformal Coating Parylene Coating"
+    },
+    {
+     "src": "capabilities",
+     "quote": "We support Device Firmware Upgrades and Test Firmware using standard Jigs for boards with microcontrollers."
+    }
+   ],
+   "basis": "derived",
+   "note": "Acrylic and parylene coating. DFU / test firmware via standard jigs."
+  },
+  {
+   "id": "ASM-033",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "order flexibility No MOQ"
+    }
+   ],
+   "basis": "stated",
+   "note": "No minimum order for assembly."
+  },
+  {
+   "id": "ASM-035",
+   "selected": [
+    "ESD packaging",
+    "Prototype / single-board assembly with no minimum order"
+   ],
+   "evidence": [
+    {
+     "src": "assembly",
+     "quote": "Packed and shipped in ESD secure covers"
+    },
+    {
+     "src": "assembly",
+     "quote": "No MOQ"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "SRC-001",
+   "selected": [
+    "Turnkey (you buy all components)",
+    "Partial turnkey (you buy some / customer supplies some)",
+    "Customer-supplied parts accepted"
+   ],
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "Turn-Key Assembly (Full Turn-Key and Partial Turn-Key Support)"
+    },
+    {
+     "src": "faq-pcb-assembly-do-you-accept-the-components-supplied-by-customer-themselves",
+     "quote": "LionCircuits policy currently accepts the components supplied by our customers"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "SRC-003",
+   "selected": [
+    "7 to 10"
+   ],
+   "evidence": [
+    {
+     "src": "faq-component-sourcing-how-long-will-it-take-for-you-to-procure-the-components-and",
+     "quote": "it takes 7 to 10 days for procuring components"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "SRC-004",
+   "selected": [
+    "Alternate part suggestions offered",
+    "Real-time stock and price visibility to customer"
+   ],
+   "evidence": [
+    {
+     "src": "faq-component-sourcing-where-do-your-source-your-components-from",
+     "quote": "Component Procurement Tool"
+    },
+    {
+     "src": "faq-component-sourcing-how-will-bom-scrub-help-me",
+     "quote": "compare prices and stock availability in real-time from various global suppliers"
+    }
+   ],
+   "basis": "derived"
+  },
+  {
+   "id": "SRC-007",
+   "selected": [
+    "Buys only from authorised distributors or manufacturers",
+    "Digi-Key",
+    "Mouser",
+    "Arrow / Avnet",
+    "Element14 / Farnell / RS"
+   ],
+   "evidence": [
+    {
+     "src": "faq-component-sourcing-how-do-you-source-components",
+     "quote": "We only procure from leading authorized distributor"
+    },
+    {
+     "src": "faq-component-sourcing-where-do-your-source-your-components-from",
+     "quote": "Digi-Key, Mouser Electronics, Element14, Arrow Electronics, Avnet, RS Components"
+    }
+   ],
+   "basis": "derived",
+   "note": "Also considers vendors the customer recommends."
+  },
+  {
+   "id": "NRE-012",
+   "selected": [
+    "Laser-cut stainless steel stencil",
+    "Framed stencil",
+    "Frameless stencil"
+   ],
+   "evidence": [
+    {
+     "src": "faq-pcb-assembly-can-you-produce-and-provide-smt-stencil",
+     "quote": "Framed stencils are laser cut solder paste stencils"
+    },
+    {
+     "src": "faq-pcb-assembly-can-you-produce-and-provide-smt-stencil",
+     "quote": "We offer both"
+    },
+    {
+     "src": "assembly",
+     "quote": "stainless steel metal stencils"
+    }
+   ],
+   "basis": "derived",
+   "note": "Metal stencils only. Frameless for under 25 units, framed for production. Stencil-only orders by email."
+  },
+  {
+   "id": "QA-001",
+   "selected": [
+    "Flying probe electrical test"
+   ],
+   "evidence": [
+    {
+     "src": "faq-order-related-i-want-the-test-report-of-my-pcb-where-can-i-get-it",
+     "quote": "We perform FPT(flying probe test) on all the bare boards"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Automated optical inspection (AOI)",
+    "2D X-ray inspection",
+    "In-circuit test (ICT)",
+    "Functional test (FCT)",
+    "Customer-provided test jig / procedure accepted"
+   ],
+   "evidence": [
+    {
+     "src": "faq-pcb-assembly-what-are-the-different-assembly-inspection-services-provided",
+     "quote": "high-resolution AOI Cameras"
+    },
+    {
+     "src": "capabilities",
+     "quote": "BGA/QFN assemblies undergo rigorous inspection using an X-ray inspection system"
+    },
+    {
+     "src": "faq-pcb-assembly-what-are-the-different-testing-services-provided-by-you",
+     "quote": "In-Circuit Testing (ICT)"
+    },
+    {
+     "src": "faq-pcb-assembly-what-are-the-different-testing-services-provided-by-you",
+     "quote": "Functional Testing (FCT)"
+    },
+    {
+     "src": "faq-pcb-assembly-what-are-the-different-testing-services-provided-by-you",
+     "quote": "The Testing Document has to be provided by the customer"
+    }
+   ],
+   "basis": "derived",
+   "note": "ICT is by flying probe. A custom test procedure is recommended for batches of 50 or more."
+  },
+  {
+   "id": "QA-003",
+   "selected": [
+    "Test report supplied with shipment"
+   ],
+   "evidence": [
+    {
+     "src": "faq-order-related-i-want-the-test-report-of-my-pcb-where-can-i-get-it",
+     "quote": "The Quality Analysis Report performed on your manufactured boards will be sent to you via email"
+    }
+   ],
+   "basis": "stated"
+  },
+  {
+   "id": "ASM-011",
+   "value": "0.4 to 2.0",
+   "evidence": [
+    {
+     "src": "faq-general-what-is-custom-service",
+     "quote": "PCB Thickness - 0.4mm, 0.8mm, 1.2mm, 1.6mm, 2.0mm"
+    }
+   ],
+   "basis": "derived",
+   "note": "Board thicknesses Lion fabricates (Custom tier); assembly-specific range not stated."
+  }
+ ]
+}

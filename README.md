@@ -2,7 +2,7 @@
 
 Cadlete Designs manufacturing tools for customer-facing flows. First tool: PCB package upload, board preview, and a specification the customer confirms field by field before anything is quoted or built.
 
-Plan and decisions: [docs/DEVELOPMENT_PLAN.md](docs/DEVELOPMENT_PLAN.md). Supplier capability form: `docs/CADLETE_PCB_Supplier_Capability_Form.xlsx`.
+Plan and decisions: [docs/DEVELOPMENT_PLAN.md](docs/DEVELOPMENT_PLAN.md). Supplier capability form: `docs/CADLETE_PCB_Supplier_Capability_Form.xlsx`. How supplier capabilities are collected (form or website) and kept current: [docs/SUPPLIER_CAPABILITY_PROCESS.md](docs/SUPPLIER_CAPABILITY_PROCESS.md).
 
 ## Layout
 ```
@@ -10,6 +10,7 @@ apps/web/            React + Vite + Tailwind 4 + three.js UI (start screen, 3D b
 services/analysis/   Python 3.12 FastAPI service (safe unzip, layer detection, measurements, sessions)
 packages/schema/     Field catalogue, confirmation gate and API types shared by both sides
 fixtures/            Real open-source boards (Apache-2.0) and broken packages for tests
+data/suppliers/      Supplier capability data in form-question terms (Lion form, JLCPCB, PCBWay, Microplacer), saved source pages, Cadlete network envelope
 docs/                Plan, research notes (incl. UI references with screenshots), supplier form
 scripts/dev.mjs      Starts API and web together
 ```
@@ -30,6 +31,16 @@ npm run test:all       # schema + web (vitest) and API (pytest)
 npm run test:api       # API only
 npm run samples:build    # rebuild the 10 complex sample boards from the pinned upstream commits (network)
 npm run capabilities:build   # re-read the supplier xlsx and regenerate the option catalogue
+npm run suppliers:import-vendors # docs/PCB_Vendor_List_PanIndia.xlsx -> registry (+ websites found in data/suppliers/vendor-websites.json)
+npm run suppliers:scrape      # crawl every registered supplier website, whole site, into data/suppliers/sources (network, slow)
+npm run suppliers:render      # JavaScript-only / thin sites read in a headless browser
+npm run suppliers:ocr         # spec tables published as pictures / scanned PDFs, read with offline OCR
+npm run suppliers:extract     # rules read the saved pages into mappings-auto/ (every answer has a verified quote)
+npm run suppliers:facts       # what vendor sites publish that our form does not ask -> docs/FORM_V2_CANDIDATES.md
+npm run suppliers:test        # extractor unit tests
+npm run suppliers:explorer    # docs/vendor-capability-explorer.html: pick a vendor, see the form filled in
+npm run suppliers:check       # every mapped answer still matches its saved page and the form
+npm run suppliers:build       # regenerate supplier JSON, network envelope, coverage, comparison doc
 npm run golive:check   # exits 1 until suppliers have confirmed every customer option
 npm run golive:report  # rewrites docs/CAPABILITY_CROSSCHECK.md
 apps/web/e2e/smoke.sh        # browser walk-through of the whole flow, needs `npm run dev` and agent-browser

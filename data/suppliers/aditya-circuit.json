@@ -1,0 +1,244 @@
+{
+ "supplier": {
+  "id": "aditya-circuit",
+  "name": "Aditya Circuit Systems",
+  "basis": "extracted",
+  "website": "http://www.pcbucs.com",
+  "comment": null,
+  "sources": {
+   "about-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c7ab1cda2ca1b558753d873b352813b2e37ad43355179402f73afb95e9cdd85e",
+    "status": 200,
+    "textLines": 81,
+    "url": "https://pcbucs.com/about-us/"
+   },
+   "component-provider-services": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "956cf53a44f20a1b31f3c14b6e89f48a435c646e7d1ebaa8e1f1576951d42b33",
+    "status": 200,
+    "textLines": 59,
+    "url": "https://pcbucs.com/component-provider-services/"
+   },
+   "contact-us": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "45a3f029645f779e52c1ce8f9f95dccf46a2de6f44381745bebf677a7d6b19b8",
+    "status": 200,
+    "textLines": 91,
+    "url": "https://pcbucs.com/contact-us/"
+   },
+   "designserviceuk": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d0ebc62e3e51c6f08c8edb9329a885b4d79056f761b6cbc340c3f079eae55f70",
+    "status": 200,
+    "textLines": 51,
+    "url": "https://pcbucs.com/designserviceuk/"
+   },
+   "double-sided-pcb-double-sided-printed-circuit-board": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "539527b34aff030ca22c111bcbaa29f7bd03eb135e02c07de560dc38f1c22e38",
+    "status": 200,
+    "textLines": 35,
+    "url": "https://pcbucs.com/double-sided-pcb-double-sided-printed-circuit-board/"
+   },
+   "flex-pcb-flexible-printed-circuit-board": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bac63128aeab018c50336b7dc5cb46d36ea261da2725d94ac95f1e6dc61c314b",
+    "status": 200,
+    "textLines": 48,
+    "url": "https://pcbucs.com/flex-pcb-flexible-printed-circuit-board/"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "031d3f11e86763a851d9ed0a39cb62dd7c767cda93f5315bc920ca1717e9f86e",
+    "status": 200,
+    "textLines": 41,
+    "url": "https://pcbucs.com/pcb-assembly-services"
+   },
+   "metal-core-pcb-mcpcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b7eadb52a981365fce9dbca4b801879a13e87ef9a5a037b569be09faeb182926",
+    "status": 200,
+    "textLines": 45,
+    "url": "https://pcbucs.com/metal-core-pcb-mcpcb/"
+   },
+   "metform-form-universal-circuit-system": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ee3369cd6a8c5e39e5ec7224b0d6f389d5beb4381e0b4ccf3411db228091b342",
+    "status": 200,
+    "textLines": 4,
+    "url": "https://pcbucs.com/metform-form/universal-circuit-system/"
+   },
+   "multi-layer-pcb-multi-layer-printed-circuit-board": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ecedce8bd3d5bb3206f91fa613b82ea2d66bbd86598e98c030deec08aa0e3e28",
+    "status": 200,
+    "textLines": 39,
+    "url": "https://pcbucs.com/multi-layer-pcb-multi-layer-printed-circuit-board/"
+   },
+   "pcb-designing-service": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3beba9056302d28f3ace87512de29a258f9aa7155a685a561a166b3bea2b1520",
+    "status": 200,
+    "textLines": 50,
+    "url": "https://pcbucs.com/pcb-designing-service/"
+   },
+   "pcb-stencil-service": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c9f86e950d3aedc9e8afe53e96f3b1e6ca110ae8728a047ffab851de58f5fd2d",
+    "status": 200,
+    "textLines": 51,
+    "url": "https://pcbucs.com/pcb-stencil-service/"
+   },
+   "single-sided-pcb-single-sided-printed-circuit-board": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d9d85266197c409169f08b27555229853fdfa0dee37dd7d513c08b3a39e330bd",
+    "status": 200,
+    "textLines": 24,
+    "url": "https://pcbucs.com/single-sided-pcb-single-sided-printed-circuit-board/"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "SMT double-sided",
+   "Through-hole (THT) assembly"
+  ],
+  "CO-004": 1998,
+  "FAB-001": 1,
+  "FAB-005": [
+   "Aluminium metal core PCB (MCPCB)",
+   "Polyimide flex PCB"
+  ],
+  "NRE-012": [
+   "Laser-cut stainless steel stencil",
+   "Step (stepped) stencil"
+  ],
+  "QA-002": [
+   "Functional test (FCT)"
+  ],
+  "SRC-001": [
+   "Consigned / kitted (customer supplies all parts)",
+   "Parts from our own in-stock library",
+   "Global distributor sourcing"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "component-provider-services",
+     "quote": "for sourcing, supplying, and managing electronic components for your PCB assembly projects."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "double-sided-pcb-double-sided-printed-circuit-board",
+     "quote": "Through-Hole and Surface-Mount Components"
+    },
+    {
+     "src": "double-sided-pcb-double-sided-printed-circuit-board",
+     "quote": ": Double-sided PCBs can accommodate both through-hole and surface-mount technology"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "Founded in 1998,"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "contact-us",
+     "quote": "- Single-Sided PCB (Single-Sided Printed Circuit Board)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "contact-us",
+     "quote": "- Metal Core PCB (MCPCB)"
+    },
+    {
+     "src": "contact-us",
+     "quote": "- Flex PCB (Flexible Printed Circuit Board)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "NRE-012": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-stencil-service",
+     "quote": "Laser-Cut Stainless Steel Stencils"
+    },
+    {
+     "src": "pcb-stencil-service",
+     "quote": "Step Stencils"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-designing-service",
+     "quote": "PCB prototyping, ensuring that the design works as We also help with functional testing to validate the circuit before moving to full-scale production."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "of our vast distribution network we are capable of delivering our consignments within a stipulated time frame to our client’s specified"
+    },
+    {
+     "src": "component-provider-services",
+     "quote": "supply chain management ensures that you have the right components in stock when you need them, reducing the risk of delays and production"
+    },
+    {
+     "src": "component-provider-services",
+     "quote": "We provide global sourcing of high-quality electronic components for your PCB assembly."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

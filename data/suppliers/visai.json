@@ -1,0 +1,180 @@
+{
+ "supplier": {
+  "id": "visai",
+  "name": "Visai Technologies",
+  "basis": "extracted",
+  "website": "https://visaitechnologies.com",
+  "comment": null,
+  "sources": {
+   "control-panel-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3c129c92c28a6b9f71b1606b8b79e4ca4856631cf221c38c8fed52fb82eb072c",
+    "status": 200,
+    "textLines": 29,
+    "url": "https://www.visaitechnologies.com/control-panel.html"
+   },
+   "float-switch-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "17cc6c61f5a9eda9d6a8a6658a7b8689df8b3fc62304dee6f9eff6d760be92f0",
+    "status": 200,
+    "textLines": 7,
+    "url": "https://www.visaitechnologies.com/float-switch.html"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0390dc1964bf4c90d4b33d0af32ad5aeb736e07a23621a6a866414f77551f284",
+    "status": 200,
+    "textLines": 74,
+    "url": "https://www.visaitechnologies.com/pcb-assembly.html"
+   },
+   "motor-starter-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5706d5ce458b57833d747019fc0b0407ffb96dcdc1a0c0cfdb5f3fe43c268646",
+    "status": 200,
+    "textLines": 24,
+    "url": "https://www.visaitechnologies.com/motor-starter.html"
+   },
+   "new-items-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "61ae301ef73fe30f6bc684e3c6f508bc696481b8cb59cfd1b948ac9398d86e00",
+    "status": 200,
+    "textLines": 6,
+    "url": "https://www.visaitechnologies.com/new-items.html"
+   },
+   "our-product-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "631f06f08b4f3f81909075a1c8212cb0a3e02c22070a6aad86107397f5c8e42f",
+    "status": 200,
+    "textLines": 158,
+    "url": "https://www.visaitechnologies.com/our-product.html"
+   },
+   "panel-accessories-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "35534670880a21873b25806aff30752c41e460821f3cacc8a1ffc734e43c6b6e",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://www.visaitechnologies.com/panel-accessories.html"
+   },
+   "pcb-board-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f36ac3bcc5781495910959a1cdf63f2eeaaeda975e264e6b414ef3284006b0d9",
+    "status": 200,
+    "textLines": 152,
+    "url": "https://www.visaitechnologies.com/pcb-board.html"
+   },
+   "relay-board-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "320e6dc8d6868a861b2a709b8938669fb71567121f4a97a98ed043dfab325615",
+    "status": 200,
+    "textLines": 72,
+    "url": "https://www.visaitechnologies.com/relay-board.html"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "Through-hole (THT) assembly"
+  ],
+  "ASM-032": [
+   "Box build / enclosure and cable harness integration"
+  ],
+  "FAB-001": 1,
+  "FAB-005": [
+   "Aluminium metal core PCB (MCPCB)"
+  ],
+  "FAB-024": [
+   "Controlled impedance"
+  ],
+  "FAB-050": [
+   "Laser microvias"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "PCB Assembly Board"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-board-html",
+     "quote": "ROW: Machines | SMT Line, Through Hole Line, Box Build Line"
+    },
+    {
+     "src": "pcb-board-html",
+     "quote": "Components Soldering Through Hole and SMD"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "our-product-html",
+     "quote": "ROW: Enclosure Material | Plastic"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-board-html",
+     "quote": "ROW: PCB | Single Sided PCB, Double Sided PCB and Multi Layer PCB"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-board-html",
+     "quote": "Aluminum Base"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-board-html",
+     "quote": "We focus on multi-layer printed circuit boards, impedance Controlled circuit boards and HDI PCBs in varying complexities,"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-050": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-board-html",
+     "quote": "printed circuit boards, impedance Controlled circuit boards and HDI PCBs in varying complexities,"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

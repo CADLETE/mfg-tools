@@ -1,0 +1,22 @@
+{
+ "supplier": {
+  "id": "garg-electronics",
+  "name": "Garg Electronics",
+  "basis": "extracted",
+  "website": "https://gargelectronics.com",
+  "comment": null,
+  "sources": {
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "879dddab203a7e7b433cb2d6744ca52e2eda33d1ccb3bc0a0c6076e0522fd809",
+    "status": 200,
+    "textLines": 4,
+    "url": "http://gargelectronics.com"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {},
+ "detail": {}
+}

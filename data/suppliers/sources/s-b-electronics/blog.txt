@@ -1,0 +1,149 @@
+SOURCE: https://www.sbelectronics.co.in/blog/
+FETCHED: 2026-10-18
+
+PCB Manufacturing Blog – Tips, Guides & Industry News | S.B. Electronics
+Home
+/
+Support
+PCB Manufacturing Blog – Tips, Guides & Industry News
+File submission guidance, FAQs, ordering process, and direct access to our team — 25+ years of PCB manufacturing expertise at your service.
+How can we help?
+Common Support Topics
+📁
+File Requirements
+What files to send, how to export Gerbers correctly, and what other documents we need before production starts.
+See file guide →
+💰
+Getting a Quote
+How to use our instant quote tool, what information to provide, and what happens after you submit a request.
+See the process →
+🕐
+Lead Times
+Typical turnaround times for prototypes and production runs, and how to request express fabrication.
+See FAQs →
+📦
+Order Status
+Questions about an existing order, revision updates, or shipment tracking — contact our team directly.
+Contact us →
+🔬
+Technical Questions
+DFM review, stack-up advice, material selection, and IPC class requirements — speak to our engineering team.
+Talk to engineers →
+🚚
+Shipping & Delivery
+We ship across India and internationally. For delivery estimates and logistics queries, contact us with your pincode.
+Ask about shipping →
+File preparation
+What Files Do We Need?
+To start fabrication we need your Gerber files exported from your PCB design tool (KiCad, Altium, Eagle, EasyEDA, etc.). Send them as a ZIP archive to our email or upload them through the quote form.
+For assembly orders, also include your Bill of Materials (BOM) and component centroid / pick-and-place file. The more information you provide up front, the faster we can confirm your quote.
+Required for fabrication
+Gerber files for all copper layers (RS-274X format)
+Drill file (.DRL or Excellon format)
+Board outline / mechanical layer
+Solder mask layers (top & bottom)
+Silkscreen layers (top & bottom, if applicable)
+Additional files for assembly
+Bill of Materials (BOM) — Excel or CSV
+Component centroid / pick-and-place file
+Assembly drawing or reference image (optional but helpful)
+Tips for clean Gerber export
+Export all layers including edge cuts / board outline
+Use RS-274X Gerber format (not RS-274D)
+Include separate drill file in Excellon format
+Do not merge all layers into a single file
+Name layers clearly — e.g. Top Copper, Bottom Copper, F.Mask, B.Mask
+ZIP all files into a single archive before sending
+Include board thickness, copper weight, and finish in your message
+📧 Send files to:
+sbelectronics01@gmail.com
+Placing an order
+How the Quote & Order Process Works
+From your first enquiry to boards at your door — here's what to expect at each step.
+1
+Submit your files or use the instant quote tool
+Send your Gerber ZIP and board specifications via email or use the online quote calculator for standard boards. Include quantity, material, layers, finish, and any special requirements.
+2
+We review and confirm pricing
+Our team reviews your files for DFM issues and confirms pricing within one business day. If we find any questions or concerns in your files, we'll contact you before proceeding.
+3
+Order confirmation and payment
+Once you approve the quote, we confirm your order details, revision, and delivery address. Payment terms are confirmed at this stage — production begins after confirmation.
+4
+Production and inspection
+Your boards enter our production line. Each order goes through our standard inspection stages — AOI, electrical test, and final visual check — before packaging.
+5
+Dispatch and delivery
+Boards are packed and dispatched by your agreed date. We'll send tracking details when your shipment leaves our facility. We ship across India and internationally.
+Open quote calculator
+Email us your files
+Common questions
+Frequently Asked Questions
+What is the minimum order quantity (MOQ)?
++
+There is no strict minimum order quantity — we manufacture from a single prototype board upwards. Pricing per unit reduces at higher quantities. Contact us for specific pricing based on your board specs and quantity.
+What is the standard turnaround time for PCB fabrication?
++
+Standard fabrication lead time depends on board complexity, quantity, and current production load. Simple single or double-sided boards can often be turned around in 3–7 working days. Multilayer and complex boards typically take longer. Express 24-hour turnaround is available for urgent prototype requirements — ask our team when you submit your files.
+What PCB types do you manufacture?
++
+We manufacture Single Sided PCBs, Double Sided PTH (through-hole plating) and NON-PTH PCBs, Multilayer PCBs, and Flexible PCBs. We prioritise
+high-grade FR-4
+with
+Tg 150 °C and Tg 170 °C
+class options for quality-critical builds. For the full list, see our
+PCB Fabrication
+page and the other service pages in the menu above.
+Do you offer RoHS-compliant (lead-free) manufacturing?
++
+Yes. We offer lead-free surface finishes including ENIG (Electroless Nickel Immersion Gold), lead-free HASL, and OSP (Organic Solderability Preservative). Please specify your finish requirement when requesting a quote.
+What surface finishes are available?
++
+We offer HASL (leaded), HASL lead-free, ENIG, and OSP finishes. HASL is the most common and cost-effective option for standard commercial boards. ENIG is recommended for fine-pitch SMT components, flat pads, and press-fit connectors.
+Do you perform electrical testing on every board?
++
+Yes. 100% electrical continuity and isolation testing (E-test) is performed on every board before dispatch. This confirms there are no opens or shorts in the net list, so you receive boards that match your design intent.
+Can you do PCB assembly as well as fabrication?
++
+Yes — we offer full turnkey PCB assembly (SMT, through-hole, and mixed). Send us your Gerber files, BOM, and centroid file for a combined fabrication and assembly quote. We also support consigned material assembly where you supply the components. Visit our
+Assembly service page
+for details.
+What solder mask colours are available?
++
+We offer Green, Red, Blue, Black, White, and Yellow solder mask. Green is the standard and most readily available colour. Other colours may have slightly longer lead times — please mention your preference when requesting a quote.
+Do you ship outside India?
++
+Yes, we ship internationally. Shipping costs and lead times vary by destination. Please mention your delivery country when requesting a quote and we'll include shipping options in our response.
+How do I track my order?
++
+We send tracking details by email when your shipment is dispatched. If you have questions about an order in production, contact us at
+sbelectronics01@gmail.com
+or call
++91 9624 170 703
+with your order reference.
+Still need help?
+Talk to Our Team Directly
+Our team responds to enquiries within one business day — usually faster. For urgent production issues or time-critical quotes, call us directly.
+We're based in Gandhinagar, Gujarat and operate Monday to Saturday. Engineering questions, DFM reviews, and order queries are all welcome.
+Technical support and DFM review
+Quote clarifications and order updates
+Shipping and delivery queries
+Sample and trial orders
+Contact support
+Email
+sbelectronics01@gmail.com
+Phone
++91 9624 170 703
+Address
+Plot No. B-105, G.I.D.C., Electronics Estate, Sector-25, Gandhinagar — 382024, Gujarat, India.
+Working hours
+Monday – Saturday, 9:00 AM – 6:00 PM IST
+Response time
+Within 1 business day (typically same day)
+Go to contact page
+Open quote calculator
+📝
+Technical Blog — Coming Soon
+We're preparing a library of PCB design guides, manufacturing tips, IPC standards explainers, and case studies. Check back soon — or
+drop us your email
+and we'll let you know when new articles are published.

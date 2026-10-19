@@ -1,0 +1,2005 @@
+{
+ "supplier": {
+  "id": "centum-electronics",
+  "name": "Centum Electronics Ltd",
+  "basis": "extracted",
+  "website": "https://centumindia.com",
+  "comment": null,
+  "sources": {
+   "10-year-partnership-with-thales": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "603ece7d84afe8fe8941dff8b5e2e1806ec205c2293e98896b888879927c5cfd",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://centumelectronics.com/10-year-partnership-with-thales/"
+   },
+   "17-indian-firms-invited-to-join-league-of-global-growth-companies": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "dc3a824f20605a5b24d36af58c07465bddc690f94911d6a2f01a58bb9eccc2c4",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://centumelectronics.com/17-indian-firms-invited-to-join-league-of-global-growth-companies/"
+   },
+   "2019-cop-dossier-communication-on-progress-published": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6a79b834c7c57cf841df1f0142446278ca21dd46cc6450c23b0b8ef09dc81848",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://centumelectronics.com/2019-cop-dossier-communication-on-progress-published/"
+   },
+   "2nd-indian-national-conference-on-antennas-propagation-incap-2019": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6e5866b7e7a9f8dc1d582683921f96446b703d4a0babafe6cafaa9de2b93b919",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://centumelectronics.com/2nd-indian-national-conference-on-antennas-propagation-incap-2019/"
+   },
+   "2nd-national-conference-on-small-satellite-technology-and-applications": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ec720de65f799904815e1829edb38a19d7233271d5ceb54bc2568ba416e6a4f9",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://centumelectronics.com/2nd-national-conference-on-small-satellite-technology-and-applications-ncssta-2020-edition/"
+   },
+   "7th-december-2022-avanza-inauguration": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f70681c8673dd5a45938e55f7b468a341872d044896c7713b30480eba4a92931",
+    "status": 200,
+    "textLines": 20,
+    "url": "https://centumelectronics.com/7th-december-2022-avanza-inauguration/"
+   },
+   "after-sales-services": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c208e2d69dddbcc0fe2297d7bbd9bd8685c6be745a510825722d797a16e21974",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://centumelectronics.com/after-sales-services/"
+   },
+   "airbus-visit-in-india": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c8ddcbc3c7551f53919e261ec95976c23648245c4c3953ed1591897a55609596",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://centumelectronics.com/airbus-visit-in-india/"
+   },
+   "ambassador-of-argentina-at-yelahanka-facility": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "489d57ac596c95f28785b859e5a97014d34392a2041ccd8b14863ba30c82f885",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://centumelectronics.com/ambassador-of-argentina-at-yelahanka-facility/"
+   },
+   "annual-general-meeting": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e1e8887cbd0e1a223998f930bfb90c10b2398a034a37ae06229c2688a8069444",
+    "status": 200,
+    "textLines": 137,
+    "url": "https://centumelectronics.com/annual-general-meeting/"
+   },
+   "annual-report-2011-2012": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "733f17dca95a318125f258c4fff6309f4f9f761b3170234c105205debab82650",
+    "status": 200,
+    "textLines": 29,
+    "url": "https://centumelectronics.com/annual-report/2011-2012/"
+   },
+   "annual-report-2012-2013": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5eb9ea19810decf802d49bf2aa9879d9e44922e5140f7c0061f5f8506895abfd",
+    "status": 200,
+    "textLines": 29,
+    "url": "https://centumelectronics.com/annual-report/2012-2013/"
+   },
+   "annual-report-2013-2014": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9d6ea60af9e096ebb98042963494ad896e7b4093cf98f3dee9aeae3f5ef5e812",
+    "status": 200,
+    "textLines": 29,
+    "url": "https://centumelectronics.com/annual-report/2013-2014/"
+   },
+   "annual-report-2014-2015": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c0668725642a6d74636ea36d165af646eb9b932641cb97186fb57fe58edd7f85",
+    "status": 200,
+    "textLines": 29,
+    "url": "https://centumelectronics.com/annual-report/2014-2015/"
+   },
+   "annual-report-2015-2016": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7f853558deb38b13bc4fe02cc9de6375568d2a40220fac3646cc7cd42a705aeb",
+    "status": 200,
+    "textLines": 29,
+    "url": "https://centumelectronics.com/annual-report/2015-2016/"
+   },
+   "annual-report-2016-2017": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c2cd7c133770ada4a9cb42a05c8eec47d247b2aea546aa09983c626dc7882ef4",
+    "status": 200,
+    "textLines": 29,
+    "url": "https://centumelectronics.com/annual-report/2016-2017/"
+   },
+   "annual-report-2017-2018": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "85006df75ab3f0fdfe937fe1cbec3ab130f7c93dc4dbb39c33da85463d67efc1",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://centumelectronics.com/annual-report/2017-2018/"
+   },
+   "annual-report-2018-2019": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f88daa73d0991ec9f181fb1e6f2f730929783992e534effb0e5d5ca63fc44a07",
+    "status": 200,
+    "textLines": 37,
+    "url": "https://centumelectronics.com/annual-report/2018-2019/"
+   },
+   "annual-report-2019-2020": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f4a34a1dcb159e0e0d3c5103f278b63adfffb9fcea5e9063c0b7e4314764921d",
+    "status": 200,
+    "textLines": 34,
+    "url": "https://centumelectronics.com/annual-report/2019-2020/"
+   },
+   "annual-report-2020-2021": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "02d0d6cd3b9ec0ca5cb483576cb9a616b61fabb5527109ebb57334357a5837e3",
+    "status": 200,
+    "textLines": 34,
+    "url": "https://centumelectronics.com/annual-report/2020-2021/"
+   },
+   "annual-report-2021-2022": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c67d31fbcdd3a10a5b1a9ecee546e86c613412b70236e50994b0d9b37f85f0ff",
+    "status": 200,
+    "textLines": 34,
+    "url": "https://centumelectronics.com/annual-report/2021-2022/"
+   },
+   "annual-report-2022-2023": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cec5c72ecb960ee016bf68dc33bb231462dac6f0c6b560241960c4b3b8ac2639",
+    "status": 200,
+    "textLines": 34,
+    "url": "https://centumelectronics.com/annual-report/2022-2023/"
+   },
+   "annual-report-2023-2024": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "63880f7eca75b216d698a087dfa4c7cee89bc8072aa2187ac0f8045fabddb1b4",
+    "status": 200,
+    "textLines": 35,
+    "url": "https://centumelectronics.com/annual-report/2023-2024/"
+   },
+   "annual-report-2024-2025": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8ee8e7f519a4b8200cf3920bc310a39afc836b33ef381bbe81fe7f46a146e6da",
+    "status": 200,
+    "textLines": 34,
+    "url": "https://centumelectronics.com/annual-report/2024-2025/"
+   },
+   "annual-report": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9ded57664d636f6d7f7689a13d5052b283c13d6fab3e119fae9affd66f70234b",
+    "status": 200,
+    "textLines": 31,
+    "url": "https://centumelectronics.com/annual-report/"
+   },
+   "annual-return": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2283e89eabecc1d82eeb391141dfd08bf0e6c19fa7f18eb2eb10409a51a3a8fb",
+    "status": 200,
+    "textLines": 45,
+    "url": "https://centumelectronics.com/annual-return/"
+   },
+   "apparao-v-mallavarapu-has-been-honored-with-the-prestigious-chevalier-": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "02837fdc4e3cb0559867472701d095477e5c03eda39ef2d10a334456a1389ff5",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://centumelectronics.com/apparao-v-mallavarapu-has-been-honored-with-the-prestigious-chevalier-de-lordre-national-du-merite/"
+   },
+   "awards-certifications": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4c7af555128f3c5d3394b3f6db15d6a73edf1d3d6a472fe798c316d8052b3c61",
+    "status": 200,
+    "textLines": 113,
+    "url": "https://centumelectronics.com/awards-certifications/"
+   },
+   "bengaluru-space-expo-2022": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "72d5aa877422d0b6dc406016c7494b2525a68ab7173c3745e147e681882213ba",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://centumelectronics.com/bengaluru-space-expo-2022/"
+   },
+   "best-wishes-2023": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "71362685eceadf4d71b1685360d1091321ae94ffa777d4df09e02876e09c4e1c",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://centumelectronics.com/best-wishes-2023/"
+   },
+   "board-of-directors": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e90b0f5a88e75b54949c93f90ae3c96d11d6ff98b6cc5cd1196f6ebe730d7eab",
+    "status": 200,
+    "textLines": 71,
+    "url": "https://centumelectronics.com/board-of-directors/"
+   },
+   "brazil-opens-consulate-in-bengaluru": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "89b83ba87b71e67ac33337c946b5360aa67db0ae2d1367945d21aeb46fcb6ba3",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://centumelectronics.com/brazil-opens-consulate-in-bengaluru/"
+   },
+   "build-to-specification": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bc7ce166253021660173284a4dcead411377f71471878fc73f427b9391d95d05",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://centumelectronics.com/build-to-specification/"
+   },
+   "cad": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "35142c9191438937cb0e9edd51d4a66f26d5d4f5e52ab6a739b98f2589468a4e",
+    "status": 200,
+    "textLines": 15,
+    "url": "https://centumelectronics.com/cad/"
+   },
+   "centum-adeneo-become-centum-ts": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "25da05c2c96c79ef2a3ed09908c5d88a8b9e48661ba930bbf813a322767c43e8",
+    "status": 200,
+    "textLines": 26,
+    "url": "https://centumelectronics.com/centum-adeneo-become-centum-ts/"
+   },
+   "centum-adenes-success-story": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "881809da2b74e363bb65bb623a3894cf3e0f18825e19ae86449750d45d910360",
+    "status": 200,
+    "textLines": 18,
+    "url": "https://centumelectronics.com/centum-adenes-success-story/"
+   },
+   "centum-electronics-acquires-french-adetel-group": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "87cbcc691c6636555a21954495573717301c8895f0a68377868cb6e18beae366",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://centumelectronics.com/centum-electronics-acquires-french-adetel-group/"
+   },
+   "centum-electronics-awarded-by-centre-for-military-airworthiness-and-ce": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c931d065bb85e246669fd5e0ecb4920a174a02f4afb741518c7f4553591db4c5",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://centumelectronics.com/centum-electronics-awarded-by-centre-for-military-airworthiness-and-certification-cemilac/"
+   },
+   "centum-electronics-inaugurates-state-of-the-art-design-and-manufacturi": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3df0beee99e0114d7d9e754ed479a838050566958524957968985a9304ec5b2b",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://centumelectronics.com/centum-electronics-inaugurates-state-of-the-art-design-and-manufacturing-facility-in-bengaluru/"
+   },
+   "centum-electronics-inauguration-coverage-deccan-herald": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f6aaf106bb2ec8f1f21ff2cdc21e49a06e35b74615159b3c421a5b0e01766cc4",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://centumelectronics.com/centum-electronics-inauguration-coverage-deccan-herald/"
+   },
+   "centum-electronics-inauguration-coverage-times-of-india": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1e2941e51bd96d1851e334a81b9d30c16f9e805de192f50363033500109776ba",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://centumelectronics.com/centum-electronics-inauguration-coverage-times-of-india/"
+   },
+   "centum-electronics-limited-inaugurates-new-space-facility-in-yelahanka": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f7f2cdd705a7fdb549cf9200a455daa09d08de6d34c1b0183b70837a0bd07297",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://centumelectronics.com/centum-electronics-limited-inaugurates-new-space-facility-in-yelahanka/"
+   },
+   "centum-electronics-limited-indra-sistemas-have-signed-an-mou": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "205954fa8e04b401735d81c6a1ba1c14511841398f9dbce11744172b50e1e35f",
+    "status": 200,
+    "textLines": 18,
+    "url": "https://centumelectronics.com/centum-electronics-limited-indra-sistemas-have-signed-an-mou/"
+   },
+   "centum-electronics-limited-signed-a-mou-with-reva-university": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2c7077baf5b89eb4e46c646136a81b4f9449fc6d92b08b13cdfa5dcc6cf2df50",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://centumelectronics.com/centum-electronics-limited-signed-a-mou-with-reva-university/"
+   },
+   "centum-electronics-ltd-electronics-limited-strengthens-partnership-wit": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "254911ac81d4f5327fd065ca54f4c8084e44c918083e702b7ca0b1653972deed",
+    "status": 200,
+    "textLines": 28,
+    "url": "https://centumelectronics.com/centum-electronics-ltd-electronics-limited-strengthens-partnership-with-thales-to-manufacture-flight-avionics-sub-systems/"
+   },
+   "centum-electronics-ltd-in-the-top-5-exporting-electronics-companies": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9dc64111f12897c78f1ebc4f2b97aaed8d4c0aa33d82a0e275b500bd448452cf",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://centumelectronics.com/centum-electronics-ltd-in-the-top-5-exporting-electronics-companies/"
+   },
+   "centum-electronics-received-an-award-from-the-icai": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "997b7c71a93968c4d962f698d17df7d1f561b20eee41b4ccd43287b95de5b965",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://centumelectronics.com/centum-electronics-received-an-award-from-the-icai/"
+   },
+   "centum-electronics-received-industry-excellence-award-from-iei": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "85804e0ed868b37e335a5cb5eeb4029bc2fc312c6c78a9af7584e112a59053ce",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://centumelectronics.com/centum-electronics-received-industry-excellence-award-from-iei/"
+   },
+   "centum-electronics-received-new-orders-from-an-indian-defence-enterpri": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6d0aba9f6518f086f824866d428234e3aac5c786c1158ff7e811f829f7775ff3",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://centumelectronics.com/centum-electronics-received-new-orders-from-an-indian-defence-enterprise/"
+   },
+   "centum-featured-in-cio-review-india-magazine-for-20-most-promising-eng": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "07c3ff786829bae50d7df5bfb7677b32bb04d4e4831e98b53f616db18414b153",
+    "status": 200,
+    "textLines": 15,
+    "url": "https://centumelectronics.com/centum-featured-in-cio-review-india-magazine-for-20-most-promising-engineering-software-solution-providers-2018/"
+   },
+   "centum-food-fest-a-csrinitiatives": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ac5f986942caaff1de759eb62a3abe9c172c9954f5b8bd0324dacc24589b7aaf",
+    "status": 200,
+    "textLines": 14,
+    "url": "https://centumelectronics.com/centum-food-fest-a-csrinitiatives/"
+   },
+   "centum-group-takes-action-to-fight-covid-19-in-india": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "dbc7f7cc21b9bb06d19c9035786b45bd632cb22f07dba3773883729efd3b3b3b",
+    "status": 200,
+    "textLines": 18,
+    "url": "https://centumelectronics.com/centum-group-takes-action-to-fight-covid-19-in-india/"
+   },
+   "centum-in-forbes-asias-200-bub-list": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d063d9108b0850e3f49b991c5390ae00635536249c1409dee4e26e34efe13e4c",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://centumelectronics.com/centum-in-forbes-asias-200-bub-list/"
+   },
+   "centum-in-strategic-electronics-summit-2016": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a9bcfa4cf7d40af8022a5adcaad82077fe5f2498eadde44559c0047df3cfc78f",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://centumelectronics.com/centum-in-strategic-electronics-summit-2016/"
+   },
+   "centum-is-proud-to-be-associated-with-indias-mars-mission": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5a2857ad2d1884ca176e1ebe1961de5d30bea34bee1f22ad12e19c176de19488",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://centumelectronics.com/centum-is-proud-to-be-associated-with-indias-mars-mission/"
+   },
+   "centum-received-a-new-order-worth-rs-71-crore": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "33b55e39b6d990909cae14f55763219e22f4f85ca5e29fe10eab3567553596c4",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://centumelectronics.com/centum-received-a-new-order-worth-rs-71-crore/"
+   },
+   "centum-received-three-awards-from-elcina": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2eafc4109ebe12e0a8ddfbd2953c5cdd2d47619bf84869f718fd7671fb4e1e62",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://centumelectronics.com/centum-received-three-awards-from-elcina/"
+   },
+   "centum-receives-the-defence-technology-award": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9fe5719c3b3a6aa4fb6bb5aa3d39e33b5772d6f613ed3cbd43203178e9e8f28d",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://centumelectronics.com/centum-receives-the-defence-technology-award/"
+   },
+   "centum-support": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ab2e774088a433086790553b92c1db289728c5d2d44c81f201b9730bb6d5270e",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://centumelectronics.com/centum-support/"
+   },
+   "centum-ts-has-been-awarded": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d371d554d1b2b71a05d68b1d6db35f0d39809a76891051addb3b93b086c28481",
+    "status": 200,
+    "textLines": 15,
+    "url": "https://centumelectronics.com/centum-ts-has-been-awarded/"
+   },
+   "chancellor-reva-university-dr-p-shyama-raju-and-his-leadership-team-vi": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8ce0d3a4e1409328ed07ea1658a5a7be10cc9917137e780b22b4e6a78fef5811",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://centumelectronics.com/chancellor-reva-university-dr-p-shyama-raju-and-his-leadership-team-visited-centum-electronics/"
+   },
+   "chandrayaan-3-project": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cd536c848fe6eddbe957342448958c642a08e68b6a1227426545b233e2d107da",
+    "status": 200,
+    "textLines": 14,
+    "url": "https://centumelectronics.com/chandrayaan-3-project/"
+   },
+   "choose-france-2021-international-business-summit": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "451ab36a81a8f1ab0ed8edbeb12ae4fb425fcb481d9f67f3ec3777312f77bd16",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://centumelectronics.com/choose-france-2021-international-business-summit/"
+   },
+   "choose-france-summit-2022": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "374184732fd03f7aee96b6c33aba66e8ff1b43b627aeddc875d74e5c0e170e85",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://centumelectronics.com/choose-france-summit-2022/"
+   },
+   "cii-international-space-conference-exhibition": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3735391be8c256da3425a526e3db9726ec471eb5fe0724078a5ab8ab9bb79dab",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://centumelectronics.com/cii-international-space-conference-exhibition/"
+   },
+   "conference-on-semiconductor-eco-system-in-india": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b3f4d72cda9d87a4d1e69e79e01b754dfba8da78db26fb04db3666b981521f84",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://centumelectronics.com/conference-on-semiconductor-eco-system-in-india/"
+   },
+   "contact-details": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1e7ddfd510aefe1e2323e6a5e8dba03e823d03ab2bd36d44a1920f014b7a02a2",
+    "status": 200,
+    "textLines": 28,
+    "url": "https://centumelectronics.com/contact-details/"
+   },
+   "contact-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0f0c1a5302e6c8511508edff40dde00ec4f4cc919ef9aa750bf6874fa5f93cee",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://centumelectronics.com/contact-us/"
+   },
+   "defexpo22-gandhinagar-gujarat": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8969f8b350a01a4ea901729262c584576f72ca81ba0fae01a480aebafb08ece5",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://centumelectronics.com/defexpo22-gandhinagar-gujarat/"
+   },
+   "defspace-symposium": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "51f67b2664c75513bfd35fb55681d616b23440430fff7e8d465357a20a94db65",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://centumelectronics.com/defspace-symposium/"
+   },
+   "disclaimer": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5fb2a709b635d3efe94e2ae7493786c7fed3b8127b11b95dcd982bc2f9058687",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://www.centumelectronics.com/disclaimer/"
+   },
+   "e2v-and-centum-adeneo-partner-to-create-the-worlds-smallest-multicore-": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cc1df8efd5c93924dd958734db3831f389291e0f360803ed8abb49526ed2440e",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://centumelectronics.com/e2v-and-centum-adeneo-partner-to-create-the-worlds-smallest-multicore-computer-for-aerospace-applications/"
+   },
+   "electronic-equipment-design": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f8b143d2a236df4588c52484f2e4293cab23805661aaae69c26df22ec53ddd43",
+    "status": 200,
+    "textLines": 14,
+    "url": "https://centumelectronics.com/electronic-equipment-design/"
+   },
+   "embedded-software": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "00c8bb0ae58dfdb40b35566fbb1438b9128dc9c61e87b24ce77d0e382eddd7fa",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://centumelectronics.com/embedded-software/"
+   },
+   "engineering-services": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7c593e964cd56b638848c76ceea549967e4c963c85a26a7a07082871ec12e79d",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://centumelectronics.com/engineering-services/"
+   },
+   "event-isro-over-the-moon": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0fc67ad017b8e7b72d492174cc6240a50676a5887f3fd29b1da6dcfcceb87046",
+    "status": 200,
+    "textLines": 14,
+    "url": "https://centumelectronics.com/event-isro-over-the-moon/"
+   },
+   "exclusive-round-table-meeting-the-economic-attractiveness-of-france-in": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3f347a15506b7f6bde16ad1107d6e3e02b4b8ae47a8f85189aa7f32b7dbb64fb",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://centumelectronics.com/exclusive-round-table-meeting-the-economic-attractiveness-of-france-in-the-context-of-brexit/"
+   },
+   "exclusive-roundtable-choose-france-post-brexit": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9c2cc20e1e79d9f40b1e575ca9a86f2269b18094d2e421ca9896cedcce4cb9fd",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://centumelectronics.com/exclusive-roundtable-choose-france-post-brexit/"
+   },
+   "fifth-patent-granted-to-strategic-electronics-business-unit-design-tea": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4ce07c9391cb86ee409d24d6ad8f2a9f92e3fe5930547b90ec8a4b1e8f3a0835",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://centumelectronics.com/fifth-patent-granted-to-strategic-electronics-business-unit-design-team/"
+   },
+   "financial-results-2010-2011": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fb5690f8531ab42ce46f77033121c805ebf3455285f8532b09afbfcbf882447f",
+    "status": 200,
+    "textLines": 64,
+    "url": "https://centumelectronics.com/financial-results/2010-2011/"
+   },
+   "financial-results-2011-2012": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f13e4e09d67288193c18ec8800f4d7b666616d0153b68b93a129ebdf25cb69cc",
+    "status": 200,
+    "textLines": 64,
+    "url": "https://centumelectronics.com/financial-results/2011-2012/"
+   },
+   "financial-results-2012-2013": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d4831625e06ac5c8a6fa3805a8eb802b60524b9a2bf187155c8b35a29e2b1b88",
+    "status": 200,
+    "textLines": 64,
+    "url": "https://centumelectronics.com/financial-results/2012-2013/"
+   },
+   "financial-results-2013-2014": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d9cc95f843e4068793090d1b294a42e7e25058ad18cb14ff5a1371fa8dbf1601",
+    "status": 200,
+    "textLines": 64,
+    "url": "https://centumelectronics.com/financial-results/2013-2014/"
+   },
+   "financial-results-2014-2015": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f4e06f9781423f970a5f236ebca2f16a6f6dbe1e8372e9927a69197565d4eed3",
+    "status": 200,
+    "textLines": 64,
+    "url": "https://centumelectronics.com/financial-results/2014-2015/"
+   },
+   "financial-results-2015-2016": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c496d46eafc0246d6cd4e7eda35ba382b6c1975ccdf2e6b8654288ea5c93fd02",
+    "status": 200,
+    "textLines": 64,
+    "url": "https://centumelectronics.com/financial-results/2015-2016/"
+   },
+   "financial-results-2016-2017": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "53cc1654f108765816230c0d21b5bc6a3dc3ea1c26247f3bcb7f40e8cef0148a",
+    "status": 200,
+    "textLines": 64,
+    "url": "https://centumelectronics.com/financial-results/2016-2017/"
+   },
+   "financial-results-2017-2018": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e1c49daa3d3679b4dfd27dcc79207c4376714f6b6594904633608be75f3ceb34",
+    "status": 200,
+    "textLines": 44,
+    "url": "https://centumelectronics.com/financial-results/2017-2018/"
+   },
+   "financial-results-2018-2019": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1d0bc0439332ce15d48fc23d3b6f60f2246ac65233300d7a044a613ee673a2fe",
+    "status": 200,
+    "textLines": 76,
+    "url": "https://centumelectronics.com/financial-results/2018-2019/"
+   },
+   "financial-results-2019-2020": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "61edd869b18578fc82a9831bf2d1940faa660b60914903e07349bfa3d5a41a53",
+    "status": 200,
+    "textLines": 88,
+    "url": "https://centumelectronics.com/financial-results/2019-2020/"
+   },
+   "financial-results-2020-2021": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cf1fa781ad0b59ea6e1c41fbd56759c7655af5392cb80011c318fe5fa4a87986",
+    "status": 200,
+    "textLines": 88,
+    "url": "https://centumelectronics.com/financial-results/2020-2021/"
+   },
+   "financial-results-2021-2022": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "94332a6695e6d1d4d8bf78260524bf1892c0d30c51c251b63ff94c42ad9366f3",
+    "status": 200,
+    "textLines": 88,
+    "url": "https://centumelectronics.com/financial-results/2021-2022/"
+   },
+   "financial-results-2022-2023": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bd4952a81878995902ee0c59e290432fefb69452aa33f13580c2262942e4e782",
+    "status": 200,
+    "textLines": 66,
+    "url": "https://centumelectronics.com/financial-results/2022-2023/"
+   },
+   "financial-results-2023-2024": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "614b1abba8db1257e3614e98cd20131d2b75eb43432e7d258e468a6640814568",
+    "status": 200,
+    "textLines": 102,
+    "url": "https://centumelectronics.com/financial-results/2023-2024/"
+   },
+   "financial-results-2024-2025": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b14738ca06f88cbfc362fc901be82fe523920cb97bdfbb6ad9560900b2bdb043",
+    "status": 200,
+    "textLines": 92,
+    "url": "https://centumelectronics.com/financial-results/2024-2025/"
+   },
+   "financial-results-2025-2026": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a7f45aab1d10f6b9b8c03e415b77d8fffbadd98d83a0c43190dabdd70bcae6d9",
+    "status": 200,
+    "textLines": 90,
+    "url": "https://centumelectronics.com/financial-results/2025-2026/"
+   },
+   "financial-results": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bafe464146f7e030771d8a1968b4e5e6b042a36b148dfba986dee83423197ba9",
+    "status": 200,
+    "textLines": 67,
+    "url": "https://centumelectronics.com/financial-results/"
+   },
+   "fpga": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5f1542a68ee3fa8537f341d4cf42134598023b167bed732fe7e92cf4b19a3f49",
+    "status": 200,
+    "textLines": 14,
+    "url": "https://centumelectronics.com/fpga/"
+   },
+   "group-profile": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "69d298b152dc5ede8a4c38cf3c85be8bcf8f9454f5bdbc0a3e3690a419bb5779",
+    "status": 200,
+    "textLines": 18,
+    "url": "https://centumelectronics.com/group-profile/"
+   },
+   "happy-new-year-2021-from-centums-teams": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bedd089fe1a8adc3e74cd48468d41bbf27d7571abcb91b29671b1d1bd82c6594",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://centumelectronics.com/happy-new-year-2021-from-centums-teams/"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "939566687c6c8266902c1dff73a20b39425cc8d1acd73c0845cdcc2f36ce59ca",
+    "status": 200,
+    "textLines": 106,
+    "url": "https://centumelectronics.com/"
+   },
+   "iaa-isro-asi-symposium-on-human-spaceflight-and-exploration": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "45215fddc595c7203991a445d92ba5a5e848e137c7189c9a0cf2b1a172b30f30",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://centumelectronics.com/iaa-isro-asi-symposium-on-human-spaceflight-and-exploration/"
+   },
+   "idependence-day": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a3dbb9c0b5b38e433606d0d36e368bde7f444329990b686150dac10bf684b1ef",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://centumelectronics.com/idependence-day/"
+   },
+   "iesa-spacetronics-2019": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "da54e1e277eb68e9c7c81792d0d6625073d8036d324b957bc065414c6a5ff30f",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://centumelectronics.com/iesa-spacetronics-2019/"
+   },
+   "iesa-spacetronics-and-deftronics-2019-awards": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9405d0811dac3078ffb6d29921f9942a0be296f29089535f419ee7a588b0c488",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://centumelectronics.com/iesa-spacetronics-and-deftronics-2019-awards/"
+   },
+   "important-you-must-read-the-following-disclaimer-before-continuing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0ac9e0d3faecd00abbc210dd0216cb55495ab7c73c6ae0812ec1c74ff639a698",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://centumelectronics.com/important-you-must-read-the-following-disclaimer-before-continuing/"
+   },
+   "inauguration-of-a-dedicated-lab-for-building-test-bench-and-hardware-i": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e96c3a69336ef001137e04827324b8b342cc1a53311812f21db8a8e65b03137b",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://centumelectronics.com/inauguration-of-a-dedicated-lab-for-building-test-bench-and-hardware-in-centum-adeneo-india/"
+   },
+   "independence-day-2023": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ea488a6d4398b5eb72fe20e4d4654ddef48d3078e5477840f7912dd74865f4a7",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://centumelectronics.com/independence-day-2023/"
+   },
+   "indian-news-civil-general": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "edf244dba027aa3f966a7c5dabe36bb4f9063e792456bc597c93998da9535f42",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://centumelectronics.com/indian-news-civil-general/"
+   },
+   "industrialization": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f1ef7b3b8f3003ed86837d84ecaa43a17b8b0083263d2f6b80a49e303b2b1394",
+    "status": 200,
+    "textLines": 20,
+    "url": "https://centumelectronics.com/industrialization/"
+   },
+   "investor-relations-integrated-governance-2017-2018": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "501c6e6622f8b53b1c20a960bf4182163a26c724bb93294498cb25622a6cc358",
+    "status": 200,
+    "textLines": 26,
+    "url": "https://centumelectronics.com/investor-relations/integrated-governance/2017-2018/"
+   },
+   "investor-relations-integrated-governance-2018-2019": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cf7428c3038fdb5e3f88b894ac5382f286b15cf2aca50fd66fe05648906fe621",
+    "status": 200,
+    "textLines": 34,
+    "url": "https://centumelectronics.com/investor-relations/integrated-governance/2018-2019/"
+   },
+   "investor-relations-integrated-governance-2019-2020": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0ae246b2537be7232fae2c777f708800fad65a9263fd05de30210e8cfa408070",
+    "status": 200,
+    "textLines": 34,
+    "url": "https://centumelectronics.com/investor-relations/integrated-governance/2019-2020/"
+   },
+   "investor-relations-integrated-governance-2020-2021": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5a0fdf2ceb842e4c0ad7462537ef847bd4e1995dbb51543fbad3376e201a3be5",
+    "status": 200,
+    "textLines": 34,
+    "url": "https://centumelectronics.com/investor-relations/integrated-governance/2020-2021/"
+   },
+   "investor-relations-integrated-governance-2021-2022": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "516372561ac4a6a315e263dd865b483911bf7121af96a263d8de1e501a5a054b",
+    "status": 200,
+    "textLines": 34,
+    "url": "https://centumelectronics.com/investor-relations/integrated-governance/2021-2022/"
+   },
+   "investor-relations-integrated-governance-2022-2023": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "39566de985f7d8fd9b55e5a5597d4d611fd1bad9b0ef1b04c7db92c5ac650396",
+    "status": 200,
+    "textLines": 34,
+    "url": "https://centumelectronics.com/investor-relations/integrated-governance/2022-2023/"
+   },
+   "investor-relations-integrated-governance-2023-2024": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7b71f3cdd706476fde9eb767e7aae489c3781de25b430bbcdf41e66cfef7ec13",
+    "status": 200,
+    "textLines": 34,
+    "url": "https://centumelectronics.com/investor-relations/integrated-governance/2023-2024/"
+   },
+   "investor-relations-integrated-governance-2024-2025": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "519d5166ca8a6e383e05cc17512c67fd5350bfd293f3d7d01ddff11629432df4",
+    "status": 200,
+    "textLines": 34,
+    "url": "https://centumelectronics.com/investor-relations/integrated-governance/2024-2025/"
+   },
+   "investor-relations-integrated-governance-2025-2026": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9c89faa41a87dba32d6acf323554ed1264f1a38cb89d96d4eeead51390eba277",
+    "status": 200,
+    "textLines": 33,
+    "url": "https://centumelectronics.com/investor-relations/integrated-governance/2025-2026/"
+   },
+   "investor-relations-integrated-governance": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "06ae84cd88f63d1dd1bd9ced60089c69771c38307fcb4203ffeec9cedbe77283",
+    "status": 200,
+    "textLines": 21,
+    "url": "https://centumelectronics.com/investor-relations/integrated-governance/"
+   },
+   "investor-relations-investor-presentation": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "598a6fea8684b1953c2faf6aa4c7d19fdff21e57bdf51df56db0e2f22930cc75",
+    "status": 200,
+    "textLines": 314,
+    "url": "https://centumelectronics.com/investor-relations/investor-presentation/"
+   },
+   "investor-relations-policies": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "48db8359509a36d6ead5c20ac8155da8aa3ce0af474de130468bed4f905e4e70",
+    "status": 200,
+    "textLines": 100,
+    "url": "https://centumelectronics.com/investor-relations/policies/"
+   },
+   "investor-relations-shareholding-pattern-2017-2018": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0cba8a611ccf32e7f5fe99f9a5d5600edfce1e1ca0fa157b523cfab328481608",
+    "status": 200,
+    "textLines": 21,
+    "url": "https://centumelectronics.com/investor-relations/shareholding-pattern/2017-2018/"
+   },
+   "investor-relations-shareholding-pattern-2018-2019": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3bdcc53c932383c382969bc000d8f00ec156e330d32694ec882131e114023981",
+    "status": 200,
+    "textLines": 30,
+    "url": "https://centumelectronics.com/investor-relations/shareholding-pattern/2018-2019/"
+   },
+   "investor-relations-shareholding-pattern-2019-2020": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "15e0042f0afb139ecfb6017d35a92486f2960bf535ee537e9f1045c2cffc4958",
+    "status": 200,
+    "textLines": 30,
+    "url": "https://centumelectronics.com/investor-relations/shareholding-pattern/2019-2020/"
+   },
+   "investor-relations-shareholding-pattern-2020-2021": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4037eac1a96bf97685857bdc355941bd001880cf6afdb219e3a0e0f08876a6cd",
+    "status": 200,
+    "textLines": 30,
+    "url": "https://centumelectronics.com/investor-relations/shareholding-pattern/2020-2021/"
+   },
+   "investor-relations-shareholding-pattern-2021-2022": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "333fdaeba3ed2dbf10d7abcecc5988142ab94ab49c0c1267edbb94f699e83019",
+    "status": 200,
+    "textLines": 33,
+    "url": "https://centumelectronics.com/investor-relations/shareholding-pattern/2021-2022/"
+   },
+   "investor-relations-shareholding-pattern-2022-2023": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "56df274f36f3d923cd71f050a6a5e2114c5e3321760377573527d549d0b1a920",
+    "status": 200,
+    "textLines": 30,
+    "url": "https://centumelectronics.com/investor-relations/shareholding-pattern/2022-2023/"
+   },
+   "investor-relations-shareholding-pattern-2023-2024": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7c08120ec85df2e2b916d3f2770ec7e6be86bfa88de9c694a6026a2b4210e8a9",
+    "status": 200,
+    "textLines": 30,
+    "url": "https://centumelectronics.com/investor-relations/shareholding-pattern/2023-2024/"
+   },
+   "investor-relations-shareholding-pattern-2024-2025": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cd26159a23fcb08dc964dbf1e8a8b51281664b09d0d8dfd01150dd0192cef7ce",
+    "status": 200,
+    "textLines": 30,
+    "url": "https://centumelectronics.com/investor-relations/shareholding-pattern/2024-2025/"
+   },
+   "investor-relations-shareholding-pattern-2025-2026": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "87651999fb35016a4fdbd99c0d341ff03aa01ec1f41b39a5278e8925b1749719",
+    "status": 200,
+    "textLines": 30,
+    "url": "https://centumelectronics.com/investor-relations/shareholding-pattern/2025-2026/"
+   },
+   "investor-relations-shareholding-pattern": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "42d1933aa762516666418337e01e5700c2f5daef86f2575b1a4fd77da3556550",
+    "status": 200,
+    "textLines": 21,
+    "url": "https://centumelectronics.com/investor-relations/shareholding-pattern/"
+   },
+   "investor-relations": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9abf1d4aa71453c5c4b8bf0313bfd51119231bcd4554483cc80286654c6cda02",
+    "status": 200,
+    "textLines": 32,
+    "url": "https://centumelectronics.com/investor-relations/"
+   },
+   "its-in-giving-that-we-receive": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b46e18f7d78e615f12cba293467ae318675113a565e1453e1fb053cadacb4a1a",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://centumelectronics.com/its-in-giving-that-we-receive/"
+   },
+   "keysight-world-2019-bengaluru": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e50cdd460b567a0f8e3070268efd3625bf045f6e6423603eabcd0244b7efb47e",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://centumelectronics.com/keysight-world-2019-bengaluru/"
+   },
+   "logistics-and-supply-chain": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "12a06328c0db53686aa8100d8e948709ad6552c921230ab0086a16274537e05f",
+    "status": 200,
+    "textLines": 28,
+    "url": "https://centumelectronics.com/logistics-and-supply-chain/"
+   },
+   "management": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "10f2c1e2ccb2c7ab582de7cb6941f3a91e84cb1a596bd2819bf7e65fabd5611d",
+    "status": 200,
+    "textLines": 22,
+    "url": "https://centumelectronics.com/management/"
+   },
+   "manna-from-mars": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5ce6e6854f661cbe8a2fa4b44dbee84815c434f7d4a773ec16044b599708a676",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://centumelectronics.com/manna-from-mars/"
+   },
+   "manufacturing-services": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2e036312c5b358763e90be9ada8f9305283640cbb4055ee5b3ddbdfcd2c4fbb8",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://centumelectronics.com/manufacturing-services/"
+   },
+   "manufacturing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4328a1ff3faeaab63caf9dd454b48192b47a691b8cf5d6c4a327a4fdf08b0bd8",
+    "status": 200,
+    "textLines": 26,
+    "url": "https://centumelectronics.com/manufacturing/"
+   },
+   "mapcon-2022-vinod-chippalkatti-words": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "21e3099766b58727ebab7aa414cdf39fd738459444d3244c1f5e94fec619e8ec",
+    "status": 200,
+    "textLines": 15,
+    "url": "https://centumelectronics.com/mapcon-2022-vinod-chippalkatti-words/"
+   },
+   "mechanical-engineering": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "24c57aa565165302e5a033beef404c048d677cf0ed53c731a0c4e3c169686d7a",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://centumelectronics.com/mechanical-engineering/"
+   },
+   "meeting-with-french-foreign-trade-representatives": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "db844d7a11c1ce06877acbf7f193d9cc77d9ad066a4cd73370fd1ca62cc312cb",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://centumelectronics.com/meeting-with-french-foreign-trade-representatives/"
+   },
+   "meeting-with-the-prime-minister-of-india": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a7ecdab0fb0378d4a307023e6ff73e01904a4fcad9454cd520fb713fb3382349",
+    "status": 200,
+    "textLines": 17,
+    "url": "https://centumelectronics.com/meeting-with-the-prime-minister-of-india/"
+   },
+   "micro-and-nano-fabrication-and-characterization-symposium-mnfacs-2019": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "edece8cbbd87d25f962699be3dc5ce6996a922d4f08cfec62f45a7a8bc82461c",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://centumelectronics.com/micro-and-nano-fabrication-and-characterization-symposium-mnfacs-2019/"
+   },
+   "microelectronics": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "dfa4e788a02667921cc0511bec79b3cd54a61bc4c67f2e0596b191954e9f4f2c",
+    "status": 200,
+    "textLines": 30,
+    "url": "https://centumelectronics.com/microelectronics/"
+   },
+   "mr-apparao-mallavarapu-was-awarded-the-order-of-rio-branco": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b30fadbd572553dc515c746efd5ee64716c8f928813edaf7516692bab4c59b02",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://centumelectronics.com/mr-apparao-mallavarapu-was-awarded-the-order-of-rio-branco/"
+   },
+   "mr-vinod-s-chippalkatti-published-in-the-magazine-tip": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bd6ac362080c18810025ab090e7209d6f265ec560dcd04223fbe47ade85cca29",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://centumelectronics.com/mr-vinod-s-chippalkatti-published-in-the-magazine-tip/"
+   },
+   "national-instruments-aerospace-defense-forum-2019-bangalore": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c4657623e43e714febccbb2ec23a4ae17c09a62ca34b221ee79ec3a08cd148dd",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://centumelectronics.com/national-instruments-aerospace-defense-forum-2019-bangalore/"
+   },
+   "new-year-2020-with-the-mathru-school-blind-kids": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2d52bc93bd8b7037fc8ce2ee60cad267d0f985a68899c58dedd748dc6f140df4",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://centumelectronics.com/new-year-2020-with-the-mathru-school-blind-kids/"
+   },
+   "news-and-events-page-1": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e4261a1827e9fb4b863460a7fc315345355bc40626df1e370866f554308665ba",
+    "status": 200,
+    "textLines": 168,
+    "url": "https://centumelectronics.com/news-and-events/page/1/"
+   },
+   "news-and-events-page-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "aba4d86ad5c3e40929ca81a48c28f7d5c5c94fe700e86b05e17df1adae7fc1fc",
+    "status": 200,
+    "textLines": 149,
+    "url": "https://centumelectronics.com/news-and-events/page/2/"
+   },
+   "news-and-events-page-3": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "79940de81d47aec29780c6a9c5e75b9b84160eb864f2ff8e023ba5288a74aab4",
+    "status": 200,
+    "textLines": 133,
+    "url": "https://centumelectronics.com/news-and-events/page/3/"
+   },
+   "news-and-events-page-4": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "dfb2bfb3f8e9838bebd6412a61dfdf86aef7cf5e4cad2f8cdfa6cc72b703ff32",
+    "status": 200,
+    "textLines": 135,
+    "url": "https://centumelectronics.com/news-and-events/page/4/"
+   },
+   "news-and-events-page-5": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9837a1bd055474cbd23a054bb1a7931d34c43b7cf9a0c5e33b7d67f3b6024b8a",
+    "status": 200,
+    "textLines": 128,
+    "url": "https://centumelectronics.com/news-and-events/page/5/"
+   },
+   "news-and-events-page-6": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0539715d7d17296d7dfea4d1efdcffe6679ee75210c7a55b1755750f1840c937",
+    "status": 200,
+    "textLines": 114,
+    "url": "https://centumelectronics.com/news-and-events/page/6/"
+   },
+   "nikhil-mallavarapu-has-been-inducted-on-the-board-of-directors-of-cent": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e86fa8325d63a621ad997722f8fff59a713f778d9d3c1b30927288153920d74c",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://centumelectronics.com/nikhil-mallavarapu-has-been-inducted-on-the-board-of-directors-of-centum-electronics-limited/"
+   },
+   "others": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "76201e3ea4931333fa7f88b1079b14140fb4aef83645ecf5629986d66838c7f7",
+    "status": 200,
+    "textLines": 74,
+    "url": "https://centumelectronics.com/others/"
+   },
+   "our-sectors-aerospace": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9b224497a72f0affbe46b9e4bd5b9419422059917f0cbb4b96ac5de011e639d9",
+    "status": 200,
+    "textLines": 31,
+    "url": "https://centumelectronics.com/our-sectors/aerospace/"
+   },
+   "our-sectors-automotive": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8e8588a484f0353ad3e147a3e1ad5ca197af3faa632ed52948d83ca2ad558c53",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://centumelectronics.com/our-sectors/automotive/"
+   },
+   "our-sectors-communications": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d6c51aa7210a3e9ae078eab7c5ee85e10fd210f3af12e0da64cfd3c55199f962",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://centumelectronics.com/our-sectors/communications/"
+   },
+   "our-sectors-defence": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e4058f6ed2acdc9cbdfc854e465015fe31595602f5b6ef8dc0771e06d232e726",
+    "status": 200,
+    "textLines": 31,
+    "url": "https://centumelectronics.com/our-sectors/defence/"
+   },
+   "our-sectors-industry-energy": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6e493100943a6ef4b8f0e33911642ba8635b3f70960a9d5c45926ca4909df05d",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://centumelectronics.com/our-sectors/industry-energy/"
+   },
+   "our-sectors-medical": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7311cfb718cb37ae4a522b0d0426e240692fa0aeb491a4a2886d20e63ab32fcf",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://centumelectronics.com/our-sectors/medical/"
+   },
+   "our-sectors-space": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "39df5fec70e18d91ca2f0c9da6f7d75448eaf639e0091348a6f2dc67612a39a5",
+    "status": 200,
+    "textLines": 19,
+    "url": "https://centumelectronics.com/our-sectors/space/"
+   },
+   "our-sectors-transportation": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "422231c8a79e9c8a7c2707c828a559a4ad97a82f2d4fc565214b32663cc28ac3",
+    "status": 200,
+    "textLines": 14,
+    "url": "https://centumelectronics.com/our-sectors/transportation/"
+   },
+   "our-values": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0a63a5e781619ac08f19495a681755c52df25873b5cc8bbabec76cb3b74f545e",
+    "status": 200,
+    "textLines": 22,
+    "url": "https://centumelectronics.com/our-values/"
+   },
+   "overview-capabilities": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "597977cc7d7f5b18895cf29cd3799d03b66c98f841edd4a0cc38cce431f7198f",
+    "status": 200,
+    "textLines": 43,
+    "url": "https://centumelectronics.com/overview-capabilities/"
+   },
+   "overview": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6db1ee2d799226531d698ffa93dd5875bc01227e5f6f4475a7ab68499d1bde63",
+    "status": 200,
+    "textLines": 22,
+    "url": "https://centumelectronics.com/overview/"
+   },
+   "pdf-scrutinizer-report-centum-final-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4c2c3f0adfc5ff5f99faea87f61296a773153117e3d18b1c41b5248b83313250",
+    "status": 200,
+    "textLines": 536,
+    "url": "https://centumelectronics.com/scrutinizer_report-centum-final.pdf"
+   },
+   "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-annual-report-20": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fe7ebdf307eedaa4d406f95c6e7ffd3debb3dee4ffb01eab644edffa936bb5b9",
+    "status": 200,
+    "textLines": 5142,
+    "url": "https://centumelectronics.com/wp-content/themes/bezel-wp/pdf/annual-general-meeting/Annual-Report-2014-15.pdf"
+   },
+   "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-appointment-lett": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4f44569a0b3a941405dc4527bb4f06e22520e4bfc3745ff62c2e7ff7ada9a252",
+    "status": 200,
+    "textLines": 148,
+    "url": "https://centumelectronics.com/wp-content/themes/bezel-wp/pdf/annual-general-meeting/Appointment-letter-Independent-director.pdf"
+   },
+   "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-e-voting-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1288ac2a4257e24a337206af8c06fba9a1a90e848c77964f28da1a5d3457e25c",
+    "status": 200,
+    "textLines": 23,
+    "url": "https://centumelectronics.com/wp-content/themes/bezel-wp/pdf/annual-general-meeting/e-Voting.pdf"
+   },
+   "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-notice-of-annual": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b8e4d8fe5c02a221399b5fd04ec444c0399cedf457b65a69f749d9aee40c37b3",
+    "status": 200,
+    "textLines": 262,
+    "url": "https://centumelectronics.com/wp-content/themes/bezel-wp/pdf/annual-general-meeting/Notice-of-Annual-General-Meeting.pdf"
+   },
+   "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-notice-of-the-23": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0aa41b4cf1a5338eef9eb3db9696b6e67119957e549f8263177ba570b9058499",
+    "status": 200,
+    "textLines": 4771,
+    "url": "https://centumelectronics.com/wp-content/themes/bezel-wp/pdf/annual-general-meeting/Notice_of_the_23rd_Annual_General_Meeting.pdf"
+   },
+   "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-notice-of-the-24": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c6d2ddf449082fa31da6b69dda88fc5b53d3e76168490bd5ea22b5a338c2efad",
+    "status": 200,
+    "textLines": 368,
+    "url": "https://centumelectronics.com/wp-content/themes/bezel-wp/pdf/annual-general-meeting/Notice_of_the_24rd_Annual_General_Meeting.pdf"
+   },
+   "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-results-of-e-vot": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9df40a7021ae11b2a1b8165eae71b5082f9bdb92e8966481cd8e82664b943931",
+    "status": 200,
+    "textLines": 528,
+    "url": "https://centumelectronics.com/wp-content/themes/bezel-wp/pdf/annual-general-meeting/Results-of-e-voting.pdf"
+   },
+   "pdf-wp-content-themes-bezel-wp-pdf-annual-general-meeting-route-map-for-ag": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ba406e9a8cf125c1d3e9e62fc7dcf5b7c9eb5d18204e0622c67a796c71a3f875",
+    "status": 200,
+    "textLines": 7,
+    "url": "https://centumelectronics.com/wp-content/themes/bezel-wp/pdf/annual-general-meeting/Route_map_for_AGM_Venue.pdf"
+   },
+   "pdf-wp-content-themes-bezel-wp-pdf-corporate-governance-familiarisation-pr": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "71e6d7a1ced098f7df371b9ede64ff7d99b096e98810491a0ad3426e3eaccd72",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://centumelectronics.com/wp-content/themes/bezel-wp/pdf/corporate-governance/Familiarisation-programme.pdf"
+   },
+   "pdf-wp-content-themes-bezel-wp-pdf-corporate-governance-nomination-and-rem": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fd7165d8542755578d30abe1eef851c80bc3081be7584b832ac1ba0dc2ac428f",
+    "status": 200,
+    "textLines": 131,
+    "url": "https://centumelectronics.com/wp-content/themes/bezel-wp/pdf/corporate-governance/Nomination-and-Remuneration-policy.pdf"
+   },
+   "pdf-wp-content-uploads-2022-06-instructions-investor-service-requests-cent": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6f4c59dad4e466ea1856b368672193d8eb15eab1169388960094cb605f94dc32",
+    "status": 200,
+    "textLines": 583,
+    "url": "https://centumelectronics.com/wp-content/uploads/2022/06/Instructions-Investor-Service-Requests-Centum-Electronics-Limited.pdf"
+   },
+   "pdf-wp-content-uploads-2022-07-sbeb-certificate-2022-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5b06c8830f9bc3d1319365019ddd67b8e6ea24dfca03c00a4585b168f3e234de",
+    "status": 200,
+    "textLines": 51,
+    "url": "https://centumelectronics.com/wp-content/uploads/2022/07/SBEB-Certificate-2022.pdf"
+   },
+   "pdf-wp-content-uploads-2023-07-sbeb-certificate-2023-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "209c2ecd130c1f75ded3725c89922a699c2d66b401df45c028010173920d8576",
+    "status": 200,
+    "textLines": 57,
+    "url": "https://centumelectronics.com/wp-content/uploads/2023/07/SBEB-Certificate-2023.pdf"
+   },
+   "pdf-wp-content-uploads-2024-07-2-sebi-certificate-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a90acd1d818ca50491cd26f33952692fab0bae4b2d73a17471163b8f1aaa7065",
+    "status": 200,
+    "textLines": 53,
+    "url": "https://centumelectronics.com/wp-content/uploads/2024/07/2.SEBI-Certificate.pdf"
+   },
+   "pdf-wp-content-uploads-2025-07-sbeb-certificate-2025-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9504ef1995f72cc44c2a417d53551da5b922a3bf4f0d2bdb1a95191f8ea47e7a",
+    "status": 200,
+    "textLines": 59,
+    "url": "https://centumelectronics.com/wp-content/uploads/2025/07/SBEB-Certificate-2025.pdf"
+   },
+   "pdf-wp-content-uploads-2025-12-15-dp-certificate-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "635885eb1872bb419fe7ee9e5965bb9b9298d237ae331c5bb9fb50e36478ea77",
+    "status": 200,
+    "textLines": 83,
+    "url": "https://centumelectronics.com/wp-content/uploads/2025/12/15.-DP-Certificate.pdf"
+   },
+   "pdf-wp-content-uploads-2026-04-2-dp-certificate-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c595830dfa3429cadbe9b8f54a81cc03c05c69b3122225d68101c8fc9aff069e",
+    "status": 200,
+    "textLines": 83,
+    "url": "https://centumelectronics.com/wp-content/uploads/2026/04/2._DP_Certificate.pdf"
+   },
+   "pdf-wp-content-uploads-2026-07-1-compliance-certificate-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e0e70aaa34d2fce9aec5ca3067b804a83ce26df8367a77b5ad3c89fbfc40235e",
+    "status": 200,
+    "textLines": 53,
+    "url": "https://centumelectronics.com/wp-content/uploads/2026/07/1._COMPLIANCE_CERTIFICATE.pdf"
+   },
+   "pdf-wp-content-uploads-2026-07-11-dp-certificate-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cd1c2353049826a0e5df1f4f2ce10449e3fad57fc24392a69e70ccf949c1cf52",
+    "status": 200,
+    "textLines": 83,
+    "url": "https://centumelectronics.com/wp-content/uploads/2026/07/11._DP_Certificate.pdf"
+   },
+   "power": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "285ac6c3dab768e2384129dd58bf57b96545ed1f123cc2861855545ca49aa0d9",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://centumelectronics.com/power/"
+   },
+   "powerlic-innovative-energy-storage-solution-by-centum-adetel-transport": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a32c430c10a75f6dcf1400cefe18ddee1d8b3e9671bbe0bfe5c73d9c33db2b92",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://centumelectronics.com/powerlic-innovative-energy-storage-solution-by-centum-adetel-transportation-solution/"
+   },
+   "private-sector-manufacturing-of-defence-equipment-has-boomed-in-the-la": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "09f41d884cdcc413fe75a33ef957d7840900141e6d47a0159842eb75fba1e484",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://centumelectronics.com/private-sector-manufacturing-of-defence-equipment-has-boomed-in-the-last-three-years/"
+   },
+   "qualified-institutional-placement": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6e13a0460a186f8912471a9a2cecee01adc19c5f5fef7d7beaca324be1cbf340",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://centumelectronics.com/qualified-institutional-placement/"
+   },
+   "rf-microwave": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "64c1f332dac2ad1851b6a995828f5d5ad2da795d101e6fd6183a38f835f8db7f",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://centumelectronics.com/rf-microwave/"
+   },
+   "siae-2023-le-bourget-paris-20230619-192958": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cbf0d391b7a1c6534de3a50c142c518eecf92b5daf2f02d971afe5c8a11203b3",
+    "status": 200,
+    "textLines": 7,
+    "url": "https://centumelectronics.com/siae-2023-le-bourget-paris/20230619_192958/"
+   },
+   "siae-2023-le-bourget-paris-20230620-111859": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c3abb60ee8b1a676d0371ccfad80d482a8315781bedbda85ad749822287dcc67",
+    "status": 200,
+    "textLines": 7,
+    "url": "https://centumelectronics.com/siae-2023-le-bourget-paris/20230620_111859/"
+   },
+   "siae-2023-le-bourget-paris": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5d9ca9a1c988f6e1b7fc018cb9bb952ce274acbd10575eac6a60880c21e2b3d5",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://centumelectronics.com/siae-2023-le-bourget-paris/"
+   },
+   "space-economy-leaders-meeting-selm": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "633518130256319308723f8c6432db140146d99759ecaa2605ef92d134f107b2",
+    "status": 200,
+    "textLines": 14,
+    "url": "https://centumelectronics.com/space-economy-leaders-meeting-selm/"
+   },
+   "space-expo-2024": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "37867b603baf1939301c67057b78916eb1d495a62e0e9dc6eb967a03158053cd",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://centumelectronics.com/space-expo-2024/"
+   },
+   "stock-exchange-filings-page-2-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f41825e9853dffd5479979b533d7a72e4bfb2225cb69cfaad12254b333f43875",
+    "status": 200,
+    "textLines": 189,
+    "url": "https://centumelectronics.com/stock-exchange-filings/page-2.html"
+   },
+   "stock-exchange-filings-page-3-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1ed25b939decadadbff35a3ab69cd721c3d9b9a553575a0c6894837f450aada9",
+    "status": 200,
+    "textLines": 179,
+    "url": "https://centumelectronics.com/stock-exchange-filings/page-3.html"
+   },
+   "stock-exchange-filings-page-8-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fee697da33a89a78a2ad168cc22dd99bc2abf7d98974e32ed1ac39e07799d88e",
+    "status": 200,
+    "textLines": 153,
+    "url": "https://centumelectronics.com/stock-exchange-filings/page-8.html"
+   },
+   "stock-exchange-filings": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4b054f9f110f62562ff17d368aa78f413de63577a3c75b102b3cecd38495a6d2",
+    "status": 200,
+    "textLines": 297,
+    "url": "https://centumelectronics.com/stock-exchange-filings/"
+   },
+   "test-bench": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6f278c43cebb407d1718396f0b95a70d4c3a996d18d586b80d6abe80822c5e1b",
+    "status": 200,
+    "textLines": 21,
+    "url": "https://centumelectronics.com/test-bench/"
+   },
+   "unclaimed-dividends": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a658640fbf97a50d0c5c1474a80418232a06cb1e4f5c5d7c4541305128d910c1",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://centumelectronics.com/unclaimed-dividends/"
+   },
+   "verify-validate": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e625e6b32071203b8a58c1968a68cd80fceae5cc7ddc6f666c5b25745ac3dd63",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://centumelectronics.com/verify-validate/"
+   },
+   "visit-of-the-supervisory-board-of-ausar-energy": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "12911ab7a3bbd5bad52aa340328b6dabb3655c5d63f67a52ecfa87d3c5593f7c",
+    "status": 200,
+    "textLines": 26,
+    "url": "https://centumelectronics.com/visit-of-the-supervisory-board-of-ausar-energy/"
+   },
+   "visits-at-centum": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "01d4ea9b397aecf31a755344e1c6c8be0e031dcb97cbc08ba240aa466f1f737e",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://centumelectronics.com/visits-at-centum/"
+   },
+   "winners-of-technovation-awards-announced": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0d1075a721420f6703e7aac3022b2aaf8c35f2d90d5bdd9dce3735bcbf7fbbae",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://centumelectronics.com/winners-of-technovation-awards-announced/"
+   },
+   "womens-day-2023": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4041e9833fa71a1bd64bd71e6c4129933b8e0cd5bccf2266d55ca117113c4e2c",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://centumelectronics.com/womens-day-2023/"
+   },
+   "world-disability-day": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "914c47cd2882632dba71338f8bd0d15011d9bbe02ec0a849f48c75db4e49010b",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://centumelectronics.com/world-disability-day/"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "SMT double-sided",
+   "Through-hole (THT) assembly",
+   "BGA assembly"
+  ],
+  "ASM-015": "01005",
+  "ASM-016": [
+   "01005 package supported",
+   "0201 package supported"
+  ],
+  "ASM-026": "fuji-nxt – multiple smt lines including both",
+  "ASM-031": [
+   "ESD-controlled production area"
+  ],
+  "ASM-032": [
+   "Conformal coating",
+   "Potting / encapsulation",
+   "BGA rework and reballing",
+   "Serial number / label marking",
+   "Box build / enclosure and cable harness integration"
+  ],
+  "CO-021": [
+   "ISO 9001",
+   "ISO 13485 (medical)",
+   "AS9100 (aerospace)",
+   "ISO 14001 (environment)",
+   "ISO / IEC 27001 (information security)",
+   "RoHS compliant process",
+   "REACH compliant"
+  ],
+  "FAB-005": [
+   "Rogers / PTFE high-frequency laminates",
+   "Ceramic PCB"
+  ],
+  "FAB-015": 0.05,
+  "FAB-016": 8.0,
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)"
+  ],
+  "FAB-096": [
+   "ISO 13485"
+  ],
+  "QA-001": [
+   "Flying probe electrical test"
+  ],
+  "QA-002": [
+   "Solder paste inspection (SPI)",
+   "2D X-ray inspection",
+   "Functional test (FCT)",
+   "Boundary scan / JTAG test",
+   "Burn-in / thermal cycling",
+   "Manual visual inspection under magnification"
+  ],
+  "QA-003": [
+   "First article inspection (FAI) report",
+   "Serial number traceability for every board"
+  ],
+  "SRC-001": [
+   "Turnkey (you buy all components)",
+   "Global distributor sourcing"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "awards-certifications",
+     "quote": "Best Electronics Manufacturing Company in A&D category"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "board-of-directors",
+     "quote": "Excellence Award conferred by the former Hon’ble President of India, Smt."
+    },
+    {
+     "src": "overview-capabilities",
+     "quote": "ROW: Fuji-Nxt – Multiple SMT Lines including both Single and Double Sided | Selective Wave"
+    },
+    {
+     "src": "overview-capabilities",
+     "quote": "ROW: Through Hole & SMT Mixed | Complete end product assembly"
+    },
+    {
+     "src": "overview-capabilities",
+     "quote": "ROW: Conformal Coating- Automated and manual | BGA Rework"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "overview-capabilities",
+     "quote": "ROW: Fine Pitch (0201 & 01005) | Box Build / Final Assembly / System Integration"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "overview-capabilities",
+     "quote": "ROW: Fine Pitch (0201 & 01005) | Box Build / Final Assembly / System Integration"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-026": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "overview-capabilities",
+     "quote": "ROW: Fuji-Nxt – Multiple SMT Lines including both Single and Double Sided | Selective Wave"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-031": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "awards-certifications",
+     "quote": "ESD 20:20"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "overview-capabilities",
+     "quote": "ROW: Conformal Coating- Automated and manual | BGA Rework"
+    },
+    {
+     "src": "overview-capabilities",
+     "quote": "ROW: Potting | Track cutting & Additive pad fixing"
+    },
+    {
+     "src": "embedded-software",
+     "quote": "control unit, thanks to our Texas Instruments Premier design house label, we proposed a full solution with the Hercules processor embedding"
+    },
+    {
+     "src": "manufacturing-services",
+     "quote": "These ranges from Printed Circuit Board assemblies to Complex box builds, LRU’s and full system integration."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "awards-certifications",
+     "quote": "ISO-9001:2015"
+    },
+    {
+     "src": "awards-certifications",
+     "quote": "ISO 13485: 2003 Medical"
+    },
+    {
+     "src": "awards-certifications",
+     "quote": "AS9100, Rev D, Aerospace"
+    },
+    {
+     "src": "awards-certifications",
+     "quote": "Environmental Management System ISO 14001: 2015"
+    },
+    {
+     "src": "awards-certifications",
+     "quote": "ISO/IEC 27001:2022"
+    },
+    {
+     "src": "awards-certifications",
+     "quote": "RoHS Compliant"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "rf-microwave",
+     "quote": "As the RF/microwave landscape is shifting towards more integrated assemblies, or"
+    },
+    {
+     "src": "microelectronics",
+     "quote": "ROW: Ceramic Substrate | Alumina (96%), Beryllia (BeO), Aluminum Nitride (AIN) 10, 15, 20,"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "manufacturing",
+     "quote": "sheet metal components, capable of processing sheet thickness from 0.05mm to 8 mm thick."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "manufacturing",
+     "quote": "sheet metal components, capable of processing sheet thickness from 0.05mm to 8 mm thick."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "overview-capabilities",
+     "quote": "ROW: Flying Probe Tester (Takaya) | Environmental Stress & Screening (ESS) – Active &"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-096": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "awards-certifications",
+     "quote": "ISO 13485: 2003 Medical"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "overview-capabilities",
+     "quote": "ROW: Flying Probe Tester (Takaya) | Environmental Stress & Screening (ESS) – Active &"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "overview-capabilities",
+     "quote": "ROW: Automatic Solder paste inspection | Firmware & System Test"
+    },
+    {
+     "src": "overview-capabilities",
+     "quote": "ROW: 2D&3D Automatic XRAY Inspection | Functional Test Design, Development, Management"
+    },
+    {
+     "src": "overview-capabilities",
+     "quote": "ROW: Multi-Chip Modules | In-Circuit & Functional Testing"
+    },
+    {
+     "src": "overview-capabilities",
+     "quote": "in the electronics hardware manufacturing flow such as In-Circuit, Boundary scan, JTAG & continuity tests."
+    },
+    {
+     "src": "overview-capabilities",
+     "quote": "ROW: Fine & Gross Leak Testers | Burn in Chambers"
+    },
+    {
+     "src": "overview-capabilities",
+     "quote": "ROW: Internal / External Visual Inspection | Thermal Humidity Bias Test"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-003": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pdf-scrutinizer-report-centum-final-pdf",
+     "quote": "| ours fai thfully"
+    },
+    {
+     "src": "overview-capabilities",
+     "quote": "technologies to manage the complete shop floor system with product traceability back to each phase of the manufacturing process."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "build-to-specification",
+     "quote": "CUSTOMERS CHOOSE OUR TURN-KEY BUILD TO SPEC OFFER BECAUSE OF THE FOLLOWING BENEFITS:"
+    },
+    {
+     "src": "logistics-and-supply-chain",
+     "quote": "to its customers value through innovative supply chain solutions, global sourcing support and local procurement, careful inventory management,"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

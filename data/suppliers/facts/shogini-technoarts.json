@@ -1,0 +1,165 @@
+{
+ "rows": [
+  {
+   "label": "Product Specifications",
+   "value": "Standard Capability",
+   "src": "product-flexible-pcbs",
+   "line": "ROW: Product Specifications | Standard Capability"
+  },
+  {
+   "label": "Single Side PCB Thickness",
+   "value": "0.10 mm",
+   "src": "product-flexible-pcbs",
+   "line": "ROW: Single Side PCB Thickness | 0.10 mm"
+  },
+  {
+   "label": "Double Side PCB Thickness",
+   "value": "0.15 mm",
+   "src": "product-flexible-pcbs",
+   "line": "ROW: Double Side PCB Thickness | 0.15 mm"
+  },
+  {
+   "label": "Maximum Board Size",
+   "value": "300 x 1000 mm",
+   "src": "product-flexible-pcbs",
+   "line": "ROW: Maximum Board Size | 300 x 1000 mm"
+  },
+  {
+   "label": "Line / Spacing",
+   "value": "5 mil / 5 mil",
+   "src": "product-flexible-pcbs",
+   "line": "ROW: Line / Spacing | 5 mil / 5 mil"
+  },
+  {
+   "label": "Via Holes",
+   "value": "Through PTH",
+   "src": "product-flexible-pcbs",
+   "line": "ROW: Via Holes | Through PTH"
+  },
+  {
+   "label": "Minimum Drill",
+   "value": "0.4 mm",
+   "src": "product-flexible-pcbs",
+   "line": "ROW: Minimum Drill | 0.4 mm"
+  },
+  {
+   "label": "SMD Pitch",
+   "value": "16 Mil",
+   "src": "product-flexible-pcbs",
+   "line": "ROW: SMD Pitch | 16 Mil"
+  },
+  {
+   "label": "Electrical Testing",
+   "value": "250 V",
+   "src": "product-flexible-pcbs",
+   "line": "ROW: Electrical Testing | 250 V"
+  },
+  {
+   "label": "Finish",
+   "value": "PCBs with ENIG, OSP",
+   "src": "product-flexible-pcbs",
+   "line": "ROW: Finish | PCBs with ENIG, OSP"
+  },
+  {
+   "label": "PCB with Thermal conductivity",
+   "value": "1 w/mk, 2 w/mk, 3 w/mk, 5 w/mk, 10 w/mk, 12 w/mk",
+   "src": "product-metal-clad-pcbs",
+   "line": "ROW: PCB with Thermal conductivity | 1 w/mk, 2 w/mk, 3 w/mk, 5 w/mk, 10 w/mk, 12 w/mk"
+  },
+  {
+   "label": "Maximum Board Size",
+   "value": "1200 X 350 MM",
+   "src": "product-metal-clad-pcbs",
+   "line": "ROW: Maximum Board Size | 1200 X 350 MM"
+  },
+  {
+   "label": "PCB with Thickness",
+   "value": "0.2 to 2.0 mm",
+   "src": "product-metal-clad-pcbs",
+   "line": "ROW: PCB with Thickness | 0.2 to 2.0 mm"
+  },
+  {
+   "label": "Profile",
+   "value": "Routing, V Grooving or Punching",
+   "src": "product-metal-clad-pcbs",
+   "line": "ROW: Profile | Routing, V Grooving or Punching"
+  },
+  {
+   "label": "Bendable application",
+   "value": "0.2 to 1.6 mm thick",
+   "src": "product-metal-clad-pcbs",
+   "line": "ROW: Bendable application | 0.2 to 1.6 mm thick"
+  },
+  {
+   "label": "Finish",
+   "value": "PCBs with Lead Tin HAL, Lead Free HAL, OSP, ENIG",
+   "src": "product-metal-clad-pcbs",
+   "line": "ROW: Finish | PCBs with Lead Tin HAL, Lead Free HAL, OSP, ENIG"
+  },
+  {
+   "label": "PCB Thickness",
+   "value": "0.4 to 3.2 mm",
+   "src": "product-multilayer-pcbs",
+   "line": "ROW: PCB Thickness | 0.4 to 3.2 mm"
+  },
+  {
+   "label": "Layer Count",
+   "value": "Up to 10 Layers",
+   "src": "product-multilayer-pcbs",
+   "line": "ROW: Layer Count | Up to 10 Layers"
+  },
+  {
+   "label": "Maximum Board Size",
+   "value": "750 x 450 mm",
+   "src": "product-multilayer-pcbs",
+   "line": "ROW: Maximum Board Size | 750 x 450 mm"
+  },
+  {
+   "label": "Line / Spacing",
+   "value": "4 mil / 4 mil",
+   "src": "product-multilayer-pcbs",
+   "line": "ROW: Line / Spacing | 4 mil / 4 mil"
+  },
+  {
+   "label": "Via Holes",
+   "value": "Blind / Buried / Through",
+   "src": "product-multilayer-pcbs",
+   "line": "ROW: Via Holes | Blind / Buried / Through"
+  },
+  {
+   "label": "Minimum Drill",
+   "value": "0.15 mm",
+   "src": "product-multilayer-pcbs",
+   "line": "ROW: Minimum Drill | 0.15 mm"
+  },
+  {
+   "label": "Aspect Ratio",
+   "value": "5:1",
+   "src": "product-multilayer-pcbs",
+   "line": "ROW: Aspect Ratio | 5:1"
+  },
+  {
+   "label": "Finish",
+   "value": "Tin Lead HAL, Lead-Free HAL, ENIG & OSP",
+   "src": "product-multilayer-pcbs",
+   "line": "ROW: Finish | Tin Lead HAL, Lead-Free HAL, ENIG & OSP"
+  },
+  {
+   "label": "Tg",
+   "value": "135, 150, 170",
+   "src": "product-multilayer-pcbs",
+   "line": "ROW: Tg | 135, 150, 170"
+  }
+ ],
+ "statements": [
+  {
+   "text": "8.10 | The investigation shall be completed normally within 90 days of the receipt of the protected",
+   "src": "pdf-wp-content-uploads-2026-04-vigil-mechanism-policy-pdf"
+  },
+  {
+   "text": "| corrective action as it may deem fit within 15 days of conclusion.",
+   "src": "pdf-wp-content-uploads-2026-04-vigil-mechanism-policy-pdf"
+  }
+ ],
+ "equipment": []
+}

@@ -1,0 +1,311 @@
+{
+ "supplier": "supreme-circuits",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 6 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-029",
+   "selected": [
+    "Lead-free process (SAC305 or similar)"
+   ],
+   "evidence": [
+    {
+     "src": "about-php",
+     "quote": "HASL Machine For SOlder & Lead-Free HAL)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-004",
+   "value": 1990,
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Established in 1990, we have over 36+ of experience and a long list of satisfied"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "ISO 9001",
+    "ISO 14001 (environment)"
+   ],
+   "evidence": [
+    {
+     "src": "about-php",
+     "quote": "We are ISO 9001:2015 & 14001:2004 certified, guiding our management of quality,"
+    },
+    {
+     "src": "about-php",
+     "quote": "We are ISO 9001:2015 & 14001:2004 certified, guiding our management of quality, production,"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "about-php",
+     "quote": "designing, PCB prototyping, and bulk PCB manufacturing of MC PCBs, Single Layer, and Double Layer PCBs."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-002",
+   "value": 12,
+   "evidence": [
+    {
+     "src": "capabilities-php",
+     "quote": "ROW: Max No of layer | 12"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-004",
+   "selected": [
+    "FR4 high Tg (170 C or above)"
+   ],
+   "evidence": [
+    {
+     "src": "capabilities-php",
+     "quote": "ROW: Base Material | FR4, High TG (on Demand)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Rogers / PTFE high-frequency laminates",
+    "Aluminium metal core PCB (MCPCB)"
+   ],
+   "evidence": [
+    {
+     "src": "capabilities-php",
+     "quote": "ROW: Base Material | FR4, High TG and Rogers (on Demand)"
+    },
+    {
+     "src": "home",
+     "quote": "Metal Core PCB"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-009",
+   "value": 585.0,
+   "evidence": [
+    {
+     "src": "capabilities-php",
+     "quote": "ROW: Max Board Size(mm) | 415mm x 585mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-010",
+   "value": 415.0,
+   "evidence": [
+    {
+     "src": "capabilities-php",
+     "quote": "ROW: Max Board Size(mm) | 415mm x 585mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-014",
+   "value": 1.0,
+   "evidence": [
+    {
+     "src": "capabilities-php",
+     "quote": "ROW: Bow & twist tolerance | +/- 1%"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-015",
+   "value": 0.4,
+   "evidence": [
+    {
+     "src": "capabilities-php",
+     "quote": "ROW: Board Thickness(mm) | 0.4 mm to 3.20 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-016",
+   "value": 3.2,
+   "evidence": [
+    {
+     "src": "capabilities-php",
+     "quote": "ROW: Board Thickness(mm) | 0.4 mm to 3.20 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-017",
+   "selected": [
+    "0.4 mm",
+    "0.8 mm",
+    "1.0 mm"
+   ],
+   "evidence": [
+    {
+     "src": "capabilities-php",
+     "quote": "ROW: Board Thickness(mm) | 0.4 mm to 3.20 mm"
+    },
+    {
+     "src": "capabilities-php",
+     "quote": "ROW: PCB Thickness | +/- 20% (Up to 0.8 mm thickness) +/- 10% (Above 1.0 mm thickness)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-034",
+   "value": 0.3,
+   "evidence": [
+    {
+     "src": "capabilities-php",
+     "quote": "ROW: Drill to track Clearance for inner layer (upto 6 Layers) | 0.30 mm"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "HASL / leaded",
+    "HASL / lead-free",
+    "ENIG (immersion gold)",
+    "OSP",
+    "Immersion silver",
+    "Immersion tin",
+    "Hard gold (edge connectors)"
+   ],
+   "evidence": [
+    {
+     "src": "about-php",
+     "quote": "HASL Machine For SOlder & Lead-Free HAL)"
+    },
+    {
+     "src": "about-php",
+     "quote": "Hard Nickel and Hard Gold Line, ENIG Line"
+    },
+    {
+     "src": "about-php",
+     "quote": "Automatic OSP Line With Auto Unload"
+    },
+    {
+     "src": "capabilities-php",
+     "quote": "ROW: d) | Immersion Silver | YES"
+    },
+    {
+     "src": "capabilities-php",
+     "quote": "ROW: e) | Immersion Tin | YES"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-058",
+   "selected": [
+    "green",
+    "black",
+    "blue",
+    "red",
+    "white"
+   ],
+   "evidence": [
+    {
+     "src": "capabilities-php",
+     "quote": "ROW: g) | Mask Color availability | Green, Black, White, Blue, Red"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-082",
+   "selected": [
+    "V-score (V-cut) offered"
+   ],
+   "evidence": [
+    {
+     "src": "about-php",
+     "quote": "PCB Routing/ CNC V-SCoring"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-090",
+   "selected": [
+    "100% electrical test (flying probe or fixture)",
+    "Microsection report on request"
+   ],
+   "evidence": [
+    {
+     "src": "about-php",
+     "quote": "Flying Probe Tester (Fixtureless)"
+    },
+    {
+     "src": "about-php",
+     "quote": "Track Measurement/PTH Hole Check/Microsection"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-001",
+   "selected": [
+    "Flying probe electrical test",
+    "Microsection analysis",
+    "Bow and twist measurement"
+   ],
+   "evidence": [
+    {
+     "src": "about-php",
+     "quote": "Flying Probe Tester (Fixtureless)"
+    },
+    {
+     "src": "about-php",
+     "quote": "Track Measurement/PTH Hole Check/Microsection"
+    },
+    {
+     "src": "capabilities-php",
+     "quote": "ROW: Bow & twist tolerance | +/- 1%"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

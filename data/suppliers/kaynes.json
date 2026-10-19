@@ -1,0 +1,22 @@
+{
+ "supplier": {
+  "id": "kaynes",
+  "name": "Kaynes Technology India Ltd",
+  "basis": "extracted",
+  "website": "https://kaynestechnology.net",
+  "comment": null,
+  "sources": {
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1406935d98ff1955870a59bd141a5ff729aea566256055cd8de3d80e192891ef",
+    "status": 200,
+    "textLines": 10,
+    "url": "http://kaynestechnology.net"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {},
+ "detail": {}
+}

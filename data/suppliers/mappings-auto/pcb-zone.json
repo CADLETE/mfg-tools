@@ -1,0 +1,117 @@
+{
+ "supplier": "pcb-zone",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 22 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "2024-01-23-mastering-art-of-designing-circuit-boards",
+     "quote": "PCb Assembly"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "SMT Service"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-004",
+   "value": 2003,
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Ltd is a company of Om LED Solution established in 2003 at Ahmedabad."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "UL certified PCB (UL file number in Notes)"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "High grade 1030 heat transfer material, sharp finished holes, UL Certified Material."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Single sided MCPCB"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Rogers / PTFE high-frequency laminates",
+    "Aluminium metal core PCB (MCPCB)"
+   ],
+   "evidence": [
+    {
+     "src": "2024-01-23-mastering-art-of-designing-circuit-boards",
+     "quote": "Navigating the PCB Landscape: Unraveling the Differences Between Rogers PCB and FR4 PCB"
+    },
+    {
+     "src": "home",
+     "quote": "identity in manufacturing and supplying a broad bundle of LED PCB, Metal Core PCB, Single Side PCB etc.."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-024",
+   "selected": [
+    "Controlled impedance"
+   ],
+   "evidence": [
+    {
+     "src": "2024-01-23-mastering-art-of-designing-circuit-boards",
+     "quote": "Pay close attention to trace width, impedance matching, and signal integrity guidelines to mitigate potential"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "OSP"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "OSP Finished for good solder bonding and long life, Material 1.6mm 35um"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

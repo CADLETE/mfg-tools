@@ -1,0 +1,224 @@
+{
+ "supplier": {
+  "id": "shah-circuit-system",
+  "name": "Shah Circuit System",
+  "basis": "extracted",
+  "website": "https://shahpcb.com",
+  "comment": null,
+  "sources": {
+   "aboutus-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d146af0bf7c58f9e020f94e3af1a6b49816d2b77d6d5c8716ce56d201a14c904",
+    "status": 200,
+    "textLines": 17,
+    "url": "https://shahpcb.com/aboutus.html"
+   },
+   "contactus-html": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "fda39d36c6ed97508059283f1a30c7772030b402b988d17d3cb574cee02029a1",
+    "status": 200,
+    "textLines": 35,
+    "url": "https://shahpcb.com/contactus.html"
+   },
+   "facilities-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "51b47bcf8e89878ce176057b82215521516484ae159c87bef7078334fc254dcd",
+    "status": 200,
+    "textLines": 48,
+    "url": "https://shahpcb.com/facilities.html"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5eb0ff5ad881701257522d4b8f6cd4b50fc00e1bf0b11dadb6188210a98a1f68",
+    "status": 200,
+    "textLines": 41,
+    "url": "https://shahpcb.com"
+   },
+   "industries-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ca23936b5ebb595fa5b3faf69362cd28ea9152421497f8da8d11df4b4bca65ff",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://shahpcb.com/industries.html"
+   },
+   "services-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "50b1d80049a781537079e4b3da6af0327874f31dea3e0b0edb5c648791c54dfa",
+    "status": 200,
+    "textLines": 29,
+    "url": "https://shahpcb.com/services.html"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "CO-004": 1986,
+  "CO-021": [
+   "ISO 9001",
+   "RoHS compliant process"
+  ],
+  "FAB-001": 1,
+  "FAB-002": 6,
+  "FAB-005": [
+   "Aluminium metal core PCB (MCPCB)"
+  ],
+  "FAB-015": 0.2,
+  "FAB-016": 3.2,
+  "FAB-017": [
+   "3.2 mm"
+  ],
+  "FAB-034": 0.3,
+  "FAB-055": [
+   "HASL / leaded",
+   "HASL / lead-free",
+   "ENIG (immersion gold)"
+  ],
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)",
+   "UL 94V-0 flame rating"
+  ],
+  "QA-001": [
+   "Fixture / bed-of-nails electrical test"
+  ]
+ },
+ "detail": {
+  "CO-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "aboutus-html",
+     "quote": "Our organization, with a collective experience since 1986 in the PCB manufacturing field can offer you a total PCB"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "aboutus-html",
+     "quote": "We have been certified with ISO 9001"
+    },
+    {
+     "src": "aboutus-html",
+     "quote": "PISM, SMOBC, ROHs, ENIG GOLD, HAL & BBT(electrical testing)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "facilities-html",
+     "quote": "ROW: 2. | | TYPES OF PCB | 1TO 6 LAYERS"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "facilities-html",
+     "quote": "ROW: 2. | | TYPES OF PCB | 1TO 6 LAYERS"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "aboutus-html",
+     "quote": "on substrate of Glass Epoxy FR4 / CEM1 & MCPCB in thicknesses ranging from 0.2mm to 3.2mm."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "aboutus-html",
+     "quote": "of Glass Epoxy FR4 / CEM1 & MCPCB in thicknesses ranging from 0.2mm to 3.2mm."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "aboutus-html",
+     "quote": "of Glass Epoxy FR4 / CEM1 & MCPCB in thicknesses ranging from 0.2mm to 3.2mm."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-017": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "aboutus-html",
+     "quote": "Glass Epoxy FR4 / CEM1 & MCPCB in thicknesses ranging from 0.2mm to 3.2mm."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-034": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "facilities-html",
+     "quote": "ROW: 10. | | MINIMUM HOLE SIZE | 0.3 MM"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "facilities-html",
+     "quote": "ROW: 13. | | SURFASE FINISHES | HASL, SMOBC, GOLD PLATING, NICKLE PLATING, CONDUCTIVE CARBON"
+    },
+    {
+     "src": "aboutus-html",
+     "quote": "PISM, SMOBC, ROHs, ENIG GOLD, HAL & BBT(electrical testing)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "aboutus-html",
+     "quote": "PISM, SMOBC, ROHs, ENIG GOLD, HAL & BBT(electrical testing)"
+    },
+    {
+     "src": "facilities-html",
+     "quote": "ROW: 12. | | FLAMMABILITY | 94V-0"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services-html",
+     "quote": "Test Fixture Design"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

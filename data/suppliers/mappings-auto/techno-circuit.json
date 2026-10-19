@@ -1,0 +1,114 @@
+{
+ "supplier": "techno-circuit",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 12 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-029",
+   "selected": [
+    "Lead-free process (SAC305 or similar)"
+   ],
+   "evidence": [
+    {
+     "src": "products-html",
+     "quote": "ROW: | Lead-Free HAL solder."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "MCU programming / firmware flashing"
+   ],
+   "evidence": [
+    {
+     "src": "facilities-html",
+     "quote": "Line width and spacing -6 mil (0.15 mm) | CNC Drilling / Routing / Programming Machine CNC Drilling Machine with variable spindle speed up to"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "ISO 9001",
+    "REACH compliant"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "ROW: An ISO 9001:2000 Company"
+    },
+    {
+     "src": "r-cp-1792356370784-access-mode-open-resume-true-command-quota-exceed-lan",
+     "quote": "reach their target groups."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "aboutus-html",
+     "quote": "of the industry viz. Automobile, Electronics, Electrics, etc. Single sided, Double sided PTH PCBs duly SMOBC HAL, PISM / Thermal, Solder Masked"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-017",
+   "selected": [
+    "0.8 mm",
+    "1.6 mm",
+    "2.4 mm",
+    "3.2 mm"
+   ],
+   "evidence": [
+    {
+     "src": "products-html",
+     "quote": "ROW: | PCB thickness – 0.8 mm / 1.6mm / 2.4mm / 3.2mm."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-034",
+   "value": 0.4,
+   "evidence": [
+    {
+     "src": "products-html",
+     "quote": "ROW: | Minimum hole size - 0.4mm (finished)."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "HASL / leaded",
+    "HASL / lead-free",
+    "ENIG (immersion gold)"
+   ],
+   "evidence": [
+    {
+     "src": "facilities-html",
+     "quote": "repeatability. It produces consistent burr free drilled PCB panels | Hot Air Leveling Machine SMOBC PCBs are hot air leveled to achieve excellent"
+    },
+    {
+     "src": "products-html",
+     "quote": "ROW: | Electroless Nickel and immerson Gold."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

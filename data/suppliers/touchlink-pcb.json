@@ -1,0 +1,510 @@
+{
+ "supplier": {
+  "id": "touchlink-pcb",
+  "name": "Touchlink PCB Pvt. Ltd.",
+  "basis": "extracted",
+  "website": "https://touchlinkpcb.com",
+  "comment": null,
+  "sources": {
+   "about-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8b60f198ea5ba474a7238aec8fd53ff733d0d21557d9a479516100d3b6a3db8a",
+    "status": 200,
+    "textLines": 49,
+    "url": "https://touchlinkpcb.com/about-us/"
+   },
+   "aluminum-pcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f2cdad632ce90bdedd96a68b54f707ebc0678f1f9c43bf3331bf065aa4f8bd03",
+    "status": 200,
+    "textLines": 23,
+    "url": "https://touchlinkpcb.com/aluminum-pcb/"
+   },
+   "contact-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5132fc9d2c8432691350c4fdda49aee16ee780eca481a455f22a6be1bcd2dc3f",
+    "status": 200,
+    "textLines": 24,
+    "url": "https://touchlinkpcb.com/contact-us/"
+   },
+   "double-side-pcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "50f3ee126f4a7995affa6eb3bad45c660e8cb3837f4a82b5ac29b223bffba450",
+    "status": 200,
+    "textLines": 15,
+    "url": "https://touchlinkpcb.com/double-side-pcb/"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8e268361065634a004336ea5f5880b1e92024739d23881d1af7aa6a1ab555100",
+    "status": 200,
+    "textLines": 101,
+    "url": "https://touchlinkpcb.com/pcb-manufacturing-facilities"
+   },
+   "industries-we-serve": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ec58266d71c456d3488d92f88996edb56499c0ce74243932c6f34afd4f0c9c3d",
+    "status": 200,
+    "textLines": 19,
+    "url": "https://touchlinkpcb.com/industries-we-serve/"
+   },
+   "led-pcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1e1c132d7ee906c4e4db9b45dd1dde336b682fdd517648036ffb8501881b2417",
+    "status": 200,
+    "textLines": 23,
+    "url": "https://touchlinkpcb.com/led-pcb/"
+   },
+   "metal-core-pcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "48f2750ab81b4108ea49de531f3cfd3fe352e36f770aae4c5e03fe68d1c28f8e",
+    "status": 200,
+    "textLines": 22,
+    "url": "https://touchlinkpcb.com/metal-core-pcb/"
+   },
+   "multilayer-pcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2d6aaa094b798a6e56c1b93bcd192db34563c58de2e270128c070740d8d01652",
+    "status": 200,
+    "textLines": 19,
+    "url": "https://touchlinkpcb.com/multilayer-pcb/"
+   },
+   "our-products": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e00d99637f1bed48cbedde92b23cbbe0f988cec7963f2682f11caefaac318c09",
+    "status": 200,
+    "textLines": 25,
+    "url": "https://touchlinkpcb.com/our-products/"
+   },
+   "our-services": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ba42f920ddade35b5f4a1b343dd6a6e8bd3a2717a7859422f92468c637b3eb40",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://touchlinkpcb.com/our-services/"
+   },
+   "pcb-assembly": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c231d0bfab8395ed764283b94a49645d3800196d28899d6fb8db29fc0f02339c",
+    "status": 200,
+    "textLines": 22,
+    "url": "https://touchlinkpcb.com/pcb-assembly/"
+   },
+   "pcb-design": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d03e79ee38975d75cd251a960afc9fe2d7650a16cff86fe5fa718347a9138839",
+    "status": 200,
+    "textLines": 20,
+    "url": "https://touchlinkpcb.com/pcb-design/"
+   },
+   "pcb-manufacturer-in-india": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a3c41e78ca34adcde9db38b6a8b91c8c77367dd0f8e4d1acbf5afa08d5025cf7",
+    "status": 200,
+    "textLines": 64,
+    "url": "https://touchlinkpcb.com/pcb-manufacturer-in-india/"
+   },
+   "pcb-manufacturing-process": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e01ec1a7c7b80a79216d2f2071e675163fd9a6c669d9d1f0bf2b538dbfa6b08a",
+    "status": 200,
+    "textLines": 123,
+    "url": "https://touchlinkpcb.com/pcb-manufacturing-process/"
+   },
+   "quality-assurance": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c1415ad4df62c1f3c58da1df9f8191d7be9f467e2c9236349fe0f6b524847e85",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://touchlinkpcb.com/quality-assurance/"
+   },
+   "single-sided-pcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fff1e205b2a11a85b79faaef04a706969a9b0993675c9028a574664f5b42952e",
+    "status": 200,
+    "textLines": 19,
+    "url": "https://touchlinkpcb.com/single-sided-pcb/"
+   },
+   "why-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a950b4d5f7895c0ce780801110d88fc24ebd5bf583897dbee76f0122ed1dc037",
+    "status": 200,
+    "textLines": 31,
+    "url": "https://touchlinkpcb.com/why-us/"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "BGA assembly"
+  ],
+  "ASM-015": "0201",
+  "ASM-016": [
+   "0201 package supported"
+  ],
+  "ASM-029": [
+   "Lead-free process (SAC305 or similar)"
+  ],
+  "ASM-032": [
+   "MCU programming / firmware flashing"
+  ],
+  "CO-004": 2015,
+  "CO-021": [
+   "RoHS compliant process"
+  ],
+  "FAB-001": 1,
+  "FAB-002": 8,
+  "FAB-004": [
+   "FR4 standard Tg (130 to 140 C)",
+   "FR4 mid Tg (150 to 170 C)",
+   "FR4 high Tg (170 C or above)"
+  ],
+  "FAB-005": [
+   "Aluminium metal core PCB (MCPCB)"
+  ],
+  "FAB-015": 0.6,
+  "FAB-016": 3.2,
+  "FAB-017": [
+   "1.6 mm",
+   "3.2 mm"
+  ],
+  "FAB-020": [
+   "0.5 oz",
+   "1 oz",
+   "2 oz"
+  ],
+  "FAB-022": 2.0,
+  "FAB-024": [
+   "Press-fit holes"
+  ],
+  "FAB-055": [
+   "HASL / lead-free",
+   "ENIG (immersion gold)",
+   "ENEPIG",
+   "OSP",
+   "Immersion silver",
+   "Immersion tin",
+   "Hard gold (edge connectors)"
+  ],
+  "FAB-058": [
+   "green",
+   "black",
+   "blue",
+   "red",
+   "white"
+  ],
+  "FAB-082": [
+   "V-score (V-cut) offered"
+  ],
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)"
+  ],
+  "QA-001": [
+   "Fixture / bed-of-nails electrical test"
+  ],
+  "QA-002": [
+   "Automated optical inspection (AOI)",
+   "2D X-ray inspection",
+   "Manual visual inspection under magnification"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "We are also Providing Services like PCB Design, PCB Fabrication, PCB Assembly, PCB CAM Work, Prototype PCB, PCB Stencil Work."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "At Touch Link PCB PVT.LTD we provide PCB prototype and SMT assembly service."
+    },
+    {
+     "src": "pcb-assembly",
+     "quote": "We can place many surface mount packages including BGA, Chip Scale Packages and passives down to 0201."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "packages including BGA, Chip Scale Packages and passives down to 0201."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-assembly",
+     "quote": "packages including BGA, Chip Scale Packages and passives down to 0201."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-029": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-manufacturing-process",
+     "quote": "Hot air solder leveling (HASL): cost-effective, lead-free, contains lead, no RoHS compile."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "our-services",
+     "quote": "solutions with programming"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "We Touch Link PCB PVT.LTD established in the year 2015 at Gandhinagar, Gujarat, India."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-manufacturing-process",
+     "quote": "Immersion Silver: Low signal loss, lead-free, RoHS compliant, finishing with oxidize and tarnish."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Touch Link PCB PVT.LTD is calculated among leading single sided PCB manufacturer in India."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "multilayer-pcb",
+     "quote": "ROW: Layer Count | 4 to 8 Layer"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-manufacturer-in-india",
+     "quote": "ROW: Material | FR-4: TG130/TG150/ TG170 | XPC, FR1, CEM1, CEM3, FR4, MC PCB, POLYMIDE"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "We are a prominent name engaged in manufacturing and Supplying of Metal Core PCB, Aluminium PCB, Single Side PCB, Double Side PCB, Proto Type"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "We manufacturer single sided PCB board it’s thickness starts from 0.6 to 3.2 mm with copper thickness 17μm, 25μm, 35μm, 70μm."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "We manufacturer single sided PCB board it’s thickness starts from 0.6 to 3.2 mm with copper thickness 17μm, 25μm, 35μm, 70μm."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-017": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "aluminum-pcb",
+     "quote": "ROW: Thickness | 0.8, 1.0, 1.6 mm"
+    },
+    {
+     "src": "double-side-pcb",
+     "quote": "ROW: Thickness | 0.6, 0.8, 1.0, 1.2, 1.6, 2.0, 3.2 mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-020": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-manufacturer-in-india",
+     "quote": "ROW: Finish Copper Thickness | 1 oz , 2 oz | 0.5 oz , 1 oz , 2 oz"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-022": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-manufacturer-in-india",
+     "quote": "ROW: Finish Copper Thickness | 1 oz , 2 oz | 0.5 oz , 1 oz , 2 oz"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-manufacturing-process",
+     "quote": "Immersion tin: suitable for press-fit applications, high tolerance for holes, RoHS compliant, Soldering"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-manufacturer-in-india",
+     "quote": "ROW: Surface Finish | HAL, Lead free HASL, OSP, LACQUER, TIN PLATED | HAL, Lead free HASL, OSP, LACQUER, TIN"
+    },
+    {
+     "src": "pcb-manufacturing-process",
+     "quote": "Electroless nickel immersion gold: Provide most common finish, long shelf life, RoHS"
+    },
+    {
+     "src": "pcb-manufacturing-process",
+     "quote": "Electroless nickel electroless palladium immersion gold (ENEPIG): Maximum solder strength, less corrosion, less cost-effective."
+    },
+    {
+     "src": "aluminum-pcb",
+     "quote": "ROW: Surface Finish | HAL, TIN, LACQUER, OSP"
+    },
+    {
+     "src": "pcb-manufacturing-process",
+     "quote": "Immersion Silver: Low signal loss, lead-free, RoHS compliant, finishing with oxidize"
+    },
+    {
+     "src": "pcb-manufacturing-process",
+     "quote": "Immersion tin: suitable for press-fit applications, high tolerance for holes, RoHS"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-058": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "aluminum-pcb",
+     "quote": "ROW: Solder Mask Color | Green / White / Black / Red / Blue"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-082": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-manufacturer-in-india",
+     "quote": "ROW: Pcb Seperation Method | V-CUT , CNC ROUTING , DIE PUNCHING | V-CUT , CNC ROUTING , DIE PUNCHING"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-manufacturer-in-india",
+     "quote": "ROW: Electrical Testing | FPT | FPT"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-manufacturing-process",
+     "quote": "The next test is “bed of nails” test."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pcb-manufacturing-process",
+     "quote": "For no defects, the Automated Optical Inspection or AOI compare the PCB with the Extended Gerber Design."
+    },
+    {
+     "src": "pcb-manufacturing-process",
+     "quote": "The X-ray machine is used to locate drill spots before drilling."
+    },
+    {
+     "src": "pcb-manufacturing-process",
+     "quote": "Visual Inspection & Quality Check"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

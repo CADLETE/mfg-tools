@@ -1,0 +1,213 @@
+{
+ "supplier": {
+  "id": "lumens",
+  "name": "Lumens Systems",
+  "basis": "extracted",
+  "website": "https://lumenssystems.com",
+  "comment": null,
+  "sources": {
+   "about-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "29174a39faa6091fc9d87e1d2dadd95392eb76535115567d3eb29120559be87b",
+    "status": 200,
+    "textLines": 42,
+    "url": "https://lumenssystems.com/about.html"
+   },
+   "contact-php": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8a7918b0384ffc676cf9b808e723b0b9d70b40da3c75683aba2c6d71bc1e7ac6",
+    "status": 200,
+    "textLines": 5,
+    "url": "https://lumenssystems.com/contact.php"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a013b240d9bced2a67556f561445987874865919a4ede942ec994dbdb3e72c74",
+    "status": 200,
+    "textLines": 57,
+    "url": "https://lumenssystems.com"
+   },
+   "key-equipment-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5d62bb96564517115376386ab31fdbe160cb60b570d9e398e6318929aa4968d7",
+    "status": 200,
+    "textLines": 48,
+    "url": "https://lumenssystems.com/key_equipment.html"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "Through-hole (THT) assembly",
+   "Mixed SMT + THT",
+   "Wave soldering",
+   "Hand soldering / manual wire soldering",
+   "BGA assembly"
+  ],
+  "ASM-015": "01005",
+  "ASM-016": [
+   "01005 package supported"
+  ],
+  "ASM-029": [
+   "Lead-free process (SAC305 or similar)"
+  ],
+  "ASM-031": [
+   "ESD-controlled production area"
+  ],
+  "ASM-032": [
+   "Box build / enclosure and cable harness integration"
+  ],
+  "ASM-035": [
+   "Cable and wire harness assembly"
+  ],
+  "CO-021": [
+   "RoHS compliant process"
+  ],
+  "QA-002": [
+   "2D X-ray inspection",
+   "Functional test (FCT)"
+  ],
+  "SRC-001": [
+   "Turnkey (you buy all components)"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-html",
+     "quote": "Lumens Systems is a trusted electronics manufacturing partner in Tamil Nadu, helping startups and SMEs with"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-html",
+     "quote": "SMT Reflow Soldering System"
+    },
+    {
+     "src": "about-html",
+     "quote": "We provide customer-specific solutions for SMT and THT PCB assembly from prototype to production:"
+    },
+    {
+     "src": "home",
+     "quote": "automated wave soldering to ensure your heavy-duty boards withstand the toughest"
+    },
+    {
+     "src": "home",
+     "quote": "hand-soldering with"
+    },
+    {
+     "src": "about-html",
+     "quote": "BGA (Ball Grid Array) Assembly"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Surface Mount Technology lines handle everything from 01005 components to large QFPs"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Surface Mount Technology lines handle everything from 01005 components to large QFPs"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-029": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-html",
+     "quote": "stainless-steel conveyor optimized for lead-free reflow processes."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-031": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "20/20 Stencil Printers to our rigorous ESD-safe environment, we utilize a world-class equipment"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-html",
+     "quote": "Cable & Wire Harness"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-035": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-html",
+     "quote": "Cable & Wire Harness"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-html",
+     "quote": "Lead-Free Soldering (RoHS compliant)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Utilizing advanced X-ray"
+    },
+    {
+     "src": "about-html",
+     "quote": "Turnkey Assembly, Functional Testing & Quality Control"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-html",
+     "quote": "Turnkey Assembly, Functional Testing & Quality Control"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

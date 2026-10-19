@@ -1,0 +1,23 @@
+{
+ "rows": [],
+ "statements": [
+  {
+   "text": "Caelum Electronics provides high quality customised PCBs and supply PCBs ranging from single sided to 12 layers boards.",
+   "src": "product-php"
+  },
+  {
+   "text": "Multilayer PCBs (Upto 12layers)",
+   "src": "product-php"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "HASL/Lead Free HASL (ROHS)",
+   "src": "product-php"
+  },
+  {
+   "text": "Immersion Gold (ROHS)",
+   "src": "product-php"
+  }
+ ]
+}

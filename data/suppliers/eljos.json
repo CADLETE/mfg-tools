@@ -1,0 +1,153 @@
+{
+ "supplier": {
+  "id": "eljos",
+  "name": "Eljos",
+  "basis": "extracted",
+  "website": "https://www.eljoselectronics.org",
+  "comment": null,
+  "sources": {
+   "about": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d0d5fc4fbdadfe42bf1cc6996702f6a5d5730ee497ff1a3e916ac030dd56cf3b",
+    "status": 200,
+    "textLines": 17,
+    "url": "https://www.eljoselectronics.org/about"
+   },
+   "contact": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "05b01e266637baeac3e4267f2e88f09ec98d6a82439460e9ed4b5d24f96bec47",
+    "status": 200,
+    "textLines": 108,
+    "url": "https://www.eljoselectronics.org/contact"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1bdd9005969de9ea00748e082fe8546ec2c0aeb292a872edb0cdbb77ba42520f",
+    "status": 200,
+    "textLines": 56,
+    "url": "https://www.eljoselectronics.org/post/manufacturing-of-electronic-products-in-india-a-booming-industry"
+   },
+   "portfolio-collections-my-portfolio-project-title-1": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a05a2fbd59bebf27b575fa1780f04403bf9bfcec191de3f5b32f0f8cebc6a840",
+    "status": 200,
+    "textLines": 14,
+    "url": "https://www.eljoselectronics.org/portfolio-collections/my-portfolio/project-title-1"
+   },
+   "portfolio-collections-my-portfolio": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "5fb691a66480c5772685f9662ad4c18889acdbbc40d62d8f4f7fe09f5ada8413",
+    "status": 200,
+    "textLines": 96,
+    "url": "https://www.eljoselectronics.org/portfolio-collections/my-portfolio"
+   },
+   "portfolio": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "0b420c78de4453eef97aeba65494c79a109854b8d075772fa4c9435e9dc002cf",
+    "status": 200,
+    "textLines": 90,
+    "url": "https://www.eljoselectronics.org/portfolio"
+   },
+   "post-the-importance-of-electronics-waste-management": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5f78fd29bbfe798dde58539920bb7e8e62b1a860cc1d374c70dcbb34d1f70318",
+    "status": 200,
+    "textLines": 56,
+    "url": "https://www.eljoselectronics.org/post/the-importance-of-electronics-waste-management"
+   },
+   "products": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1b09fc74e686ef2d28312626d2c15f0e62a4227882f1bee5ebcfae17312f390a",
+    "status": 200,
+    "textLines": 39,
+    "url": "https://www.eljoselectronics.org/products"
+   },
+   "resources": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e4687698a18061cfc5668ebd317e953e58cbae262c37982eb6fead1abb6e5701",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://www.eljoselectronics.org/resources"
+   },
+   "services": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d3036f9cabf98dcbba258fe6e80b0725d163531c5550148027ce9bcfc27021c2",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://www.eljoselectronics.org/services"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-032": [
+   "MCU programming / firmware flashing"
+  ],
+  "CO-021": [
+   "RoHS compliant process"
+  ],
+  "FAB-005": [
+   "Rogers / PTFE high-frequency laminates",
+   "Polyimide flex PCB"
+  ],
+  "FAB-050": [
+   "Laser microvias"
+  ]
+ },
+ "detail": {
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services",
+     "quote": "Microcontroller Programming for Industrial Problems"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products",
+     "quote": "RoHS Compliant PCBs"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products",
+     "quote": "High Frequency PCBs"
+    },
+    {
+     "src": "products",
+     "quote": "Flexible PCBs"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-050": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "products",
+     "quote": "HDI PCBs"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

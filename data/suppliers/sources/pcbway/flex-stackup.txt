@@ -1,0 +1,1011 @@
+SOURCE: https://www.pcbway.com/pcb_prototype/Stack_up_for_FPC.html
+FETCHED: 2026-10-18
+
+Stack-up for FPC
+The following is the usual FPC stackup information. If you need custom FPC stackup, please make note and we will manufacture according to your requirement.
+Polyimide (PI) is the most commonly used thermal curing insulating material in flexible circuit processing. The thickness range of the material is generally 12.5μm (0.5mil) and 125μm (5mil). Divided into with glue and without glue, the DK with glue is 3.5, and the DK without glue is 3.3.
+FPC Stackup of PET (Transparent)
+Thickness
+0.11mm (Single Layer)
+0.2mm (2 Layers)
+0.23mm (2 Layers)
+ROW: Top coverlay | PET | 25um
+ROW: Adhesive | 25um
+ROW: Top copper layer | Copper | 18um (Finished copper thickness 18um)
+ROW: | Adhesive | 20um
+ROW: | PET | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: Total thickness | | 113um
+ROW: Top coverlay | PET | 25um
+ROW: Adhesive | 25um
+ROW: Top copper layer | Copper | 18um (Finished copper thickness 24um)
+ROW: | Adhesive | 20um
+ROW: | PET | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 20um
+ROW: Bottom copper layer | Copper | 18um (Finished copper thickness 24um)
+ROW: Bottom coverlay | Adhesive | 25um
+ROW: PET | 25um
+ROW: Total thickness | | 201um
+ROW: Top coverlay | PET | 25um
+ROW: Adhesive | 25um
+ROW: Top copper layer | Copper | 35um (Finished copper thickness 41um)
+ROW: | Adhesive | 20um
+ROW: | PET | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 20um
+ROW: Bottom copper layer | Copper | 35um (Finished copper thickness 41um)
+ROW: Bottom coverlay | Adhesive | 25um
+ROW: PET | 25um
+ROW: Total thickness | | 235um
+FPC Stackup of thin FPC
+Thickness
+0.025mm (Single Layer)
+0.05mm (Single Layer)
+0.08mm (2 Layers)
+ROW: Top copper layer | Copper | 9um
+ROW: | PI | 12.5um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: Total thickness | | 21.5um
+ROW: Top coverlay | PI | 12.5um
+ROW: Adhesive | 12.5um
+ROW: Top copper layer | Copper | 9um
+ROW: | PI | 12.5um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: Total thickness | | 46.5um
+ROW: Top coverlay | PI | 12.5um
+ROW: Adhesive | 12.5um
+ROW: Top copper layer | Copper | 9um (Finished copper thickness 15um)
+ROW: | PI | 12.5um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: Bottom copper layer | Copper | 9um (Finished copper thickness 15um)
+ROW: Bottom coverlay | Adhesive | 12.5um
+ROW: PI | 12.5um
+ROW: Total thickness | | 80.5um
+Single Layer FPC Stackup
+Thickness
+0.08mm
+0.1mm
+0.12mm
+0.13mm
+0.15mm
+0.16mm
+0.17mm
+0.18mm
+0.2mm
+ROW: Top coverlay (Yellow coverlay / Black coverlay) | PI | 12.5um
+ROW: Adhesive | 15um
+ROW: Top copper layer | Copper | 18um (Finished copper thickness 18um)
+ROW: | Adhesive | 13um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: Total thickness | | 83.5um
+ROW: Top coverlay (Yellow coverlay / Black coverlay) | PI | 25um
+ROW: Adhesive | 25um
+ROW: Top copper layer | Copper | 18um (Finished copper thickness 18um)
+ROW: | Adhesive | 13um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: Total thickness | | 106um
+ROW: Top coverlay (White coverlay) | PI | 31um
+ROW: Adhesive | 18um
+ROW: Top copper layer | Copper | 18um (Finished copper thickness 18um)
+ROW: | Adhesive | 13um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: Total thickness | | 105um
+ROW: Top coverlay (White coverlay) | PI | 43um
+ROW: Adhesive | 25um
+ROW: Top copper layer | Copper | 18um (Finished copper thickness 18um)
+ROW: | Adhesive | 13um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: Total thickness | | 124um
+ROW: Top coverlay (Yellow coverlay / Black coverlay) | PI | 25um
+ROW: Adhesive | 25um
+ROW: Top copper layer | Copper | 35um (Finished copper thickness 35um)
+ROW: | Adhesive | 20um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: Total thickness | | 130um
+ROW: Top coverlay (White coverlay) | PI | 43um
+ROW: Adhesive | 25um
+ROW: Top copper layer | Copper | 35um (Finished copper thickness 35um)
+ROW: | Adhesive | 0um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: Total thickness | | 128um
+ROW: Top coverlay (White coverlay) | PI | 43um
+ROW: Adhesive | 25um
+ROW: Top copper layer | Copper | 35um (Finished copper thickness 35um)
+ROW: | Adhesive | 20um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: Total thickness | | 148um
+ROW: Top coverlay (Yellow coverlay / Black coverlay) | PI | 12.5um
+ROW: Adhesive | 50um
+ROW: Top copper layer | Copper | 70um (Finished copper thickness 70um)
+ROW: | Adhesive | 0um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: Total thickness | | 157.5um
+ROW: Top coverlay (White coverlay) | PI | 43um
+ROW: Adhesive | 25um
+ROW: Top copper layer | Copper | 70um (Finished copper thickness 70um)
+ROW: | Adhesive | 0um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: Total thickness | | 163um
+ROW: Top coverlay (White coverlay) | PI | 43um
+ROW: Adhesive | 25um
+ROW: Top copper layer | Copper | 35um (Finished copper thickness 35um)
+ROW: | Adhesive | 25um
+ROW: | PI | 43um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: Total thickness | | 171um
+ROW: Top coverlay (White coverlay) | PI | 43um
+ROW: Adhesive | 25um
+ROW: Top copper layer | Copper | 70um (Finished copper thickness 70um)
+ROW: | Adhesive | 20um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: Total thickness | | 183um
+ROW: Top coverlay | PI | 25um
+ROW: Adhesive | 45um
+ROW: Top copper layer | Copper | 88um (Finished copper thickness 88um)
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: Total thickness | | 183um
+ROW: Top coverlay | PI | 25um
+ROW: Adhesive | 45um
+ROW: Top copper layer | Copper | 88um (Finished copper thickness 88um)
+ROW: | Adhesive | 20um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: Total thickness | | 203um
+2 Layers FPC Stackup
+Thickness
+0.1mm
+0.12mm
+0.13mm
+0.15mm
+0.16mm
+0.17mm
+0.18mm
+0.2mm
+0.22mm
+0.23mm
+0.24mm
+0.25mm
+0.26mm
+0.27mm
+0.29mm
+0.3mm
+0.34mm
+0.35mm
+0.38mm
+ROW: Top coverlay (Yellow coverlay / Black coverlay) | PI | 12.5um
+ROW: Adhesive | 15um
+ROW: Top copper layer | Copper | 12um (Finished copper thickness 18um)
+ROW: | Adhesive | 0um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 0um
+ROW: Bottom copper layer | Copper | 12um (Finished copper thickness 18um)
+ROW: Bottom coverlay (Yellow coverlay / Black coverlay) | Adhesive | 15um
+ROW: PI | 12.5um
+ROW: Total thickness | | 104um
+ROW: Top coverlay (Yellow coverlay / Black coverlay) | PI | 12.5um
+ROW: Adhesive | 15um
+ROW: Top copper layer | Copper | 18um (Finished copper thickness 24um)
+ROW: | Adhesive | 0um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 0um
+ROW: Bottom copper layer | Copper | >18um (Finished copper thickness 24um)
+ROW: Bottom coverlay (Yellow coverlay / Black coverlay) | Adhesive | 15um
+ROW: PI | 12.5um
+ROW: Total thickness | | 116um
+ROW: Top coverlay (Yellow coverlay / Black coverlay) | PI | 12.5um
+ROW: Adhesive | 15um
+ROW: Top copper layer | Copper | 18um (Finished copper thickness 24um)
+ROW: | Adhesive | 13um
+ROW: | PI | 12.5um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 13um
+ROW: Bottom copper layer | Copper | 18um (Finished copper thickness 24um)
+ROW: Bottom coverlay (Yellow coverlay / Black coverlay) | Adhesive | 15um
+ROW: PI | 12.5um
+ROW: Total thickness | | 129.5um
+ROW: Top coverlay (Yellow coverlay / Black coverlay) | PI | 12.5um
+ROW: Adhesive | 15um
+ROW: Top copper layer | Copper | 18um (Finished copper thickness 24um)
+ROW: | Adhesive | 20um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 20um
+ROW: Bottom copper layer | Copper | 18um (Finished copper thickness 24um)
+ROW: Bottom coverlay (Yellow coverlay / Black coverlay) | Adhesive | 15um
+ROW: PI | 12.5um
+ROW: Total thickness | | 156um
+ROW: Top coverlay (White coverlay) | PI | 31um
+ROW: Adhesive | 18um
+ROW: Top copper layer | Copper | 12um (Finished copper thickness 18um)
+ROW: | Adhesive | 0um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 0um
+ROW: Bottom copper layer | Copper | 12um (Finished copper thickness 18um)
+ROW: Bottom coverlay (White coverlay) | Adhesive | 18um
+ROW: PI | 31um
+ROW: Total thickness | | 147um
+ROW: Top coverlay (White coverlay) | PI | 31um
+ROW: Adhesive | 18um
+ROW: Top copper layer | Copper | 18um (Finished copper thickness 24um)
+ROW: | Adhesive | 0um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 0um
+ROW: Bottom copper layer | Copper | 18um (Finished copper thickness 24um)
+ROW: Bottom coverlay (White coverlay) | Adhesive | 18um
+ROW: PI | 31um
+ROW: Total thickness | | 159um
+ROW: Top coverlay (White coverlay) | PI | 31um
+ROW: Adhesive | 18um
+ROW: Top copper layer | Copper | 18um (Finished copper thickness 24um)
+ROW: | Adhesive | 13um
+ROW: | PI | 12.5um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 13um
+ROW: Bottom copper layer | Copper | 18um (Finished copper thickness 24um)
+ROW: Bottom coverlay (White coverlay) | Adhesive | 18um
+ROW: PI | 31um
+ROW: Total thickness | | 172.5um
+ROW: Top coverlay (Yellow coverlay / Black coverlay) | PI | 25um
+ROW: Adhesive | 25um
+ROW: Top copper layer | Copper | 18um (Finished copper thickness 24um)
+ROW: | Adhesive | 13um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 13um
+ROW: Bottom copper layer | Copper | 18um (Finished copper thickness 24um)
+ROW: Bottom coverlay (Yellow coverlay / Black coverlay) | Adhesive | 25um
+ROW: PI | 25um
+ROW: Total thickness | | 187um
+ROW: Top coverlay (Yellow coverlay / Black coverlay) | PI | 25um
+ROW: Adhesive | 25um
+ROW: Top copper layer | Copper | 18um (Finished copper thickness 24um)
+ROW: | Adhesive | 20um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 20um
+ROW: Bottom copper layer | Copper | 18um (Finished copper thickness 24um)
+ROW: Bottom coverlay (Yellow coverlay / Black coverlay) | Adhesive | 25um
+ROW: PI | 25um
+ROW: Total thickness | | 201um
+ROW: Top coverlay (Yellow coverlay / Black coverlay) | PI | 25um
+ROW: Adhesive | 25um
+ROW: Top copper layer | Copper | 35um (Finished copper thickness 41um)
+ROW: | Adhesive | 0um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 0um
+ROW: Bottom copper layer | Copper | 35um (Finished copper thickness 41um)
+ROW: Bottom coverlay (Yellow coverlay / Black coverlay) | Adhesive | 25um
+ROW: PI | 25um
+ROW: Total thickness | | 195um
+ROW: Top coverlay (White coverlay) | PI | 31um
+ROW: Adhesive | 18um
+ROW: Top copper layer | Copper | 18um (Finished copper thickness 24um)
+ROW: | Adhesive | 20um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 20um
+ROW: Bottom copper layer | Copper | 18um (Finished copper thickness 24um)
+ROW: Bottom coverlay (White coverlay) | Adhesive | 18um
+ROW: PI | 31um
+ROW: Total thickness | | 199um
+ROW: Top coverlay (White coverlay) | PI | 43um
+ROW: Adhesive | 25um
+ROW: Top copper layer | Copper | 18um (Finished copper thickness 24um)
+ROW: | Adhesive | 13um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 13um
+ROW: Bottom copper layer | Copper | 18um (Finished copper thickness 24um)
+ROW: Bottom coverlay (White coverlay) | Adhesive | 25um
+ROW: PI | 43um
+ROW: Total thickness | | 223um
+ROW: Top coverlay (Yellow coverlay / Black coverlay) | PI | 25um
+ROW: Adhesive | 25um
+ROW: Top copper layer | Copper | 35um (Finished copper thickness 41um)
+ROW: | Adhesive | 20um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 20um
+ROW: Bottom copper layer | Copper | 35um (Finished copper thickness 41um)
+ROW: Bottom coverlay (Yellow coverlay / Black coverlay) | Adhesive | 25um
+ROW: PI | 25um
+ROW: Total thickness | | 235um
+ROW: Top coverlay (White coverlay) | PI | 43um
+ROW: Adhesive | 25um
+ROW: Top copper layer | Copper | 35um (Finished copper thickness 41um)
+ROW: | Adhesive | 0um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 0um
+ROW: Bottom copper layer | Copper | 35um (Finished copper thickness 41um)
+ROW: Bottom coverlay (White coverlay) | Adhesive | 25um
+ROW: PI | 43um
+ROW: Total thickness | | 231um
+ROW: Top coverlay (White coverlay) | PI | 43um
+ROW: Adhesive | 25um
+ROW: Top copper layer | Copper | 18um (Finished copper thickness 24um)
+ROW: | Adhesive | 20um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 20um
+ROW: Bottom copper layer | Copper | 18um (Finished copper thickness 24um)
+ROW: Bottom coverlay (White coverlay) | Adhesive | 25um
+ROW: PI | 43um
+ROW: Total thickness | | 237um
+ROW: Top coverlay (Yellow coverlay / Black coverlay) | PI | 12.5um
+ROW: Adhesive | 50um
+ROW: Top copper layer | Copper | 50um (Finished copper thickness 58um)
+ROW: | Adhesive | 0um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 0um
+ROW: Bottom copper layer | Copper | 50um (Finished copper thickness 58um)
+ROW: Bottom coverlay (Yellow coverlay / Black coverlay) | Adhesive | 50um
+ROW: PI | 12.5um
+ROW: Total thickness | | 250um
+ROW: Top coverlay (White coverlay) | PI | 43um
+ROW: Adhesive | 25um
+ROW: Top copper layer | Copper | 50um (Finished copper thickness 58um)
+ROW: | Adhesive | 0um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 0um
+ROW: Bottom copper layer | Copper | 50um (Finished copper thickness 58um)
+ROW: Bottom coverlay (White coverlay) | Adhesive | 25um
+ROW: PI | 43um
+ROW: Total thickness | | 261um
+ROW: Top coverlay (White coverlay) | PI | 43um
+ROW: Adhesive | 25um
+ROW: Top copper layer | Copper | 35um (Finished copper thickness 41um)
+ROW: | Adhesive | 20um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 20um
+ROW: Bottom copper layer | Copper | 35um (Finished copper thickness 41um)
+ROW: Bottom coverlay (White coverlay) | Adhesive | 25um
+ROW: PI | 43um
+ROW: Total thickness | | 271um
+ROW: Top coverlay (Yellow coverlay / Black coverlay) | PI | 12.5um
+ROW: Adhesive | 50um
+ROW: Top copper layer | Copper | 70um (Finished copper thickness 80um)
+ROW: | Adhesive | 0um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 0um
+ROW: Bottom copper layer | Copper | 70um (Finished copper thickness 80um)
+ROW: Bottom coverlay (Yellow coverlay / Black coverlay) | Adhesive | 50um
+ROW: PI | 12.5um
+ROW: Total thickness | | 290um
+ROW: Top coverlay (White coverlay) | PI | 43um
+ROW: Adhesive | 25um
+ROW: Top copper layer | Copper | 70um (Finished copper thickness 80um)
+ROW: | Adhesive | 0um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 0um
+ROW: Bottom copper layer | Copper | 70um (Finished copper thickness 80um)
+ROW: Bottom coverlay (White coverlay) | Adhesive | 25um
+ROW: PI | 43um
+ROW: Total thickness | | 301um
+ROW: Top coverlay (Yellow coverlay / Black coverlay) | PI | 12.5um
+ROW: Adhesive | 50um
+ROW: Top copper layer | Copper | 70um (Finished copper thickness 80um)
+ROW: | Adhesive | 25um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 25um
+ROW: Bottom copper layer | Copper | 70um (Finished copper thickness 80um)
+ROW: Bottom coverlay (Yellow coverlay / Black coverlay) | Adhesive | 50um
+ROW: PI | 12.5um
+ROW: Total thickness | | 340um
+ROW: Top coverlay | PI | 25um
+ROW: Adhesive | 45um
+ROW: Top copper layer | Copper | 88um (Finished copper thickness 80um)
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: Bottom copper layer | Copper | 88um (Finished copper thickness 80um)
+ROW: Bottom coverlay | Adhesive | 45um
+ROW: PI | 25um
+ROW: Total thickness | | 341um
+ROW: Top coverlay (White coverlay) | PI | 43um
+ROW: Adhesive | 25um
+ROW: Top copper layer | Copper | 70um
+ROW: | Adhesive | 25um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 25um
+ROW: Bottom copper layer | Copper | 70um
+ROW: Bottom coverlay (White coverlay) | Adhesive | 25um
+ROW: PI | 43um
+ROW: Total thickness | | 351um
+ROW: Top coverlay | PI | 25um
+ROW: Adhesive | 45um
+ROW: Top copper layer | Copper | 88um (Finished copper thickness 80um)
+ROW: | Adhesive | 20um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 20um
+ROW: Bottom copper layer | Copper | 88um (Finished copper thickness 80um)
+ROW: Bottom coverlay | Adhesive | 45um
+ROW: PI | 25um
+ROW: Total thickness | | 381um
+4 Layers FPC Stackup
+Thickness
+0.2mm
+0.22mm
+0.23mm
+0.25mm
+0.26mm
+0.27mm
+0.3mm
+0.33mm
+ROW: Top coverlay (Yellow coverlay / Black coverlay) | PI | 12.5um
+ROW: Adhesive | 15um
+ROW: Top copper layer | Copper | 12um (Finished copper thickness 18um)
+ROW: | Adhesive | 0um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Pure gum | 13um
+ROW: Inner 2 layer | Copper | 12um
+ROW: | Adhesive | 0um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 0um
+ROW: Inner 3 layer | Copper | 12um
+ROW: | Pure gum | 13um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 0um
+ROW: Bottom copper layer | Copper | 12um (Finished copper thickness 18um)
+ROW: Bottom coverlay (Yellow coverlay / Black coverlay) | Adhesive | 15um
+ROW: PI | 12.5um
+ROW: Total thickness | | 204um
+ROW: Top coverlay (Yellow coverlay / Black coverlay) | PI | 12.5um
+ROW: Adhesive | 15um
+ROW: Top copper layer | Copper | 18um (Finished copper thickness 24um)
+ROW: | Adhesive | 0um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Pure gum | 13um
+ROW: Inner 2 layer | Copper | 12um
+ROW: | Adhesive | 0um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 0um
+ROW: Inner 3 layer | Copper | 12um
+ROW: | Pure gum | 13um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 0um
+ROW: Bottom copper layer | Copper | 18um (Finished copper thickness 24um)
+ROW: Bottom coverlay (Yellow coverlay / Black coverlay) | Adhesive | 15um
+ROW: PI | 12.5um
+ROW: Total thickness | | 216um
+ROW: Top coverlay (Yellow coverlay / Black coverlay) | PI | 12.5um
+ROW: Adhesive | 15um
+ROW: Top copper layer | Copper | 12um (Finished copper thickness 18um)
+ROW: | Adhesive | 0um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Pure gum | 13um
+ROW: Inner 2 layer | Copper | 12um
+ROW: | Adhesive | 13um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 13um
+ROW: Inner 3 layer | Copper | 12um
+ROW: | Pure gum | 13um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 0um
+ROW: Bottom copper layer | Copper | 12um (Finished copper thickness 18um)
+ROW: Bottom coverlay (Yellow coverlay / Black coverlay) | Adhesive | 15um
+ROW: PI | 12.5um
+ROW: Total thickness | | 230um
+ROW: Top coverlay (White coverlay) | PI | 31um
+ROW: Adhesive | 18um
+ROW: Top copper layer | Copper | 12um (Finished copper thickness 18um)
+ROW: | Adhesive | 0um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Pure gum | 13um
+ROW: Inner 2 layer | Copper | 12um
+ROW: | Adhesive | 0um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 0um
+ROW: Inner 3 layer | Copper | 12um
+ROW: | Pure gum | 13um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 0um
+ROW: Bottom copper layer | Copper | 12um (Finished copper thickness 18um)
+ROW: Bottom coverlay (White coverlay) | Adhesive | 18um
+ROW: PI | 31um
+ROW: Total thickness | | 247um
+ROW: Top coverlay (Yellow coverlay / Black coverlay) | PI | 12.5um
+ROW: Adhesive | 15um
+ROW: Top copper layer | Copper | 18um (Finished copper thickness 24um)
+ROW: | Adhesive | 13um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Pure gum | 13um
+ROW: Inner 2 layer | Copper | 12um
+ROW: | Adhesive | 13um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 13um
+ROW: Inner 3 layer | Copper | 12um
+ROW: | Pure gum | 13um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 13um
+ROW: Bottom copper layer | Copper | 18um (Finished copper thickness 24um)
+ROW: Bottom coverlay (Yellow coverlay / Black coverlay) | Adhesive | 15um
+ROW: PI | 12.5um
+ROW: Total thickness | | 268um
+ROW: Top coverlay (Yellow coverlay / Black coverlay) | PI | 25um
+ROW: Adhesive | 25um
+ROW: Top copper layer | Copper | 18um (Finished copper thickness 24um)
+ROW: | Adhesive | 0um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Pure gum | 13um
+ROW: Inner 2 layer | Copper | 12um
+ROW: | Adhesive | 0um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 0um
+ROW: Inner 3 layer | Copper | 12um
+ROW: | Pure gum | 13um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 0um
+ROW: Bottom copper layer | Copper | 18um (Finished copper thickness 24um)
+ROW: Bottom coverlay (Yellow coverlay / Black coverlay) | Adhesive | 25um
+ROW: PI | 25um
+ROW: Total thickness | | 261um
+ROW: Top coverlay (White coverlay) | PI | 31um
+ROW: Adhesive | 18um
+ROW: Top copper layer | Copper | 18um (Finished copper thickness 24um)
+ROW: | Adhesive | 0um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Pure gum | 13um
+ROW: Inner 2 layer | Copper | 12um
+ROW: | Adhesive | 0um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 0um
+ROW: Inner 3 layer | Copper | 12um
+ROW: | Pure gum | 13um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 0um
+ROW: Bottom copper layer | Copper | 18um (Finished copper thickness 24um)
+ROW: Bottom coverlay (White coverlay) | Adhesive | 18um
+ROW: PI | 31um
+ROW: Total thickness | | 259um
+ROW: Top coverlay (White coverlay) | PI | 31um
+ROW: Adhesive | 18um
+ROW: Top copper layer | Copper | 12um (Finished copper thickness 18um)
+ROW: | Adhesive | 0um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Pure gum | 13um
+ROW: Inner 2 layer | Copper | 12um
+ROW: | Adhesive | 13um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 13um
+ROW: Inner 3 layer | Copper | 12um
+ROW: | Pure gum | 13um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 0um
+ROW: Bottom copper layer | Copper | 12um (Finished copper thickness 18um)
+ROW: Bottom coverlay (White coverlay) | Adhesive | 18um
+ROW: PI | 31um
+ROW: Total thickness | | 273um
+ROW: Top coverlay (Yellow coverlay / Black coverlay) | PI | 25um
+ROW: Adhesive | 25um
+ROW: Top copper layer | Copper | 18um (Finished copper thickness 24um)
+ROW: | Adhesive | 13um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Pure gum | 13um
+ROW: Inner 2 layer | Copper | 18um
+ROW: | Adhesive | 0um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 0um
+ROW: Inner 3 layer | Copper | 18um
+ROW: | Pure gum | 13um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 13um
+ROW: Bottom copper layer | Copper | 18um (Finished copper thickness 24um)
+ROW: Bottom coverlay (Yellow coverlay / Black coverlay) | Adhesive | 25um
+ROW: PI | 25um
+ROW: Total thickness | | 299um
+ROW: Top coverlay (Yellow coverlay / Black coverlay) | PI | 25um
+ROW: Adhesive | 25um
+ROW: Top copper layer | Copper | 35um (Finished copper thickness 41um)
+ROW: | Adhesive | 0um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Pure gum | 13um
+ROW: Inner 2 layer | Copper | 12um
+ROW: | Adhesive | 0um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 0um
+ROW: Inner 3 layer | Copper | 12um
+ROW: | Pure gum | 13um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 0um
+ROW: Bottom copper layer | Copper | 35um (Finished copper thickness 41um)
+ROW: Bottom coverlay (Yellow coverlay / Black coverlay) | Adhesive | 25um
+ROW: PI | 25um
+ROW: Total thickness | | 295um
+ROW: Top coverlay (White coverlay) | PI | 31um
+ROW: Adhesive | 18um
+ROW: Top copper layer | Copper | 12um (Finished copper thickness 18um)
+ROW: | Adhesive | 13um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Pure gum | 13um
+ROW: Inner 2 layer | Copper | 12um
+ROW: | Adhesive | 13um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 13um
+ROW: Inner 3 layer | Copper | 12um
+ROW: | Pure gum | 13um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 13um
+ROW: Bottom copper layer | Copper | 12um (Finished copper thickness 18um)
+ROW: Bottom coverlay (White coverlay) | Adhesive | 18um
+ROW: PI | 31um
+ROW: Total thickness | | 299um
+ROW: Top coverlay (White coverlay) | PI | 43um
+ROW: Adhesive | 25um
+ROW: Top copper layer | Copper | 35um (Finished copper thickness 41um)
+ROW: | Adhesive | 0um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Pure gum | 13um
+ROW: Inner 2 layer | Copper | 12um
+ROW: | Adhesive | 0um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 0um
+ROW: Inner 3 layer | Copper | 12um
+ROW: | Pure gum | 13um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 0um
+ROW: Bottom copper layer | Copper | 35um (Finished copper thickness 41um)
+ROW: Bottom coverlay (White coverlay) | Adhesive | 25um
+ROW: PI | 43um
+ROW: Total thickness | | 331um
+4 Layers Rigid-Flex Stackup
+Thickness
+1.6mm
+ROW: | Rigid part | Flex part
+ROW: | Top soldermask layer | 20um | |
+ROW: Rigid-top copper layer | Copper | 18um (Finished copper thickness 35um) | |
+ROW: | FR4 | 680um | PI | 12.5um
+ROW: | Pure gum | 13um | Adhesive | 15um
+ROW: Flex-copper 2 layer | Copper | 18um | Copper | 18um
+ROW: | Adhesive | 13um | Adhesive | 13um
+ROW: | PI | 25um dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.) | PI | 25um dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 13um | Adhesive | 13um
+ROW: Flex-copper 3 layer | Copper | 18um | Copper | 18um
+ROW: | Pure gum | 13um | Adhesive | 15um
+ROW: | FR4 | 680um | PI | 12.5um
+ROW: Rigid-bottom copper layer | Copper | 18um (Finished copper thickness 35um) | |
+ROW: | Bottom soldermask layer | 20um | |
+ROW: | Total thickness | 1549um | FPC thickness | 142um
+6 Layers FPC Stackup
+Thickness
+0.3mm
+0.33mm
+0.34mm
+0.37mm
+0.38mm
+0.42mm
+ROW: Top coverlay (Yellow coverlay / Black coverlay) | PI | 12.5um
+ROW: Adhesive | 15um
+ROW: Top copper layer | Copper | 12um (Finished copper thickness 18um)
+ROW: | Adhesive | 0um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Pure gum | 13um
+ROW: Inner 2 layer | Copper | 12um
+ROW: | Adhesive | 0um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 0um
+ROW: Inner 3 layer | Copper | 12um
+ROW: | Pure gum | 13um
+ROW: | Coverlay | 27.5um
+ROW: Inner 4 layer | Copper | 12um
+ROW: | Adhesive | 0um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 0um
+ROW: Inner 5 layer | Copper | 12um
+ROW: | Pure gum | 13um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 0um
+ROW: Bottom copper layer | Copper | 12um (Finished copper thickness 18um)
+ROW: Bottom coverlay (Yellow coverlay / Black coverlay) | Adhesive | 15um
+ROW: PI | 12.5um
+ROW: Total thickness | | 293.5um
+ROW: Top coverlay (Yellow coverlay / Black coverlay) | PI | 12.5um
+ROW: Adhesive | 15um
+ROW: Top copper layer | Copper | 18um (Finished copper thickness 24um)
+ROW: | Adhesive | 13um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Pure gum | 13um
+ROW: Inner 2 layer | Copper | 12um
+ROW: | Adhesive | 0um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 0um
+ROW: Inner 3 layer | Copper | 12um
+ROW: | Pure gum | 13um
+ROW: | Coverlay | 27.5um
+ROW: Inner 4 layer | Copper | 12um
+ROW: | Adhesive | 0um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 0um
+ROW: Inner 5 layer | Copper | 12um
+ROW: | Pure gum | 13um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 13um
+ROW: Bottom copper layer | Copper | 18um (Finished copper thickness 24um)
+ROW: Bottom coverlay (Yellow coverlay / Black coverlay) | Adhesive | 15um
+ROW: PI | 12.5um
+ROW: Total thickness | | 331.5um
+ROW: Top coverlay (White coverlay) | PI | 31um
+ROW: Adhesive | 18um
+ROW: Top copper layer | Copper | 12um (Finished copper thickness 18um)
+ROW: | Adhesive | 0um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Pure gum | 13um
+ROW: Inner 2 layer | Copper | 12um
+ROW: | Adhesive | 0um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 0um
+ROW: Inner 3 layer | Copper | 12um
+ROW: | Pure gum | 13um
+ROW: | Coverlay | 27.5um
+ROW: Inner 4 layer | Copper | 12um
+ROW: | Adhesive | 0um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 0um
+ROW: Inner 5 layer | Copper | 12um
+ROW: | Pure gum | 13um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 0um
+ROW: Bottom copper layer | Copper | 12um (Finished copper thickness 18um)
+ROW: Bottom coverlay (White coverlay) | Adhesive | 18um
+ROW: PI | 31um
+ROW: Total thickness | | 336.5um
+ROW: Top coverlay (White coverlay) | PI | 31um
+ROW: Adhesive | 18um
+ROW: Top copper layer | Copper | 18um (Finished copper thickness 24um)
+ROW: | Adhesive | 13um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Pure gum | 13um
+ROW: Inner 2 layer | Copper | 12um
+ROW: | Adhesive | 0um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 0um
+ROW: Inner 3 layer | Copper | 12um
+ROW: | Pure gum | 13um
+ROW: | Coverlay | 27.5um
+ROW: Inner 4 layer | Copper | 12um
+ROW: | Adhesive | 0um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 0um
+ROW: Inner 5 layer | Copper | 12um
+ROW: | Pure gum | 13um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 13um
+ROW: Bottom copper layer | Copper | 18um (Finished copper thickness 24um)
+ROW: Bottom coverlay (White coverlay) | Adhesive | 18um
+ROW: PI | 31um
+ROW: Total thickness | | 374.5um
+ROW: Top coverlay (Yellow coverlay / Black coverlay) | PI | 25um
+ROW: Adhesive | 25um
+ROW: Top copper layer | Copper | 35um (Finished copper thickness 41um)
+ROW: | Adhesive | 0um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Pure gum | 13um
+ROW: Inner 2 layer | Copper | 12um
+ROW: | Adhesive | 0um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 0um
+ROW: Inner 3 layer | Copper | 12um
+ROW: | Pure gum | 13um
+ROW: | Coverlay | 27.5um
+ROW: Inner 4 layer | Copper | 12um
+ROW: | Adhesive | 0um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 0um
+ROW: Inner 5 layer | Copper | 12um
+ROW: | Pure gum | 13um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 0um
+ROW: Bottom copper layer | Copper | 35um (Finished copper thickness 41um)
+ROW: Bottom coverlay (Yellow coverlay / Black coverlay) | Adhesive | 25um
+ROW: PI | 25um
+ROW: Total thickness | | 384.5um
+ROW: Top coverlay (White coverlay) | PI | 43um
+ROW: Adhesive | 25um
+ROW: Top copper layer | Copper | 35um (Finished copper thickness 41um)
+ROW: | Adhesive | 0um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Pure gum | 13um
+ROW: Inner 2 layer | Copper | 12um
+ROW: | Adhesive | 0um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 0um
+ROW: Inner 3 layer | Copper | 12um
+ROW: | Pure gum | 13um
+ROW: | Coverlay | 27.5um
+ROW: Inner 4 layer | Copper | 12um
+ROW: | Adhesive | 0um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 0um
+ROW: Inner 5 layer | Copper | 12um
+ROW: | Pure gum | 13um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 0um
+ROW: Bottom copper layer | Copper | 35um (Finished copper thickness 41um)
+ROW: Bottom coverlay (White coverlay) | Adhesive | 25um
+ROW: PI | 43um
+ROW: Total thickness | | 420.5um
+8-16 Layers FPC Stackup
+Thickness
+0.45mm (8 Layers)
+0.57mm (10 Layers)
+0.68mm (12 Layers)
+0.8mm (14 Layers)
+0.91mm (16 Layers)
+ROW: Top coverlay | PI | 12.5um
+ROW: Adhesive | 12.5um
+ROW: Top copper layer | Copper | 18um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 20um
+ROW: Inner 2 layer | Copper | 12um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 20um
+ROW: Inner 3 layer | Copper | 12um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 20um
+ROW: Inner 4 layer | Copper | 12um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: Inner 5 layer | Copper | 12um
+ROW: | Adhesive | 20um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: Inner 6 layer | Copper | 12um
+ROW: | Adhesive | 20um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: Inner 7 layer | Copper | 12um
+ROW: | Adhesive | 20um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: Bottom copper layer | Copper | 18um
+ROW: Bottom coverlay | Adhesive | 12.5um
+ROW: PI | 12.5um
+ROW: Total thickness | | 453um
+ROW: Top coverlay | PI | 12.5um
+ROW: Adhesive | 12.5um
+ROW: Top copper layer | Copper | 18um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 20um
+ROW: Inner 2 layer | Copper | 12um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 20um
+ROW: Inner 3 layer | Copper | 12um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 20um
+ROW: Inner 4 layer | Copper | 12um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 20um
+ROW: Inner 5 layer | Copper | 12um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: Inner 6 layer | Copper | 12um
+ROW: | Adhesive | 20um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: Inner 7 layer | Copper | 12um
+ROW: | Adhesive | 20um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: Inner 8 layer | Copper | 12um
+ROW: | Adhesive | 20um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: Inner 9 layer | Copper | 12um
+ROW: | Adhesive | 20um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: Bottom copper layer | Copper | 18um
+ROW: Bottom coverlay | Adhesive | 12.5um
+ROW: PI | 12.5um
+ROW: Total thickness | | 567um
+ROW: Top coverlay | PI | 12.5um
+ROW: Adhesive | 12.5um
+ROW: Top copper layer | Copper | 18um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 20um
+ROW: Inner 2 layer | Copper | 12um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 20um
+ROW: Inner 3 layer | Copper | 12um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 20um
+ROW: Inner 4 layer | Copper | 12um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 20um
+ROW: Inner 5 layer | Copper | 12um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 20um
+ROW: Inner 6 layer | Copper | 12um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: Inner 7 layer | Copper | 12um
+ROW: | Adhesive | 20um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: Inner 8 layer | Copper | 12um
+ROW: | Adhesive | 20um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: Inner 9 layer | Copper | 12um
+ROW: | Adhesive | 20um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: Inner 10 layer | Copper | 12um
+ROW: | Adhesive | 20um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: Inner 11 layer | Copper | 12um
+ROW: | Adhesive | 20um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: Bottom copper layer | Copper | 18um
+ROW: Bottom coverlay | Adhesive | 12.5um
+ROW: PI | 12.5um
+ROW: Total thickness | | 681um
+ROW: Top coverlay | PI | 12.5um
+ROW: Adhesive | 12.5um
+ROW: Top copper layer | Copper | 18um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 20um
+ROW: Inner 2 layer | Copper | 12um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 20um
+ROW: Inner 3 layer | Copper | 12um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 20um
+ROW: Inner 4 layer | Copper | 12um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 20um
+ROW: Inner 5 layer | Copper | 12um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 20um
+ROW: Inner 6 layer | Copper | 12um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 20um
+ROW: Inner 7 layer | Copper | 12um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: Inner 8 layer | Copper | 12um
+ROW: | Adhesive | 20um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: Inner 9 layer | Copper | 12um
+ROW: | Adhesive | 20um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: Inner 10 layer | Copper | 12um
+ROW: | Adhesive | 20um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: Inner 11 layer | Copper | 12um
+ROW: | Adhesive | 20um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: Inner 12 layer | Copper | 12um
+ROW: | Adhesive | 20um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: Inner 13 layer | Copper | 12um
+ROW: | Adhesive | 20um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: Bottom copper layer | Copper | 18um
+ROW: Bottom coverlay | Adhesive | 12.5um
+ROW: PI | 12.5um
+ROW: Total thickness | | 795um
+ROW: Top coverlay | PI | 12.5um
+ROW: Adhesive | 12.5um
+ROW: Top copper layer | Copper | 18um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 20um
+ROW: Inner 2 layer | Copper | 12um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 20um
+ROW: Inner 3 layer | Copper | 12um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 20um
+ROW: Inner 4 layer | Copper | 12um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 20um
+ROW: Inner 5 layer | Copper | 12um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 20um
+ROW: Inner 6 layer | Copper | 12um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 20um
+ROW: Inner 7 layer | Copper | 12um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: | Adhesive | 20um
+ROW: Inner 8 layer | Copper | 12um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: Inner 9 layer | Copper | 12um
+ROW: | Adhesive | 20um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: Inner 10 layer | Copper | 12um
+ROW: | Adhesive | 20um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: Inner 11 layer | Copper | 12um
+ROW: | Adhesive | 20um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: Inner 12 layer | Copper | 12um
+ROW: | Adhesive | 20um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: Inner 13 layer | Copper | 12um
+ROW: | Adhesive | 20um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: Inner 14 layer | Copper | 12um
+ROW: | Adhesive | 20um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: Inner 15 layer | Copper | 12um
+ROW: | Adhesive | 20um
+ROW: | PI | 25um Dielectric constant 3.3~3.5 (The DK value is not absolute and will vary depending on the base material's models and thickness.)
+ROW: Bottom copper layer | Copper | 18um
+ROW: Bottom coverlay | Adhesive | 12.5um
+ROW: PI | 12.5um
+ROW: Total thickness | | 909um
+Stackup of FPC with Airgap
+Thickness
+0.16mm (2 Layers)
+0.24mm (4 Layers)
+0.37mm (6 Layers)
+0.5mm (8 Layers)
+PCB Instant Quote

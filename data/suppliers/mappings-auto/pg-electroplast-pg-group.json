@@ -1,0 +1,175 @@
+{
+ "supplier": "pg-electroplast-pg-group",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 30 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "annual-reports-html",
+     "quote": "PCB Assembly"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "Wave soldering"
+   ],
+   "evidence": [
+    {
+     "src": "led-televisions-html",
+     "quote": "plastic injection molding, sheet metal stamping, and advanced SMT and MI capabilities."
+    },
+    {
+     "src": "pdf-assets-images-annula-report-annual-report-2020-21-pdf",
+     "quote": "| SMT lines & Wave Soldering machines are equipped to handle both RoHS & Non-RoHS PCB Assembly"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "Serial number / label marking",
+    "Box build / enclosure and cable harness integration"
+   ],
+   "evidence": [
+    {
+     "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf",
+     "quote": "The Star Labelling Programme has led to significant"
+    },
+    {
+     "src": "pdf-assets-images-annula-report-annual-report-2017-18-pdf",
+     "quote": "b) PCB Assemblies | facility and box building capabilities."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "ISO 9001",
+    "IATF 16949 (automotive)",
+    "ISO 14001 (environment)",
+    "RoHS compliant process",
+    "REACH compliant"
+   ],
+   "evidence": [
+    {
+     "src": "pdf-assets-images-annula-report-annual-report-2017-18-pdf",
+     "quote": "The facilities have been certified with some of industry’s best | ISO 9001 2015"
+    },
+    {
+     "src": "pdf-assets-images-annula-report-annual-report-2017-18-pdf",
+     "quote": "| IATF 16949 2016"
+    },
+    {
+     "src": "pdf-assets-images-annula-report-annual-report-2017-18-pdf",
+     "quote": "| ISO 14001 2015"
+    },
+    {
+     "src": "pdf-assets-images-annula-report-annual-report-2020-21-pdf",
+     "quote": "| SMT lines & Wave Soldering machines are equipped to handle both RoHS & Non-RoHS PCB Assembly work."
+    },
+    {
+     "src": "pdf-assets-images-annula-report-annual-report-2015-16-pdf",
+     "quote": "| You will reach the Password change menu, wherein you are required to mandatorily"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-090",
+   "selected": [
+    "100% electrical test (flying probe or fixture)"
+   ],
+   "evidence": [
+    {
+     "src": "pdf-assets-images-annula-report-annual-report-2018-19-pdf",
+     "quote": "progressive work culture, and time-tested processes."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-096",
+   "selected": [
+    "IATF 16949"
+   ],
+   "evidence": [
+    {
+     "src": "pdf-assets-images-annula-report-annual-report-2017-18-pdf",
+     "quote": "| IATF 16949 2016"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Solder paste inspection (SPI)",
+    "Automated optical inspection (AOI)",
+    "High-pot / safety test"
+   ],
+   "evidence": [
+    {
+     "src": "printed-circuit-boards-assemblies-html",
+     "quote": "are equipped to handle both RoHS & Non-RoHS assemblies, with 3D SPI and AOI inspection."
+    },
+    {
+     "src": "printed-circuit-boards-assemblies-html",
+     "quote": "equipped to handle both RoHS & Non-RoHS assemblies, with 3D SPI and AOI inspection."
+    },
+    {
+     "src": "pdf-assets-images-annula-report-annual-report-2020-21-pdf",
+     "quote": "The Company extends end-to-end assembly | today has very high potential."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-003",
+   "selected": [
+    "8D / corrective action report on every defect"
+   ],
+   "evidence": [
+    {
+     "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf",
+     "quote": "| (f) Total amount spent for the Financial Year (8b+8c+8d+8e): H 34.00 Lakh"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-001",
+   "selected": [
+    "Turnkey (you buy all components)",
+    "Parts from our own in-stock library"
+   ],
+   "evidence": [
+    {
+     "src": "pdf-assets-images-annula-report-annual-report-2017-18-pdf",
+     "quote": "We specialize in turnkey solutions"
+    },
+    {
+     "src": "pdf-assets-images-annula-report-annual-report-2017-18-pdf",
+     "quote": "| Purchase in Stock in trade | 1,779.69 | - | 1,779.69"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

@@ -1,0 +1,255 @@
+{
+ "supplier": {
+  "id": "saica-electronics",
+  "name": "Saica Electronics",
+  "basis": "extracted",
+  "website": "https://www.saicaelectronics.com",
+  "comment": null,
+  "sources": {
+   "contact-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8ad4f79f41b57c9868bc7cf49bff8af6cecb9943c28c9de55788fb126e54f1a6",
+    "status": 200,
+    "textLines": 12,
+    "url": "https://www.saicaelectronics.com/contact-us/"
+   },
+   "facilities": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f690e02bd355031c410d35d85cde795c69aa41bfa66dae9ff59b093ccac1e4e3",
+    "status": 200,
+    "textLines": 15,
+    "url": "https://www.saicaelectronics.com/facilities/"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0debb2c1a195da5d2eae8499857f958916f271d234d30299015220ed772adb91",
+    "status": 200,
+    "textLines": 60,
+    "url": "https://www.saicaelectronics.com/about-us"
+   },
+   "machinery": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "60d4f49e3edd79861b9dab1d8560a931c4c361d74eaa7aede11f04a5655de2fd",
+    "status": 200,
+    "textLines": 29,
+    "url": "https://www.saicaelectronics.com/machinery/"
+   },
+   "our-services": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2d8cb41ea1fc6fa952e792213f6eba325518cb23ebb4c06bb9a5f033f008e8b4",
+    "status": 200,
+    "textLines": 28,
+    "url": "https://www.saicaelectronics.com/our-services/"
+   },
+   "pdf-wp-content-uploads-2021-09-saica-electronics-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2d0358f6033fb9c7e7e1cf933707627f24af24e28165105d377e9b28c166522e",
+    "status": 200,
+    "textLines": 124,
+    "url": "https://www.saicaelectronics.com/wp-content/uploads/2021/09/Saica-Electronics.pdf"
+   },
+   "sample-page": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3d2ae7ae800b891a11b12bb7b3b44ff89293e4e014d2526e1038472b68a0f2a7",
+    "status": 200,
+    "textLines": 15,
+    "url": "https://www.saicaelectronics.com/sample-page/"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "Through-hole (THT) assembly",
+   "Mixed SMT + THT",
+   "Wave soldering",
+   "Hand soldering / manual wire soldering"
+  ],
+  "ASM-015": "0402",
+  "ASM-016": [
+   "QFN / DFN"
+  ],
+  "ASM-025": [
+   "Tape and reel handling",
+   "Tray / tube / loose part handling"
+  ],
+  "ASM-031": [
+   "ESD-controlled production area"
+  ],
+  "ASM-032": [
+   "Conformal coating",
+   "Glue / adhesive dispensing"
+  ],
+  "CO-021": [
+   "RoHS compliant process"
+  ],
+  "FAB-005": [
+   "Polyimide flex PCB",
+   "Rigid-flex PCB"
+  ],
+  "FAB-050": [
+   "Laser microvias"
+  ],
+  "NRE-012": [
+   "Laser-cut stainless steel stencil"
+  ],
+  "SRC-001": [
+   "Turnkey (you buy all components)"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "facilities",
+     "quote": "oven is an essential machine of the thermal processing of solder for electronics manufacturing."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "facilities",
+     "quote": "is used for both through-hole printed circuit assemblies, and surface mount."
+    },
+    {
+     "src": "facilities",
+     "quote": "Wave soldering is used for both through-hole printed circuit assemblies, and surface mount."
+    },
+    {
+     "src": "our-services",
+     "quote": "Mixed Technology PCB Assembly"
+    },
+    {
+     "src": "facilities",
+     "quote": "WAVE SOLDERING"
+    },
+    {
+     "src": "facilities",
+     "quote": "process is much faster and can create a higher quality product than manual soldering of components."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "machinery",
+     "quote": "Applicable Components : 0402, 0606, 0805, SOP8, QFN"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "machinery",
+     "quote": "Applicable Components : 0402, 0606, 0805, SOP8, QFN"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-025": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "machinery",
+     "quote": "Components Supply : Tape reel, Bulk package (IC)Tube"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-031": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "facilities",
+     "quote": "ESD Flooring"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "our-services",
+     "quote": "Conformal Coating"
+    },
+    {
+     "src": "facilities",
+     "quote": "In the latter case, the components are glued by the placement equipment onto the printed circuit board surface"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "to this need, we utilize the latest machinery of wave soldering for RoHS compliance products supported with our Blundell Crop-matic, we are"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "working with PCB materials, including conventional PCBs, HDI PCBs, flexible PCBs, rigid-flex PCBs, backplane assemblies."
+    },
+    {
+     "src": "home",
+     "quote": "PCB materials, including conventional PCBs, HDI PCBs, flexible PCBs, rigid-flex PCBs, backplane assemblies."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-050": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "in working with PCB materials, including conventional PCBs, HDI PCBs, flexible PCBs, rigid-flex PCBs, backplane assemblies."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "NRE-012": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "our-services",
+     "quote": "A PCB Stencil is a sheet of stainless steel with laser-cut openings used to place solder paste on a PCB board for surface mount"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "manufacturing methodologies, Saica Electronics provides flexible turnkey assembly solutions to niche and high-reliability sectors."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

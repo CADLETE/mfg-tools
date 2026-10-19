@@ -1,0 +1,998 @@
+{
+ "rows": [
+  {
+   "label": "Minimum Order Quantity",
+   "value": "5000 Piece",
+   "src": "aluminum-pcb-html",
+   "line": "ROW: Minimum Order Quantity | 5000 Piece"
+  },
+  {
+   "label": "Thickness",
+   "value": "0.3 mm",
+   "src": "aluminum-pcb-html",
+   "line": "ROW: Thickness | 0.3 mm"
+  },
+  {
+   "label": "Material",
+   "value": "Aluminum",
+   "src": "aluminum-pcb-html",
+   "line": "ROW: Material | Aluminum"
+  },
+  {
+   "label": "Client Type",
+   "value": "Automation",
+   "src": "aluminum-pcb-html",
+   "line": "ROW: Client Type | Automation"
+  },
+  {
+   "label": "Copper Thickness",
+   "value": "1 mm",
+   "src": "aluminum-pcb-html",
+   "line": "ROW: Copper Thickness | 1 mm"
+  },
+  {
+   "label": "Current Type",
+   "value": "AC",
+   "src": "aluminum-pcb-html",
+   "line": "ROW: Current Type | AC"
+  },
+  {
+   "label": "Base Material",
+   "value": "Aluminum Base",
+   "src": "aluminum-pcb-html",
+   "line": "ROW: Base Material | Aluminum Base"
+  },
+  {
+   "label": "Brand",
+   "value": "Rapid",
+   "src": "aluminum-pcb-html",
+   "line": "ROW: Brand | Rapid"
+  },
+  {
+   "label": "Surface Finishing",
+   "value": "HASL",
+   "src": "aluminum-pcb-html",
+   "line": "ROW: Surface Finishing | HASL"
+  },
+  {
+   "label": "Minimum Order Quantity",
+   "value": "50000 Centimeter",
+   "src": "aluminum-pcb-html",
+   "line": "ROW: Minimum Order Quantity | 50000 Centimeter"
+  },
+  {
+   "label": "Power",
+   "value": "150 W",
+   "src": "aluminum-pcb-html",
+   "line": "ROW: Power | 150 W"
+  },
+  {
+   "label": "Material",
+   "value": "Aluminum Base",
+   "src": "aluminum-pcb-html",
+   "line": "ROW: Material | Aluminum Base"
+  },
+  {
+   "label": "Brand",
+   "value": "MC PCB",
+   "src": "aluminum-pcb-html",
+   "line": "ROW: Brand | MC PCB"
+  },
+  {
+   "label": "Thickness",
+   "value": "1.6mm",
+   "src": "aluminum-pcb-html",
+   "line": "ROW: Thickness | 1.6mm"
+  },
+  {
+   "label": "Line Width And Spacing",
+   "value": "12 mils",
+   "src": "aluminum-pcb-html",
+   "line": "ROW: Line Width And Spacing | 12 mils"
+  },
+  {
+   "label": "Thermal Conductivity",
+   "value": "1.2W",
+   "src": "aluminum-pcb-html",
+   "line": "ROW: Thermal Conductivity | 1.2W"
+  },
+  {
+   "label": "Mask Finish",
+   "value": "White",
+   "src": "aluminum-pcb-html",
+   "line": "ROW: Mask Finish | White"
+  },
+  {
+   "label": "Maximum Board Size",
+   "value": "585mm x 450mm",
+   "src": "aluminum-pcb-html",
+   "line": "ROW: Maximum Board Size | 585mm x 450mm"
+  },
+  {
+   "label": "Minimum finished hole size",
+   "value": "1.0 mm",
+   "src": "aluminum-pcb-html",
+   "line": "ROW: Minimum finished hole size | 1.0 mm"
+  },
+  {
+   "label": "Surface finish",
+   "value": "Solder Levelling / Lacquer",
+   "src": "aluminum-pcb-html",
+   "line": "ROW: Surface finish | Solder Levelling / Lacquer"
+  },
+  {
+   "label": "Minimum Order Quantity",
+   "value": "50000 Piece",
+   "src": "double-sided-pcb-html",
+   "line": "ROW: Minimum Order Quantity | 50000 Piece"
+  },
+  {
+   "label": "Material",
+   "value": "FR-4",
+   "src": "double-sided-pcb-html",
+   "line": "ROW: Material | FR-4"
+  },
+  {
+   "label": "Copper Thickness",
+   "value": "35 Micron",
+   "src": "double-sided-pcb-html",
+   "line": "ROW: Copper Thickness | 35 Micron"
+  },
+  {
+   "label": "Surface Finish",
+   "value": "HASL Leaded",
+   "src": "double-sided-pcb-html",
+   "line": "ROW: Surface Finish | HASL Leaded"
+  },
+  {
+   "label": "Min Track Width",
+   "value": "8 mil",
+   "src": "double-sided-pcb-html",
+   "line": "ROW: Min Track Width | 8 mil"
+  },
+  {
+   "label": "Min Hole Size",
+   "value": "0.3 mm",
+   "src": "double-sided-pcb-html",
+   "line": "ROW: Min Hole Size | 0.3 mm"
+  },
+  {
+   "label": "Color",
+   "value": "Green",
+   "src": "double-sided-pcb-html",
+   "line": "ROW: Color | Green"
+  },
+  {
+   "label": "Current Type",
+   "value": "DC",
+   "src": "double-sided-pcb-html",
+   "line": "ROW: Current Type | DC"
+  },
+  {
+   "label": "Usage/Application",
+   "value": "Electronics",
+   "src": "double-sided-pcb-html",
+   "line": "ROW: Usage/Application | Electronics"
+  },
+  {
+   "label": "Hole",
+   "value": "Green",
+   "src": "double-sided-pcb-html",
+   "line": "ROW: Hole | Green"
+  },
+  {
+   "label": "Minimum finished hole size",
+   "value": "Green",
+   "src": "double-sided-pcb-html",
+   "line": "ROW: Minimum finished hole size | Green"
+  },
+  {
+   "label": "Maximum board size",
+   "value": "Green",
+   "src": "double-sided-pcb-html",
+   "line": "ROW: Maximum board size | Green"
+  },
+  {
+   "label": "Mask color",
+   "value": "Green",
+   "src": "double-sided-pcb-html",
+   "line": "ROW: Mask color | Green"
+  },
+  {
+   "label": "Surface Finish",
+   "value": "HASL Lead Free",
+   "src": "double-sided-pcb-html",
+   "line": "ROW: Surface Finish | HASL Lead Free"
+  },
+  {
+   "label": "SMD Board",
+   "value": "Yes",
+   "src": "double-sided-pcb-html",
+   "line": "ROW: SMD Board | Yes"
+  },
+  {
+   "label": "Minimum Order Quantity",
+   "value": "50000 sq cm",
+   "src": "double-sided-pcb-html",
+   "line": "ROW: Minimum Order Quantity | 50000 sq cm"
+  },
+  {
+   "label": "Board Type",
+   "value": "Single-Sided PCB",
+   "src": "double-sided-pcb-html",
+   "line": "ROW: Board Type | Single-Sided PCB"
+  },
+  {
+   "label": "Material",
+   "value": "FR4",
+   "src": "double-sided-pcb-html",
+   "line": "ROW: Material | FR4"
+  },
+  {
+   "label": "Usage",
+   "value": "Automotive",
+   "src": "double-sided-pcb-html",
+   "line": "ROW: Usage | Automotive"
+  },
+  {
+   "label": "Min Hole Size",
+   "value": "0.35 mm",
+   "src": "double-sided-pcb-html",
+   "line": "ROW: Min Hole Size | 0.35 mm"
+  },
+  {
+   "label": "Layer Count",
+   "value": "Double",
+   "src": "double-sided-pcb-html",
+   "line": "ROW: Layer Count | Double"
+  },
+  {
+   "label": "Shape",
+   "value": "Rectangular",
+   "src": "double-sided-pcb-html",
+   "line": "ROW: Shape | Rectangular"
+  },
+  {
+   "label": "Drilled",
+   "value": "CNC",
+   "src": "double-sided-pcb-html",
+   "line": "ROW: Drilled | CNC"
+  },
+  {
+   "label": "Min Line Spacing",
+   "value": "8 Mils",
+   "src": "double-sided-pcb-html",
+   "line": "ROW: Min Line Spacing | 8 Mils"
+  },
+  {
+   "label": "Minimum Order Quantity",
+   "value": "100 sq cm",
+   "src": "double-sided-pcb-html",
+   "line": "ROW: Minimum Order Quantity | 100 sq cm"
+  },
+  {
+   "label": "Base Material",
+   "value": "FR4",
+   "src": "double-sided-pcb-html",
+   "line": "ROW: Base Material | FR4"
+  },
+  {
+   "label": "Copper Thickness",
+   "value": "1 oz",
+   "src": "double-sided-pcb-html",
+   "line": "ROW: Copper Thickness | 1 oz"
+  },
+  {
+   "label": "Solder Mask",
+   "value": "Green",
+   "src": "double-sided-pcb-html",
+   "line": "ROW: Solder Mask | Green"
+  },
+  {
+   "label": "No. of Layers",
+   "value": "2",
+   "src": "double-sided-pcb-html",
+   "line": "ROW: No. of Layers | 2"
+  },
+  {
+   "label": "Minimum Order Quantity",
+   "value": "500 Piece",
+   "src": "led-pcb-html",
+   "line": "ROW: Minimum Order Quantity | 500 Piece"
+  },
+  {
+   "label": "Brand",
+   "value": "self",
+   "src": "led-pcb-html",
+   "line": "ROW: Brand | self"
+  },
+  {
+   "label": "Copper Thickness",
+   "value": "35 microns",
+   "src": "led-pcb-html",
+   "line": "ROW: Copper Thickness | 35 microns"
+  },
+  {
+   "label": "Minmum Hole Size",
+   "value": "1 mm",
+   "src": "led-pcb-html",
+   "line": "ROW: Minmum Hole Size | 1 mm"
+  },
+  {
+   "label": "Panel Format",
+   "value": "V-CUT with routing",
+   "src": "led-pcb-html",
+   "line": "ROW: Panel Format | V-CUT with routing"
+  },
+  {
+   "label": "Minimum Order Quantity",
+   "value": "50000 Unit",
+   "src": "led-pcb-html",
+   "line": "ROW: Minimum Order Quantity | 50000 Unit"
+  },
+  {
+   "label": "Wattage",
+   "value": "36 W",
+   "src": "led-pcb-html",
+   "line": "ROW: Wattage | 36 W"
+  },
+  {
+   "label": "Board Type",
+   "value": "Metal Core",
+   "src": "led-pcb-html",
+   "line": "ROW: Board Type | Metal Core"
+  },
+  {
+   "label": "Application",
+   "value": "Commercial",
+   "src": "led-pcb-html",
+   "line": "ROW: Application | Commercial"
+  },
+  {
+   "label": "LED Type",
+   "value": "SMD",
+   "src": "led-pcb-html",
+   "line": "ROW: LED Type | SMD"
+  },
+  {
+   "label": "Surface Finishing",
+   "value": "HASL, Osp",
+   "src": "led-pcb-html",
+   "line": "ROW: Surface Finishing | HASL, Osp"
+  },
+  {
+   "label": "Application",
+   "value": "Residential, Street Lighting",
+   "src": "led-pcb-html",
+   "line": "ROW: Application | Residential, Street Lighting"
+  },
+  {
+   "label": "Supply Type",
+   "value": "AC",
+   "src": "led-pcb-html",
+   "line": "ROW: Supply Type | AC"
+  },
+  {
+   "label": "Shape",
+   "value": "Rectangle",
+   "src": "led-pcb-html",
+   "line": "ROW: Shape | Rectangle"
+  },
+  {
+   "label": "Layer Count",
+   "value": "1 Layer",
+   "src": "led-pcb-html",
+   "line": "ROW: Layer Count | 1 Layer"
+  },
+  {
+   "label": "Board Thickness",
+   "value": "1.5 mm",
+   "src": "led-pcb-html",
+   "line": "ROW: Board Thickness | 1.5 mm"
+  },
+  {
+   "label": "Thermal Conductivity",
+   "value": "1.5 W/mK",
+   "src": "led-pcb-html",
+   "line": "ROW: Thermal Conductivity | 1.5 W/mK"
+  },
+  {
+   "label": "Surface Finish",
+   "value": "OSP",
+   "src": "led-pcb-html",
+   "line": "ROW: Surface Finish | OSP"
+  },
+  {
+   "label": "Solder Mask",
+   "value": "White",
+   "src": "led-pcb-html",
+   "line": "ROW: Solder Mask | White"
+  },
+  {
+   "label": "Board Type",
+   "value": "Single Sided",
+   "src": "led-pcb-html",
+   "line": "ROW: Board Type | Single Sided"
+  },
+  {
+   "label": "Material",
+   "value": "Aluminium CCL",
+   "src": "led-pcb-html",
+   "line": "ROW: Material | Aluminium CCL"
+  },
+  {
+   "label": "Thickness",
+   "value": "1.5 mm",
+   "src": "led-pcb-html",
+   "line": "ROW: Thickness | 1.5 mm"
+  },
+  {
+   "label": "Product Type",
+   "value": "MC PCB",
+   "src": "led-pcb-html",
+   "line": "ROW: Product Type | MC PCB"
+  },
+  {
+   "label": "Usage/Application",
+   "value": "Led Light Manufacturers",
+   "src": "led-pcb-html",
+   "line": "ROW: Usage/Application | Led Light Manufacturers"
+  },
+  {
+   "label": "Core Material",
+   "value": "Aluminum",
+   "src": "metal-core-pcb-html",
+   "line": "ROW: Core Material | Aluminum"
+  },
+  {
+   "label": "Thickness",
+   "value": "1.0mm",
+   "src": "metal-core-pcb-html",
+   "line": "ROW: Thickness | 1.0mm"
+  },
+  {
+   "label": "Board Thickness",
+   "value": "1.0 mm",
+   "src": "metal-core-pcb-html",
+   "line": "ROW: Board Thickness | 1.0 mm"
+  },
+  {
+   "label": "Thermal Conductivity",
+   "value": "1 W/mK",
+   "src": "metal-core-pcb-html",
+   "line": "ROW: Thermal Conductivity | 1 W/mK"
+  },
+  {
+   "label": "Material",
+   "value": "Aluminium",
+   "src": "metal-core-pcb-html",
+   "line": "ROW: Material | Aluminium"
+  },
+  {
+   "label": "Color",
+   "value": "White Mask",
+   "src": "metal-core-pcb-html",
+   "line": "ROW: Color | White Mask"
+  },
+  {
+   "label": "Masking Color",
+   "value": "White",
+   "src": "metal-core-pcb-html",
+   "line": "ROW: Masking Color | White"
+  },
+  {
+   "label": "Layer",
+   "value": "Single",
+   "src": "metal-core-pcb-html",
+   "line": "ROW: Layer | Single"
+  },
+  {
+   "label": "Min Hole Size",
+   "value": "1.0 mm",
+   "src": "metal-core-pcb-html",
+   "line": "ROW: Min Hole Size | 1.0 mm"
+  },
+  {
+   "label": "Minimum Order Quantity",
+   "value": "500 Square Inch",
+   "src": "metal-core-pcb-html",
+   "line": "ROW: Minimum Order Quantity | 500 Square Inch"
+  },
+  {
+   "label": "Board Type",
+   "value": "Single Layer",
+   "src": "metal-core-pcb-html",
+   "line": "ROW: Board Type | Single Layer"
+  },
+  {
+   "label": "Min Hole Size",
+   "value": "1mm",
+   "src": "metal-core-pcb-html",
+   "line": "ROW: Min Hole Size | 1mm"
+  },
+  {
+   "label": "Material",
+   "value": "Almunium",
+   "src": "metal-core-pcb-html",
+   "line": "ROW: Material | Almunium"
+  },
+  {
+   "label": "Minimum Order Quantity",
+   "value": "5000 square centimeter",
+   "src": "metal-core-pcb-html",
+   "line": "ROW: Minimum Order Quantity | 5000 square centimeter"
+  },
+  {
+   "label": "Shape",
+   "value": "Round",
+   "src": "metal-core-pcb-html",
+   "line": "ROW: Shape | Round"
+  },
+  {
+   "label": "Number of LED",
+   "value": "50",
+   "src": "metal-core-pcb-html",
+   "line": "ROW: Number of LED | 50"
+  },
+  {
+   "label": "No. of Layers",
+   "value": "1",
+   "src": "metal-core-pcb-html",
+   "line": "ROW: No. of Layers | 1"
+  },
+  {
+   "label": "Surface Finishing",
+   "value": "lacquer / TIN",
+   "src": "metal-core-pcb-html",
+   "line": "ROW: Surface Finishing | lacquer / TIN"
+  },
+  {
+   "label": "Thermal Conductivity",
+   "value": "10W",
+   "src": "metal-core-pcb-html",
+   "line": "ROW: Thermal Conductivity | 10W"
+  },
+  {
+   "label": "Thickness",
+   "value": "1.5mm",
+   "src": "metal-core-pcb-html",
+   "line": "ROW: Thickness | 1.5mm"
+  },
+  {
+   "label": "Power Consumption",
+   "value": "100W",
+   "src": "metal-core-pcb-html",
+   "line": "ROW: Power Consumption | 100W"
+  },
+  {
+   "label": "Board Thickness",
+   "value": "1.0,1.6 mm",
+   "src": "metal-core-pcb-html",
+   "line": "Board Thickness: 1.0,1.6 mm"
+  },
+  {
+   "label": "Surface Finishing",
+   "value": "HASL, Lacquer / TIN",
+   "src": "metal-core-pcb-html",
+   "line": "ROW: Surface Finishing | HASL, Lacquer / TIN"
+  },
+  {
+   "label": "Power",
+   "value": "30 W",
+   "src": "pcb-assembling-html",
+   "line": "ROW: Power | 30 W"
+  },
+  {
+   "label": "Product Type",
+   "value": "Aluminium pcb",
+   "src": "pcb-assembling-html",
+   "line": "ROW: Product Type | Aluminium pcb"
+  },
+  {
+   "label": "Usage/Application",
+   "value": "LED PCB",
+   "src": "pcb-assembling-html",
+   "line": "ROW: Usage/Application | LED PCB"
+  },
+  {
+   "label": "Number of LED in PCB",
+   "value": "24",
+   "src": "pcb-assembling-html",
+   "line": "ROW: Number of LED in PCB | 24"
+  },
+  {
+   "label": "Copper Thickness",
+   "value": "1.6 mm",
+   "src": "pcb-assembling-html",
+   "line": "ROW: Copper Thickness | 1.6 mm"
+  },
+  {
+   "label": "Size of PCB Board",
+   "value": "120 x 180",
+   "src": "pcb-assembling-html",
+   "line": "ROW: Size of PCB Board | 120 x 180"
+  },
+  {
+   "label": "Application",
+   "value": "above all",
+   "src": "pcb-assembly-html",
+   "line": "ROW: Application | above all"
+  },
+  {
+   "label": "Service Type",
+   "value": "Consignment",
+   "src": "pcb-assembly-html",
+   "line": "ROW: Service Type | Consignment"
+  },
+  {
+   "label": "Usage/Application",
+   "value": "All Type of Usage",
+   "src": "pcb-assembly-html",
+   "line": "ROW: Usage/Application | All Type of Usage"
+  },
+  {
+   "label": "Industry Served",
+   "value": "Industrial, Defence, Automotive, Consumer",
+   "src": "pcb-assembly-html",
+   "line": "ROW: Industry Served | Industrial, Defence, Automotive, Consumer"
+  },
+  {
+   "label": "Soldering Method",
+   "value": "Reflow Soldering, pick and place",
+   "src": "pcb-assembly-html",
+   "line": "ROW: Soldering Method | Reflow Soldering, pick and place"
+  },
+  {
+   "label": "Board Type",
+   "value": "Double sided",
+   "src": "pcb-assembly-html",
+   "line": "ROW: Board Type | Double sided"
+  },
+  {
+   "label": "Packaging",
+   "value": "Box",
+   "src": "pcb-assembly-html",
+   "line": "ROW: Packaging | Box"
+  },
+  {
+   "label": "Packaging Size",
+   "value": "12/12, 10/10",
+   "src": "pcb-assembly-html",
+   "line": "ROW: Packaging Size | 12/12, 10/10"
+  },
+  {
+   "label": "Pcb Thickness",
+   "value": "1.6 mm",
+   "src": "pcb-circuit-html",
+   "line": "ROW: Pcb Thickness | 1.6 mm"
+  },
+  {
+   "label": "Brand",
+   "value": "FR4",
+   "src": "pcb-circuit-html",
+   "line": "ROW: Brand | FR4"
+  },
+  {
+   "label": "Thickness",
+   "value": "2.4 mm",
+   "src": "pcb-circuit-html",
+   "line": "ROW: Thickness | 2.4 mm"
+  },
+  {
+   "label": "Min. Line Width",
+   "value": "0.2 mm",
+   "src": "pcb-circuit-html",
+   "line": "ROW: Min. Line Width | 0.2 mm"
+  },
+  {
+   "label": "Copper Thickness",
+   "value": "70 microns",
+   "src": "pcb-circuit-html",
+   "line": "ROW: Copper Thickness | 70 microns"
+  },
+  {
+   "label": "Wattage",
+   "value": "9 W",
+   "src": "pcb-circuit-html",
+   "line": "ROW: Wattage | 9 W"
+  },
+  {
+   "label": "Power",
+   "value": "9 W",
+   "src": "pcb-circuit-html",
+   "line": "ROW: Power | 9 W"
+  },
+  {
+   "label": "Usage/Application",
+   "value": "Led Bulb",
+   "src": "pcb-circuit-html",
+   "line": "ROW: Usage/Application | Led Bulb"
+  },
+  {
+   "label": "Usage/Application",
+   "value": "led light",
+   "src": "pcb-circuit-html",
+   "line": "ROW: Usage/Application | led light"
+  },
+  {
+   "label": "Size of PCB Board",
+   "value": "As per your requirement",
+   "src": "pcb-circuit-html",
+   "line": "ROW: Size of PCB Board | As per your requirement"
+  },
+  {
+   "label": "Brand",
+   "value": "Vishva",
+   "src": "pcb-circuit-html",
+   "line": "ROW: Brand | Vishva"
+  },
+  {
+   "label": "Type of PCB",
+   "value": "Double Sided PCB",
+   "src": "pcb-circuit-html",
+   "line": "ROW: Type of PCB | Double Sided PCB"
+  },
+  {
+   "label": "Board Type",
+   "value": "Double Layer",
+   "src": "pcb-circuit-html",
+   "line": "ROW: Board Type | Double Layer"
+  },
+  {
+   "label": "Type",
+   "value": "Double Side",
+   "src": "pcb-circuit-html",
+   "line": "ROW: Type | Double Side"
+  },
+  {
+   "label": "Brand",
+   "value": "Vishva Tech",
+   "src": "pcb-circuit-html",
+   "line": "ROW: Brand | Vishva Tech"
+  },
+  {
+   "label": "Minimum Order Quantity",
+   "value": "100 Piece",
+   "src": "pcb-circuit-html",
+   "line": "ROW: Minimum Order Quantity | 100 Piece"
+  },
+  {
+   "label": "Sub Category",
+   "value": "Power Supplies",
+   "src": "pcb-circuit-html",
+   "line": "ROW: Sub Category | Power Supplies"
+  },
+  {
+   "label": "PCB Component Type",
+   "value": "Capacitor",
+   "src": "pcb-circuit-html",
+   "line": "ROW: PCB Component Type | Capacitor"
+  },
+  {
+   "label": "Usage",
+   "value": "Electronics",
+   "src": "pcb-circuit-html",
+   "line": "ROW: Usage | Electronics"
+  },
+  {
+   "label": "Layer Count",
+   "value": "Single",
+   "src": "pcb-circuit-html",
+   "line": "ROW: Layer Count | Single"
+  },
+  {
+   "label": "Minimum Order Quantity",
+   "value": "10 Piece",
+   "src": "printed-circuit-board-html",
+   "line": "ROW: Minimum Order Quantity | 10 Piece"
+  },
+  {
+   "label": "Board Type",
+   "value": "Multilayer",
+   "src": "printed-circuit-board-html",
+   "line": "ROW: Board Type | Multilayer"
+  },
+  {
+   "label": "Copper Thickness",
+   "value": "0.6 mm",
+   "src": "printed-circuit-board-html",
+   "line": "ROW: Copper Thickness | 0.6 mm"
+  },
+  {
+   "label": "Material",
+   "value": "Copper",
+   "src": "printed-circuit-board-html",
+   "line": "ROW: Material | Copper"
+  },
+  {
+   "label": "Thickness",
+   "value": "1.2 mm",
+   "src": "printed-circuit-board-html",
+   "line": "ROW: Thickness | 1.2 mm"
+  },
+  {
+   "label": "Nature of Business",
+   "value": "Manufacturer",
+   "src": "profile-html",
+   "line": "ROW: Nature of Business | Manufacturer"
+  },
+  {
+   "label": "Additional Business",
+   "value": "Factory / Manufacturing",
+   "src": "profile-html",
+   "line": "ROW: Additional Business | Factory / Manufacturing"
+  },
+  {
+   "label": "Company CEO",
+   "value": "Bhargav Patel",
+   "src": "profile-html",
+   "line": "ROW: Company CEO | Bhargav Patel"
+  },
+  {
+   "label": "Registered Address",
+   "value": "SHOP NO 1 AND 2 SECTOR-28 GIDC, Gandhinagar- 382028, Gujarat, India",
+   "src": "profile-html",
+   "line": "ROW: Registered Address | SHOP NO 1 AND 2 SECTOR-28 GIDC, Gandhinagar- 382028, Gujarat, India"
+  },
+  {
+   "label": "Total Number of Employees",
+   "value": "Upto 10 People",
+   "src": "profile-html",
+   "line": "ROW: Total Number of Employees | Upto 10 People"
+  },
+  {
+   "label": "Legal Status of Firm",
+   "value": "Partnership",
+   "src": "profile-html",
+   "line": "ROW: Legal Status of Firm | Partnership"
+  },
+  {
+   "label": "Annual Turnover",
+   "value": "40 L - 1.5 Cr",
+   "src": "profile-html",
+   "line": "ROW: Annual Turnover | 40 L - 1.5 Cr"
+  },
+  {
+   "label": "GST Partner Name",
+   "value": "Prasad Chellapan Puthuparambil",
+   "src": "profile-html",
+   "line": "ROW: GST Partner Name | Prasad Chellapan Puthuparambil"
+  },
+  {
+   "label": "Banker",
+   "value": "SHREE KADI NAGRIK SAHAKARI BANK LTD SHREE KADI NAGARIK SAHAKARI BANK LTD SHREE KADI NAGARIK SAHAKARI BANK",
+   "src": "profile-html",
+   "line": "ROW: Banker | SHREE KADI NAGRIK SAHAKARI BANK LTD SHREE KADI NAGARIK SAHAKARI BANK LTD SHREE KADI NAGARIK SAHAKARI BANK"
+  },
+  {
+   "label": "GST No.",
+   "value": "24AAOFV3158J1ZR",
+   "src": "profile-html",
+   "line": "ROW: GST No. | 24AAOFV3158J1ZR"
+  },
+  {
+   "label": "Payment Mode",
+   "value": "Cash Cheque DD Credit Card Online Bank Transfer",
+   "src": "profile-html",
+   "line": "ROW: Payment Mode | Cash Cheque DD Credit Card Online Bank Transfer"
+  },
+  {
+   "label": "Shipment Mode",
+   "value": "By Road",
+   "src": "profile-html",
+   "line": "ROW: Shipment Mode | By Road"
+  },
+  {
+   "label": "Min Track Width",
+   "value": "10 mil",
+   "src": "single-sided-pcb-html",
+   "line": "ROW: Min Track Width | 10 mil"
+  },
+  {
+   "label": "Brand",
+   "value": "Nema Grade",
+   "src": "single-sided-pcb-html",
+   "line": "ROW: Brand | Nema Grade"
+  },
+  {
+   "label": "Usage/Application",
+   "value": "Automotive",
+   "src": "single-sided-pcb-html",
+   "line": "ROW: Usage/Application | Automotive"
+  },
+  {
+   "label": "Frequency",
+   "value": "60Hz",
+   "src": "single-sided-pcb-html",
+   "line": "ROW: Frequency | 60Hz"
+  },
+  {
+   "label": "Type Of Tension",
+   "value": "DC",
+   "src": "single-sided-pcb-html",
+   "line": "ROW: Type Of Tension | DC"
+  },
+  {
+   "label": "Thickness",
+   "value": "2.4mm",
+   "src": "single-sided-pcb-html",
+   "line": "ROW: Thickness | 2.4mm"
+  },
+  {
+   "label": "Board Type",
+   "value": "Single Sided PCB",
+   "src": "single-sided-pcb-html",
+   "line": "ROW: Board Type | Single Sided PCB"
+  },
+  {
+   "label": "Width And Spacing",
+   "value": "12 mils",
+   "src": "single-sided-pcb-html",
+   "line": "ROW: Width And Spacing | 12 mils"
+  },
+  {
+   "label": "Brand",
+   "value": "NEMA",
+   "src": "single-sided-pcb-html",
+   "line": "ROW: Brand | NEMA"
+  },
+  {
+   "label": "Pcb made from",
+   "value": "FR1",
+   "src": "single-sided-pcb-html",
+   "line": "ROW: Pcb made from | FR1"
+  },
+  {
+   "label": "Board thickness",
+   "value": "3.2mm",
+   "src": "single-sided-pcb-html",
+   "line": "ROW: Board thickness | 3.2mm"
+  },
+  {
+   "label": "Surface finishing",
+   "value": "Tin",
+   "src": "single-sided-pcb-html",
+   "line": "ROW: Surface finishing | Tin"
+  },
+  {
+   "label": "Line width and spacing",
+   "value": "10 mils",
+   "src": "single-sided-pcb-html",
+   "line": "ROW: Line width and spacing | 10 mils"
+  },
+  {
+   "label": "Material",
+   "value": "CM3",
+   "src": "single-sided-pcb-html",
+   "line": "ROW: Material | CM3"
+  },
+  {
+   "label": "Board Type",
+   "value": "FR4 Glass Epoxy PCB",
+   "src": "single-sided-pcb-html",
+   "line": "ROW: Board Type | FR4 Glass Epoxy PCB"
+  },
+  {
+   "label": "FINISH",
+   "value": "Lacquer",
+   "src": "single-sided-pcb-html",
+   "line": "ROW: FINISH | Lacquer"
+  }
+ ],
+ "statements": [
+  {
+   "text": "1000 sq.m per month",
+   "src": "pcb-circuit-html"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "RoHS Compliant",
+   "src": "metal-core-pcb-html"
+  },
+  {
+   "text": "RoHS (Restriction of Hazardous Substances)",
+   "src": "metal-core-pcb-html"
+  }
+ ]
+}

@@ -1,0 +1,980 @@
+{
+ "rows": [
+  {
+   "label": "Plot No",
+   "value": "A-1/1/2, B-200A, RVK Industrial Park,",
+   "src": "about-us-global-locations-asia-html",
+   "line": "Plot No - A-1/1/2, B-200A, RVK Industrial Park,"
+  },
+  {
+   "label": "JABIL RANJANGAON",
+   "value": "B200A",
+   "src": "about-us-global-locations-list-of-global-entities-html",
+   "line": "JABIL RANJANGAON - B200A"
+  },
+  {
+   "label": "DATE",
+   "value": "COURSE | AVAILABILITY",
+   "src": "capability-molding-institute-html",
+   "line": "ROW: DATE | COURSE | AVAILABILITY"
+  },
+  {
+   "label": "21 JUL 2026 - 22 JUL 2026",
+   "value": "Injection Molding 101 (Injection Molding Essentials replacement) | FULL",
+   "src": "capability-molding-institute-html",
+   "line": "ROW: 21 JUL 2026 - 22 JUL 2026 | Injection Molding 101 (Injection Molding Essentials replacement) | FULL"
+  },
+  {
+   "label": "03 AUG 2026 - 14 AUG 2026",
+   "value": "Scientific Injection Molding - Level 1 (Master Molder 1 replacement) | FULL",
+   "src": "capability-molding-institute-html",
+   "line": "ROW: 03 AUG 2026 - 14 AUG 2026 | Scientific Injection Molding - Level 1 (Master Molder 1 replacement) | FULL"
+  },
+  {
+   "label": "TBA",
+   "value": "Introduction to Automation | 2 seats available",
+   "src": "capability-molding-institute-html",
+   "line": "ROW: TBA | Introduction to Automation | 2 seats available"
+  },
+  {
+   "label": "TBA",
+   "value": "Kistler ComoNeo Basics | 4 seats available",
+   "src": "capability-molding-institute-html",
+   "line": "ROW: TBA | Kistler ComoNeo Basics | 4 seats available"
+  },
+  {
+   "label": "Scientific Injection Molding",
+   "value": "Level 1 — 10 Days",
+   "src": "capability-molding-institute-html",
+   "line": "Scientific Injection Molding – Level 1 — 10 Days"
+  },
+  {
+   "label": "Injection Molding 101",
+   "value": "2 Days",
+   "src": "capability-molding-institute-html",
+   "line": "Injection Molding 101 — 2 Days"
+  },
+  {
+   "label": "Intro to Automation",
+   "value": "2 Days",
+   "src": "capability-molding-institute-html",
+   "line": "Intro to Automation – 2 Days"
+  },
+  {
+   "label": "Design of Experiments for Process Development",
+   "value": "3 Days",
+   "src": "capability-molding-institute-html",
+   "line": "Design of Experiments for Process Development — 3 Days"
+  },
+  {
+   "label": "P1 Cavity Pressure Training",
+   "value": "4 to 6 hours",
+   "src": "capability-molding-institute-html",
+   "line": "P1 Cavity Pressure Training — 4 to 6 hours"
+  },
+  {
+   "label": "P2 Sensor Installation",
+   "value": "4 to 6 Hours",
+   "src": "capability-molding-institute-html",
+   "line": "P2 Sensor Installation — 4 to 6 Hours"
+  },
+  {
+   "label": "Quality Molding",
+   "value": "1–2 Days",
+   "src": "capability-molding-institute-html",
+   "line": "Quality Molding — 1–2 Days"
+  },
+  {
+   "label": "Quality Molding 2",
+   "value": "3 Days",
+   "src": "capability-molding-institute-html",
+   "line": "Quality Molding 2 — 3 Days"
+  },
+  {
+   "label": "General Inquiries",
+   "value": "(727) 577-9749",
+   "src": "contact-html",
+   "line": "ROW: General Inquiries | (727) 577-9749"
+  },
+  {
+   "label": "Investor Relations",
+   "value": "(727) 803-3349",
+   "src": "contact-html",
+   "line": "ROW: Investor Relations | (727) 803-3349"
+  },
+  {
+   "label": "Corporate Human Resources",
+   "value": "(727) 577-9749",
+   "src": "contact-html",
+   "line": "ROW: Corporate Human Resources | (727) 577-9749"
+  },
+  {
+   "label": "Air Care Automotive Dish Care Laundry Care Insecticides",
+   "value": "Pet Care Pet Food Pet Health Surface Cleaning",
+   "src": "industries-consumer-packaging-packaging-solutions-html",
+   "line": "ROW: Air Care Automotive Dish Care Laundry Care Insecticides | Pet Care Pet Food Pet Health Surface Cleaning"
+  },
+  {
+   "label": "Antiperspirant and Deodorant Baby Care Hair Care Oral Care",
+   "value": "Shave Care Personal Cleansing Skin Care Sun Care",
+   "src": "industries-consumer-packaging-packaging-solutions-html",
+   "line": "ROW: Antiperspirant and Deodorant Baby Care Hair Care Oral Care | Shave Care Personal Cleansing Skin Care Sun Care"
+  },
+  {
+   "label": "Ruggedized Electronics Machine Components Sensing Systems Control Electronics",
+   "value": "Full Subassembly Power Distribution",
+   "src": "industries-defense-and-aerospace-defense-html",
+   "line": "ROW: Ruggedized Electronics Machine Components Sensing Systems Control Electronics | Full Subassembly Power Distribution"
+  },
+  {
+   "label": "Term",
+   "value": "Meaning",
+   "src": "supplier-bars-requirement-html",
+   "line": "ROW: Term | Meaning"
+  },
+  {
+   "label": "Certification and Declaration",
+   "value": "the Certification and Declaration of Conformity of Environmental Compliance that Supplier shall complete and submit to Jabil pursuant to Section 4.",
+   "src": "supplier-bars-requirement-html",
+   "line": "ROW: Certification and Declaration | the Certification and Declaration of Conformity of Environmental Compliance that Supplier shall complete and submit to Jabil pursuant to Section 4."
+  },
+  {
+   "label": "Non-Compliance",
+   "value": "failure of Product to comply with the Jabil BaRS Requirements",
+   "src": "supplier-bars-requirement-html",
+   "line": "ROW: Non-Compliance | failure of Product to comply with the Jabil BaRS Requirements"
+  },
+  {
+   "label": "Jabil Circuit, Inc. ; Jabil",
+   "value": "Jabil Circuit, Inc., including its Subsidiaries Affiliates and any Jabil business entity supplier does business with",
+   "src": "supplier-bars-requirement-html",
+   "line": "ROW: Jabil Circuit, Inc. ; Jabil | Jabil Circuit, Inc., including its Subsidiaries Affiliates and any Jabil business entity supplier does business with"
+  },
+  {
+   "label": "Homogenous Materials",
+   "value": "a material of uniform composition throughout that cannot be, in principle, separated into different materials by mechanical actions such as unscrewing, cutting, crushing, grinding and abrasive processes. Illustrative examples of Homogeneous Materials are individual types of plastics, ceramics, glass",
+   "src": "supplier-bars-requirement-html",
+   "line": "ROW: Homogenous Materials | a material of uniform composition throughout that cannot be, in principle, separated into different materials by mechanical actions such as unscrewing, cutting, crushing, grinding and abrasive processes. Illustrative examples of Homogeneous Materials are individual types of plastics, ceramics, glass, metals, alloys, paper, board, resins, and coatings."
+  },
+  {
+   "label": "Person",
+   "value": "any corporation, business entity, natural person, firm, joint venture, limited or general partnership, limited liability entity, limited liability partnership, trust, unincorporated organization, association, government, or any department or agency of any government",
+   "src": "supplier-bars-requirement-html",
+   "line": "ROW: Person | any corporation, business entity, natural person, firm, joint venture, limited or general partnership, limited liability entity, limited liability partnership, trust, unincorporated organization, association, government, or any department or agency of any government"
+  },
+  {
+   "label": "Product(s)",
+   "value": "without limitation, any component, part, sub-assembly, assembly, raw material or other commodity purchased by Jabil from Supplier.",
+   "src": "supplier-bars-requirement-html",
+   "line": "ROW: Product(s) | without limitation, any component, part, sub-assembly, assembly, raw material or other commodity purchased by Jabil from Supplier."
+  },
+  {
+   "label": "RoHS Directive",
+   "value": "Directive 2011/65/EU on the restriction of the use of certain hazardous substances in electrical and electronic equipment, O.J. (L 174/88) (June 8, 2011), as amended from time to time, European Union Member State implementing legislation and regulation, and related interpretive guidance and enforcem",
+   "src": "supplier-bars-requirement-html",
+   "line": "ROW: RoHS Directive | Directive 2011/65/EU on the restriction of the use of certain hazardous substances in electrical and electronic equipment, O.J. (L 174/88) (June 8, 2011), as amended from time to time, European Union Member State implementing legislation and regulation, and related interpretive guidance and enforcement policies, as amended from time to time"
+  },
+  {
+   "label": "Standard Product(s)",
+   "value": "Products for which Supplier has other customers using the same Product that is manufactured for or sold to Jabil.",
+   "src": "supplier-bars-requirement-html",
+   "line": "ROW: Standard Product(s) | Products for which Supplier has other customers using the same Product that is manufactured for or sold to Jabil."
+  },
+  {
+   "label": "WEEE Directive",
+   "value": "Directive 2012/19/EU on Waste Electrical and Electronic Equipment (WEEE), O.J. L 197/38 (July 24, 2012), as amended from time to time, European Union Member State implementing legislation and regulation, and related interpretive guidance and enforcement policies, as amended from time to time.",
+   "src": "supplier-bars-requirement-html",
+   "line": "ROW: WEEE Directive | Directive 2012/19/EU on Waste Electrical and Electronic Equipment (WEEE), O.J. L 197/38 (July 24, 2012), as amended from time to time, European Union Member State implementing legislation and regulation, and related interpretive guidance and enforcement policies, as amended from time to time."
+  },
+  {
+   "label": "ORDER & FORECAST COLLABORATION",
+   "value": "ENGLISH SPANISH CHINESE OTHER",
+   "src": "supplier-global-logistics-orchestration-chinese-html",
+   "line": "ROW: ORDER & FORECAST COLLABORATION | ENGLISH SPANISH CHINESE OTHER"
+  },
+  {
+   "label": "GLOBAL LOGISTICS ORCHESTRATION",
+   "value": "ENGLISH SPANISH CHINESE",
+   "src": "supplier-global-logistics-orchestration-chinese-html",
+   "line": "ROW: GLOBAL LOGISTICS ORCHESTRATION | ENGLISH SPANISH CHINESE"
+  },
+  {
+   "label": "EMAIL WITH WEB LINK Training Documents: PPT Training",
+   "value": "EMAIL WITH EXCEL ATTACHMENT Training Documents: PPT Training | EMAIL WITH EMBEDDED TABLE Training Documents: PPT Training",
+   "src": "supplier-order-forecast-collaboration-html",
+   "line": "ROW: EMAIL WITH WEB LINK Training Documents: PPT Training | | EMAIL WITH EXCEL ATTACHMENT Training Documents: PPT Training | | EMAIL WITH EMBEDDED TABLE Training Documents: PPT Training"
+  },
+  {
+   "label": "Training Videos PO Confirmation Process Forecast review Process",
+   "value": "Training Videos PO Confirmation Process Forecast review Process | Training Videos PO Confirmation Process",
+   "src": "supplier-order-forecast-collaboration-html",
+   "line": "ROW: Training Videos PO Confirmation Process Forecast review Process | | Training Videos PO Confirmation Process Forecast review Process | | Training Videos PO Confirmation Process"
+  },
+  {
+   "label": "含网页链接的电子邮件 培训文件 • PPT 培训",
+   "value": "含Excel附件的电子邮件 培训文件 • PPT 培训 | 嵌入表格的电子邮件 培训文件 • PPT 培训",
+   "src": "supplier-supplier-collaboration-chinese-html",
+   "line": "ROW: 含网页链接的电子邮件 培训文件 • PPT 培训 | | 含Excel附件的电子邮件 培训文件 • PPT 培训 | | 嵌入表格的电子邮件 培训文件 • PPT 培训"
+  },
+  {
+   "label": "CORREO ELECTRÓNICO CON ENLACE WEB",
+   "value": "CORREO ELECTRÓNICO CON ARCHIVO ADJUNTO DE EXCEL | CORREO ELECTRÓNICO CON TABLA INCRUSTADA",
+   "src": "supplier-supplier-collaboration-spanish-html",
+   "line": "ROW: CORREO ELECTRÓNICO CON ENLACE WEB | | CORREO ELECTRÓNICO CON ARCHIVO ADJUNTO DE EXCEL | | CORREO ELECTRÓNICO CON TABLA INCRUSTADA"
+  },
+  {
+   "label": "DOCUMENTOS DE ENTRENAMIENTO Entrenamiento en PowerPoint",
+   "value": "DOCUMENTOS DE ENTRENAMIENTO Entrenamiento en PowerPoint | DOCUMENTOS DE ENTRENAMIENTO Entrenamiento en PowerPoint",
+   "src": "supplier-supplier-collaboration-spanish-html",
+   "line": "ROW: DOCUMENTOS DE ENTRENAMIENTO Entrenamiento en PowerPoint | | DOCUMENTOS DE ENTRENAMIENTO Entrenamiento en PowerPoint | | DOCUMENTOS DE ENTRENAMIENTO Entrenamiento en PowerPoint"
+  }
+ ],
+ "statements": [
+  {
+   "text": "Lot 23, Lorong Perusahaan 2A",
+   "src": "about-us-global-locations-asia-html"
+  },
+  {
+   "text": "Gutheil Schoder Gasse 17 A-1230",
+   "src": "about-us-global-locations-europe-and-middle-east-html"
+  },
+  {
+   "text": "* [2025 Ireland Gender Pay Gap Report](/dam/jcr:46aba3fa-234e-4dc6-aa3d-c632b1ae8044/2025%20Ireland%20Gender%20Pay%20Gap%20Report.pdf)",
+   "src": "about-us-global-locations-europe-and-middle-east-ireland-gender-pay-ga"
+  },
+  {
+   "text": "* [2024 Ireland Gender Pay Gap Report](/dam/jcr:7770c4a0-579e-4425-94db-53420804f898/2024%20Ireland%20Gender%20Pay%20Gap%20Report.pdf)",
+   "src": "about-us-global-locations-europe-and-middle-east-ireland-gender-pay-ga"
+  },
+  {
+   "text": "* [2023 Ireland Gender Pay Gap Report](/dam/jcr:a39e92c4-04ce-4329-95b7-f6f549ed0707/2023%20Ireland%20Gender%20Pay%20Gap%20Report.pdf)",
+   "src": "about-us-global-locations-europe-and-middle-east-ireland-gender-pay-ga"
+  },
+  {
+   "text": "* [SUBVENCIÓ IDAE 2021-EXPEDIENT ICA022_21_000132](/dam/jcr:66dc7f45-ac21-4653-b5bc-c29f0b338775/SUBVENCI%C3%93%20IDAE%202021-EXPEDIENT%20ICA022_21_000132.pdf)",
+   "src": "about-us-global-locations-europe-and-middle-east-tortosa-html"
+  },
+  {
+   "text": "* [INSTAL·LACIÓ SOLAR FOTOVOLTAIXA D'AUTOCONSUM EXPEDIENT ICA025_21_000614](/dam/jcr:bec6482e-daf7-42bc-8231-1b72ab810fb3/INSTAL%C2%B7LACI%C3%93%20SOLAR%20.pdf)",
+   "src": "about-us-global-locations-europe-and-middle-east-tortosa-html"
+  },
+  {
+   "text": ", 4620 Viking Wat, International Business Park – F Richmond, BC V6V 2LP, Canada",
+   "src": "about-us-global-locations-list-of-global-entities-html"
+  },
+  {
+   "text": ": 325 W. Silverbell Road Lake Orion, MI 48359",
+   "src": "about-us-global-locations-list-of-global-entities-html"
+  },
+  {
+   "text": "., Gutheil Schoder Gasse 17 A-1230, Vienna, Austria.",
+   "src": "about-us-global-locations-list-of-global-entities-html"
+  },
+  {
+   "text": "- Plot No.A-1/1/2, B200A, Indospace Industrial Park, MIDC , Ranjangaon, Shirur, Dist Pune -412220. This site belong to JGP.",
+   "src": "about-us-global-locations-list-of-global-entities-html"
+  },
+  {
+   "text": "- Plot No.A-1/1/2, B200A, Indospace Industrial Park, MIDC , Ranjangaon, Shirur, Dist Pune -412220.",
+   "src": "about-us-global-locations-list-of-global-entities-html"
+  },
+  {
+   "text": ", Lot 23, Lorong Perusahaan 2A, Kulim Industrial Estate, 09000 Kulim, Kedah",
+   "src": "about-us-global-locations-list-of-global-entities-html"
+  },
+  {
+   "text": "We’ve designed machines to assemble miniature cameras using vision serving to 25µm down to 10µm, to 1µm, and nano positioning, and maintain position during adhesive dispensing and UV cure; all at a rate of 60 uph.",
+   "src": "capability-automation-inspection-test-html"
+  },
+  {
+   "text": "We have produced equipment to assemble, bond and cure optical components that needed to be aligned to 5µm accuracy, designed around sub-micron positioners and nanometer scale sensors. Not all applications are such high precision.",
+   "src": "capability-automation-inspection-test-html"
+  },
+  {
+   "text": "Includes two 6-axis robots, a 4-axis precision assembly stage (1µm), and a 2-axis stage on a common controller",
+   "src": "capability-automation-motion-control-html"
+  },
+  {
+   "text": "Alignment of optical components with repeatability tighter than +/- 25 microns in X-Y combined axes as well as tighter than +/- 10 arc-minutes with CPK values above 2.",
+   "src": "capability-automation-precision-alignment-html"
+  },
+  {
+   "text": "Gutheil Schoder Gasse 17 A-1230, Vienna, Austria.",
+   "src": "global-entities-html"
+  },
+  {
+   "text": "Plot No.A-1/1/2, B200A, Indospace Industrial Park, MIDC, Ranjangaon, Shirur, Dist Pune 412220, India",
+   "src": "global-entities-html"
+  },
+  {
+   "text": ".: Lot 23, Lorong Perusahaan 2A, Kulim Industrial Estate, 09000 Kulim, Kedah, Malaysia",
+   "src": "global-entities-html"
+  },
+  {
+   "text": "9:00 a.m. – 6:00 p.m. PST",
+   "src": "industries-automotive-and-transportation-ces-2027-html"
+  },
+  {
+   "text": "(26 mm and 23 mm)",
+   "src": "industries-consumer-packaging-packaging-solutions-html"
+  },
+  {
+   "text": "8x 2.5” SFF 24G SAS/",
+   "src": "industries-data-center-cloud-and-enterprise-html"
+  },
+  {
+   "text": "24x 2.5” SFF 24G SAS/",
+   "src": "industries-data-center-cloud-and-enterprise-html"
+  },
+  {
+   "text": "1x 4th Generation Intel® Xeon® Scalable processor",
+   "src": "industries-data-center-cloud-and-enterprise-html"
+  },
+  {
+   "text": "Supports CPU TDP up to 350W",
+   "src": "industries-data-center-cloud-and-enterprise-html"
+  },
+  {
+   "text": "2x Intel 5th Gen Xeon SP Up to 250W",
+   "src": "industries-data-center-cloud-and-enterprise-html"
+  },
+  {
+   "text": "2x Intel 5th Gen Xeon SP Up to 385W",
+   "src": "industries-data-center-cloud-and-enterprise-html"
+  },
+  {
+   "text": "10x2.5” / 4x3.5”",
+   "src": "industries-data-center-cloud-and-enterprise-html"
+  },
+  {
+   "text": "6xEDSFF + 4x3.5” SAS/SATA/NVME",
+   "src": "industries-data-center-cloud-and-enterprise-html"
+  },
+  {
+   "text": "24x2.5” SAS/SATA/ NVMe",
+   "src": "industries-data-center-cloud-and-enterprise-html"
+  },
+  {
+   "text": "Value-added engineering for mechanical design, with demonstrated assembly time reduction from 4.5 hours to 55 minutes",
+   "src": "industries-digital-commerce-robotics-warehouse-automation-e-commerce-h"
+  },
+  {
+   "text": "400G Breakout Cable 2x200G",
+   "src": "industries-photonics-html"
+  },
+  {
+   "text": "400G Breakout Cable 2x200G-QFSP112",
+   "src": "industries-photonics-html"
+  },
+  {
+   "text": "800G Breakout Cable 2x400G",
+   "src": "industries-photonics-html"
+  },
+  {
+   "text": "800G Breakout Cable 4x200",
+   "src": "industries-photonics-html"
+  },
+  {
+   "text": "Est. 60-70 Hours a Week per Store",
+   "src": "industries-retail-solutions-in-aisle-badger-technologies-html"
+  },
+  {
+   "text": "| IPC1710A – OEM Standard for Printed Board Manufacturers’ Qualification Profile",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| exceed 5 microns.",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| back drill, should be within 0.127 mm round), and no exposed copper for other inner layers, no",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| um, class 2 – 20um & class 3 – 25um). Purity shall not be less than 99.5%",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| 236 micro inches [3 to 6 µm].",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| greatest dimension in width exceeds 0.003 inch.",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| 6.8.7.6.4 Pits, dents, and depressions are acceptable if they do not exceed 0.006 inch",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| Misalignment from top to bottom score lines to be +/- 0.005 inch.",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| 6.14.1 PCBs shall have a maximum bow warp and twist (over their entire surface) of 0.007 inch per",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| inch measured on the diagonal with a maximum of 0.090 inch, unless otherwise specified on",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| conforms to 94V-0, Flammability rating and mark the PWB accordingly with the",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| 6.24.3 A maximum of 25 PCBs may be packaged as a unit wrapped in a moisture proof, vacuum",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| IPC1710A, Add 6.3.9, revise 6.23.1, 6.23.2, 6.23,4 &",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "Do not close this survey without clicking the close button. It will remain locked for 2 hours.",
+   "src": "supplier-survey-faq-html"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "We encourage our employees to submit the hours they volunteer in the local community to help Jabil reach it's goal of giving back 500,000 volunteer hours in 2025.",
+   "src": "about-us-in-the-community-personal-volunteer-time-form-html"
+  },
+  {
+   "text": "If you have any questions, please reach out to",
+   "src": "about-us-in-the-community-personal-volunteer-time-form-html"
+  },
+  {
+   "text": "Jabil combines its growing global reach with local expertise to deliver customized manufacturing,",
+   "src": "about-us-jabil-history-html"
+  },
+  {
+   "text": "of its size in the world to attain ISO 9000 quality certification.",
+   "src": "about-us-jabil-history-html"
+  },
+  {
+   "text": "laboratory in St. Petersburg, Florida, opens. It provides Jabil with a range of UL and IEC",
+   "src": "about-us-jabil-history-html"
+  },
+  {
+   "text": "Centralized or distributed controls; built to NEC, UL, CSA and EU standards.",
+   "src": "capability-automation-automation-software-html"
+  },
+  {
+   "text": "Our global reach",
+   "src": "home"
+  },
+  {
+   "text": "optimization, and automated, high-volume assembly in IATF and VDA-certified facilities.",
+   "src": "industries-automotive-and-transportation-automotive-electronics-html"
+  },
+  {
+   "text": "solutions ensure high-precision production of optics-based systems for commercial fleets. Our IATF-certified global facilities provide high-quality, high-reliability manufacturing for next-generation ADAS technology.",
+   "src": "industries-automotive-and-transportation-commercial-truck-and-bus-html"
+  },
+  {
+   "text": "solutions, and advanced IATF-certified",
+   "src": "industries-automotive-and-transportation-jabil-avl-collaboration-html"
+  },
+  {
+   "text": "capabilities, AS9100 certified sites, and aerospace expertise, we enable companies to get their products to market faster by providing tailored solutions that optimize production processes and support the development of advanced materials and components.",
+   "src": "industries-defense-and-aerospace-commercial-air-evtol-html"
+  },
+  {
+   "text": "ISO 9001:2015 Certified (TUV)",
+   "src": "industries-defense-and-aerospace-commercial-air-evtol-html"
+  },
+  {
+   "text": "NADCAP (Chemical Processing and NDT)",
+   "src": "industries-defense-and-aerospace-commercial-air-evtol-html"
+  },
+  {
+   "text": "RF- and Bluetooth® wireless technology-enabled electronic shelf labels with automated dynamic pricing and omnichannel connectivity",
+   "src": "industries-digital-commerce-robotics-retail-automation-html"
+  },
+  {
+   "text": "Certified to IPC/WHMA-A-620 and UL508A",
+   "src": "industries-digital-commerce-robotics-warehouse-automation-e-commerce-h"
+  },
+  {
+   "text": "are changing how retailers and logistics providers reach customers directly from stores and fulfillment centers.",
+   "src": "industries-digital-commerce-robotics-warehouse-automation-e-commerce-h"
+  },
+  {
+   "text": "Commercializing diagnostics sector innovations requires flawless, agile product development and manufacturing execution. Jabil’s technical expertise empowers our customers seeking to address a range of dynamic market opportunities, including:",
+   "src": "industries-healthcare-diagnostics-html"
+  },
+  {
+   "text": "Empowering physicians with greater reach, uninterrupted vision, and meticulous control through technology enriched minimally invasive surgical platforms.",
+   "src": "industries-healthcare-medical-devices-html"
+  },
+  {
+   "text": "provide the flexibility and continuity needed to manage today’s competitive and dynamic landscape.",
+   "src": "industries-public-safety-surveillance-html"
+  },
+  {
+   "text": "Resulting from this rapid growth are new trends in warehouse automation and the acceleration of fulfillment centers. The warehouse automation market is expected to reach $27 billion by 2025.",
+   "src": "industries-retail-solutions-in-aisle-electronic-shelf-labels-html"
+  },
+  {
+   "text": "ISO 9001, 9002, 14001 Certifications",
+   "src": "industries-semiconductor-equipment-wafer-fabrication-equipment-html"
+  },
+  {
+   "text": "Jabil offers comprehensive, end-to-end manufacturing capabilities to meet the evolving needs of the companies building the dynamic communications and networking infrastructure of the future.",
+   "src": "industries-telecommunications-html"
+  },
+  {
+   "text": "| IPC-T-50 Terms and Definitions for Interconnecting and Packaging Electronic Circuits",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| IPC 9191 General Requirements for implementation of Statistical Process Control",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| IPC-4103 Specifications for Base Material for High Speed/High Frequency Application",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| IPC-4562 Metal Foil for Printed Board Applications",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| IPC-4202 Flexible Bare Dielectrics for Use in Flexible Printed Circuitry",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| IPC-4203 Adhesive Coated Dielectric Films for Use as Cover Sheets for Flexible Printed Circuitry",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| IPC-4204 Flexible Metal-clad Dielectrics for Use in Fabrication of Flexible Printed Circuitry",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| IPC-6013 Qualification and Performance Specifications for Flexible Printed Boards",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| IPC-A-311 Process Controls for Photo-tool Generation and Use",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| IPC-D-325 Documentation Requirements for Printed Boards, Assemblies and Support Drawings",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| IPC-D-356 Bare Substrate Electrical Test Data Format",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| IPC-DR-572 Drilling Guidelines for Printed Boards",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| IPC-A-600 Acceptability of Printed Boards",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| IPC-OI-645 Standard for Visual Optical Inspection Aids",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| IPC-TM-650 Test methods Manual",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| IPC-9252 Requirements for Electrical Testing of Unpopulated Printed Boards",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| IPC-MI-660 Guidelines Incoming Inspection of Raw Materials Manual",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| IPC-7711/7721 Rework, Modification and Repair of Electronics Assemblies",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| IPC-MS-810 Guidelines for High Volume Micro-section",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| IPC-SM-840 Qualification and performance of Permanent Solder Mask",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| IPC-4101 Specification for Base Materials for Rigid and Multilayer Printed Boards",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| IPC-6011 Generic Performance Specifications for Printed Boards",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| IPC-6012 Qualification and Performance Specification for Rigid Printed Boards",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| IPC-6012ES Space and Military Avionics Applications Addendum to IPC-6012E, Qualification and",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| IPC-6012EM Medical Applications Addendum to IPC-6012E, Qualification and Performance",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| IPC-4781 Qualification and Performance Specification of Permanent, Semi-Permanent",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| IPC-9201 Surface Insulation Resistance Handbook",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| IPC-9151 - Process Capability, Quality and Reliability (PCQR2) Benchmark Test Standard and",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| UL 796 Standard for Safety, Printed Wiring Boards UL",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| and follow the latest revision of IPC-6012 & IPC A- 600 specifications, Class II unless otherwise",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| Classes as defined in IPC-6011.",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| listed in IPC-6012 (Appendix) standard.",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| 6.2.1 Single-Sided Boards – The base material for single sided printed circuit with UL- 94V-0 flame",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| rating per IPC-4101.",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| 6.2.2 | Double-Sided Boards – The base material shall be glass-fiber base, epoxy resin with UL-94V-0",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| flame rating per IPC-4101. Thickness shall be as specified on the printed circuit board master",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| base, epoxy resin with UL-94V-0 flame rating per IPC-4101.",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| designated per IPC 4562. NOTE: Exceptions to material type above, so as to",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| UL-94V-0 flame rating; type GF per IPC 4101. Color shall be natural. Thickness of the dielectric",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| tested per IPC 4101 unless specified with other supplied specifications.",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| tested according to IPC-TM650, 2.1.1 unless specified with other supplied requirement.",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| 6.2.6 | Thermal Resistance & Stress - The Thermal Resistance shall be conducted accordance with IPC-",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| TM650 method 2.6.27 and Thermal Stress shall be conducted accordance with IPC-TM650",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| demonstrating laminate cure may be used such as: IPC-TM650 2.4.24,",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| supplied specifications followed by IPC standard. The supplier shall be responsible for providing",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| 6.3.6 | HDI design, via holes annular ring must comply all requirements of IPC-6012 & IPC A600. No",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| according to IPC-A-600 unless specified in master (Fab) drawing and other supplied",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| supplied specification when supplied or IPC standard from the edge plane of the nominal drilled",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| specifications provided, or minimum thickness shall in accordance with IPC 6012, (class 1 – 20",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| 6.4.1.1 Elongation – An elongation test for ductility of copper plating shall be run per IPC-",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| and a maximum of 70% tin. Tin-Lead coatings shall meet IPC/EIA J-STD-003 and or others",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| 6.4.2.1 Solderability Tests – Shall be conducted in accordance with IPC J-STD-003.",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| specifications, contact fingers and immersion gold plating shall be gold plated per IPC-6012.",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| 6.5.2 | The minimum plated copper thickness in the plated-through holes shall meet IPC-6012 or",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| 6.5.3 | The plating thickness measurements shall be taken per IPC-A-600.",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| holes do not crack when tested to IPC-TM-650. Testing shall occur once per production run.",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| 6.5.5 | Nail-heading shall follow IPC-A600 if not specified by the master (Fab) drawing and/or supplied",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| supplied specification. If not stated, shall accordance with IPC-A- 600.",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| 6.6.4 | Peel strength of external conductors after solder float shall meet the IPC-TM-650.",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| 6.6.5 | Minimum annular ring on any external layer shall meet IPC-6012 or the master (Fab) drawing",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| spray techniques. The supplier is allowed ink selection providing the supplier shall use UL",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| 6.7.2 | Solder mask shall meet the physical requirements of IPC-SM-840 (abrasion resistance, solvent",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| 6.7.3 | Thickness of the solder mask shall meet IPC-SM-840 & IPC-A-600. Unless otherwise stated on",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| 6.7.5 | Solder mask registration shall follow IPC-SM-840 & IPC-A-600.",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| 6.7.7 | The solder mask shall be capable of withstanding the thermal test as per IPC-TM- 650 #2.6.7.3.",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| 6.7.8 | The solder mask adhesion testing shall be conducted according to IPC-TM-650 2.4.28.1.",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| must meet IPC-A-600.",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| 6.8.2.1 Thickness shall be in accordance with IPC-6012 unless specified in the master (Fab)",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| 6.8.2.4 Lead free HASL shall meet the requirements RoHS if specified.",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| of ASTMB-579, accordance to IPC-6012 3.2.7.2.",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| 6.8.5.1 The OSP to be used on Jabil product shall meet the RoHS and lead-free requirements.",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| gold suitable of soldering as specified in the IPC-4552.",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| plating thickness shall follow the IPC-4552.",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| contacts shall be fabricated in accordance with IPC-A-600, Class 2, Section 2.7.1.",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| 6.8.7.3 Adhesion of gold plating shall be determined by IPC-TM-650, Method 2.4.10.",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| IPC-A-600.",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| suitable process norm shall be established. IPC-TM-650 Test Methods Manual",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| color is to be white. It shall be accordance with IPC- 4781 specification.",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| IPC-9252 fail the test (and must be reported as “open”).",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| threshold as found in IPC-9252, the network fails the test and must be reported as a",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| IPC 6012 & IPC 9252 standard shall apply. Unless otherwise specified in supplied specifications.",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| master (Fab) drawing or other supplied specifications. And or follow by IPC-6012 & IPC-TM650",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| 6.10.7 All PCBs shall be tested according to the requirements of IPC-9252, except as noted below.",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| other supplied specifications follow by the IPC standard.",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| specification, the isolation test shall be accordance with IPC- 9252 & IPC-6012",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| 6.11.1.2 Manufacturer’s UL registered marking, as specified in the UL Recognized Component",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| Index (UL 796).",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| 6.12.2.1 All punching shall meet IPC or other supplied specifications.",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| 6.13.3 Registration (Internal & External) – The registration shall meet the IPC-6012 specification or",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| accordance with IPC-TM-650, Method 2.4.2.2.",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| revisions of IPC-6012 and IPC-A-600, Class 2 criteria. PCBs should be visually examined for",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| c. Supplier’s UL logo and symbol for direct support of live current carrying parts.",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| UP listed Traceability Emblems, per UL 796 Standard for Safety",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| f. Visual acceptance criteria for marking shall be in accordance with IPC-A-600,",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| 6.15.1.2 Solderability – Solderability testing shall be in accordance with IPC- 6012, Class 2, and section",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| 6.15.1.3 Plating adhesion shall meet the requirements of IPC-6012, Class 2, Section 3.3.7. The adhesion",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| of the plating shall be tested in accordance with IPC-TM-650, method 2.4.1.",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| the S.I.R test must be conducted per IPC-TM-650 #2.6.3.7.",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| meeting IPC standards) to enable accurate evaluation of the S.I.R. requirements by an",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| 6.19.3 The date code, vendor code and UL and/or 94V-0 rating shall be marked on the bottom side of",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "6.20. | UL RATING",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| 6.20.1 The supplier’s UL rating must conform to 94V-0 requirements unless otherwise specified on the",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| applicable master drawing. Appropriate UL marking must be symbolized on each printed circuit",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| 6.20.2 A copy of the supplier’s UL card must be on file with the SQE assigned to PCBs at the Jabil",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| repairs shall be performed in accordance with IPC-7711/7721 and shall meet the requirements",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| to IPC-4553. Unless otherwise specified by customer specification/master drawing and or PO.",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| 7.3.1 Moisture Resistance testing in accordance with MIL-STD-202, Method 103B, and or IPC-",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| 7.3.2 Thermal Cycling in accordance with MIL-PRF-55110 and or IPC-TM-650 for non-MIL",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| align and reference to IPC standard.",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "F | 30-JAN-2013 | HS Tiu | Update 5.2 to include IPC standardIPC1601, IPC9151C,",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "J | 7-AUG-2019 | HS Tiu | Update 6.8.6.4 - to refer to IPC 4552 standard.",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "| Add 5.2.1: IPC-6012ES, IPC-6012EM, 6.1.7.",
+   "src": "pdf-dam-jcr-0b8a4427-ab72-4617-9327-6e579f00df1c-ro-rg60-00003-l-20printed"
+  },
+  {
+   "text": "• Exterior Cameras | • AS 9100 Certifications | Manufacturing Services | • BOM Optimization",
+   "src": "pdf-dam-jcr-779daf05-fab8-4cf5-84de-0d2989c6df99-commercial-20drone-20manu"
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "supplier": {
+  "id": "capronics",
+  "name": "Capronics Pvt Ltd",
+  "basis": "extracted",
+  "website": "https://www.capronics.com",
+  "comment": null,
+  "sources": {
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b2b6f571c03055a756b5979e05cb841480ccbc7d93d3aa4d60fe2b1dbb3e517c",
+    "status": 200,
+    "textLines": 55,
+    "url": "https://www.capronics.com"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "CO-021": [
+   "ISO 9001",
+   "RoHS compliant process"
+  ],
+  "FAB-001": 1,
+  "FAB-005": [
+   "Aluminium metal core PCB (MCPCB)"
+  ],
+  "FAB-055": [
+   "HASL / leaded",
+   "HASL / lead-free",
+   "ENIG (immersion gold)"
+  ]
+ },
+ "detail": {
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "ISO 9001-2000"
+    },
+    {
+     "src": "home",
+     "quote": "SMOBC with Hot Air Level, ROHS and Non-ROHS, Electroless Nickel & Immersion Gold Plating, Edge"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Single Layer, Double Layer, Multilayer - On FR4 grade, Glass epoxy 0.80mm,"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Glass epoxy 0.80mm, 1.20mm, 1.60mm, 2.40mm & 3.20mm thick laminates, MCPCB"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "SMOBC with Hot Air Level, ROHS and Non-ROHS, Electroless Nickel & Immersion Gold Plating,"
+    },
+    {
+     "src": "home",
+     "quote": "SMOBC with Hot Air Level, ROHS and Non-ROHS, Electroless Nickel & Immersion Gold Plating, Edge connectors plated with Nickel & Gold"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

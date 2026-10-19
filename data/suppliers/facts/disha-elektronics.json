@@ -1,0 +1,202 @@
+{
+ "rows": [
+  {
+   "label": "Min.Board thickness",
+   "value": "2.4mm",
+   "src": "home",
+   "line": "Min.Board thickness: 2.4mm"
+  },
+  {
+   "label": "Copper thickness",
+   "value": "1oz-6oz",
+   "src": "home",
+   "line": "Copper thickness: 1oz-6oz"
+  },
+  {
+   "label": "Min.Hole size",
+   "value": "0.2mm",
+   "src": "home",
+   "line": "Min.Hole size: 0.2mm"
+  },
+  {
+   "label": "Min.line Width and Spacing",
+   "value": "0.1mm",
+   "src": "home",
+   "line": "Min.line Width and Spacing: 0.1mm"
+  },
+  {
+   "label": "Min.Board thickness",
+   "value": "0.2mm",
+   "src": "home",
+   "line": "Min.Board thickness: 0.2mm"
+  },
+  {
+   "label": "Min.Board thickness",
+   "value": "0.4mm",
+   "src": "home",
+   "line": "Min.Board thickness: 0.4mm"
+  },
+  {
+   "label": "Max.Copper thickness",
+   "value": "Outer 6OZ,Inner 4OZ",
+   "src": "home",
+   "line": "Max.Copper thickness: Outer 6OZ,Inner 4OZ"
+  },
+  {
+   "label": "Copper thickness",
+   "value": "17um-105um",
+   "src": "home",
+   "line": "Copper thickness: 17um-105um"
+  },
+  {
+   "label": "Layers",
+   "value": "1-28 | Thicker Copper | 1-60Z",
+   "src": "printed-circuit-boards",
+   "line": "ROW: Layers | 1-28 | Thicker Copper | 1-60Z"
+  },
+  {
+   "label": "Products Type",
+   "value": "HF(High-Frequency) & (Radio Frequency) board, Imedance controlled board, HDI board, BGA & Fine Pitch board | Solder Mask | Nanya & Taiyo; LPI & Matt Red, green,yellow, white, blue, black.",
+   "src": "printed-circuit-boards",
+   "line": "ROW: Products Type | HF(High-Frequency) & (Radio Frequency) board, Imedance controlled board, HDI board, BGA & Fine Pitch board | Solder Mask | Nanya & Taiyo; LPI & Matt Red, green,yellow, white, blue, black."
+  },
+  {
+   "label": "Base material",
+   "value": "FR4(Shengyi China, ITEQ KB A+, HZ), HI-TG, Fr06, Rogers, Taconic, Argon, Nalco, Isola and so on | Finished Surface | Conventional HASL, Lead-free HASL, Flash Gold, ENIG (Immersion Gold) OSP (Entek), Immersion Tin, Immersion Silver, Hard Gold",
+   "src": "printed-circuit-boards",
+   "line": "ROW: Base material | FR4(Shengyi China, ITEQ KB A+, HZ), HI-TG, Fr06, Rogers, Taconic, Argon, Nalco, Isola and so on | Finished Surface | Conventional HASL, Lead-free HASL, Flash Gold, ENIG (Immersion Gold) OSP (Entek), Immersion Tin, Immersion Silver, Hard Gold"
+  },
+  {
+   "label": "Selective Surface Treatment",
+   "value": "ENIG (immersion Gold) +OSP, ENIG(immersion Gold) +Gold Finger, Flash Gold Finger, immersion Silve + Gold Finger, Immersion Tin + Gold Finger",
+   "src": "printed-circuit-boards",
+   "line": "ROW: Selective Surface Treatment | ENIG (immersion Gold) +OSP, ENIG(immersion Gold) +Gold Finger, Flash Gold Finger, immersion Silve + Gold Finger, Immersion Tin + Gold Finger"
+  },
+  {
+   "label": "Technical Specification",
+   "value": "Minimum line width/gap: 3.5/4mil (laser drill) Minimum hole size: 0.15 mm (mechanical drill) /4 mill (laser drill) Minimum Annular Ring: 4mil Max Copper thickness: 60Z Max Production size: 600x800mm Board Thickness: D/S: 0.2-7.0mm, Multilayers: 0.40-7.0mm Min Solder Mask Bridge: >=0.08mm Aspect rati",
+   "src": "printed-circuit-boards",
+   "line": "ROW: Technical Specification | Minimum line width/gap: 3.5/4mil (laser drill) Minimum hole size: 0.15 mm (mechanical drill) /4 mill (laser drill) Minimum Annular Ring: 4mil Max Copper thickness: 60Z Max Production size: 600x800mm Board Thickness: D/S: 0.2-7.0mm, Multilayers: 0.40-7.0mm Min Solder Mask Bridge: >=0.08mm Aspect ratio: 15:1 Plugging Vias capability: 0.2-0.8mm"
+  },
+  {
+   "label": "board thickness",
+   "value": "1.6mm",
+   "src": "printed-circuit-boards",
+   "line": "board thickness: 1.6mm"
+  },
+  {
+   "label": "lLthick copper thickness",
+   "value": "2oz,",
+   "src": "printed-circuit-boards",
+   "line": "lLthick copper thickness: 2oz,"
+  }
+ ],
+ "statements": [
+  {
+   "text": "Rigid PCB from 1 layer to 28 layers, FPCB from 1 layer to 4 layers. We trust the high quality,",
+   "src": "home"
+  },
+  {
+   "text": "Min.Board thickness:0.1mm",
+   "src": "home"
+  },
+  {
+   "text": "Min.hole size:0.1mm",
+   "src": "home"
+  },
+  {
+   "text": "Min.trace width/space:0.07mm",
+   "src": "home"
+  },
+  {
+   "text": "| SECOND FLOOR, OFFICE NO. 2 A-6, OPP. METRO PILLAR NO. 750,",
+   "src": "pdf-wp-content-uploads-2020-09-disha-elektronics-9k-icl-pdf"
+  },
+  {
+   "text": "| ::Certificate No:: IN14929A",
+   "src": "pdf-wp-content-uploads-2020-09-disha-elektronics-9k-icl-pdf"
+  },
+  {
+   "text": "2.0 w/m.k thermal conductivity",
+   "src": "printed-circuit-boards"
+  },
+  {
+   "text": "4L, copper 2oz ,FR4,",
+   "src": "printed-circuit-boards"
+  },
+  {
+   "text": "solder mask color:yellow width/space 0.1mm,",
+   "src": "printed-circuit-boards"
+  },
+  {
+   "text": "Min via holes 0.25mm ,HASL, Type: LED Display",
+   "src": "printed-circuit-boards"
+  },
+  {
+   "text": "6L,FR4TG170, BGA 0.18mm,",
+   "src": "printed-circuit-boards"
+  },
+  {
+   "text": "Width/Space 0.07mm ,Min via holes 0.1mm ,",
+   "src": "printed-circuit-boards"
+  },
+  {
+   "text": "12L,FR4TG170, BGA 0.18mm,",
+   "src": "printed-circuit-boards"
+  },
+  {
+   "text": "6L,loz ,Fr4,width/space 0.2mm ,",
+   "src": "printed-circuit-boards"
+  },
+  {
+   "text": "Min via holes 0.3mm ,Carbon+ENIG,",
+   "src": "printed-circuit-boards"
+  },
+  {
+   "text": "101,FR4T6170,BGA 0.18mm ,",
+   "src": "printed-circuit-boards"
+  },
+  {
+   "text": "Width/Space 0.07mm, Min via holes 0.2mm,",
+   "src": "printed-circuit-boards"
+  },
+  {
+   "text": "PTFE PCB DK:3.5 Thickness:1.6mm",
+   "src": "printed-circuit-boards"
+  },
+  {
+   "text": "thickness:4.5mm ,",
+   "src": "printed-circuit-boards"
+  },
+  {
+   "text": "copper thickness:4oz, immersion gold 3us ,",
+   "src": "printed-circuit-boards"
+  },
+  {
+   "text": "Copper thickness of PTH Hole:>30UM",
+   "src": "printed-circuit-boards"
+  },
+  {
+   "text": "6L,FR4TG170, BGA 0.18mm, Width/Space 0.07mm ,Min via holes 0.1mm , IMMERSION GOLD Blind layers :L1-L2 Ll-L3 L5-L6",
+   "src": "printed-circuit-boards"
+  },
+  {
+   "text": "We can produce 2 layer PCBs in 72 hours and 4 layers in 1 week. This line can also support small volume orders that require fast delivery.",
+   "src": "rapid-prototyping"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "ISO 9001:2015",
+   "src": "online-quote"
+  },
+  {
+   "text": "| ISO 9001:2015",
+   "src": "pdf-wp-content-uploads-2020-09-disha-elektronics-9k-icl-pdf"
+  },
+  {
+   "text": "Products inspection is strictly conducted in compliance with internationally recognized workmanship standards(IPC-600G class II and IPC-60126 class II standard). POE ISO 9001 registered.",
+   "src": "printed-circuit-boards"
+  }
+ ]
+}

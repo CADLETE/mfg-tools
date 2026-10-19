@@ -1,0 +1,370 @@
+{
+ "supplier": {
+  "id": "hltronics",
+  "name": "Hltronics India Pvt Ltd",
+  "basis": "extracted",
+  "website": "https://hltronics.in",
+  "comment": null,
+  "sources": {
+   "2024-12-02": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0d4f6397e6b2fc87e1540fa2243ddfd7c0f63286c3ad1c619e7da5538039f72e",
+    "status": 200,
+    "textLines": 68,
+    "url": "https://hltronics.in/2024/12/02/"
+   },
+   "5-best-tips-when-buying-a-fishing-pole": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "95b99eeb194a44ada36081449d516b29a782d658213c629b97e42f252740fc4b",
+    "status": 200,
+    "textLines": 48,
+    "url": "https://hltronics.in/5-best-tips-when-buying-a-fishing-pole/"
+   },
+   "aboutus": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cf309dfce942718db648757336c33ca36061bf9b59b9f6fb469b6ca5657f7741",
+    "status": 200,
+    "textLines": 17,
+    "url": "https://hltronics.in/aboutus/"
+   },
+   "acclimate-tropical-fish-to-your-tank": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1e6027e01c6248fc38ac3fe7b51bdafb071f14b1e687b2fed9d0357cf843129b",
+    "status": 200,
+    "textLines": 44,
+    "url": "https://hltronics.in/acclimate-tropical-fish-to-your-tank/"
+   },
+   "adding-flare-to-your-soft-plastic-baits": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3f2d2f2dc4cc97b87c5b47da437c3cf72696f469c6659515e761d369db490d66",
+    "status": 200,
+    "textLines": 44,
+    "url": "https://hltronics.in/adding-flare-to-your-soft-plastic-baits/"
+   },
+   "blog": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "85e008d42f7827b38c5fce9cc11e31ce56bf3b35d3303ba34c0cd223daefc392",
+    "status": 200,
+    "textLines": 145,
+    "url": "https://hltronics.in/blog/"
+   },
+   "ceo": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "10b70537337a69cbe9de148228e67aef446ff66983d2a9fbca9ccf18401755be",
+    "status": 200,
+    "textLines": 16,
+    "url": "https://hltronics.in/ceo/"
+   },
+   "component-sourcing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8250db903ea099e62822d7ba581e32e1ebb1fc0a4edf586a0cc9f6c9b3ad7c6d",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://hltronics.in/component-sourcing/"
+   },
+   "conformal-coating": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "61ea5992950dc29bc09db23872f480917ff972274798716f36e9244e56762a54",
+    "status": 200,
+    "textLines": 14,
+    "url": "https://hltronics.in/conformal-coating/"
+   },
+   "contact-us": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "a05a0980c974397d96126ee6cc72fea479e7d75fa29fa9de298af08bfceef00b",
+    "status": 200,
+    "textLines": 173,
+    "url": "https://hltronics.in/contact-us/"
+   },
+   "design-review": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b9b4f78326aabfa55dcb0026d58cea73aac856fd121fc349bd210c26fe095e5d",
+    "status": 200,
+    "textLines": 21,
+    "url": "https://hltronics.in/design-review/"
+   },
+   "design-services": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "50fe665471d3b3a0d605d055869bb301130c621043ff11709b4ed13f7ba78f74",
+    "status": 200,
+    "textLines": 26,
+    "url": "https://hltronics.in/design-services/"
+   },
+   "different-aquariums-for-different-ideas": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "48cc962ef46452d9afb835c00ef1af65a755448007f01cc1c3845ba5335fc2c9",
+    "status": 200,
+    "textLines": 46,
+    "url": "https://hltronics.in/different-aquariums-for-different-ideas/"
+   },
+   "engineering-services": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9c14ad56d7b73f1388bf56856e729f0c8624aad75b68b9111357a8cb1e287ca0",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://hltronics.in/engineering-services/"
+   },
+   "guide-to-keeping-fresh-water-sword-tails": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1e1614e8ac0551b3586e56df11256420a2192560b24cd37be91d600166175977",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://hltronics.in/guide-to-keeping-fresh-water-sword-tails/"
+   },
+   "hello-world-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d7d56dd119107cb1bfeb986ea44278a869ea8167abe6f6dd1dabc22ff29e74d7",
+    "status": 200,
+    "textLines": 28,
+    "url": "https://hltronics.in/hello-world-2/"
+   },
+   "hello-world": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "75c884508e2d9e1144ef5211547c871aa99593da060690a50f7556b024c81335",
+    "status": 200,
+    "textLines": 29,
+    "url": "https://hltronics.in/hello-world/"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6b4c95b595e131e56b1bfbb151924234077434b7d9ec0d1c6769e319f94b4831",
+    "status": 200,
+    "textLines": 20,
+    "url": "https://hltronics.in/harness-building-assembly"
+   },
+   "infrastructure": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f895c14a42535dbcdd1699cdeead4e84f27733c23e267eded59292ca0d89d9ec",
+    "status": 200,
+    "textLines": 22,
+    "url": "https://hltronics.in/infrastructure/"
+   },
+   "lifespan-of-freshwater-aquarium-fishes": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "5f55d51c7315b3a5d57387411148074a1d62bd0fa9de17241aa5a3eef149dd9a",
+    "status": 200,
+    "textLines": 44,
+    "url": "https://hltronics.in/lifespan-of-freshwater-aquarium-fishes/"
+   },
+   "manufacturing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b1d98a1f8622b21470a34ad837133f56db8f5e40e738ea63ed185c2286daa853",
+    "status": 200,
+    "textLines": 42,
+    "url": "https://hltronics.in/manufacturing/"
+   },
+   "now-to-keep-your-fishing-tackle-best": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "6e88c816d875ffc6a19dac8582e5a490a00f5de0d8eef9bbb503096db1d4fb17",
+    "status": 200,
+    "textLines": 44,
+    "url": "https://hltronics.in/now-to-keep-your-fishing-tackle-best/"
+   },
+   "pcb-assembling": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3f0ffe12b00665efb589d288be32bef31e1e3825cb0c2edaa001f9b030dcd171",
+    "status": 200,
+    "textLines": 15,
+    "url": "https://hltronics.in/pcb-assembling/"
+   },
+   "pcb-manufacturing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ef7e808853562f03f322e8c8ff9ecea31bebb86bc813f16f89db458d301e3130",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://hltronics.in/pcb-manufacturing/"
+   },
+   "services": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e009d44a44b03e4fd1657089af543c815fec4f56f884474e2a10705a5120cecc",
+    "status": 200,
+    "textLines": 18,
+    "url": "https://hltronics.in/services/"
+   },
+   "services1": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a0818b9bb366a1980a7833137482f75f9ae76e8cedc7aaad7517f58233041927",
+    "status": 200,
+    "textLines": 21,
+    "url": "https://hltronics.in/services1/"
+   },
+   "testing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "39b1fd9a2ea72b568f3ab2ebb951a8ee15913c34e899d17d5bc65282e39e6fcb",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://hltronics.in/testing/"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "Flex PCB assembly"
+  ],
+  "ASM-026": "fuji aimex pick & place machine",
+  "ASM-032": [
+   "Conformal coating",
+   "MCU programming / firmware flashing",
+   "Box build / enclosure and cable harness integration"
+  ],
+  "ASM-035": [
+   "Cable and wire harness assembly"
+  ],
+  "CO-021": [
+   "REACH compliant"
+  ],
+  "FAB-005": [
+   "Polyimide flex PCB",
+   "Rigid-flex PCB"
+  ],
+  "QA-002": [
+   "Automated optical inspection (AOI)",
+   "Functional test (FCT)"
+  ],
+  "SRC-001": [
+   "Turnkey (you buy all components)"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "aboutus",
+     "quote": "Integrated Electronics Manufacturing"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "infrastructure",
+     "quote": "SMT Line - printer, AOI, reflow"
+    },
+    {
+     "src": "manufacturing",
+     "quote": "• Flex PCB Assembly"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-026": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "infrastructure",
+     "quote": "⦁ Fuji Aimex Pick & Place Machine"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "conformal-coating",
+     "quote": "Conformal Coating – HLtronics"
+    },
+    {
+     "src": "manufacturing",
+     "quote": "• IC Programming"
+    },
+    {
+     "src": "manufacturing",
+     "quote": "• Box Build Assembly"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-035": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "manufacturing",
+     "quote": "• Cable & Wire harness Assembly"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "ceo",
+     "quote": "high-quality, innovative PCB solutions that empower our clients to reach new heights."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "manufacturing",
+     "quote": "• Flexible PCB"
+    },
+    {
+     "src": "manufacturing",
+     "quote": "• Rigid Flex PCB"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "infrastructure",
+     "quote": "⦁ TRI Automated Optical Inspection"
+    },
+    {
+     "src": "design-services",
+     "quote": "• Functional Testing"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "or a partner to transform your concept into a fully realized turnkey project, we have the expertise to deliver."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

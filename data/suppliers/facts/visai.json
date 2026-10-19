@@ -1,0 +1,833 @@
+{
+ "rows": [
+  {
+   "label": "Phase",
+   "value": "Single Phase",
+   "src": "control-panel-html",
+   "line": "ROW: Phase | Single Phase"
+  },
+  {
+   "label": "Motor Power",
+   "value": "1 HP",
+   "src": "control-panel-html",
+   "line": "ROW: Motor Power | 1 HP"
+  },
+  {
+   "label": "Rated Voltage",
+   "value": "220/240 V",
+   "src": "control-panel-html",
+   "line": "ROW: Rated Voltage | 220/240 V"
+  },
+  {
+   "label": "Automation Grade",
+   "value": "Manual",
+   "src": "control-panel-html",
+   "line": "ROW: Automation Grade | Manual"
+  },
+  {
+   "label": "Material",
+   "value": "MS",
+   "src": "control-panel-html",
+   "line": "ROW: Material | MS"
+  },
+  {
+   "label": "Usage/Application",
+   "value": "Industrial",
+   "src": "control-panel-html",
+   "line": "ROW: Usage/Application | Industrial"
+  },
+  {
+   "label": "Rated Voltage",
+   "value": "440 V",
+   "src": "control-panel-html",
+   "line": "ROW: Rated Voltage | 440 V"
+  },
+  {
+   "label": "Phase",
+   "value": "Three Phase",
+   "src": "control-panel-html",
+   "line": "ROW: Phase | Three Phase"
+  },
+  {
+   "label": "Brand",
+   "value": "Visai Technology",
+   "src": "control-panel-html",
+   "line": "ROW: Brand | Visai Technology"
+  },
+  {
+   "label": "Country of Origin",
+   "value": "Made in India",
+   "src": "control-panel-html",
+   "line": "ROW: Country of Origin | Made in India"
+  },
+  {
+   "label": "Phase",
+   "value": "Both single and three phase",
+   "src": "control-panel-html",
+   "line": "ROW: Phase | Both single and three phase"
+  },
+  {
+   "label": "Brand",
+   "value": "Siemens",
+   "src": "control-panel-html",
+   "line": "ROW: Brand | Siemens"
+  },
+  {
+   "label": "Voltage",
+   "value": "240/ 230 v",
+   "src": "control-panel-html",
+   "line": "ROW: Voltage | 240/ 230 v"
+  },
+  {
+   "label": "Current",
+   "value": "30 A",
+   "src": "control-panel-html",
+   "line": "ROW: Current | 30 A"
+  },
+  {
+   "label": "Frequency",
+   "value": "50 Hz",
+   "src": "motor-starter-html",
+   "line": "ROW: Frequency | 50 Hz"
+  },
+  {
+   "label": "Motor Power",
+   "value": "3 HP",
+   "src": "motor-starter-html",
+   "line": "ROW: Motor Power | 3 HP"
+  },
+  {
+   "label": "Rated Voltage",
+   "value": "415 V",
+   "src": "motor-starter-html",
+   "line": "ROW: Rated Voltage | 415 V"
+  },
+  {
+   "label": "Packaging",
+   "value": "Carton Box",
+   "src": "motor-starter-html",
+   "line": "ROW: Packaging | Carton Box"
+  },
+  {
+   "label": "Power",
+   "value": "1.5 HP",
+   "src": "motor-starter-html",
+   "line": "ROW: Power | 1.5 HP"
+  },
+  {
+   "label": "Current",
+   "value": "40 A",
+   "src": "motor-starter-html",
+   "line": "ROW: Current | 40 A"
+  },
+  {
+   "label": "Voltage",
+   "value": "240 V",
+   "src": "motor-starter-html",
+   "line": "ROW: Voltage | 240 V"
+  },
+  {
+   "label": "Application",
+   "value": "For Industrial Use",
+   "src": "motor-starter-html",
+   "line": "ROW: Application | For Industrial Use"
+  },
+  {
+   "label": "Phase",
+   "value": "1 Phase",
+   "src": "motor-starter-html",
+   "line": "ROW: Phase | 1 Phase"
+  },
+  {
+   "label": "Range",
+   "value": "0-100 Ft",
+   "src": "our-product-html",
+   "line": "ROW: Range | 0-100 Ft"
+  },
+  {
+   "label": "Model Name/Number",
+   "value": "VSTWL01",
+   "src": "our-product-html",
+   "line": "ROW: Model Name/Number | VSTWL01"
+  },
+  {
+   "label": "Size",
+   "value": "150mm*90mm*55mm",
+   "src": "our-product-html",
+   "line": "ROW: Size | 150mm*90mm*55mm"
+  },
+  {
+   "label": "Color",
+   "value": "Blue and White",
+   "src": "our-product-html",
+   "line": "ROW: Color | Blue and White"
+  },
+  {
+   "label": "Warranty",
+   "value": "1 Year",
+   "src": "our-product-html",
+   "line": "ROW: Warranty | 1 Year"
+  },
+  {
+   "label": "Case Material",
+   "value": "Plastic",
+   "src": "our-product-html",
+   "line": "ROW: Case Material | Plastic"
+  },
+  {
+   "label": "Case Color",
+   "value": "Grey/ White",
+   "src": "our-product-html",
+   "line": "ROW: Case Color | Grey/ White"
+  },
+  {
+   "label": "Measuring Range",
+   "value": "10ft",
+   "src": "our-product-html",
+   "line": "ROW: Measuring Range | 10ft"
+  },
+  {
+   "label": "Supply Voltage Max Current",
+   "value": ": 210-240VAC, 50Hz : 10 Amp, 30 Amp",
+   "src": "our-product-html",
+   "line": "ROW: Supply Voltage Max Current | : 210-240VAC, 50Hz : 10 Amp, 30 Amp"
+  },
+  {
+   "label": "Material",
+   "value": "Plastic",
+   "src": "our-product-html",
+   "line": "ROW: Material | Plastic"
+  },
+  {
+   "label": "Mounting Options",
+   "value": "Top Mount",
+   "src": "our-product-html",
+   "line": "ROW: Mounting Options | Top Mount"
+  },
+  {
+   "label": "Media Type",
+   "value": "Liquid",
+   "src": "our-product-html",
+   "line": "ROW: Media Type | Liquid"
+  },
+  {
+   "label": "Temperature",
+   "value": "60-90 Degree C",
+   "src": "our-product-html",
+   "line": "ROW: Temperature | 60-90 Degree C"
+  },
+  {
+   "label": "Error Rate",
+   "value": "10%",
+   "src": "our-product-html",
+   "line": "ROW: Error Rate | 10%"
+  },
+  {
+   "label": "Probe Length",
+   "value": "1000 mm",
+   "src": "our-product-html",
+   "line": "ROW: Probe Length | 1000 mm"
+  },
+  {
+   "label": "Display Type",
+   "value": "Digital",
+   "src": "our-product-html",
+   "line": "ROW: Display Type | Digital"
+  },
+  {
+   "label": "Rated Voltage",
+   "value": "230 V",
+   "src": "our-product-html",
+   "line": "ROW: Rated Voltage | 230 V"
+  },
+  {
+   "label": "Mounting Type",
+   "value": "Wall Mounting Timer",
+   "src": "our-product-html",
+   "line": "ROW: Mounting Type | Wall Mounting Timer"
+  },
+  {
+   "label": "Automation Grade",
+   "value": "Automatic",
+   "src": "our-product-html",
+   "line": "ROW: Automation Grade | Automatic"
+  },
+  {
+   "label": "Current",
+   "value": "30 Amps",
+   "src": "our-product-html",
+   "line": "ROW: Current | 30 Amps"
+  },
+  {
+   "label": "Connectivity",
+   "value": "Wired",
+   "src": "our-product-html",
+   "line": "ROW: Connectivity | Wired"
+  },
+  {
+   "label": "Brand",
+   "value": "eSSL",
+   "src": "our-product-html",
+   "line": "ROW: Brand | eSSL"
+  },
+  {
+   "label": "Frequency Mode",
+   "value": "Broad-Spectrum Frequency-Hopping",
+   "src": "our-product-html",
+   "line": "ROW: Frequency Mode | Broad-Spectrum Frequency-Hopping"
+  },
+  {
+   "label": "Type Of System",
+   "value": "RFID Access Control",
+   "src": "our-product-html",
+   "line": "ROW: Type Of System | RFID Access Control"
+  },
+  {
+   "label": "Display Type",
+   "value": "LCD, Touch Screen",
+   "src": "our-product-html",
+   "line": "ROW: Display Type | LCD, Touch Screen"
+  },
+  {
+   "label": "Installation Type",
+   "value": "Wall Mounted",
+   "src": "our-product-html",
+   "line": "ROW: Installation Type | Wall Mounted"
+  },
+  {
+   "label": "Usage/Application",
+   "value": "Agriculture",
+   "src": "our-product-html",
+   "line": "ROW: Usage/Application | Agriculture"
+  },
+  {
+   "label": "Motor Power",
+   "value": "5 HP",
+   "src": "our-product-html",
+   "line": "ROW: Motor Power | 5 HP"
+  },
+  {
+   "label": "Type",
+   "value": "Digital",
+   "src": "our-product-html",
+   "line": "ROW: Type | Digital"
+  },
+  {
+   "label": "Voltage",
+   "value": "90-270 V",
+   "src": "our-product-html",
+   "line": "ROW: Voltage | 90-270 V"
+  },
+  {
+   "label": "Frequency",
+   "value": "50 - 60 Hz",
+   "src": "our-product-html",
+   "line": "ROW: Frequency | 50 - 60 Hz"
+  },
+  {
+   "label": "Operating Ambient Temp",
+   "value": "0 - 55 degree",
+   "src": "our-product-html",
+   "line": "ROW: Operating Ambient Temp | 0 - 55 degree"
+  },
+  {
+   "label": "Pack Type",
+   "value": "Box",
+   "src": "our-product-html",
+   "line": "ROW: Pack Type | Box"
+  },
+  {
+   "label": "Enclosure Material",
+   "value": "Plastic",
+   "src": "our-product-html",
+   "line": "ROW: Enclosure Material | Plastic"
+  },
+  {
+   "label": "Weight",
+   "value": "2 Kg",
+   "src": "our-product-html",
+   "line": "ROW: Weight | 2 Kg"
+  },
+  {
+   "label": "Mounting Type",
+   "value": "Flush Mounting",
+   "src": "our-product-html",
+   "line": "ROW: Mounting Type | Flush Mounting"
+  },
+  {
+   "label": "Power Source",
+   "value": "Corded Electric",
+   "src": "our-product-html",
+   "line": "ROW: Power Source | Corded Electric"
+  },
+  {
+   "label": "Display Type",
+   "value": "LCD",
+   "src": "our-product-html",
+   "line": "ROW: Display Type | LCD"
+  },
+  {
+   "label": "Voltage",
+   "value": "110-120 V",
+   "src": "our-product-html",
+   "line": "ROW: Voltage | 110-120 V"
+  },
+  {
+   "label": "Contact Rating",
+   "value": "30 A Heavy Duty Relay at 230 V AC for Outputs",
+   "src": "our-product-html",
+   "line": "ROW: Contact Rating | 30 A Heavy Duty Relay at 230 V AC for Outputs"
+  },
+  {
+   "label": "Website",
+   "value": "License Status | Features | Action",
+   "src": "our-product-html",
+   "line": "ROW: Website | License Status | Features | Action"
+  },
+  {
+   "label": "Supply",
+   "value": "210-240VAC, 50Hz",
+   "src": "our-product-html",
+   "line": "Supply : 210-240VAC, 50Hz"
+  },
+  {
+   "label": "Type of PCB",
+   "value": "Double Sided PCB",
+   "src": "pcb-board-html",
+   "line": "ROW: Type of PCB | Double Sided PCB"
+  },
+  {
+   "label": "Type of Service Provider",
+   "value": "Designing Firm",
+   "src": "pcb-board-html",
+   "line": "ROW: Type of Service Provider | Designing Firm"
+  },
+  {
+   "label": "Type of Service Contract",
+   "value": "Project Based",
+   "src": "pcb-board-html",
+   "line": "ROW: Type of Service Contract | Project Based"
+  },
+  {
+   "label": "Type Of Technology",
+   "value": "Altium",
+   "src": "pcb-board-html",
+   "line": "ROW: Type Of Technology | Altium"
+  },
+  {
+   "label": "Design",
+   "value": "PCB Design",
+   "src": "pcb-board-html",
+   "line": "ROW: Design | PCB Design"
+  },
+  {
+   "label": "Development And Testing",
+   "value": "10-15 Days",
+   "src": "pcb-board-html",
+   "line": "ROW: Development And Testing | 10-15 Days"
+  },
+  {
+   "label": "Model/Type",
+   "value": "SMD and Through Hole",
+   "src": "pcb-board-html",
+   "line": "ROW: Model/Type | SMD and Through Hole"
+  },
+  {
+   "label": "Mode Of Service",
+   "value": "Manual/Automatic",
+   "src": "pcb-board-html",
+   "line": "ROW: Mode Of Service | Manual/Automatic"
+  },
+  {
+   "label": "Service Type",
+   "value": "Assembly",
+   "src": "pcb-board-html",
+   "line": "ROW: Service Type | Assembly"
+  },
+  {
+   "label": "Machines",
+   "value": "SMT Line, Through Hole Line, Box Build Line",
+   "src": "pcb-board-html",
+   "line": "ROW: Machines | SMT Line, Through Hole Line, Box Build Line"
+  },
+  {
+   "label": "Model Name/Number",
+   "value": "VISAIHS01",
+   "src": "pcb-board-html",
+   "line": "ROW: Model Name/Number | VISAIHS01"
+  },
+  {
+   "label": "Brand",
+   "value": "VISAI",
+   "src": "pcb-board-html",
+   "line": "ROW: Brand | VISAI"
+  },
+  {
+   "label": "Capacity",
+   "value": "10 A",
+   "src": "pcb-board-html",
+   "line": "ROW: Capacity | 10 A"
+  },
+  {
+   "label": "Mounting",
+   "value": "Fitting Holes",
+   "src": "pcb-board-html",
+   "line": "ROW: Mounting | Fitting Holes"
+  },
+  {
+   "label": "Service Location",
+   "value": "Coimbatore",
+   "src": "pcb-board-html",
+   "line": "ROW: Service Location | Coimbatore"
+  },
+  {
+   "label": "Type Of PCB",
+   "value": "Multi Layer PCB",
+   "src": "pcb-board-html",
+   "line": "ROW: Type Of PCB | Multi Layer PCB"
+  },
+  {
+   "label": "PCB",
+   "value": "Single Sided PCB, Double Sided PCB and Multi Layer PCB",
+   "src": "pcb-board-html",
+   "line": "ROW: PCB | Single Sided PCB, Double Sided PCB and Multi Layer PCB"
+  },
+  {
+   "label": "Standard Prototype",
+   "value": "3 days",
+   "src": "pcb-board-html",
+   "line": "Standard Prototype: 3 days"
+  },
+  {
+   "label": "Standard Production",
+   "value": "7 days",
+   "src": "pcb-board-html",
+   "line": "Standard Production: 7 days"
+  },
+  {
+   "label": "Coil Voltage",
+   "value": "24 V DC",
+   "src": "pcb-board-html",
+   "line": "ROW: Coil Voltage | 24 V DC"
+  },
+  {
+   "label": "Usage/Application",
+   "value": "For Industrial Use",
+   "src": "pcb-board-html",
+   "line": "ROW: Usage/Application | For Industrial Use"
+  },
+  {
+   "label": "Brand",
+   "value": "Shavison",
+   "src": "pcb-board-html",
+   "line": "ROW: Brand | Shavison"
+  },
+  {
+   "label": "Packaging Type",
+   "value": "Box",
+   "src": "pcb-board-html",
+   "line": "ROW: Packaging Type | Box"
+  },
+  {
+   "label": "Pin Type",
+   "value": "Wire",
+   "src": "pcb-board-html",
+   "line": "ROW: Pin Type | Wire"
+  },
+  {
+   "label": "Output Voltage",
+   "value": "30 V DC",
+   "src": "pcb-board-html",
+   "line": "ROW: Output Voltage | 30 V DC"
+  },
+  {
+   "label": "Color",
+   "value": "Green",
+   "src": "pcb-board-html",
+   "line": "ROW: Color | Green"
+  },
+  {
+   "label": "PCB Type",
+   "value": "Double Sided PCB",
+   "src": "pcb-board-html",
+   "line": "ROW: PCB Type | Double Sided PCB"
+  },
+  {
+   "label": "Surface Treatment",
+   "value": "Tin Plating",
+   "src": "pcb-board-html",
+   "line": "ROW: Surface Treatment | Tin Plating"
+  },
+  {
+   "label": "Power",
+   "value": "5 V",
+   "src": "pcb-board-html",
+   "line": "ROW: Power | 5 V"
+  },
+  {
+   "label": "Usage/Application",
+   "value": "Automation",
+   "src": "pcb-board-html",
+   "line": "ROW: Usage/Application | Automation"
+  },
+  {
+   "label": "Operation Mode",
+   "value": "Battery Operated",
+   "src": "pcb-board-html",
+   "line": "ROW: Operation Mode | Battery Operated"
+  },
+  {
+   "label": "Battery Power",
+   "value": "5 V DC",
+   "src": "pcb-board-html",
+   "line": "ROW: Battery Power | 5 V DC"
+  },
+  {
+   "label": "Dimensions",
+   "value": "21 mm x 20 mm",
+   "src": "pcb-board-html",
+   "line": "ROW: Dimensions | 21 mm x 20 mm"
+  },
+  {
+   "label": "Input Voltage",
+   "value": "5-24 V",
+   "src": "pcb-board-html",
+   "line": "ROW: Input Voltage | 5-24 V"
+  },
+  {
+   "label": "Ram",
+   "value": "256 MB",
+   "src": "pcb-board-html",
+   "line": "ROW: Ram | 256 MB"
+  },
+  {
+   "label": "Flash Memory",
+   "value": "64 MB",
+   "src": "pcb-board-html",
+   "line": "ROW: Flash Memory | 64 MB"
+  },
+  {
+   "label": "Product Type",
+   "value": "Controller Module",
+   "src": "pcb-board-html",
+   "line": "ROW: Product Type | Controller Module"
+  },
+  {
+   "label": "Input Value",
+   "value": "+10 ~ 30 VDC (1 kV Isolated )",
+   "src": "pcb-board-html",
+   "line": "ROW: Input Value | +10 ~ 30 VDC (1 kV Isolated )"
+  },
+  {
+   "label": "Type",
+   "value": "Manual",
+   "src": "pcb-board-html",
+   "line": "ROW: Type | Manual"
+  },
+  {
+   "label": "Board Type",
+   "value": "Single layered",
+   "src": "pcb-board-html",
+   "line": "ROW: Board Type | Single layered"
+  },
+  {
+   "label": "Thickness",
+   "value": "2.00 mm",
+   "src": "pcb-board-html",
+   "line": "ROW: Thickness | 2.00 mm"
+  },
+  {
+   "label": "Usage/Application",
+   "value": "Electronics",
+   "src": "pcb-board-html",
+   "line": "ROW: Usage/Application | Electronics"
+  },
+  {
+   "label": "Output Voltage",
+   "value": "220 V",
+   "src": "pcb-board-html",
+   "line": "ROW: Output Voltage | 220 V"
+  },
+  {
+   "label": "Frequency (Hertz)",
+   "value": "50 Hz",
+   "src": "pcb-board-html",
+   "line": "ROW: Frequency (Hertz) | 50 Hz"
+  },
+  {
+   "label": "Material",
+   "value": "Copper",
+   "src": "pcb-board-html",
+   "line": "ROW: Material | Copper"
+  },
+  {
+   "label": "Current Type",
+   "value": "AC",
+   "src": "pcb-board-html",
+   "line": "ROW: Current Type | AC"
+  },
+  {
+   "label": "Shape",
+   "value": "Rectangular",
+   "src": "pcb-board-html",
+   "line": "ROW: Shape | Rectangular"
+  },
+  {
+   "label": "Relay Type",
+   "value": "OMRON",
+   "src": "relay-board-html",
+   "line": "ROW: Relay Type | OMRON"
+  },
+  {
+   "label": "Current Output",
+   "value": "5 A, 10 A",
+   "src": "relay-board-html",
+   "line": "ROW: Current Output | 5 A, 10 A"
+  },
+  {
+   "label": "Channels",
+   "value": "2 Channel, 4 Channel, 6 Channel, 8 Channel",
+   "src": "relay-board-html",
+   "line": "ROW: Channels | 2 Channel, 4 Channel, 6 Channel, 8 Channel"
+  },
+  {
+   "label": "Pin Type",
+   "value": "6 and 8 Pin",
+   "src": "relay-board-html",
+   "line": "ROW: Pin Type | 6 and 8 Pin"
+  },
+  {
+   "label": "Relay Current",
+   "value": "5 A, 7 A, 10 A",
+   "src": "relay-board-html",
+   "line": "ROW: Relay Current | 5 A, 7 A, 10 A"
+  },
+  {
+   "label": "Relay Operating Voltage",
+   "value": "5V, 12V, 24V",
+   "src": "relay-board-html",
+   "line": "Relay Operating Voltage: 5V, 12V, 24V"
+  },
+  {
+   "label": "Current",
+   "value": "10 A",
+   "src": "relay-board-html",
+   "line": "ROW: Current | 10 A"
+  },
+  {
+   "label": "Number Of Poles",
+   "value": "5",
+   "src": "relay-board-html",
+   "line": "ROW: Number Of Poles | 5"
+  },
+  {
+   "label": "Size",
+   "value": "21 mm x 31 mm",
+   "src": "relay-board-html",
+   "line": "ROW: Size | 21 mm x 31 mm"
+  },
+  {
+   "label": "Power Source",
+   "value": "DC",
+   "src": "relay-board-html",
+   "line": "ROW: Power Source | DC"
+  },
+  {
+   "label": "Shape",
+   "value": "Square",
+   "src": "relay-board-html",
+   "line": "ROW: Shape | Square"
+  },
+  {
+   "label": "Color",
+   "value": "Blue",
+   "src": "relay-board-html",
+   "line": "ROW: Color | Blue"
+  },
+  {
+   "label": "Mounting Type",
+   "value": "Fiting Holes",
+   "src": "relay-board-html",
+   "line": "ROW: Mounting Type | Fiting Holes"
+  },
+  {
+   "label": "Coil Power Consumption",
+   "value": "150 Ohms",
+   "src": "relay-board-html",
+   "line": "ROW: Coil Power Consumption | 150 Ohms"
+  },
+  {
+   "label": "Dimensions",
+   "value": "21 mm x 30 mm",
+   "src": "relay-board-html",
+   "line": "ROW: Dimensions | 21 mm x 30 mm"
+  },
+  {
+   "label": "No Of Channel",
+   "value": "1",
+   "src": "relay-board-html",
+   "line": "ROW: No Of Channel | 1"
+  },
+  {
+   "label": "Operating Temp",
+   "value": "80 to 110 Degree",
+   "src": "relay-board-html",
+   "line": "ROW: Operating Temp | 80 to 110 Degree"
+  },
+  {
+   "label": "Mounting Support",
+   "value": "Provided",
+   "src": "relay-board-html",
+   "line": "ROW: Mounting Support | Provided"
+  },
+  {
+   "label": "Compact in SizeEase to UseSize",
+   "value": "21mm x 30mm",
+   "src": "relay-board-html",
+   "line": "Compact in SizeEase to UseSize: 21mm x 30mm"
+  },
+  {
+   "label": "Brand",
+   "value": "Omron",
+   "src": "relay-board-html",
+   "line": "ROW: Brand | Omron"
+  },
+  {
+   "label": "Operating Temp",
+   "value": "0 to 60 degree C",
+   "src": "relay-board-html",
+   "line": "ROW: Operating Temp | 0 to 60 degree C"
+  }
+ ],
+ "statements": [
+  {
+   "text": "1. Operating voltage: 220-250VAC / 50 Hz.",
+   "src": "our-product-html"
+  },
+  {
+   "text": "> Size: 250 x 150x 100 mm",
+   "src": "our-product-html"
+  },
+  {
+   "text": "Customized Supply Voltage.Customized Output Voltage.More Sensitive IR Operation.Easy to UseSmall Size.Size : 70mm x 33mm",
+   "src": "pcb-board-html"
+  },
+  {
+   "text": "30A Relay Module",
+   "src": "pcb-board-html"
+  },
+  {
+   "text": "We are engaged in offering 30A Relay Module to our clients. Our range of all products is widely appreciated by our clients.",
+   "src": "pcb-board-html"
+  },
+  {
+   "text": "DC or AC signal, control, you can control the 220V AC load;",
+   "src": "relay-board-html"
+  },
+  {
+   "text": "DESCRIPTION:5V or 12V Operating VoltageLED Indication",
+   "src": "relay-board-html"
+  }
+ ],
+ "equipment": []
+}

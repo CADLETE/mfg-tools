@@ -1,0 +1,763 @@
+{
+ "supplier": {
+  "id": "metro-electronics",
+  "name": "Metro Electronics",
+  "basis": "extracted",
+  "website": "https://bestpcbonline.com",
+  "comment": null,
+  "sources": {
+   "aluminium-pcb-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c8a7af7643c5cd5004a838b6f7ba9fa344efe29a84ff9667a2a5fee9f8130da1",
+    "status": 200,
+    "textLines": 206,
+    "url": "https://www.bestpcbonline.com/aluminium-pcb.html"
+   },
+   "bare-pcb-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1904bb943020925d09967652b7d2ba3d55a716860c0913abb8aee464014f3ca0",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://www.bestpcbonline.com/bare-pcb.html"
+   },
+   "blank-pcb-manufacturer-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0b5c22705fb14c55fc707919046f0a87b1da8edabace013c21aa2d1e0d90ee70",
+    "status": 200,
+    "textLines": 126,
+    "url": "https://www.bestpcbonline.com/blank-pcb-manufacturer.html"
+   },
+   "circuit-board-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3725133996168f280a0291f48120cbc11eff7303ba9144e8a8a336476d12e951",
+    "status": 200,
+    "textLines": 311,
+    "url": "https://www.bestpcbonline.com/circuit-board.html"
+   },
+   "circuit-board-manufacturer-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "46dad6f0143ef6261f4d91f89642f9886bf5dbdbc5a3ee53338cf86985e9ec26",
+    "status": 200,
+    "textLines": 147,
+    "url": "https://www.bestpcbonline.com/circuit-board-manufacturer.html"
+   },
+   "custom-fr4-bare-pcb-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c52d39406bebbb06c90ce754e60512cd9a4209d405d5e6e9d3e2e580ba7daf90",
+    "status": 200,
+    "textLines": 183,
+    "url": "https://www.bestpcbonline.com/custom-fr4-bare-pcb.html"
+   },
+   "d-s-pcb-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1f07f0dfaa4531463768647fbe944f5596374f97f010746945230660ae20d25b",
+    "status": 200,
+    "textLines": 368,
+    "url": "https://www.bestpcbonline.com/d-s-pcb.html"
+   },
+   "double-side-pcb-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cc605405a6261f4016cb0525b2d0e940cc531ca68d23f960fe874db09010d346",
+    "status": 200,
+    "textLines": 199,
+    "url": "https://www.bestpcbonline.com/double-side-pcb.html"
+   },
+   "double-side-pcb-supplier-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "18e3e9c748a8ca7cf6ed5d9587e6f35a4ff39e193b9787bf79423662df85fdc2",
+    "status": 200,
+    "textLines": 144,
+    "url": "https://www.bestpcbonline.com/double-side-pcb-supplier.html"
+   },
+   "double-side-pcbs-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a710eb328f996f5b1b7fbee44431046659f1d1b65a83e1aa4cc7bb020c20b825",
+    "status": 200,
+    "textLines": 116,
+    "url": "https://www.bestpcbonline.com/double-side-pcbs.html"
+   },
+   "double-side-printed-circuit-board-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c27d59b93b7895e8821f8d99735b310a6f44fb9a7f02ed95ea01bcdb046f456e",
+    "status": 200,
+    "textLines": 203,
+    "url": "https://www.bestpcbonline.com/double-side-printed-circuit-board.html"
+   },
+   "double-side-pth-pcb-boards-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d16a4ebd925f9eb88ff832d667589bc5d234488cc94e4b4a6f9010f831264ece",
+    "status": 200,
+    "textLines": 28,
+    "url": "https://www.bestpcbonline.com/double-side-pth-pcb-boards.html"
+   },
+   "double-side-pth-pcb-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "21a1de6ec3ea330f09613e92e6288cebca780d19c1ae2ed84af0355369f1fbb6",
+    "status": 200,
+    "textLines": 27,
+    "url": "https://www.bestpcbonline.com/double-side-pth-pcb.html"
+   },
+   "double-sided-pth-pcb-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2b02ef50899ef3301ea7a0bea3c06f2a1b2f96d3bbb80063a6017a37adab1f0d",
+    "status": 200,
+    "textLines": 125,
+    "url": "https://www.bestpcbonline.com/double-sided-pth-pcb.html"
+   },
+   "enquiry-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7d928a663f0b0834912f29b7d466df081aeca8d42ec2c739a1a6e9d404c1b1b5",
+    "status": 200,
+    "textLines": 6,
+    "url": "https://www.bestpcbonline.com/enquiry.html"
+   },
+   "franchisee-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "a0f715600c5826515c3aeb103707b8cf33035a83afb9f94dca265c6cac3328a8",
+    "status": 200,
+    "textLines": 6,
+    "url": "https://www.bestpcbonline.com/franchisee.html"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4ed408b42f9f58dd38933bd3263ee59c65d473c572e7dffd2ef86d8b470b4aec",
+    "status": 200,
+    "textLines": 95,
+    "url": "https://www.bestpcbonline.com/pcb-manufacturing-service.html"
+   },
+   "jobs-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0a1283f0e26cd1eedd19a7e810a8ba98f6405c4ed2026f6377a3bd60781814f7",
+    "status": 200,
+    "textLines": 23,
+    "url": "https://www.bestpcbonline.com/jobs.html"
+   },
+   "led-pcb-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "50c1fdc8af1c891b9fa8310c5ee638d5fe52fb2b2aa24a0f858a265905d6d618",
+    "status": 200,
+    "textLines": 81,
+    "url": "https://www.bestpcbonline.com/led-pcb.html"
+   },
+   "mc-pc-board-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "01c2ffa9f6618ecc7604ee3b2b40fb42f6e122b7c0c1e0abe925c7c27404cb05",
+    "status": 200,
+    "textLines": 111,
+    "url": "https://www.bestpcbonline.com/mc-pc-board.html"
+   },
+   "mc-pcb-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "59bce7a7a514d0e2885eecafe368ec1dcb861716314e6f4e03b3a8d1e15589a6",
+    "status": 200,
+    "textLines": 63,
+    "url": "https://www.bestpcbonline.com/mc-pcb.html"
+   },
+   "metal-clad-pcbs-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3cd149e46a9285dd5150f90a67ea3596b81df5feb760be7f39d8232ce40700b9",
+    "status": 200,
+    "textLines": 66,
+    "url": "https://www.bestpcbonline.com/metal-clad-pcbs.html"
+   },
+   "metal-core-pcb-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "da54f0725513fc90249205e492faf68be9df13b8f55c4c8fa72fff4fc2034701",
+    "status": 200,
+    "textLines": 208,
+    "url": "https://www.bestpcbonline.com/metal-core-pcb.html"
+   },
+   "metal-core-pcbs-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d9dfa8666355b1866c41d532b1da294b1658c497c48015ceafb18815b487a9b7",
+    "status": 200,
+    "textLines": 184,
+    "url": "https://www.bestpcbonline.com/metal-core-pcbs.html"
+   },
+   "metal-core-printed-circuit-boards-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "71a00a8792ceaecb524ee6cac28a62f9ebd863b82e04fc088f0eca82ab784837",
+    "status": 200,
+    "textLines": 242,
+    "url": "https://www.bestpcbonline.com/metal-core-printed-circuit-boards.html"
+   },
+   "metal-ss-printed-circuit-boards-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f99f1e0245e7fca73f6309733e14dbd8c9f5a3ba417dca7b7dde3f5766c8cd59",
+    "status": 200,
+    "textLines": 165,
+    "url": "https://www.bestpcbonline.com/metal-ss-printed-circuit-boards.html"
+   },
+   "new-item-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ac92f81dfffdcb63098503fec6073be2616bc9181db10bd745de57bfa71aadbd",
+    "status": 200,
+    "textLines": 110,
+    "url": "https://www.bestpcbonline.com/new-item.html"
+   },
+   "pcb-circuit-board-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "96626c27779d8f746410b3e5b7bae73b62dd71a97b09cd30bb3db8a69bbfd694",
+    "status": 200,
+    "textLines": 74,
+    "url": "https://www.bestpcbonline.com/pcb-circuit-board.html"
+   },
+   "pcb-circuit-board-manufacturer-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "deb70909aa2adfc2e6afeb153210bdc9509735a34f4a212dcc9d2abff0f230d5",
+    "status": 200,
+    "textLines": 66,
+    "url": "https://www.bestpcbonline.com/pcb-circuit-board-manufacturer.html"
+   },
+   "pcb-circuit-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "99d57b53a77d472b13acd109f4bedeebbbeb384c9ce3ff034067148f297e127e",
+    "status": 200,
+    "textLines": 95,
+    "url": "https://www.bestpcbonline.com/pcb-circuit.html"
+   },
+   "pcb-design-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9d426a92fbeae44aa962f52379df68ab8c8aeb2e57b32aa7631df0fa1ec09486",
+    "status": 200,
+    "textLines": 54,
+    "url": "https://www.bestpcbonline.com/pcb-design.html"
+   },
+   "pcb-manufacturer-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "df76740f0e105095b3457ef737998d0a69cd32744801dc6d8fd684dac288a6af",
+    "status": 200,
+    "textLines": 142,
+    "url": "https://www.bestpcbonline.com/pcb-manufacturer.html"
+   },
+   "pcb-supplier-near-me-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "df6075db8ef24e15f7a8772ac64de92b646c9e52a6d2cf382db4fe4661782990",
+    "status": 200,
+    "textLines": 127,
+    "url": "https://www.bestpcbonline.com/pcb-supplier-near-me.html"
+   },
+   "photos-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "99bf85f420293955f830ffea8334731577a15ac77231fb52bac6d5f1512c43e6",
+    "status": 200,
+    "textLines": 2725,
+    "url": "https://www.bestpcbonline.com/photos.html"
+   },
+   "printed-circuit-board-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7cbbef0db2ebaada1321ef064337afbc0a72628b3d07dbcc75eea2ea201b96fb",
+    "status": 200,
+    "textLines": 93,
+    "url": "https://www.bestpcbonline.com/printed-circuit-board.html"
+   },
+   "profile-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "72df03635ddbc63a8f8be0e32e4c2e9e1c3b18bbd61e2070a6fe28d2db48ac8f",
+    "status": 200,
+    "textLines": 102,
+    "url": "https://www.bestpcbonline.com/profile.html"
+   },
+   "prototype-pcb-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "49b58bfdb77e348c529f8a37016ffda8902e0c4ea3322a8e7d0708464b2c7688",
+    "status": 200,
+    "textLines": 71,
+    "url": "https://www.bestpcbonline.com/prototype-pcb.html"
+   },
+   "pth-pcb-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f908427cbf26281b730b11b07d3e379fbe0e69f1a1e5e53c6f2aa6038714b5b2",
+    "status": 200,
+    "textLines": 149,
+    "url": "https://www.bestpcbonline.com/pth-pcb.html"
+   },
+   "single-side-pcb-manufacturer-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "50b55cfbcba4211b50d6025dd15b42aefa91044b5e3433992adfc1a314198243",
+    "status": 200,
+    "textLines": 404,
+    "url": "https://www.bestpcbonline.com/single-side-pcb-manufacturer.html"
+   },
+   "sitemap-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "636f6419e924561c4b13cb643cfeec756979060923b60606dc64c32e1077bd19",
+    "status": 200,
+    "textLines": 810,
+    "url": "https://www.bestpcbonline.com/sitemap.html"
+   },
+   "smt-stencil-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7b660d308c23d0526c878a5974256dd8c1edc65b241908567d7b74a2aac8271e",
+    "status": 200,
+    "textLines": 33,
+    "url": "https://www.bestpcbonline.com/smt-stencil.html"
+   },
+   "solar-zatka-machine-pcb-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "464d0a3eb5b28f2b70ea304351416a0a02ea520a2665446610190ea12a1af307",
+    "status": 200,
+    "textLines": 267,
+    "url": "https://www.bestpcbonline.com/solar-zatka-machine-pcb.html"
+   },
+   "testimonial-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1e9a17087e8b317241d259d679e0edd90c746d19810bc2961ed65082b70b3b25",
+    "status": 200,
+    "textLines": 229,
+    "url": "https://www.bestpcbonline.com/testimonial.html"
+   },
+   "urgent-pcb-manufacturer-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1e28bcde8a103a6e08d977f6a5d7d84d9741eb38712c0fd4d39bca045f7c9dc7",
+    "status": 200,
+    "textLines": 274,
+    "url": "https://www.bestpcbonline.com/urgent-pcb-manufacturer.html"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "Through-hole (THT) assembly",
+   "Mixed SMT + THT"
+  ],
+  "ASM-035": [
+   "Custom / branded packaging"
+  ],
+  "CO-021": [
+   "RoHS compliant process",
+   "REACH compliant"
+  ],
+  "FAB-001": 1,
+  "FAB-002": 50,
+  "FAB-004": [
+   "FR4 high Tg (170 C or above)",
+   "Halogen-free FR4"
+  ],
+  "FAB-005": [
+   "Rogers / PTFE high-frequency laminates",
+   "Aluminium metal core PCB (MCPCB)",
+   "Polyimide flex PCB"
+  ],
+  "FAB-015": 0.2,
+  "FAB-016": 7.0,
+  "FAB-017": [
+   "0.4 mm",
+   "0.8 mm",
+   "1.0 mm",
+   "1.2 mm",
+   "1.6 mm",
+   "2.0 mm",
+   "2.4 mm"
+  ],
+  "FAB-020": [
+   "0.5 oz",
+   "1 oz",
+   "2 oz",
+   "3 oz"
+  ],
+  "FAB-021": [
+   "1 oz"
+  ],
+  "FAB-022": 15.0,
+  "FAB-023": 1.0,
+  "FAB-024": [
+   "Controlled impedance"
+  ],
+  "FAB-034": 0.2,
+  "FAB-055": [
+   "HASL / lead-free",
+   "ENIG (immersion gold)",
+   "OSP",
+   "Immersion silver"
+  ],
+  "FAB-058": [
+   "green",
+   "black",
+   "blue",
+   "red",
+   "white"
+  ],
+  "FAB-082": [
+   "V-score (V-cut) offered"
+  ],
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)"
+  ],
+  "NRE-012": [
+   "Laser-cut stainless steel stencil",
+   "Framed stencil"
+  ],
+  "QA-001": [
+   "Flying probe electrical test"
+  ],
+  "SRC-001": [
+   "Turnkey (you buy all components)"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "aluminium-pcb-html",
+     "quote": "We are also Providing Services like PCB Design Service, PCB Assembly Service & CADCAM for PCB Designing Service."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "circuit-board-html",
+     "quote": "ROW: Assembly Type | Mixed Technology, THT (Through-Hole), SMT (Surface Mount)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-035": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "profile-html",
+     "quote": "ROW: Customized Packaging | Yes"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "d-s-pcb-html",
+     "quote": "✔ RoHS Compliant Material"
+    },
+    {
+     "src": "double-side-printed-circuit-board-html",
+     "quote": "Further Our Strong Customer Reach And Streamlined Distribution Modules Are Backed With Technological"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "aluminium-pcb-html",
+     "quote": "Single Layer PCB"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "mc-pcb-html",
+     "quote": "ROW: ayer | 1-50 layer"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "metal-core-printed-circuit-boards-html",
+     "quote": "ROW: Material type | FR-4, CEM-1, CEM-3, High TG, FR4 Halogen Free, Rogers, Polyimide"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "metal-core-printed-circuit-boards-html",
+     "quote": "ROW: Material type | FR-4, CEM-1, CEM-3, High TG, FR4 Halogen Free, Rogers, Polyimide"
+    },
+    {
+     "src": "aluminium-pcb-html",
+     "quote": "Aluminium PCB - Aluminum Single Side PCB Exporter & Manufacturer from Gandhinagar"
+    },
+    {
+     "src": "metal-core-pcbs-html",
+     "quote": "1—12 layer FR4 PCB,1 layer Aluminum PCB,1-4 layer Flexible PCB."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "urgent-pcb-manufacturer-html",
+     "quote": "ROW: Board Thickness | 0.20 to 3.20 mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "mc-pc-board-html",
+     "quote": "ROW: Board thickness | 0.4mm to 7.0mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-017": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "mc-pc-board-html",
+     "quote": "ROW: Board thickness | 0.4mm to 7.0mm"
+    },
+    {
+     "src": "d-s-pcb-html",
+     "quote": "Board Thickness: 0.8 mm to 2.4 mm"
+    },
+    {
+     "src": "custom-fr4-bare-pcb-html",
+     "quote": "ROW: Board Thickness | 1.0 mm"
+    },
+    {
+     "src": "aluminium-pcb-html",
+     "quote": "ROW: Thickness | 1.2 mm"
+    },
+    {
+     "src": "circuit-board-html",
+     "quote": "ROW: Copper Thickness | 1.6 mm"
+    },
+    {
+     "src": "d-s-pcb-html",
+     "quote": "ROW: Board Thickness | 0.8 mm – 2.0 mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-020": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "mc-pcb-html",
+     "quote": "ROW: Copper thickness | 0.5 OZ to 15 oz"
+    },
+    {
+     "src": "d-s-pcb-html",
+     "quote": "Copper Thickness: 1 oz / 35 Micron"
+    },
+    {
+     "src": "double-side-pcbs-html",
+     "quote": "✔ Copper Thickness: 1 Oz / 2 Oz"
+    },
+    {
+     "src": "metal-core-pcbs-html",
+     "quote": "1—3oz copper thickness."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "custom-fr4-bare-pcb-html",
+     "quote": "ROW: Outer/inner Copper | 1OZ/1OZ"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-022": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "mc-pcb-html",
+     "quote": "ROW: Copper thickness | 0.5 OZ to 15 oz"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-023": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "custom-fr4-bare-pcb-html",
+     "quote": "ROW: Outer/inner Copper | 1OZ/1OZ"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "d-s-pcb-html",
+     "quote": "ROW: Impedance Control | No"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-034": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "led-pcb-html",
+     "quote": "ROW: Min Hole Size | 0.2 mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "circuit-board-html",
+     "quote": "ROW: Surface Finish | HASL Lead Free"
+    },
+    {
+     "src": "metal-core-pcbs-html",
+     "quote": "Surface finishing: ENIG"
+    },
+    {
+     "src": "aluminium-pcb-html",
+     "quote": "ROW: Surface Finish | OSP"
+    },
+    {
+     "src": "metal-core-printed-circuit-boards-html",
+     "quote": "ROW: Surface finishing | HASL / HASL lead free, HAL, Chemical tin, Immersion Silver/Gold, OSP, Gold platin"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-058": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "bare-pcb-html",
+     "quote": "ROW: Solder Mask | Green"
+    },
+    {
+     "src": "circuit-board-html",
+     "quote": "ROW: Solder Mask Color | Black"
+    },
+    {
+     "src": "blank-pcb-manufacturer-html",
+     "quote": "ROW: Solder Mask Color | Blue"
+    },
+    {
+     "src": "custom-fr4-bare-pcb-html",
+     "quote": "ROW: Solder Mask | Red"
+    },
+    {
+     "src": "aluminium-pcb-html",
+     "quote": "ROW: Solder Mask Color | White"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-082": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "pth-pcb-html",
+     "quote": "Metro Electronics utilizes CNC V-groove scoring technology to achieve accurate and consistent scoring of PCB"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "d-s-pcb-html",
+     "quote": "Testing: Electrical Testing Available"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "NRE-012": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "smt-stencil-html",
+     "quote": "Metal stencil manufacturing with high end quality laser cutting machine with state of art manufacturing plant."
+    },
+    {
+     "src": "smt-stencil-html",
+     "quote": "Metro Electronics is one of the leading Manufacturer of Framed Stencils, Handy Stencils, Message Stencils, Mylar Stencils."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "double-side-pcbs-html",
+     "quote": "✔ Testing: Flying Probe / Electrical Test"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "circuit-board-manufacturer-html",
+     "quote": "ROW: Service Scope | Component Sourcing, Soldering/Rework, Turnkey (Full), Prototyping, Testing & Inspection, Board Fabrication"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

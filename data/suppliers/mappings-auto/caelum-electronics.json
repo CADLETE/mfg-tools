@@ -1,0 +1,149 @@
+{
+ "supplier": "caelum-electronics",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 7 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "about-us-php",
+     "quote": "order quantity and services include PCB design, PCB fabrication and PCB assembly."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "Wave soldering"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Wave Soldering"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-004",
+   "value": 2018,
+   "evidence": [
+    {
+     "src": "about-us-php",
+     "quote": "Caelum Electronics was established in the year 2018 in Vadodara as printed circuit board manufacturers."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "RoHS compliant process"
+   ],
+   "evidence": [
+    {
+     "src": "product-php",
+     "quote": "HASL/Lead Free HASL (ROHS)"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "about-us-php",
+     "quote": "Our product range includes single sided, double sided, multi-layer, as metal clad and aluminium are same"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-002",
+   "value": 12,
+   "evidence": [
+    {
+     "src": "product-php",
+     "quote": "quality customised PCBs and supply PCBs ranging from single sided to 12 layers boards."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-005",
+   "selected": [
+    "Rogers / PTFE high-frequency laminates",
+    "Aluminium metal core PCB (MCPCB)",
+    "Polyimide flex PCB"
+   ],
+   "evidence": [
+    {
+     "src": "product-php",
+     "quote": "High Frequency PCBs"
+    },
+    {
+     "src": "about-us-php",
+     "quote": "product range includes single sided, double sided, multi-layer, as metal clad and aluminium are same blind buried vias, Aluminium PCBs."
+    },
+    {
+     "src": "product-php",
+     "quote": "Flexible PCBs"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-050",
+   "selected": [
+    "Blind vias",
+    "Buried vias"
+   ],
+   "evidence": [
+    {
+     "src": "about-us-php",
+     "quote": "double sided, multi-layer, as metal clad and aluminium are same blind buried vias, Aluminium PCBs."
+    },
+    {
+     "src": "about-us-php",
+     "quote": "sided, multi-layer, as metal clad and aluminium are same blind buried vias, Aluminium PCBs."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-055",
+   "selected": [
+    "HASL / lead-free",
+    "ENIG (immersion gold)",
+    "Immersion tin"
+   ],
+   "evidence": [
+    {
+     "src": "product-php",
+     "quote": "HASL/Lead Free HASL (ROHS)"
+    },
+    {
+     "src": "product-php",
+     "quote": "Immersion Gold (ROHS)"
+    },
+    {
+     "src": "product-php",
+     "quote": "Immersion Tin"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

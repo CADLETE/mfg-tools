@@ -1,0 +1,92 @@
+{
+ "supplier": {
+  "id": "hi-q-electronics",
+  "name": "Hi-Q Electronics Pvt Ltd",
+  "basis": "extracted",
+  "website": "https://hiqelectronics.com",
+  "comment": null,
+  "sources": {
+   "capabilities": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4b2405e3b08aeb756e791956c57c0b6f28e8715daeea9ae80968fdf2f32a2d62",
+    "status": 200,
+    "textLines": 9,
+    "url": "https://hiqelectronics.com/capabilities"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "545b681da686b803ffeefdbfde52820ab6a4b398e0324ba0dfeb70e6cbd30337",
+    "status": 200,
+    "textLines": 73,
+    "url": "https://hiqelectronics.com"
+   },
+   "p-cookies": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e882f3b68ef749c3d2d7128291ccb6af2bd73b519f331ee0b217fdcbfed1726d",
+    "status": 200,
+    "textLines": 5,
+    "url": "https://hiqelectronics.com/p/cookies"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "CO-021": [
+   "REACH compliant"
+  ],
+  "FAB-050": [
+   "Laser microvias"
+  ],
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)"
+  ],
+  "QA-002": [
+   "Automated optical inspection (AOI)"
+  ]
+ },
+ "detail": {
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Send us your specification for a bare-board manufacturing quote, or reach the team directly."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-050": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "capabilities",
+     "quote": "every bare-board PCB technology we manufacture — from multilayer and HDI to high-frequency and heavy-copper builds."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "surface finishing, every board passes structured inspection — AOI, electrical test and dimensional verification — before it leaves the floor."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "and surface finishing, every board passes structured inspection — AOI, electrical test and dimensional verification — before it leaves the"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

@@ -1,0 +1,244 @@
+{
+ "supplier": {
+  "id": "reeyaa-circuit-and-electronics-opc",
+  "name": "Reeyaa Circuit And Electronics (OPC) Pvt Ltd",
+  "basis": "extracted",
+  "website": "https://app.reeyaacircuit.com",
+  "comment": null,
+  "sources": {
+   "cancel-policy": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "518d49ed1306e8108958a1eb9269349b9e5b9883e345dd39cd169282d67452f8",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://app.reeyaacircuit.com/cancel-policy/"
+   },
+   "cart": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "5a1744a07a0142b13def8ea03a4e5bd6f18a2c2a5ca7f63745c49a52793cc77f",
+    "status": 200,
+    "textLines": 13,
+    "url": "https://app.reeyaacircuit.com/cart/"
+   },
+   "forgot-password": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "292c2b87f73e4e9c47cb9e6ed77389b73c7bad1ec9051ed1a0e211414ec1d40f",
+    "status": 200,
+    "textLines": 8,
+    "url": "https://app.reeyaacircuit.com/forgot-password/"
+   },
+   "home-2": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "97df8340b55acbbcdb38478c465be47bdd4421bff36532d8312f8e1f954c3465",
+    "status": 200,
+    "textLines": 11,
+    "url": "https://app.reeyaacircuit.com/"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "97df8340b55acbbcdb38478c465be47bdd4421bff36532d8312f8e1f954c3465",
+    "status": 200,
+    "textLines": 76,
+    "url": "https://app.reeyaacircuit.com/online-capability"
+   },
+   "logout": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "4a882840a330b85e09c26e906ff7eea44a0a5a96825ffc1b99192d6af16caa6b",
+    "status": 200,
+    "textLines": 3,
+    "url": "https://app.reeyaacircuit.com/logout/"
+   },
+   "online-order-policy": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "a78183d297204b2f8cc1c8f5ee19dca13872c168150d8689bc8fb3b12dfeb991",
+    "status": 200,
+    "textLines": 5,
+    "url": "https://app.reeyaacircuit.com/online-order-policy/"
+   },
+   "payment-receipt": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "72c6bf3c13c49964de24630e5887707490652416a849d3b2ecfb7a62282e6a11",
+    "status": 200,
+    "textLines": 6,
+    "url": "https://app.reeyaacircuit.com/payment-receipt/"
+   },
+   "reset-password": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "88fe608419b8c5c269e39494addc5b76108b75dd6b83c0e94a181904869c2ada",
+    "status": 200,
+    "textLines": 10,
+    "url": "https://app.reeyaacircuit.com/reset-password/"
+   },
+   "testdemo": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3ef7f038ea54e6d5396d8a7b23df352803562fe7c4d871e289337d8b99e809fe",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://app.reeyaacircuit.com/testdemo/"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-029": [
+   "Lead-free process (SAC305 or similar)"
+  ],
+  "CO-021": [
+   "RoHS compliant process",
+   "REACH compliant"
+  ],
+  "FAB-005": [
+   "Aluminium metal core PCB (MCPCB)"
+  ],
+  "FAB-020": [
+   "1 oz",
+   "2 oz"
+  ],
+  "FAB-022": 2.0,
+  "FAB-024": [
+   "Carbon ink / carbon contacts"
+  ],
+  "FAB-034": 0.25,
+  "FAB-058": [
+   "black",
+   "blue",
+   "red",
+   "white"
+  ],
+  "FAB-082": [
+   "V-score (V-cut) offered"
+  ],
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)"
+  ],
+  "QA-001": [
+   "Flying probe electrical test"
+  ]
+ },
+ "detail": {
+  "ASM-029": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Surface finishHASL, Lead Free Solder"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "- RoHS Compliance"
+    },
+    {
+     "src": "home",
+     "quote": "##### For more you can reach out to us via: reeyaacircuit.pcb@gmail.com, support@reeyaacircuit.com"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "MaterialFR1, FR4, CEM1, Paper Phenolic, Metal Clad(Al)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-020": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "- Finish Copper thickness 1 oz(35μ), 2 oz(70μ)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-022": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "- Finish Copper thickness 1 oz(35μ), 2 oz(70μ)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "- Carbon Printing on Push Button, Selective Gold & Nickel plating on connecting Tabs"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-034": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Minimum finish hole size10 mil(0.25 mm)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-058": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Mask colorGreen, Red, White, Black, Blue, No Mask"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-082": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Cutting OptionRouting, V-groove"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "- Electrical testing FPT(Flying probe test), BBT(Bare board test)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "- Electrical testing FPT(Flying probe test), BBT(Bare board test)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

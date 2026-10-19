@@ -1,0 +1,38 @@
+SOURCE: https://jlcpcb.com/help/article/jlcpcb-base-material
+FETCHED: 2026-10-18
+
+What Base Materials Does JLCPCB Offer for PCB Manufacturing?
+Last updated on Sep 09, 2026
+FR4 PCB (Standard Material)
+FR-4 refers to a grade of epoxy fiberglass material where the FR stands for "flame retarding". The TG130 refers to the glass transition temperature and indicates that this material will begin to deform at 130 ℃. FR-4 is the most common substrate material for rigid PCBs, particularly prototypes. In the PCB, the pre-preg and core will be made of this material.
+FR-4 materials with higher glass transition temperatures are available for multi-layer boards. High TG FR-4 (TG155) boards can withstand deformation at higher temperatures of up to 155 ℃ and are suitable for extreme temperature applications.
+Flex PCB (Flexible Circuits)
+JLCPCB offers flexible PCBs made from polyimide base material. Flex PCBs are lightweight, bendable, and suitable for compact devices such as wearables, cameras, and foldable electronics.
+Aluminium PCB
+Aluminum-backed PCBs can consistently increase durability and long-term reliability of a final product through temperature control and associated reductions in failure rates. Aluminum designs also deliver better mechanical stability and lower thermal expansion levels than FR-4.
+Aluminum-backed PCBs have gained popularity in LED applications, including traffic lights, automotive lighting and general lighting.
+Aluminum PCB Capability
+ROW: Layers | 1 layer
+ROW: Min slot width | 1.6mm
+ROW: Min drill size | 1.0mm
+ROW: PCB Color | White, Black
+ROW: PCB Thickness | 1.0mm，1.2mm，1.6mm
+ROW: PCB Dimension | 5x5mm - 480x580mm
+ROW: Breakdown Voltage | 3000V
+ROW: Thermal Conductivity | 1W/mK
+ROW: Copper Weight | 1OZ
+ROW: Surface Finish | HASL (with Lead / Leadfree)
+ROW: Test | Full AOI Test + Random Flying Probe Test
+ROW: Build Time | The same as 1-layer FR-4 boards
+ROW: PCB Panel | V-CUT
+ROW: Minimum trace width and spacing | 5mil (0.127mm)
+ROW: Trace to Board Outline | ≥ 0.4mm
+Copper Core PCB
+JLCPCB's direct heatsink technology enables efficient cooling for high-power components such as COB LEDs and switching regulators. This is done by making heatsink pads as raised platforms from the copper PCB base so that heat transfer is not affected by the presence of any insulation. On the contrary, heat transfer on regular metal-cored PCBs must go through an insulation layer with thermal conductivity much lower than that of copper.
+Copper PCB Design Requirements
+Direct heatsink pads can be rectangular or polygonal but must be at least 1 mm wide in any direction. They cannot be connected to regular pads and traces, but where traces are required it is allowed to make all of them “direct heatsink”, i.e. raised platforms on the copper base.
+Vias are not possible as holes in the FR-4 layer are not plated. The minimum drill diameter is 1 mm; the minimum slot width is 1.6 mm.OSP (organic solderability preservative) surface finish is used.Panels are accepted but only V-scoring is available.
+Rogers PCB (High-Frequency Applications)
+Rogers laminates are specialized PCB materials with low dielectric loss, excellent signal integrity, and stable electrical performance, making them ideal for RF, microwave, and 5G communication devices.
+PTFE / Teflon PCB (High-Performance Substrate)
+PTFE (Teflon) PCBs are designed for ultra-high frequency and aerospace applications. With outstanding dielectric properties and heat resistance, they provide exceptional performance in demanding high-speed circuits.

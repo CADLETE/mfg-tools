@@ -1,0 +1,127 @@
+SOURCE: https://www.voidron.com/software
+FETCHED: 2026-10-18
+
+Software Design | Voidron Co.
+Software Services
+MOBILE APP DESIGN
+DESKTOP APP DESIGN
+WEB APP DESIGN
+WIREFRAMING
+UI/UX DESIGN
+GRAPHIC DESIGN
+APPLICATION DEVELOPMENT
+SERVER SETUP & CONFIGURATION
+JOB SCHEDULING
+DATABASE MANAGEMENT
+BACKEND DEVELOPMENT
+THIRD-PARTY INTEGRATION
+TESTING ON HARDWARE
+APP STORE DEPLOYMENT
+Expertise
+PAYMENT
+INTEGRATION
+ADS
+INTEGRATION
+LOCATION
+SERVICES
+DATA
+VISUALIZATION
+SPEECH RECOGNITION
+MULTI-LANGUAGE
+SUPPORT
+AUDIO
+PROCESSING
+SOCIAL LOGIN
+AUTHENTICATION
+EMAIL & PHONE
+AUTHENTICATION
+TCP/IP, UDP & HTTPS
+PROTOCOL
+BLUETOOTH, BLE,
+WI-FI & USB COMM
+SMS GATEWAY
+INTEGRATION
+Solutions
+INSTANT
+MESSAGING
+E-COMMERCE
+SOFTWARE
+HRM
+SOFTWARE
+CRM
+SOFTWARE
+POS
+SOFTWARE
+INVENTORY
+MANAGEMENT
+SUPPLY CHAIN
+MANAGEMENT
+EMBEDDED
+ASSIST APPS
+2D
+GAMES
+TESTING
+SOFTWARE
+Projects
+SOFTWARE FOR METERING DEVICES
+We have designed a software solution for monitoring and configuring multiple metering devices locally as well as from remote locations using multi-feature and secure dashboards with cross-platform development making use of the latest technology
+SALIENT FEATURES
+Platform:
+Android, Windows
+Storage:
+Google Cloud Storage
+Database:
+Cloud Firestore
+Development:
+Xamarin, .NET, WPF
+Wired Communication Protocols:
+RS232 & RS485 via USB
+Wireless Communication Protocols:
+BLE, Wi-Fi
+Network Protocols:
+UDP, TCP/IP
+Security:
+Admin Access Control, USB Security Authentication
+Hardware Interfacing:
+Metering Devices, USB Dongle
+Integration:
+Dashboard, Encryption API
+BLOCK DIAGRAM
+GO-KART MANAGEMENT SOFTWARE
+We have designed a software solution for management of Go-Karts and provide master control power and speed as well as monitoring capabilities for battery, temperature, lap timing etc. A POS system was also provided to manage users and show statistics
+SALIENT FEATURES
+Platform:
+Android, Web
+Development:
+Android Studio, .NET, Blazor
+Wireless Communication Protocols:
+Wi-Fi
+Network Protocols:
+TCP/IP
+Security:
+Admin Access Control
+Hardware Interfacing:
+Go-Kart Controller, Screen Cast
+Integration:
+Dashboard, Monitoring, POS, Analytics
+BLOCK DIAGRAM
+ACCESS & ATTENDANCE SOFTWARE
+We have developed a software solution to manage a secure commercial access control system as well as integrate attendance management mechanism to keep track of employee attendance and track as well as approve entry to premises
+SALIENT FEATURES
+Platform:
+Android, Web
+Development:
+Android Studio, .NET, Blazor
+Database:
+Cloud Firestore
+Wireless Communication Protocols:
+Wi-Fi
+Network Protocols:
+TCP/IP
+Security:
+Admin Access Control, Two-Factor Authentication
+Hardware Interfacing:
+Lock Controller
+Integration:
+Dashboard, Attendance System, SMS Gateway
+BLOCK DIAGRAM

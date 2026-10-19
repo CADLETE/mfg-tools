@@ -1,0 +1,321 @@
+{
+ "supplier": {
+  "id": "sara-circuits",
+  "name": "Sara Circuits",
+  "basis": "extracted",
+  "website": "https://www.saracircuits.com",
+  "comment": null,
+  "sources": {
+   "appliances": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "60699300712e42fe10ab88b9b4a93226810b4d2e7622ee3f1ea3dd35925cf769",
+    "status": 200,
+    "textLines": 58,
+    "url": "https://saracircuits.com/appliances/"
+   },
+   "automotive": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "53fe87cce47c3fc2ec55379f41b6e0221bec13709e27c3be72ddcd811a9da89e",
+    "status": 200,
+    "textLines": 56,
+    "url": "https://saracircuits.com/automotive/"
+   },
+   "cem1-vs-fr4": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0e064357481628a93c9b3446e18ac862b7d6878b75985ab2fb258bddb8cb0716",
+    "status": 200,
+    "textLines": 61,
+    "url": "https://saracircuits.com/cem1-vs-fr4/"
+   },
+   "dob-pcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "609ff87b6c29dc24dfbfcd2a96a280f3a673e73ddb55d5c58d706f6fc7dfe13d",
+    "status": 200,
+    "textLines": 57,
+    "url": "https://saracircuits.com/dob-pcb/"
+   },
+   "emergency-bulb-pcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b246703668a6d3a2677d9408557fbe4d93f5d44933d4b066796d61dff99332bb",
+    "status": 200,
+    "textLines": 45,
+    "url": "https://saracircuits.com/emergency-bulb-pcb/"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "293076f6083be4497d24c2c7e7e33e8518036170f512b00d712a5d47888826e2",
+    "status": 200,
+    "textLines": 348,
+    "url": "https://saracircuits.com/charger-pcb"
+   },
+   "industries": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2e077804896c67745cc1e623bc1d0b8362c0f55c8bcd6e74d3eb1c4037a8781c",
+    "status": 200,
+    "textLines": 24,
+    "url": "https://saracircuits.com/industries/"
+   },
+   "lighting": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "283c5f4b7f9f53f5ac4518a5e282a5359032d8ab1c3f8a11638971fb8dd54751",
+    "status": 200,
+    "textLines": 55,
+    "url": "https://saracircuits.com/lighting/"
+   },
+   "mcpcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "0c9f91bae1af7458c862f81127777063fae0a2f67e3a72f4167a0e0135234ca5",
+    "status": 200,
+    "textLines": 67,
+    "url": "https://saracircuits.com/mcpcb/"
+   },
+   "pcb-manufacturer-chandigarh": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d72165ae2cfac421fe8634cf6cf61da89270f5695533084c6b76f383ede993ba",
+    "status": 200,
+    "textLines": 91,
+    "url": "https://saracircuits.com/pcb-manufacturer-chandigarh/"
+   },
+   "pcb-manufacturer-delhi-ncr": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f6153a83e5c1fd8ee6649dc5739ab0e80796b6f007ab93442e978e8602daa04c",
+    "status": 200,
+    "textLines": 58,
+    "url": "https://saracircuits.com/pcb-manufacturer-delhi-ncr/"
+   },
+   "pcb-manufacturer-haryana": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "039d5e344956fb0ef1a19c2a7ba1fa5da569e06e6eb0806fb144ad41c64d4585",
+    "status": 200,
+    "textLines": 90,
+    "url": "https://saracircuits.com/pcb-manufacturer-haryana/"
+   },
+   "pcb-manufacturer-punjab-himachal": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8fa8f13f8c725fa3b1505b442593c480b7b19404a5e08ff7bf82a8db0fd9c386",
+    "status": 200,
+    "textLines": 58,
+    "url": "https://saracircuits.com/pcb-manufacturer-punjab-himachal/"
+   },
+   "power": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "19d69bb12c27616e32f8225b694242b2ac1b3490bec10190fe4c2fd785def3a2",
+    "status": 200,
+    "textLines": 72,
+    "url": "https://saracircuits.com/power/"
+   },
+   "projects": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "c09172a0b2d93d916a25daf1e6310757fb2726f793de7304c689ac1cd03e104e",
+    "status": 200,
+    "textLines": 163,
+    "url": "https://saracircuits.com/projects/"
+   },
+   "ready-dies": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b209cfd3398ab00588927a6fb391fd5b6cc81e2d45c93c208a7f4c43f445bf8b",
+    "status": 200,
+    "textLines": 30,
+    "url": "https://saracircuits.com/ready-dies/"
+   },
+   "tools": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "07013c904f0713fa9514baad613525d13d7603d755462b0cd8a8cb746715a09c",
+    "status": 200,
+    "textLines": 46,
+    "url": "https://saracircuits.com/tools/"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided",
+   "Through-hole (THT) assembly",
+   "Wave soldering",
+   "Hand soldering / manual wire soldering"
+  ],
+  "ASM-025": [
+   "Tray / tube / loose part handling"
+  ],
+  "FAB-001": 1,
+  "FAB-005": [
+   "Aluminium metal core PCB (MCPCB)"
+  ],
+  "FAB-024": [
+   "Heavy copper (3 oz and above) boards"
+  ],
+  "FAB-055": [
+   "HASL / leaded",
+   "HASL / lead-free",
+   "OSP"
+  ],
+  "FAB-058": [
+   "white"
+  ],
+  "FAB-082": [
+   "V-score (V-cut) offered"
+  ],
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)"
+  ],
+  "QA-003": [
+   "Serial number traceability for every board"
+  ],
+  "SRC-001": [
+   "Parts from our own in-stock library"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "For fast SMT assembly"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Clean edges, consistent pads, ready for your SMT line."
+    },
+    {
+     "src": "power",
+     "quote": "We supply bare boards, tested and ready for your SMT or through-hole assembly line."
+    },
+    {
+     "src": "appliances",
+     "quote": "Large pads for hand and wave soldering"
+    },
+    {
+     "src": "appliances",
+     "quote": "Appliance boards are often hand-soldered."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-025": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "lighting",
+     "quote": "Battens and tube boards are V-scored so they stay together on the assembly line and"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "emergency-bulb-pcb",
+     "quote": "boards on aluminium MCPCB and charging boards on CEM1 or CEM3, both single-sided."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "automotive",
+     "quote": "MCPCB for high-power LEDs"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "projects",
+     "quote": "Heavy copper and wide output tracks for the charging current."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "HASL, OSP"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-058": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "lighting",
+     "quote": "White solder mask reflects light back out of the fitting."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-082": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "appliances",
+     "quote": "line handles fewer, larger panels, then snaps them apart along V-cuts."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Electrical test showing a pass result"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-003": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Packed to your specification, with the job number traceable on every box."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "emergency-bulb-pcb",
+     "quote": "Common sizes in stock"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

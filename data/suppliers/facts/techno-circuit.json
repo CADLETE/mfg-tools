@@ -1,0 +1,66 @@
+{
+ "rows": [
+  {
+   "label": "Telecommunication",
+   "value": "Power Electronics | Consumer Appliances",
+   "src": "applications-html",
+   "line": "ROW: Telecommunication | Power Electronics | Consumer Appliances"
+  },
+  {
+   "label": "Office Automation Systems",
+   "value": "Automobiles | Energy Meters etc.",
+   "src": "applications-html",
+   "line": "ROW: Office Automation Systems | Automobiles | Energy Meters etc."
+  },
+  {
+   "label": "Company catalogue Download our company profile.... Download",
+   "value": "Company catalogue Download our company profile.... Download | Company catalogue Download our company profile.... | Download | Download | Download | Download",
+   "src": "download-html",
+   "line": "ROW: Company catalogue Download our company profile.... Download | | | Company catalogue Download our company profile.... Download | Company catalogue Download our company profile.... | | | Download | Download | | Download | | Download | | | |"
+  },
+  {
+   "label": "Company catalogue Download our company profile.... Download",
+   "value": "Company catalogue Download our company profile.... | Download | Download | Download | Download",
+   "src": "download-html",
+   "line": "ROW: | | Company catalogue Download our company profile.... Download | Company catalogue Download our company profile.... | | | Download | Download | | Download | | Download | | | |"
+  },
+  {
+   "label": "Download",
+   "value": "Download | Download | Download",
+   "src": "download-html",
+   "line": "ROW: Download | Download | | Download | | Download"
+  },
+  {
+   "label": "Download",
+   "value": "Download | Download",
+   "src": "download-html",
+   "line": "ROW: Download | | Download | | Download"
+  },
+  {
+   "label": "Download",
+   "value": "Download",
+   "src": "download-html",
+   "line": "ROW: Download | | Download"
+  },
+  {
+   "label": "Latest new at Techno Circuit Systems Page under construction!",
+   "value": "Latest new at Techno Circuit Systems Page under construction! | Latest new at Techno Circuit Systems Page under construction!",
+   "src": "news-html",
+   "line": "ROW: Latest new at Techno Circuit Systems Page under construction! | | | Latest new at Techno Circuit Systems Page under construction! | Latest new at Techno Circuit Systems Page under construction! | |"
+  },
+  {
+   "label": "Latest new at Techno Circuit Systems Page under construction!",
+   "value": "Latest new at Techno Circuit Systems Page under construction!",
+   "src": "news-html",
+   "line": "ROW: | | Latest new at Techno Circuit Systems Page under construction! | Latest new at Techno Circuit Systems Page under construction! | |"
+  },
+  {
+   "label": "IPC-A-600F JSS-52301, 52302",
+   "value": "IPC-A-600F | JSS-52301, 52302",
+   "src": "products-html",
+   "line": "ROW: IPC-A-600F JSS-52301, 52302 | | IPC-A-600F | | JSS-52301, 52302"
+  }
+ ],
+ "statements": [],
+ "equipment": []
+}

@@ -1,0 +1,129 @@
+{
+ "supplier": "techno-advance",
+ "comment": "Auto-extracted by extract_capabilities.py v1 from 17 saved pages. Unreviewed.",
+ "answers": [
+  {
+   "id": "ASM-001",
+   "value": "Yes",
+   "evidence": [
+    {
+     "src": "box-build-assembly-manufacturer",
+     "quote": "Box Build Assembly | Box Build Assembly Service in Gandhinagar"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-002",
+   "selected": [
+    "SMT single-sided",
+    "Through-hole (THT) assembly",
+    "Mixed SMT + THT",
+    "Wave soldering"
+   ],
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "for traditional Dual In-line Packages (DIP), chips and micro Surface Mounted Devices (SMD), as well as automation equipment."
+    },
+    {
+     "src": "box-build-assembly-manufacturer",
+     "quote": "Step 5: THT Component Fixation and Soldering."
+    },
+    {
+     "src": "box-build-assembly-manufacturer",
+     "quote": "flexible to manufacture single and dual side assemblies as well as mixed technology PCBAs."
+    },
+    {
+     "src": "locations-wow-soldering-in-india",
+     "quote": "Advance System specializes in Wave Soldering | Wave Soldering"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "ASM-032",
+   "selected": [
+    "Box build / enclosure and cable harness integration"
+   ],
+   "evidence": [
+    {
+     "src": "box-build-assembly-manufacturer",
+     "quote": "Box Build Assembly | Box Build Assembly Service in Gandhinagar"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "CO-021",
+   "selected": [
+    "REACH compliant"
+   ],
+   "evidence": [
+    {
+     "src": "pcb-assembly-process-work",
+     "quote": "coach Kate Crocco, MSW, LCSW, suggested being the first person to reach out."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "FAB-001",
+   "value": 1,
+   "evidence": [
+    {
+     "src": "infrastructure-facility-single-sides-pcb-manufacturer",
+     "quote": "Single Sided PCB Manufacturer | double sided PCB in Ahmedabad"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-001",
+   "selected": [
+    "Fixture / bed-of-nails electrical test"
+   ],
+   "evidence": [
+    {
+     "src": "tas-applications-led-pcb-soldering-in-india",
+     "quote": "services for R&D projects, including the assembly of prototypes, test fixtures, and other essential components."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "QA-002",
+   "selected": [
+    "Functional test (FCT)"
+   ],
+   "evidence": [
+    {
+     "src": "box-build-assembly-manufacturer",
+     "quote": "Step 6: Final Inspection and Functional Test"
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  {
+   "id": "SRC-001",
+   "selected": [
+    "Turnkey (you buy all components)"
+   ],
+   "evidence": [
+    {
+     "src": "box-build-assembly-manufacturer",
+     "quote": "Specialised turnkey manufacturing."
+    }
+   ],
+   "basis": "extracted",
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ ]
+}

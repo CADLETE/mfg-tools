@@ -1,0 +1,364 @@
+{
+ "supplier": {
+  "id": "blg-electronics",
+  "name": "BLG Electronics Ltd",
+  "basis": "extracted",
+  "website": "https://blgpcb.com",
+  "comment": null,
+  "sources": {
+   "about-us-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2f04f7d93e49e10a2dc626ae084337fe19216451c1ee062cfbd75e86b4d22bd1",
+    "status": 200,
+    "textLines": 17,
+    "url": "https://www.blgpcb.com/about-us.html"
+   },
+   "certificates-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1f1b739101d077883dbfc1a47939d65193f3d6876759fcd53fe18e1fe8543d12",
+    "status": 200,
+    "textLines": 22,
+    "url": "https://www.blgpcb.com/certificates.html"
+   },
+   "contact-us-php": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "fa27b817837cb633dfae72cfff2132c37bbea56f5c36406b99d9fcbf2e72a74a",
+    "status": 200,
+    "textLines": 28,
+    "url": "https://www.blgpcb.com/contact-us.php"
+   },
+   "directors-message-html": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "2ccc1b98d642e8ee53d011d154f0d37867f7622322551bad9813c6923c1cdacb",
+    "status": 200,
+    "textLines": 46,
+    "url": "https://www.blgpcb.com/directors-message.html"
+   },
+   "enquiry-php": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "109702e57a48189f3f76b3d3d06d9245cdb2f0f9feffc90a81ca789530f8044a",
+    "status": 200,
+    "textLines": 133,
+    "url": "https://www.blgpcb.com/enquiry.php"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "cf94a621040cfe3f111f72d743e1f9f5a4e726df61dd4784cf9f38d21a180dc5",
+    "status": 200,
+    "textLines": 22,
+    "url": "https://www.blgpcb.com/"
+   },
+   "infrastructure-html": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "98c2a2c006d461395fb6c3ad834d428efb59b6c5b71859a0010d7ade41464b5e",
+    "status": 200,
+    "textLines": 98,
+    "url": "https://www.blgpcb.com/infrastructure.html"
+   },
+   "our-products-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3e1b6a1e6ec3abcfcefeca1477b0ac10b3a069b1ffb30c04af1f00613c81a8de",
+    "status": 200,
+    "textLines": 15,
+    "url": "https://www.blgpcb.com/our-products.html"
+   },
+   "pdf-pdf-blg-electronics-quality-policy-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "36b66e3cdff49fac7d1e6134327fdd8a88d7750241bf706ec6b7df44ce030e55",
+    "status": 200,
+    "textLines": 26,
+    "url": "https://www.blgpcb.com/pdf/BLG-Electronics-QUALITY-POLICY.pdf"
+   },
+   "pdf-pdf-iso9001-certificate-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "dabe7572c6c6a85f605e1d408b9f89b11ce602551b2d29a6f80fe611f5759d79",
+    "status": 200,
+    "textLines": 31,
+    "url": "https://www.blgpcb.com/pdf/ISO9001-certificate.pdf"
+   },
+   "pdf-pdf-ul-approval-certificate-pdf": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ba5027f0c32dcabb716aa49ceac4f50a664b27b089aeaf9c147e44d88a4ad415",
+    "status": 200,
+    "textLines": 30,
+    "url": "https://www.blgpcb.com/pdf/UL-approval-certificate.pdf"
+   },
+   "quality-policy-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9259fdc0aca9bfb081dcc3fe9e46abe08fd69218ee0e58c63c6446d9f5474fe6",
+    "status": 200,
+    "textLines": 14,
+    "url": "https://www.blgpcb.com/quality-policy.html"
+   },
+   "specification-html": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7d3173debe7a8e70ffec5bb5ff856431883a08238b6b6c0dcd01834d3439d6ca",
+    "status": 200,
+    "textLines": 17,
+    "url": "https://www.blgpcb.com/specification.html"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "CO-004": 1987,
+  "CO-021": [
+   "ISO 9001",
+   "IATF 16949 (automotive)",
+   "UL certified PCB (UL file number in Notes)",
+   "ISO 14001 (environment)"
+  ],
+  "FAB-001": 1,
+  "FAB-002": 8,
+  "FAB-004": [
+   "FR4 high Tg (170 C or above)"
+  ],
+  "FAB-005": [
+   "Aluminium metal core PCB (MCPCB)"
+  ],
+  "FAB-015": 2.0,
+  "FAB-016": 3.2,
+  "FAB-017": [
+   "3.2 mm"
+  ],
+  "FAB-024": [
+   "Gold fingers",
+   "Gold finger bevelling"
+  ],
+  "FAB-049": [
+   "Plugged vias (mask or epoxy plug)"
+  ],
+  "FAB-055": [
+   "ENIG (immersion gold)",
+   "OSP",
+   "Hard gold (edge connectors)"
+  ],
+  "FAB-058": [
+   "black",
+   "blue",
+   "red",
+   "yellow"
+  ],
+  "FAB-082": [
+   "V-score (V-cut) offered"
+  ],
+  "FAB-096": [
+   "IATF 16949"
+  ],
+  "QA-002": [
+   "Automated optical inspection (AOI)"
+  ],
+  "QA-003": [
+   "Serial number traceability for every board"
+  ]
+ },
+ "detail": {
+  "CO-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us-html",
+     "quote": "Established in 1987"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "certificates-html",
+     "quote": "ISO 9001: 2015 Certificate"
+    },
+    {
+     "src": "quality-policy-html",
+     "quote": "IATF 16949 - In Process."
+    },
+    {
+     "src": "quality-policy-html",
+     "quote": "UL File No - E240968"
+    },
+    {
+     "src": "quality-policy-html",
+     "quote": "ISO 14001 - 2015 - In Process"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Single Layer PCBs"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "our-products-html",
+     "quote": "ROW: 4-8 Layers | With HAL / HAL (PB FREE) / OSP / ENIG / PEELABLE MASK / CARBON"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "our-products-html",
+     "quote": "ROW: Normal TG 135 and High TG 170"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Metal Clad PCB"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-015": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "specification-html",
+     "quote": "ROW: Laminate thickness | .2mm to 3.2mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-016": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "specification-html",
+     "quote": "ROW: Laminate thickness | .2mm to 3.2mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-017": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "specification-html",
+     "quote": "ROW: Laminate thickness | .2mm to 3.2mm"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "specification-html",
+     "quote": "| LEADFREE HAL / HAL / ENIG / OSP / CARBON / PEELABLE MASK / HARD GOLD FINGER."
+    },
+    {
+     "src": "infrastructure-html",
+     "quote": "PCB Bevelling Machine"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-049": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "our-products-html",
+     "quote": "ROW: Plugged Vias"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "enquiry-php",
+     "quote": "ENIG"
+    },
+    {
+     "src": "enquiry-php",
+     "quote": "OSP"
+    },
+    {
+     "src": "specification-html",
+     "quote": "| LEADFREE HAL / HAL / ENIG / OSP / CARBON / PEELABLE MASK / HARD GOLD FINGER."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-058": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us-html",
+     "quote": "Various Solder Mask Colours (Red /Blue /Black / Yellow)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-082": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "infrastructure-html",
+     "quote": "PCB V Cut Machine"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-096": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "quality-policy-html",
+     "quote": "IATF 16949 - In Process."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "infrastructure-html",
+     "quote": "Automated Optical Inspection (AOI)"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-003": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us-html",
+     "quote": "ERP is there to track \"Job Movement\" / \"Material Traceability\""
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

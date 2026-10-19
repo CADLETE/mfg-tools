@@ -1,0 +1,247 @@
+{
+ "supplier": {
+  "id": "anuvega",
+  "name": "Anuvega Technologies Pvt Ltd",
+  "basis": "extracted",
+  "website": "https://anuvega.com",
+  "comment": null,
+  "sources": {
+   "2021-12-21-hello-world": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "4c26f0d5da0a3af0a084d694cb42cdc1a3fc097e743fcae10d00a5e287267580",
+    "status": 200,
+    "textLines": 19,
+    "url": "https://anuvega.com/2021/12/21/hello-world/"
+   },
+   "about-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "bf97eca693433751a048de4dded59169565c495e79fcfe2cfd8388857e7f5920",
+    "status": 200,
+    "textLines": 29,
+    "url": "https://anuvega.com/about-us/"
+   },
+   "careers": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "72ab9b277286a3caa4011e5e6d318306bdb9366392069782d75b7e6cb55c215b",
+    "status": 200,
+    "textLines": 124,
+    "url": "https://anuvega.com/careers/"
+   },
+   "compact-anti-drone-system-cads": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d252a392c96543b6d02a589ff7e20b41b10e6f12a7e7cc07c74c9aaf820ff44c",
+    "status": 200,
+    "textLines": 45,
+    "url": "https://anuvega.com/compact-anti-drone-system-cads/"
+   },
+   "connect-contact": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "3cf44d43bef58949db59b4b82f87c97417449c659508d81c2022b99767549e9a",
+    "status": 200,
+    "textLines": 23,
+    "url": "https://anuvega.com/connect-contact/"
+   },
+   "design": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "67697bdc1d310e0fee3a18eb002293199c0cdb28466f382cdb02d9baff7329e7",
+    "status": 200,
+    "textLines": 81,
+    "url": "https://anuvega.com/design/"
+   },
+   "environmental-testing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "9c819bda7233d22a4a231101de0d4439f818d0dfbd39b3937e7de954d2dfb865",
+    "status": 200,
+    "textLines": 51,
+    "url": "https://anuvega.com/environmental-testing/"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "eafd580dae30be83a3c799888683335949d2829f89ec1be62b3c1724f930f2c3",
+    "status": 200,
+    "textLines": 71,
+    "url": "https://anuvega.com/manufacturing"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided"
+  ],
+  "ASM-032": [
+   "Conformal coating",
+   "Potting / encapsulation",
+   "Box build / enclosure and cable harness integration"
+  ],
+  "ASM-035": [
+   "Cable and wire harness assembly"
+  ],
+  "CO-004": 2013,
+  "CO-021": [
+   "ISO 9001",
+   "AS9100 (aerospace)"
+  ],
+  "FAB-002": 32,
+  "FAB-005": [
+   "Polyimide flex PCB",
+   "Rigid-flex PCB"
+  ],
+  "FAB-024": [
+   "Controlled impedance"
+  ],
+  "FAB-050": [
+   "Laser microvias"
+  ],
+  "QA-002": [
+   "Functional test (FCT)",
+   "Burn-in / thermal cycling"
+  ],
+  "SRC-001": [
+   "Turnkey (you buy all components)"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "Manufacturing of PCBA, Cable & Wire harness making with BUILT TO PRINT scope, from raw"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "design",
+     "quote": "PTH/SMT and HDI layout designs up to 32 layers with layout densities above"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "assembly, wiring, potting, conformal coating of PCBAs, Wire Harness, Electronic Systems, and"
+    },
+    {
+     "src": "about-us",
+     "quote": "assembly, wiring, potting, conformal coating of PCBAs, Wire Harness, Electronic Systems, and Electro-Mechanical systems; Functional"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-035": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "assembly, wiring, potting, conformal coating of PCBAs, Wire Harness, Electronic Systems, and Electro-Mechanical systems; Functional"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-004": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "AnuVega Technologies Private Limited was established in 2013 with the business scope of PCB Layout Design, Electronic"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "ISO 9001:2015 & AS9100D"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "design",
+     "quote": "PTH/SMT and HDI layout designs up to 32 layers with layout densities above 200 pins per sq."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "design",
+     "quote": "Flex & Rigid-Flex PCB"
+    },
+    {
+     "src": "design",
+     "quote": "Design Services of all types, including, Multi-Layer, Rigid, Flex, Rigid-Flex, Highly Complex & Dense."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "design",
+     "quote": "PCB layout designs done with High speed, accuracy, impedance control and length matching."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-050": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "design",
+     "quote": "PTH/SMT and HDI layout designs up to 32 layers with layout densities above 200 pins"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "Wire Harness, Electronic Systems, and Electro-Mechanical systems; Functional testing and Environmental testing of PCB and allied electronic items."
+    },
+    {
+     "src": "environmental-testing",
+     "quote": "Burn in Tester"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "home",
+     "quote": "(Designing, Manufacturing and Environmental Testing) a single point turnkey solution."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}

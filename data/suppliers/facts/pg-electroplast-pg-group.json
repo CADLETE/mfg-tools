@@ -1,0 +1,1286 @@
+{
+ "rows": [
+  {
+   "label": "NSE Symbol*",
+   "value": "PGEL",
+   "src": "assets-pdf-board-meeting-intimation-2025-2026-outcome-board-meeting-di",
+   "line": "ROW: NSE Symbol* | PGEL"
+  },
+  {
+   "label": "Name of the company*",
+   "value": "PG ELECTROPLAST LIMITED",
+   "src": "assets-pdf-board-meeting-intimation-2025-2026-outcome-board-meeting-di",
+   "line": "ROW: Name of the company* | PG ELECTROPLAST LIMITED"
+  },
+  {
+   "label": "BSE Scrip Code*",
+   "value": "533581",
+   "src": "assets-pdf-board-meeting-intimation-2025-2026-outcome-board-meeting-di",
+   "line": "ROW: BSE Scrip Code* | 533581"
+  },
+  {
+   "label": "MSE Symbol*",
+   "value": "NOTLISTED",
+   "src": "assets-pdf-board-meeting-intimation-2025-2026-outcome-board-meeting-di",
+   "line": "ROW: MSE Symbol* | NOTLISTED"
+  },
+  {
+   "label": "ISIN*",
+   "value": "INE457L01029",
+   "src": "assets-pdf-board-meeting-intimation-2025-2026-outcome-board-meeting-di",
+   "line": "ROW: ISIN* | INE457L01029"
+  },
+  {
+   "label": "Type of announcement*",
+   "value": "New",
+   "src": "assets-pdf-board-meeting-intimation-2025-2026-outcome-board-meeting-di",
+   "line": "ROW: Type of announcement* | New"
+  },
+  {
+   "label": "Event*",
+   "value": "1 | Dividend",
+   "src": "assets-pdf-board-meeting-intimation-2025-2026-outcome-board-meeting-di",
+   "line": "ROW: Event* | 1 | Dividend"
+  },
+  {
+   "label": "Meeting commencement time*",
+   "value": "16:45",
+   "src": "assets-pdf-board-meeting-intimation-2025-2026-outcome-board-meeting-di",
+   "line": "ROW: Meeting commencement time* | 16:45"
+  },
+  {
+   "label": "Meeting conclusion time*",
+   "value": "18:30",
+   "src": "assets-pdf-board-meeting-intimation-2025-2026-outcome-board-meeting-di",
+   "line": "ROW: Meeting conclusion time* | 18:30"
+  },
+  {
+   "label": "Type of dividend declared / recommended by the company*",
+   "value": "Final",
+   "src": "assets-pdf-board-meeting-intimation-2025-2026-outcome-board-meeting-di",
+   "line": "ROW: Type of dividend declared / recommended by the company* | Final"
+  },
+  {
+   "label": "Rate of Dividend recommended per equity share",
+   "value": "0.25",
+   "src": "assets-pdf-board-meeting-intimation-2025-2026-outcome-board-meeting-di",
+   "line": "ROW: Rate of Dividend recommended per equity share | 0.25"
+  },
+  {
+   "label": "Has Record Date/Book Closure been fixed",
+   "value": "No",
+   "src": "assets-pdf-board-meeting-intimation-2025-2026-outcome-board-meeting-di",
+   "line": "ROW: Has Record Date/Book Closure been fixed | No"
+  },
+  {
+   "label": "Details if \"Record Date/Book Closure has not been fixed\"",
+   "value": "NA",
+   "src": "assets-pdf-board-meeting-intimation-2025-2026-outcome-board-meeting-di",
+   "line": "ROW: Details if \"Record Date/Book Closure has not been fixed\" | NA"
+  },
+  {
+   "label": "Whether Date of General Meeting is fixed for the purpose of Dividend",
+   "value": "No",
+   "src": "assets-pdf-board-meeting-intimation-2025-2026-outcome-board-meeting-di",
+   "line": "ROW: Whether Date of General Meeting is fixed for the purpose of Dividend | No"
+  },
+  {
+   "label": "Details if \"Date of General Meeting is not fixed for the purpose of dividend\"",
+   "value": "NA",
+   "src": "assets-pdf-board-meeting-intimation-2025-2026-outcome-board-meeting-di",
+   "line": "ROW: Details if \"Date of General Meeting is not fixed for the purpose of dividend\" | NA"
+  },
+  {
+   "label": "Period for which dividend is declared",
+   "value": "Financial Year 2025-26",
+   "src": "assets-pdf-board-meeting-intimation-2025-2026-outcome-board-meeting-di",
+   "line": "ROW: Period for which dividend is declared | Financial Year 2025-26"
+  },
+  {
+   "label": "E-14 & 15, Site",
+   "value": "B, UPSIDC Industrial Area, | Plot No. A-2012 Supa Parner MIDC Industrial",
+   "src": "pdf-assets-images-annula-report-annual-report-2013-14-pdf",
+   "line": "E-14 & 15, Site - B, UPSIDC Industrial Area, | Plot No. A-2012 Supa Parner MIDC Industrial"
+  },
+  {
+   "label": "after one year and balance loan of Rs 1,66,49,000 I",
+   "value": "i s repayable on demand and there is no repayment",
+   "src": "pdf-assets-images-annula-report-annual-report-2013-14-pdf",
+   "line": "after one year and balance loan of Rs 1,66,49,000 I - i s repayable on demand and there is no repayment"
+  },
+  {
+   "label": "Rs 90,43,72,599 I",
+   "value": "has been utilized and the balance of Rs 30,20,77,401 I - is unutilized [refer note no.",
+   "src": "pdf-assets-images-annula-report-annual-report-2013-14-pdf",
+   "line": "Rs 90,43,72,599 I - has been utilized and the balance of Rs 30,20,77,401 I - is unutilized [refer note no."
+  },
+  {
+   "label": "Minimum Remuneration",
+   "value": "Where in any financial year, the Company has no profit or its profits are",
+   "src": "pdf-assets-images-annula-report-annual-report-2015-16-pdf",
+   "line": "Minimum Remuneration: Where in any financial year, the Company has no profit or its profits are"
+  },
+  {
+   "label": "APPOINTMENT & RESIGNATION",
+   "value": "During the reporting year, there has been no change in",
+   "src": "pdf-assets-images-annula-report-annual-report-2015-16-pdf",
+   "line": "APPOINTMENT & RESIGNATION: During the reporting year, there has been no change in"
+  },
+  {
+   "label": "a) AGM",
+   "value": "Date, time & Venue: Wednesday, 21st September 2016 at 11:00 A.M. at",
+   "src": "pdf-assets-images-annula-report-annual-report-2015-16-pdf",
+   "line": "a) AGM: Date, time & Venue: Wednesday, 21st September 2016 at 11:00 A.M. at"
+  },
+  {
+   "label": "e) Stock Code",
+   "value": "| ISIN No. INE457L01011,",
+   "src": "pdf-assets-images-annula-report-annual-report-2015-16-pdf",
+   "line": "e) Stock Code: | ISIN No. INE457L01011,"
+  },
+  {
+   "label": "E-14 & 15, Site",
+   "value": "B, UPSIDC Industrial Area, | Plot No. A-20/2 Supa Parner MIDC Industrial",
+   "src": "pdf-assets-images-annula-report-annual-report-2015-16-pdf",
+   "line": "E-14 & 15, Site - B, UPSIDC Industrial Area, | Plot No. A-20/2 Supa Parner MIDC Industrial"
+  },
+  {
+   "label": "Place of Signature",
+   "value": "Greater Noida, U.P. | Firm Registration No.: 017079N",
+   "src": "pdf-assets-images-annula-report-annual-report-2016-17-pdf",
+   "line": "Place of Signature: Greater Noida, U.P. | Firm Registration No.: 017079N"
+  },
+  {
+   "label": "Place",
+   "value": "New Delhi | C P No.: 14566",
+   "src": "pdf-assets-images-annula-report-annual-report-2017-18-pdf",
+   "line": "Place: New Delhi | C P No.: 14566"
+  },
+  {
+   "label": "Place",
+   "value": "Greater Noida | Membership No. A51305",
+   "src": "pdf-assets-images-annula-report-annual-report-2017-18-pdf",
+   "line": "Place: Greater Noida | Membership No. A51305"
+  },
+  {
+   "label": "Place",
+   "value": "Auditorium, Asia Pacific Institute of Management, No. 3 & 4 Institutional Area, Jasola, Opp. Sarita Vihar, New Delhi - 110025",
+   "src": "pdf-assets-images-annula-report-annual-report-2017-18-pdf",
+   "line": "Place: Auditorium, Asia Pacific Institute of Management, No. 3 & 4 Institutional Area, Jasola, Opp. Sarita Vihar, New Delhi - 110025"
+  },
+  {
+   "label": "Independent Directors",
+   "value": "| During the year, no such instances occurred that the",
+   "src": "pdf-assets-images-annula-report-annual-report-2018-19-pdf",
+   "line": "Independent Directors: | During the year, no such instances occurred that the"
+  },
+  {
+   "label": "Place",
+   "value": "New Delhi | ACS/ FCS No.: A32729",
+   "src": "pdf-assets-images-annula-report-annual-report-2018-19-pdf",
+   "line": "Place: New Delhi | ACS/ FCS No.: A32729"
+  },
+  {
+   "label": "Date",
+   "value": "15/05/2019 | C P No.: 20656",
+   "src": "pdf-assets-images-annula-report-annual-report-2018-19-pdf",
+   "line": "Date: 15/05/2019 | C P No.: 20656"
+  },
+  {
+   "label": "Place",
+   "value": "Auditorium, Asia Pacific Institute of Management, No. 3 & 4 Institutional Area,",
+   "src": "pdf-assets-images-annula-report-annual-report-2018-19-pdf",
+   "line": "Place: Auditorium, Asia Pacific Institute of Management, No. 3 & 4 Institutional Area,"
+  },
+  {
+   "label": "Place",
+   "value": "Delhi | ACS/ FCS No.: A42927",
+   "src": "pdf-assets-images-annula-report-annual-report-2020-21-pdf",
+   "line": "Place: Delhi | ACS/ FCS No.: A42927"
+  },
+  {
+   "label": "Date",
+   "value": "14/08/2021 | C P No. : 17148",
+   "src": "pdf-assets-images-annula-report-annual-report-2020-21-pdf",
+   "line": "Date: 14/08/2021 | C P No. : 17148"
+  },
+  {
+   "label": "Date",
+   "value": "14/08/2021 | M.No. - 42927",
+   "src": "pdf-assets-images-annula-report-annual-report-2020-21-pdf",
+   "line": "Date: 14/08/2021 | M.No. - 42927"
+  },
+  {
+   "label": "Place",
+   "value": "Delhi | C.P No. - 17148",
+   "src": "pdf-assets-images-annula-report-annual-report-2020-21-pdf",
+   "line": "Place: Delhi | C.P No. - 17148"
+  },
+  {
+   "label": "Dated",
+   "value": "05th June, 2021 | ACS No:A51305",
+   "src": "pdf-assets-images-annula-report-annual-report-2020-21-pdf",
+   "line": "Dated: 05th June, 2021 | ACS No:A51305"
+  },
+  {
+   "label": "Place",
+   "value": "Ghaziabad | ACS/ FCS No.: A42927",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf",
+   "line": "Place: Ghaziabad | ACS/ FCS No.: A42927"
+  },
+  {
+   "label": "Date",
+   "value": "07/09/2023 | C P No. : 17148",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf",
+   "line": "Date: 07/09/2023 | C P No. : 17148"
+  },
+  {
+   "label": "UDIN",
+   "value": "A042927E000955883 | PRB Certificate No: 3790/2023",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf",
+   "line": "UDIN: A042927E000955883 | PRB Certificate No: 3790/2023"
+  },
+  {
+   "label": "Place",
+   "value": "Ghaziabad | ACS No.: A42927",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf",
+   "line": "Place: Ghaziabad | ACS No.: A42927"
+  },
+  {
+   "label": "Date",
+   "value": "07/09/2023 | C P No.: 17148",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf",
+   "line": "Date: 07/09/2023 | C P No.: 17148"
+  },
+  {
+   "label": "UDIN",
+   "value": "A042927E000955806 | PRB Certificate No: 3790/2023",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf",
+   "line": "UDIN: A042927E000955806 | PRB Certificate No: 3790/2023"
+  },
+  {
+   "label": "Place",
+   "value": "Ghaziabad | C P No.: 17148",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf",
+   "line": "Place: Ghaziabad | C P No.: 17148"
+  },
+  {
+   "label": "Date",
+   "value": "07/09/2023 | PRB Certificate No: 3790/2023",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf",
+   "line": "Date: 07/09/2023 | PRB Certificate No: 3790/2023"
+  },
+  {
+   "label": "Date",
+   "value": "29/05/2023 | C P No.: 17148",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf",
+   "line": "Date: 29/05/2023 | C P No.: 17148"
+  },
+  {
+   "label": "UDIN",
+   "value": "A042927E000407335 | PRB Certificate No: 3790/2023",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf",
+   "line": "UDIN: A042927E000407335 | PRB Certificate No: 3790/2023"
+  },
+  {
+   "label": "Date",
+   "value": "25/07/2023 | C P No.: 17148",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf",
+   "line": "Date: 25/07/2023 | C P No.: 17148"
+  },
+  {
+   "label": "UDIN",
+   "value": "A042927E000671984 | PRB Certificate No: 3790/2023",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf",
+   "line": "UDIN: A042927E000671984 | PRB Certificate No: 3790/2023"
+  },
+  {
+   "label": "Place",
+   "value": "Ghaziabad | M.No. - 42927",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf",
+   "line": "Place: Ghaziabad | M.No. - 42927"
+  },
+  {
+   "label": "UDIN",
+   "value": "A042927E000955839 | PRB Certificate No: 3790/2023",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf",
+   "line": "UDIN: A042927E000955839 | PRB Certificate No: 3790/2023"
+  },
+  {
+   "label": "Nil (31st March 2022",
+   "value": "525 nos) equity shares in Indkal Technologies Private Limited | - | 0.52",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf",
+   "line": "Nil (31st March 2022: 525 nos) equity shares in Indkal Technologies Private Limited | - | 0.52"
+  },
+  {
+   "label": "Date",
+   "value": "May 26, 2023 | Membership No: 500607",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf",
+   "line": "Date : May 26, 2023 | Membership No: 500607"
+  }
+ ],
+ "statements": [
+  {
+   "text": "We are manufacturing TVs and Interactive Flat Panel Displays in sizes ranging from 32 inches to 100 inches and offer a wide variety of custom solutions to our clients.",
+   "src": "led-televisions-html"
+  },
+  {
+   "text": "PG ELECTROPLAST LIMITED will be held on Tuesday, 14th day of June, 2011 at 11.00 a.m.",
+   "src": "pdf-assets-images-annula-report-annual-report-2010-11-pdf"
+  },
+  {
+   "text": "| Registered Office of the Company from 10:00 a.m. to 1:00 p.m.",
+   "src": "pdf-assets-images-annula-report-annual-report-2010-11-pdf"
+  },
+  {
+   "text": "The company has not accepted any public deposits u/s 58A of the Companies Act,",
+   "src": "pdf-assets-images-annula-report-annual-report-2010-11-pdf"
+  },
+  {
+   "text": "STATEMENT UNDER SECTION 217 (2A) OF THE COMPANIES ACT, 1956",
+   "src": "pdf-assets-images-annula-report-annual-report-2010-11-pdf"
+  },
+  {
+   "text": "under section 217(2A) of the Companies Act, 1956.",
+   "src": "pdf-assets-images-annula-report-annual-report-2010-11-pdf"
+  },
+  {
+   "text": "U-119A, Shakarpur,",
+   "src": "pdf-assets-images-annula-report-annual-report-2013-14-pdf"
+  },
+  {
+   "text": "section 217(2A) of the Companies Act, 1956.",
+   "src": "pdf-assets-images-annula-report-annual-report-2013-14-pdf"
+  },
+  {
+   "text": "| Monday, 11.08.2014 at 10.30 A.M.",
+   "src": "pdf-assets-images-annula-report-annual-report-2013-14-pdf"
+  },
+  {
+   "text": "The | Company | has | Remuneration | within 45 days from the close of",
+   "src": "pdf-assets-images-annula-report-annual-report-2013-14-pdf"
+  },
+  {
+   "text": "| 9. MEANS OF COMMUNICATION | September, 2014: within 45 days",
+   "src": "pdf-assets-images-annula-report-annual-report-2013-14-pdf"
+  },
+  {
+   "text": "| ended and Annual results: Quarterly/Half | December, 20 14: within 45 days",
+   "src": "pdf-assets-images-annula-report-annual-report-2013-14-pdf"
+  },
+  {
+   "text": "| published in 'Financial Express' and | 2015: within 60 days from the close",
+   "src": "pdf-assets-images-annula-report-annual-report-2013-14-pdf"
+  },
+  {
+   "text": "Mav 2013 183.70 | 1 54.20 | ! 84.25 | 1 54.85 | processed within 15 days from the",
+   "src": "pdf-assets-images-annula-report-annual-report-2013-14-pdf"
+  },
+  {
+   "text": "| Central Government of India i n terms of sub-section (4A) of section 227 of the Act, we give i n",
+   "src": "pdf-assets-images-annula-report-annual-report-2013-14-pdf"
+  },
+  {
+   "text": "| i s to be paid under section 441A of the Companies Act, 1956 nor has it issued any Rules under",
+   "src": "pdf-assets-images-annula-report-annual-report-2013-14-pdf"
+  },
+  {
+   "text": "| The Company has opted t o avail the choice provided under paragraph 46A of AS-I 1 'The Effect o f Changes in",
+   "src": "pdf-assets-images-annula-report-annual-report-2013-14-pdf"
+  },
+  {
+   "text": "5.5 Unsecured loans from others of Rs 2.60 Crore (previous year Rs. 3.40 Crore) carries a interest rate of 13%.for loan of Rs 2.40 crore & 14%for loan of",
+   "src": "pdf-assets-images-annula-report-annual-report-2013-14-pdf"
+  },
+  {
+   "text": "| 11(4), 11A and 118 of the said Act, SEBl has issued certain directions for the company1 directors1 other entities t o comply with. However, as",
+   "src": "pdf-assets-images-annula-report-annual-report-2013-14-pdf"
+  },
+  {
+   "text": "1 | The Company has not made any provision f o r cess payable u l s 441A of the Companies Act, 1956. The said provision shall be made as and",
+   "src": "pdf-assets-images-annula-report-annual-report-2013-14-pdf"
+  },
+  {
+   "text": "| .~rmldde10)Su!puad s! q3!qm 956) PV sa!uediuo) aql JOWEuo!i3as lapun heduo: 3140 a u w aq JJOS u ~ u l r10j uo!le>!ldde paly req heduo> he!p!sqns aqi ' pai!u!l alerud Auedlooj sjailew puoue!a [p)",
+   "src": "pdf-assets-images-annula-report-annual-report-2013-14-pdf"
+  },
+  {
+   "text": "| 'UJnlaJ SalPS S I U ~ S ~ Ju~a~qJ 1a)JPJq U! aJn8lJaql, (t)",
+   "src": "pdf-assets-images-annula-report-annual-report-2013-14-pdf"
+  },
+  {
+   "text": "| 11(4), 11A and 11B of the said Act, SEBl has issued certain directions for the company/ directorsf other entities t o comply with. However, as",
+   "src": "pdf-assets-images-annula-report-annual-report-2013-14-pdf"
+  },
+  {
+   "text": "at 11:00 A.M at Auditorium, New Delhi Y.M.C.A. Tourist hostel, Jai Singh Roard, New Delhi-110",
+   "src": "pdf-assets-images-annula-report-annual-report-2015-16-pdf"
+  },
+  {
+   "text": "| 17/09/2016 at 9.00 A.M. & close on 20/09/2016 at 5:00 PM. Remote E-voting shall not",
+   "src": "pdf-assets-images-annula-report-annual-report-2015-16-pdf"
+  },
+  {
+   "text": "6A. OTHER COMMITTEES OF BOARD:",
+   "src": "pdf-assets-images-annula-report-annual-report-2015-16-pdf"
+  },
+  {
+   "text": "| Meeting | 11:00 A.M. | Singh Road, New Delhi-110 001",
+   "src": "pdf-assets-images-annula-report-annual-report-2015-16-pdf"
+  },
+  {
+   "text": "| Meeting | 10.30 A.M. | G.T. Karnal Road, Village -Alipur, Delhi -110 036",
+   "src": "pdf-assets-images-annula-report-annual-report-2015-16-pdf"
+  },
+  {
+   "text": "| Meeting | 10:30 A.M. | G.T. Karnal Road, Village -Alipur, Delhi -110 036",
+   "src": "pdf-assets-images-annula-report-annual-report-2015-16-pdf"
+  },
+  {
+   "text": "| The quarterly results of the Company are announced within 45 days of completion of",
+   "src": "pdf-assets-images-annula-report-annual-report-2015-16-pdf"
+  },
+  {
+   "text": "| each quarter & within 60 days of completion of March Quarter. The said information",
+   "src": "pdf-assets-images-annula-report-annual-report-2015-16-pdf"
+  },
+  {
+   "text": "transfers are processed within 15 days from the date of receipt. The Company obtains from",
+   "src": "pdf-assets-images-annula-report-annual-report-2015-16-pdf"
+  },
+  {
+   "text": "| extent of Regulation 55A;",
+   "src": "pdf-assets-images-annula-report-annual-report-2015-16-pdf"
+  },
+  {
+   "text": "| financial statements – Refer Note 25 A i), ii) & iii) to the financial statements;",
+   "src": "pdf-assets-images-annula-report-annual-report-2015-16-pdf"
+  },
+  {
+   "text": "| The Company has opted to avail the choice provided under paragraph 46A of AS-11 \"The Effect of",
+   "src": "pdf-assets-images-annula-report-annual-report-2015-16-pdf"
+  },
+  {
+   "text": "| basis of value determined under section 4A instead of determining the value under section 4 of the Central Excise Act,1944.The department has the",
+   "src": "pdf-assets-images-annula-report-annual-report-2015-16-pdf"
+  },
+  {
+   "text": "| contention that sale is institutional sale & valuation based on MRP under Section 4A is not applicable to the sale to ELCOT. The appeal made by the",
+   "src": "pdf-assets-images-annula-report-annual-report-2015-16-pdf"
+  },
+  {
+   "text": "| powers conferred upon SEBI under section 19 of the Securities and Exchange Board of India Act, 1992 read with section 11(1), 11(4), 11A and 11B of the",
+   "src": "pdf-assets-images-annula-report-annual-report-2015-16-pdf"
+  },
+  {
+   "text": "| conferred upon SEBI under section 19 of the Securities and Exchange Board of India Act, 1992 read with section 11(1), 11(4), 11A and 11B of the said Act,",
+   "src": "pdf-assets-images-annula-report-annual-report-2015-16-pdf"
+  },
+  {
+   "text": "September 2016 at 11:00 A.M. at Auditorium, New Delhi YMCA Tourist Hostel, Jai",
+   "src": "pdf-assets-images-annula-report-annual-report-2015-16-pdf"
+  },
+  {
+   "text": "| deposited at the Registered Office of the Company, not less than 48 hours before",
+   "src": "pdf-assets-images-annula-report-annual-report-2015-16-pdf"
+  },
+  {
+   "text": "on Wednesday, 21st September 2016 at 11:00 A.M. at Auditorium, New Delhi YMCA",
+   "src": "pdf-assets-images-annula-report-annual-report-2015-16-pdf"
+  },
+  {
+   "text": "| LIMITED (the “Company”) will be held on Tuesday, 26thday of September, 2017 at 11:30 A.M at Auditorium,",
+   "src": "pdf-assets-images-annula-report-annual-report-2016-17-pdf"
+  },
+  {
+   "text": "| start on 22/09/2017 at 10:00 A.M. & close on 25/09/2017 at 5:00 PM. Remote E-voting shall not be",
+   "src": "pdf-assets-images-annula-report-annual-report-2016-17-pdf"
+  },
+  {
+   "text": "6A. | OTHER COMMITTEES OF BOARD:",
+   "src": "pdf-assets-images-annula-report-annual-report-2016-17-pdf"
+  },
+  {
+   "text": "| General Meeting | 11:00 A.M. | Singh Road, New Delhi-110 001",
+   "src": "pdf-assets-images-annula-report-annual-report-2016-17-pdf"
+  },
+  {
+   "text": "| General Meeting | 10.30 A.M. | G.T. Karnal Road, Village -Alipur, Delhi -110 036",
+   "src": "pdf-assets-images-annula-report-annual-report-2016-17-pdf"
+  },
+  {
+   "text": "| General Meeting | 10:30 A.M. | G.T. Karnal Road, Vil lage -Alipur, Delhi -110 036",
+   "src": "pdf-assets-images-annula-report-annual-report-2016-17-pdf"
+  },
+  {
+   "text": "| The quarterly results of the Company are announced within 45 days of completion of each quarter &",
+   "src": "pdf-assets-images-annula-report-annual-report-2016-17-pdf"
+  },
+  {
+   "text": "| within 60 days of completion of March Quarter. The said information was sent to the concerned stock",
+   "src": "pdf-assets-images-annula-report-annual-report-2016-17-pdf"
+  },
+  {
+   "text": "| Committee and all valid transfers are processed within 15 days from the date of receipt. The Company",
+   "src": "pdf-assets-images-annula-report-annual-report-2016-17-pdf"
+  },
+  {
+   "text": "| of Regulation 55A;",
+   "src": "pdf-assets-images-annula-report-annual-report-2016-17-pdf"
+  },
+  {
+   "text": "| statements – Refer Note 25A to the financial statements;",
+   "src": "pdf-assets-images-annula-report-annual-report-2016-17-pdf"
+  },
+  {
+   "text": "| The Company has opted to avail the choice provided under paragraph 46A of AS-11 \"The Effect of Changes in",
+   "src": "pdf-assets-images-annula-report-annual-report-2016-17-pdf"
+  },
+  {
+   "text": "| 1701 each and 6 EQI of USD 11,100 each) which is payable in 2 EQI of USD 11100 w.e.f. 15.5.2017 in respect of plant & machineries purchased on",
+   "src": "pdf-assets-images-annula-report-annual-report-2016-17-pdf"
+  },
+  {
+   "text": "| b. Outstanding amount of Rs 4,06,53,605 ( Previous year Nil) payable in 4 monthly instalment of Rs 58,93,924 w.e.f 16.5.2017 and Rs 54,86,761",
+   "src": "pdf-assets-images-annula-report-annual-report-2016-17-pdf"
+  },
+  {
+   "text": "| powers conferred upon SEBI under section 19 of the Securities and Exchange Board of India Act, 1992 read with section 11(1), 11(4), 11A and 11B of the said",
+   "src": "pdf-assets-images-annula-report-annual-report-2016-17-pdf"
+  },
+  {
+   "text": "on 26thSeptember 2017 at 11:30 A.M. at Auditorium, Ghalib Institute, Aiwan-E-Ghalib Marg, New",
+   "src": "pdf-assets-images-annula-report-annual-report-2016-17-pdf"
+  },
+  {
+   "text": "| Registered Office of the Company, not less than 48 hours before the commencement of the",
+   "src": "pdf-assets-images-annula-report-annual-report-2016-17-pdf"
+  },
+  {
+   "text": "mobile manufacturing services and in 2017 a PU Paint shop",
+   "src": "pdf-assets-images-annula-report-annual-report-2017-18-pdf"
+  },
+  {
+   "text": "U-119A, Shakarpur, New Delhi-110092,",
+   "src": "pdf-assets-images-annula-report-annual-report-2017-18-pdf"
+  },
+  {
+   "text": "| 15th Annual General Meeting | 26.09.2017 at 11:30 A.M. Auditorium, Ghalib Institute, Aiwan-E-Ghalib | Nil",
+   "src": "pdf-assets-images-annula-report-annual-report-2017-18-pdf"
+  },
+  {
+   "text": "| 14th Annual General Meeting | 21.09.2016 at 11:00 A.M. Auditorium, New Delhi YMCA Tourist Hostel, | Four",
+   "src": "pdf-assets-images-annula-report-annual-report-2017-18-pdf"
+  },
+  {
+   "text": "| 13th Annual General Meeting | 26.09.2015 at 11:00 A.M. Auditorium, New Delhi YMCA Tourist Hostel, | Nil",
+   "src": "pdf-assets-images-annula-report-annual-report-2017-18-pdf"
+  },
+  {
+   "text": "| The quarterly results of the Company are announced within 45 days of completion of each quarter & within 60 days of completion",
+   "src": "pdf-assets-images-annula-report-annual-report-2017-18-pdf"
+  },
+  {
+   "text": "| Stakeholders Relationship Committee and all valid transfers are processed within 15 days from the date of receipt. The Company",
+   "src": "pdf-assets-images-annula-report-annual-report-2017-18-pdf"
+  },
+  {
+   "text": "(iii) The Depositories Act, 1996 and the Regulations and Bye-laws framed thereunder to the extent of Regulation 55A;",
+   "src": "pdf-assets-images-annula-report-annual-report-2017-18-pdf"
+  },
+  {
+   "text": "| Total cash and cash equivalents (refer note no. 11a) | 154.93 | 235.96",
+   "src": "pdf-assets-images-annula-report-annual-report-2017-18-pdf"
+  },
+  {
+   "text": "| and default. Further, in most of the cases, the Company normally allow credit period of 30-90 days to all customers which vary",
+   "src": "pdf-assets-images-annula-report-annual-report-2017-18-pdf"
+  },
+  {
+   "text": "| of the people by paying excise duty on the basis of value determined under section 4A instead of determining the value under",
+   "src": "pdf-assets-images-annula-report-annual-report-2017-18-pdf"
+  },
+  {
+   "text": "| MRP under Section 4A is not applicable to the sale to ELCOT. The appeal made by the Company was allowed by the CESTAT ,New",
+   "src": "pdf-assets-images-annula-report-annual-report-2017-18-pdf"
+  },
+  {
+   "text": "| THE PROXY NEED NOT BE A MEMBER OF THE COMPANY. THE | e-voting shall start on 26/09/2018 at 10.00 A.M. & close on",
+   "src": "pdf-assets-images-annula-report-annual-report-2017-18-pdf"
+  },
+  {
+   "text": "10:30 A.M. at Auditorium, Asia Pacific Institute of Management, No. 3 & 4 Institutional Area, Jasola, Opp. Sarita Vihar, New Delhi – 110025 and",
+   "src": "pdf-assets-images-annula-report-annual-report-2017-18-pdf"
+  },
+  {
+   "text": "| than 48 hours before the commencement of the Meeting.",
+   "src": "pdf-assets-images-annula-report-annual-report-2017-18-pdf"
+  },
+  {
+   "text": "| Manufacturer (ODM). in 7.5 Kg,",
+   "src": "pdf-assets-images-annula-report-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "| 8 Kg and 8.5 Kg capacities",
+   "src": "pdf-assets-images-annula-report-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "U-119A, Shakarpur, | Gachibowli Financial District,",
+   "src": "pdf-assets-images-annula-report-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "| automatic washing machine model of 6kg and 6.5kg, | Indian Equity markets across brokerage firms, Mutual",
+   "src": "pdf-assets-images-annula-report-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "| 7.5kg, 8kg and 8.5kg under the newly started ODM | & unlisted companies and Investment advisory.",
+   "src": "pdf-assets-images-annula-report-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "| of Room AC IDU and is seeing good response from | Further in compliance of regulation 17(1A) of SEBI",
+   "src": "pdf-assets-images-annula-report-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "| directors and members at least 7 days before",
+   "src": "pdf-assets-images-annula-report-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "Medicine, Bachelor of Surgery (MBBS) and Doctor of | should be given atleast 10 days before the date of",
+   "src": "pdf-assets-images-annula-report-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "| The quarterly results of the Company are announced within 45 days of completion of each quarter & within 60",
+   "src": "pdf-assets-images-annula-report-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "| a) | AGM: Date, time & Venue: 09.08.2019 at 11.00 A.M. at Auditorium, Asia Pacific Institute of Management, No. 3",
+   "src": "pdf-assets-images-annula-report-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "(iii) Depositories Act, 1996 and the Regulations and Byelaws framed thereunder to the extent of Regulation 55A;",
+   "src": "pdf-assets-images-annula-report-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "| Total cash and cash equivalents (refer note no. 11a) | 371.42 | 154.93",
+   "src": "pdf-assets-images-annula-report-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "| cases, the Company normally allow credit period of 30-90 days to all customers which vary from customer to",
+   "src": "pdf-assets-images-annula-report-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "| under section 4A instead of determining the value under section 4 of the Central Excise Act,1944.The department",
+   "src": "pdf-assets-images-annula-report-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "| has the contention that sale is institutional sale & valuation based on MRP under Section 4A is not applicable to",
+   "src": "pdf-assets-images-annula-report-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "11:00 A.M. at Auditorium, Asia Pacific Institute of Management, No. 3 & 4 Institutional Area, Jasola, Opp. Sarita Vihar, New Delhi",
+   "src": "pdf-assets-images-annula-report-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "| not less than 48 hours before the commencement of the Meeting.",
+   "src": "pdf-assets-images-annula-report-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "| in pipeline: 10 Nos.",
+   "src": "pdf-assets-images-annula-report-annual-report-2019-20-pdf"
+  },
+  {
+   "text": "| Total Employees 921 Nos.",
+   "src": "pdf-assets-images-annula-report-annual-report-2019-20-pdf"
+  },
+  {
+   "text": "| Total No. of Customers served: 30 Nos.",
+   "src": "pdf-assets-images-annula-report-annual-report-2019-20-pdf"
+  },
+  {
+   "text": "Government of India and regulators have announced a slew | 15 days revenue due to ‘lockdown’ in March 2020. EBIDTA",
+   "src": "pdf-assets-images-annula-report-annual-report-2019-20-pdf"
+  },
+  {
+   "text": "U-119A, Shakarpur, | Financial District, Nanakramguda,",
+   "src": "pdf-assets-images-annula-report-annual-report-2019-20-pdf"
+  },
+  {
+   "text": "Electric, Jabil Technologies, Jaquar, Voltas, Vego, | despite losing sales of ~15 days in March 2020 due to",
+   "src": "pdf-assets-images-annula-report-annual-report-2019-20-pdf"
+  },
+  {
+   "text": "| Finance Limited to 11.00 % | 6 to 24 months- 4 nos | ranging",
+   "src": "pdf-assets-images-annula-report-annual-report-2019-20-pdf"
+  },
+  {
+   "text": "| present and future of Unit 4 & 5 of the Company; WCDL( sub-Limit of CC limits) was given for 90 days only.",
+   "src": "pdf-assets-images-annula-report-annual-report-2019-20-pdf"
+  },
+  {
+   "text": "| has the contention that sale is institutional sale & valuation based on MRP under Section 4A is not applicable to the",
+   "src": "pdf-assets-images-annula-report-annual-report-2019-20-pdf"
+  },
+  {
+   "text": "| from 24/09/2020, (10.00 a.m.) upto 25/09/2020",
+   "src": "pdf-assets-images-annula-report-annual-report-2019-20-pdf"
+  },
+  {
+   "text": "| (10.00 a.m.) till Monday, 28/09/2020",
+   "src": "pdf-assets-images-annula-report-annual-report-2019-20-pdf"
+  },
+  {
+   "text": "| 24/09/2020, (10.00 a.m.) upto 25/09/2020 | i. | The Company has appointed Ms. Puja",
+   "src": "pdf-assets-images-annula-report-annual-report-2019-20-pdf"
+  },
+  {
+   "text": "of the provisions of Sections 196, 197, 203 of the Companies | the year despite losing sales of 15 days in March 2020",
+   "src": "pdf-assets-images-annula-report-annual-report-2019-20-pdf"
+  },
+  {
+   "text": "to invest and develop capacities for 5mm and 7mm Heat Exchanger lines, injection Moulding components, system copper",
+   "src": "pdf-assets-images-annula-report-annual-report-2020-21-pdf"
+  },
+  {
+   "text": "| U-119A, Shakarpur, New Delhi-110092",
+   "src": "pdf-assets-images-annula-report-annual-report-2020-21-pdf"
+  },
+  {
+   "text": "preference for the large-size segment (43 inches) along with demand for",
+   "src": "pdf-assets-images-annula-report-annual-report-2020-21-pdf"
+  },
+  {
+   "text": "| under sub-section (1) of section 148 of the Companies Act, 2013 w.r.t. | of business and at arm’s length. There are no materially significant",
+   "src": "pdf-assets-images-annula-report-annual-report-2020-21-pdf"
+  },
+  {
+   "text": "| 6A. OTHER COMMITTEES OF BOARD:",
+   "src": "pdf-assets-images-annula-report-annual-report-2020-21-pdf"
+  },
+  {
+   "text": "| 18th Annual General Meeting | 29/09/2020 at 11:00 A.M. | Conducted through Video Conferencing | Two",
+   "src": "pdf-assets-images-annula-report-annual-report-2020-21-pdf"
+  },
+  {
+   "text": "| 17th Annual General Meeting | 09/08/2019 at 11:00 A.M. | Auditorium, Asia Pacific Institute of | Three",
+   "src": "pdf-assets-images-annula-report-annual-report-2020-21-pdf"
+  },
+  {
+   "text": "| 16th Annual General Meeting | 29/09/2018 at 10.30 A.M. | Auditorium, Asia Pacific Institute of | Nil",
+   "src": "pdf-assets-images-annula-report-annual-report-2020-21-pdf"
+  },
+  {
+   "text": "| a) | AGM: Date, time & Venue: 29/09/2021 at 11.00 A.M. at through",
+   "src": "pdf-assets-images-annula-report-annual-report-2020-21-pdf"
+  },
+  {
+   "text": "| 45 days of completion of each quarter & within 60 days of",
+   "src": "pdf-assets-images-annula-report-annual-report-2020-21-pdf"
+  },
+  {
+   "text": "| thereunder to the extent of Regulation 55A;",
+   "src": "pdf-assets-images-annula-report-annual-report-2020-21-pdf"
+  },
+  {
+   "text": "| to 10.51% | months -2 Nos loan accounts | months -4 Nos loan accounts",
+   "src": "pdf-assets-images-annula-report-annual-report-2020-21-pdf"
+  },
+  {
+   "text": "| to 9.80% | months- 3 Nos loan accounts | months- 3 Nos loan accounts | hypothecation of",
+   "src": "pdf-assets-images-annula-report-annual-report-2020-21-pdf"
+  },
+  {
+   "text": "| to 9.05% | months- 4 nos loan accounts | months- 4 nos loan accounts | under the",
+   "src": "pdf-assets-images-annula-report-annual-report-2020-21-pdf"
+  },
+  {
+   "text": "5. Sundram Finance Limited 9.25 % | 11.35 | In EMIs of 12 months- 4 nos | 25.41 | In EMIs ranging from 6 to 24 | loan",
+   "src": "pdf-assets-images-annula-report-annual-report-2020-21-pdf"
+  },
+  {
+   "text": "| to 11.00 % | loan accounts | months- 4 nos loan accounts",
+   "src": "pdf-assets-images-annula-report-annual-report-2020-21-pdf"
+  },
+  {
+   "text": "| and future of Unit 4 & 5 of the Company; WCDL( sub-Limit of CC limits) was given for 90 days only and to be renewed thereafter. II. Collateral",
+   "src": "pdf-assets-images-annula-report-annual-report-2020-21-pdf"
+  },
+  {
+   "text": "| cases, the Company normally allow credit period of 30-90 days to all customers which vary from customer to customer except mould & dies",
+   "src": "pdf-assets-images-annula-report-annual-report-2020-21-pdf"
+  },
+  {
+   "text": "| on the basis of value determined under section 4A instead of determining the value under section 4 of the Central Excise Act,1944.The department",
+   "src": "pdf-assets-images-annula-report-annual-report-2020-21-pdf"
+  },
+  {
+   "text": "| has the contention that sale is institutional sale & valuation based on MRP under Section 4A is not applicable to the sale to ELCOT. The appeal made",
+   "src": "pdf-assets-images-annula-report-annual-report-2020-21-pdf"
+  },
+  {
+   "text": "| months -2 Nos loan accounts",
+   "src": "pdf-assets-images-annula-report-annual-report-2020-21-pdf"
+  },
+  {
+   "text": "| months- 3 Nos loan accounts",
+   "src": "pdf-assets-images-annula-report-annual-report-2020-21-pdf"
+  },
+  {
+   "text": "| months- 4 nos loan accounts",
+   "src": "pdf-assets-images-annula-report-annual-report-2020-21-pdf"
+  },
+  {
+   "text": "| 5. Sundram Finance Limited | \"9.25 % | 11.35 | In EMIs of 12 months- 4 nos loan",
+   "src": "pdf-assets-images-annula-report-annual-report-2020-21-pdf"
+  },
+  {
+   "text": "| assets present and future of Unit 4 & 5 of the group; WCDL( sub-Limit of CC limits) was given for 90 days only and to be renewed",
+   "src": "pdf-assets-images-annula-report-annual-report-2020-21-pdf"
+  },
+  {
+   "text": "| period of 30-90 days to all customers which vary from customer to customer except mould & dies business. In case of mould & dies business, advance",
+   "src": "pdf-assets-images-annula-report-annual-report-2020-21-pdf"
+  },
+  {
+   "text": "| 2021 at 9.00 a.m. (IST) and ends on Tuesday, September 28, 2021",
+   "src": "pdf-assets-images-annula-report-annual-report-2020-21-pdf"
+  },
+  {
+   "text": "| period starting from Saturday, September 25, 2021 (09:00 a.m.) | Exchange of India Limited at www.nseindia.com and on the website",
+   "src": "pdf-assets-images-annula-report-annual-report-2020-21-pdf"
+  },
+  {
+   "text": "| September 25, 2021 (from 09.00 a.m.) to September 27, 2021 (upto",
+   "src": "pdf-assets-images-annula-report-annual-report-2020-21-pdf"
+  },
+  {
+   "text": "with screen sizes of up to 70 inches. We operate from a fully integrated facility,",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "| Total training hours: 7,378 hours | Revenue from operations:",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "| 5,150 kW | Product SKUs: 795",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "| with the primary goal of making 24x7 power available to all",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "| washing machines in capacities ranging from 6 – 14 kg and",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "| 6.5 – 7.5 kg, respectively.",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "| adherence to the Company’s policies, safeguarding of its | Companies Act, 2013 w.r.t. the business activities carried",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "| H 10/- each pursuant to conversion of 10,76,904 17.96%Compulsorily Convertible Debentures (“CCDs”) at a conversion price of",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "| Meeting | 11:30 A.M. | at P-4/2 To P-4/6, Site-B, UPSIDC Industrial",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "| Meeting | 11:00 A.M. | at P-4/2 To P-4/6, Site-B, UPSIDC Industrial",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "| within 45 days of completion of each quarter & within",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "| 60 days of completion of March Quarter. However, | Scrip Code in BSE | 533581",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "| 55A; | i. | Secretarial Standards issued by The Institute of Company",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "| 55A; NA | • | The Board of Directors of the Company is duly constituted",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "| 4. | Vishal Gupta | B-15, Kalindi Colony, Opp. Maharani Bagh, | 00184809 | AAHPG5643A | Director",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "| (d) Total CSR obligation for the financial year (7a+7b+7c): H 32.87 Lakh",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "(d) Trade receivables are no-interest bearing and are generally on terms of 30-90 days of credit period.",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "| 10,76,904, 17.96%Compulsorily Convertible Debentures (“CCDs”) allotted on preferential basis on July 01, 2021 and unpaid coupon amount accrued",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "| 12 | HDFC Bank | Vehicle loan | 1.54 | 5.86 | 7.40 | 5.43 | Repayment in 15 nos EMIs | Secured by hypothecation of vehicle acquired",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "| 13 | ICICI Bank | Vehicle loan | 13.67 | 5.72 | - | 0.67 | Repayment in 37 nos EMIs | under the respective vehicle loan.",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "| 14 | Axis Bank | Vehicle loan | 31.51 | 27.09 | 58.60 | 51.63 | In ranging of 1 to 21 nos EMIs",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "| 3 | Vehicle | Vehicle loan | 31.22 | 16.93 | 48.15 | 15.71 | Repayment in monthly 32 Nos EMIs - 2 nos | Secured by hypothecation of vehicle acquired under the respective",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "| (Hongkong) | reapayable in 2 nos insatallments & Rs",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "| Limited | 188.49 lacs in monthly reapayble in 16 nos",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "| Trade receivable are non-interest bearing and are generally on terms of 30-90 days.",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "| Life expectancy/ Mortality rate* | 100% of IALM | 100% of IALM | 100%of IALM | 100% of IALM",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "| 30-90 days to all customers which vary from customer to customer except mould & dies business. In case of mould & dies",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "| state Govt. to poor section of the people by paying excise duty on the basis of value determined under section 4A instead of",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "| sale & valuation based on MRP under Section 4A is not applicable to the sale to ELCOT. The appeal made by the Company was",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "(c) Trade receivables are no-interest bearing and are generally on terms of 30-90 days of credit period.",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "| 3 | Vehicle | Vehicle loan | 31.22 | 16.93 | 48.15 | 15.71 | Repayable in 32 Nos EMIs | Secured by hypothecation of vehicle acquired under the respective",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "| Trade receivable are non-interest bearing and are generally on terms of 30-90 days. |",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "| Life expectancy/ Mortality rate* | 100% of IALM | 100% of IALM | 100%of IALM | 100%of IALM",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "| under section 4A instead of determining the value under section 4 of the Central Excise Act,1944.The department has the",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "| contention that sale is institutional sale & valuation based on MRP under Section 4A is not applicable to the sale to ELCOT.",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "| commences on Tuesday, September 26, 2023 at 9.00 a.m. | Scrutinizer Report of the total votes cast in favour or",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "| 26, 2023 (09:00 a.m. IST) up to Thursday, September 28, | 2023.",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "| OAVM or view the live webcast of AGM provided by KFin | (09:00 a.m. IST) up to Thursday, September 28, 2023",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "| 4) The trading window may be re-opened after closure, not earlier than 48 hours after the",
+   "src": "pdf-assets-images-codes-and-policies-code-20of-20conduct-20for-20prohibiti"
+  },
+  {
+   "text": "2A Relationship with the Applicant (Self/Immediate Relative)",
+   "src": "pdf-assets-images-codes-and-policies-code-20of-20conduct-20for-20prohibiti"
+  },
+  {
+   "text": "Regulations, 2025 w.e.f. June 10, 2025.",
+   "src": "pdf-assets-images-codes-and-policies-code-20of-20practices-20and-20procedu"
+  },
+  {
+   "text": "| 2018 w.e.f April 01, 2019.",
+   "src": "pdf-assets-images-codes-and-policies-code-20of-20practices-20and-20procedu"
+  },
+  {
+   "text": "| Regulations, 2020 w.e.f July 17, 2020.",
+   "src": "pdf-assets-images-codes-and-policies-code-20of-20practices-20and-20procedu"
+  },
+  {
+   "text": "(Second Amendment) Regulations, 2023 w.e.f. July 15, 2023.",
+   "src": "pdf-assets-images-codes-and-policies-code-20of-20practices-20and-20procedu"
+  },
+  {
+   "text": "| (Under Regulation 3 (2A) of SEBI (Prohibition of Insider Trading)",
+   "src": "pdf-assets-images-codes-and-policies-code-20of-20practices-20and-20procedu"
+  },
+  {
+   "text": "be for “legitimate purposes” as defined under Regulation 3(2A), and form part of the",
+   "src": "pdf-assets-images-codes-and-policies-code-20of-20practices-20and-20procedu"
+  },
+  {
+   "text": "| [Under Regulation 9A (5) of SEBI (Prohibition of Insider Trading)",
+   "src": "pdf-assets-images-codes-and-policies-code-20of-20practices-20and-20procedu"
+  },
+  {
+   "text": "In compliance with Regulation 9A(5) of SEBI (Prohibition of Insider Trading) Regulations,",
+   "src": "pdf-assets-images-codes-and-policies-code-20of-20practices-20and-20procedu"
+  },
+  {
+   "text": "| Management shall affirm compliance of this Code within 30 days of close of every",
+   "src": "pdf-assets-images-codes-and-policies-codeofconductforboardmember-seniorman"
+  },
+  {
+   "text": "We offer semi-automatic washing machines in capacities ranging from 6 kg to 14 kg and fully-automatic washing machines in capacities ranging from 6 kg to 9 kg with 5-star energy ratings from BEE.",
+   "src": "washing-machine-html"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "| !euo!~eu~a~ul ra!Slouq~al | . eidng ( j n ~ )",
+   "src": "pdf-assets-images-annula-report-annual-report-2013-14-pdf"
+  },
+  {
+   "text": "iv. | You will reach the Password change menu, wherein you are required to mandatorily change",
+   "src": "pdf-assets-images-annula-report-annual-report-2015-16-pdf"
+  },
+  {
+   "text": "The consumer electronics industry is probably the most dynamic, most fast changing industry in the",
+   "src": "pdf-assets-images-annula-report-annual-report-2015-16-pdf"
+  },
+  {
+   "text": "market in the world; the market is estimated to reach USD12.5 billion in 2016. By 2020, the",
+   "src": "pdf-assets-images-annula-report-annual-report-2015-16-pdf"
+  },
+  {
+   "text": "The production is expected to reach to USD104 billion by 2020.",
+   "src": "pdf-assets-images-annula-report-annual-report-2015-16-pdf"
+  },
+  {
+   "text": "iv. | You will reach the Password change menu, wherein you are required to mandatorily change your",
+   "src": "pdf-assets-images-annula-report-annual-report-2016-17-pdf"
+  },
+  {
+   "text": "medium term has the potential to reach 8%.",
+   "src": "pdf-assets-images-annula-report-annual-report-2017-18-pdf"
+  },
+  {
+   "text": "GDP is expected to reach US$5 trillion by 2025 as the economic | the biggest catalyst for this shift in economic balance. In India,",
+   "src": "pdf-assets-images-annula-report-annual-report-2017-18-pdf"
+  },
+  {
+   "text": "| iv. | You will reach the Password change menu, wherein you",
+   "src": "pdf-assets-images-annula-report-annual-report-2017-18-pdf"
+  },
+  {
+   "text": "Bigger Portfolio. Better Reach. | 20-21",
+   "src": "pdf-assets-images-annula-report-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "| Y-o-Y to reach the record ` 512",
+   "src": "pdf-assets-images-annula-report-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "| dynamic business environment.",
+   "src": "pdf-assets-images-annula-report-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "ISO 14001:2015 | We produce",
+   "src": "pdf-assets-images-annula-report-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "ISO 18001:2007 | quality products",
+   "src": "pdf-assets-images-annula-report-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "IATF 16949:2016",
+   "src": "pdf-assets-images-annula-report-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "ISO 9001:2015 | certi�cations",
+   "src": "pdf-assets-images-annula-report-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "Bigger Portfolio. Better Reach.",
+   "src": "pdf-assets-images-annula-report-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "governance programs, government thrust on local | rural areas is expected to reach 76%-78% in FY 20 from",
+   "src": "pdf-assets-images-annula-report-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "contributing towards the growth of the Electronics Sector. | households in India is expected to reach 200 million by",
+   "src": "pdf-assets-images-annula-report-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "| CAGR of 9% to reach � 3.15 trillion (US$48.37 billion) in",
+   "src": "pdf-assets-images-annula-report-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "| iv. You will reach the Password change menu,",
+   "src": "pdf-assets-images-annula-report-annual-report-2018-19-pdf"
+  },
+  {
+   "text": "| dynamic busi | to address",
+   "src": "pdf-assets-images-annula-report-annual-report-2019-20-pdf"
+  },
+  {
+   "text": "billion) in 2019 and it is expected to reach `1,480 billion",
+   "src": "pdf-assets-images-annula-report-annual-report-2019-20-pdf"
+  },
+  {
+   "text": "India is expected to reach US$ 400 billion by FY24. | dynamics works, Indian EMS players could become",
+   "src": "pdf-assets-images-annula-report-annual-report-2019-20-pdf"
+  },
+  {
+   "text": "| SS-2 and Regulation 44 of the SEBI | v. | You will reach the password change",
+   "src": "pdf-assets-images-annula-report-annual-report-2019-20-pdf"
+  },
+  {
+   "text": "| improvement to address a dynamic business",
+   "src": "pdf-assets-images-annula-report-annual-report-2020-21-pdf"
+  },
+  {
+   "text": "| SMT lines & Wave Soldering machines are equipped to handle both RoHS & Non-RoHS PCB Assembly work. Our processes &",
+   "src": "pdf-assets-images-annula-report-annual-report-2020-21-pdf"
+  },
+  {
+   "text": "| flourish and thrive at a dynamic workplace.",
+   "src": "pdf-assets-images-annula-report-annual-report-2020-21-pdf"
+  },
+  {
+   "text": "also encouraging consumers to opt for energy-efficient technologies. | a CAGR of 44% between 2020-2027 to reach annual sales of 6.34 million",
+   "src": "pdf-assets-images-annula-report-annual-report-2020-21-pdf"
+  },
+  {
+   "text": "are equipped to handle both RoHS & Non- RoHS PCB Assembly work. Our | semi-automatic and fully automatic washing machines. The company has",
+   "src": "pdf-assets-images-annula-report-annual-report-2020-21-pdf"
+  },
+  {
+   "text": "processes. Protecting the environment, providing the right working | considering our growth strategy and the dynamic business environment",
+   "src": "pdf-assets-images-annula-report-annual-report-2020-21-pdf"
+  },
+  {
+   "text": "| IV. Option will be made available to reach e-Voting page without",
+   "src": "pdf-assets-images-annula-report-annual-report-2020-21-pdf"
+  },
+  {
+   "text": "e. | Members may click on the ‘Instapoll’ icon to reach the resolution | the office as Statutory Auditors of the Company till the conclusion of",
+   "src": "pdf-assets-images-annula-report-annual-report-2020-21-pdf"
+  },
+  {
+   "text": "| Expanding our reach",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "Sharpening our | Expanding our reach",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "| technological innovation. | dynamic business environment. | Manufacturing, Crossflow Fans",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "We have remained agile, while adapting to the dynamic operating | electronic component | A TV manufacturing | and Audio Products turing | Line was set up",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "| Machine industry. | presence but, also deepen our reach. | crack new niches.",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "as one of the largest and most backward integrated | manufacturing capabilities for various components | ISO 9001:2015, 14001:2015, ISO 45001:2018, UL",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "AC manufacturing plants at a single location in India, | This comprehensive approach reinforces our value | to deliver comprehensive end-to-end solutions for | E520496 and IATF 16949:2016, reflecting our",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "| Atmanirbhar Bharat | and expand our reach. | manufacturing units to meet demand.",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "At PGEL, we have a diverse and competent talent pool. Our team | Dynamic",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "members to help them reach",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "at current prices is estimated to reach H 14.9 lakh annually | capex cycle.",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "reach USD 21.18 billion by 2025.3 | domestic and international businesses striving for the market",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "reach consumers in rural and semi-urban areas and meet their | Overview of our operational segments",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "advantage in a dynamic operating environment.",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "| changing industry dynamic and evolving complexity.",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "| - | Quality Management System ISO 9001:2015",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "| - | Environment Management System ISO 14001:2015",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "| - | Occupational Health Safety Management System ISO 45001:2018",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "| - International Automotive Task Force (IATF) 16949:2016",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "| (RoHS) process. The company, in an effort towards reducing the carbon",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "| Directive (RoHS) process. The company, in an effort towards reducing",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "| IV. Click on company name or e-Voting service provider | IV. The option will be made available to reach e-Voting page",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "e. | Members may click on the 'Instapoll' icon to reach the | networks. Use of a stable Wi-Fi or LAN connection can",
+   "src": "pdf-assets-images-annula-report-annual-report-2022-23-pdf"
+  },
+  {
+   "text": "THE GEOGRAPHIC REACH:",
+   "src": "pdf-assets-images-codes-and-policies-csr-policy-pdf"
+  }
+ ]
+}

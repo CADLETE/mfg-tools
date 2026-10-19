@@ -1,0 +1,318 @@
+{
+ "rows": [
+  {
+   "label": "Example",
+   "value": "12.15 × 30.05 MM. More than 2 decimal digits will round up automatically.",
+   "src": "pcb-quote",
+   "line": "Example: 12.15 × 30.05 MM. More than 2 decimal digits will round up automatically."
+  }
+ ],
+ "statements": [
+  {
+   "text": "24 hours on working days",
+   "src": "customer-support"
+  },
+  {
+   "text": "inside the equipment. Depending on the selected material and design, thickness options may include 0.4 mm, 0.8",
+   "src": "pcb-manufacturer-in-ahmedabad"
+  },
+  {
+   "text": "mm, 1.0 mm, 1.2 mm, 1.6 mm, 2.0 mm, 2.4 mm and 3.2 mm. A 1.6 mm board is widely used, while thinner or thicker",
+   "src": "pcb-manufacturer-in-ahmedabad"
+  },
+  {
+   "text": "Copper thickness is commonly specified by copper weight. Typical requirements may include 1 oz, approximately",
+   "src": "pcb-manufacturer-in-ahmedabad"
+  },
+  {
+   "text": "35 μm; 2 oz, approximately 70 μm; and 3 oz, approximately 105 μm. Copper weight should be selected according",
+   "src": "pcb-manufacturer-in-ahmedabad"
+  },
+  {
+   "text": "FR-1, XPC, CEM-3 and metal-core aluminium. Board thicknesses may range from 0.4 mm to 3.2 mm, while common",
+   "src": "pcb-manufacturer-in-ahmedabad"
+  },
+  {
+   "text": "copper requirements include 1 oz, 2 oz and 3 oz. Surface-finish options may include roller tin, tin-lead",
+   "src": "pcb-manufacturer-in-ahmedabad"
+  },
+  {
+   "text": "You receive fabrication-ready Gerber files within 24–48 hours",
+   "src": "postscript-to-gerber"
+  },
+  {
+   "text": "• 0.8 mm to 2.0 mm",
+   "src": "products-aluminium-pcb-manufacturer"
+  },
+  {
+   "text": "• Prototype: 2–5 days",
+   "src": "products-aluminium-pcb-manufacturer"
+  },
+  {
+   "text": "• Small batch: 5–7 days",
+   "src": "products-aluminium-pcb-manufacturer"
+  },
+  {
+   "text": "• Bulk production: 7–14 days",
+   "src": "products-aluminium-pcb-manufacturer"
+  },
+  {
+   "text": "Prototype production takes 2–5 days, while bulk production may take up to 14 days.",
+   "src": "products-aluminium-pcb-manufacturer"
+  },
+  {
+   "text": "• 0.8 mm to 1.6 mm",
+   "src": "products-cem1-pcb-manufacturer"
+  },
+  {
+   "text": "• 1 oz (standard)",
+   "src": "products-cem1-pcb-manufacturer"
+  },
+  {
+   "text": "• Prototype: 1–3 days",
+   "src": "products-cem1-pcb-manufacturer"
+  },
+  {
+   "text": "• Small batch: 3–5 days",
+   "src": "products-cem1-pcb-manufacturer"
+  },
+  {
+   "text": "• Bulk production: 5–10 days",
+   "src": "products-cem1-pcb-manufacturer"
+  },
+  {
+   "text": "Prototype production takes 1–3 days, while bulk orders take up to 10 days.",
+   "src": "products-cem1-pcb-manufacturer"
+  },
+  {
+   "text": "• 2 oz (optional)",
+   "src": "products-cem3-pcb-manufacturer"
+  },
+  {
+   "text": "• Prototype: 2–4 days",
+   "src": "products-cem3-pcb-manufacturer"
+  },
+  {
+   "text": "• Small batch: 4–6 days",
+   "src": "products-cem3-pcb-manufacturer"
+  },
+  {
+   "text": "• Bulk production: 7–12 days",
+   "src": "products-cem3-pcb-manufacturer"
+  },
+  {
+   "text": "Prototype production takes 2–4 days, while bulk orders take up to 12 days.",
+   "src": "products-cem3-pcb-manufacturer"
+  },
+  {
+   "text": "0.8 mm to 3.2 mm",
+   "src": "products-double-layer-pcb-manufacturer"
+  },
+  {
+   "text": "• 2 oz / 3 oz (heavy copper)",
+   "src": "products-double-layer-pcb-manufacturer"
+  },
+  {
+   "text": "• 8/8 mil (standard)",
+   "src": "products-double-layer-pcb-manufacturer"
+  },
+  {
+   "text": "• 5/5 mil (minimum manufacturing capability)",
+   "src": "products-double-layer-pcb-manufacturer"
+  },
+  {
+   "text": "• 0.3 mm (standard)",
+   "src": "products-double-layer-pcb-manufacturer"
+  },
+  {
+   "text": "• Minimum 6 mil (0.15 mm) in special cases",
+   "src": "products-double-layer-pcb-manufacturer"
+  },
+  {
+   "text": "• Standard TG: 130–140°C",
+   "src": "products-fr4-pcb-manufacturer"
+  },
+  {
+   "text": "• High TG options available (170°C+)",
+   "src": "products-fr4-pcb-manufacturer"
+  },
+  {
+   "text": "• 0.8 mm to 2.4 mm",
+   "src": "products-fr4-pcb-manufacturer"
+  },
+  {
+   "text": "• 2 oz (heavy copper optional)",
+   "src": "products-fr4-pcb-manufacturer"
+  },
+  {
+   "text": "• Prototype: 24–72 hours",
+   "src": "products-fr4-pcb-manufacturer"
+  },
+  {
+   "text": "Prototype production takes 1–3 days, while bulk orders take up to 12 days.",
+   "src": "products-fr4-pcb-manufacturer"
+  },
+  {
+   "text": "• 0.8 mm to 3.2 mm",
+   "src": "products-multilayer-pcb-manufacturer"
+  },
+  {
+   "text": "• 0.5 oz to 3 oz",
+   "src": "products-multilayer-pcb-manufacturer"
+  },
+  {
+   "text": "• 5/5 mil (advanced capability)",
+   "src": "products-multilayer-pcb-manufacturer"
+  },
+  {
+   "text": "• 0.2 mm (Hole and via requirements depend on the PCB stack-up and manufacturing process. Submit drill and fabrication data for engineering review.)",
+   "src": "products-multilayer-pcb-manufacturer"
+  },
+  {
+   "text": "• 4 to 16 layers PCB fabrication",
+   "src": "products-multilayer-pcb-manufacturer"
+  },
+  {
+   "text": "RAPID CIRCUIT manufactures multilayer PCBs from 4 to 16 layers, depending on the design, material, board thickness, and technical requirements. Please share your Gerber files and specifications for feasibility review and quotation.",
+   "src": "products-multilayer-pcb-manufacturer"
+  },
+  {
+   "text": "• 0.4 mm to 2.4 mm",
+   "src": "products-single-layer-pcb-manufacturer"
+  },
+  {
+   "text": "• Fast turnaround (as low as 24 hours)",
+   "src": "products-single-layer-pcb-manufacturer"
+  },
+  {
+   "text": "• 0.5 oz (standard)",
+   "src": "products-xpc-pcb-manufacturer"
+  },
+  {
+   "text": "24–72 hours for prototypes",
+   "src": "products"
+  },
+  {
+   "text": "0.4 mm – 3.2 mm",
+   "src": "products"
+  },
+  {
+   "text": "0.15 mm (6 mil)",
+   "src": "products"
+  },
+  {
+   "text": "400 mm × 800 mm",
+   "src": "products"
+  },
+  {
+   "text": "• Standard: 24–48 hours",
+   "src": "services-pcb-cam-engineering-services"
+  },
+  {
+   "text": "• Simple designs: 1–3 days",
+   "src": "services-pcb-design-services"
+  },
+  {
+   "text": "• Medium complexity: 3–7 days",
+   "src": "services-pcb-design-services"
+  },
+  {
+   "text": "• Complex multilayer: 7–14 days",
+   "src": "services-pcb-design-services"
+  },
+  {
+   "text": "Simple designs take 1–3 days, while complex designs may take up to 14 days.",
+   "src": "services-pcb-design-services"
+  },
+  {
+   "text": "• Up to 6/6 mil",
+   "src": "services-pcb-prototyping-services"
+  },
+  {
+   "text": "Typically 24–72 hours depending on complexity.",
+   "src": "services-pcb-prototyping-services"
+  },
+  {
+   "text": "• Simple boards: 2–5 days",
+   "src": "services-pcb-reverse-engineering"
+  },
+  {
+   "text": "• Medium complexity: 5–10 days",
+   "src": "services-pcb-reverse-engineering"
+  },
+  {
+   "text": "• Complex multilayer: 10–20 days",
+   "src": "services-pcb-reverse-engineering"
+  },
+  {
+   "text": "It typically takes 2–20 days depending on complexity.",
+   "src": "services-pcb-reverse-engineering"
+  },
+  {
+   "text": "Our standard lead time is 24–72 hours for prototypes and 3–7 days for volume production.",
+   "src": "services"
+  }
+ ],
+ "equipment": [
+  {
+   "text": "FR4 & Rogers Materials",
+   "src": "antenna-pcb-manufacturing"
+  },
+  {
+   "text": "We choose the right material — such as FR4 or Rogers — based on the application requirements, balancing cost, performance, and frequency characteristics.",
+   "src": "antenna-pcb-manufacturing"
+  },
+  {
+   "text": "IPC Standards",
+   "src": "contact-us"
+  },
+  {
+   "text": "RoHS-compliant PCBs should state the complete compliance and documentation requirements when requesting a",
+   "src": "pcb-manufacturer-in-ahmedabad"
+  },
+  {
+   "text": "Add certifications such as ISO, RoHS compliance, UL approval, AOI inspection, flying probe testing, or other quality standards only if they are applicable to your business.",
+   "src": "pcb-manufacturer-in-kerala"
+  },
+  {
+   "text": "With strong logistics connectivity between Gujarat and Rajasthan, we provide efficient PCB delivery support for businesses in Kota. Secure packaging and reliable transportation help ensure that PCBs reach customers safely and on schedule.",
+   "src": "pcb-manufacturer-in-kota"
+  },
+  {
+   "text": "IPC manufacturing standards",
+   "src": "pcb-manufacturer-in-madhya-pradesh"
+  },
+  {
+   "text": "RAPID CIRCUIT supports customers across Odisha with dependable nationwide shipping, ensuring PCB orders reach businesses efficiently and securely.",
+   "src": "pcb-manufacturer-in-odisha"
+  },
+  {
+   "text": "If you have additional questions or require further assistance, feel free to reach out to us via email at [",
+   "src": "pcb-reverse-engineering-faqs"
+  },
+  {
+   "text": "Double-sided copper clad laminate materials such as FR4, High-Tg FR4, Rogers,",
+   "src": "products-double-layer-pcb-manufacturer"
+  },
+  {
+   "text": "FR4 is more cost-effective and widely used compared to specialized materials like Rogers, which are used for high-frequency applications.",
+   "src": "products-fr4-pcb-manufacturer"
+  },
+  {
+   "text": "• Rogers (high-frequency applications)",
+   "src": "products-multilayer-pcb-manufacturer"
+  },
+  {
+   "text": "FR4, Rogers, CEM-1, FR1, CEM-3, Aluminum",
+   "src": "products"
+  },
+  {
+   "text": "- Coreldraw (cdr) to Excellon drill file",
+   "src": "services-gerber-file-services"
+  },
+  {
+   "text": "• IPC standards compliance",
+   "src": "services-pcb-design-services"
+  }
+ ]
+}

@@ -1,0 +1,420 @@
+{
+ "supplier": {
+  "id": "aster-electronics",
+  "name": "Aster Electronics",
+  "basis": "extracted",
+  "website": "https://asterelectronics.com",
+  "comment": null,
+  "sources": {
+   "about-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "d769c8dfd0ee1db322e0f1f73d5545048d2a4e17b5516d7fa0ed5f59b9fe4fc7",
+    "status": 200,
+    "textLines": 174,
+    "url": "https://asterelectronics.com/about-us/"
+   },
+   "advanced-robotics-revolutionizing-industrial-workflows": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f758352cbfe266fd699c0fab9c2adffb2b2668b5e55873200991bcbca0e527ec",
+    "status": 200,
+    "textLines": 23,
+    "url": "https://asterelectronics.com/advanced-robotics-revolutionizing-industrial-workflows/"
+   },
+   "blog": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "88c8b281e8dca534d508f18705480af3e24ed12d5950cd7c7b7ccc68c19577d4",
+    "status": 200,
+    "textLines": 26,
+    "url": "https://asterelectronics.com/blog/"
+   },
+   "complete-guide-to-pcb-manufacturing-in-india": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "2e5442e491a7eff1f2bb38dd1a8abb7301c3599c52199bb9e236c2024a5571a8",
+    "status": 200,
+    "textLines": 383,
+    "url": "https://asterelectronics.com/complete-guide-to-pcb-manufacturing-in-india/"
+   },
+   "contact-us": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "81044c87f885ab924d6f2d8bff177b9de11c0c440bbf668739a70de7e9ea23a5",
+    "status": 200,
+    "textLines": 20,
+    "url": "https://asterelectronics.com/contact-us/"
+   },
+   "discover-various-types-of-printed-circuit-boards": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "db1f1c84a3a0641880374c6954203ab5276a1994890a4ad920b87104cf08752d",
+    "status": 200,
+    "textLines": 44,
+    "url": "https://asterelectronics.com/discover-various-types-of-printed-circuit-boards/"
+   },
+   "home-2": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "b8eee54afc25e0974a19909eaa780f1795ab3e0e844d93faaa662e183f94986f",
+    "status": 200,
+    "textLines": 155,
+    "url": "https://asterelectronics.com/home/"
+   },
+   "home": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "98b59a1f99f5f1af08ad1a821b1f64294f1b173d40cd0dd8d22e9e6ff04b79e4",
+    "status": 200,
+    "textLines": 162,
+    "url": "https://asterelectronics.com"
+   },
+   "products-aluminum-pcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "15a292558c4426df2bcd916446cfaa3ceacac93601bf3336807f83626354a625",
+    "status": 200,
+    "textLines": 40,
+    "url": "https://asterelectronics.com/products/aluminum-pcb/"
+   },
+   "products-double-side-pcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "05e7da60ec5ee3f2bd182acf98e92a7e52ddb9a707061c49a761c0d004fda757",
+    "status": 200,
+    "textLines": 38,
+    "url": "https://asterelectronics.com/products/double-side-pcb/"
+   },
+   "products-metal-core-pcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "52c43bdc7563a469e01046768d08472c24f861ef63b97d84eae3085c62d4ddfd",
+    "status": 200,
+    "textLines": 37,
+    "url": "https://asterelectronics.com/products/metal-core-pcb/"
+   },
+   "products-prototype-pcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "f8ed37467776f382a8206ea1cdaf38f43d9b55ebdc4b2051eed7356b358c6e71",
+    "status": 200,
+    "textLines": 39,
+    "url": "https://asterelectronics.com/products/prototype-pcb/"
+   },
+   "products-single-side-pcb": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "7c0d7ce97570a9405febf0e21d0bb34a80d41fc053f0d098fb9550c0ebe7c960",
+    "status": 200,
+    "textLines": 38,
+    "url": "https://asterelectronics.com/products/single-side-pcb/"
+   },
+   "products": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "1563db8683fc53874950d0fe1ea5c1513f5ed3f528e2546272d5c9586168ed7c",
+    "status": 200,
+    "textLines": 17,
+    "url": "https://asterelectronics.com/products/"
+   },
+   "services-dfm-check": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e53c0f86a735f73eca8fd9418088fd77267459913a4023782795e8d82751ac53",
+    "status": 200,
+    "textLines": 45,
+    "url": "https://asterelectronics.com/services/dfm-check/"
+   },
+   "services-pcb-cam-work": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e6ec51089c106fcb75a250fc4479a21db8ea1be1785541e88f05d0f41040d80c",
+    "status": 200,
+    "textLines": 45,
+    "url": "https://asterelectronics.com/services/pcb-cam-work/"
+   },
+   "services-pcb-design": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "e049498d21363f2112e16b4d9b15a9597463c46830fc010670919c52a9b3bd78",
+    "status": 200,
+    "textLines": 48,
+    "url": "https://asterelectronics.com/services/pcb-design/"
+   },
+   "services-pcb-drilling-and-routing": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "ddd03a55ba03c4b0df3201d08c62dac4d65aa282035a3e5012e6302e52649e9a",
+    "status": 200,
+    "textLines": 43,
+    "url": "https://asterelectronics.com/services/pcb-drilling-and-routing/"
+   },
+   "services-pcb-smt-stencil": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "63434c27a1abe02cd629012ac5449bcb7eb4c60f684611d118ebb714795ede61",
+    "status": 200,
+    "textLines": 41,
+    "url": "https://asterelectronics.com/services/pcb-smt-stencil/"
+   },
+   "services-pcb-to-gerber": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "8b60527416b1558858e8c311b10bd98aac5026e563f15e689e01e796b3500f7f",
+    "status": 200,
+    "textLines": 44,
+    "url": "https://asterelectronics.com/services/pcb-to-gerber/"
+   },
+   "services": {
+    "fetched": "2026-10-18",
+    "how": "browser",
+    "rawSha256": "513cc368381d97481f005e154fd733fbed828075cd66ad7fdb717ee808693bdd",
+    "status": 200,
+    "textLines": 167,
+    "url": "https://asterelectronics.com/services/"
+   },
+   "sustainable-practices-reducing-waste-in-industrial-production": {
+    "fetched": "2026-10-18",
+    "how": "http",
+    "rawSha256": "59c176c413ca1189d088495a3848e0d3ee78e6d0298dd87ea2469e673fee7b14",
+    "status": 200,
+    "textLines": 41,
+    "url": "https://asterelectronics.com/sustainable-practices-reducing-waste-in-industrial-production/"
+   }
+  },
+  "note": "Auto-extracted by rules from the vendor's own website pages; unreviewed. Unlisted = unknown, not 'no'."
+ },
+ "answers": {
+  "ASM-001": "Yes",
+  "ASM-002": [
+   "SMT single-sided"
+  ],
+  "ASM-032": [
+   "Serial number / label marking"
+  ],
+  "CO-021": [
+   "ISO 9001",
+   "RoHS compliant process",
+   "REACH compliant"
+  ],
+  "FAB-001": 1,
+  "FAB-005": [
+   "Rogers / PTFE high-frequency laminates",
+   "Aluminium metal core PCB (MCPCB)",
+   "Polyimide flex PCB",
+   "Rigid-flex PCB"
+  ],
+  "FAB-024": [
+   "Controlled impedance"
+  ],
+  "FAB-050": [
+   "Laser microvias"
+  ],
+  "FAB-055": [
+   "HASL / lead-free",
+   "ENIG (immersion gold)",
+   "OSP"
+  ],
+  "FAB-090": [
+   "100% electrical test (flying probe or fixture)"
+  ],
+  "NRE-012": [
+   "Laser-cut stainless steel stencil",
+   "Framed stencil",
+   "Frameless stencil"
+  ],
+  "QA-002": [
+   "Manual visual inspection under magnification"
+  ],
+  "QA-003": [
+   "Serial number traceability for every board",
+   "Statistical process control used"
+  ],
+  "SRC-001": [
+   "Customer-supplied parts accepted"
+  ]
+ },
+ "detail": {
+  "ASM-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "Our Mission is to provide electronics Manufacturing facilities to all so everybody can use high quality products and"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "advanced-robotics-revolutionizing-industrial-workflows",
+     "quote": "The invention of the surface-mount technology in the 1960s further increased the use of PCBs, as"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "ASM-032": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "complete-guide-to-pcb-manufacturing-in-india",
+     "quote": "Component labels, polarity markings, logos, and reference designators are printed on"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "CO-021": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "complete-guide-to-pcb-manufacturing-in-india",
+     "quote": "ROW: ISO 9001 | Quality management system"
+    },
+    {
+     "src": "complete-guide-to-pcb-manufacturing-in-india",
+     "quote": "ROW: Lead-Free HASL | RoHS compliant | General electronics"
+    },
+    {
+     "src": "about-us",
+     "quote": "In 1930 - Global Reach"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "about-us",
+     "quote": "we, are a prominent name engaged in manufacturing and Supplying Single Sided PCB, Double Sided PCB, Metal Clad PCB, LED PCB."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-005": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "discover-various-types-of-printed-circuit-boards",
+     "quote": "High-Frequency PCBs"
+    },
+    {
+     "src": "about-us",
+     "quote": "in manufacturing and Supplying Single Sided PCB, Double Sided PCB, Metal Clad PCB, LED PCB."
+    },
+    {
+     "src": "discover-various-types-of-printed-circuit-boards",
+     "quote": "Flexible PCBs"
+    },
+    {
+     "src": "discover-various-types-of-printed-circuit-boards",
+     "quote": "Rigid-Flex PCBs"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-024": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "sustainable-practices-reducing-waste-in-industrial-production",
+     "quote": "Multilayer PCBs are also used when impedance control is important, such as in some RF applications."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-050": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "sustainable-practices-reducing-waste-in-industrial-production",
+     "quote": "HDI PCBs are often used in cell phones and other portable devices"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-055": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "complete-guide-to-pcb-manufacturing-in-india",
+     "quote": "ROW: Lead-Free HASL | RoHS compliant | General electronics"
+    },
+    {
+     "src": "complete-guide-to-pcb-manufacturing-in-india",
+     "quote": "ROW: ENIG | Flat surface, excellent solderability | Fine-pitch components"
+    },
+    {
+     "src": "complete-guide-to-pcb-manufacturing-in-india",
+     "quote": "ROW: OSP | Low cost | High-volume manufacturing"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "FAB-090": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "complete-guide-to-pcb-manufacturing-in-india",
+     "quote": "Step 10: Electrical Testing"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "NRE-012": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services-pcb-smt-stencil",
+     "quote": "Solder paste stencils are laser cut directly from customer supplied Gerber data."
+    },
+    {
+     "src": "services-pcb-smt-stencil",
+     "quote": "To help engineers we currently provide both framed and frameless stencil options for solder paste application on PCB"
+    },
+    {
+     "src": "services-pcb-smt-stencil",
+     "quote": "To help engineers we currently provide both framed and frameless stencil options for solder paste application on PCB boards."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-002": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "complete-guide-to-pcb-manufacturing-in-india",
+     "quote": "Visual inspection"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "QA-003": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "complete-guide-to-pcb-manufacturing-in-india",
+     "quote": "process analytics are helping manufacturers improve efficiency and traceability."
+    },
+    {
+     "src": "complete-guide-to-pcb-manufacturing-in-india",
+     "quote": "Statistical process control helps maintain consistent production quality over large"
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  },
+  "SRC-001": {
+   "basis": "extracted",
+   "evidence": [
+    {
+     "src": "services-pcb-smt-stencil",
+     "quote": "Solder paste stencils are laser cut directly from customer supplied Gerber data."
+    }
+   ],
+   "note": "auto-extracted (rules v1), unreviewed"
+  }
+ }
+}
